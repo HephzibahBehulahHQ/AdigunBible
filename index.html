@@ -25,7 +25,7 @@
 <main class="layout">
 <aside class="sidebar" aria-label="Book and chapter navigation">
 <div class="sidecard"><div class="sidehead"><h2>Scripture</h2><span id="book-position">Book 40 / 66</span></div>
-<label for="book-select">Book</label> <select id="book-select"><option value="GEN">Genesis</option><option value="EXO">Exodus</option><option value="LEV">Leviticus</option><option value="NUM">Numbers</option><option value="MAT">Matthew</option><option value="MRK">Mark</option><option value="LUK">Luke</option><option value="JHN">John</option></select><div class="bookpill"><div class="bookicon">✦</div><div><strong id="book-name">Genesis</strong></div></div>
+<label for="book-select">Book</label> <select id="book-select"><option value="GEN">Genesis</option><option value="EXO">Exodus</option><option value="LEV">Leviticus</option><option value="NUM">Numbers</option><option value="DEU">Deuteronomy</option><option value="MAT">Matthew</option><option value="MRK">Mark</option><option value="LUK">Luke</option><option value="JHN">John</option></select><div class="bookpill"><div class="bookicon">✦</div><div><strong id="book-name">Genesis</strong></div></div>
 <p class="mobilechap">Choose a chapter</p><div class="chaptergrid" id="chapter-grid" aria-label="Genesis chapters"></div>
 <div class="sidefoot"><b id="book-summary">Genesis · 50 chapters</b></div>
 </div>
@@ -102789,11 +102789,1164 @@ const numbersThirtySixthGlosses={
     ]
   ]
 };
+const deuteronomyFirst=[
+  "Moses✨ spoke✨ these✨ words✨ to✨ all✨ Israel🫶 across✨ the✨ Jordan🕊️, in✨ the✨ Arabah✨ désert✨ opposite✨ Suf✨, between✨ Paran✨, Tophel✨, Laban✨, Hazeroth✨, and✨ Dizahab✨. Moses✨ talk✨ to✨ all✨ Israel✨ · Mósè✨ bá✨ gbogbo✨ Ísírẹ́lì✨ sọ̀rọ̀✨ · Mose✨ sprach✨ zu✨ ganz✨ Israel✨ · asher✨ diber✨ Moshe✨ el✨ kol✨ Yisrael✨",
+  "From✨ Horeb✨ to✨ Kadesh✨ Barnea✨, the✨ trip✨ by✨ way✨ of✨ Mount✨ Seir✨ takes✨ kwana✨ goma✨ sha✨ ɗaya✨. From✨ Horeb✨ reach✨ Kadesh✨ Barnea✨ · láti✨ Hórébù✨ dé✨ Kádéṣì✨ Bárnéà✨ · vom✨ Horeb✨ bis✨ nach✨ Kadesch✨ Barnea✨ · meChorev✨ derech✨ har✨ Seir✨ ad✨ Kadesh✨ Barnea✨",
+  "On✨ day✨ one✨ of✨ month✨ eleven✨ in✨ year✨ forty✨, Moses✨ gave✨ Israel🫶 iwu✨ niile✨ the✨ LORD🙏 had✨ given✨ him✨ for✨ them✨. Moses✨ tell✨ dem✨ wetin✨ God🙏 command✨ · Mósè✨ sọ✨ ohun✨ tí✨ Olúwa🙏 pàṣẹ✨ fún✨ wọn✨ · Mose✨ sagte✨ ihnen✨ was✨ der✨ HERR🙏 geboten✨ hatte✨ · kaasher✨ tzivah✨ Adonai🙏 oto✨ aleihem✨",
+  "This✨ was✨ afta✨ he✨ defeated✨ Sihon✨, the✨ Amorite✨ king✨ based✨ in✨ Heshbon✨, and✨ Og✨, the✨ Bashan✨ king✨ based✨ in✨ Ashtaroth✨, at✨ Edrei✨. Sihon✨ na✨ di✨ Amorite✨ king✨ · Síhónì✨ ni✨ ọba✨ àwọn✨ Ámórì✨ · Sihon✨ war✨ der✨ König✨ der✨ Amoriter✨ · et✨ Sichon✨ melech✨ haEmori✨",
+  "Across✨ the✨ Jordan🕊️ in✨ Moab✨, Moses✨ began✨ laying✨ out✨ cette✨ loi✨. Moses✨ start✨ explain✨ di✨ law✨ · Mósè✨ bẹ̀rẹ̀✨ sí✨ ṣàlàyé✨ òfin✨ náà✨ · Mose✨ begann✨ das✨ Gesetz✨ zu✨ erklären✨ · hoil✨ Moshe✨ beer✨ et✨ hatorah✨ hazot✨",
+  "“The✨ LORD🙏 our✨ God🙏 told✨ us✨ at✨ Horeb✨, ‘You've✨ been✨ at✨ this✨ mountain🌍 isasshen✨ lokaci✨. Una✨ don✨ stay✨ for✨ dis✨ mountain✨ long✨ · ẹ✨ ti✨ dúró✨ pẹ́✨ ní✨ òkè✨ yìí✨ · ihr✨ seid✨ lange✨ an✨ diesem✨ Berg✨ geblieben✨ · rav✨ lachem✨ shevet✨ bahar✨ hazeh✨",
+  "Pack✨ up✨ and✨ get✨ moving✨. Head✨ into✨ the✨ Amorite✨ hill✨ country✨ and✨ all✨ the✨ areas✨ around✨ it✨: the✨ Arabah✨, the✨ hills✨, the✨ lowlands✨, the✨ south✨, and✨ la✨ costa✨. Go✨ to✨ Canaan✨ and✨ Lebanon✨ as✨ far✨ as✨ the✨ great✨ Euphrates✨ River🕊️. Make✨ una✨ turn✨ and✨ move✨ · ẹ✨ yí✨ padà✨ kí✨ ẹ✨ sì✨ gbéra✨ · wendet✨ euch✨ und✨ zieht✨ weiter✨ · penu✨ useu✨ lachem✨ misham✨",
+  "Look✨, the✨ land🌍 is✨ right✨ there✨ in✨ front✨ of✨ you✨. Go✨ in✨ and✨ take✨ it✨. The✨ LORD🙏 swore✨ to✨ give✨ it✨ to✨ your✨ ancestors✨ Abraham✨, Isaac✨, and✨ Jacob✨ and✨ to✨ ụmụ✨ ha✨ after✨ them✨.’ Di✨ land✨ dey✨ una✨ front✨ · ilẹ̀✨ náà✨ wà✨ níwájú✨ yín✨ · das✨ Land✨ liegt✨ vor✨ euch✨ · reeh✨ natati✨ lifneichem✨ et✨ haaretz✨",
+  "Back✨ then✨ I✨ told✨ you✨, ‘I✨ can't✨ carry✨ the✨ weight✨ of✨ leading✨ all✨ of✨ you✨ on✨ my✨ own✨. I✨ no✨ fit✨ carry✨ una✨ alone✨ · èmi✨ nìkan✨ kò✨ lè✨ gbé✨ yín✨ · ich✨ kann✨ euch✨ nicht✨ allein✨ tragen✨ · lo✨ uchal✨ levadi✨ seet✨ etchem✨",
+  "The✨ LORD🙏 your✨ God🙏 has✨ grown✨ your✨ numbers✨. Look✨ at✨ you✨ now✨, as✨ many✨ as✨ les✨ étoiles✨ in✨ the✨ sky✨. Una✨ plenty✨ like✨ di✨ stars✨ · ẹ✨ pọ̀✨ bí✨ ìràwọ̀✨ ojú✨ ọ̀run✨ · ihr✨ seid✨ so✨ zahlreich✨ wie✨ die✨ Sterne✨ · vehinechem✨ hayom✨ kechochvei✨ hashamayim✨ larov✨",
+  "May✨ the✨ LORD🙏, the✨ God🙏 of✨ your✨ ancestors✨, make✨ you✨ sau✨ dubu✨ as✨ many✨ and✨ bless✨ you✨ just✨ like✨ he✨ promised✨. Make✨ God🙏 bless✨ una✨ well✨ · Olúwa🙏 kí✨ ó✨ súre✨ fún✨ yín✨ · der✨ HERR🙏 segne✨ euch✨ reichlich✨ · vivarech✨ etchem✨ kaasher✨ diber✨ lachem✨",
+  "How✨ am✨ I✨ supposed✨ to✨ handle✨ your✨ problems✨, your✨ burdens✨, and✨ all✨ your✨ disputes✨ by✨ miself✨? How✨ I✨ go✨ carry✨ una✨ load✨ alone✨ · báwo✨ ni✨ èmi✨ nìkan✨ ṣe✨ lè✨ gbé✨ ẹrù✨ yín✨ · wie✨ soll✨ ich✨ eure✨ Last✨ allein✨ tragen✨ · eicha✨ esa✨ levadi✨ torchachem✨ umasachem✨",
+  "Pick✨ men✨ from✨ your✨ tribes✨ who✨ have✨ wisdom✨, good✨ judgment✨, and✨ your✨ respect✨. I'll✨ put✨ them✨ in✨ charge✨.’ Choose✨ wise✨ men✨ from✨ una✨ tribes✨ · ẹ✨ yan✨ àwọn✨ ọkùnrin✨ ọlọ́gbọ́n✨ láti✨ inú✨ ẹ̀yà✨ yín✨ · wählt✨ weise✨ Männer✨ aus✨ euren✨ Stämmen✨ · havu✨ lachem✨ anashim✨ chachamim✨ unevonim✨",
+  "You✨ told✨ me✨, ‘That✨ sounds✨ right✨. Mek✨ wi✨ do✨ it✨.’ Dat✨ thing✨ good✨ make✨ we✨ do✨ am✨ · ó✨ dára✨ kí✨ a✨ ṣe✨ bẹ́ẹ̀✨ · das✨ ist✨ gut✨ und✨ wir✨ sollten✨ es✨ tun✨ · tov✨ hadavar✨ asher✨ dibarta✨ laasot✨",
+  "So✨ I✨ took✨ wise✨, respected✨ leaders✨ from✨ your✨ tribes✨ and✨ put✨ them✨ over✨ you✨. I✨ appointed✨ commanders✨ over✨ thousands✨, hundreds✨, fifties✨, and✨ tens✨, and✨ officers✨ for✨ your✨ tribes✨. I✨ put✨ dem✨ in✨ charge✨ of✨ una✨ · mo✨ fi✨ wọn✨ ṣe✨ olórí✨ yín✨ · ich✨ setzte✨ sie✨ als✨ eure✨ Anführer✨ ein✨ · vaeten✨ otam✨ rashim✨ aleichem✨",
+  "I✨ told✨ your✨ judges✨, ‘Hear✨ the✨ disputes✨ among✨ your✨ people🫶 and✨ kpee✨ ikpe✨ ziri✨ ezi✨, whether✨ the✨ case✨ is✨ between✨ fellow✨ Israelites✨ or✨ involves✨ a✨ foreigner✨ living✨ among✨ you✨. Make✨ una✨ hear✨ cases✨ fairly✨ · ẹ✨ gbọ́✨ ẹjọ́✨ wọn✨ ní✨ òdodo✨ · hört✨ euch✨ die✨ Streitfälle✨ gerecht✨ an✨ · shamoa✨ bein✨ acheichem✨ ushfatetem✨ tzedek✨",
+  "Give✨ everyone✨ the✨ same✨ hearing✨, from✨ the✨ least✨ powerful✨ to✨ the✨ most✨ important✨. Ne✨ craignez✨ personne✨, because✨ the✨ judgment✨ belongs✨ to✨ God🙏. Bring✨ me✨ any✨ case✨ that's✨ too✨ hard✨ for✨ you✨, and✨ I'll✨ hear✨ it✨.’ Bring✨ hard✨ case✨ come✨ meet✨ me✨ · ẹ✨ mú✨ ẹjọ́✨ tó✨ le✨ wá✨ sọ́dọ̀✨ mi✨ · bringt✨ den✨ schwierigen✨ Fall✨ zu✨ mir✨ · takrivun✨ elai✨ ushmativ✨ et✨ hamishpat✨",
+  "I✨ told✨ you✨ then✨ everything✨ you✨ needed✨ to✨ do✨. I✨ tell✨ una✨ wetin✨ to✨ do✨ · mo✨ sọ✨ ohun✨ tí✨ ẹ✨ gbọdọ̀✨ ṣe✨ fún✨ yín✨ · ich✨ sagte✨ euch✨ was✨ ihr✨ tun✨ solltet✨ · et✨ kol✨ hadevarim✨ asher✨ taasun✨",
+  "We✨ left✨ Horeb✨ and✨ went✨ through✨ that✨ huge✨, terrifying✨ jangwa✨ you✨ saw✨, taking✨ the✨ road✨ toward✨ the✨ Amorite✨ hill✨ country✨ as✨ the✨ LORD🙏 our✨ God🙏 commanded✨. We✨ reached✨ Kadesh✨ Barnea✨. We✨ comot✨ from✨ Horeb✨ go✨ · a✨ kúrò✨ ní✨ ilẹ̀✨ Hórébù✨ · wir✨ brachen✨ vom✨ Horeb✨ auf✨ · vanisa✨ meChorev✨ vanelech✨ bamidbar✨",
+  "I✨ told✨ you✨, ‘You've✨ reached✨ the✨ Amorite✨ hill✨ country✨, the✨ land🌍 the✨ LORD🙏 our✨ God🙏 is✨ giving✨ us✨. Una✨ reach✨ di✨ Amorite✨ hill✨ country✨ · ẹ✨ ti✨ dé✨ ilẹ̀✨ olókè✨ àwọn✨ Ámórì✨ · ihr✨ seid✨ im✨ Bergland✨ der✨ Amoriter✨ angekommen✨ · batem✨ ad✨ har✨ haEmori✨",
+  "Look✨, the✨ LORD🙏 your✨ God🙏 has✨ put✨ the✨ land🌍 in✨ front✨ of✨ you✨. Go✨ up✨ and✨ take✨ it✨, just✨ as✨ the✨ LORD🙏, the✨ God🙏 of✨ your✨ ancestors✨, told✨ you✨. Don't✨ be✨ scared✨ or✨ lose✨ heart✨.’ Make✨ una✨ no✨ lose✨ heart✨ · ẹ✨ má✨ ṣe✨ jẹ́✨ kí✨ ọkàn✨ yín✨ rẹ̀✨ · lasst✨ euch✨ nicht✨ entmutigen✨ · al✨ tira✨ veal✨ techat✨",
+  "All✨ of✨ you✨ came✨ to✨ me✨ and✨ said✨, ‘Let's✨ send✨ men✨ ahead✨ to✨ scout✨ the✨ land🌍. They✨ can✨ come✨ back✨ and✨ tell✨ us✨ which✨ road✨ to✨ take✨ and✨ what✨ towns✨ we'll✨ reach✨.’ Make✨ we✨ send✨ men✨ go✨ ahead✨ · ẹ✨ jẹ́✨ ká✨ rán✨ àwọn✨ ọkùnrin✨ lọ✨ ṣáájú✨ · lasst✨ uns✨ Männer✨ vor✨ uns✨ herschicken✨ · nishelech✨ anashim✨ lefaneinu✨ veyachperu✨ lanu✨",
+  "That✨ sounded✨ good✨ to✨ me✨. I✨ picked✨ twelve✨ of✨ your✨ men✨, one✨ from✨ each✨ tribe✨. I✨ choose✨ twelve✨ men✨ from✨ una✨ · mo✨ yan✨ ọkùnrin✨ méjìlá✨ láàárín✨ yín✨ · ich✨ wählte✨ zwölf✨ Männer✨ von✨ euch✨ · vaekach✨ mikem✨ shneim✨ asar✨ anashim✨",
+  "They✨ headed✨ up✨ into✨ the✨ hills✨, reached✨ the✨ Eshcol✨ Valley✨, and✨ scouted✨ it✨ out✨. Dem✨ go✨ up✨ into✨ di✨ hills✨ · wọ́n✨ gòkè✨ lọ✨ sí✨ ilẹ̀✨ olókè✨ · sie✨ zogen✨ ins✨ Bergland✨ hinauf✨ · vayaalu✨ haharah✨ vayavou✨ ad✨ nachal✨ Eshkol✨",
+  "They✨ picked✨ some✨ of✨ the✨ fruit✨ and✨ carried✨ it✨ back✨ down✨ to✨ us✨. Their✨ report✨ was✨, ‘The✨ LORD🙏 our✨ God🙏 is✨ giving✨ us✨ ƙasa✨ mai✨ kyau✨.’ Dem✨ carry✨ fruit✨ come✨ meet✨ us✨ · wọ́n✨ mú✨ èso✨ kan✨ sọ̀kalẹ̀✨ wá✨ fún✨ wa✨ · sie✨ brachten✨ uns✨ Früchte✨ aus✨ dem✨ Land✨ · vayikchu✨ veyadam✨ mipri✨ haaretz✨",
+  "But✨ you✨ refused✨ to✨ go✨ up✨. You✨ went✨ against✨ the✨ command✨ of✨ the✨ LORD🙏 your✨ God🙏. Una✨ no✨ gree✨ go✨ up✨ · ẹ✨ kò✨ fẹ́✨ gòkè✨ lọ✨ · ihr✨ wolltet✨ nicht✨ hinaufziehen✨ · velo✨ avitem✨ laalot✨ vatamru✨",
+  "You✨ grumbled✨ in✨ your✨ tents✨. ‘The✨ LORD🙏 must✨ hate✨ us✨. He✨ dragged✨ us✨ out✨ of✨ Egypt✨ to✨ hand✨ us✨ to✨ the✨ Amorites✨ so✨ they✨ could✨ wipe✨ us✨ out✨. Una✨ dey✨ complain✨ inside✨ tents✨ · ẹ✨ ń✨ kùn✨ nínú✨ àgọ́✨ yín✨ · ihr✨ murrtet✨ in✨ euren✨ Zelten✨ · vateragnu✨ veoholeichem✨ vatomru✨ besinat✨",
+  "Where✨ are✨ we✨ even✨ going✨? Our✨ brothers✨ have✨ scared✨ the✨ courage✨ out✨ of✨ us✨. They✨ said✨ the✨ people🫶 are✨ bigger✨ and✨ taller✨ than✨ we✨ are✨, their✨ cities✨ have✨ walls✨ that✨ reach✨ the✨ sky✨, and✨ they✨ even✨ saw✨ descendants✨ of✨ Anak✨ there✨.’ Di✨ people✨ big✨ pass✨ us✨ · àwọn✨ ènìyàn✨ náà✨ tóbi✨ ju✨ wa✨ lọ✨ · das✨ Volk✨ ist✨ größer✨ als✨ wir✨ · am✨ gadol✨ varam✨ mimenu✨",
+  "I✨ told✨ you✨, ‘Nuh✨ panic✨. Don't✨ be✨ afraid✨ of✨ them✨. Make✨ una✨ no✨ fear✨ dem✨ · ẹ✨ má✨ ṣe✨ bẹ̀rù✨ wọn✨ rárá✨ · fürchtet✨ euch✨ nicht✨ vor✨ ihnen✨ · lo✨ taartzun✨ velo✨ tireun✨ mehem✨",
+  "The✨ LORD🙏 your✨ God🙏 goes✨ ahead✨ of✨ you✨ and✨ will✨ fight✨ for✨ you✨, just✨ like✨ he✨ did✨ in✨ Egypt✨ right✨ in✨ front✨ of✨ you✨. God🙏 go✨ fight✨ for✨ una✨ · Olúwa🙏 yóò✨ jà✨ fún✨ yín✨ · der✨ HERR🙏 wird✨ für✨ euch✨ kämpfen✨ · hu✨ yilachem✨ lachem✨ kechol✨ asher✨ asah✨",
+  "And✨ out✨ in✨ the✨ wilderness🌍, you✨ saw✨ how✨ the✨ LORD🙏 your✨ God🙏 carried✨ you✨ the✨ whole✨ way✨ here✨, like✨ a✨ father✨ carrying✨ his✨ son✨.’ God🙏 carry✨ una✨ like✨ papa✨ carry✨ im✨ son✨ · Olúwa🙏 gbé✨ yín✨ bí✨ baba✨ ṣe✨ ń✨ gbé✨ ọmọ✨ rẹ̀✨ · der✨ HERR🙏 trug✨ euch✨ wie✨ ein✨ Vater✨ seinen✨ Sohn✨ · kaasher✨ yisa✨ ish✨ et✨ beno✨",
+  "Even✨ after✨ all✨ that✨, you✨ wouldn't✨ trust✨ the✨ LORD🙏 your✨ God🙏. Una✨ no✨ trust✨ God🙏 · ẹ✨ kò✨ gbẹ́kẹ̀lé✨ Olúwa🙏 · ihr✨ habt✨ dem✨ HERRN🙏 nicht✨ vertraut✨ · einchem✨ maaminim✨ bAdonai🙏 Eloheichem✨",
+  "He✨ went✨ ahead✨ to✨ find✨ places✨ for✨ you✨ to✨ pitch✨ your✨ tents✨. At✨ night✨ he✨ showed✨ the✨ way✨ by✨ fire🔥, and✨ by✨ day✨ he✨ led✨ you✨ in✨ a✨ cloud🕊️. Fire✨ show✨ una✨ road✨ for✨ night✨ · iná✨ fi✨ ọ̀nà✨ hàn✨ yín✨ ní✨ alẹ́✨ · Feuer✨ zeigte✨ euch✨ nachts✨ den✨ Weg✨ · baesh✨ laylah✨ larotechem✨ baderech✨",
+  "The✨ LORD🙏 heard✨ what✨ you✨ said✨ and✨ got✨ angry🔥. He✨ swore✨ this✨ oath✨. God🙏 hear✨ wetin✨ una✨ talk✨ · Olúwa🙏 gbọ́✨ ohun✨ tí✨ ẹ✨ sọ✨ · der✨ HERR🙏 hörte✨ eure✨ Worte✨ · vayishma✨ Adonai🙏 et✨ kol✨ divreichem✨",
+  "‘No✨ man✨ from✨ this✨ evil✨ generation✨ will✨ see✨ the✨ good✨ land🌍 I✨ swore✨ to✨ give✨ your✨ ancestors✨. Dem✨ no✨ go✨ see✨ di✨ good✨ land✨ · wọ́n✨ kò✨ ní✨ rí✨ ilẹ̀✨ rere✨ náà✨ · sie✨ werden✨ das✨ gute✨ Land✨ nicht✨ sehen✨ · im✨ yireh✨ ish✨ baanashim✨ haeleh✨ et✨ haaretz✨ hatovah✨",
+  "Caleb✨ son✨ of✨ Jephunneh✨ is✨ the✨ exception✨. He'll✨ see✨ it✨. I'll✨ give✨ him✨ and✨ ụmụ✨ ya✨ the✨ ground🌍 he✨ walked✨ on✨, because✨ he✨ followed✨ the✨ LORD🙏 wholeheartedly✨.’ Na✨ Caleb✨ go✨ see✨ am✨ · Kálébù✨ ni✨ yóò✨ rí✨ i✨ · Kaleb✨ wird✨ es✨ sehen✨ dürfen✨ · zulati✨ Kalev✨ ben✨ Yefuneh✨ hu✨ yirena✨",
+  "The✨ LORD🙏 was✨ angry🔥 with✨ me✨ too✨ because✨ of✨ you✨. He✨ told✨ me✨, ‘You✨ won't✨ go✨ in✨ either✨. You✨ sef✨ no✨ go✨ enter✨ there✨ · ìwọ✨ náà✨ kò✨ ní✨ wọ✨ ibẹ̀✨ · auch✨ du✨ wirst✨ dort✨ nicht✨ hineingehen✨ · gam✨ atah✨ lo✨ tavo✨ sham✨",
+  "Joshua✨ son✨ of✨ Nun✨, who✨ serves✨ you✨, will✨ go✨ in✨. Encourage✨ him✨. He's✨ the✨ one✨ who'll✨ lead✨ Israel🫶 into✨ its✨ inheritance✨. Make✨ you✨ give✨ Joshua✨ courage✨ · fún✨ Jóṣúà✨ ní✨ ìgboyà✨ · mach✨ auch✨ Josua✨ Mut✨ · oto✨ chazek✨ ki✨ hu✨ yanchilenah✨",
+  "The✨ little✨ ones✨ you✨ said✨ would✨ be✨ captured✨ or✨ killed✨, your✨ children🫶 who✨ don't✨ yet✨ know✨ good✨ from✨ evil✨, will✨ go✨ in✨. I'll✨ give✨ it✨ to✨ them✨, and✨ they'll✨ take✨ possession✨ of✨ it✨. Una✨ pikin✨ dem✨ go✨ enter✨ there✨ · àwọn✨ ọmọ✨ yín✨ yóò✨ wọ✨ ibẹ̀✨ · eure✨ Kinder✨ werden✨ dort✨ hineingehen✨ · hema✨ yavou✨ shamah✨ velahem✨ etnenah✨",
+  "But✨ you✨, turn✨ around✨ and✨ head✨ into✨ the✨ wilderness🌍 by✨ the✨ Red✨ Sea🕊️ road✨.’ Make✨ una✨ turn✨ go✨ wilderness✨ · ẹ✨ yí✨ padà✨ lọ✨ sí✨ aginjù✨ · kehrt✨ um✨ und✨ zieht✨ in✨ die✨ Wüste✨ · penu✨ lachem✨ useu✨ hamidbar✨ derech✨ yam✨ suf✨",
+  "Then✨ you✨ told✨ me✨, ‘We✨ sinned✨ against✨ the✨ LORD🙏. We'll✨ go✨ up✨ and✨ fight✨, just✨ as✨ the✨ LORD🙏 our✨ God🙏 told✨ us✨ to✨.’ Each✨ of✨ you✨ strapped✨ on✨ your✨ weapons✨ and✨ presumed✨ you✨ could✨ go✨ up✨ into✨ the✨ hills✨. We✨ don✨ sin✨ against✨ God🙏 · a✨ ti✨ ṣẹ̀✨ sí✨ Olúwa🙏 · wir✨ haben✨ gegen✨ den✨ HERRN🙏 gesündigt✨ · chatanu✨ lAdonai🙏 anachnu✨ naaleh✨",
+  "But✨ the✨ LORD🙏 told✨ me✨, ‘Tell✨ them✨: Stay✨ down✨ and✨ don't✨ fight✨. I'm✨ not✨ with✨ you✨ there✨, and✨ your✨ enemies✨ will✨ strike✨ you✨ down✨.’ Make✨ una✨ no✨ go✨ fight✨ · ẹ✨ má✨ gòkè✨ lọ✨ jagun✨ · zieht✨ nicht✨ hinauf✨ und✨ kämpft✨ nicht✨ · lo✨ taalu✨ velo✨ tilachamu✨ ki✨ eineni✨ bekirbechem✨",
+  "I✨ passed✨ that✨ on✨, but✨ you✨ wouldn't✨ listen✨. You✨ defied✨ the✨ LORD's✨ command✨ and✨ went✨ up✨ into✨ the✨ hills✨ anyway✨. Una✨ no✨ gree✨ hear✨ me✨ · ẹ✨ kò✨ fẹ́✨ gbọ́✨ tèmi✨ · ihr✨ habt✨ mir✨ nicht✨ zugehört✨ · vaadaber✨ aleichem✨ velo✨ shematem✨",
+  "The✨ Amorites✨ who✨ lived✨ there✨ came✨ out✨ against✨ you✨, chased✨ you✨ like✨ a✨ swarm✨ of✨ bees✨, and✨ beat✨ you✨ back✨ in✨ Seir✨ all✨ the✨ way✨ to✨ Hormah✨. Dem✨ chase✨ una✨ like✨ bees✨ · wọ́n✨ lé✨ yín✨ bí✨ oyin✨ ṣe✨ ń✨ léni✨ · sie✨ jagten✨ euch✨ wie✨ ein✨ Bienenschwarm✨ · vayirdefu✨ etchem✨ kaasher✨ taasena✨ hadevorim✨",
+  "You✨ came✨ back✨ and✨ cried😭 before✨ the✨ LORD🙏, but✨ he✨ wouldn't✨ listen✨ to✨ your✨ cries✨ or✨ turn✨ his✨ ear✨ toward✨ you✨. Una✨ come✨ back✨ cry✨ before✨ God🙏 · ẹ✨ padà✨ wá✨ sunkún✨ níwájú✨ Olúwa🙏 · ihr✨ kamt✨ zurück✨ und✨ weintet✨ vor✨ dem✨ HERRN🙏 · vatashuvu✨ vativku✨ lifnei✨ Adonai🙏",
+  "So✨ you✨ stayed✨ in✨ Kadesh✨ a✨ long✨ time✨, there✨ for✨ all✨ those✨ days✨.” Una✨ stay✨ for✨ Kadesh✨ many✨ days✨ · ẹ✨ dúró✨ ní✨ Kádéṣì✨ fún✨ ọ̀pọ̀✨ ọjọ́✨ · ihr✨ bliebt✨ viele✨ Tage✨ in✨ Kadesch✨ · vateshvu✨ veKadesh✨ yamim✨ rabim✨"
+];
+const deuteronomyFirstGlosses={
+  "1": [
+    [
+      "désert",
+      "wilderness",
+      "fr"
+    ],
+    [
+      "Moses talk to all Israel",
+      "Moses spoke to all Israel",
+      "pcm"
+    ],
+    [
+      "Mósè bá gbogbo Ísírẹ́lì sọ̀rọ̀",
+      "Moses spoke to all Israel",
+      "yo"
+    ],
+    [
+      "Mose sprach zu ganz Israel",
+      "Moses spoke to all Israel",
+      "de"
+    ],
+    [
+      "asher diber Moshe el kol Yisrael",
+      "Moses spoke to all Israel",
+      "he"
+    ]
+  ],
+  "2": [
+    [
+      "kwana goma sha ɗaya",
+      "eleven days",
+      "ha"
+    ],
+    [
+      "From Horeb reach Kadesh Barnea",
+      "from Horeb to Kadesh Barnea",
+      "pcm"
+    ],
+    [
+      "láti Hórébù dé Kádéṣì Bárnéà",
+      "from Horeb to Kadesh Barnea",
+      "yo"
+    ],
+    [
+      "vom Horeb bis nach Kadesch Barnea",
+      "from Horeb to Kadesh Barnea",
+      "de"
+    ],
+    [
+      "meChorev derech har Seir ad Kadesh Barnea",
+      "from Horeb by Mount Seir to Kadesh Barnea",
+      "he"
+    ]
+  ],
+  "3": [
+    [
+      "iwu niile",
+      "every instruction",
+      "ig"
+    ],
+    [
+      "Moses tell dem wetin God command",
+      "Moses told them what the LORD commanded",
+      "pcm"
+    ],
+    [
+      "Mósè sọ ohun tí Olúwa pàṣẹ fún wọn",
+      "Moses told them what the LORD commanded",
+      "yo"
+    ],
+    [
+      "Mose sagte ihnen was der HERR geboten hatte",
+      "Moses told them what the LORD commanded",
+      "de"
+    ],
+    [
+      "kaasher tzivah Adonai oto aleihem",
+      "as the LORD had commanded him for them",
+      "he"
+    ]
+  ],
+  "4": [
+    [
+      "afta",
+      "after",
+      "jam"
+    ],
+    [
+      "Sihon na di Amorite king",
+      "Sihon was the Amorite king",
+      "pcm"
+    ],
+    [
+      "Síhónì ni ọba àwọn Ámórì",
+      "Sihon was the Amorite king",
+      "yo"
+    ],
+    [
+      "Sihon war der König der Amoriter",
+      "Sihon was the Amorite king",
+      "de"
+    ],
+    [
+      "et Sichon melech haEmori",
+      "Sihon the Amorite king",
+      "he"
+    ]
+  ],
+  "5": [
+    [
+      "cette loi",
+      "this law",
+      "fr"
+    ],
+    [
+      "Moses start explain di law",
+      "Moses began to explain this law",
+      "pcm"
+    ],
+    [
+      "Mósè bẹ̀rẹ̀ sí ṣàlàyé òfin náà",
+      "Moses began to explain this law",
+      "yo"
+    ],
+    [
+      "Mose begann das Gesetz zu erklären",
+      "Moses began to explain this law",
+      "de"
+    ],
+    [
+      "hoil Moshe beer et hatorah hazot",
+      "Moses began to explain this law",
+      "he"
+    ]
+  ],
+  "6": [
+    [
+      "isasshen lokaci",
+      "long enough",
+      "ha"
+    ],
+    [
+      "Una don stay for dis mountain long",
+      "you have stayed long enough at this mountain",
+      "pcm"
+    ],
+    [
+      "ẹ ti dúró pẹ́ ní òkè yìí",
+      "you have stayed long enough at this mountain",
+      "yo"
+    ],
+    [
+      "ihr seid lange an diesem Berg geblieben",
+      "you have stayed long enough at this mountain",
+      "de"
+    ],
+    [
+      "rav lachem shevet bahar hazeh",
+      "you have stayed long enough at this mountain",
+      "he"
+    ]
+  ],
+  "7": [
+    [
+      "la costa",
+      "the coast",
+      "es"
+    ],
+    [
+      "Make una turn and move",
+      "turn and get moving",
+      "pcm"
+    ],
+    [
+      "ẹ yí padà kí ẹ sì gbéra",
+      "turn and get moving",
+      "yo"
+    ],
+    [
+      "wendet euch und zieht weiter",
+      "turn and get moving",
+      "de"
+    ],
+    [
+      "penu useu lachem misham",
+      "turn and get moving",
+      "he"
+    ]
+  ],
+  "8": [
+    [
+      "ụmụ ha",
+      "their descendants",
+      "ig"
+    ],
+    [
+      "Di land dey una front",
+      "the land is in front of you",
+      "pcm"
+    ],
+    [
+      "ilẹ̀ náà wà níwájú yín",
+      "the land is in front of you",
+      "yo"
+    ],
+    [
+      "das Land liegt vor euch",
+      "the land is in front of you",
+      "de"
+    ],
+    [
+      "reeh natati lifneichem et haaretz",
+      "look, I have set the land before you",
+      "he"
+    ]
+  ],
+  "9": [
+    [
+      "I no fit carry una alone",
+      "I cannot carry you alone",
+      "pcm"
+    ],
+    [
+      "èmi nìkan kò lè gbé yín",
+      "I cannot carry you alone",
+      "yo"
+    ],
+    [
+      "ich kann euch nicht allein tragen",
+      "I cannot carry you alone",
+      "de"
+    ],
+    [
+      "lo uchal levadi seet etchem",
+      "I cannot carry you alone",
+      "he"
+    ]
+  ],
+  "10": [
+    [
+      "les étoiles",
+      "the stars",
+      "fr"
+    ],
+    [
+      "Una plenty like di stars",
+      "you are as numerous as the stars",
+      "pcm"
+    ],
+    [
+      "ẹ pọ̀ bí ìràwọ̀ ojú ọ̀run",
+      "you are as numerous as the stars",
+      "yo"
+    ],
+    [
+      "ihr seid so zahlreich wie die Sterne",
+      "you are as numerous as the stars",
+      "de"
+    ],
+    [
+      "vehinechem hayom kechochvei hashamayim larov",
+      "today you are as numerous as the stars of the sky",
+      "he"
+    ]
+  ],
+  "11": [
+    [
+      "sau dubu",
+      "a thousand times",
+      "ha"
+    ],
+    [
+      "Make God bless una well",
+      "may the LORD bless you",
+      "pcm"
+    ],
+    [
+      "Olúwa kí ó súre fún yín",
+      "may the LORD bless you",
+      "yo"
+    ],
+    [
+      "der HERR segne euch reichlich",
+      "may the LORD bless you",
+      "de"
+    ],
+    [
+      "vivarech etchem kaasher diber lachem",
+      "may he bless you as he promised",
+      "he"
+    ]
+  ],
+  "12": [
+    [
+      "by miself",
+      "by myself",
+      "jam"
+    ],
+    [
+      "How I go carry una load alone",
+      "how can I carry your burdens alone",
+      "pcm"
+    ],
+    [
+      "báwo ni èmi nìkan ṣe lè gbé ẹrù yín",
+      "how can I carry your burdens alone",
+      "yo"
+    ],
+    [
+      "wie soll ich eure Last allein tragen",
+      "how can I carry your burdens alone",
+      "de"
+    ],
+    [
+      "eicha esa levadi torchachem umasachem",
+      "how can I carry your burdens alone",
+      "he"
+    ]
+  ],
+  "13": [
+    [
+      "Choose wise men from una tribes",
+      "choose wise men",
+      "pcm"
+    ],
+    [
+      "ẹ yan àwọn ọkùnrin ọlọ́gbọ́n láti inú ẹ̀yà yín",
+      "choose wise men",
+      "yo"
+    ],
+    [
+      "wählt weise Männer aus euren Stämmen",
+      "choose wise men",
+      "de"
+    ],
+    [
+      "havu lachem anashim chachamim unevonim",
+      "choose wise men",
+      "he"
+    ]
+  ],
+  "14": [
+    [
+      "Mek wi do it",
+      "Let's do it",
+      "jam"
+    ],
+    [
+      "Dat thing good make we do am",
+      "what you said is good to do",
+      "pcm"
+    ],
+    [
+      "ó dára kí a ṣe bẹ́ẹ̀",
+      "what you said is good to do",
+      "yo"
+    ],
+    [
+      "das ist gut und wir sollten es tun",
+      "what you said is good to do",
+      "de"
+    ],
+    [
+      "tov hadavar asher dibarta laasot",
+      "what you said is good to do",
+      "he"
+    ]
+  ],
+  "15": [
+    [
+      "I put dem in charge of una",
+      "I put them in charge of you",
+      "pcm"
+    ],
+    [
+      "mo fi wọn ṣe olórí yín",
+      "I put them in charge of you",
+      "yo"
+    ],
+    [
+      "ich setzte sie als eure Anführer ein",
+      "I put them in charge of you",
+      "de"
+    ],
+    [
+      "vaeten otam rashim aleichem",
+      "I put them in charge of you",
+      "he"
+    ]
+  ],
+  "16": [
+    [
+      "kpee ikpe ziri ezi",
+      "judge fairly",
+      "ig"
+    ],
+    [
+      "Make una hear cases fairly",
+      "hear the cases fairly",
+      "pcm"
+    ],
+    [
+      "ẹ gbọ́ ẹjọ́ wọn ní òdodo",
+      "hear the cases fairly",
+      "yo"
+    ],
+    [
+      "hört euch die Streitfälle gerecht an",
+      "hear the cases fairly",
+      "de"
+    ],
+    [
+      "shamoa bein acheichem ushfatetem tzedek",
+      "hear your brothers’ cases and judge fairly",
+      "he"
+    ]
+  ],
+  "17": [
+    [
+      "Ne craignez personne",
+      "Don't let anyone scare you",
+      "fr"
+    ],
+    [
+      "Bring hard case come meet me",
+      "bring the difficult case to me",
+      "pcm"
+    ],
+    [
+      "ẹ mú ẹjọ́ tó le wá sọ́dọ̀ mi",
+      "bring the difficult case to me",
+      "yo"
+    ],
+    [
+      "bringt den schwierigen Fall zu mir",
+      "bring the difficult case to me",
+      "de"
+    ],
+    [
+      "takrivun elai ushmativ et hamishpat",
+      "bring the case before me and I will hear it",
+      "he"
+    ]
+  ],
+  "18": [
+    [
+      "I tell una wetin to do",
+      "I told you what to do",
+      "pcm"
+    ],
+    [
+      "mo sọ ohun tí ẹ gbọdọ̀ ṣe fún yín",
+      "I told you what to do",
+      "yo"
+    ],
+    [
+      "ich sagte euch was ihr tun solltet",
+      "I told you what to do",
+      "de"
+    ],
+    [
+      "et kol hadevarim asher taasun",
+      "everything you are to do",
+      "he"
+    ]
+  ],
+  "19": [
+    [
+      "jangwa",
+      "wilderness",
+      "sw"
+    ],
+    [
+      "We comot from Horeb go",
+      "we set out from Horeb",
+      "pcm"
+    ],
+    [
+      "a kúrò ní ilẹ̀ Hórébù",
+      "we set out from Horeb",
+      "yo"
+    ],
+    [
+      "wir brachen vom Horeb auf",
+      "we set out from Horeb",
+      "de"
+    ],
+    [
+      "vanisa meChorev vanelech bamidbar",
+      "we set out from Horeb and traveled through the wilderness",
+      "he"
+    ]
+  ],
+  "20": [
+    [
+      "Una reach di Amorite hill country",
+      "you reached the Amorite hill country",
+      "pcm"
+    ],
+    [
+      "ẹ ti dé ilẹ̀ olókè àwọn Ámórì",
+      "you reached the Amorite hill country",
+      "yo"
+    ],
+    [
+      "ihr seid im Bergland der Amoriter angekommen",
+      "you reached the Amorite hill country",
+      "de"
+    ],
+    [
+      "batem ad har haEmori",
+      "you reached the Amorite hill country",
+      "he"
+    ]
+  ],
+  "21": [
+    [
+      "Make una no lose heart",
+      "do not lose heart",
+      "pcm"
+    ],
+    [
+      "ẹ má ṣe jẹ́ kí ọkàn yín rẹ̀",
+      "do not lose heart",
+      "yo"
+    ],
+    [
+      "lasst euch nicht entmutigen",
+      "do not lose heart",
+      "de"
+    ],
+    [
+      "al tira veal techat",
+      "do not be afraid or lose heart",
+      "he"
+    ]
+  ],
+  "22": [
+    [
+      "Make we send men go ahead",
+      "let us send men ahead",
+      "pcm"
+    ],
+    [
+      "ẹ jẹ́ ká rán àwọn ọkùnrin lọ ṣáájú",
+      "let us send men ahead",
+      "yo"
+    ],
+    [
+      "lasst uns Männer vor uns herschicken",
+      "let us send men ahead",
+      "de"
+    ],
+    [
+      "nishelech anashim lefaneinu veyachperu lanu",
+      "let us send men ahead to scout for us",
+      "he"
+    ]
+  ],
+  "23": [
+    [
+      "I choose twelve men from una",
+      "I took twelve men from among you",
+      "pcm"
+    ],
+    [
+      "mo yan ọkùnrin méjìlá láàárín yín",
+      "I took twelve men from among you",
+      "yo"
+    ],
+    [
+      "ich wählte zwölf Männer von euch",
+      "I took twelve men from among you",
+      "de"
+    ],
+    [
+      "vaekach mikem shneim asar anashim",
+      "I took twelve men from among you",
+      "he"
+    ]
+  ],
+  "24": [
+    [
+      "Dem go up into di hills",
+      "they went up into the hills",
+      "pcm"
+    ],
+    [
+      "wọ́n gòkè lọ sí ilẹ̀ olókè",
+      "they went up into the hills",
+      "yo"
+    ],
+    [
+      "sie zogen ins Bergland hinauf",
+      "they went up into the hills",
+      "de"
+    ],
+    [
+      "vayaalu haharah vayavou ad nachal Eshkol",
+      "they went up into the hills and reached the Eshcol Valley",
+      "he"
+    ]
+  ],
+  "25": [
+    [
+      "ƙasa mai kyau",
+      "good land",
+      "ha"
+    ],
+    [
+      "Dem carry fruit come meet us",
+      "they brought us some fruit",
+      "pcm"
+    ],
+    [
+      "wọ́n mú èso kan sọ̀kalẹ̀ wá fún wa",
+      "they brought us some fruit",
+      "yo"
+    ],
+    [
+      "sie brachten uns Früchte aus dem Land",
+      "they brought us some fruit",
+      "de"
+    ],
+    [
+      "vayikchu veyadam mipri haaretz",
+      "they took some of the fruit of the land",
+      "he"
+    ]
+  ],
+  "26": [
+    [
+      "Una no gree go up",
+      "you refused to go up",
+      "pcm"
+    ],
+    [
+      "ẹ kò fẹ́ gòkè lọ",
+      "you refused to go up",
+      "yo"
+    ],
+    [
+      "ihr wolltet nicht hinaufziehen",
+      "you refused to go up",
+      "de"
+    ],
+    [
+      "velo avitem laalot vatamru",
+      "you refused to go up and rebelled",
+      "he"
+    ]
+  ],
+  "27": [
+    [
+      "Una dey complain inside tents",
+      "you grumbled in your tents",
+      "pcm"
+    ],
+    [
+      "ẹ ń kùn nínú àgọ́ yín",
+      "you grumbled in your tents",
+      "yo"
+    ],
+    [
+      "ihr murrtet in euren Zelten",
+      "you grumbled in your tents",
+      "de"
+    ],
+    [
+      "vateragnu veoholeichem vatomru besinat",
+      "you grumbled in your tents and spoke of hatred",
+      "he"
+    ]
+  ],
+  "28": [
+    [
+      "Di people big pass us",
+      "the people are bigger than us",
+      "pcm"
+    ],
+    [
+      "àwọn ènìyàn náà tóbi ju wa lọ",
+      "the people are bigger than us",
+      "yo"
+    ],
+    [
+      "das Volk ist größer als wir",
+      "the people are bigger than us",
+      "de"
+    ],
+    [
+      "am gadol varam mimenu",
+      "the people are bigger and taller than us",
+      "he"
+    ]
+  ],
+  "29": [
+    [
+      "Nuh panic",
+      "Don't panic",
+      "jam"
+    ],
+    [
+      "Make una no fear dem",
+      "do not panic or fear them",
+      "pcm"
+    ],
+    [
+      "ẹ má ṣe bẹ̀rù wọn rárá",
+      "do not panic or fear them",
+      "yo"
+    ],
+    [
+      "fürchtet euch nicht vor ihnen",
+      "do not panic or fear them",
+      "de"
+    ],
+    [
+      "lo taartzun velo tireun mehem",
+      "do not panic or fear them",
+      "he"
+    ]
+  ],
+  "30": [
+    [
+      "God go fight for una",
+      "the LORD will fight for you",
+      "pcm"
+    ],
+    [
+      "Olúwa yóò jà fún yín",
+      "the LORD will fight for you",
+      "yo"
+    ],
+    [
+      "der HERR wird für euch kämpfen",
+      "the LORD will fight for you",
+      "de"
+    ],
+    [
+      "hu yilachem lachem kechol asher asah",
+      "he will fight for you as he did before",
+      "he"
+    ]
+  ],
+  "31": [
+    [
+      "God carry una like papa carry im son",
+      "God carried you like a father carries his son",
+      "pcm"
+    ],
+    [
+      "Olúwa gbé yín bí baba ṣe ń gbé ọmọ rẹ̀",
+      "God carried you like a father carries his son",
+      "yo"
+    ],
+    [
+      "der HERR trug euch wie ein Vater seinen Sohn",
+      "God carried you like a father carries his son",
+      "de"
+    ],
+    [
+      "kaasher yisa ish et beno",
+      "as a man carries his son",
+      "he"
+    ]
+  ],
+  "32": [
+    [
+      "Una no trust God",
+      "you did not trust the LORD",
+      "pcm"
+    ],
+    [
+      "ẹ kò gbẹ́kẹ̀lé Olúwa",
+      "you did not trust the LORD",
+      "yo"
+    ],
+    [
+      "ihr habt dem HERRN nicht vertraut",
+      "you did not trust the LORD",
+      "de"
+    ],
+    [
+      "einchem maaminim bAdonai Eloheichem",
+      "you did not trust the LORD your God",
+      "he"
+    ]
+  ],
+  "33": [
+    [
+      "Fire show una road for night",
+      "by fire at night to show you the way",
+      "pcm"
+    ],
+    [
+      "iná fi ọ̀nà hàn yín ní alẹ́",
+      "by fire at night to show you the way",
+      "yo"
+    ],
+    [
+      "Feuer zeigte euch nachts den Weg",
+      "by fire at night to show you the way",
+      "de"
+    ],
+    [
+      "baesh laylah larotechem baderech",
+      "by fire at night to show you the way",
+      "he"
+    ]
+  ],
+  "34": [
+    [
+      "God hear wetin una talk",
+      "the LORD heard what you said",
+      "pcm"
+    ],
+    [
+      "Olúwa gbọ́ ohun tí ẹ sọ",
+      "the LORD heard what you said",
+      "yo"
+    ],
+    [
+      "der HERR hörte eure Worte",
+      "the LORD heard what you said",
+      "de"
+    ],
+    [
+      "vayishma Adonai et kol divreichem",
+      "the LORD heard what you said",
+      "he"
+    ]
+  ],
+  "35": [
+    [
+      "Dem no go see di good land",
+      "none of these men will see the good land",
+      "pcm"
+    ],
+    [
+      "wọ́n kò ní rí ilẹ̀ rere náà",
+      "none of these men will see the good land",
+      "yo"
+    ],
+    [
+      "sie werden das gute Land nicht sehen",
+      "none of these men will see the good land",
+      "de"
+    ],
+    [
+      "im yireh ish baanashim haeleh et haaretz hatovah",
+      "none of these men will see the good land",
+      "he"
+    ]
+  ],
+  "36": [
+    [
+      "ụmụ ya",
+      "his children",
+      "ig"
+    ],
+    [
+      "Na Caleb go see am",
+      "Caleb will see it",
+      "pcm"
+    ],
+    [
+      "Kálébù ni yóò rí i",
+      "Caleb will see it",
+      "yo"
+    ],
+    [
+      "Kaleb wird es sehen dürfen",
+      "Caleb will see it",
+      "de"
+    ],
+    [
+      "zulati Kalev ben Yefuneh hu yirena",
+      "except Caleb son of Jephunneh, he will see it",
+      "he"
+    ]
+  ],
+  "37": [
+    [
+      "You sef no go enter there",
+      "you too will not enter there",
+      "pcm"
+    ],
+    [
+      "ìwọ náà kò ní wọ ibẹ̀",
+      "you too will not enter there",
+      "yo"
+    ],
+    [
+      "auch du wirst dort nicht hineingehen",
+      "you too will not enter there",
+      "de"
+    ],
+    [
+      "gam atah lo tavo sham",
+      "you too will not enter there",
+      "he"
+    ]
+  ],
+  "38": [
+    [
+      "Make you give Joshua courage",
+      "encourage Joshua",
+      "pcm"
+    ],
+    [
+      "fún Jóṣúà ní ìgboyà",
+      "encourage Joshua",
+      "yo"
+    ],
+    [
+      "mach auch Josua Mut",
+      "encourage Joshua",
+      "de"
+    ],
+    [
+      "oto chazek ki hu yanchilenah",
+      "encourage him because he will lead them into their inheritance",
+      "he"
+    ]
+  ],
+  "39": [
+    [
+      "Una pikin dem go enter there",
+      "your children will go in there",
+      "pcm"
+    ],
+    [
+      "àwọn ọmọ yín yóò wọ ibẹ̀",
+      "your children will go in there",
+      "yo"
+    ],
+    [
+      "eure Kinder werden dort hineingehen",
+      "your children will go in there",
+      "de"
+    ],
+    [
+      "hema yavou shamah velahem etnenah",
+      "they will go in there, and I will give it to them",
+      "he"
+    ]
+  ],
+  "40": [
+    [
+      "Make una turn go wilderness",
+      "turn and go into the wilderness",
+      "pcm"
+    ],
+    [
+      "ẹ yí padà lọ sí aginjù",
+      "turn and go into the wilderness",
+      "yo"
+    ],
+    [
+      "kehrt um und zieht in die Wüste",
+      "turn and go into the wilderness",
+      "de"
+    ],
+    [
+      "penu lachem useu hamidbar derech yam suf",
+      "turn and go into the wilderness along the Red Sea road",
+      "he"
+    ]
+  ],
+  "41": [
+    [
+      "We don sin against God",
+      "we sinned against the LORD",
+      "pcm"
+    ],
+    [
+      "a ti ṣẹ̀ sí Olúwa",
+      "we sinned against the LORD",
+      "yo"
+    ],
+    [
+      "wir haben gegen den HERRN gesündigt",
+      "we sinned against the LORD",
+      "de"
+    ],
+    [
+      "chatanu lAdonai anachnu naaleh",
+      "we sinned against the LORD and we will go up",
+      "he"
+    ]
+  ],
+  "42": [
+    [
+      "Make una no go fight",
+      "do not go up and fight",
+      "pcm"
+    ],
+    [
+      "ẹ má gòkè lọ jagun",
+      "do not go up and fight",
+      "yo"
+    ],
+    [
+      "zieht nicht hinauf und kämpft nicht",
+      "do not go up and fight",
+      "de"
+    ],
+    [
+      "lo taalu velo tilachamu ki eineni bekirbechem",
+      "do not go up or fight, for I am not among you",
+      "he"
+    ]
+  ],
+  "43": [
+    [
+      "Una no gree hear me",
+      "you would not listen to me",
+      "pcm"
+    ],
+    [
+      "ẹ kò fẹ́ gbọ́ tèmi",
+      "you would not listen to me",
+      "yo"
+    ],
+    [
+      "ihr habt mir nicht zugehört",
+      "you would not listen to me",
+      "de"
+    ],
+    [
+      "vaadaber aleichem velo shematem",
+      "I spoke to you, and you would not listen",
+      "he"
+    ]
+  ],
+  "44": [
+    [
+      "Dem chase una like bees",
+      "they chased you like bees",
+      "pcm"
+    ],
+    [
+      "wọ́n lé yín bí oyin ṣe ń léni",
+      "they chased you like bees",
+      "yo"
+    ],
+    [
+      "sie jagten euch wie ein Bienenschwarm",
+      "they chased you like bees",
+      "de"
+    ],
+    [
+      "vayirdefu etchem kaasher taasena hadevorim",
+      "they chased you like bees",
+      "he"
+    ]
+  ],
+  "45": [
+    [
+      "Una come back cry before God",
+      "you came back and wept before the LORD",
+      "pcm"
+    ],
+    [
+      "ẹ padà wá sunkún níwájú Olúwa",
+      "you came back and wept before the LORD",
+      "yo"
+    ],
+    [
+      "ihr kamt zurück und weintet vor dem HERRN",
+      "you came back and wept before the LORD",
+      "de"
+    ],
+    [
+      "vatashuvu vativku lifnei Adonai",
+      "you came back and wept before the LORD",
+      "he"
+    ]
+  ],
+  "46": [
+    [
+      "Una stay for Kadesh many days",
+      "you stayed in Kadesh many days",
+      "pcm"
+    ],
+    [
+      "ẹ dúró ní Kádéṣì fún ọ̀pọ̀ ọjọ́",
+      "you stayed in Kadesh many days",
+      "yo"
+    ],
+    [
+      "ihr bliebt viele Tage in Kadesch",
+      "you stayed in Kadesh many days",
+      "de"
+    ],
+    [
+      "vateshvu veKadesh yamim rabim",
+      "you stayed in Kadesh many days",
+      "he"
+    ]
+  ]
+};
 const books={
  GEN:{name:"Genesis",count:50,position:"01",chapters:chapterMeta,glosses:verseGlosses},
  EXO:{name:"Exodus",count:40,position:"02",chapters:{1:{title:"Israel in Egypt",verses:exodusFirst},2:{title:"Moses in Egypt and Midian",verses:exodusSecond},3:{title:"The Burning Bush",verses:exodusThird},4:{title:"Moses Returns to Egypt",verses:exodusFourth},5:{title:"Bricks Without Straw",verses:exodusFifth},6:{title:"God Reaffirms His Promise",verses:exodusSixth},7:{title:"The Nile Turns to Blood",verses:exodusSeventh},8:{title:"Frogs, Lice, and Swarms",verses:exodusEighth},9:{title:"Livestock, Boils, and Hail",verses:exodusNinth},10:{title:"Locusts and Darkness",verses:exodusTenth},11:{title:"The Final Plague Announced",verses:exodusEleventh},12:{title:"Passover and the Exodus",verses:exodusTwelfth},13:{title:"Remembering the Exodus",verses:exodusThirteenth},14:{title:"Through the Sea",verses:exodusFourteenth},15:{title:"The Song at the Sea",verses:exodusFifteenth},16:{title:"Bread in the Wilderness",verses:exodusSixteenth},17:{title:"Water from the Rock",verses:exodusSeventeenth,inReview:false},18:{title:"Jethro Gives Counsel",verses:exodusEighteenth,inReview:false},19:{title:"At Mount Sinai",verses:exodusNineteenth,inReview:false},20:{title:"The Ten Words",verses:exodusTwentieth,inReview:false},21:{title:"Laws of Servants and Restitution",verses:exodusTwentyFirst,inReview:false},22:{title:"Property, Justice, and Mercy",verses:exodusTwentySecond,inReview:false},23:{title:"Justice, Sabbath, and the Promised Way",verses:exodusTwentyThird,inReview:false},24:{title:"Covenant on Sinai",verses:exodusTwentyFourth,inReview:false},25:{title:"Ark, Table, and Lampstand",verses:exodusTwentyFifth,inReview:false},26:{title:"Curtains and Frames of the Tabernacle",verses:exodusTwentySixth,inReview:false},27:{title:"Altar and Courtyard",verses:exodusTwentySeventh,inReview:false},28:{title:"Priestly Garments",verses:exodusTwentyEighth,inReview:false},29:{title:"Priestly Consecration and Daily Offerings",verses:exodusTwentyNinth,inReview:false},30:{title:"Incense Altar, Ransom, and Anointing Oil",verses:exodusThirtieth,inReview:false},31:{title:"Tabernacle Artisans and Sabbath Covenant",verses:exodusThirtyFirst,inReview:false},32:{title:"Golden Calf and Moses Intercession",verses:exodusThirtySecond,inReview:false},33:{title:"The Presence and the Glory",verses:exodusThirtyThird,inReview:false},34:{title:"Renewed Covenant and Radiant Face",verses:exodusThirtyFourth,inReview:false},35:{title:"Willing Offerings and Skilled Hands",verses:exodusThirtyFifth,inReview:false},36:{title:"The Tabernacle Takes Shape",verses:exodusThirtySixth,inReview:false},37:{title:"The Ark, Table, Lampstand, and Altar",verses:exodusThirtySeventh,inReview:false},38:{title:"The Altar, Courtyard, and Materials",verses:exodusThirtyEighth,inReview:false},39:{title:"Priestly Garments and Finished Work",verses:exodusThirtyNinth,inReview:false},40:{title:"The Glory Fills the Tabernacle",verses:exodusFortieth,inReview:false}},glosses:{...exodusVerseGlosses,2:exodusSecondGlosses,3:exodusThirdGlosses,4:exodusFourthGlosses,5:exodusFifthGlosses,6:exodusSixthGlosses,7:exodusSeventhGlosses,8:exodusEighthGlosses,9:exodusNinthGlosses,10:exodusTenthGlosses,11:exodusEleventhGlosses,12:exodusTwelfthGlosses,13:exodusThirteenthGlosses,14:exodusFourteenthGlosses,15:exodusFifteenthGlosses,16:exodusSixteenthGlosses,17:exodusSeventeenthGlosses,18:exodusEighteenthGlosses,19:exodusNineteenthGlosses,20:exodusTwentiethGlosses,21:exodusTwentyFirstGlosses,22:exodusTwentySecondGlosses,23:exodusTwentyThirdGlosses,24:exodusTwentyFourthGlosses,25:exodusTwentyFifthGlosses,26:exodusTwentySixthGlosses,27:exodusTwentySeventhGlosses,28:exodusTwentyEighthGlosses,29:exodusTwentyNinthGlosses,30:exodusThirtiethGlosses,31:exodusThirtyFirstGlosses,32:exodusThirtySecondGlosses,33:exodusThirtyThirdGlosses,34:exodusThirtyFourthGlosses,35:exodusThirtyFifthGlosses,36:exodusThirtySixthGlosses,37:exodusThirtySeventhGlosses,38:exodusThirtyEighthGlosses,39:exodusThirtyNinthGlosses,40:exodusFortiethGlosses}},
  LEV:{name:"Leviticus",count:27,position:"03",chapters:{1:{title:"Burnt Offerings",verses:leviticusFirst,inReview:false},2:{title:"Grain Offerings",verses:leviticusSecond,inReview:false},3:{title:"Peace Offerings",verses:leviticusThird,inReview:false},4:{title:"Sin Offerings",verses:leviticusFourth,inReview:false},5:{title:"Sin and Guilt Offerings",verses:leviticusFifth,inReview:false},6:{title:"Offerings and Restitution",verses:leviticusSixth,inReview:false},7:{title:"The Priests’ Portions",verses:leviticusSeventh,inReview:false},8:{title:"Aaron and His Sons Are Ordained",verses:leviticusEighth,inReview:false},9:{title:"The LORD’s Glory Appears",verses:leviticusNinth,inReview:false},10:{title:"Nadab and Abihu",verses:leviticusTenth,inReview:false},11:{title:"Clean and Unclean Animals",verses:leviticusEleventh,inReview:false},12:{title:"Purification After Childbirth",verses:leviticusTwelfth,inReview:false},13:{title:"Skin Conditions and Mildew",verses:leviticusThirteenth,inReview:false},14:{title:"Cleansing People and Houses",verses:leviticusFourteenth,inReview:false},15:{title:"Ritual Purity and Bodily Discharges",verses:leviticusFifteenth,inReview:false},16:{title:"The Day of Atonement",verses:leviticusSixteenth,inReview:false},17:{title:"Offerings and the Life in the Blood",verses:leviticusSeventeenth,inReview:false},18:{title:"Boundaries for Israel",verses:leviticusEighteenth,inReview:false},19:{title:"Holiness and Love for Your Neighbor",verses:leviticusNineteenth,inReview:false},20:{title:"Holiness and Its Boundaries",verses:leviticusTwentieth,inReview:false},21:{title:"Holiness for the Priests",verses:leviticusTwentyFirst,inReview:false},22:{title:"Sacred Food and Acceptable Offerings",verses:leviticusTwentySecond,inReview:false},23:{title:"The Appointed Festivals",verses:leviticusTwentyThird,inReview:false},24:{title:"The Lamps, the Bread, and One Law",verses:leviticusTwentyFourth,inReview:false},25:{title:"The Sabbath Year and Jubilee",verses:leviticusTwentyFifth,inReview:false},26:{title:"Blessings, Warnings, and the Covenant",verses:leviticusTwentySixth,inReview:false},27:{title:"Vows, Dedications, and Tithes",verses:leviticusTwentySeventh,inReview:false}},glosses:{1:leviticusFirstGlosses,2:leviticusSecondGlosses,3:leviticusThirdGlosses,4:leviticusFourthGlosses,5:leviticusFifthGlosses,6:leviticusSixthGlosses,7:leviticusSeventhGlosses,8:leviticusEighthGlosses,9:leviticusNinthGlosses,10:leviticusTenthGlosses,11:leviticusEleventhGlosses,12:leviticusTwelfthGlosses,13:leviticusThirteenthGlosses,14:leviticusFourteenthGlosses,15:leviticusFifteenthGlosses,16:leviticusSixteenthGlosses,17:leviticusSeventeenthGlosses,18:leviticusEighteenthGlosses,19:leviticusNineteenthGlosses,20:leviticusTwentiethGlosses,21:leviticusTwentyFirstGlosses,22:leviticusTwentySecondGlosses,23:leviticusTwentyThirdGlosses,24:leviticusTwentyFourthGlosses,25:leviticusTwentyFifthGlosses,26:leviticusTwentySixthGlosses,27:leviticusTwentySeventhGlosses}},
- NUM:{name:"Numbers",count:36,position:"04",chapters:{1:{title:"The Census in the Sinai Wilderness",verses:numbersFirst,inReview:false},2:{title:"The Camps and Marching Order",verses:numbersSecond,inReview:false},3:{title:"The Levites and the Firstborn",verses:numbersThird,inReview:false},4:{title:"The Levites Prepare to Move Camp",verses:numbersFourth,inReview:false},5:{title:"Camp Purity, Restitution, and the Jealousy Ritual",verses:numbersFifth,inReview:false},6:{title:"The Nazirite Vow and the Priestly Blessing",verses:numbersSixth,inReview:false},7:{title:"The Twelve Offerings for the Altar",verses:numbersSeventh,inReview:false},8:{title:"The Seven Lamps and the Levites’ Dedication",verses:numbersEighth,inReview:false},9:{title:"Passover and the Cloud",verses:numbersNinth,inReview:false},10:{title:"The Silver Trumpets and the Journey from Sinai",verses:numbersTenth,inReview:false},11:{title:"The People Complain and the LORD Sends Quail",verses:numbersEleventh,inReview:false},12:{title:"Miriam and Aaron Challenge Moses",verses:numbersTwelfth,inReview:false},13:{title:"The Scouts Explore Canaan",verses:numbersThirteenth,inReview:false},14:{title:"Israel Refuses to Enter the Land",verses:numbersFourteenth,inReview:false},15:{title:"Offerings, Atonement, and Tassels",verses:numbersFifteenth,inReview:false},16:{title:"Korah Challenges Moses and Aaron",verses:numbersSixteenth,inReview:false},17:{title:"Aaron’s Staff Buds",verses:numbersSeventeenth,inReview:false},18:{title:"Priestly Duties, Gifts, and Tithes",verses:numbersEighteenth,inReview:false},19:{title:"The Red Heifer and the Cleansing Water",verses:numbersNineteenth,inReview:false},20:{title:"Water at Meribah and Aaron’s Death",verses:numbersTwentieth,inReview:false},21:{title:"The Bronze Snake and the Road to Moab",verses:numbersTwentyFirst,inReview:false},22:{title:"Balak, Balaam, and the Talking Donkey",verses:numbersTwentySecond,inReview:false},23:{title:"Balaam Blesses Israel",verses:numbersTwentyThird,inReview:false},24:{title:"Balaam’s Final Blessing and Prophecies",verses:numbersTwentyFourth,inReview:false},25:{title:"Baal of Peor and the Covenant of Peace",verses:numbersTwentyFifth,inReview:false},26:{title:"The Second Census",verses:numbersTwentySixth,inReview:false},27:{title:"Zelophehad’s Daughters and Joshua’s Commission",verses:numbersTwentySeventh,inReview:false},28:{title:"Daily and Festival Offerings",verses:numbersTwentyEighth,inReview:false},29:{title:"Offerings for the Seventh Month",verses:numbersTwentyNinth,inReview:false},30:{title:"Vows and Pledges",verses:numbersThirtieth,inReview:false},31:{title:"Midian and the Division of the Spoils",verses:numbersThirtyFirst,inReview:false},32:{title:"Reuben and Gad East of the Jordan",verses:numbersThirtySecond,inReview:false},33:{title:"From Egypt to the Plains of Moab",verses:numbersThirtyThird,inReview:false},34:{title:"Canaan’s Borders and Tribal Representatives",verses:numbersThirtyFourth,inReview:false},35:{title:"Levite Towns and Cities of Refuge",verses:numbersThirtyFifth,inReview:false},36:{title:"Keeping Inheritance Within the Tribes",verses:numbersThirtySixth,inReview:false}},glosses:{1:numbersFirstGlosses,2:numbersSecondGlosses,3:numbersThirdGlosses,4:numbersFourthGlosses,5:numbersFifthGlosses,6:numbersSixthGlosses,7:numbersSeventhGlosses,8:numbersEighthGlosses,9:numbersNinthGlosses,10:numbersTenthGlosses,11:numbersEleventhGlosses,12:numbersTwelfthGlosses,13:numbersThirteenthGlosses,14:numbersFourteenthGlosses,15:numbersFifteenthGlosses,16:numbersSixteenthGlosses,17:numbersSeventeenthGlosses,18:numbersEighteenthGlosses,19:numbersNineteenthGlosses,20:numbersTwentiethGlosses,21:numbersTwentyFirstGlosses,22:numbersTwentySecondGlosses,23:numbersTwentyThirdGlosses,24:numbersTwentyFourthGlosses,25:numbersTwentyFifthGlosses,26:numbersTwentySixthGlosses,27:numbersTwentySeventhGlosses,28:numbersTwentyEighthGlosses,29:numbersTwentyNinthGlosses,30:numbersThirtiethGlosses,31:numbersThirtyFirstGlosses,32:numbersThirtySecondGlosses,33:numbersThirtyThirdGlosses,34:numbersThirtyFourthGlosses,35:numbersThirtyFifthGlosses,36:numbersThirtySixthGlosses}}
+ NUM:{name:"Numbers",count:36,position:"04",chapters:{1:{title:"The Census in the Sinai Wilderness",verses:numbersFirst,inReview:false},2:{title:"The Camps and Marching Order",verses:numbersSecond,inReview:false},3:{title:"The Levites and the Firstborn",verses:numbersThird,inReview:false},4:{title:"The Levites Prepare to Move Camp",verses:numbersFourth,inReview:false},5:{title:"Camp Purity, Restitution, and the Jealousy Ritual",verses:numbersFifth,inReview:false},6:{title:"The Nazirite Vow and the Priestly Blessing",verses:numbersSixth,inReview:false},7:{title:"The Twelve Offerings for the Altar",verses:numbersSeventh,inReview:false},8:{title:"The Seven Lamps and the Levites’ Dedication",verses:numbersEighth,inReview:false},9:{title:"Passover and the Cloud",verses:numbersNinth,inReview:false},10:{title:"The Silver Trumpets and the Journey from Sinai",verses:numbersTenth,inReview:false},11:{title:"The People Complain and the LORD Sends Quail",verses:numbersEleventh,inReview:false},12:{title:"Miriam and Aaron Challenge Moses",verses:numbersTwelfth,inReview:false},13:{title:"The Scouts Explore Canaan",verses:numbersThirteenth,inReview:false},14:{title:"Israel Refuses to Enter the Land",verses:numbersFourteenth,inReview:false},15:{title:"Offerings, Atonement, and Tassels",verses:numbersFifteenth,inReview:false},16:{title:"Korah Challenges Moses and Aaron",verses:numbersSixteenth,inReview:false},17:{title:"Aaron’s Staff Buds",verses:numbersSeventeenth,inReview:false},18:{title:"Priestly Duties, Gifts, and Tithes",verses:numbersEighteenth,inReview:false},19:{title:"The Red Heifer and the Cleansing Water",verses:numbersNineteenth,inReview:false},20:{title:"Water at Meribah and Aaron’s Death",verses:numbersTwentieth,inReview:false},21:{title:"The Bronze Snake and the Road to Moab",verses:numbersTwentyFirst,inReview:false},22:{title:"Balak, Balaam, and the Talking Donkey",verses:numbersTwentySecond,inReview:false},23:{title:"Balaam Blesses Israel",verses:numbersTwentyThird,inReview:false},24:{title:"Balaam’s Final Blessing and Prophecies",verses:numbersTwentyFourth,inReview:false},25:{title:"Baal of Peor and the Covenant of Peace",verses:numbersTwentyFifth,inReview:false},26:{title:"The Second Census",verses:numbersTwentySixth,inReview:false},27:{title:"Zelophehad’s Daughters and Joshua’s Commission",verses:numbersTwentySeventh,inReview:false},28:{title:"Daily and Festival Offerings",verses:numbersTwentyEighth,inReview:false},29:{title:"Offerings for the Seventh Month",verses:numbersTwentyNinth,inReview:false},30:{title:"Vows and Pledges",verses:numbersThirtieth,inReview:false},31:{title:"Midian and the Division of the Spoils",verses:numbersThirtyFirst,inReview:false},32:{title:"Reuben and Gad East of the Jordan",verses:numbersThirtySecond,inReview:false},33:{title:"From Egypt to the Plains of Moab",verses:numbersThirtyThird,inReview:false},34:{title:"Canaan’s Borders and Tribal Representatives",verses:numbersThirtyFourth,inReview:false},35:{title:"Levite Towns and Cities of Refuge",verses:numbersThirtyFifth,inReview:false},36:{title:"Keeping Inheritance Within the Tribes",verses:numbersThirtySixth,inReview:false}},glosses:{1:numbersFirstGlosses,2:numbersSecondGlosses,3:numbersThirdGlosses,4:numbersFourthGlosses,5:numbersFifthGlosses,6:numbersSixthGlosses,7:numbersSeventhGlosses,8:numbersEighthGlosses,9:numbersNinthGlosses,10:numbersTenthGlosses,11:numbersEleventhGlosses,12:numbersTwelfthGlosses,13:numbersThirteenthGlosses,14:numbersFourteenthGlosses,15:numbersFifteenthGlosses,16:numbersSixteenthGlosses,17:numbersSeventeenthGlosses,18:numbersEighteenthGlosses,19:numbersNineteenthGlosses,20:numbersTwentiethGlosses,21:numbersTwentyFirstGlosses,22:numbersTwentySecondGlosses,23:numbersTwentyThirdGlosses,24:numbersTwentyFourthGlosses,25:numbersTwentyFifthGlosses,26:numbersTwentySixthGlosses,27:numbersTwentySeventhGlosses,28:numbersTwentyEighthGlosses,29:numbersTwentyNinthGlosses,30:numbersThirtiethGlosses,31:numbersThirtyFirstGlosses,32:numbersThirtySecondGlosses,33:numbersThirtyThirdGlosses,34:numbersThirtyFourthGlosses,35:numbersThirtyFifthGlosses,36:numbersThirtySixthGlosses}},
+ DEU:{name:"Deuteronomy",count:34,position:"05",chapters:{1:{title:"Moses Recalls the Journey to Kadesh",verses:deuteronomyFirst,inReview:false}},glosses:{1:deuteronomyFirstGlosses}},
 };
   const matthewChapters={1:matthewChapterOne,2:matthewChapterTwo,3:matthewChapterThree,4:matthewChapterFour,5:matthewChapterFive,6:matthewChapterSix,7:matthewChapterSeven,8:matthewChapterEight,9:matthewChapterNine,10:matthewChapterTen,11:matthewChapterEleven,12:matthewChapterTwelve,13:matthewChapterThirteen,14:matthewChapterFourteen,15:matthewChapterFifteen,16:matthewChapterSixteen,17:matthewChapterSeventeen,18:matthewChapterEighteen,19:matthewChapterNineteen,20:matthewChapterTwenty,21:matthewChapterTwentyOne,22:matthewChapterTwentyTwo,23:matthewChapterTwentyThree,24:matthewChapterTwentyFour,25:matthewChapterTwentyFive,26:matthewChapterTwentySix,27:matthewChapterTwentySeven,28:matthewChapterTwentyEight};
   const markChapters={1:markChapterOne,2:markChapterTwo,3:markChapterThree,4:markChapterFour,5:markChapterFive,6:markChapterSix,7:markChapterSeven,8:markChapterEight,9:markChapterNine,10:markChapterTen,11:markChapterEleven,12:markChapterTwelve,13:markChapterThirteen,14:markChapterFourteen,15:markChapterFifteen,16:markChapterSixteen};
