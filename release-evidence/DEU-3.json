@@ -1,0 +1,8 @@
+{
+  "book": "DEU",
+  "chapter": 3,
+  "versesVar": "deuteronomyThird",
+  "glossesVar": "deuteronomyThirdGlosses",
+  "expectedVerseCount": 29,
+  "status": "in_review"
+}
