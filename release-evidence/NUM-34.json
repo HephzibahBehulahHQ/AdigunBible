@@ -4,5 +4,231 @@
   "versesVar": "numbersThirtyFourth",
   "glossesVar": "numbersThirtyFourthGlosses",
   "expectedVerseCount": 29,
-  "status": "in_review"
+  "status": "passed",
+  "gateVersion": 1,
+  "reviewer": "Codex",
+  "reviewedAt": "2026-11-28",
+  "scriptureReference": "https://ebible.org/eng-web/NUM34.htm",
+  "checks": {
+    "universalVoice": "pass",
+    "scriptureMeaning": "pass",
+    "completenessAndOrder": "pass",
+    "multilingualAccuracy": "pass",
+    "sourceSyntax": "pass",
+    "hoverGlosses": "pass",
+    "readerNavigation": "pass",
+    "readerRendering": "pass"
+  },
+  "verseReviews": {
+    "1": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The LORD addresses Moses."
+    },
+    "2": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Israel is to receive Canaan within the stated boundaries."
+    },
+    "3": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The southern boundary follows the Zin wilderness beside Edom from the Salt Sea’s eastern end."
+    },
+    "4": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The boundary passes south of Akrabbim and Kadesh Barnea, through Zin, then to Hazar Addar and Azmon."
+    },
+    "5": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The line turns at Azmon to the Brook of Egypt and reaches the sea."
+    },
+    "6": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The Great Sea coast is the western boundary."
+    },
+    "7": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The northern boundary starts at the Great Sea and runs to Mount Hor."
+    },
+    "8": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The northern line continues via the entrance of Hamath to Zedad."
+    },
+    "9": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The northern line runs through Ziphron and ends at Hazar Enan."
+    },
+    "10": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The eastern boundary starts at Hazar Enan and runs to Shepham."
+    },
+    "11": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The eastern line runs to Riblah, east of Ain, then reaches the eastern shore of the Sea of Chinnereth."
+    },
+    "12": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The eastern line descends to the Jordan and ends at the Salt Sea."
+    },
+    "13": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Moses says the nine tribes and half-tribe will receive this land by lot."
+    },
+    "14": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Reuben, Gad, and half Manasseh already have their inheritance."
+    },
+    "15": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Their inheritance lies east of the Jordan opposite Jericho."
+    },
+    "16": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The LORD speaks to Moses again."
+    },
+    "17": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Eleazar and Joshua are appointed to divide the land."
+    },
+    "18": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "One leader from each tribe is to help divide the inheritance."
+    },
+    "19": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Caleb son of Jephunneh represents Judah."
+    },
+    "20": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Shemuel son of Ammihud represents Simeon."
+    },
+    "21": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Elidad son of Chislon represents Benjamin."
+    },
+    "22": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Bukki son of Jogli represents Dan."
+    },
+    "23": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Hanniel son of Ephod represents Manasseh from Joseph’s descendants."
+    },
+    "24": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Kemuel son of Shiphtan represents Ephraim."
+    },
+    "25": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Elizaphan son of Parnach represents Zebulun."
+    },
+    "26": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Paltiel son of Azzan represents Issachar."
+    },
+    "27": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Ahihud son of Shelomi represents Asher."
+    },
+    "28": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Pedahel son of Ammihud represents Naphtali."
+    },
+    "29": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The LORD appoints these people to allot Israel’s inheritance in Canaan."
+    }
+  },
+  "visualReview": {
+    "reviewer": "Codex",
+    "reviewedAt": "2026-11-28",
+    "browser": "Local headless Chrome",
+    "reference": "https://github.com/HephzibahBehulahHQ/AdigunBible/commit/f167e866ba57733c2b494db4c79b0096816a0424",
+    "coverage": "Selected Numbers and opened chapter 34. Chrome verified 29 ordered, laid-out verses and 134 nonempty tooltip titles. Pointer hover on the French phrase in verse 1 returned its contextual gloss. The release audit verified the generated hover markup for all 134 phrases."
+  }
 }
