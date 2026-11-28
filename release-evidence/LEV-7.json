@@ -4,5 +4,294 @@
   "versesVar": "leviticusSeventh",
   "glossesVar": "leviticusSeventhGlosses",
   "expectedVerseCount": 38,
-  "status": "in_review"
+  "status": "passed",
+  "gateVersion": 1,
+  "reviewer": "Codex",
+  "reviewedAt": "2026-11-28",
+  "scriptureReference": "https://ebible.org/eng-web/LEV07.htm",
+  "checks": {
+    "universalVoice": "pass",
+    "scriptureMeaning": "pass",
+    "completenessAndOrder": "pass",
+    "multilingualAccuracy": "pass",
+    "sourceSyntax": "pass",
+    "hoverGlosses": "pass",
+    "readerNavigation": "pass",
+    "readerRendering": "pass"
+  },
+  "verseReviews": {
+    "1": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The guilt offering is most holy."
+    },
+    "2": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The guilt offering is slaughtered at the burnt-offering place, and its blood is sprinkled around the altar."
+    },
+    "3": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The fat tail and fat covering the organs are offered."
+    },
+    "4": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The kidneys, their fat near the loins, and the liver covering are removed."
+    },
+    "5": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The priest burns these portions on the altar as a guilt offering to the LORD."
+    },
+    "6": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Any male priest may eat this most holy offering in a holy place."
+    },
+    "7": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "One rule governs the sin and guilt offerings, and the officiating priest receives the portion."
+    },
+    "8": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The priest who offers the burnt offering receives its hide."
+    },
+    "9": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Grain offerings baked in an oven or cooked in a pan or on a griddle belong to the priest who offers them."
+    },
+    "10": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Grain offerings mixed with oil or dry are shared equally by Aaron’s sons."
+    },
+    "11": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The rules concern the peace offering brought to the LORD."
+    },
+    "12": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Thanksgiving calls for unleavened cakes mixed with oil, wafers brushed with oil, and fine flour cakes mixed with oil."
+    },
+    "13": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Leavened bread accompanies the thanksgiving peace offering."
+    },
+    "14": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "One piece from each kind is given to the LORD and passes to the priest who sprinkles the blood."
+    },
+    "15": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Thanksgiving meat is eaten on the day of sacrifice with none kept until morning."
+    },
+    "16": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "A vow or voluntary offering may be eaten that day and the next."
+    },
+    "17": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Meat left on the third day is burned."
+    },
+    "18": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Eating the meat on day three invalidates the offering, deprives the offerer of credit, and places guilt on the eater."
+    },
+    "19": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Meat that touches anything unclean is burned, and ritually clean people may eat the clean meat."
+    },
+    "20": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "An unclean person who eats the LORD’s peace-offering meat is cut off from the people."
+    },
+    "21": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "An eater who has touched human, animal, or other uncleanness is cut off from the people."
+    },
+    "22": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The LORD speaks to Moses."
+    },
+    "23": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Israel must not eat fat from oxen, sheep, or goats."
+    },
+    "24": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Fat from an animal that dies or is torn apart may be used for other work and must not be eaten."
+    },
+    "25": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Eating fat from an animal offered by fire to the LORD leads to being cut off."
+    },
+    "26": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Eating bird or animal blood is forbidden in all dwellings."
+    },
+    "27": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Anyone who eats blood is cut off from the people."
+    },
+    "28": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The LORD speaks to Moses."
+    },
+    "29": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The offerer brings the LORD a portion from the peace offering."
+    },
+    "30": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The offerer brings the fat and breast by hand and waves the breast before the LORD."
+    },
+    "31": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The priest burns the fat, and Aaron and his sons receive the breast."
+    },
+    "32": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The right thigh is given to the priest as a contribution."
+    },
+    "33": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The priest who offers the blood and fat receives the right thigh."
+    },
+    "34": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The LORD assigns the waved breast and contributed thigh to Aaron and his sons as a lasting share."
+    },
+    "35": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The food portion belongs to Aaron and his sons from the time of their presentation as priests."
+    },
+    "36": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The LORD commands Israel to provide this portion from the time of anointing throughout the generations."
+    },
+    "37": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The laws cover burnt, grain, sin, guilt, ordination, and peace offerings."
+    },
+    "38": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The LORD gives Moses these commands at Mount Sinai when Israel is told to make offerings in the Sinai wilderness."
+    }
+  },
+  "visualReview": {
+    "reviewer": "Codex",
+    "reviewedAt": "2026-11-28",
+    "browser": "Headless Chrome on GitHub Actions",
+    "reference": "https://github.com/HephzibahBehulahHQ/AdigunBible/actions/runs/46160537371",
+    "coverage": "Selected Leviticus and opened chapter 7. Verified 38 ordered verses with layout, 170 nonempty tooltip titles, and a matching pointer-hover sample in verse 1."
+  }
 }
