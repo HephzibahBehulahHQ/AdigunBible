@@ -4,5 +4,231 @@
   "versesVar": "deuteronomyThird",
   "glossesVar": "deuteronomyThirdGlosses",
   "expectedVerseCount": 29,
-  "status": "in_review"
+  "status": "passed",
+  "gateVersion": 1,
+  "reviewer": "Codex",
+  "reviewedAt": "2026-11-28",
+  "scriptureReference": "https://ebible.org/eng-web/DEU03.htm",
+  "checks": {
+    "universalVoice": "pass",
+    "scriptureMeaning": "pass",
+    "completenessAndOrder": "pass",
+    "multilingualAccuracy": "pass",
+    "sourceSyntax": "pass",
+    "hoverGlosses": "pass",
+    "readerNavigation": "pass",
+    "readerRendering": "pass"
+  },
+  "verseReviews": {
+    "1": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "We turned onto the Bashan road. King Og and all his people came out to meet us in battle at Edrei."
+    },
+    "2": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The LORD told me, “Don't fear him. I've put him, his people, and his land in your hands. Deal with him as you dealt with Sihon, the Amorite king in Heshbon.”"
+    },
+    "3": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The LORD our God handed King Og of Bashan and his people over to us, and we struck them down until no one was left."
+    },
+    "4": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "We took every town, sixty in all. That was the whole Argob region, Og's kingdom in Bashan."
+    },
+    "5": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Those towns had high walls, gates, and bars. There were also lots of villages without walls."
+    },
+    "6": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "We destroyed every inhabited town, including the women and children, just as we did to King Sihon of Heshbon."
+    },
+    "7": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "We kept all the livestock and the goods we took from the towns."
+    },
+    "8": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "We took the land of the two Amorite kings across the Jordan, from the Arnon Valley to Mount Hermon."
+    },
+    "9": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The Sidonians call Hermon Sirion. The Amorites call it Senir."
+    },
+    "10": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "We took the towns of the plain, all Gilead, and all Bashan, as far as Salecah and Edrei, towns in Og's kingdom."
+    },
+    "11": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "King Og of Bashan was the last of the Rephaim. His bed was made of iron. Isn't it still in Rabbah of the Ammonites? By the usual cubit, it was nine cubits long and four wide."
+    },
+    "12": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "When we took the land, I gave Reuben and Gad the territory starting at Aroer by the Arnon Valley and half the Gilead hill country with its towns."
+    },
+    "13": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "I gave the rest of Gilead and all Bashan, Og's kingdom, to half the tribe of Manasseh. That included all Argob, the part of Bashan known as the land of the Rephaim."
+    },
+    "14": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Jair son of Manasseh took the whole Argob region up to the Geshurite and Maacathite borders. He called those places in Bashan Havvoth Jair after himself, and the name stuck."
+    },
+    "15": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "I gave Gilead to Machir."
+    },
+    "16": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "I gave Reuben and Gad land from Gilead down to the Arnon Valley, with the middle of the valley as the boundary, and up to the Jabbok River, the Ammonite border."
+    },
+    "17": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Their land also included the Arabah with the Jordan as its boundary, from Chinnereth to the Salt Sea in the Arabah, beneath Pisgah's slopes on the east."
+    },
+    "18": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "I told you then, “The LORD your God gave you this land as your own. All your fighting men must cross over armed ahead of your fellow Israelites."
+    },
+    "19": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Your wives, children, and livestock can stay in the towns I gave you. I know you've got plenty of livestock."
+    },
+    "20": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Stay until the LORD gives your brothers rest, as he's given you, and they take the land the LORD your God is giving them across the Jordan. Then each of you can return to the land I gave you.”"
+    },
+    "21": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "I told Joshua, “You saw what the LORD your God did to these two kings. He'll do the same to every kingdom you cross into."
+    },
+    "22": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Don't be afraid of them. The LORD your God himself fights for you.”"
+    },
+    "23": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "At that time I pleaded with the LORD."
+    },
+    "24": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "“Sovereign LORD, you've started showing your servant how great you are and how strong your hand is. What god in heaven or on earth could match your mighty deeds?"
+    },
+    "25": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Please let me cross over and see the good land beyond the Jordan, that beautiful hill country, and Lebanon.”"
+    },
+    "26": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "But the LORD was angry with me because of you and wouldn't listen. He told me, “Enough. Don't bring this up with me again."
+    },
+    "27": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Go to the top of Pisgah and look west, north, south, and east. Take it in with your own eyes, because you won't cross this Jordan."
+    },
+    "28": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Commission Joshua. Encourage him and strengthen him. He'll cross ahead of these people and lead them into the land you'll see.”"
+    },
+    "29": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "So we stayed in the valley near Beth Peor."
+    }
+  },
+  "visualReview": {
+    "reviewer": "Codex",
+    "reviewedAt": "2026-11-28",
+    "browser": "Local headless Chrome",
+    "reference": "https://github.com/HephzibahBehulahHQ/AdigunBible/commit/507ad358b569eb6494bad17a23e6416139f6e73b",
+    "coverage": "Selected Deuteronomy and opened chapter 3 from the chapter picker. Chrome verified 29 ordered, laid-out verses and 134 nonempty tooltip titles. Pointer hover on the Jamaican Patois phrase in verse 1 returned its contextual gloss. The release audit verified the generated hover markup for all 134 phrases."
+  }
 }
