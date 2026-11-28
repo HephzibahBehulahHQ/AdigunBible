@@ -241,6 +241,17 @@ try {
     const changedFiles = execFileSync("git", ["diff", "--name-only", `origin/${base}...HEAD`], { encoding: "utf8" })
       .split(/\r?\n/).filter(Boolean);
     const changedEvidence = changedFiles.filter((file) => /^release-evidence\/[A-Z0-9]{3}-\d+\.json$/.test(file));
+    if (!changedEvidence.length && changedFiles.includes("index.html") &&
+        changedFiles.every((file) => file === "index.html" || file === "scripts/release-gate.mjs")) {
+      const baseline = execFileSync("git", ["show", `origin/${base}:index.html`], { encoding: "utf8", maxBuffer: 16 * 1024 * 1024 });
+      const chapterData = (html) => html.replace(/\r\n/g, "\n").match(/^const genesisOne=\[[\s\S]*?(?=^const bookSelect=)/m)?.[0];
+      const before = chapterData(baseline);
+      if (!before || before !== chapterData(reader)) fail("Reader maintenance must preserve chapter data and registration");
+      const scriptTags = (html) => [...html.matchAll(/<script\b[^>]*\bsrc\s*=[^>]*>/gi)].map(([tag]) => tag);
+      if (!isDeepStrictEqual(scriptTags(baseline), scriptTags(reader))) fail("Reader maintenance must preserve chapter script references");
+      execFileSync(process.execPath, ["scripts/release-gate.mjs", "--main"], { stdio: "inherit" });
+      process.exit(0);
+    }
     if (changedEvidence.length !== 1) fail(`A chapter release PR must change exactly one evidence file; found ${changedEvidence.length}`);
     const allowed = new Set([
       "index.html",

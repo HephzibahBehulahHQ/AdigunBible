@@ -33,7 +33,7 @@
 <section class="reader-wrap" id="reader" aria-label="Bible reader">
 <article class="reader-card">
 <div class="reader-head"><div class="crumb">ADIGUNBIBLE <span> / </span> SCRIPTURE <span> / </span> <b id="book-crumb">Matthew</b></div>
-<div class="chaptertitle"><div><h2 id="chapter-heading">Genesis 1</h2><p id="chapter-subtitle">In the beginning · The creation story</p></div><div class="progress"><i class="dot"></i><span id="chapter-progress">31 / 31 verses · Reviewed</span></div></div>
+<div class="chaptertitle"><div><h2 id="chapter-heading">Genesis 1</h2><p id="chapter-subtitle">In the beginning · The creation story</p></div></div>
 </div>
 <div class="toolbar"><label class="search"><input id="search" type="search" placeholder="Find a word in this chapter…" aria-label="Search this chapter"></label><button class="toolbtn" id="bookmarks">♡ Saved</button><button class="toolbtn" id="font-size">A− &nbsp; Text</button></div>
 <div id="verse-list" class="verses" aria-live="polite"></div>
@@ -92509,11 +92509,9 @@ function buildChapterGrid(){
  grid.setAttribute("aria-label",current.name+" chapters");
  for(let n=1;n<=current.count;n++){
   const button=document.createElement("button");
-  const data=current.chapters[n];
-  const ready=Boolean(data&&!data.inReview);
-  button.className="chbtn"+(ready?" ready":"");
+  button.className="chbtn";
   button.textContent=n;
-  button.setAttribute("aria-label",current.name+" chapter "+n+(ready?", published":", in editorial review"));
+  button.setAttribute("aria-label",current.name+" chapter "+n);
   button.onclick=()=>openChapter(n);
   grid.append(button);
  }
@@ -92525,10 +92523,10 @@ function buildChapterGrid(){
 bookSelect.onchange=()=>openChapter(1,bookSelect.value);
 function savedSet(){try{return new Set(JSON.parse(localStorage.getItem("adigun-saved")||"[]"))}catch{return new Set()}}
 function showToast(msg){toast.textContent=msg;toast.classList.add("show");setTimeout(()=>toast.classList.remove("show"),1900)}
-function render(){const current=books[book],data=current.chapters[chapter];document.getElementById("chapter-heading").textContent=current.name+" "+chapter;document.title="AdigunBible — "+current.name+" "+chapter;document.getElementById("chapter-subtitle").textContent=data?.title||"This chapter is being written and reviewed";document.getElementById("chapter-progress").textContent=data?(data.publicationNotice|| (data.inReview?data.verses.length+" verses · In editorial review":data.verses.length+" / "+data.verses.length+" verses · Reviewed")):"In editorial review";document.getElementById("chapter-count").textContent=current.name+" · Chapter "+chapter+" of "+current.count;const bookIndex=bookOrder.indexOf(book);document.getElementById("previous").disabled=bookIndex===0&&chapter===1;document.getElementById("next").disabled=bookIndex===bookOrder.length-1&&chapter===current.count;document.querySelectorAll(".chbtn").forEach((b,i)=>b.classList.toggle("active",i+1===chapter));
+function render(){const current=books[book],data=current.chapters[chapter];document.getElementById("chapter-heading").textContent=current.name+" "+chapter;document.title="AdigunBible — "+current.name+" "+chapter;document.getElementById("chapter-subtitle").textContent=data?.title||"";document.getElementById("chapter-count").textContent=current.name+" · Chapter "+chapter+" of "+current.count;const bookIndex=bookOrder.indexOf(book);document.getElementById("previous").disabled=bookIndex===0&&chapter===1;document.getElementById("next").disabled=bookIndex===bookOrder.length-1&&chapter===current.count;document.querySelectorAll(".chbtn").forEach((b,i)=>b.classList.toggle("active",i+1===chapter));
 if(!data){
  list.className="empty";
- list.innerHTML='<h3>'+current.name+' '+chapter+' is in editorial review.</h3>';
+ list.innerHTML='<h3>Chapter unavailable</h3>';
  return;
 }
 list.className="verses";const q=document.getElementById("search").value.trim().toLowerCase(),saved=savedSet();const items=data.verses.map((text,i)=>({text,n:i+1})).filter(v=>(!q||v.text.toLowerCase().includes(q))&&(!showSaved||saved.has(book+"."+chapter+"."+v.n)));
