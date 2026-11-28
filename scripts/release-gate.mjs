@@ -4,7 +4,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { isDeepStrictEqual } from "node:util";
 import path from "node:path";
 import vm from "node:vm";
-import { auditBatch, batchPaths } from "./release-revelation-through-acts-8.mjs";
+import { auditBatch, batchPaths, actsNineThroughFourteenPaths } from "./release-revelation-through-acts-8.mjs";
 
 const root = process.cwd();
 const readerPath = path.join(root, "index.html");
@@ -246,6 +246,13 @@ try {
       const allowed = new Set([...migrationPaths, "index.html", "scripts/audit-migrated-chapters.mjs", "scripts/release-gate.mjs"]);
       if (changedFiles.some(file => !allowed.has(file)) || !migrationPaths.every(file => changedFiles.includes(file))) fail("Migration diff differs from the audited chapter range");
       execFileSync(process.execPath, ["scripts/release-gate.mjs", "--main"], {stdio:"inherit"});
+      process.exit(0);
+    }
+    if (actsNineThroughFourteenPaths.some(file => changedFiles.includes(file))) {
+      const required = [...actsNineThroughFourteenPaths, "index.html"];
+      const allowed = new Set([...required, "scripts/release-gate.mjs", "scripts/release-revelation-through-acts-8.mjs"]);
+      if (!required.every(file => changedFiles.includes(file)) || changedFiles.some(file => !allowed.has(file))) fail("Acts 9–14 batch must contain the six authorized chapters and reader integration");
+      execFileSync(process.execPath, ["scripts/release-gate.mjs", "--main"], {stdio: "inherit"});
       process.exit(0);
     }
     if (changedFiles.includes("scripts/release-revelation-through-acts-8.mjs")) {

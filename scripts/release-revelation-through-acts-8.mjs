@@ -1,7 +1,71 @@
 import {readFileSync,existsSync} from "node:fs";
 import vm from "node:vm";
 const pubvm=vm;
+const actsNineThroughFourteen = [
+  {
+    "code": "ACT",
+    "book": "Acts",
+    "count": 28,
+    "position": "44",
+    "number": 9,
+    "path": "Acts/chapter-9.js",
+    "name": "actsChapterNine",
+    "expected": 43
+  },
+  {
+    "code": "ACT",
+    "book": "Acts",
+    "count": 28,
+    "position": "44",
+    "number": 10,
+    "path": "Acts/chapter-10.js",
+    "name": "actsChapterTen",
+    "expected": 48
+  },
+  {
+    "code": "ACT",
+    "book": "Acts",
+    "count": 28,
+    "position": "44",
+    "number": 11,
+    "path": "Acts/chapter-11.js",
+    "name": "actsChapterEleven",
+    "expected": 30
+  },
+  {
+    "code": "ACT",
+    "book": "Acts",
+    "count": 28,
+    "position": "44",
+    "number": 12,
+    "path": "Acts/chapter-12.js",
+    "name": "actsChapterTwelve",
+    "expected": 25
+  },
+  {
+    "code": "ACT",
+    "book": "Acts",
+    "count": 28,
+    "position": "44",
+    "number": 13,
+    "path": "Acts/chapter-13.js",
+    "name": "actsChapterThirteen",
+    "expected": 52
+  },
+  {
+    "code": "ACT",
+    "book": "Acts",
+    "count": 28,
+    "position": "44",
+    "number": 14,
+    "path": "Acts/chapter-14.js",
+    "name": "actsChapterFourteen",
+    "expected": 28
+  }
+];
+export const actsNineThroughFourteenPaths = actsNineThroughFourteen.map(entry => entry.path);
 const entries=[
+  ...actsNineThroughFourteen,
   {
     "code": "ACT",
     "book": "Acts",
