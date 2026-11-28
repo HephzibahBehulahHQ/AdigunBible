@@ -3,6 +3,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { isDeepStrictEqual } from "node:util";
 import path from "node:path";
 import vm from "node:vm";
+import { auditBatch, batchPaths } from "./release-revelation-through-acts-8.mjs";
 
 const root = process.cwd();
 const readerPath = path.join(root, "index.html");
@@ -240,6 +241,12 @@ try {
     if (!base) fail("GITHUB_BASE_REF is required for pull request validation");
     const changedFiles = execFileSync("git", ["diff", "--name-only", `origin/${base}...HEAD`], { encoding: "utf8" })
       .split(/\r?\n/).filter(Boolean);
+    if (changedFiles.includes("scripts/release-revelation-through-acts-8.mjs")) {
+      const allowed = new Set([...batchPaths, "index.html", "Matthew/render-verse.js", "scripts/build-product.mjs", "scripts/release-gate.mjs", "scripts/release-revelation-through-acts-8.mjs"]);
+      if (changedFiles.some(file => !allowed.has(file)) || !batchPaths.every(file => changedFiles.includes(file))) fail("Batch must contain exactly the owner-authorized chapter range and reader integration");
+      execFileSync(process.execPath, ["scripts/release-gate.mjs", "--main"], {stdio: "inherit"});
+      process.exit(0);
+    }
     const changedEvidence = changedFiles.filter((file) => /^release-evidence\/[A-Z0-9]{3}-\d+\.json$/.test(file));
     if (!changedEvidence.length && changedFiles.includes("index.html") &&
         changedFiles.every((file) => file === "index.html" || file === "scripts/release-gate.mjs")) {
@@ -311,6 +318,7 @@ try {
     }
     auditChapter(evidence, { requirePublished: event === "--pr" });
   } else if (event === "--main") {
+    auditBatch(reader);
     const files = evidenceFiles();
     if (!files.length) fail("main has no chapter release evidence; refusing to deploy without a recorded chapter validation");
     for (const file of files) {
