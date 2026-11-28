@@ -4,5 +4,259 @@
   "versesVar": "numbersThirteenth",
   "glossesVar": "numbersThirteenthGlosses",
   "expectedVerseCount": 33,
-  "status": "in_review"
+  "status": "passed",
+  "gateVersion": 1,
+  "reviewer": "Codex",
+  "reviewedAt": "2026-11-28",
+  "scriptureReference": "https://ebible.org/eng-web/NUM13.htm",
+  "checks": {
+    "universalVoice": "pass",
+    "scriptureMeaning": "pass",
+    "completenessAndOrder": "pass",
+    "multilingualAccuracy": "pass",
+    "sourceSyntax": "pass",
+    "hoverGlosses": "pass",
+    "readerNavigation": "pass",
+    "readerRendering": "pass"
+  },
+  "verseReviews": {
+    "1": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The LORD speaks to Moses."
+    },
+    "2": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Send one leader from each ancestral tribe to scout the land of Canaan which the LORD gives Israel."
+    },
+    "3": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Moses sends the leaders from the wilderness of Paran at the LORD’s command."
+    },
+    "4": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Shammua son of Zaccur represents Reuben."
+    },
+    "5": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Shaphat son of Hori represents Simeon."
+    },
+    "6": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Caleb son of Jephunneh represents Judah."
+    },
+    "7": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Igal son of Joseph represents Issachar."
+    },
+    "8": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Hoshea son of Nun represents Ephraim."
+    },
+    "9": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Palti son of Raphu represents Benjamin."
+    },
+    "10": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Gaddiel son of Sodi represents Zebulun."
+    },
+    "11": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Gaddi son of Susi represents Manasseh of Joseph."
+    },
+    "12": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Ammiel son of Gemalli represents Dan."
+    },
+    "13": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Sethur son of Michael represents Asher."
+    },
+    "14": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Nahbi son of Vophsi represents Naphtali."
+    },
+    "15": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Geuel son of Machi represents Gad."
+    },
+    "16": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Moses names Hoshea son of Nun Joshua."
+    },
+    "17": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Moses sends the scouts into Canaan by the South and into the hill country."
+    },
+    "18": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "They are to examine the land and whether its people are strong or weak, few or many."
+    },
+    "19": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "They are to examine whether the land is good and the settlements open or fortified."
+    },
+    "20": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "They are to check fertility and trees, take courage, and bring back fruit. It is the season of the first grapes."
+    },
+    "21": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The scouts explore from the Zin wilderness to Rehob, at the entrance to Hamath."
+    },
+    "22": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "They visit Hebron by the South. Ahiman, Sheshai, and Talmai live there. Hebron predates Zoan by seven years."
+    },
+    "23": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "At Eshcol two carry a branch with a cluster of grapes on a pole. They also bring pomegranates and figs."
+    },
+    "24": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The Eshcol Valley is named for the cluster Israel cut there."
+    },
+    "25": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The scouts return after forty days."
+    },
+    "26": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "They report and show the fruit to Moses, Aaron, and the assembly at Kadesh in the Paran wilderness."
+    },
+    "27": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "They report the land flows with milk and honey and present its fruit."
+    },
+    "28": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "They report strong people, large fortified cities, and Anak’s descendants."
+    },
+    "29": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "They identify Amalekites in the South, Hittites, Jebusites and Amorites in the hills, and Canaanites by the sea and Jordan."
+    },
+    "30": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Caleb quiets the people and urges immediate action, saying they can take possession."
+    },
+    "31": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The other scouts say the people are stronger and that Israel cannot go up against them."
+    },
+    "32": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The scouts spread a bad report, saying the land devours its inhabitants and the people are very tall."
+    },
+    "33": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The scouts say they saw the Nephilim, identify Anak’s descendants with them, and claim to have looked like grasshoppers."
+    }
+  },
+  "visualReview": {
+    "reviewer": "Codex",
+    "reviewedAt": "2026-11-28",
+    "browser": "Headless Chrome on GitHub Actions",
+    "reference": "https://github.com/HephzibahBehulahHQ/AdigunBible/actions/runs/46175342832",
+    "coverage": "Selected Numbers and opened chapter 13. Chrome verified 33 ordered, laid-out verses and 150 nonempty tooltip titles. Pointer hover on the French phrase in verse 1 returned its contextual gloss. The release audit verified the generated hover markup for all 150 phrases."
+  }
 }
