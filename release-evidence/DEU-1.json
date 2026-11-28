@@ -4,5 +4,350 @@
   "versesVar": "deuteronomyFirst",
   "glossesVar": "deuteronomyFirstGlosses",
   "expectedVerseCount": 46,
-  "status": "in_review"
+  "status": "passed",
+  "gateVersion": 1,
+  "reviewer": "Codex",
+  "reviewedAt": "2026-11-28",
+  "scriptureReference": "https://ebible.org/eng-web/DEU01.htm",
+  "checks": {
+    "universalVoice": "pass",
+    "scriptureMeaning": "pass",
+    "completenessAndOrder": "pass",
+    "multilingualAccuracy": "pass",
+    "sourceSyntax": "pass",
+    "hoverGlosses": "pass",
+    "readerNavigation": "pass",
+    "readerRendering": "pass"
+  },
+  "verseReviews": {
+    "1": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Moses spoke these words to all Israel across the Jordan, in the Arabah wilderness opposite Suf, between Paran, Tophel, Laban, Hazeroth, and Dizahab."
+    },
+    "2": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "From Horeb to Kadesh Barnea, the trip by way of Mount Seir takes eleven days."
+    },
+    "3": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "On day one of month eleven in year forty, Moses gave Israel every instruction the LORD had given him for them."
+    },
+    "4": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "This was after he defeated Sihon, the Amorite king based in Heshbon, and Og, the Bashan king based in Ashtaroth, at Edrei."
+    },
+    "5": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Across the Jordan in Moab, Moses began laying out this law."
+    },
+    "6": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "“The LORD our God told us at Horeb, ‘You've been at this mountain long enough."
+    },
+    "7": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Pack up and get moving. Head into the Amorite hill country and all the areas around it: the Arabah, the hills, the lowlands, the south, and the coast. Go to Canaan and Lebanon as far as the great Euphrates River."
+    },
+    "8": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Look, the land is right there in front of you. Go in and take it. The LORD swore to give it to your ancestors Abraham, Isaac, and Jacob and to their descendants after them.’"
+    },
+    "9": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Back then I told you, ‘I can't carry the weight of leading all of you on my own."
+    },
+    "10": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The LORD your God has grown your numbers. Look at you now, as many as the stars in the sky."
+    },
+    "11": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "May the LORD, the God of your ancestors, make you a thousand times as many and bless you just like he promised."
+    },
+    "12": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "How am I supposed to handle your problems, your burdens, and all your disputes by myself?"
+    },
+    "13": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Pick men from your tribes who have wisdom, good judgment, and your respect. I'll put them in charge.’"
+    },
+    "14": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "You told me, ‘That sounds right. Let's do it.’"
+    },
+    "15": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "So I took wise, respected leaders from your tribes and put them over you. I appointed commanders over thousands, hundreds, fifties, and tens, and officers for your tribes."
+    },
+    "16": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "I told your judges, ‘Hear the disputes among your people and judge fairly, whether the case is between fellow Israelites or involves a foreigner living among you."
+    },
+    "17": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Give everyone the same hearing, from the least powerful to the most important. Don't let anyone scare you, because the judgment belongs to God. Bring me any case that's too hard for you, and I'll hear it.’"
+    },
+    "18": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "I told you then everything you needed to do."
+    },
+    "19": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "We left Horeb and went through that huge, terrifying wilderness you saw, taking the road toward the Amorite hill country as the LORD our God commanded. We reached Kadesh Barnea."
+    },
+    "20": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "I told you, ‘You've reached the Amorite hill country, the land the LORD our God is giving us."
+    },
+    "21": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Look, the LORD your God has put the land in front of you. Go up and take it, just as the LORD, the God of your ancestors, told you. Don't be scared or lose heart.’"
+    },
+    "22": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "All of you came to me and said, ‘Let's send men ahead to scout the land. They can come back and tell us which road to take and what towns we'll reach.’"
+    },
+    "23": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "That sounded good to me. I picked twelve of your men, one from each tribe."
+    },
+    "24": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "They headed up into the hills, reached the Eshcol Valley, and scouted it out."
+    },
+    "25": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "They picked some of the fruit and carried it back down to us. Their report was, ‘The LORD our God is giving us good land.’"
+    },
+    "26": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "But you refused to go up. You went against the command of the LORD your God."
+    },
+    "27": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "You grumbled in your tents. ‘The LORD must hate us. He dragged us out of Egypt to hand us to the Amorites so they could wipe us out."
+    },
+    "28": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Where are we even going? Our brothers have scared the courage out of us. They said the people are bigger and taller than we are, their cities have walls that reach the sky, and they even saw descendants of Anak there.’"
+    },
+    "29": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "I told you, ‘Don't panic. Don't be afraid of them."
+    },
+    "30": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The LORD your God goes ahead of you and will fight for you, just like he did in Egypt right in front of you."
+    },
+    "31": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "And out in the wilderness, you saw how the LORD your God carried you the whole way here, like a father carrying his son.’"
+    },
+    "32": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Even after all that, you wouldn't trust the LORD your God."
+    },
+    "33": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "He went ahead to find places for you to pitch your tents. At night he showed the way by fire, and by day he led you in a cloud."
+    },
+    "34": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The LORD heard what you said and got angry. He swore this oath."
+    },
+    "35": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "‘No man from this evil generation will see the good land I swore to give your ancestors."
+    },
+    "36": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Caleb son of Jephunneh is the exception. He'll see it. I'll give him and his children the ground he walked on, because he followed the LORD wholeheartedly.’"
+    },
+    "37": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The LORD was angry with me too because of you. He told me, ‘You won't go in either."
+    },
+    "38": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Joshua son of Nun, who serves you, will go in. Encourage him. He's the one who'll lead Israel into its inheritance."
+    },
+    "39": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The little ones you said would be captured or killed, your children who don't yet know good from evil, will go in. I'll give it to them, and they'll take possession of it."
+    },
+    "40": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "But you, turn around and head into the wilderness by the Red Sea road.’"
+    },
+    "41": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Then you told me, ‘We sinned against the LORD. We'll go up and fight, just as the LORD our God told us to.’ Each of you strapped on your weapons and presumed you could go up into the hills."
+    },
+    "42": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "But the LORD told me, ‘Tell them: Stay down and don't fight. I'm not with you there, and your enemies will strike you down.’"
+    },
+    "43": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "I passed that on, but you wouldn't listen. You defied the LORD's command and went up into the hills anyway."
+    },
+    "44": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The Amorites who lived there came out against you, chased you like a swarm of bees, and beat you back in Seir all the way to Hormah."
+    },
+    "45": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "You came back and cried before the LORD, but he wouldn't listen to your cries or turn his ear toward you."
+    },
+    "46": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "So you stayed in Kadesh a long time, there for all those days.”"
+    }
+  },
+  "visualReview": {
+    "reviewer": "Codex",
+    "reviewedAt": "2026-11-28",
+    "browser": "Local headless Chrome",
+    "reference": "https://github.com/HephzibahBehulahHQ/AdigunBible/commit/af793b623e6977b6bced478f4df8f268654fc2b4",
+    "coverage": "Selected Deuteronomy in the picker, then verified Previous opens Numbers 36 and Next returns to Deuteronomy 1. Chrome verified 46 ordered, laid-out verses and 202 nonempty tooltip titles. Pointer hover on the French phrase in verse 1 returned its contextual gloss. The release audit verified the generated hover markup for all 202 phrases."
+  }
 }
