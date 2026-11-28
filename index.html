@@ -25,7 +25,7 @@
 <main class="layout">
 <aside class="sidebar" aria-label="Book and chapter navigation">
 <div class="sidecard"><div class="sidehead"><h2>Scripture</h2><span id="book-position">Book 40 / 66</span></div>
-<label for="book-select">Book</label> <select id="book-select"><option value="GEN">Genesis</option><option value="EXO">Exodus</option><option value="LEV">Leviticus</option><option value="MAT">Matthew</option><option value="MRK">Mark</option><option value="LUK">Luke</option><option value="JHN">John</option></select><div class="bookpill"><div class="bookicon">✦</div><div><strong id="book-name">Genesis</strong></div></div>
+<label for="book-select">Book</label> <select id="book-select"><option value="GEN">Genesis</option><option value="EXO">Exodus</option><option value="LEV">Leviticus</option><option value="NUM">Numbers</option><option value="MAT">Matthew</option><option value="MRK">Mark</option><option value="LUK">Luke</option><option value="JHN">John</option></select><div class="bookpill"><div class="bookicon">✦</div><div><strong id="book-name">Genesis</strong></div></div>
 <p class="mobilechap">Choose a chapter</p><div class="chaptergrid" id="chapter-grid" aria-label="Genesis chapters"></div>
 <div class="sidefoot"><b id="book-summary">Genesis · 50 chapters</b></div>
 </div>
@@ -69781,10 +69781,1347 @@ const leviticusTwentySeventhGlosses={
     ]
   ]
 };
+const numbersFirst=[
+  "Out✨ in✨ the✨ Sinai🌍 wilderness🌍, the✨ LORD🙏 spoke✨ to✨ Moses🫶 in✨ la✨ tente🙏 de✨ la✨ Rencontre🙏. Here's✨ when✨ it✨ happened✨: the✨ first💯 day✨ of✨ month✨ two✨, in✨ year✨ two✨ after✨ Israel✨ left✨ Egypt🌍. bemidbar✨ Sinai✨ beohel✨ moed✨ beechad✨ lachodesh✨, God🙏 talk✨ to✨ Moses🫶 for✨ Sinai✨ wilderness✨, Olúwa🙏 sọ̀rọ̀✨ sí✨ Mósè🫶 ní✨ aginjù✨ Sínáì✨, Der✨ HERR🙏 sprach✨ zu✨ Mose🫶 in✨ der✨ Wüste✨ Sinai✨.",
+  "“Get✨ a✨ head✨ count💯 of✨ ọgbakọ✨ niile✨ of✨ Israel✨. Go✨ family🫶 by✨ family🫶, then✨ house✨ by✨ house✨ on✨ their✨ fathers✨' side✨. Put✨ down✨ every✨ man's✨ name👀, one✨ by✨ one✨. seu✨ et✨ rosh✨ kol✨ adat✨ benei✨ Yisrael✨, Count✨ dem✨ family✨ by✨ family✨, Ẹ✨ ka✨ gbogbo✨ ìjọ✨ àwọn✨ ọmọ✨ Israẹli✨, Zählt✨ die✨ ganze✨ Gemeinde✨ der✨ Israeliten✨.",
+  "Who✨ makes✨ the✨ list👀? Anyone✨ in✨ Israel✨ who's✨ twenty💯 or✨ older✨ and✨ can✨ go✨ out✨ to✨ fight🔥. You✨ and✨ Aaron🫶 need✨ to✨ count💯 them✨ par✨ unités✨. miben✨ esrim✨ shanah✨ vamalah✨ kol✨ yotze✨ tzava✨, Count✨ dem✨ by✨ dem✨ fighting✨ units✨, Ẹ✨ ka✨ wọn✨ ní✨ ìpín✨ ẹgbẹ́✨ ọmọ✨ ogun✨ wọn✨, Zählt✨ sie✨ nach✨ ihren✨ militärischen✨ Einheiten✨.",
+  "Bring✨ one✨ guy🫶 from✨ agbụrụ✨ ọ✨ bụla✨ with✨ you✨. Each✨ guy🫶 needs✨ to✨ lead✨ his✨ own✨ father's🫶 household🫶. ish✨ ish✨ lamateh✨ ish✨ rosh✨ leveit✨ avotav✨, One✨ man✨ from✨ each✨ tribe✨ go✨ join✨ una✨, Kí✨ ọkùnrin✨ kan✨ láti✨ ẹ̀yà✨ kọ̀ọ̀kan✨ bá✨ yín✨ lọ✨, Aus✨ jedem✨ Stamm✨ kommt✨ ein✨ Mann✨ mit✨.",
+  "Here✨ are✨ maza🫶 who'll✨ be✨ right✨ there✨ with✨ you✨. Reuben's✨ guy🫶 is✨ Elizur✨, Shedeur's✨ son🫶. lemateh✨ Reuven✨ Elitzur✨ ben✨ Shedeur✨, Na✨ Elizur✨ wey✨ go✨ stand✨ for✨ Reuben✨, Elizur✨ ni✨ yóò✨ dúró✨ fún✨ ẹ̀yà✨ Reuben✨, Für✨ den✨ Stamm✨ Reuben✨ steht✨ Elizur✨.",
+  "Simeon's✨ guy🫶 is✨ Shelumiel✨, Zurishaddai's✨ son🫶. lemateh✨ Shimon✨ Shelumiel✨ ben✨ Tzurishaddai✨, Na✨ Shelumiel✨ wey✨ go✨ stand✨ for✨ Simeon✨, Shelumiel✨ ni✨ yóò✨ dúró✨ fún✨ ẹ̀yà✨ Simeon✨, Für✨ den✨ Stamm✨ Simeon✨ steht✨ Shelumiel✨.",
+  "For✨ Judah✨, you've✨ got✨ Nahshon✨, Amminadab's✨ son🫶. lemateh✨ Yehudah✨ Nachshon✨ ben✨ Amminadav✨, Na✨ Nahshon✨ wey✨ go✨ stand✨ for✨ Judah✨, Nahshon✨ ni✨ yóò✨ dúró✨ fún✨ ẹ̀yà✨ Judah✨, Für✨ den✨ Stamm✨ Judah✨ steht✨ Nahshon✨.",
+  "Nethanel✨, Zuar's✨ son🫶, is✨ the✨ guy🫶 for✨ Issachar✨. lemateh✨ Yissachar✨ Netanel✨ ben✨ Tzuar✨, Na✨ Nethanel✨ wey✨ go✨ stand✨ for✨ Issachar✨, Nethanel✨ ni✨ yóò✨ dúró✨ fún✨ ẹ̀yà✨ Issachar✨, Für✨ den✨ Stamm✨ Issachar✨ steht✨ Nethanel✨.",
+  "Zebulun's✨ guy🫶 is✨ Eliab✨, Helon's✨ son🫶. lemateh✨ Zevulun✨ Eliav✨ ben✨ Chelon✨, Na✨ Eliab✨ wey✨ go✨ stand✨ for✨ Zebulun✨, Eliab✨ ni✨ yóò✨ dúró✨ fún✨ ẹ̀yà✨ Zebulun✨, Für✨ den✨ Stamm✨ Zebulun✨ steht✨ Eliab✨.",
+  "Joseph's✨ family🫶 has✨ two✨ names👀 on✨ the✨ list👀. Ephraim✨ sen✨ Elishama✨, Ammihud's✨ son🫶, and✨ Manasseh✨ sends✨ Gamaliel✨, Pedahzur's✨ son🫶. livnei✨ Yosef✨ leEfrayim✨ Elishama✨ ben✨ Ammihud✨ liMenashe✨ Gamliel✨ ben✨ Pedahtzur✨, Joseph✨ pikin✨ dem✨ get✨ two✨ leaders✨ here✨, Àwọn✨ ọmọ✨ Jósẹ́fù✨ ní✨ aṣojú✨ méjì✨, Für✨ Josefs✨ Nachkommen✨ stehen✨ zwei✨ Männer✨ bereit✨.",
+  "For✨ Benjamin✨, you've✨ got✨ Abidan✨, Gideoni's✨ son🫶. lemateh✨ Binyamin✨ Avidan✨ ben✨ Gideoni✨, Na✨ Abidan✨ wey✨ go✨ stand✨ for✨ Benjamin✨, Abidan✨ ni✨ yóò✨ dúró✨ fún✨ ẹ̀yà✨ Benjamin✨, Für✨ den✨ Stamm✨ Benjamin✨ steht✨ Abidan✨.",
+  "Ahiezer✨, Ammishaddai's✨ son🫶, is✨ the✨ guy🫶 for✨ Dan✨. lemateh✨ Dan✨ Achiezer✨ ben✨ Ammishaddai✨, Na✨ Ahiezer✨ wey✨ go✨ stand✨ for✨ Dan✨, Ahiezer✨ ni✨ yóò✨ dúró✨ fún✨ ẹ̀yà✨ Dan✨, Für✨ den✨ Stamm✨ Dan✨ steht✨ Ahiezer✨.",
+  "Asher's✨ guy🫶 is✨ Pagiel✨, Ochran's✨ son🫶. lemateh✨ Asher✨ Pagiel✨ ben✨ Ochran✨, Na✨ Pagiel✨ wey✨ go✨ stand✨ for✨ Asher✨, Pagiel✨ ni✨ yóò✨ dúró✨ fún✨ ẹ̀yà✨ Asher✨, Für✨ den✨ Stamm✨ Asher✨ steht✨ Pagiel✨.",
+  "For✨ Gad✨, you've✨ got✨ Eliasaph✨, Deuel's✨ son🫶. lemateh✨ Gad✨ Elyasaf✨ ben✨ Deuel✨, Na✨ Eliasaph✨ wey✨ go✨ stand✨ for✨ Gad✨, Eliasaph✨ ni✨ yóò✨ dúró✨ fún✨ ẹ̀yà✨ Gad✨, Für✨ den✨ Stamm✨ Gad✨ steht✨ Eliasaph✨.",
+  "Ahira✨, Enan's✨ son🫶, is✨ the✨ guy🫶 for✨ Naphtali✨.” lemateh✨ Naftali✨ Achira✨ ben✨ Enan✨, Na✨ Ahira✨ wey✨ go✨ stand✨ for✨ Naphtali✨, Ahira✨ ni✨ yóò✨ dúró✨ fún✨ ẹ̀yà✨ Naphtali✨, Für✨ den✨ Stamm✨ Naphtali✨ steht✨ Ahira✨.",
+  "The✨ assembly🫶 picked✨ waɗannan✨ mutane✨ out✨ to✨ step✨ up✨. They✨ led✨ their✨ fathers✨' tribes✨ and✨ headed✨ up✨ Israel's✨ groups✨ of✨ a✨ thousand💯. keriei✨ haedah✨ nesiei✨ matot✨ avotam✨, Na✨ dem✨ lead✨ di✨ tribes✨ of✨ Israel✨, Àwọn✨ ni✨ olórí✨ ẹ̀yà✨ àwọn✨ baba✨ wọn✨, Sie✨ waren✨ die✨ Anführer✨ ihrer✨ Stämme✨.",
+  "Moses🫶 and✨ Aaron🫶 got✨ the✨ men🫶 on✨ that✨ list👀 together✨, the✨ ones✨ called✨ out✨ par✨ leur✨ nom✨. vayikach✨ Moshe🫶 veAharon✨ et✨ haanashim✨ haeleh✨, Moses🫶 and✨ Aaron🫶 take✨ di✨ men✨ wey✨ dem✨ name✨, Mósè🫶 àti✨ Áárónì🫶 mú✨ àwọn✨ ọkùnrin✨ tí✨ a✨ dárúkọ✨, Mose🫶 und✨ Aaron🫶 nahmen✨ die✨ genannten✨ Männer✨.",
+  "On✨ day✨ one✨ of✨ month✨ two✨, they✨ got✨ ọgbakọ✨ niile✨ together✨. Everyone🫶 twenty💯 and✨ up✨ gave✨ their✨ name👀, one✨ by✨ one✨, and✨ spelled✨ out✨ their✨ roots🌍 by✨ family🫶 and✨ by✨ their✨ father's🫶 household🫶. veet✨ kol✨ haedah✨ hikhilu✨ beechad✨ lachodesh✨ hasheni✨, Dem✨ call✨ everybody✨ gather✨ for✨ day✨ one✨, Wọ́n✨ kó✨ gbogbo✨ ìjọ✨ jọ✨ ní✨ ọjọ́✨ kìíní✨, Am✨ ersten✨ Tag✨ versammelten✨ sie✨ die✨ ganze✨ Gemeinde✨.",
+  "Moses🫶 kount✨ dem✨ out✨ in✨ the✨ Sinai🌍 wilderness🌍. He✨ did✨ it✨ just✨ the✨ way✨ the✨ LORD🙏 told✨ him✨. kaasher✨ tzivah✨ Adonai🙏 et✨ Moshe🫶 vayifkedem✨, Moses🫶 count✨ dem✨ as✨ God🙏 talk✨, Mósè🫶 kà✨ wọ́n✨ bí✨ Olúwa🙏 ti✨ pàṣẹ✨, Mose🫶 zählte✨ sie✨ wie✨ der✨ HERR🙏 befohlen✨ hatte✨.",
+  "Reuben✨ was✨ Israel's✨ firstborn🫶, so✨ his✨ side✨ of✨ the✨ family🫶 starts✨ the✨ list👀. They✨ sorted✨ them✨ by✨ generation✨, family🫶, and✨ father's🫶 household🫶, then✨ took✨ down✨ the✨ name👀 of✨ every✨ man🫶 twenty💯 and✨ up✨ who✨ could✨ go✨ out✨ to✨ fight🔥, one✨ by✨ one✨. livnei✨ Reuven✨ toldotam✨ lemishpechotam✨ leveit✨ avotam✨, Dem✨ count✨ Reuben✨ men✨ wey✨ fit✨ go✨ fight✨, Wọ́n✨ ka✨ àwọn✨ ọkùnrin✨ ẹ̀yà✨ Reuben✨ tó✨ lè✨ jagun✨, Gezählt✨ wurden✨ die✨ wehrfähigen✨ Männer✨ von✨ Reuben✨.",
+  "Then✨ came✨ the✨ count💯 bei✨ der✨ Zählung💯 des✨ Stammes🫶 Reuben✨. Here✨ it✨ is✨, mispar💯 hapekudim✨ lemateh🫶 Reuven✨ — iye💯 tí✨ wọ́n✨ kà💯. Na✨ dis✨ number💯 dem✨ count💯: 46500💯.",
+  "Next✨ up✨ came✨ Simeon's✨ descendants🫶. They✨ went✨ generation✨ by✨ generation✨, family🫶 by✨ family🫶, and✨ through✨ each✨ father's🫶 household🫶. Every✨ guy🫶 twenty💯 and✨ up✨ who✨ could✨ go✨ fight🔥 got✨ his✨ name👀 down✨, one✨ by✨ one✨. livnei✨ Shimon✨ toldotam✨ lemishpechotam✨ leveit✨ avotam✨, Dem✨ count✨ Simeon✨ men✨ wey✨ fit✨ go✨ fight✨, Wọ́n✨ ka✨ àwọn✨ ọkùnrin✨ ẹ̀yà✨ Simeon✨ tó✨ lè✨ jagun✨, Gezählt✨ wurden✨ die✨ wehrfähigen✨ Männer✨ von✨ Simeon✨.",
+  "Then✨ came✨ the✨ count💯 bei✨ der✨ Zählung💯 des✨ Stammes🫶 Simeon✨. Here✨ it✨ is✨, mispar💯 hapekudim✨ lemateh🫶 Shimon✨ — iye💯 tí✨ wọ́n✨ kà💯. Na✨ dis✨ number💯 dem✨ count💯: 59300💯.",
+  "They✨ ran✨ through✨ Gad's✨ family🫶 lines✨ by✨ generation✨, family🫶, and✨ father's🫶 household🫶. Anyone✨ twenty💯 or✨ older✨ who✨ could✨ go✨ fight🔥 got✨ their✨ name👀 on✨ the✨ list👀. livnei✨ Gad✨ toldotam✨ lemishpechotam✨ leveit✨ avotam✨, Dem✨ count✨ Gad✨ men✨ wey✨ fit✨ go✨ fight✨, Wọ́n✨ ka✨ àwọn✨ ọkùnrin✨ ẹ̀yà✨ Gad✨ tó✨ lè✨ jagun✨, Gezählt✨ wurden✨ die✨ wehrfähigen✨ Männer✨ von✨ Gad✨.",
+  "Then✨ came✨ the✨ count💯 bei✨ der✨ Zählung💯 des✨ Stammes🫶 Gad✨. Here✨ it✨ is✨, mispar💯 hapekudim✨ lemateh🫶 Gad✨ — iye💯 tí✨ wọ́n✨ kà💯. Na✨ dis✨ number💯 dem✨ count💯: 45650💯.",
+  "For✨ Judah's✨ descendants🫶, they✨ went✨ generation✨ by✨ generation✨, family🫶 by✨ family🫶, and✨ household🫶 by✨ household🫶 on✨ their✨ fathers✨' side✨. They✨ wrote✨ down✨ the✨ names👀 of✨ everyone🫶 twenty💯 and✨ up✨ who✨ could✨ go✨ fight🔥. livnei✨ Yehudah✨ toldotam✨ lemishpechotam✨ leveit✨ avotam✨, Dem✨ count✨ Judah✨ men✨ wey✨ fit✨ go✨ fight✨, Wọ́n✨ ka✨ àwọn✨ ọkùnrin✨ ẹ̀yà✨ Judah✨ tó✨ lè✨ jagun✨, Gezählt✨ wurden✨ die✨ wehrfähigen✨ Männer✨ von✨ Judah✨.",
+  "Then✨ came✨ the✨ count💯 bei✨ der✨ Zählung💯 des✨ Stammes🫶 Judah✨. Here✨ it✨ is✨, mispar💯 hapekudim✨ lemateh🫶 Yehudah✨ — iye💯 tí✨ wọ́n✨ kà💯. Na✨ dis✨ number💯 dem✨ count💯: 74600💯.",
+  "Then✨ came✨ Issachar's✨ descendants🫶. They✨ grouped✨ them✨ by✨ generation✨, family🫶, and✨ father's🫶 household🫶, and✨ put✨ every✨ name👀 on✨ the✨ list👀 from✨ age✨ twenty💯 up✨ if✨ they✨ could✨ go✨ out✨ to✨ fight🔥. livnei✨ Yissachar✨ toldotam✨ lemishpechotam✨ leveit✨ avotam✨, Dem✨ count✨ Issachar✨ men✨ wey✨ fit✨ go✨ fight✨, Wọ́n✨ ka✨ àwọn✨ ọkùnrin✨ ẹ̀yà✨ Issachar✨ tó✨ lè✨ jagun✨, Gezählt✨ wurden✨ die✨ wehrfähigen✨ Männer✨ von✨ Issachar✨.",
+  "Then✨ came✨ the✨ count💯 bei✨ der✨ Zählung💯 des✨ Stammes🫶 Issachar✨. Here✨ it✨ is✨, mispar💯 hapekudim✨ lemateh🫶 Yissachar✨ — iye💯 tí✨ wọ́n✨ kà💯. Na✨ dis✨ number💯 dem✨ count💯: 54400💯.",
+  "They✨ ran✨ through✨ Zebulun's✨ family🫶 lines✨ by✨ generation✨, family🫶, and✨ father's🫶 household🫶. Anyone✨ twenty💯 or✨ older✨ who✨ could✨ go✨ fight🔥 got✨ their✨ name👀 on✨ the✨ list👀. livnei✨ Zevulun✨ toldotam✨ lemishpechotam✨ leveit✨ avotam✨, Dem✨ count✨ Zebulun✨ men✨ wey✨ fit✨ go✨ fight✨, Wọ́n✨ ka✨ àwọn✨ ọkùnrin✨ ẹ̀yà✨ Zebulun✨ tó✨ lè✨ jagun✨, Gezählt✨ wurden✨ die✨ wehrfähigen✨ Männer✨ von✨ Zebulun✨.",
+  "Then✨ came✨ the✨ count💯 bei✨ der✨ Zählung💯 des✨ Stammes🫶 Zebulun✨. Here✨ it✨ is✨, mispar💯 hapekudim✨ lemateh🫶 Zevulun✨ — iye💯 tí✨ wọ́n✨ kà💯. Na✨ dis✨ number💯 dem✨ count💯: 57400💯.",
+  "Then✨ came✨ Ephraim's✨ side✨ of✨ Joseph's✨ family🫶. They✨ broke✨ the✨ list👀 down✨ by✨ generation✨, family🫶, and✨ father's🫶 household🫶, and✨ named✨ everyone🫶 twenty💯 and✨ up✨ who✨ could✨ go✨ out✨ to✨ fight🔥. livnei✨ Efrayim✨ toldotam✨ lemishpechotam✨ leveit✨ avotam✨, Dem✨ count✨ Ephraim✨ men✨ wey✨ fit✨ go✨ fight✨, Wọ́n✨ ka✨ àwọn✨ ọkùnrin✨ ẹ̀yà✨ Ephraim✨ tó✨ lè✨ jagun✨, Gezählt✨ wurden✨ die✨ wehrfähigen✨ Männer✨ von✨ Ephraim✨.",
+  "Then✨ came✨ the✨ count💯 bei✨ der✨ Zählung💯 des✨ Stammes🫶 Ephraim✨. Here✨ it✨ is✨, mispar💯 hapekudim✨ lemateh🫶 Efrayim✨ — iye💯 tí✨ wọ́n✨ kà💯. Na✨ dis✨ number💯 dem✨ count💯: 40500💯.",
+  "Then✨ came✨ Manasseh's✨ descendants🫶. They✨ grouped✨ them✨ by✨ generation✨, family🫶, and✨ father's🫶 household🫶, and✨ put✨ every✨ name👀 on✨ the✨ list👀 from✨ age✨ twenty💯 up✨ if✨ they✨ could✨ go✨ out✨ to✨ fight🔥. livnei✨ Menashe✨ toldotam✨ lemishpechotam✨ leveit✨ avotam✨, Dem✨ count✨ Manasseh✨ men✨ wey✨ fit✨ go✨ fight✨, Wọ́n✨ ka✨ àwọn✨ ọkùnrin✨ ẹ̀yà✨ Manasseh✨ tó✨ lè✨ jagun✨, Gezählt✨ wurden✨ die✨ wehrfähigen✨ Männer✨ von✨ Manasseh✨.",
+  "Then✨ came✨ the✨ count💯 bei✨ der✨ Zählung💯 des✨ Stammes🫶 Manasseh✨. Here✨ it✨ is✨, mispar💯 hapekudim✨ lemateh🫶 Menashe✨ — iye💯 tí✨ wọ́n✨ kà💯. Na✨ dis✨ number💯 dem✨ count💯: 32200💯.",
+  "They✨ ran✨ through✨ Benjamin's✨ family🫶 lines✨ by✨ generation✨, family🫶, and✨ father's🫶 household🫶. Anyone✨ twenty💯 or✨ older✨ who✨ could✨ go✨ fight🔥 got✨ their✨ name👀 on✨ the✨ list👀. livnei✨ Binyamin✨ toldotam✨ lemishpechotam✨ leveit✨ avotam✨, Dem✨ count✨ Benjamin✨ men✨ wey✨ fit✨ go✨ fight✨, Wọ́n✨ ka✨ àwọn✨ ọkùnrin✨ ẹ̀yà✨ Benjamin✨ tó✨ lè✨ jagun✨, Gezählt✨ wurden✨ die✨ wehrfähigen✨ Männer✨ von✨ Benjamin✨.",
+  "Then✨ came✨ the✨ count💯 bei✨ der✨ Zählung💯 des✨ Stammes🫶 Benjamin✨. Here✨ it✨ is✨, mispar💯 hapekudim✨ lemateh🫶 Binyamin✨ — iye💯 tí✨ wọ́n✨ kà💯. Na✨ dis✨ number💯 dem✨ count💯: 35400💯.",
+  "For✨ Dan's✨ descendants🫶, they✨ went✨ generation✨ by✨ generation✨, family🫶 by✨ family🫶, and✨ household🫶 by✨ household🫶 on✨ their✨ fathers✨' side✨. They✨ wrote✨ down✨ the✨ names👀 of✨ everyone🫶 twenty💯 and✨ up✨ who✨ could✨ go✨ fight🔥. livnei✨ Dan✨ toldotam✨ lemishpechotam✨ leveit✨ avotam✨, Dem✨ count✨ Dan✨ men✨ wey✨ fit✨ go✨ fight✨, Wọ́n✨ ka✨ àwọn✨ ọkùnrin✨ ẹ̀yà✨ Dan✨ tó✨ lè✨ jagun✨, Gezählt✨ wurden✨ die✨ wehrfähigen✨ Männer✨ von✨ Dan✨.",
+  "Then✨ came✨ the✨ count💯 bei✨ der✨ Zählung💯 des✨ Stammes🫶 Dan✨. Here✨ it✨ is✨, mispar💯 hapekudim✨ lemateh🫶 Dan✨ — iye💯 tí✨ wọ́n✨ kà💯. Na✨ dis✨ number💯 dem✨ count💯: 62700💯.",
+  "Then✨ came✨ Asher's✨ descendants🫶. They✨ grouped✨ them✨ by✨ generation✨, family🫶, and✨ father's🫶 household🫶, and✨ put✨ every✨ name👀 on✨ the✨ list👀 from✨ age✨ twenty💯 up✨ if✨ they✨ could✨ go✨ out✨ to✨ fight🔥. livnei✨ Asher✨ toldotam✨ lemishpechotam✨ leveit✨ avotam✨, Dem✨ count✨ Asher✨ men✨ wey✨ fit✨ go✨ fight✨, Wọ́n✨ ka✨ àwọn✨ ọkùnrin✨ ẹ̀yà✨ Asher✨ tó✨ lè✨ jagun✨, Gezählt✨ wurden✨ die✨ wehrfähigen✨ Männer✨ von✨ Asher✨.",
+  "Then✨ came✨ the✨ count💯 bei✨ der✨ Zählung💯 des✨ Stammes🫶 Asher✨. Here✨ it✨ is✨, mispar💯 hapekudim✨ lemateh🫶 Asher✨ — iye💯 tí✨ wọ́n✨ kà💯. Na✨ dis✨ number💯 dem✨ count💯: 41500💯.",
+  "They✨ ran✨ through✨ Naphtali's✨ family🫶 lines✨ by✨ generation✨, family🫶, and✨ father's🫶 household🫶. Anyone✨ twenty💯 or✨ older✨ who✨ could✨ go✨ fight🔥 got✨ their✨ name👀 on✨ the✨ list👀. livnei✨ Naftali✨ toldotam✨ lemishpechotam✨ leveit✨ avotam✨, Dem✨ count✨ Naphtali✨ men✨ wey✨ fit✨ go✨ fight✨, Wọ́n✨ ka✨ àwọn✨ ọkùnrin✨ ẹ̀yà✨ Naphtali✨ tó✨ lè✨ jagun✨, Gezählt✨ wurden✨ die✨ wehrfähigen✨ Männer✨ von✨ Naphtali✨.",
+  "Then✨ came✨ the✨ count💯 bei✨ der✨ Zählung💯 des✨ Stammes🫶 Naphtali✨. Here✨ it✨ is✨, mispar💯 hapekudim✨ lemateh🫶 Naftali✨ — iye💯 tí✨ wọ́n✨ kà💯. Na✨ dis✨ number💯 dem✨ count💯: 53400💯.",
+  "Those✨ were✨ the✨ people🫶 Moses🫶 and✨ Aaron🫶 counted✨ with✨ ndị✨ isi✨ ebo✨ iri✨ na✨ abụọ✨ of✨ Israel✨. Each✨ man🫶 showed✨ up✨ for✨ his✨ own✨ father's🫶 household🫶. Moshe🫶 veAharon✨ unesiei✨ Yisrael✨ shneim✨ asar✨ ish✨, Twelve✨ leaders✨ help✨ dem✨ count✨ everybody✨, Olórí✨ méjìlá✨ bá✨ wọn✨ ṣe✨ ìkànìyàn✨, Zwölf✨ Stammesführer✨ halfen✨ bei✨ der✨ Zählung✨.",
+  "Here's✨ who✨ made✨ the✨ final✨ list👀. They✨ were✨ twenty💯 and✨ up✨, ready✨ to✨ serve✨ in✨ Israel's✨ army🔥, and✨ counted✨ by✨ their✨ fathers✨' households🫶. miben✨ esrim✨ shanah✨ vamalah✨ kol✨ yotze✨ tzava✨, Dem✨ count✨ men✨ wey✨ fit✨ serve✨, Wọ́n✨ ka✨ àwọn✨ ọkùnrin✨ tó✨ lè✨ jagun✨, Die✨ zum✨ Kriegsdienst🔥 fähigen✨ Männer🫶 wurden✨ gezählt💯.",
+  "Di✨ ful✨ kount✨ landed✨ at✨ 603550💯 people🫶. shesh✨ meot✨ elef✨ ushloshet✨ alafim✨ vachamesh✨ meot✨ vachamishim✨, Na✨ di✨ total✨ of✨ everybody✨ wey✨ dem✨ count✨, Èyí✨ ni✨ iye✨ gbogbo✨ àwọn✨ tí✨ wọ́n✨ kà✨, Das✨ war✨ die✨ Gesamtzahl✨ der✨ Gemusterten✨.",
+  "Levi's✨ families🫶 sat✨ this✨ count💯 out✨. Nobody✨ tallied✨ them✨ with✨ les✨ autres✨ by✨ their✨ fathers✨' tribes✨. vehaleviyim✨ lemateh✨ avotam✨ lo✨ hotpakdu✨ betocham✨, Dem✨ no✨ count✨ Levi✨ join✨ dem✨, Wọn✨ kò✨ ka✨ àwọn✨ ọmọ✨ Léfì✨ mọ́✨ wọn✨, Die✨ Leviten✨ wurden✨ dabei✨ nicht✨ mitgezählt✨.",
+  "Here's✨ why✨. The✨ LORD🙏 le✨ dijo✨ a✨ Moisés🫶, vayedabber✨ Adonai🙏 el✨ Moshe🫶 lemor✨, Na✨ wetin✨ God🙏 tell✨ Moses🫶, Olúwa🙏 ló✨ sọ✨ fún✨ Mósè🫶, Der✨ HERR🙏 sprach✨ zu✨ Mose🫶.",
+  "“Keep✨ ƙabilar✨ Lawi✨ off✨ this✨ list👀. When✨ you✨ take✨ Israel's✨ head✨ count💯, leave✨ Levi✨ out✨. ach✨ et✨ mateh✨ Levi✨ lo✨ tifkod✨, Leave✨ Levi✨ out✨ of✨ di✨ count✨, Ẹ✨ má✨ ka✨ ẹ̀yà✨ Léfì✨ mọ́✨ wọn✨, Zählt✨ den✨ Stamm✨ Levi✨ nicht✨ mit✨.",
+  "Give✨ the✨ Levites🫶 charge🔥 of✨ the✨ Tabernacle🙏 of✨ the✨ Testimony🙏 and✨ all✨ the✨ gear✨ that✨ goes✨ with✨ it✨. They'll✨ carry✨ the✨ Tabernacle🙏 and✨ its✨ gear✨, look✨ after✨ it✨, and✨ set✨ up✨ camp🌍 all✨ around🌍 it✨. hafked✨ et✨ haleviyim✨ al✨ mishkan✨ haedut✨, Levites✨ go✨ carry✨ am✨ and✨ care✨ for✨ am✨, Àwọn✨ ọmọ✨ Léfì✨ yóò✨ gbé✨ e✨ yóò✨ sì✨ tọ́jú✨ rẹ̀✨, Die✨ Leviten✨ tragen✨ und✨ betreuen✨ das✨ Zelt✨.",
+  "When✨ the✨ Tabernacle🙏 needs✨ to✨ move✨, the✨ Levites🫶 break✨ it✨ down✨. When✨ it's✨ time✨ to✨ camp🌍, they✨ set✨ it✨ back✨ up✨. Any✨ outsider✨ who✨ steps✨ near👀 it✨ must✨ be✨ put✨ to✨ death🔥. yoridu✨ oto✨ haleviyim✨ uvechanot✨ hamishkan✨ yakimu✨ oto✨, Levites✨ go✨ take✨ am✨ down✨ set✨ am✨ up✨, Àwọn✨ ọmọ✨ Léfì✨ yóò✨ tú✨ u✨ wọn✨ ó✨ sì✨ gbé✨ e✨ kalẹ̀✨, Die✨ Leviten✨ bauen✨ es✨ ab✨ und✨ wieder✨ auf✨.",
+  "The✨ Israelites🫶 need✨ to✨ pitch✨ their✨ tents🌍 in✨ sansanoninsu✨. Every✨ man🫶 camps🌍 under✨ his✨ own✨ banner🔥, with✨ his✨ own✨ unit✨. ish✨ al✨ machanehu✨ veish✨ al✨ diglo✨ letzivotam✨, Make✨ each✨ man✨ camp✨ with✨ im✨ unit✨, Kí✨ ẹnìkọ̀ọ̀kan✨ pàgọ́✨ sí✨ ibùdó✨ tirẹ̀✨, Jeder✨ lagert✨ bei✨ seiner✨ eigenen✨ Abteilung✨.",
+  "Have✨ the✨ Levites🫶 camp🌍 kuzunguka✨ the✨ Tabernacle🙏 of✨ the✨ Testimony🙏 so✨ wrath🙏 doesn't✨ come✨ down✨ on✨ Israel's✨ whole✨ assembly🫶. The✨ Levites🫶 have✨ the✨ job✨ of✨ watching👀 over✨ the✨ Tabernacle🙏 of✨ the✨ Testimony🙏.” vehaleviyim✨ yachanu✨ saviv✨ lemishkan✨ haedut✨, Levites✨ go✨ camp✨ round✨ di✨ Tabernacle✨, Àwọn✨ ọmọ✨ Léfì✨ yóò✨ pàgọ́✨ yí✨ àgọ́✨ náà✨ ká✨, Die✨ Leviten✨ lagern✨ rings✨ um✨ das✨ Heiligtum✨.",
+  "Israel✨ followed✨ through✨. They✨ did✨ evriting✨ the✨ LORD🙏 had✨ told✨ Moses🫶 to✨ do✨. vayaasu✨ benei✨ Yisrael✨ kechol✨ asher✨ tzivah✨ Adonai🙏, Dem✨ do✨ everything✨ God🙏 tell✨ Moses🫶, Wọ́n✨ ṣe✨ gbogbo✨ ohun✨ tí✨ Olúwa🙏 pàṣẹ✨, Sie✨ taten✨ alles✨ was✨ der✨ HERR🙏 befahl✨."
+];
+const numbersFirstGlosses={
+  "1": [
+    [
+      "la tente de la Rencontre",
+      "the Tent of Meeting",
+      "fr"
+    ],
+    [
+      "bemidbar Sinai beohel moed beechad lachodesh",
+      "in the Sinai wilderness, in the Tent of Meeting, on day one of the month",
+      "he"
+    ],
+    [
+      "God talk to Moses for Sinai wilderness",
+      "God spoke to Moses in the Sinai wilderness",
+      "pcm"
+    ],
+    [
+      "Olúwa sọ̀rọ̀ sí Mósè ní aginjù Sínáì",
+      "the LORD spoke to Moses in the Sinai wilderness",
+      "yo"
+    ],
+    [
+      "Der HERR sprach zu Mose in der Wüste Sinai",
+      "the LORD spoke to Moses in the Sinai wilderness",
+      "de"
+    ]
+  ],
+  "2": [
+    [
+      "ọgbakọ niile",
+      "the whole assembly",
+      "ig"
+    ],
+    [
+      "seu et rosh kol adat benei Yisrael",
+      "take a census of the whole assembly of Israel",
+      "he"
+    ],
+    [
+      "Count dem family by family",
+      "count them family by family",
+      "pcm"
+    ],
+    [
+      "Ẹ ka gbogbo ìjọ àwọn ọmọ Israẹli",
+      "count the entire assembly of Israel",
+      "yo"
+    ],
+    [
+      "Zählt die ganze Gemeinde der Israeliten",
+      "count the entire assembly of Israel",
+      "de"
+    ]
+  ],
+  "3": [
+    [
+      "par unités",
+      "by their units",
+      "fr"
+    ],
+    [
+      "miben esrim shanah vamalah kol yotze tzava",
+      "from age twenty onward, everyone eligible for military service",
+      "he"
+    ],
+    [
+      "Count dem by dem fighting units",
+      "count them by their military units",
+      "pcm"
+    ],
+    [
+      "Ẹ ka wọn ní ìpín ẹgbẹ́ ọmọ ogun wọn",
+      "count them by their military divisions",
+      "yo"
+    ],
+    [
+      "Zählt sie nach ihren militärischen Einheiten",
+      "count them by their military units",
+      "de"
+    ]
+  ],
+  "4": [
+    [
+      "agbụrụ ọ bụla",
+      "each tribe",
+      "ig"
+    ],
+    [
+      "ish ish lamateh ish rosh leveit avotav",
+      "one man from each tribe, head of his ancestral household",
+      "he"
+    ],
+    [
+      "One man from each tribe go join una",
+      "one man from each tribe will join you",
+      "pcm"
+    ],
+    [
+      "Kí ọkùnrin kan láti ẹ̀yà kọ̀ọ̀kan bá yín lọ",
+      "have one man from each tribe go with you",
+      "yo"
+    ],
+    [
+      "Aus jedem Stamm kommt ein Mann mit",
+      "one man from each tribe comes along",
+      "de"
+    ]
+  ],
+  "5": [
+    [
+      "maza",
+      "the men",
+      "ha"
+    ],
+    [
+      "lemateh Reuven Elitzur ben Shedeur",
+      "from the tribe of Reuben, Elizur son of Shedeur",
+      "he"
+    ],
+    [
+      "Na Elizur wey go stand for Reuben",
+      "Elizur will stand for Reuben",
+      "pcm"
+    ],
+    [
+      "Elizur ni yóò dúró fún ẹ̀yà Reuben",
+      "Elizur will stand for the tribe of Reuben",
+      "yo"
+    ],
+    [
+      "Für den Stamm Reuben steht Elizur",
+      "Elizur stands for the tribe of Reuben",
+      "de"
+    ]
+  ],
+  "6": [
+    [
+      "lemateh Shimon Shelumiel ben Tzurishaddai",
+      "from the tribe of Simeon, Shelumiel son of Zurishaddai",
+      "he"
+    ],
+    [
+      "Na Shelumiel wey go stand for Simeon",
+      "Shelumiel will stand for Simeon",
+      "pcm"
+    ],
+    [
+      "Shelumiel ni yóò dúró fún ẹ̀yà Simeon",
+      "Shelumiel will stand for the tribe of Simeon",
+      "yo"
+    ],
+    [
+      "Für den Stamm Simeon steht Shelumiel",
+      "Shelumiel stands for the tribe of Simeon",
+      "de"
+    ]
+  ],
+  "7": [
+    [
+      "lemateh Yehudah Nachshon ben Amminadav",
+      "from the tribe of Judah, Nahshon son of Amminadab",
+      "he"
+    ],
+    [
+      "Na Nahshon wey go stand for Judah",
+      "Nahshon will stand for Judah",
+      "pcm"
+    ],
+    [
+      "Nahshon ni yóò dúró fún ẹ̀yà Judah",
+      "Nahshon will stand for the tribe of Judah",
+      "yo"
+    ],
+    [
+      "Für den Stamm Judah steht Nahshon",
+      "Nahshon stands for the tribe of Judah",
+      "de"
+    ]
+  ],
+  "8": [
+    [
+      "lemateh Yissachar Netanel ben Tzuar",
+      "from the tribe of Issachar, Nethanel son of Zuar",
+      "he"
+    ],
+    [
+      "Na Nethanel wey go stand for Issachar",
+      "Nethanel will stand for Issachar",
+      "pcm"
+    ],
+    [
+      "Nethanel ni yóò dúró fún ẹ̀yà Issachar",
+      "Nethanel will stand for the tribe of Issachar",
+      "yo"
+    ],
+    [
+      "Für den Stamm Issachar steht Nethanel",
+      "Nethanel stands for the tribe of Issachar",
+      "de"
+    ]
+  ],
+  "9": [
+    [
+      "lemateh Zevulun Eliav ben Chelon",
+      "from the tribe of Zebulun, Eliab son of Helon",
+      "he"
+    ],
+    [
+      "Na Eliab wey go stand for Zebulun",
+      "Eliab will stand for Zebulun",
+      "pcm"
+    ],
+    [
+      "Eliab ni yóò dúró fún ẹ̀yà Zebulun",
+      "Eliab will stand for the tribe of Zebulun",
+      "yo"
+    ],
+    [
+      "Für den Stamm Zebulun steht Eliab",
+      "Eliab stands for the tribe of Zebulun",
+      "de"
+    ]
+  ],
+  "10": [
+    [
+      "sen",
+      "sends",
+      "jam"
+    ],
+    [
+      "livnei Yosef leEfrayim Elishama ben Ammihud liMenashe Gamliel ben Pedahtzur",
+      "from Joseph’s descendants, Ephraim’s Elishama son of Ammihud and Manasseh’s Gamaliel son of Pedahzur",
+      "he"
+    ],
+    [
+      "Joseph pikin dem get two leaders here",
+      "Joseph’s descendants have two leaders here",
+      "pcm"
+    ],
+    [
+      "Àwọn ọmọ Jósẹ́fù ní aṣojú méjì",
+      "Joseph’s descendants have two representatives",
+      "yo"
+    ],
+    [
+      "Für Josefs Nachkommen stehen zwei Männer bereit",
+      "two men stand for Joseph’s descendants",
+      "de"
+    ]
+  ],
+  "11": [
+    [
+      "lemateh Binyamin Avidan ben Gideoni",
+      "from the tribe of Benjamin, Abidan son of Gideoni",
+      "he"
+    ],
+    [
+      "Na Abidan wey go stand for Benjamin",
+      "Abidan will stand for Benjamin",
+      "pcm"
+    ],
+    [
+      "Abidan ni yóò dúró fún ẹ̀yà Benjamin",
+      "Abidan will stand for the tribe of Benjamin",
+      "yo"
+    ],
+    [
+      "Für den Stamm Benjamin steht Abidan",
+      "Abidan stands for the tribe of Benjamin",
+      "de"
+    ]
+  ],
+  "12": [
+    [
+      "lemateh Dan Achiezer ben Ammishaddai",
+      "from the tribe of Dan, Ahiezer son of Ammishaddai",
+      "he"
+    ],
+    [
+      "Na Ahiezer wey go stand for Dan",
+      "Ahiezer will stand for Dan",
+      "pcm"
+    ],
+    [
+      "Ahiezer ni yóò dúró fún ẹ̀yà Dan",
+      "Ahiezer will stand for the tribe of Dan",
+      "yo"
+    ],
+    [
+      "Für den Stamm Dan steht Ahiezer",
+      "Ahiezer stands for the tribe of Dan",
+      "de"
+    ]
+  ],
+  "13": [
+    [
+      "lemateh Asher Pagiel ben Ochran",
+      "from the tribe of Asher, Pagiel son of Ochran",
+      "he"
+    ],
+    [
+      "Na Pagiel wey go stand for Asher",
+      "Pagiel will stand for Asher",
+      "pcm"
+    ],
+    [
+      "Pagiel ni yóò dúró fún ẹ̀yà Asher",
+      "Pagiel will stand for the tribe of Asher",
+      "yo"
+    ],
+    [
+      "Für den Stamm Asher steht Pagiel",
+      "Pagiel stands for the tribe of Asher",
+      "de"
+    ]
+  ],
+  "14": [
+    [
+      "lemateh Gad Elyasaf ben Deuel",
+      "from the tribe of Gad, Eliasaph son of Deuel",
+      "he"
+    ],
+    [
+      "Na Eliasaph wey go stand for Gad",
+      "Eliasaph will stand for Gad",
+      "pcm"
+    ],
+    [
+      "Eliasaph ni yóò dúró fún ẹ̀yà Gad",
+      "Eliasaph will stand for the tribe of Gad",
+      "yo"
+    ],
+    [
+      "Für den Stamm Gad steht Eliasaph",
+      "Eliasaph stands for the tribe of Gad",
+      "de"
+    ]
+  ],
+  "15": [
+    [
+      "lemateh Naftali Achira ben Enan",
+      "from the tribe of Naphtali, Ahira son of Enan",
+      "he"
+    ],
+    [
+      "Na Ahira wey go stand for Naphtali",
+      "Ahira will stand for Naphtali",
+      "pcm"
+    ],
+    [
+      "Ahira ni yóò dúró fún ẹ̀yà Naphtali",
+      "Ahira will stand for the tribe of Naphtali",
+      "yo"
+    ],
+    [
+      "Für den Stamm Naphtali steht Ahira",
+      "Ahira stands for the tribe of Naphtali",
+      "de"
+    ]
+  ],
+  "16": [
+    [
+      "waɗannan mutane",
+      "these men",
+      "ha"
+    ],
+    [
+      "keriei haedah nesiei matot avotam",
+      "those summoned from the assembly, chiefs of their ancestral tribes",
+      "he"
+    ],
+    [
+      "Na dem lead di tribes of Israel",
+      "they led Israel’s tribes",
+      "pcm"
+    ],
+    [
+      "Àwọn ni olórí ẹ̀yà àwọn baba wọn",
+      "they were the leaders of their ancestral tribes",
+      "yo"
+    ],
+    [
+      "Sie waren die Anführer ihrer Stämme",
+      "they were the leaders of their tribes",
+      "de"
+    ]
+  ],
+  "17": [
+    [
+      "par leur nom",
+      "by name",
+      "fr"
+    ],
+    [
+      "vayikach Moshe veAharon et haanashim haeleh",
+      "Moses and Aaron took these men",
+      "he"
+    ],
+    [
+      "Moses and Aaron take di men wey dem name",
+      "Moses and Aaron took the men named",
+      "pcm"
+    ],
+    [
+      "Mósè àti Áárónì mú àwọn ọkùnrin tí a dárúkọ",
+      "Moses and Aaron took the men named",
+      "yo"
+    ],
+    [
+      "Mose und Aaron nahmen die genannten Männer",
+      "Moses and Aaron took the men named",
+      "de"
+    ]
+  ],
+  "18": [
+    [
+      "ọgbakọ niile",
+      "the whole assembly",
+      "ig"
+    ],
+    [
+      "veet kol haedah hikhilu beechad lachodesh hasheni",
+      "they gathered the whole assembly on the first day of the second month",
+      "he"
+    ],
+    [
+      "Dem call everybody gather for day one",
+      "they called everyone together on day one",
+      "pcm"
+    ],
+    [
+      "Wọ́n kó gbogbo ìjọ jọ ní ọjọ́ kìíní",
+      "they gathered the whole assembly on day one",
+      "yo"
+    ],
+    [
+      "Am ersten Tag versammelten sie die ganze Gemeinde",
+      "on the first day they gathered the whole assembly",
+      "de"
+    ]
+  ],
+  "19": [
+    [
+      "kount dem",
+      "counted them",
+      "jam"
+    ],
+    [
+      "kaasher tzivah Adonai et Moshe vayifkedem",
+      "as the LORD instructed Moses, he counted them",
+      "he"
+    ],
+    [
+      "Moses count dem as God talk",
+      "Moses counted them as God instructed",
+      "pcm"
+    ],
+    [
+      "Mósè kà wọ́n bí Olúwa ti pàṣẹ",
+      "Moses counted them as the LORD commanded",
+      "yo"
+    ],
+    [
+      "Mose zählte sie wie der HERR befohlen hatte",
+      "Moses counted them as the LORD had commanded",
+      "de"
+    ]
+  ],
+  "20": [
+    [
+      "livnei Reuven toldotam lemishpechotam leveit avotam",
+      "the descendants of Reuben, by generation, family, and ancestral household",
+      "he"
+    ],
+    [
+      "Dem count Reuben men wey fit go fight",
+      "they counted the men of Reuben who could serve in battle",
+      "pcm"
+    ],
+    [
+      "Wọ́n ka àwọn ọkùnrin ẹ̀yà Reuben tó lè jagun",
+      "they counted the men of Reuben who could go to war",
+      "yo"
+    ],
+    [
+      "Gezählt wurden die wehrfähigen Männer von Reuben",
+      "the men of Reuben fit for military service were counted",
+      "de"
+    ]
+  ],
+  "21": [
+    [
+      "bei der Zählung des Stammes Reuben",
+      "in the census of the tribe of Reuben",
+      "de"
+    ],
+    [
+      "mispar hapekudim lemateh Reuven",
+      "the number registered for the tribe of Reuben",
+      "he"
+    ],
+    [
+      "iye tí wọ́n kà",
+      "the number they counted",
+      "yo"
+    ],
+    [
+      "Na dis number dem count",
+      "this is the number they counted",
+      "pcm"
+    ]
+  ],
+  "22": [
+    [
+      "livnei Shimon toldotam lemishpechotam leveit avotam",
+      "the descendants of Simeon, by generation, family, and ancestral household",
+      "he"
+    ],
+    [
+      "Dem count Simeon men wey fit go fight",
+      "they counted the men of Simeon who could serve in battle",
+      "pcm"
+    ],
+    [
+      "Wọ́n ka àwọn ọkùnrin ẹ̀yà Simeon tó lè jagun",
+      "they counted the men of Simeon who could go to war",
+      "yo"
+    ],
+    [
+      "Gezählt wurden die wehrfähigen Männer von Simeon",
+      "the men of Simeon fit for military service were counted",
+      "de"
+    ]
+  ],
+  "23": [
+    [
+      "bei der Zählung des Stammes Simeon",
+      "in the census of the tribe of Simeon",
+      "de"
+    ],
+    [
+      "mispar hapekudim lemateh Shimon",
+      "the number registered for the tribe of Simeon",
+      "he"
+    ],
+    [
+      "iye tí wọ́n kà",
+      "the number they counted",
+      "yo"
+    ],
+    [
+      "Na dis number dem count",
+      "this is the number they counted",
+      "pcm"
+    ]
+  ],
+  "24": [
+    [
+      "livnei Gad toldotam lemishpechotam leveit avotam",
+      "the descendants of Gad, by generation, family, and ancestral household",
+      "he"
+    ],
+    [
+      "Dem count Gad men wey fit go fight",
+      "they counted the men of Gad who could serve in battle",
+      "pcm"
+    ],
+    [
+      "Wọ́n ka àwọn ọkùnrin ẹ̀yà Gad tó lè jagun",
+      "they counted the men of Gad who could go to war",
+      "yo"
+    ],
+    [
+      "Gezählt wurden die wehrfähigen Männer von Gad",
+      "the men of Gad fit for military service were counted",
+      "de"
+    ]
+  ],
+  "25": [
+    [
+      "bei der Zählung des Stammes Gad",
+      "in the census of the tribe of Gad",
+      "de"
+    ],
+    [
+      "mispar hapekudim lemateh Gad",
+      "the number registered for the tribe of Gad",
+      "he"
+    ],
+    [
+      "iye tí wọ́n kà",
+      "the number they counted",
+      "yo"
+    ],
+    [
+      "Na dis number dem count",
+      "this is the number they counted",
+      "pcm"
+    ]
+  ],
+  "26": [
+    [
+      "livnei Yehudah toldotam lemishpechotam leveit avotam",
+      "the descendants of Judah, by generation, family, and ancestral household",
+      "he"
+    ],
+    [
+      "Dem count Judah men wey fit go fight",
+      "they counted the men of Judah who could serve in battle",
+      "pcm"
+    ],
+    [
+      "Wọ́n ka àwọn ọkùnrin ẹ̀yà Judah tó lè jagun",
+      "they counted the men of Judah who could go to war",
+      "yo"
+    ],
+    [
+      "Gezählt wurden die wehrfähigen Männer von Judah",
+      "the men of Judah fit for military service were counted",
+      "de"
+    ]
+  ],
+  "27": [
+    [
+      "bei der Zählung des Stammes Judah",
+      "in the census of the tribe of Judah",
+      "de"
+    ],
+    [
+      "mispar hapekudim lemateh Yehudah",
+      "the number registered for the tribe of Judah",
+      "he"
+    ],
+    [
+      "iye tí wọ́n kà",
+      "the number they counted",
+      "yo"
+    ],
+    [
+      "Na dis number dem count",
+      "this is the number they counted",
+      "pcm"
+    ]
+  ],
+  "28": [
+    [
+      "livnei Yissachar toldotam lemishpechotam leveit avotam",
+      "the descendants of Issachar, by generation, family, and ancestral household",
+      "he"
+    ],
+    [
+      "Dem count Issachar men wey fit go fight",
+      "they counted the men of Issachar who could serve in battle",
+      "pcm"
+    ],
+    [
+      "Wọ́n ka àwọn ọkùnrin ẹ̀yà Issachar tó lè jagun",
+      "they counted the men of Issachar who could go to war",
+      "yo"
+    ],
+    [
+      "Gezählt wurden die wehrfähigen Männer von Issachar",
+      "the men of Issachar fit for military service were counted",
+      "de"
+    ]
+  ],
+  "29": [
+    [
+      "bei der Zählung des Stammes Issachar",
+      "in the census of the tribe of Issachar",
+      "de"
+    ],
+    [
+      "mispar hapekudim lemateh Yissachar",
+      "the number registered for the tribe of Issachar",
+      "he"
+    ],
+    [
+      "iye tí wọ́n kà",
+      "the number they counted",
+      "yo"
+    ],
+    [
+      "Na dis number dem count",
+      "this is the number they counted",
+      "pcm"
+    ]
+  ],
+  "30": [
+    [
+      "livnei Zevulun toldotam lemishpechotam leveit avotam",
+      "the descendants of Zebulun, by generation, family, and ancestral household",
+      "he"
+    ],
+    [
+      "Dem count Zebulun men wey fit go fight",
+      "they counted the men of Zebulun who could serve in battle",
+      "pcm"
+    ],
+    [
+      "Wọ́n ka àwọn ọkùnrin ẹ̀yà Zebulun tó lè jagun",
+      "they counted the men of Zebulun who could go to war",
+      "yo"
+    ],
+    [
+      "Gezählt wurden die wehrfähigen Männer von Zebulun",
+      "the men of Zebulun fit for military service were counted",
+      "de"
+    ]
+  ],
+  "31": [
+    [
+      "bei der Zählung des Stammes Zebulun",
+      "in the census of the tribe of Zebulun",
+      "de"
+    ],
+    [
+      "mispar hapekudim lemateh Zevulun",
+      "the number registered for the tribe of Zebulun",
+      "he"
+    ],
+    [
+      "iye tí wọ́n kà",
+      "the number they counted",
+      "yo"
+    ],
+    [
+      "Na dis number dem count",
+      "this is the number they counted",
+      "pcm"
+    ]
+  ],
+  "32": [
+    [
+      "livnei Efrayim toldotam lemishpechotam leveit avotam",
+      "the descendants of Ephraim, by generation, family, and ancestral household",
+      "he"
+    ],
+    [
+      "Dem count Ephraim men wey fit go fight",
+      "they counted the men of Ephraim who could serve in battle",
+      "pcm"
+    ],
+    [
+      "Wọ́n ka àwọn ọkùnrin ẹ̀yà Ephraim tó lè jagun",
+      "they counted the men of Ephraim who could go to war",
+      "yo"
+    ],
+    [
+      "Gezählt wurden die wehrfähigen Männer von Ephraim",
+      "the men of Ephraim fit for military service were counted",
+      "de"
+    ]
+  ],
+  "33": [
+    [
+      "bei der Zählung des Stammes Ephraim",
+      "in the census of the tribe of Ephraim",
+      "de"
+    ],
+    [
+      "mispar hapekudim lemateh Efrayim",
+      "the number registered for the tribe of Ephraim",
+      "he"
+    ],
+    [
+      "iye tí wọ́n kà",
+      "the number they counted",
+      "yo"
+    ],
+    [
+      "Na dis number dem count",
+      "this is the number they counted",
+      "pcm"
+    ]
+  ],
+  "34": [
+    [
+      "livnei Menashe toldotam lemishpechotam leveit avotam",
+      "the descendants of Manasseh, by generation, family, and ancestral household",
+      "he"
+    ],
+    [
+      "Dem count Manasseh men wey fit go fight",
+      "they counted the men of Manasseh who could serve in battle",
+      "pcm"
+    ],
+    [
+      "Wọ́n ka àwọn ọkùnrin ẹ̀yà Manasseh tó lè jagun",
+      "they counted the men of Manasseh who could go to war",
+      "yo"
+    ],
+    [
+      "Gezählt wurden die wehrfähigen Männer von Manasseh",
+      "the men of Manasseh fit for military service were counted",
+      "de"
+    ]
+  ],
+  "35": [
+    [
+      "bei der Zählung des Stammes Manasseh",
+      "in the census of the tribe of Manasseh",
+      "de"
+    ],
+    [
+      "mispar hapekudim lemateh Menashe",
+      "the number registered for the tribe of Manasseh",
+      "he"
+    ],
+    [
+      "iye tí wọ́n kà",
+      "the number they counted",
+      "yo"
+    ],
+    [
+      "Na dis number dem count",
+      "this is the number they counted",
+      "pcm"
+    ]
+  ],
+  "36": [
+    [
+      "livnei Binyamin toldotam lemishpechotam leveit avotam",
+      "the descendants of Benjamin, by generation, family, and ancestral household",
+      "he"
+    ],
+    [
+      "Dem count Benjamin men wey fit go fight",
+      "they counted the men of Benjamin who could serve in battle",
+      "pcm"
+    ],
+    [
+      "Wọ́n ka àwọn ọkùnrin ẹ̀yà Benjamin tó lè jagun",
+      "they counted the men of Benjamin who could go to war",
+      "yo"
+    ],
+    [
+      "Gezählt wurden die wehrfähigen Männer von Benjamin",
+      "the men of Benjamin fit for military service were counted",
+      "de"
+    ]
+  ],
+  "37": [
+    [
+      "bei der Zählung des Stammes Benjamin",
+      "in the census of the tribe of Benjamin",
+      "de"
+    ],
+    [
+      "mispar hapekudim lemateh Binyamin",
+      "the number registered for the tribe of Benjamin",
+      "he"
+    ],
+    [
+      "iye tí wọ́n kà",
+      "the number they counted",
+      "yo"
+    ],
+    [
+      "Na dis number dem count",
+      "this is the number they counted",
+      "pcm"
+    ]
+  ],
+  "38": [
+    [
+      "livnei Dan toldotam lemishpechotam leveit avotam",
+      "the descendants of Dan, by generation, family, and ancestral household",
+      "he"
+    ],
+    [
+      "Dem count Dan men wey fit go fight",
+      "they counted the men of Dan who could serve in battle",
+      "pcm"
+    ],
+    [
+      "Wọ́n ka àwọn ọkùnrin ẹ̀yà Dan tó lè jagun",
+      "they counted the men of Dan who could go to war",
+      "yo"
+    ],
+    [
+      "Gezählt wurden die wehrfähigen Männer von Dan",
+      "the men of Dan fit for military service were counted",
+      "de"
+    ]
+  ],
+  "39": [
+    [
+      "bei der Zählung des Stammes Dan",
+      "in the census of the tribe of Dan",
+      "de"
+    ],
+    [
+      "mispar hapekudim lemateh Dan",
+      "the number registered for the tribe of Dan",
+      "he"
+    ],
+    [
+      "iye tí wọ́n kà",
+      "the number they counted",
+      "yo"
+    ],
+    [
+      "Na dis number dem count",
+      "this is the number they counted",
+      "pcm"
+    ]
+  ],
+  "40": [
+    [
+      "livnei Asher toldotam lemishpechotam leveit avotam",
+      "the descendants of Asher, by generation, family, and ancestral household",
+      "he"
+    ],
+    [
+      "Dem count Asher men wey fit go fight",
+      "they counted the men of Asher who could serve in battle",
+      "pcm"
+    ],
+    [
+      "Wọ́n ka àwọn ọkùnrin ẹ̀yà Asher tó lè jagun",
+      "they counted the men of Asher who could go to war",
+      "yo"
+    ],
+    [
+      "Gezählt wurden die wehrfähigen Männer von Asher",
+      "the men of Asher fit for military service were counted",
+      "de"
+    ]
+  ],
+  "41": [
+    [
+      "bei der Zählung des Stammes Asher",
+      "in the census of the tribe of Asher",
+      "de"
+    ],
+    [
+      "mispar hapekudim lemateh Asher",
+      "the number registered for the tribe of Asher",
+      "he"
+    ],
+    [
+      "iye tí wọ́n kà",
+      "the number they counted",
+      "yo"
+    ],
+    [
+      "Na dis number dem count",
+      "this is the number they counted",
+      "pcm"
+    ]
+  ],
+  "42": [
+    [
+      "livnei Naftali toldotam lemishpechotam leveit avotam",
+      "the descendants of Naphtali, by generation, family, and ancestral household",
+      "he"
+    ],
+    [
+      "Dem count Naphtali men wey fit go fight",
+      "they counted the men of Naphtali who could serve in battle",
+      "pcm"
+    ],
+    [
+      "Wọ́n ka àwọn ọkùnrin ẹ̀yà Naphtali tó lè jagun",
+      "they counted the men of Naphtali who could go to war",
+      "yo"
+    ],
+    [
+      "Gezählt wurden die wehrfähigen Männer von Naphtali",
+      "the men of Naphtali fit for military service were counted",
+      "de"
+    ]
+  ],
+  "43": [
+    [
+      "bei der Zählung des Stammes Naphtali",
+      "in the census of the tribe of Naphtali",
+      "de"
+    ],
+    [
+      "mispar hapekudim lemateh Naftali",
+      "the number registered for the tribe of Naphtali",
+      "he"
+    ],
+    [
+      "iye tí wọ́n kà",
+      "the number they counted",
+      "yo"
+    ],
+    [
+      "Na dis number dem count",
+      "this is the number they counted",
+      "pcm"
+    ]
+  ],
+  "44": [
+    [
+      "ndị isi ebo iri na abụọ",
+      "the twelve tribal leaders",
+      "ig"
+    ],
+    [
+      "Moshe veAharon unesiei Yisrael shneim asar ish",
+      "Moses, Aaron, and Israel’s twelve leaders",
+      "he"
+    ],
+    [
+      "Twelve leaders help dem count everybody",
+      "twelve leaders helped them take the count",
+      "pcm"
+    ],
+    [
+      "Olórí méjìlá bá wọn ṣe ìkànìyàn",
+      "twelve leaders took the census with them",
+      "yo"
+    ],
+    [
+      "Zwölf Stammesführer halfen bei der Zählung",
+      "twelve tribal leaders helped with the count",
+      "de"
+    ]
+  ],
+  "45": [
+    [
+      "miben esrim shanah vamalah kol yotze tzava",
+      "from twenty years old onward, everyone able to serve",
+      "he"
+    ],
+    [
+      "Dem count men wey fit serve",
+      "they counted men able to serve",
+      "pcm"
+    ],
+    [
+      "Wọ́n ka àwọn ọkùnrin tó lè jagun",
+      "they counted the men who could go to war",
+      "yo"
+    ],
+    [
+      "Die zum Kriegsdienst fähigen Männer wurden gezählt",
+      "the men who could go to war were counted",
+      "de"
+    ]
+  ],
+  "46": [
+    [
+      "Di ful kount",
+      "the full count",
+      "jam"
+    ],
+    [
+      "shesh meot elef ushloshet alafim vachamesh meot vachamishim",
+      "six hundred three thousand five hundred fifty",
+      "he"
+    ],
+    [
+      "Na di total of everybody wey dem count",
+      "that is the total of everyone counted",
+      "pcm"
+    ],
+    [
+      "Èyí ni iye gbogbo àwọn tí wọ́n kà",
+      "this is the total number counted",
+      "yo"
+    ],
+    [
+      "Das war die Gesamtzahl der Gemusterten",
+      "that was the total number registered",
+      "de"
+    ]
+  ],
+  "47": [
+    [
+      "les autres",
+      "the others",
+      "fr"
+    ],
+    [
+      "vehaleviyim lemateh avotam lo hotpakdu betocham",
+      "the Levites were not registered among them by ancestral tribe",
+      "he"
+    ],
+    [
+      "Dem no count Levi join dem",
+      "they did not count Levi with them",
+      "pcm"
+    ],
+    [
+      "Wọn kò ka àwọn ọmọ Léfì mọ́ wọn",
+      "they did not count the Levites with them",
+      "yo"
+    ],
+    [
+      "Die Leviten wurden dabei nicht mitgezählt",
+      "the Levites were not counted with them",
+      "de"
+    ]
+  ],
+  "48": [
+    [
+      "le dijo a Moisés",
+      "told Moses",
+      "es"
+    ],
+    [
+      "vayedabber Adonai el Moshe lemor",
+      "the LORD spoke to Moses, saying",
+      "he"
+    ],
+    [
+      "Na wetin God tell Moses",
+      "that is what God told Moses",
+      "pcm"
+    ],
+    [
+      "Olúwa ló sọ fún Mósè",
+      "the LORD told Moses",
+      "yo"
+    ],
+    [
+      "Der HERR sprach zu Mose",
+      "the LORD spoke to Moses",
+      "de"
+    ]
+  ],
+  "49": [
+    [
+      "ƙabilar Lawi",
+      "the tribe of Levi",
+      "ha"
+    ],
+    [
+      "ach et mateh Levi lo tifkod",
+      "do not register the tribe of Levi",
+      "he"
+    ],
+    [
+      "Leave Levi out of di count",
+      "leave Levi out of the count",
+      "pcm"
+    ],
+    [
+      "Ẹ má ka ẹ̀yà Léfì mọ́ wọn",
+      "do not count the tribe of Levi with them",
+      "yo"
+    ],
+    [
+      "Zählt den Stamm Levi nicht mit",
+      "do not count the tribe of Levi with them",
+      "de"
+    ]
+  ],
+  "50": [
+    [
+      "hafked et haleviyim al mishkan haedut",
+      "put the Levites over the Tabernacle of the Testimony",
+      "he"
+    ],
+    [
+      "Levites go carry am and care for am",
+      "the Levites will carry it and look after it",
+      "pcm"
+    ],
+    [
+      "Àwọn ọmọ Léfì yóò gbé e yóò sì tọ́jú rẹ̀",
+      "the Levites will carry it and take care of it",
+      "yo"
+    ],
+    [
+      "Die Leviten tragen und betreuen das Zelt",
+      "the Levites carry and look after the tent",
+      "de"
+    ]
+  ],
+  "51": [
+    [
+      "yoridu oto haleviyim uvechanot hamishkan yakimu oto",
+      "the Levites take it down and set it up when it comes to rest",
+      "he"
+    ],
+    [
+      "Levites go take am down set am up",
+      "the Levites take it down and set it up",
+      "pcm"
+    ],
+    [
+      "Àwọn ọmọ Léfì yóò tú u wọn ó sì gbé e kalẹ̀",
+      "the Levites will take it down and set it up",
+      "yo"
+    ],
+    [
+      "Die Leviten bauen es ab und wieder auf",
+      "the Levites take it down and put it up again",
+      "de"
+    ]
+  ],
+  "52": [
+    [
+      "sansanoninsu",
+      "their own camps",
+      "ha"
+    ],
+    [
+      "ish al machanehu veish al diglo letzivotam",
+      "each man by his own camp and banner according to their divisions",
+      "he"
+    ],
+    [
+      "Make each man camp with im unit",
+      "have each man camp with his unit",
+      "pcm"
+    ],
+    [
+      "Kí ẹnìkọ̀ọ̀kan pàgọ́ sí ibùdó tirẹ̀",
+      "have each person pitch a tent in their own camp",
+      "yo"
+    ],
+    [
+      "Jeder lagert bei seiner eigenen Abteilung",
+      "each person camps with their own division",
+      "de"
+    ]
+  ],
+  "53": [
+    [
+      "kuzunguka",
+      "around",
+      "sw"
+    ],
+    [
+      "vehaleviyim yachanu saviv lemishkan haedut",
+      "the Levites camp around the Tabernacle of the Testimony",
+      "he"
+    ],
+    [
+      "Levites go camp round di Tabernacle",
+      "the Levites will camp around the Tabernacle",
+      "pcm"
+    ],
+    [
+      "Àwọn ọmọ Léfì yóò pàgọ́ yí àgọ́ náà ká",
+      "the Levites will camp around the tent",
+      "yo"
+    ],
+    [
+      "Die Leviten lagern rings um das Heiligtum",
+      "the Levites camp around the sanctuary",
+      "de"
+    ]
+  ],
+  "54": [
+    [
+      "evriting",
+      "everything",
+      "jam"
+    ],
+    [
+      "vayaasu benei Yisrael kechol asher tzivah Adonai",
+      "the Israelites did everything the LORD commanded",
+      "he"
+    ],
+    [
+      "Dem do everything God tell Moses",
+      "they did everything God told Moses",
+      "pcm"
+    ],
+    [
+      "Wọ́n ṣe gbogbo ohun tí Olúwa pàṣẹ",
+      "they did everything the LORD commanded",
+      "yo"
+    ],
+    [
+      "Sie taten alles was der HERR befahl",
+      "they did everything the LORD commanded",
+      "de"
+    ]
+  ]
+};
 const books={
  GEN:{name:"Genesis",count:50,position:"01",chapters:chapterMeta,glosses:verseGlosses},
  EXO:{name:"Exodus",count:40,position:"02",chapters:{1:{title:"Israel in Egypt",verses:exodusFirst},2:{title:"Moses in Egypt and Midian",verses:exodusSecond},3:{title:"The Burning Bush",verses:exodusThird},4:{title:"Moses Returns to Egypt",verses:exodusFourth},5:{title:"Bricks Without Straw",verses:exodusFifth},6:{title:"God Reaffirms His Promise",verses:exodusSixth},7:{title:"The Nile Turns to Blood",verses:exodusSeventh},8:{title:"Frogs, Lice, and Swarms",verses:exodusEighth},9:{title:"Livestock, Boils, and Hail",verses:exodusNinth},10:{title:"Locusts and Darkness",verses:exodusTenth},11:{title:"The Final Plague Announced",verses:exodusEleventh},12:{title:"Passover and the Exodus",verses:exodusTwelfth},13:{title:"Remembering the Exodus",verses:exodusThirteenth},14:{title:"Through the Sea",verses:exodusFourteenth},15:{title:"The Song at the Sea",verses:exodusFifteenth},16:{title:"Bread in the Wilderness",verses:exodusSixteenth},17:{title:"Water from the Rock",verses:exodusSeventeenth,inReview:false},18:{title:"Jethro Gives Counsel",verses:exodusEighteenth,inReview:false},19:{title:"At Mount Sinai",verses:exodusNineteenth,inReview:false},20:{title:"The Ten Words",verses:exodusTwentieth,inReview:false},21:{title:"Laws of Servants and Restitution",verses:exodusTwentyFirst,inReview:false},22:{title:"Property, Justice, and Mercy",verses:exodusTwentySecond,inReview:false},23:{title:"Justice, Sabbath, and the Promised Way",verses:exodusTwentyThird,inReview:false},24:{title:"Covenant on Sinai",verses:exodusTwentyFourth,inReview:false},25:{title:"Ark, Table, and Lampstand",verses:exodusTwentyFifth,inReview:false},26:{title:"Curtains and Frames of the Tabernacle",verses:exodusTwentySixth,inReview:false},27:{title:"Altar and Courtyard",verses:exodusTwentySeventh,inReview:false},28:{title:"Priestly Garments",verses:exodusTwentyEighth,inReview:false},29:{title:"Priestly Consecration and Daily Offerings",verses:exodusTwentyNinth,inReview:false},30:{title:"Incense Altar, Ransom, and Anointing Oil",verses:exodusThirtieth,inReview:false},31:{title:"Tabernacle Artisans and Sabbath Covenant",verses:exodusThirtyFirst,inReview:false},32:{title:"Golden Calf and Moses Intercession",verses:exodusThirtySecond,inReview:false},33:{title:"The Presence and the Glory",verses:exodusThirtyThird,inReview:false},34:{title:"Renewed Covenant and Radiant Face",verses:exodusThirtyFourth,inReview:false},35:{title:"Willing Offerings and Skilled Hands",verses:exodusThirtyFifth,inReview:false},36:{title:"The Tabernacle Takes Shape",verses:exodusThirtySixth,inReview:false},37:{title:"The Ark, Table, Lampstand, and Altar",verses:exodusThirtySeventh,inReview:false},38:{title:"The Altar, Courtyard, and Materials",verses:exodusThirtyEighth,inReview:false},39:{title:"Priestly Garments and Finished Work",verses:exodusThirtyNinth,inReview:false},40:{title:"The Glory Fills the Tabernacle",verses:exodusFortieth,inReview:false}},glosses:{...exodusVerseGlosses,2:exodusSecondGlosses,3:exodusThirdGlosses,4:exodusFourthGlosses,5:exodusFifthGlosses,6:exodusSixthGlosses,7:exodusSeventhGlosses,8:exodusEighthGlosses,9:exodusNinthGlosses,10:exodusTenthGlosses,11:exodusEleventhGlosses,12:exodusTwelfthGlosses,13:exodusThirteenthGlosses,14:exodusFourteenthGlosses,15:exodusFifteenthGlosses,16:exodusSixteenthGlosses,17:exodusSeventeenthGlosses,18:exodusEighteenthGlosses,19:exodusNineteenthGlosses,20:exodusTwentiethGlosses,21:exodusTwentyFirstGlosses,22:exodusTwentySecondGlosses,23:exodusTwentyThirdGlosses,24:exodusTwentyFourthGlosses,25:exodusTwentyFifthGlosses,26:exodusTwentySixthGlosses,27:exodusTwentySeventhGlosses,28:exodusTwentyEighthGlosses,29:exodusTwentyNinthGlosses,30:exodusThirtiethGlosses,31:exodusThirtyFirstGlosses,32:exodusThirtySecondGlosses,33:exodusThirtyThirdGlosses,34:exodusThirtyFourthGlosses,35:exodusThirtyFifthGlosses,36:exodusThirtySixthGlosses,37:exodusThirtySeventhGlosses,38:exodusThirtyEighthGlosses,39:exodusThirtyNinthGlosses,40:exodusFortiethGlosses}},
- LEV:{name:"Leviticus",count:27,position:"03",chapters:{1:{title:"Burnt Offerings",verses:leviticusFirst,inReview:false},2:{title:"Grain Offerings",verses:leviticusSecond,inReview:false},3:{title:"Peace Offerings",verses:leviticusThird,inReview:false},4:{title:"Sin Offerings",verses:leviticusFourth,inReview:false},5:{title:"Sin and Guilt Offerings",verses:leviticusFifth,inReview:false},6:{title:"Offerings and Restitution",verses:leviticusSixth,inReview:false},7:{title:"The Priests’ Portions",verses:leviticusSeventh,inReview:false},8:{title:"Aaron and His Sons Are Ordained",verses:leviticusEighth,inReview:false},9:{title:"The LORD’s Glory Appears",verses:leviticusNinth,inReview:false},10:{title:"Nadab and Abihu",verses:leviticusTenth,inReview:false},11:{title:"Clean and Unclean Animals",verses:leviticusEleventh,inReview:false},12:{title:"Purification After Childbirth",verses:leviticusTwelfth,inReview:false},13:{title:"Skin Conditions and Mildew",verses:leviticusThirteenth,inReview:false},14:{title:"Cleansing People and Houses",verses:leviticusFourteenth,inReview:false},15:{title:"Ritual Purity and Bodily Discharges",verses:leviticusFifteenth,inReview:false},16:{title:"The Day of Atonement",verses:leviticusSixteenth,inReview:false},17:{title:"Offerings and the Life in the Blood",verses:leviticusSeventeenth,inReview:false},18:{title:"Boundaries for Israel",verses:leviticusEighteenth,inReview:false},19:{title:"Holiness and Love for Your Neighbor",verses:leviticusNineteenth,inReview:false},20:{title:"Holiness and Its Boundaries",verses:leviticusTwentieth,inReview:false},21:{title:"Holiness for the Priests",verses:leviticusTwentyFirst,inReview:false},22:{title:"Sacred Food and Acceptable Offerings",verses:leviticusTwentySecond,inReview:false},23:{title:"The Appointed Festivals",verses:leviticusTwentyThird,inReview:false},24:{title:"The Lamps, the Bread, and One Law",verses:leviticusTwentyFourth,inReview:false},25:{title:"The Sabbath Year and Jubilee",verses:leviticusTwentyFifth,inReview:false},26:{title:"Blessings, Warnings, and the Covenant",verses:leviticusTwentySixth,inReview:false},27:{title:"Vows, Dedications, and Tithes",verses:leviticusTwentySeventh,inReview:false}},glosses:{1:leviticusFirstGlosses,2:leviticusSecondGlosses,3:leviticusThirdGlosses,4:leviticusFourthGlosses,5:leviticusFifthGlosses,6:leviticusSixthGlosses,7:leviticusSeventhGlosses,8:leviticusEighthGlosses,9:leviticusNinthGlosses,10:leviticusTenthGlosses,11:leviticusEleventhGlosses,12:leviticusTwelfthGlosses,13:leviticusThirteenthGlosses,14:leviticusFourteenthGlosses,15:leviticusFifteenthGlosses,16:leviticusSixteenthGlosses,17:leviticusSeventeenthGlosses,18:leviticusEighteenthGlosses,19:leviticusNineteenthGlosses,20:leviticusTwentiethGlosses,21:leviticusTwentyFirstGlosses,22:leviticusTwentySecondGlosses,23:leviticusTwentyThirdGlosses,24:leviticusTwentyFourthGlosses,25:leviticusTwentyFifthGlosses,26:leviticusTwentySixthGlosses,27:leviticusTwentySeventhGlosses}}
+ LEV:{name:"Leviticus",count:27,position:"03",chapters:{1:{title:"Burnt Offerings",verses:leviticusFirst,inReview:false},2:{title:"Grain Offerings",verses:leviticusSecond,inReview:false},3:{title:"Peace Offerings",verses:leviticusThird,inReview:false},4:{title:"Sin Offerings",verses:leviticusFourth,inReview:false},5:{title:"Sin and Guilt Offerings",verses:leviticusFifth,inReview:false},6:{title:"Offerings and Restitution",verses:leviticusSixth,inReview:false},7:{title:"The Priests’ Portions",verses:leviticusSeventh,inReview:false},8:{title:"Aaron and His Sons Are Ordained",verses:leviticusEighth,inReview:false},9:{title:"The LORD’s Glory Appears",verses:leviticusNinth,inReview:false},10:{title:"Nadab and Abihu",verses:leviticusTenth,inReview:false},11:{title:"Clean and Unclean Animals",verses:leviticusEleventh,inReview:false},12:{title:"Purification After Childbirth",verses:leviticusTwelfth,inReview:false},13:{title:"Skin Conditions and Mildew",verses:leviticusThirteenth,inReview:false},14:{title:"Cleansing People and Houses",verses:leviticusFourteenth,inReview:false},15:{title:"Ritual Purity and Bodily Discharges",verses:leviticusFifteenth,inReview:false},16:{title:"The Day of Atonement",verses:leviticusSixteenth,inReview:false},17:{title:"Offerings and the Life in the Blood",verses:leviticusSeventeenth,inReview:false},18:{title:"Boundaries for Israel",verses:leviticusEighteenth,inReview:false},19:{title:"Holiness and Love for Your Neighbor",verses:leviticusNineteenth,inReview:false},20:{title:"Holiness and Its Boundaries",verses:leviticusTwentieth,inReview:false},21:{title:"Holiness for the Priests",verses:leviticusTwentyFirst,inReview:false},22:{title:"Sacred Food and Acceptable Offerings",verses:leviticusTwentySecond,inReview:false},23:{title:"The Appointed Festivals",verses:leviticusTwentyThird,inReview:false},24:{title:"The Lamps, the Bread, and One Law",verses:leviticusTwentyFourth,inReview:false},25:{title:"The Sabbath Year and Jubilee",verses:leviticusTwentyFifth,inReview:false},26:{title:"Blessings, Warnings, and the Covenant",verses:leviticusTwentySixth,inReview:false},27:{title:"Vows, Dedications, and Tithes",verses:leviticusTwentySeventh,inReview:false}},glosses:{1:leviticusFirstGlosses,2:leviticusSecondGlosses,3:leviticusThirdGlosses,4:leviticusFourthGlosses,5:leviticusFifthGlosses,6:leviticusSixthGlosses,7:leviticusSeventhGlosses,8:leviticusEighthGlosses,9:leviticusNinthGlosses,10:leviticusTenthGlosses,11:leviticusEleventhGlosses,12:leviticusTwelfthGlosses,13:leviticusThirteenthGlosses,14:leviticusFourteenthGlosses,15:leviticusFifteenthGlosses,16:leviticusSixteenthGlosses,17:leviticusSeventeenthGlosses,18:leviticusEighteenthGlosses,19:leviticusNineteenthGlosses,20:leviticusTwentiethGlosses,21:leviticusTwentyFirstGlosses,22:leviticusTwentySecondGlosses,23:leviticusTwentyThirdGlosses,24:leviticusTwentyFourthGlosses,25:leviticusTwentyFifthGlosses,26:leviticusTwentySixthGlosses,27:leviticusTwentySeventhGlosses}},
+ NUM:{name:"Numbers",count:36,position:"04",chapters:{1:{title:"The Census in the Sinai Wilderness",verses:numbersFirst,inReview:false}},glosses:{1:numbersFirstGlosses}}
 };
   const matthewChapters={1:matthewChapterOne,2:matthewChapterTwo,3:matthewChapterThree,4:matthewChapterFour,5:matthewChapterFive,6:matthewChapterSix,7:matthewChapterSeven,8:matthewChapterEight,9:matthewChapterNine,10:matthewChapterTen,11:matthewChapterEleven,12:matthewChapterTwelve,13:matthewChapterThirteen,14:matthewChapterFourteen,15:matthewChapterFifteen,16:matthewChapterSixteen,17:matthewChapterSeventeen,18:matthewChapterEighteen,19:matthewChapterNineteen,20:matthewChapterTwenty,21:matthewChapterTwentyOne,22:matthewChapterTwentyTwo,23:matthewChapterTwentyThree,24:matthewChapterTwentyFour,25:matthewChapterTwentyFive,26:matthewChapterTwentySix,27:matthewChapterTwentySeven,28:matthewChapterTwentyEight};
   const markChapters={1:markChapterOne,2:markChapterTwo,3:markChapterThree,4:markChapterFour,5:markChapterFive,6:markChapterSix,7:markChapterSeven,8:markChapterEight,9:markChapterNine,10:markChapterTen,11:markChapterEleven,12:markChapterTwelve,13:markChapterThirteen,14:markChapterFourteen,15:markChapterFifteen,16:markChapterSixteen};
