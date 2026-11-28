@@ -98,7 +98,7 @@ jobs:
             assert.equal(rendered.title, 'Leviticus 13');
             assert.deepEqual(rendered.verses.map(([number]) => number), Array.from({length: 59}, (_, i) => i + 1));
             assert(rendered.verses.every(([, height]) => height > 0));
-            assert.equal(rendered.glosses, 254);
+            assert.equal(rendered.glosses, 271);
             assert.equal(rendered.missing, 0);
             const [x, y] = rendered.point;
             await request(session + '/actions', {actions: [{
@@ -107,7 +107,7 @@ jobs:
             }]});
             assert.equal(await evaluate("return document.querySelector('.verse-gloss:hover')?.title"),
               "the LORD spoke to Moses and Aaron");
-            console.log('Chrome rendered all 59 Leviticus verses and 254 tooltip titles; the hover sample matched.');
+            console.log('Chrome rendered all 59 Leviticus verses and 271 tooltip titles; the hover sample matched.');
           } finally {
             await request(session, undefined, 'DELETE');
           }
