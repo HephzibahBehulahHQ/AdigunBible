@@ -1,0 +1,262 @@
+{
+  "book": "DEU",
+  "chapter": 5,
+  "versesVar": "deuteronomyFifth",
+  "glossesVar": "deuteronomyFifthGlosses",
+  "expectedVerseCount": 33,
+  "status": "passed",
+  "gateVersion": 1,
+  "reviewer": "Codex",
+  "reviewedAt": "2026-11-28",
+  "scriptureReference": "https://ebible.org/eng-web/DEU05.htm",
+  "checks": {
+    "universalVoice": "pass",
+    "scriptureMeaning": "pass",
+    "completenessAndOrder": "pass",
+    "multilingualAccuracy": "pass",
+    "sourceSyntax": "pass",
+    "hoverGlosses": "pass",
+    "readerNavigation": "pass",
+    "readerRendering": "pass"
+  },
+  "verseReviews": {
+    "1": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Moses called all Israel together. “Israel, listen up. Learn the rules and decisions I'm giving you today, and put them into practice.”"
+    },
+    "2": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The LORD our God made a covenant with us at Horeb."
+    },
+    "3": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The LORD made this covenant with us, everyone standing here alive today, rather than with our ancestors."
+    },
+    "4": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The LORD spoke to you face to face on the mountain, from inside the fire."
+    },
+    "5": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "I stood between you and the LORD that day to pass on his words. You were scared of the fire and stayed off the mountain. Here's what he said."
+    },
+    "6": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "“I am the LORD your God. I brought you out of Egypt, out of the place where you were enslaved."
+    },
+    "7": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "You must have no other gods before me."
+    },
+    "8": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Don't carve yourself an idol shaped like anything in heaven above, on earth below, or in the waters beneath the earth."
+    },
+    "9": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Don't bow to those images or serve them. I am the LORD your God, a jealous God. For those who hate me, I bring the consequences of the parents' sin on their children down to the third and fourth generations."
+    },
+    "10": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "But I show faithful love to thousands who love me and keep my commands."
+    },
+    "11": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Don't misuse the name of the LORD your God. The LORD will hold anyone who misuses his name accountable."
+    },
+    "12": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Keep the Sabbath day holy, just as the LORD your God told you."
+    },
+    "13": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "You have six days to get all your work done."
+    },
+    "14": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Day seven is a Sabbath for the LORD your God. No work for you, your son or daughter, your male or female servants, your ox, donkey, or any livestock, or the foreigner living in your town. Your servants get to rest just like you do."
+    },
+    "15": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Remember you were enslaved in Egypt. The LORD your God brought you out with a mighty hand and an outstretched arm. That's why the LORD your God told you to keep the Sabbath."
+    },
+    "16": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Honor your father and mother, just as the LORD your God told you. Then you'll live long and things will go well for you in the land the LORD your God is giving you."
+    },
+    "17": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Don't murder."
+    },
+    "18": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Don't commit adultery."
+    },
+    "19": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Don't steal."
+    },
+    "20": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Don't lie about your neighbor when you give testimony."
+    },
+    "21": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Don't set your heart on your neighbor's wife, house, field, male or female servant, ox, donkey, or anything else that belongs to your neighbor.”"
+    },
+    "22": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The LORD spoke these words in a powerful voice to your whole assembly on the mountain, from the fire, cloud, and thick darkness. He added nothing else. He wrote the words on two stone tablets and handed them to me."
+    },
+    "23": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "When you heard the voice from the darkness while the mountain was ablaze, your tribal leaders and elders all came up to me."
+    },
+    "24": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "You said, “Look, the LORD our God showed us his glory and greatness. We heard his voice from inside the fire. Today we saw that God can speak to a human being and that person can live."
+    },
+    "25": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "But why should we die now? This huge fire will swallow us up. If we hear the LORD our God's voice again, we'll die."
+    },
+    "26": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Who else has heard the living God's voice from inside the fire like we did and lived to tell about it?"
+    },
+    "27": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "You go close and hear everything the LORD our God says. Tell us everything he tells you. We'll listen and do it.”"
+    },
+    "28": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The LORD heard what you said to me. He told me, “I've heard what these people said to you. They were right to say all of it."
+    },
+    "29": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "If only their hearts would stay like this, revering me and always keeping my commands, so life would go well for them and their children forever!"
+    },
+    "30": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Go tell them to head back to their tents."
+    },
+    "31": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "But you, stand here with me. I'll give you all the commands, rules, and decisions to teach them. They are to live by them in the land I'm giving them to take.”"
+    },
+    "32": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "So do exactly what the LORD your God commanded you. Stay on course, without veering right or left."
+    },
+    "33": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Follow the whole path the LORD your God laid out for you. Then you'll live, things will go well for you, and you'll live long in the land you're going to take."
+    }
+  },
+  "visualReview": {
+    "reviewer": "Codex",
+    "reviewedAt": "2026-11-28",
+    "browser": "Local headless Chrome",
+    "reference": "https://github.com/HephzibahBehulahHQ/AdigunBible/commit/6f137458ee4486f5a39f01c20fb58e503b448921",
+    "coverage": "Selected Deuteronomy and opened chapter 5 from the chapter picker. Chrome verified 33 ordered, laid-out verses and 150 nonempty tooltip titles. Pointer hover on the Jamaican Patois phrase in verse 1 returned its contextual gloss. The release audit verified the generated hover markup for all 150 phrases."
+  }
+}
