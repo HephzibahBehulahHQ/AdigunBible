@@ -24,7 +24,7 @@
 </section>
 <main class="layout">
 <aside class="sidebar" aria-label="Book and chapter navigation">
-<div class="sidecard"><div class="sidehead"><h2>Scripture</h2><span id="book-position">Book 40 / 66</span></div>
+<div class="sidecard"><div class="sidehead"><h2>Scripture</h2><span id="book-position">Available books</span></div>
 <label for="book-select">Book</label> <select id="book-select"><option value="GEN">Genesis</option><option value="EXO">Exodus</option><option value="LEV">Leviticus</option><option value="NUM">Numbers</option><option value="DEU">Deuteronomy</option><option value="MAT">Matthew</option><option value="MRK">Mark</option><option value="LUK">Luke</option><option value="JHN">John</option></select><div class="bookpill"><div class="bookicon">✦</div><div><strong id="book-name">Genesis</strong></div></div>
 <p class="mobilechap">Choose a chapter</p><div class="chaptergrid" id="chapter-grid" aria-label="Genesis chapters"></div>
 <div class="sidefoot"><b id="book-summary">Genesis · 50 chapters</b></div>
@@ -109194,7 +109194,18 @@ const books={
   for(const [code,chapterMap] of Object.entries(annotatedChapters)){const meta=gospelMetadata[code];books[code]={...books[code],...meta,chapters:{...books[code]?.chapters,...Object.fromEntries(Object.entries(chapterMap).map(([number,data])=>[number,{title:data.title,inReview:data.inReview,publicationNotice:data.publicationNotice,verses:data.verses.map(verse=>verse.text)}]))}};}
   const bookOrder=Object.keys(books);
 let book="MAT",chapter=1,showSaved=false,font=18;
-const bookSelect=document.getElementById("book-select");bookSelect.value=book;
+const bookSelect=document.getElementById("book-select");
+const canonicalBookNames=["Genesis","Exodus","Leviticus","Numbers","Deuteronomy","Joshua","Judges","Ruth","1 Samuel","2 Samuel","1 Kings","2 Kings","1 Chronicles","2 Chronicles","Ezra","Nehemiah","Esther","Job","Psalms","Proverbs","Ecclesiastes","Song of Solomon","Isaiah","Jeremiah","Lamentations","Ezekiel","Daniel","Hosea","Joel","Amos","Obadiah","Jonah","Micah","Nahum","Habakkuk","Zephaniah","Haggai","Zechariah","Malachi","Matthew","Mark","Luke","John","Acts","Romans","1 Corinthians","2 Corinthians","Galatians","Ephesians","Philippians","Colossians","1 Thessalonians","2 Thessalonians","1 Timothy","2 Timothy","Titus","Philemon","Hebrews","James","1 Peter","2 Peter","1 John","2 John","3 John","Jude","Revelation"];
+const readableBooks=new Map(Object.entries(books)
+  .filter(([, entry]) => Object.keys(entry.chapters ?? {}).length > 0)
+  .map(([code, entry]) => [Number(entry.position), code]));
+bookSelect.replaceChildren(...canonicalBookNames.map((name, index) => {
+  const code=readableBooks.get(index+1);
+  const option=new Option(code ? name : name+" (unavailable)", code ?? "");
+  option.disabled=!code;
+  return option;
+}));
+bookSelect.value=book;
 const list=document.getElementById("verse-list"),grid=document.getElementById("chapter-grid"),toast=document.getElementById("toast");
 function buildChapterGrid(){
  const current=books[book];
@@ -109210,7 +109221,7 @@ function buildChapterGrid(){
  }
  document.getElementById("book-name").textContent=current.name;
  document.getElementById("book-crumb").textContent=current.name;
- document.getElementById("book-position").textContent="Book "+current.position+" / 66";
+ document.getElementById("book-position").textContent=readableBooks.size+" / 66 books available";
  document.getElementById("book-summary").textContent=current.name+" · "+current.count+" chapters";
 }
 bookSelect.onchange=()=>openChapter(1,bookSelect.value);
