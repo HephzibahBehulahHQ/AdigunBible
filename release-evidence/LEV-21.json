@@ -4,5 +4,196 @@
   "versesVar": "leviticusTwentyFirst",
   "glossesVar": "leviticusTwentyFirstGlosses",
   "expectedVerseCount": 24,
-  "status": "in_review"
+  "status": "passed",
+  "gateVersion": 1,
+  "reviewer": "Codex",
+  "reviewedAt": "2026-11-28",
+  "scriptureReference": "https://ebible.org/eng-web/LEV21.htm",
+  "checks": {
+    "universalVoice": "pass",
+    "scriptureMeaning": "pass",
+    "completenessAndOrder": "pass",
+    "multilingualAccuracy": "pass",
+    "sourceSyntax": "pass",
+    "hoverGlosses": "pass",
+    "readerNavigation": "pass",
+    "readerRendering": "pass"
+  },
+  "verseReviews": {
+    "1": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Moses is told to address Aaron’s sons concerning ritual impurity for the dead."
+    },
+    "2": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The exceptions are his parents, children, and brother."
+    },
+    "3": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "His unmarried virgin sister is also an exception."
+    },
+    "4": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The priest is not to profane himself as a leader among his people."
+    },
+    "5": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Priests may not shave their heads or beard edges or cut their skin."
+    },
+    "6": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Priests keep God’s name sacred because they present his fire offerings."
+    },
+    "7": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Priests are subject to the stated marriage restrictions."
+    },
+    "8": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Israel is to regard priests as holy because they present offerings to the holy LORD."
+    },
+    "9": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The verse states the consequence for a priest’s daughter who profanes herself and her father."
+    },
+    "10": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The anointed high priest may not let his hair hang loose or tear his clothes."
+    },
+    "11": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The high priest avoids contact with the dead even for his parents."
+    },
+    "12": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The high priest may not depart from or profane the sanctuary because he has been anointed."
+    },
+    "13": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The high priest is to marry a virgin."
+    },
+    "14": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The high priest is to marry a virgin from his people and avoid the named categories."
+    },
+    "15": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The high priest is not to profane his offspring, for the LORD sanctifies him."
+    },
+    "16": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The LORD speaks to Moses again."
+    },
+    "17": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The specified physical conditions bar Aaron’s descendants from presenting sacred food."
+    },
+    "18": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The first list includes blindness, walking impairment, and the specified physical differences."
+    },
+    "19": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "A broken hand or foot is included."
+    },
+    "20": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The list continues with conditions affecting the back, stature, eye, skin, and testicles."
+    },
+    "21": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Aaron’s descendants with the specified conditions may not present the fire offerings."
+    },
+    "22": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "They may eat from both the most holy and holy portions."
+    },
+    "23": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "They may not approach the curtain or altar and so profane the sanctuary."
+    },
+    "24": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Moses relays the instructions to Aaron, his sons, and Israel."
+    }
+  },
+  "visualReview": {
+    "reviewer": "Codex",
+    "reviewedAt": "2026-11-28",
+    "browser": "Headless Chrome on GitHub Actions",
+    "reference": "https://github.com/HephzibahBehulahHQ/AdigunBible/actions/runs/46166679596",
+    "coverage": "Selected Leviticus and opened chapter 21. Verified 24 ordered verses with layout, 114 nonempty tooltip titles, and a matching pointer-hover sample in verse 1."
+  }
 }
