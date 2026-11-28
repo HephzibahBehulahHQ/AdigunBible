@@ -1,0 +1,654 @@
+{
+  "book": "NUM",
+  "chapter": 7,
+  "versesVar": "numbersSeventh",
+  "glossesVar": "numbersSeventhGlosses",
+  "expectedVerseCount": 89,
+  "status": "passed",
+  "gateVersion": 1,
+  "reviewer": "Codex",
+  "reviewedAt": "2026-11-28",
+  "scriptureReference": "https://ebible.org/eng-web/NUM07.htm",
+  "checks": {
+    "universalVoice": "pass",
+    "scriptureMeaning": "pass",
+    "completenessAndOrder": "pass",
+    "multilingualAccuracy": "pass",
+    "sourceSyntax": "pass",
+    "hoverGlosses": "pass",
+    "readerNavigation": "pass",
+    "readerRendering": "pass"
+  },
+  "verseReviews": {
+    "1": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Moses finishes, anoints, and consecrates the Tabernacle, altar, and their furnishings."
+    },
+    "2": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The tribal and paternal household leaders who were in charge of the census bring offerings."
+    },
+    "3": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The leaders give six covered wagons and twelve oxen before the LORD."
+    },
+    "4": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The LORD speaks to Moses."
+    },
+    "5": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Moses is to accept the gifts and assign them to the Levites according to their work."
+    },
+    "6": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Moses gives the wagons and oxen to the Levites."
+    },
+    "7": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Gershon’s descendants receive two wagons and four oxen."
+    },
+    "8": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Merari’s descendants receive four wagons and eight oxen under Ithamar."
+    },
+    "9": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Kohath’s descendants receive none because they carry the holy objects on their shoulders."
+    },
+    "10": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The leaders present the dedication offerings before the altar on the day of its anointing."
+    },
+    "11": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The LORD directs each leader to present his altar dedication offering on a separate day."
+    },
+    "12": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Day 1: Nahshon son of Amminadab presents the offering for Judah."
+    },
+    "13": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The silver platter weighs 130 shekels and the bowl weighs 70. Both hold fine flour with oil for the grain offering."
+    },
+    "14": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "One gold ladle weighs ten shekels and holds incense."
+    },
+    "15": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The burnt offering is one young bull, one ram, and one year-old male lamb."
+    },
+    "16": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The sin offering is a male goat."
+    },
+    "17": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The peace offering of Nahshon son of Amminadab is two cattle, five rams, five male goats, and five year-old male lambs."
+    },
+    "18": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Day 2: Nethanel son of Zuar presents the offering for Issachar."
+    },
+    "19": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The silver platter weighs 130 shekels and the bowl weighs 70. Both hold fine flour with oil for the grain offering."
+    },
+    "20": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "One gold ladle weighs ten shekels and holds incense."
+    },
+    "21": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The burnt offering is one young bull, one ram, and one year-old male lamb."
+    },
+    "22": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The sin offering is a male goat."
+    },
+    "23": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The peace offering of Nethanel son of Zuar is two cattle, five rams, five male goats, and five year-old male lambs."
+    },
+    "24": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Day 3: Eliab son of Helon presents the offering for Zebulun."
+    },
+    "25": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The silver platter weighs 130 shekels and the bowl weighs 70. Both hold fine flour with oil for the grain offering."
+    },
+    "26": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "One gold ladle weighs ten shekels and holds incense."
+    },
+    "27": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The burnt offering is one young bull, one ram, and one year-old male lamb."
+    },
+    "28": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The sin offering is a male goat."
+    },
+    "29": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The peace offering of Eliab son of Helon is two cattle, five rams, five male goats, and five year-old male lambs."
+    },
+    "30": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Day 4: Elizur son of Shedeur presents the offering for Reuben."
+    },
+    "31": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The silver platter weighs 130 shekels and the bowl weighs 70. Both hold fine flour with oil for the grain offering."
+    },
+    "32": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "One gold ladle weighs ten shekels and holds incense."
+    },
+    "33": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The burnt offering is one young bull, one ram, and one year-old male lamb."
+    },
+    "34": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The sin offering is a male goat."
+    },
+    "35": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The peace offering of Elizur son of Shedeur is two cattle, five rams, five male goats, and five year-old male lambs."
+    },
+    "36": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Day 5: Shelumiel son of Zurishaddai presents the offering for Simeon."
+    },
+    "37": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The silver platter weighs 130 shekels and the bowl weighs 70. Both hold fine flour with oil for the grain offering."
+    },
+    "38": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "One gold ladle weighs ten shekels and holds incense."
+    },
+    "39": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The burnt offering is one young bull, one ram, and one year-old male lamb."
+    },
+    "40": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The sin offering is a male goat."
+    },
+    "41": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The peace offering of Shelumiel son of Zurishaddai is two cattle, five rams, five male goats, and five year-old male lambs."
+    },
+    "42": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Day 6: Eliasaph son of Deuel presents the offering for Gad."
+    },
+    "43": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The silver platter weighs 130 shekels and the bowl weighs 70. Both hold fine flour with oil for the grain offering."
+    },
+    "44": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "One gold ladle weighs ten shekels and holds incense."
+    },
+    "45": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The burnt offering is one young bull, one ram, and one year-old male lamb."
+    },
+    "46": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The sin offering is a male goat."
+    },
+    "47": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The peace offering of Eliasaph son of Deuel is two cattle, five rams, five male goats, and five year-old male lambs."
+    },
+    "48": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Day 7: Elishama son of Ammihud presents the offering for Ephraim."
+    },
+    "49": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The silver platter weighs 130 shekels and the bowl weighs 70. Both hold fine flour with oil for the grain offering."
+    },
+    "50": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "One gold ladle weighs ten shekels and holds incense."
+    },
+    "51": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The burnt offering is one young bull, one ram, and one year-old male lamb."
+    },
+    "52": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The sin offering is a male goat."
+    },
+    "53": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The peace offering of Elishama son of Ammihud is two cattle, five rams, five male goats, and five year-old male lambs."
+    },
+    "54": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Day 8: Gamaliel son of Pedahzur presents the offering for Manasseh."
+    },
+    "55": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The silver platter weighs 130 shekels and the bowl weighs 70. Both hold fine flour with oil for the grain offering."
+    },
+    "56": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "One gold ladle weighs ten shekels and holds incense."
+    },
+    "57": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The burnt offering is one young bull, one ram, and one year-old male lamb."
+    },
+    "58": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The sin offering is a male goat."
+    },
+    "59": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The peace offering of Gamaliel son of Pedahzur is two cattle, five rams, five male goats, and five year-old male lambs."
+    },
+    "60": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Day 9: Abidan son of Gideoni presents the offering for Benjamin."
+    },
+    "61": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The silver platter weighs 130 shekels and the bowl weighs 70. Both hold fine flour with oil for the grain offering."
+    },
+    "62": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "One gold ladle weighs ten shekels and holds incense."
+    },
+    "63": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The burnt offering is one young bull, one ram, and one year-old male lamb."
+    },
+    "64": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The sin offering is a male goat."
+    },
+    "65": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The peace offering of Abidan son of Gideoni is two cattle, five rams, five male goats, and five year-old male lambs."
+    },
+    "66": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Day 10: Ahiezer son of Ammishaddai presents the offering for Dan."
+    },
+    "67": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The silver platter weighs 130 shekels and the bowl weighs 70. Both hold fine flour with oil for the grain offering."
+    },
+    "68": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "One gold ladle weighs ten shekels and holds incense."
+    },
+    "69": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The burnt offering is one young bull, one ram, and one year-old male lamb."
+    },
+    "70": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The sin offering is a male goat."
+    },
+    "71": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The peace offering of Ahiezer son of Ammishaddai is two cattle, five rams, five male goats, and five year-old male lambs."
+    },
+    "72": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Day 11: Pagiel son of Ochran presents the offering for Asher."
+    },
+    "73": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The silver platter weighs 130 shekels and the bowl weighs 70. Both hold fine flour with oil for the grain offering."
+    },
+    "74": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "One gold ladle weighs ten shekels and holds incense."
+    },
+    "75": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The burnt offering is one young bull, one ram, and one year-old male lamb."
+    },
+    "76": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The sin offering is a male goat."
+    },
+    "77": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The peace offering of Pagiel son of Ochran is two cattle, five rams, five male goats, and five year-old male lambs."
+    },
+    "78": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Day 12: Ahira son of Enan presents the offering for Naphtali."
+    },
+    "79": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The silver platter weighs 130 shekels and the bowl weighs 70. Both hold fine flour with oil for the grain offering."
+    },
+    "80": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "One gold ladle weighs ten shekels and holds incense."
+    },
+    "81": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The burnt offering is one young bull, one ram, and one year-old male lamb."
+    },
+    "82": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The sin offering is a male goat."
+    },
+    "83": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The peace offering of Ahira son of Enan is two cattle, five rams, five male goats, and five year-old male lambs."
+    },
+    "84": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The altar dedication includes twelve silver platters, twelve silver bowls, and twelve gold ladles."
+    },
+    "85": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The silver vessels at 130 and 70 shekels respectively total 2,400 sanctuary shekels."
+    },
+    "86": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The twelve gold ladles hold incense and total 120 sanctuary shekels, ten each."
+    },
+    "87": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The totals are twelve bulls, twelve rams, and twelve year-old male lambs for the burnt offering with grain offerings, and twelve male goats for the sin offering."
+    },
+    "88": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The peace offering totals are twenty-four bulls, sixty rams, sixty male goats, and sixty year-old male lambs."
+    },
+    "89": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "At the Tent of Meeting, Moses hears the LORD from above the Ark’s mercy seat, between the two cherubim."
+    }
+  },
+  "visualReview": {
+    "reviewer": "Codex",
+    "reviewedAt": "2026-11-28",
+    "browser": "Headless Chrome on GitHub Actions",
+    "reference": "https://github.com/HephzibahBehulahHQ/AdigunBible/actions/runs/46172894420",
+    "coverage": "Selected Numbers and opened chapter 7. Chrome verified 89 ordered, laid-out verses and 374 nonempty tooltip titles. Pointer hover on the French phrase in verse 1 returned its contextual gloss. The release audit verified the generated hover markup for all 374 phrases."
+  }
+}
