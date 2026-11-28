@@ -1,0 +1,8 @@
+{
+  "book": "NUM",
+  "chapter": 23,
+  "versesVar": "numbersTwentyThird",
+  "glossesVar": "numbersTwentyThirdGlosses",
+  "expectedVerseCount": 30,
+  "status": "in_review"
+}
