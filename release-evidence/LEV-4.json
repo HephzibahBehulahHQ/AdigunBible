@@ -1,0 +1,283 @@
+{
+  "book": "LEV",
+  "chapter": 4,
+  "versesVar": "leviticusFourth",
+  "glossesVar": "leviticusFourthGlosses",
+  "expectedVerseCount": 35,
+  "status": "passed",
+  "gateVersion": 1,
+  "reviewer": "Codex",
+  "reviewedAt": "2026-11-28",
+  "scriptureReference": "https://ebible.org/eng-web/LEV04.htm",
+  "languageReferences": {
+    "yo": "https://ebible.org/yor/LEV04.htm",
+    "de": "https://www.bibleserver.com/LUT/3.Mose4",
+    "he": "https://mechon-mamre.org/p/pt/pt0304.htm",
+    "fr": "https://www.aelf.org/bible/Lv/4"
+  },
+  "checks": {
+    "universalVoice": "pass",
+    "scriptureMeaning": "pass",
+    "completenessAndOrder": "pass",
+    "multilingualAccuracy": "pass",
+    "sourceSyntax": "pass",
+    "hoverGlosses": "pass",
+    "readerNavigation": "pass",
+    "readerRendering": "pass"
+  },
+  "verseReviews": {
+    "1": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The LORD speaks to Moses."
+    },
+    "2": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Moses is told to address Israel about unintentional violations of the LORD’s commands."
+    },
+    "3": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The anointed priest who brings guilt on the people brings a flawless young bull for his sin."
+    },
+    "4": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The bull is presented at the tent entrance, the priest lays a hand on it, and it is killed before the LORD."
+    },
+    "5": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The anointed priest takes some blood into the meeting tent."
+    },
+    "6": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The priest dips his finger in the blood and sprinkles it seven times before the sanctuary veil."
+    },
+    "7": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Blood goes on the incense altar’s horns, and the remainder goes at the base of the burnt-offering altar."
+    },
+    "8": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Remove the fat covering and attached to the innards."
+    },
+    "9": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Remove both kidneys with the fat by the loins and the liver lobe."
+    },
+    "10": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Remove the parts as with the peace-offering bull and burn them on the burnt-offering altar."
+    },
+    "11": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The remaining parts include the hide, flesh, head, legs, innards and dung."
+    },
+    "12": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Burn what remains on wood at the clean ash site outside the camp."
+    },
+    "13": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The assembly bears guilt for a forbidden act even when the violation is hidden from it."
+    },
+    "14": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "When the violation is known, the assembly brings a young bull before the tent."
+    },
+    "15": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The elders lay hands on the bull’s head before the LORD, and the bull is killed there."
+    },
+    "16": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The anointed priest brings some bull’s blood into the tent."
+    },
+    "17": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The priest sprinkles blood seven times before the LORD and before the veil."
+    },
+    "18": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Some blood goes on the inner altar’s horns and the remainder at the base of the burnt-offering altar."
+    },
+    "19": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Remove all the fat and burn it on the altar."
+    },
+    "20": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The same bull rite applies, and the priest makes atonement for the assembly so it is forgiven."
+    },
+    "21": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Burn the assembly’s bull outside the camp as with the first bull."
+    },
+    "22": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "A ruler is guilty when he unknowingly violates a command of the LORD his God."
+    },
+    "23": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Once the ruler learns of the violation, he brings an unblemished male goat."
+    },
+    "24": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The ruler places a hand on the goat and kills it where the burnt offering is killed, before the LORD."
+    },
+    "25": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The priest applies some blood with a finger to the horns and pours the remainder at the base."
+    },
+    "26": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Burn all the fat as with a peace offering. The priest makes atonement and the ruler is forgiven."
+    },
+    "27": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "An ordinary person is guilty for an unwitting violation of a prohibition."
+    },
+    "28": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "When the sin is known, the person brings an unblemished female goat."
+    },
+    "29": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The person lays a hand on the offering and kills it where the burnt offering is killed."
+    },
+    "30": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The priest applies some blood with a finger to the horns and pours the remainder at the base."
+    },
+    "31": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Remove fat as for the peace offering. The priest burns it, makes atonement, and the person is forgiven."
+    },
+    "32": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "A lamb offered for sin must be female and unblemished."
+    },
+    "33": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The person lays a hand on the offering and kills it where the burnt offering is killed."
+    },
+    "34": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The priest applies some blood with a finger to the horns and pours all the remainder at the base."
+    },
+    "35": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The lamb’s fat is removed as for a peace offering. The priest burns it with the LORD’s fire offerings, makes atonement, and the person is forgiven."
+    }
+  },
+  "languageReviewNotes": "Compared Leviticus 4 against the Hebrew and German sources. Revised German glosses for the anointed priest, the sprinkling instructions, the altar horns and base, and the statements of atonement and forgiveness.",
+  "visualReview": {
+    "reviewer": "Codex",
+    "reviewedAt": "2026-11-28",
+    "browser": "Headless Chrome on GitHub Actions",
+    "reference": "https://github.com/HephzibahBehulahHQ/AdigunBible/actions/runs/46159343431",
+    "coverage": "35 visible ordered verses, 158 tooltip titles, and one matching pointer-hover sample."
+  }
+}
