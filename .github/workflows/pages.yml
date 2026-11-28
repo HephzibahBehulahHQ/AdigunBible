@@ -31,7 +31,7 @@ jobs:
             git diff --no-ext-diff --no-renames --name-only -z "origin/$GITHUB_BASE_REF...HEAD" > "$RUNNER_TEMP/adigunbible-pr-files"
             while IFS= read -r -d '' changed; do
               case "$changed" in
-                .github/workflows/pages.yml|.gitignore|scripts/build-legacy-redirect.mjs|scripts/build-product.mjs|scripts/product-access.test.mjs|worker/index.mjs|wrangler.toml|supabase/migrations/??????????????_adigunbible*.sql)
+                .github/workflows/pages.yml|.gitignore|scripts/build-legacy-redirect.mjs|scripts/build-product.mjs|scripts/product-access.test.mjs|studio/index.html|studio/studio.css|studio/studio.js|worker/index.mjs|wrangler.toml|supabase/migrations/??????????????_adigunbible*.sql)
                   ;;
                 *)
                   mode=--pr

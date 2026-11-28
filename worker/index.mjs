@@ -10,8 +10,17 @@ const guestCookieAge = 60 * 60 * 24 * 365;
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    if (request.method === 'GET') {
+    if (['GET', 'HEAD'].includes(request.method)) {
       if (url.pathname === '/') {
+        return env.ASSETS.fetch(new Request(new URL('/studio-assets/', url), request));
+      }
+      if (['/studio-assets/studio.css', '/studio-assets/studio.js'].includes(url.pathname)) {
+        return env.ASSETS.fetch(request);
+      }
+    }
+    if (request.method === 'GET') {
+      if (url.pathname === '/register') {
+        if (await hasSession(request, env)) return redirect('/reader/');
         const expires = await guestExpiry(request, env);
         const expired = expires !== null && expires <= Date.now();
         return landing('register', expired ? 'Your four-minute trial ended. Create an account or sign in to continue.' : '', 200, false, undefined, !expired);
@@ -24,7 +33,7 @@ export default {
       if (await hasSession(request, env)) return redirect('/reader/');
       if (!env.BIBLE_SESSION_SECRET) return landing('register', 'Guest access is temporarily unavailable.', 503);
       const previousExpiry = await guestExpiry(request, env);
-      if (previousExpiry !== null) return redirect(previousExpiry > Date.now() ? '/reader/' : '/');
+      if (previousExpiry !== null) return redirect(previousExpiry > Date.now() ? '/reader/' : '/register');
       const expiry = Date.now() + guestDurationMs;
       const payload = `${expiry}.${crypto.randomUUID()}`;
       const mac = await crypto.subtle.sign('HMAC', await key(env), encoder.encode('guest:' + payload));
@@ -104,7 +113,7 @@ function guestReader(response, milliseconds) {
   return new HTMLRewriter()
     .on('head', { element(head) { head.prepend(script, { html: true }); } })
     .on('body', { element(body) {
-      body.prepend('<aside aria-label="Guest access" style="padding:0.65rem 1rem;background:#1f2937;color:#fff;font:1rem system-ui">Guest access · <span id="adigunbible-trial-clock">4:00</span> remaining · <a style="color:#f9d477" href="/">Create account</a> · <a style="color:#f9d477" href="/sign-in">Sign in</a></aside>', { html: true });
+      body.prepend('<aside aria-label="Guest access" style="padding:0.65rem 1rem;background:#1f2937;color:#fff;font:1rem system-ui">Guest access · <span id="adigunbible-trial-clock">4:00</span> remaining · <a style="color:#f9d477" href="/register">Create account</a> · <a style="color:#f9d477" href="/sign-in">Sign in</a></aside>', { html: true });
     } })
     .on('form[action="/sign-out"]', { element(form) { form.remove(); } })
     .transform(response);
@@ -285,7 +294,7 @@ function landing(intent = 'register', message = '', status = 200, verify = false
   const action = registration ? 'Create account' : 'Sign in';
   const help = registration
     ? 'Already have an account? <a href="/sign-in">Sign in</a>'
-    : 'New to AdigunBible? <a href="/">Create account</a>';
+    : 'New to AdigunBible? <a href="/register">Create account</a>';
   const headers = new Headers({
     'Content-Type': 'text/html; charset=utf-8',
     'Cache-Control': 'no-store',
@@ -294,7 +303,7 @@ function landing(intent = 'register', message = '', status = 200, verify = false
   });
   if (setCookie) headers.set('Set-Cookie', setCookie);
   const form = verify
-    ? `<form method="post" action="/verify-email"><label>Email code<input name="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6,10}" maxlength="10" required></label><button name="intent" value="${intent}">Verify code</button></form><p>Didn't get a code? <a href="${registration ? '/' : '/sign-in'}">Request another</a></p>`
+    ? `<form method="post" action="/verify-email"><label>Email code<input name="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6,10}" maxlength="10" required></label><button name="intent" value="${intent}">Verify code</button></form><p>Didn't get a code? <a href="${registration ? '/register' : '/sign-in'}">Request another</a></p>`
     : `<form method="post" action="/session"><label>Email<input type="email" name="email" required autocomplete="email" maxlength="254"></label><label>AdigunBible password<input type="password" name="password" minlength="12" maxlength="256" autocomplete="${registration ? 'new-password' : 'current-password'}" required></label><button name="intent" value="${intent}">${action}</button></form><p>${help}</p>`;
   const instruction = verify ? 'Enter the one-time code from your email.' : registration ? 'Choose a separate password for AdigunBible. We’ll email you a code to activate your account.' : 'Enter your AdigunBible password. We’ll then email you a fresh sign-in code.';
   return new Response(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AdigunBible</title>

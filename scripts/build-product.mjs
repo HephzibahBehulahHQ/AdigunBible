@@ -6,6 +6,7 @@ const books = ['Matthew', 'Mark', 'Luke', 'John'];
 
 await rm(output, { recursive: true, force: true });
 await mkdir(new URL('reader/', output), { recursive: true });
+await cp(new URL('studio/', repository), new URL('studio-assets/', output), { recursive: true });
 const reader = await readFile(new URL('index.html', repository), 'utf8');
 const signOut = '<form method="post" action="/sign-out" style="padding:1rem"><button type="submit">Sign out of AdigunBible</button></form>';
 await writeFile(new URL('reader/index.html', output), reader.replace('<body>', '<body>' + signOut));
