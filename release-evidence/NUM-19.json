@@ -4,5 +4,182 @@
   "versesVar": "numbersNineteenth",
   "glossesVar": "numbersNineteenthGlosses",
   "expectedVerseCount": 22,
-  "status": "in_review"
+  "status": "passed",
+  "gateVersion": 1,
+  "reviewer": "Codex",
+  "reviewedAt": "2026-11-28",
+  "scriptureReference": "https://ebible.org/eng-web/NUM19.htm",
+  "checks": {
+    "universalVoice": "pass",
+    "scriptureMeaning": "pass",
+    "completenessAndOrder": "pass",
+    "multilingualAccuracy": "pass",
+    "sourceSyntax": "pass",
+    "hoverGlosses": "pass",
+    "readerNavigation": "pass",
+    "readerRendering": "pass"
+  },
+  "verseReviews": {
+    "1": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The LORD speaks to Moses and Aaron."
+    },
+    "2": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Israel brings an unblemished red heifer that has never worn a yoke."
+    },
+    "3": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Eleazar takes the heifer outside camp and it is slaughtered in his sight."
+    },
+    "4": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Eleazar uses his finger to sprinkle blood seven times toward the front of the Tent of Meeting."
+    },
+    "5": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The whole heifer is burned in his sight, including hide, flesh, blood, and dung."
+    },
+    "6": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The priest adds cedar, hyssop, and scarlet to the fire."
+    },
+    "7": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The priest washes his clothes and bathes. He may return to camp but is unclean until evening."
+    },
+    "8": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The person who burns the heifer washes and bathes and remains unclean until evening."
+    },
+    "9": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "A clean person stores the ashes outside the camp in a clean place for Israel’s water of purification."
+    },
+    "10": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The person who collects the ashes washes and remains unclean until evening. The rule applies to Israelites and resident foreigners."
+    },
+    "11": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Contact with a human corpse makes a person unclean for seven days."
+    },
+    "12": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Cleansing occurs on the third day and the person is clean on the seventh. Skipping the third day leaves the person unclean on the seventh."
+    },
+    "13": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Failure to undergo cleansing after corpse contact defiles the Tabernacle and results in exclusion from Israel."
+    },
+    "14": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "If someone dies in a tent, those inside and those who enter become unclean for seven days."
+    },
+    "15": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "An open container lacking a tied-on cover is unclean."
+    },
+    "16": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Contact in an open field with a slain person, corpse, human bone, or grave makes a person unclean for seven days."
+    },
+    "17": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Running water is poured over ashes from the offering in a vessel."
+    },
+    "18": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "A clean person uses hyssop to sprinkle the tent, containers, and affected people."
+    },
+    "19": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Sprinkling is on the third and seventh days. On day seven the recipient washes and bathes and is clean by evening."
+    },
+    "20": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "An unclean person who does not undergo purification defiles the sanctuary and is cut off from the assembly."
+    },
+    "21": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The person who sprinkles the cleansing water washes their clothes, and touching the water makes a person unclean until evening."
+    },
+    "22": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Contact with an unclean person makes objects unclean, and touching those objects makes a person unclean until evening."
+    }
+  },
+  "visualReview": {
+    "reviewer": "Codex",
+    "reviewedAt": "2026-11-28",
+    "browser": "Headless Chrome on GitHub Actions",
+    "reference": "https://github.com/HephzibahBehulahHQ/AdigunBible/actions/runs/46178060485",
+    "coverage": "Selected Numbers and opened chapter 19. Chrome verified 22 ordered, laid-out verses and 106 nonempty tooltip titles. Pointer hover on the French phrase in verse 1 returned its contextual gloss. The release audit verified the generated hover markup for all 106 phrases."
+  }
 }
