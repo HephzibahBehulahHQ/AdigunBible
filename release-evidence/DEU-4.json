@@ -4,5 +4,371 @@
   "versesVar": "deuteronomyFourth",
   "glossesVar": "deuteronomyFourthGlosses",
   "expectedVerseCount": 49,
-  "status": "in_review"
+  "status": "passed",
+  "gateVersion": 1,
+  "reviewer": "Codex",
+  "reviewedAt": "2026-11-28",
+  "scriptureReference": "https://ebible.org/eng-web/DEU04.htm",
+  "checks": {
+    "universalVoice": "pass",
+    "scriptureMeaning": "pass",
+    "completenessAndOrder": "pass",
+    "multilingualAccuracy": "pass",
+    "sourceSyntax": "pass",
+    "hoverGlosses": "pass",
+    "readerNavigation": "pass",
+    "readerRendering": "pass"
+  },
+  "verseReviews": {
+    "1": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Israel, listen up. Follow the rules and decisions I'm teaching you so you can live, go in, and take the land the LORD, the God of your ancestors, is giving you."
+    },
+    "2": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Don't add a thing to what I'm telling you, and don't cut anything out. Keep the commands of the LORD your God that I give you."
+    },
+    "3": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "You saw for yourselves what the LORD did at Baal Peor. The LORD your God wiped out everyone among you who followed Baal Peor."
+    },
+    "4": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "But everyone who held tight to the LORD your God is still still alive."
+    },
+    "5": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Look, I've taught you these rules and decisions just as the LORD my God told me, so you can live by them in the land you're going in to take."
+    },
+    "6": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Keep them and put them into practice. The other peoples will see your wisdom and good judgment when they hear these rules and say, “This great nation really knows how to live wisely.”"
+    },
+    "7": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "What other great nation has its god as close as the LORD our God is whenever we call on him?"
+    },
+    "8": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "What other great nation has rules and decisions as fair as this whole law I'm putting in front of you today?"
+    },
+    "9": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Watch yourselves closely. Don't let what you saw slip out of your heart for as long as you live. Tell your children and your grandchildren about it."
+    },
+    "10": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Remember standing before the LORD your God at Horeb. The LORD told me, “Gather the people for me. I'll let them hear my words so they learn to honor me with reverence as long as they live on earth, and teach their children too.”"
+    },
+    "11": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "You came close and stood at the foot of the mountain. It was on fire clear up into the sky, wrapped in cloud and thick darkness."
+    },
+    "12": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The LORD spoke to you from inside the fire. You heard him speak, but you couldn't see any shape. All you heard was a voice."
+    },
+    "13": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "He laid out his covenant for you and told you to keep it. Those were the Ten Commandments, which he wrote on two stone tablets."
+    },
+    "14": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Then the LORD told me to teach you the rules and decisions you would follow in the land you're crossing over to take."
+    },
+    "15": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Watch yourselves closely. You didn't see a shape that day at Horeb when the LORD spoke to you from inside the fire."
+    },
+    "16": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "So don't corrupt yourselves by carving an idol shaped like anything, whether a man or a woman,"
+    },
+    "17": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "an animal on the earth, a bird flying in the sky,"
+    },
+    "18": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "anything that crawls on the ground, or a fish in the waters below the earth."
+    },
+    "19": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "And don't look up at the sun, moon, and stars, the whole host of the sky, and get drawn into bowing down to them and serving them. The LORD your God allotted them to all peoples under the sky."
+    },
+    "20": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "But the LORD took you out of that iron furnace, Egypt, to be his own people, his inheritance. That's what you are today."
+    },
+    "21": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The LORD was angry with me because of you and swore I wouldn't cross the Jordan or enter the good land the LORD your God is giving you as an inheritance."
+    },
+    "22": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "I'll die in this land. I won't cross the Jordan, but you will cross and take that good land."
+    },
+    "23": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Be careful. Don't forget the covenant the LORD your God made with you, or carve an idol of anything he's forbidden you to make."
+    },
+    "24": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The LORD your God is a fire that devours, a jealous God."
+    },
+    "25": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "You will have children and grandchildren and spend a long time in the land. If you then corrupt yourselves by carving an idol and do evil in the LORD your God's sight, provoking his anger,"
+    },
+    "26": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "I call heaven and earth to testify against you today. You'll quickly be wiped out of the land you're crossing the Jordan to take. You won't last there. You'll be destroyed."
+    },
+    "27": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The LORD will scatter you among other peoples. Only a few of you will be left among the nations where the LORD sends you."
+    },
+    "28": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "There you'll serve gods people made with their own hands, wood and stone that can't see, hear, eat, or smell."
+    },
+    "29": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "But from there you'll look for the LORD your God, and you'll find him when you seek him with your whole heart and soul."
+    },
+    "30": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "When you're hurting and all these things have happened to you, in the days to come you'll turn back to the LORD your God and listen to him."
+    },
+    "31": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The LORD your God is merciful. He won't abandon you or destroy you or forget the covenant he swore to your ancestors."
+    },
+    "32": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Go ahead and ask about the days before you, from the day God made humans on earth. Ask from one end of the sky to the other. Has anything this great ever happened? Has anyone even heard of such a thing?"
+    },
+    "33": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Has any people heard God's voice coming from inside a fire as you did and lived to tell about it?"
+    },
+    "34": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Has any god ever gone in to take a nation for himself out of another nation, using trials, signs, wonders, war, a mighty hand, an outstretched arm, and terrifying acts like everything the LORD your God did for you in Egypt right in front of you?"
+    },
+    "35": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "You got to see it so you'd know the LORD is God. There is no other."
+    },
+    "36": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "He let you hear his voice from heaven to teach you. Here on earth he let you see his great fire, and you heard his words from inside it."
+    },
+    "37": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "He loved your ancestors, so he chose their descendants and brought you out of Egypt in person, with his great power."
+    },
+    "38": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "He did it to drive out nations bigger and stronger than you, to bring you in, and to give you their land as your inheritance, as he's doing today."
+    },
+    "39": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Know it today and let it sink in. The LORD himself is God in heaven above and on earth below. There is no other."
+    },
+    "40": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Keep the rules and commands I'm giving you today so life goes well for you and your children and you live long in the land the LORD your God is giving you for all time."
+    },
+    "41": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "Then Moses set aside three towns east of the Jordan,"
+    },
+    "42": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "where someone who had killed a neighbor by accident, without any past hatred, could run and live."
+    },
+    "43": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "They were Bezer in the wilderness on the plain for Reuben, Ramoth in Gilead for Gad, and Golan in Bashan for Manasseh."
+    },
+    "44": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "This is the law Moses laid out for Israel."
+    },
+    "45": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "These are the instructions, rules, and decisions Moses gave Israel when they came out of Egypt."
+    },
+    "46": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "He spoke across the Jordan, in the valley opposite Beth Peor, in the land of Sihon, the Amorite king based in Heshbon whom Moses and Israel defeated after leaving Egypt."
+    },
+    "47": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "They took his land and the land of Og king of Bashan. Both were Amorite kings east of the Jordan."
+    },
+    "48": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "The territory went from Aroer on the edge of the Arnon Valley up to Mount Siyon, also called Hermon,"
+    },
+    "49": {
+      "voice": "pass",
+      "meaning": "pass",
+      "languages": "pass",
+      "rendering": "pass",
+      "meaningNote": "and included the whole Arabah east of the Jordan down to the Sea of the Arabah below Pisgah's slopes."
+    }
+  },
+  "visualReview": {
+    "reviewer": "Codex",
+    "reviewedAt": "2026-11-28",
+    "browser": "Local headless Chrome",
+    "reference": "https://github.com/HephzibahBehulahHQ/AdigunBible/commit/2e4b23bb77a1f0538b9704a0efea9ff6d27af43b",
+    "coverage": "Selected Deuteronomy and opened chapter 4 from the chapter picker. Chrome verified 49 ordered, laid-out verses and 214 nonempty tooltip titles. Pointer hover on the Jamaican Patois phrase in verse 1 returned its contextual gloss. The release audit verified the generated hover markup for all 214 phrases."
+  }
 }
