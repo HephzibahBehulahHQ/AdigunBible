@@ -5,6 +5,7 @@ function renderMatthewVerse(verse, escapeHtml) {
     meaning,
     language,
   })).sort((a, b) => b.parts.length - a.parts.length);
+  const occurrences = new Map();
   let html = "";
   let cursor = 0;
   let red = false;
@@ -12,11 +13,16 @@ function renderMatthewVerse(verse, escapeHtml) {
   for (let i = 0; i < words.length;) {
     const word = words[i];
     const speech = verse.wordsOfJesus?.some(([start, end]) => word.index >= start && word.index < end) ?? false;
-    const gloss = glosses.find(({parts}) => parts.every((part, j) =>
+    const matches = glosses.filter(({parts}) => parts.every((part, j) =>
       words[i + j]?.[0].startsWith(part) &&
       words[i + j][0].replace(/(?:❤️|🙏|✨|🔥|🫶|🌍|😭|👀|💯|🕊️)$/u, "") === part &&
       (verse.wordsOfJesus?.some(([start, end]) => words[i + j].index >= start && words[i + j].index < end) ?? false) === speech
     ));
+    const key = matches[0]?.parts.join(" ");
+    const alternatives = matches.filter(candidate => candidate.parts.join(" ") === key);
+    const occurrence = occurrences.get(key) ?? 0;
+    const gloss = alternatives[Math.min(occurrence, alternatives.length - 1)];
+    if (key) occurrences.set(key, occurrence + 1);
     const length = gloss?.parts.length ?? 1;
     const last = words[i + length - 1];
     const end = last.index + last[0].length;
