@@ -30,7 +30,8 @@ function post(path, fields, cookie = '', requestOrigin = origin) {
 }
 
 test('signed-out visitors can open product forms but cannot access any reader file', async () => {
-  assert.match(await (await request('/')).text(), /value="register">Create account/);
+  assert.equal(await (await request('/')).text(), '/studio-assets/');
+  assert.match(await (await request('/register')).text(), /value="register">Create account/);
   assert.match(await (await request('/sign-in')).text(), /value="login">Sign in/);
   assert.equal((await request('/reader/')).headers.get('Location'), '/');
   assert.equal((await request(chapter)).status, 401);
@@ -142,7 +143,7 @@ test('a guest can read through 3:59 and cannot restart the trial at 4:00', async
   const startTime = Date.parse('2026-11-22T12:00:00Z');
   mock.timers.enable({ apis: ['Date'], now: startTime });
   try {
-    assert.match(await (await request('/')).text(), /Try the reader for four minutes/);
+    assert.match(await (await request('/register')).text(), /Try the reader for four minutes/);
     assert.equal((await post('/try', {}, '', 'https://adigunsps.hephzibahbehulah.com')).status, 403);
     const trial = await post('/try', {});
     assert.equal(trial.headers.get('Location'), '/reader/');
@@ -157,9 +158,9 @@ test('a guest can read through 3:59 and cannot restart the trial at 4:00', async
     assert.equal((await request(chapter, { headers })).status, 401);
     assert.equal((await request('/reader/', { headers })).headers.get('Location'), '/');
     const restart = await post('/try', {}, cookie);
-    assert.equal(restart.headers.get('Location'), '/');
+    assert.equal(restart.headers.get('Location'), '/register');
     assert.equal(restart.headers.get('Set-Cookie'), null);
-    const landing = await (await request('/', { headers })).text();
+    const landing = await (await request('/register', { headers })).text();
     assert.match(landing, /four-minute trial ended/);
     assert.doesNotMatch(landing, /action="\/try"/);
   } finally {
