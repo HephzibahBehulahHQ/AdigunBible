@@ -55,7 +55,7 @@ jobs:
       - run: node scripts/build-legacy-redirect.mjs
 
       - name: Verify the Numbers 21 reader in Chrome
-        if: github.event_name == 'pull_request' && github.head_ref == 'codex/numbers-20-release'
+        if: github.event_name == 'pull_request' && github.head_ref == 'codex/numbers-21-release'
         run: |
           python3 -m http.server 8765 --bind 127.0.0.1 &
           chromedriver --port=9515 &
