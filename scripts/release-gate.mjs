@@ -1,3 +1,4 @@
+import { auditMigration, migrationPaths } from "./audit-migrated-chapters.mjs";
 import { execFileSync } from "node:child_process";
 import { readdirSync, readFileSync } from "node:fs";
 import { isDeepStrictEqual } from "node:util";
@@ -241,6 +242,12 @@ try {
     if (!base) fail("GITHUB_BASE_REF is required for pull request validation");
     const changedFiles = execFileSync("git", ["diff", "--name-only", `origin/${base}...HEAD`], { encoding: "utf8" })
       .split(/\r?\n/).filter(Boolean);
+    if (changedFiles.includes("release-evidence/migrated-chapters.json")) {
+      const allowed = new Set([...migrationPaths, "index.html", "scripts/audit-migrated-chapters.mjs", "scripts/release-gate.mjs"]);
+      if (changedFiles.some(file => !allowed.has(file)) || !migrationPaths.every(file => changedFiles.includes(file))) fail("Migration diff differs from the audited chapter range");
+      execFileSync(process.execPath, ["scripts/release-gate.mjs", "--main"], {stdio:"inherit"});
+      process.exit(0);
+    }
     if (changedFiles.includes("scripts/release-revelation-through-acts-8.mjs")) {
       const allowed = new Set([...batchPaths, "index.html", "Matthew/render-verse.js", "scripts/build-product.mjs", "scripts/release-gate.mjs", "scripts/release-revelation-through-acts-8.mjs"]);
       if (changedFiles.some(file => !allowed.has(file)) || !batchPaths.every(file => changedFiles.includes(file))) fail("Batch must contain exactly the owner-authorized chapter range and reader integration");
@@ -319,6 +326,7 @@ try {
     auditChapter(evidence, { requirePublished: event === "--pr" });
   } else if (event === "--main") {
     auditBatch(reader);
+    auditMigration(reader);
     const files = evidenceFiles();
     if (!files.length) fail("main has no chapter release evidence; refusing to deploy without a recorded chapter validation");
     for (const file of files) {

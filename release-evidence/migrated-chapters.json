@@ -1,0 +1,3206 @@
+[
+  {
+    "code": "JOS",
+    "book": "Joshua",
+    "number": 1,
+    "file": "Joshua/chapter-1.js",
+    "name": "joshuaChapterOne",
+    "verses": 18,
+    "sha256": "dccdaf5f4a636cd6d6bc29d59671fe4d6a2b80b37e7f14688c9800e681103e4d"
+  },
+  {
+    "code": "JOS",
+    "book": "Joshua",
+    "number": 2,
+    "file": "Joshua/chapter-2.js",
+    "name": "joshuaChapterTwo",
+    "verses": 24,
+    "sha256": "504219045b27b9d1f89a68124abd7bbfe79e51d93ec8cbb053b1c902073ec49f"
+  },
+  {
+    "code": "JOS",
+    "book": "Joshua",
+    "number": 3,
+    "file": "Joshua/chapter-3.js",
+    "name": "joshuaChapterThree",
+    "verses": 17,
+    "sha256": "5aacf2a45f67ecdcf0170a3419882f8401b54405e543eacd2d1662f5ba4014d0"
+  },
+  {
+    "code": "JOS",
+    "book": "Joshua",
+    "number": 4,
+    "file": "Joshua/chapter-4.js",
+    "name": "joshuaChapterFour",
+    "verses": 24,
+    "sha256": "e37a1c96438011ab7e8835c4a8d64627cc069f11bdd3cf5bcf53bdba0f5a9537"
+  },
+  {
+    "code": "JOS",
+    "book": "Joshua",
+    "number": 5,
+    "file": "Joshua/chapter-5.js",
+    "name": "joshuaChapterFive",
+    "verses": 15,
+    "sha256": "c12cfcd384df18fcc9809efba702b17724679905a6a25a4e2725fcfb0424b1a0"
+  },
+  {
+    "code": "JOS",
+    "book": "Joshua",
+    "number": 6,
+    "file": "Joshua/chapter-6.js",
+    "name": "joshuaChapterSix",
+    "verses": 27,
+    "sha256": "3dd5dc607df8937ac4e92550db1955c653acb6b0101cab9ecc330eeb15303298"
+  },
+  {
+    "code": "JOS",
+    "book": "Joshua",
+    "number": 7,
+    "file": "Joshua/chapter-7.js",
+    "name": "joshuaChapterSeven",
+    "verses": 26,
+    "sha256": "0baa8097a58e0a112193927a4e319fd4b2a7a0bd2a7b18ee2b367d1466ac791e"
+  },
+  {
+    "code": "JOS",
+    "book": "Joshua",
+    "number": 8,
+    "file": "Joshua/chapter-8.js",
+    "name": "joshuaChapterEight",
+    "verses": 35,
+    "sha256": "4bf10d754268e8a558cbc4c83f4e169ba4073bfa499eb141951caad1bad9f379"
+  },
+  {
+    "code": "JOS",
+    "book": "Joshua",
+    "number": 9,
+    "file": "Joshua/chapter-9.js",
+    "name": "joshuaChapterNine",
+    "verses": 27,
+    "sha256": "9ae0353d5db56698edae6c80f2ce4350ab3a12cabab572daca35b027eb362faf"
+  },
+  {
+    "code": "JOS",
+    "book": "Joshua",
+    "number": 10,
+    "file": "Joshua/chapter-10.js",
+    "name": "joshuaChapterTen",
+    "verses": 43,
+    "sha256": "6ee1a3cccd7a277e10380bdc8a5e756d00768a76fbec4979c9908b37728ca98a"
+  },
+  {
+    "code": "JOS",
+    "book": "Joshua",
+    "number": 11,
+    "file": "Joshua/chapter-11.js",
+    "name": "joshuaChapterEleven",
+    "verses": 23,
+    "sha256": "c253cf173606be65fedb21a6d3f255208812343c5573032bf5b1bee6ea0e03cc"
+  },
+  {
+    "code": "JOS",
+    "book": "Joshua",
+    "number": 12,
+    "file": "Joshua/chapter-12.js",
+    "name": "joshuaChapterTwelve",
+    "verses": 24,
+    "sha256": "28d790ec3b0be13c304032ddb4bfbfa0b78636fc6d6fe3c4a18596a3a74cfc7a"
+  },
+  {
+    "code": "JOS",
+    "book": "Joshua",
+    "number": 13,
+    "file": "Joshua/chapter-13.js",
+    "name": "joshuaChapterThirteen",
+    "verses": 33,
+    "sha256": "81388edc54a67197f281a220547fc0fa90115cafad92d70b04c71afe08327843"
+  },
+  {
+    "code": "JOS",
+    "book": "Joshua",
+    "number": 14,
+    "file": "Joshua/chapter-14.js",
+    "name": "joshuaChapterFourteen",
+    "verses": 15,
+    "sha256": "b7421241ea6cf72085f0522d2c4bb0c9f50b2f51ed0e60fd90c43470658101b0"
+  },
+  {
+    "code": "JOS",
+    "book": "Joshua",
+    "number": 15,
+    "file": "Joshua/chapter-15.js",
+    "name": "joshuaChapterFifteen",
+    "verses": 63,
+    "sha256": "16d68663004a2301f7ee927dbc760c7049c88d506eb696c0159e56beb6b26b35"
+  },
+  {
+    "code": "JOS",
+    "book": "Joshua",
+    "number": 16,
+    "file": "Joshua/chapter-16.js",
+    "name": "joshuaChapterSixteen",
+    "verses": 10,
+    "sha256": "3edd248edd76ef19295978249cce8a81efb53fb79aaea3f1c0a10a39396a6ff5"
+  },
+  {
+    "code": "JOS",
+    "book": "Joshua",
+    "number": 17,
+    "file": "Joshua/chapter-17.js",
+    "name": "joshuaChapterSeventeen",
+    "verses": 18,
+    "sha256": "3db0219a097aa72ada588cb26e74123716b98c3b0f6112eece0785106df3012c"
+  },
+  {
+    "code": "JOS",
+    "book": "Joshua",
+    "number": 18,
+    "file": "Joshua/chapter-18.js",
+    "name": "joshuaChapterEighteen",
+    "verses": 28,
+    "sha256": "e9c508868de715e9a80786bc3b07338cc070e5d8c79f19579b6a90cc0f18f447"
+  },
+  {
+    "code": "JOS",
+    "book": "Joshua",
+    "number": 19,
+    "file": "Joshua/chapter-19.js",
+    "name": "joshuaChapterNineteen",
+    "verses": 51,
+    "sha256": "29b6af890f704ac3c1adcbbf8e1d5fd21470086896ac2cfb28daf209ba3fc155"
+  },
+  {
+    "code": "JOS",
+    "book": "Joshua",
+    "number": 20,
+    "file": "Joshua/chapter-20.js",
+    "name": "joshuaChapterTwenty",
+    "verses": 9,
+    "sha256": "6a2f1528fc1516481c244bebf2354e4cbd5a80c2ef2b1ec82e1844ee0d7bca2d"
+  },
+  {
+    "code": "JOS",
+    "book": "Joshua",
+    "number": 21,
+    "file": "Joshua/chapter-21.js",
+    "name": "joshuaChapterTwentyOne",
+    "verses": 45,
+    "sha256": "fe2af1f74ff8bed22a74d90fe82ab2963ab3c05745004bb85ce06b263e6702bd"
+  },
+  {
+    "code": "JOS",
+    "book": "Joshua",
+    "number": 22,
+    "file": "Joshua/chapter-22.js",
+    "name": "joshuaChapterTwentyTwo",
+    "verses": 34,
+    "sha256": "6eb86ef204613e7d9bd8ddebcca6832bd6c062d149f9b136e186048aafdee3ec"
+  },
+  {
+    "code": "JOS",
+    "book": "Joshua",
+    "number": 23,
+    "file": "Joshua/chapter-23.js",
+    "name": "joshuaChapterTwentyThree",
+    "verses": 16,
+    "sha256": "268dc5711af9c02bf57c7a6f6e9f525421b517147cce689f2cc12e3e5fe87c35"
+  },
+  {
+    "code": "JOS",
+    "book": "Joshua",
+    "number": 24,
+    "file": "Joshua/chapter-24.js",
+    "name": "joshuaChapterTwentyFour",
+    "verses": 33,
+    "sha256": "388d37ab9f8cf3c6ffaaf56e9910a86be2c223b7fffa6364c5aa4b00189c3969"
+  },
+  {
+    "code": "JDG",
+    "book": "Judges",
+    "number": 1,
+    "file": "Judges/chapter-1.js",
+    "name": "judgesChapterOne",
+    "verses": 36,
+    "sha256": "7f9bedc854fade9f14a2ad630c00a204af91fadd2917806c923acc048ea9f141"
+  },
+  {
+    "code": "JDG",
+    "book": "Judges",
+    "number": 2,
+    "file": "Judges/chapter-2.js",
+    "name": "judgesChapterTwo",
+    "verses": 23,
+    "sha256": "70ae9dc4d82537c48073487cb98f08972521131ea658c574cc6f54968a1fb381"
+  },
+  {
+    "code": "JDG",
+    "book": "Judges",
+    "number": 3,
+    "file": "Judges/chapter-3.js",
+    "name": "judgesChapterThree",
+    "verses": 31,
+    "sha256": "b37df1d9dd2544d6adb19c023fd4ea6d44af5bd843f91ed583337b87f7b1a2c4"
+  },
+  {
+    "code": "JDG",
+    "book": "Judges",
+    "number": 4,
+    "file": "Judges/chapter-4.js",
+    "name": "judgesChapterFour",
+    "verses": 24,
+    "sha256": "47e0c511e0342247eca727a53728bff071e9cf8ed687511d6f0aaf2d5b18baef"
+  },
+  {
+    "code": "JDG",
+    "book": "Judges",
+    "number": 5,
+    "file": "Judges/chapter-5.js",
+    "name": "judgesChapterFive",
+    "verses": 31,
+    "sha256": "fc3a4be0b25f2a9f7b6e7eff6d082f0f7bb709da86c4fa382e5a337645e5243d"
+  },
+  {
+    "code": "JDG",
+    "book": "Judges",
+    "number": 6,
+    "file": "Judges/chapter-6.js",
+    "name": "judgesChapterSix",
+    "verses": 40,
+    "sha256": "aba1e9a8b98a070e22c29dc73d48a96f52e2a5dc2892b6ddfcafea4bcceea1f5"
+  },
+  {
+    "code": "JDG",
+    "book": "Judges",
+    "number": 7,
+    "file": "Judges/chapter-7.js",
+    "name": "judgesChapterSeven",
+    "verses": 25,
+    "sha256": "4146dcb1a47a207c9541d01e10e7f6cb8dd7f6e6d8f8402a7157456b20bbcb59"
+  },
+  {
+    "code": "JDG",
+    "book": "Judges",
+    "number": 8,
+    "file": "Judges/chapter-8.js",
+    "name": "judgesChapterEight",
+    "verses": 35,
+    "sha256": "0a595ab6f072047303ccb91686b6d3dd7ff1f6e6bbb882c452245dc9266c45db"
+  },
+  {
+    "code": "JDG",
+    "book": "Judges",
+    "number": 9,
+    "file": "Judges/chapter-9.js",
+    "name": "judgesChapterNine",
+    "verses": 57,
+    "sha256": "69deadeae83eba9e570a03005b32999a6b48ce3663dc9f7a85b6b1c619946428"
+  },
+  {
+    "code": "JDG",
+    "book": "Judges",
+    "number": 10,
+    "file": "Judges/chapter-10.js",
+    "name": "judgesChapterTen",
+    "verses": 18,
+    "sha256": "a23ab1d313b5787b502347c71eb57e7956b734e79f4fab1f1a782978b1705a10"
+  },
+  {
+    "code": "JDG",
+    "book": "Judges",
+    "number": 11,
+    "file": "Judges/chapter-11.js",
+    "name": "judgesChapterEleven",
+    "verses": 40,
+    "sha256": "9b31d8f2d54a03831bc1d477a6cc192cf8bea670a43e51fbd9d91da9a4fa0927"
+  },
+  {
+    "code": "JDG",
+    "book": "Judges",
+    "number": 12,
+    "file": "Judges/chapter-12.js",
+    "name": "judgesChapterTwelve",
+    "verses": 15,
+    "sha256": "99f2f1eeec991b64aefc98e10e98d7f2e2bfbd6b5985f2bcfdece0402f905b81"
+  },
+  {
+    "code": "JDG",
+    "book": "Judges",
+    "number": 13,
+    "file": "Judges/chapter-13.js",
+    "name": "judgesChapterThirteen",
+    "verses": 25,
+    "sha256": "3a9ce92ae9f8dfaa849ce66bb57f4f877c6b48846ff2f2b1591276819ae8ef31"
+  },
+  {
+    "code": "JDG",
+    "book": "Judges",
+    "number": 14,
+    "file": "Judges/chapter-14.js",
+    "name": "judgesChapterFourteen",
+    "verses": 20,
+    "sha256": "e62194efb137d74e14acc85c560412edfe5a1697580edc3d5dadd87ce6514d78"
+  },
+  {
+    "code": "JDG",
+    "book": "Judges",
+    "number": 15,
+    "file": "Judges/chapter-15.js",
+    "name": "judgesChapterFifteen",
+    "verses": 20,
+    "sha256": "7952c7a3dfac7753845818405a7a72a528b5b83fe186da9e590d501401dbd54c"
+  },
+  {
+    "code": "JDG",
+    "book": "Judges",
+    "number": 16,
+    "file": "Judges/chapter-16.js",
+    "name": "judgesChapterSixteen",
+    "verses": 31,
+    "sha256": "c1337191a12d0a5003f9d241572fc6271f417598690f78edcd71ad0c79905a71"
+  },
+  {
+    "code": "JDG",
+    "book": "Judges",
+    "number": 17,
+    "file": "Judges/chapter-17.js",
+    "name": "judgesChapterSeventeen",
+    "verses": 13,
+    "sha256": "25d7126e2180e3214a8238f14727b32a237439c2b0714c5264e5f485f5d39592"
+  },
+  {
+    "code": "JDG",
+    "book": "Judges",
+    "number": 18,
+    "file": "Judges/chapter-18.js",
+    "name": "judgesChapterEighteen",
+    "verses": 31,
+    "sha256": "b15c699ea033817e9a10cf5cfd044684bb4a75be0e402f1a0443af704187c336"
+  },
+  {
+    "code": "JDG",
+    "book": "Judges",
+    "number": 19,
+    "file": "Judges/chapter-19.js",
+    "name": "judgesChapterNineteen",
+    "verses": 30,
+    "sha256": "d51db78181f0798a053f3aa95de39e695dc72c01ec8104d6df1c5db21ffb7140"
+  },
+  {
+    "code": "JDG",
+    "book": "Judges",
+    "number": 20,
+    "file": "Judges/chapter-20.js",
+    "name": "judgesChapterTwenty",
+    "verses": 48,
+    "sha256": "17e65c83c9faa4f844ea59787259997d51319cd5ff834245b208b2058d6ef7ef"
+  },
+  {
+    "code": "JDG",
+    "book": "Judges",
+    "number": 21,
+    "file": "Judges/chapter-21.js",
+    "name": "judgesChapterTwentyOne",
+    "verses": 25,
+    "sha256": "b295343498cdb1b9724137abd63a23ed17540fafdf98e1e1b4b06230affca200"
+  },
+  {
+    "code": "RUT",
+    "book": "Ruth",
+    "number": 1,
+    "file": "Ruth/chapter-1.js",
+    "name": "ruthChapterOne",
+    "verses": 22,
+    "sha256": "7b192cf1a9eedd1b45669540a1caa4759ff93e2c9f17e87d34eb61cb60717e80"
+  },
+  {
+    "code": "RUT",
+    "book": "Ruth",
+    "number": 2,
+    "file": "Ruth/chapter-2.js",
+    "name": "ruthChapterTwo",
+    "verses": 23,
+    "sha256": "d87ea58840c36852f56669bb96d2529092e672f33372eca7850fc74d87520d55"
+  },
+  {
+    "code": "RUT",
+    "book": "Ruth",
+    "number": 3,
+    "file": "Ruth/chapter-3.js",
+    "name": "ruthChapterThree",
+    "verses": 18,
+    "sha256": "a73879e03ce844f73f20d4fda10efc3e716fcec0a03ed7a2d61e8088b69298d9"
+  },
+  {
+    "code": "RUT",
+    "book": "Ruth",
+    "number": 4,
+    "file": "Ruth/chapter-4.js",
+    "name": "ruthChapterFour",
+    "verses": 22,
+    "sha256": "34dc0368edb19d49d16915566b62638ae3103346f66fe681a5f1f30bea096ebf"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 1,
+    "file": "1 Samuel/chapter-1.js",
+    "name": "firstSamuelChapterOne",
+    "verses": 28,
+    "sha256": "7767a328330e67d9d71ba8fdbe00b4e4d25676119f5f1554afb94f2f1793686d"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 2,
+    "file": "1 Samuel/chapter-2.js",
+    "name": "firstSamuelChapterTwo",
+    "verses": 36,
+    "sha256": "1477bd359ebc9ece1481fd13e5c161122fb5ba50c0bd872ceb9c0c5fbbbbe1ca"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 3,
+    "file": "1 Samuel/chapter-3.js",
+    "name": "firstSamuelChapterThree",
+    "verses": 21,
+    "sha256": "ae102edc41108470f4c534a9894c7e48b754fc189faf7715b3719680e27284b0"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 4,
+    "file": "1 Samuel/chapter-4.js",
+    "name": "firstSamuelChapterFour",
+    "verses": 22,
+    "sha256": "40ddef261e4af2a7bb743e442e9c9ede00278cdd056df2de8a6c94094a5b9f0d"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 5,
+    "file": "1 Samuel/chapter-5.js",
+    "name": "firstSamuelChapterFive",
+    "verses": 12,
+    "sha256": "74a31712243bbca070990fe988ff9cbf5e6ebca0ff6b49ace236cf4f6b64aa5a"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 6,
+    "file": "1 Samuel/chapter-6.js",
+    "name": "firstSamuelChapterSix",
+    "verses": 21,
+    "sha256": "a95e61cd72808c2c4d0391eb7115ebd22078d780299521fc49c96b3a99293554"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 7,
+    "file": "1 Samuel/chapter-7.js",
+    "name": "firstSamuelChapterSeven",
+    "verses": 17,
+    "sha256": "bc17778e40defb6b199808e9bcdc2f6d0e82ad73346274f9d1b5a574b05ce86a"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 8,
+    "file": "1 Samuel/chapter-8.js",
+    "name": "firstSamuelChapterEight",
+    "verses": 22,
+    "sha256": "9426035852b228e8296f68635da09747f2e24f74b5fe3191619c1f228cae7422"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 9,
+    "file": "1 Samuel/chapter-9.js",
+    "name": "firstSamuelChapterNine",
+    "verses": 27,
+    "sha256": "5649bd11aac88fb7fd67d353121534b473c1cf5e88725d93ed908d7508eb80e1"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 10,
+    "file": "1 Samuel/chapter-10.js",
+    "name": "firstSamuelChapterTen",
+    "verses": 27,
+    "sha256": "b48a88a819358543d02b75826ac3a9d8e23299dc237aa11f4a696964d2aaab25"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 11,
+    "file": "1 Samuel/chapter-11.js",
+    "name": "firstSamuelChapterEleven",
+    "verses": 15,
+    "sha256": "e48e6f0484a1104778956c1f6a31ac7c10dd924936b4129fe6793832ceda62fd"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 12,
+    "file": "1 Samuel/chapter-12.js",
+    "name": "firstSamuelChapterTwelve",
+    "verses": 25,
+    "sha256": "b383b79be1ea4e59f81985d6cb53826e01c6c3332dde324c09a185f9c56ecb30"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 13,
+    "file": "1 Samuel/chapter-13.js",
+    "name": "firstSamuelChapterThirteen",
+    "verses": 23,
+    "sha256": "13c62ee3874ce7a1f9224a5f7c25b74760d80681687e60a2c1a4acf60116c473"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 14,
+    "file": "1 Samuel/chapter-14.js",
+    "name": "firstSamuelChapterFourteen",
+    "verses": 52,
+    "sha256": "8f2cd150c68425e2ce75fe19736eba45cd05dda3887c3bd085f0086935f96e52"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 15,
+    "file": "1 Samuel/chapter-15.js",
+    "name": "firstSamuelChapterFifteen",
+    "verses": 35,
+    "sha256": "6e9b5d1250b9357ce741cc9d90a3a2338c7401ad1d6dd6f2786ab5fc3564b007"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 16,
+    "file": "1 Samuel/chapter-16.js",
+    "name": "firstSamuelChapterSixteen",
+    "verses": 23,
+    "sha256": "e94ef1c8c084c97f0c32fbceec795be664f46db41943c352e1924ef60c39f14e"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 17,
+    "file": "1 Samuel/chapter-17.js",
+    "name": "firstSamuelChapterSeventeen",
+    "verses": 58,
+    "sha256": "982c541fc3ee491ac8b2f11022e8b0927cb55ae6e9590ae79f4228c5fee348ea"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 18,
+    "file": "1 Samuel/chapter-18.js",
+    "name": "firstSamuelChapterEighteen",
+    "verses": 30,
+    "sha256": "8e6bed93ce9d84598ba513a5ebcf278c725ba12e75deed1fbfa35eb4a583e79d"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 19,
+    "file": "1 Samuel/chapter-19.js",
+    "name": "firstSamuelChapterNineteen",
+    "verses": 24,
+    "sha256": "1f330a6cbbac03f90d874ac6ba4dabc514dac2360b729c66b4f8c8edc750647f"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 20,
+    "file": "1 Samuel/chapter-20.js",
+    "name": "firstSamuelChapterTwenty",
+    "verses": 42,
+    "sha256": "c1df4389141a9c51c5fea1ea84186a1432e8453738128e23110e5cd0f25212f3"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 21,
+    "file": "1 Samuel/chapter-21.js",
+    "name": "firstSamuelChapterTwentyOne",
+    "verses": 15,
+    "sha256": "7f34d7e272b220d7f291c96ae7c46d2f0824edc4158810b8bdf56cade21f8f3c"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 22,
+    "file": "1 Samuel/chapter-22.js",
+    "name": "firstSamuelChapterTwentyTwo",
+    "verses": 23,
+    "sha256": "84ef6c79b39ca7525a271c887bacd15bb0bc680f1b28f03d2f5f102dca1374d7"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 23,
+    "file": "1 Samuel/chapter-23.js",
+    "name": "firstSamuelChapterTwentyThree",
+    "verses": 29,
+    "sha256": "90c840b7e69eeb4c466b807017b93c202b80dcd1f9da7fefd050c408de2e77ca"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 24,
+    "file": "1 Samuel/chapter-24.js",
+    "name": "firstSamuelChapterTwentyFour",
+    "verses": 22,
+    "sha256": "8a0d1359864033e5e9b11dfcd832a5d2145b248655163f509335c15042d63a13"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 25,
+    "file": "1 Samuel/chapter-25.js",
+    "name": "firstSamuelChapterTwentyFive",
+    "verses": 44,
+    "sha256": "d2e0eb6cc56c9653f84bccecf2125f168059685511b62878261ea16e9abde025"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 26,
+    "file": "1 Samuel/chapter-26.js",
+    "name": "firstSamuelChapterTwentySix",
+    "verses": 25,
+    "sha256": "851893aa936f49e8fb53d118dec4e7f6a6c6f65b61bb12251e0ceaf3efa8b592"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 27,
+    "file": "1 Samuel/chapter-27.js",
+    "name": "firstSamuelChapterTwentySeven",
+    "verses": 12,
+    "sha256": "07130d21a3d93bc11c1e5e424ed7b99b53045d22dd6e5ac51f41fdb7b730cb12"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 28,
+    "file": "1 Samuel/chapter-28.js",
+    "name": "firstSamuelChapterTwentyEight",
+    "verses": 25,
+    "sha256": "5d3b6181ff1de9d20cdf03254e1a4749b4f9ae0434214360c7aa4b24e8ba44e0"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 29,
+    "file": "1 Samuel/chapter-29.js",
+    "name": "firstSamuelChapterTwentyNine",
+    "verses": 11,
+    "sha256": "f471c05c133784fb3d902ec890d12c1ff6b9b6f017ce7c94da7edd48180dd0de"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 30,
+    "file": "1 Samuel/chapter-30.js",
+    "name": "firstSamuelChapterThirty",
+    "verses": 31,
+    "sha256": "791af95bee499e02711a88d2d6b63c478426061bb20be78318323afb4da62011"
+  },
+  {
+    "code": "1SA",
+    "book": "1 Samuel",
+    "number": 31,
+    "file": "1 Samuel/chapter-31.js",
+    "name": "firstSamuelChapterThirtyOne",
+    "verses": 13,
+    "sha256": "ba71f407593ab7035f81c337beb9f55bf743479918751300209b260e5f86a47c"
+  },
+  {
+    "code": "2SA",
+    "book": "2 Samuel",
+    "number": 1,
+    "file": "2 Samuel/chapter-1.js",
+    "name": "secondSamuelChapterOne",
+    "verses": 27,
+    "sha256": "68f410b55db9c6eed0243753e2b74379bbefe87d52d59eacbde8ee3deec7e383"
+  },
+  {
+    "code": "2SA",
+    "book": "2 Samuel",
+    "number": 2,
+    "file": "2 Samuel/chapter-2.js",
+    "name": "secondSamuelChapterTwo",
+    "verses": 32,
+    "sha256": "362e8a669b0b83386cc7c2d7316a5fdef8e6f60e28e274072f83a337ead59af9"
+  },
+  {
+    "code": "2SA",
+    "book": "2 Samuel",
+    "number": 3,
+    "file": "2 Samuel/chapter-3.js",
+    "name": "secondSamuelChapterThree",
+    "verses": 39,
+    "sha256": "70122eeb5839304636aff40a6c47244d9be41c96445b4ab94948937a648cc2b3"
+  },
+  {
+    "code": "2SA",
+    "book": "2 Samuel",
+    "number": 4,
+    "file": "2 Samuel/chapter-4.js",
+    "name": "secondSamuelChapterFour",
+    "verses": 12,
+    "sha256": "1ba10be8b3bbb5fde065c4ed2eeddde64f0d01abfab9cd79fafdd90028e1d542"
+  },
+  {
+    "code": "2SA",
+    "book": "2 Samuel",
+    "number": 5,
+    "file": "2 Samuel/chapter-5.js",
+    "name": "secondSamuelChapterFive",
+    "verses": 25,
+    "sha256": "c5143d20a62a9843f8f4c99decd49c3ec4924092f452dff233d1788525e8b346"
+  },
+  {
+    "code": "2SA",
+    "book": "2 Samuel",
+    "number": 6,
+    "file": "2 Samuel/chapter-6.js",
+    "name": "secondSamuelChapterSix",
+    "verses": 23,
+    "sha256": "623fc69272d31db26c895455991157eb7a39edc0d97c6432fdc9a357525b824d"
+  },
+  {
+    "code": "2SA",
+    "book": "2 Samuel",
+    "number": 7,
+    "file": "2 Samuel/chapter-7.js",
+    "name": "secondSamuelChapterSeven",
+    "verses": 29,
+    "sha256": "3b139f0ec305b63c9209f9b2dfab9ba7414c9eb06c9ec587d89a5166c897c517"
+  },
+  {
+    "code": "2SA",
+    "book": "2 Samuel",
+    "number": 8,
+    "file": "2 Samuel/chapter-8.js",
+    "name": "secondSamuelChapterEight",
+    "verses": 18,
+    "sha256": "b1eba9532632bd8f55f9aaa86016489f3b6f99f3ad2e8da0cdcb8a559d7692bd"
+  },
+  {
+    "code": "2SA",
+    "book": "2 Samuel",
+    "number": 9,
+    "file": "2 Samuel/chapter-9.js",
+    "name": "secondSamuelChapterNine",
+    "verses": 13,
+    "sha256": "8b71d6c4c8c70523962b1fc2793dfee36a138e1e32f536e8860de2e69a4e2b06"
+  },
+  {
+    "code": "2SA",
+    "book": "2 Samuel",
+    "number": 10,
+    "file": "2 Samuel/chapter-10.js",
+    "name": "secondSamuelChapterTen",
+    "verses": 19,
+    "sha256": "2c9dfe127a29133075f4df0f6a4c96fc6a5cb1b6b69f6330386f1dc542ea11cc"
+  },
+  {
+    "code": "2SA",
+    "book": "2 Samuel",
+    "number": 11,
+    "file": "2 Samuel/chapter-11.js",
+    "name": "secondSamuelChapterEleven",
+    "verses": 27,
+    "sha256": "e3169a48c4d42f6cfb4b4ae2553be213e955bdffdcfeb9730a39897f4d2ba928"
+  },
+  {
+    "code": "2SA",
+    "book": "2 Samuel",
+    "number": 12,
+    "file": "2 Samuel/chapter-12.js",
+    "name": "secondSamuelChapterTwelve",
+    "verses": 31,
+    "sha256": "012faab0fafc7ffcfd92df91964383cb940665e8bffbab48c157320b1932d867"
+  },
+  {
+    "code": "2SA",
+    "book": "2 Samuel",
+    "number": 13,
+    "file": "2 Samuel/chapter-13.js",
+    "name": "secondSamuelChapterThirteen",
+    "verses": 39,
+    "sha256": "117efca43d3cb740a007410fdc406dfbefd76a1ac2d4ff1be2e8b1bdcf2f9a39"
+  },
+  {
+    "code": "2SA",
+    "book": "2 Samuel",
+    "number": 14,
+    "file": "2 Samuel/chapter-14.js",
+    "name": "secondSamuelChapterFourteen",
+    "verses": 33,
+    "sha256": "636a2128ee7af89ce794aec8f5a041f0067520b5bde3150dbe3325ce1c6c07a2"
+  },
+  {
+    "code": "2SA",
+    "book": "2 Samuel",
+    "number": 15,
+    "file": "2 Samuel/chapter-15.js",
+    "name": "secondSamuelChapterFifteen",
+    "verses": 37,
+    "sha256": "dc269cd758dd928f84474b6bac9f20b74f2fbfbf01f9b4d5fe7851950005aedc"
+  },
+  {
+    "code": "2SA",
+    "book": "2 Samuel",
+    "number": 16,
+    "file": "2 Samuel/chapter-16.js",
+    "name": "secondSamuelChapterSixteen",
+    "verses": 23,
+    "sha256": "209254f54874381bf1d900aa2e5c21d78c50dc4e437c8e906286042c2e491fa9"
+  },
+  {
+    "code": "2SA",
+    "book": "2 Samuel",
+    "number": 17,
+    "file": "2 Samuel/chapter-17.js",
+    "name": "secondSamuelChapterSeventeen",
+    "verses": 29,
+    "sha256": "78184c2d134ae6c3fd5fe3267ba6bfa55f7182262b50fb0b1d2dd26bcd2747b4"
+  },
+  {
+    "code": "2SA",
+    "book": "2 Samuel",
+    "number": 18,
+    "file": "2 Samuel/chapter-18.js",
+    "name": "secondSamuelChapterEighteen",
+    "verses": 33,
+    "sha256": "c528651bd7b2b0b96557877a0430e60d3cc9c74902dc0e94d5bc7847f93e442b"
+  },
+  {
+    "code": "2SA",
+    "book": "2 Samuel",
+    "number": 19,
+    "file": "2 Samuel/chapter-19.js",
+    "name": "secondSamuelChapterNineteen",
+    "verses": 43,
+    "sha256": "934af0234dc97121522db881cb8481a84aebd66b3049c73af005b33b6dcebd93"
+  },
+  {
+    "code": "2SA",
+    "book": "2 Samuel",
+    "number": 20,
+    "file": "2 Samuel/chapter-20.js",
+    "name": "secondSamuelChapterTwenty",
+    "verses": 26,
+    "sha256": "87c72b0b17870e7777b1926456d0fc59663b9b9fdd7df3def123e613792a3662"
+  },
+  {
+    "code": "2SA",
+    "book": "2 Samuel",
+    "number": 21,
+    "file": "2 Samuel/chapter-21.js",
+    "name": "secondSamuelChapterTwentyOne",
+    "verses": 22,
+    "sha256": "cc8e8561639831e5fab8437032ee09eb7fa919e4c32ba284d672ea638d380b9d"
+  },
+  {
+    "code": "2SA",
+    "book": "2 Samuel",
+    "number": 22,
+    "file": "2 Samuel/chapter-22.js",
+    "name": "secondSamuelChapterTwentyTwo",
+    "verses": 51,
+    "sha256": "d77b5c9c78f5f1ea07bf6799299c9d03cf074a71248089941bae9ac32e2cddab"
+  },
+  {
+    "code": "2SA",
+    "book": "2 Samuel",
+    "number": 23,
+    "file": "2 Samuel/chapter-23.js",
+    "name": "secondSamuelChapterTwentyThree",
+    "verses": 39,
+    "sha256": "b9ed3df6ee38c5ed504be97ddbe9184d997407f52da654ab3c4e3dd1fd375b04"
+  },
+  {
+    "code": "2SA",
+    "book": "2 Samuel",
+    "number": 24,
+    "file": "2 Samuel/chapter-24.js",
+    "name": "secondSamuelChapterTwentyFour",
+    "verses": 25,
+    "sha256": "2c216dff61969df3cb6c2060913acc822aedd2cb1a67190b562eb3581ebc4cc0"
+  },
+  {
+    "code": "1KI",
+    "book": "1 Kings",
+    "number": 1,
+    "file": "1 Kings/chapter-1.js",
+    "name": "firstKingsChapterOne",
+    "verses": 53,
+    "sha256": "7c17a95e33a82ecb46ffe6b86d70beb6bad63430929c75bf2955c4a8a3824938"
+  },
+  {
+    "code": "1KI",
+    "book": "1 Kings",
+    "number": 2,
+    "file": "1 Kings/chapter-2.js",
+    "name": "firstKingsChapterTwo",
+    "verses": 46,
+    "sha256": "0f7c8f34795796797e96a3f42598acdb47fcae6afa57fdd1292174371b227138"
+  },
+  {
+    "code": "1KI",
+    "book": "1 Kings",
+    "number": 3,
+    "file": "1 Kings/chapter-3.js",
+    "name": "firstKingsChapterThree",
+    "verses": 28,
+    "sha256": "36afbd985bbd082829e02f38264c5891b9d5e1c98be10cc6fac2e6d763e83259"
+  },
+  {
+    "code": "1KI",
+    "book": "1 Kings",
+    "number": 4,
+    "file": "1 Kings/chapter-4.js",
+    "name": "firstKingsChapterFour",
+    "verses": 34,
+    "sha256": "1080dc40085311846c5f6bdae40ab3dce6ca281d1fd01efe0345a1148d83b5a3"
+  },
+  {
+    "code": "1KI",
+    "book": "1 Kings",
+    "number": 5,
+    "file": "1 Kings/chapter-5.js",
+    "name": "firstKingsChapterFive",
+    "verses": 18,
+    "sha256": "59b897ba9b87eb3e8e3eefb9f9335ad67f8a5cb1b07952e5232eca1c3ad02031"
+  },
+  {
+    "code": "1KI",
+    "book": "1 Kings",
+    "number": 6,
+    "file": "1 Kings/chapter-6.js",
+    "name": "firstKingsChapterSix",
+    "verses": 38,
+    "sha256": "dcedf679f5fe98c8844463fe66677abe3cd96d01f4240ad17b906d9731d61f08"
+  },
+  {
+    "code": "1KI",
+    "book": "1 Kings",
+    "number": 7,
+    "file": "1 Kings/chapter-7.js",
+    "name": "firstKingsChapterSeven",
+    "verses": 51,
+    "sha256": "1db5308881805641bf4567bc0525ec4194ce02ee999cc2c15e9336442c5706aa"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 1,
+    "file": "Isaiah/chapter-1.js",
+    "name": "isaiahChapterOne",
+    "verses": 31,
+    "sha256": "f91e2dab11866a05476d04e32c2de77282e31772053285241f80692ed950b745"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 2,
+    "file": "Isaiah/chapter-2.js",
+    "name": "isaiahChapterTwo",
+    "verses": 22,
+    "sha256": "76c7ed582d5f2228f364e8ac4ac147930aadf9e337cfb160619476780ede2e6e"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 3,
+    "file": "Isaiah/chapter-3.js",
+    "name": "isaiahChapterThree",
+    "verses": 26,
+    "sha256": "c06c705fd837095a7a62538fa6c7e400afa6774480c554adb0a4fdea9cffc807"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 4,
+    "file": "Isaiah/chapter-4.js",
+    "name": "isaiahChapterFour",
+    "verses": 6,
+    "sha256": "c2526674a4b93f2141b22295606c2605a414d47ec6df41da7e5e354bcbe9184a"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 5,
+    "file": "Isaiah/chapter-5.js",
+    "name": "isaiahChapterFive",
+    "verses": 30,
+    "sha256": "f9734d39bc0a183f38dc7eced3a8d3f29991ab2f9752847b4ff30e1e2467c823"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 6,
+    "file": "Isaiah/chapter-6.js",
+    "name": "isaiahChapterSix",
+    "verses": 13,
+    "sha256": "24233430657d81beb6f2dac02684a0bce40c2f942e82ce36fd089fc104355c64"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 7,
+    "file": "Isaiah/chapter-7.js",
+    "name": "isaiahChapterSeven",
+    "verses": 25,
+    "sha256": "5c5d2ea84ee1532d19b246e09ef12097fa9e698620fab91d06d0f45e567e6e6c"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 8,
+    "file": "Isaiah/chapter-8.js",
+    "name": "isaiahChapterEight",
+    "verses": 22,
+    "sha256": "7408858e2771f2e6d936ea9c7b5dc6248384501f6fe5233789f042376630018e"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 9,
+    "file": "Isaiah/chapter-9.js",
+    "name": "isaiahChapterNine",
+    "verses": 21,
+    "sha256": "b29ad9943731f90f54326cfa098866636189495038e35df432082ecf22ec67dc"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 10,
+    "file": "Isaiah/chapter-10.js",
+    "name": "isaiahChapterTen",
+    "verses": 34,
+    "sha256": "ef88384828ff4cf206a511255f51ddb00b70165db58a8d14c90447b75264a245"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 11,
+    "file": "Isaiah/chapter-11.js",
+    "name": "isaiahChapterEleven",
+    "verses": 16,
+    "sha256": "5cdc5848a77a37c4130a1685020dd621cf573cbb37e017d0fbed3d03338f6918"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 12,
+    "file": "Isaiah/chapter-12.js",
+    "name": "isaiahChapterTwelve",
+    "verses": 6,
+    "sha256": "65ddb6f9d1aa137d6e3c2eb1db4337442aad6a41e2b6c314746fccd68d862a6f"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 13,
+    "file": "Isaiah/chapter-13.js",
+    "name": "isaiahChapterThirteen",
+    "verses": 22,
+    "sha256": "0bda342e4ed310b2434bd22727ce94c66777e1b92dede09bed328c189840ec2e"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 14,
+    "file": "Isaiah/chapter-14.js",
+    "name": "isaiahChapterFourteen",
+    "verses": 32,
+    "sha256": "c5e4bee51d198a570bcc5014ce2df97129621cc9d8a1eda02205961cbf48694c"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 15,
+    "file": "Isaiah/chapter-15.js",
+    "name": "isaiahChapterFifteen",
+    "verses": 9,
+    "sha256": "b35ea331b425ccb9b0e408a1e017cb5805ec7c4a2c5354c3713c5ee5971c611b"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 16,
+    "file": "Isaiah/chapter-16.js",
+    "name": "isaiahChapterSixteen",
+    "verses": 14,
+    "sha256": "2e311d7fbe1b6cc85bf8e6e80260fd80100e2b3b64a45ecd88e40076829f93a2"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 17,
+    "file": "Isaiah/chapter-17.js",
+    "name": "isaiahChapterSeventeen",
+    "verses": 14,
+    "sha256": "90f1a6df45a464d9b77f49554d141beceda039eaa2e60307729732b0231b5c37"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 18,
+    "file": "Isaiah/chapter-18.js",
+    "name": "isaiahChapterEighteen",
+    "verses": 7,
+    "sha256": "27437bc68532c327b27800ab2ad5053f8dda33d8e00f551772efe364372108c5"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 19,
+    "file": "Isaiah/chapter-19.js",
+    "name": "isaiahChapterNineteen",
+    "verses": 25,
+    "sha256": "227771cedec762c39520b29d14cf64d50e15646d7e0bd906bc2b809ab55ae5e7"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 20,
+    "file": "Isaiah/chapter-20.js",
+    "name": "isaiahChapterTwenty",
+    "verses": 6,
+    "sha256": "083d193e00a39c711df0965cbb4c093062de7d8a18688196cff3bd0284f3769d"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 21,
+    "file": "Isaiah/chapter-21.js",
+    "name": "isaiahChapterTwentyOne",
+    "verses": 17,
+    "sha256": "0ea5c9a92a124d3c4458258c89f844ecdb4afc5ad026f8394bf69e2f8ddef1ff"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 22,
+    "file": "Isaiah/chapter-22.js",
+    "name": "isaiahChapterTwentyTwo",
+    "verses": 25,
+    "sha256": "e8fca2c0daf14b1ec9fbfc7e7c10ab711a40e227831736049177fa2ddf6a23c8"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 23,
+    "file": "Isaiah/chapter-23.js",
+    "name": "isaiahChapterTwentyThree",
+    "verses": 18,
+    "sha256": "2bd33c6f96d416576ac949cde1969ed5fffc17665ea7fcec2ccf2dbe179abd0f"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 24,
+    "file": "Isaiah/chapter-24.js",
+    "name": "isaiahChapterTwentyFour",
+    "verses": 23,
+    "sha256": "35f62a3b6fb849e303c9acd75b2a486d84ca2f748c00df6c0fc4f36bee34c036"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 25,
+    "file": "Isaiah/chapter-25.js",
+    "name": "isaiahChapterTwentyFive",
+    "verses": 12,
+    "sha256": "1b79b38a7ff12a9ea334b40d379ce209ba16d1e7de433875029fa4deebf998b7"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 26,
+    "file": "Isaiah/chapter-26.js",
+    "name": "isaiahChapterTwentySix",
+    "verses": 21,
+    "sha256": "485f0bf9bd46e6d9a8264c0a72ae413e616cf61247c47a1776de0a815934eeb1"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 27,
+    "file": "Isaiah/chapter-27.js",
+    "name": "isaiahChapterTwentySeven",
+    "verses": 13,
+    "sha256": "1df2860ae80b37d6104a5fb69b387f09a332082ec6cd4a7fc4c96429b6d04fad"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 28,
+    "file": "Isaiah/chapter-28.js",
+    "name": "isaiahChapterTwentyEight",
+    "verses": 29,
+    "sha256": "65f0441b5440188d5b5d1af199b70fba27d114636435d08e96938cf3c9f03565"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 29,
+    "file": "Isaiah/chapter-29.js",
+    "name": "isaiahChapterTwentyNine",
+    "verses": 24,
+    "sha256": "eb8a88512f51cae8f0c9a4ae8d321e45213a2de7b2d53f9eff5a9943cd3e57b4"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 30,
+    "file": "Isaiah/chapter-30.js",
+    "name": "isaiahChapterThirty",
+    "verses": 33,
+    "sha256": "a6ee7f1cb5189377de5a54149e777ed4b797848d3bfa42ed3d0f4adc862a2107"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 31,
+    "file": "Isaiah/chapter-31.js",
+    "name": "isaiahChapterThirtyOne",
+    "verses": 9,
+    "sha256": "1a65993a66950f05a24e4ea8a20d75f001ef8eaba7c81b77231e42a00bda6dc8"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 32,
+    "file": "Isaiah/chapter-32.js",
+    "name": "isaiahChapterThirtyTwo",
+    "verses": 20,
+    "sha256": "6d8f7af4c17f13e844d9501dc24f9192e5799364135d268cf8c041ac32843d96"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 33,
+    "file": "Isaiah/chapter-33.js",
+    "name": "isaiahChapterThirtyThree",
+    "verses": 24,
+    "sha256": "5316f134c064e1600d623601d7619e479df1eb1e4ea1fb09482c1b6364048ae8"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 34,
+    "file": "Isaiah/chapter-34.js",
+    "name": "isaiahChapterThirtyFour",
+    "verses": 17,
+    "sha256": "c43e8071a019f2ec9dc76042383fdd67565e2c919e87fb37d33fb2e413a1d523"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 35,
+    "file": "Isaiah/chapter-35.js",
+    "name": "isaiahChapterThirtyFive",
+    "verses": 10,
+    "sha256": "7242f7a06bd9a9125571296fe355975ab64b251137879dc1b7426720a442f164"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 36,
+    "file": "Isaiah/chapter-36.js",
+    "name": "isaiahChapterThirtySix",
+    "verses": 22,
+    "sha256": "bae793bf6b260b9a084730997954878f1e41d21ba33e1aed0d1c1545a76f5175"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 37,
+    "file": "Isaiah/chapter-37.js",
+    "name": "isaiahChapterThirtySeven",
+    "verses": 38,
+    "sha256": "49079813aee0d2b42764eb9741844617f659c1c2f851b3485e20b99c0e3d577b"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 38,
+    "file": "Isaiah/chapter-38.js",
+    "name": "isaiahChapterThirtyEight",
+    "verses": 22,
+    "sha256": "76c9aeeb1d3e4c95ca2441cdccff09037eea870c97ee5680fac0ea9886fb9329"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 39,
+    "file": "Isaiah/chapter-39.js",
+    "name": "isaiahChapterThirtyNine",
+    "verses": 8,
+    "sha256": "fb9f554b4fa7e694685ce77aafc7e748d9ec4f3c243763499908c60a0a9105f6"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 40,
+    "file": "Isaiah/chapter-40.js",
+    "name": "isaiahChapterForty",
+    "verses": 31,
+    "sha256": "2f5b4d7f00bd1fd02612cce1af675bdfa35c84f98330932f1336dd0c98676d8d"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 41,
+    "file": "Isaiah/chapter-41.js",
+    "name": "isaiahChapterFortyOne",
+    "verses": 29,
+    "sha256": "9c85fb1ea1f755e824dceafc76f7aea9c308261b4dd06ca6145eaeb96de8b27d"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 42,
+    "file": "Isaiah/chapter-42.js",
+    "name": "isaiahChapterFortyTwo",
+    "verses": 25,
+    "sha256": "e93c9e3de3db35f10587f973553b30885f88b2e221e5747cb1ba5c1730fde2ed"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 43,
+    "file": "Isaiah/chapter-43.js",
+    "name": "isaiahChapterFortyThree",
+    "verses": 28,
+    "sha256": "21adfeadbc7112ae5fdd1aedc4818402be2159246750e1ac62e3790bea322459"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 44,
+    "file": "Isaiah/chapter-44.js",
+    "name": "isaiahChapterFortyFour",
+    "verses": 28,
+    "sha256": "8bcf1b2d48a2c6ec00a6442f587177457f2e14de1ae5ba9d3c07f0c9f371ad96"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 45,
+    "file": "Isaiah/chapter-45.js",
+    "name": "isaiahChapterFortyFive",
+    "verses": 25,
+    "sha256": "22118c2486aeed4269f1541d0e14eacbdcf9bb073d3a7422b4f4da892e5f3864"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 46,
+    "file": "Isaiah/chapter-46.js",
+    "name": "isaiahChapterFortySix",
+    "verses": 13,
+    "sha256": "7edddabd31d7e4a4ef9d5cf99236607bf7d1c50319f669c18affeb998b476a8b"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 47,
+    "file": "Isaiah/chapter-47.js",
+    "name": "isaiahChapterFortySeven",
+    "verses": 15,
+    "sha256": "57abc57fa97a6a4be70d4b2b3aa9ca9be6c58d43a6e1d84638db32249e324b61"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 48,
+    "file": "Isaiah/chapter-48.js",
+    "name": "isaiahChapterFortyEight",
+    "verses": 22,
+    "sha256": "8772f67d870de82148214c11f7cc1e279c3749f38078dede64bcd588d07baa09"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 49,
+    "file": "Isaiah/chapter-49.js",
+    "name": "isaiahChapterFortyNine",
+    "verses": 26,
+    "sha256": "371142668c8bb17e46f5925a44b9bd087f7d9681692500c3aadc604611ad2abc"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 50,
+    "file": "Isaiah/chapter-50.js",
+    "name": "isaiahChapterFifty",
+    "verses": 11,
+    "sha256": "65b2fc68d1c76449f0b57818d420e7b50088cfbc40354f96ed7cd7b4e1dfeacb"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 51,
+    "file": "Isaiah/chapter-51.js",
+    "name": "isaiahChapterFiftyOne",
+    "verses": 23,
+    "sha256": "9ced42571cbcf2b2b98e0574409c66f81386d2c8ea5732d200231f0a75f35278"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 52,
+    "file": "Isaiah/chapter-52.js",
+    "name": "isaiahChapterFiftyTwo",
+    "verses": 15,
+    "sha256": "652260670e04cf0962c57bd5e9c8f3fb379ac2cd19e0c18e309d318f31ab7779"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 53,
+    "file": "Isaiah/chapter-53.js",
+    "name": "isaiahChapterFiftyThree",
+    "verses": 12,
+    "sha256": "d095549bd1add2ac8b5adc55f22bc2bddeca8ba03c076c9f3cac6d605d2f4629"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 54,
+    "file": "Isaiah/chapter-54.js",
+    "name": "isaiahChapterFiftyFour",
+    "verses": 17,
+    "sha256": "2bed23bc034b88b54800b91a1dcee4ab760fd3734c8549919ecb5f6cf22f9f06"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 55,
+    "file": "Isaiah/chapter-55.js",
+    "name": "isaiahChapterFiftyFive",
+    "verses": 13,
+    "sha256": "15362ef163ee99f6f061d0e84838e2d530797ca07c967974191cc43ab74ffb98"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 56,
+    "file": "Isaiah/chapter-56.js",
+    "name": "isaiahChapterFiftySix",
+    "verses": 12,
+    "sha256": "677695f1c4847a6c32b7ed5bbfd8d12202c203bbb1486db40b473128aa7f3e36"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 57,
+    "file": "Isaiah/chapter-57.js",
+    "name": "isaiahChapterFiftySeven",
+    "verses": 21,
+    "sha256": "85272e9f2e2f74bc14089a8fddcce658961d18a39c55eddb0de8457d39b57ffb"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 58,
+    "file": "Isaiah/chapter-58.js",
+    "name": "isaiahChapterFiftyEight",
+    "verses": 14,
+    "sha256": "62a93f6f4f067fe3360de648bcbaacb538944fac9299205b43cb0c3bc8b38a98"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 59,
+    "file": "Isaiah/chapter-59.js",
+    "name": "isaiahChapterFiftyNine",
+    "verses": 21,
+    "sha256": "a0572a4aed78ac6ee62742e14366d5f6b7a4587ad48974ca6919c2a3798f76db"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 60,
+    "file": "Isaiah/chapter-60.js",
+    "name": "isaiahChapterSixty",
+    "verses": 22,
+    "sha256": "848fab2dd67d1a45025f47e8c26731cc75155a8962568265d527df8468863822"
+  },
+  {
+    "code": "ISA",
+    "book": "Isaiah",
+    "number": 61,
+    "file": "Isaiah/chapter-61.js",
+    "name": "isaiahChapterSixtyOne",
+    "verses": 11,
+    "sha256": "34727b1dc70402633459c2a0d461b65bd25c4ba3fa7ab693ed09f28a30d10931"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 1,
+    "file": "Jeremiah/chapter-1.js",
+    "name": "jeremiahChapterOne",
+    "verses": 19,
+    "sha256": "212fbc781692c5b40d3444be57508ce3795d6a13f80a2f4f27d73e6944149fd1"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 2,
+    "file": "Jeremiah/chapter-2.js",
+    "name": "jeremiahChapterTwo",
+    "verses": 37,
+    "sha256": "ea8612a37ec0658cc92e36578fcafd7e5a08ba021212349c77ee65ca7081df2f"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 3,
+    "file": "Jeremiah/chapter-3.js",
+    "name": "jeremiahChapterThree",
+    "verses": 25,
+    "sha256": "a5e511349e25edd74be1ea90cf67223726b326c2fabed8456b96312d5d5d4c50"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 4,
+    "file": "Jeremiah/chapter-4.js",
+    "name": "jeremiahChapterFour",
+    "verses": 31,
+    "sha256": "7abf19d3018813e077eda9c20880dd0ba0dee0594826fb1e6ad14856e01acbce"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 5,
+    "file": "Jeremiah/chapter-5.js",
+    "name": "jeremiahChapterFive",
+    "verses": 31,
+    "sha256": "c21ca33600da3034cd633bd1230782f97f77b2eb38d9400a274435d5ad146894"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 6,
+    "file": "Jeremiah/chapter-6.js",
+    "name": "jeremiahChapterSix",
+    "verses": 30,
+    "sha256": "bd7dc9d17b67446168a988488d67e393bcf041519e9b0b1479b0600063ecdaca"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 7,
+    "file": "Jeremiah/chapter-7.js",
+    "name": "jeremiahChapterSeven",
+    "verses": 34,
+    "sha256": "ea4fab048469d424cc8223f323a08ced3fb02cf817338438daa1b853fc56b511"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 8,
+    "file": "Jeremiah/chapter-8.js",
+    "name": "jeremiahChapterEight",
+    "verses": 22,
+    "sha256": "814079a2e5dd1de771f389e7b5681770012740337a002313824deea4f4719e5b"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 9,
+    "file": "Jeremiah/chapter-9.js",
+    "name": "jeremiahChapterNine",
+    "verses": 26,
+    "sha256": "f1ca9ccb44227ec73e16221a82c25f2aeff918243d116ce2970080d027c03382"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 10,
+    "file": "Jeremiah/chapter-10.js",
+    "name": "jeremiahChapterTen",
+    "verses": 25,
+    "sha256": "8afb4f7551adba4bf65702ebe337db1a5e4fcfe06c64f29a6aa74d0ad76975f4"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 11,
+    "file": "Jeremiah/chapter-11.js",
+    "name": "jeremiahChapterEleven",
+    "verses": 23,
+    "sha256": "2ea5bcfc7b75c887696b9368a2281ee1b04e6913486169fd6ce5a232ac67de59"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 12,
+    "file": "Jeremiah/chapter-12.js",
+    "name": "jeremiahChapterTwelve",
+    "verses": 17,
+    "sha256": "3ae78452dc5351db16386449fd9ba315b733aa4e23c6187fc25b535941f63192"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 13,
+    "file": "Jeremiah/chapter-13.js",
+    "name": "jeremiahChapterThirteen",
+    "verses": 27,
+    "sha256": "1936437b22110bd01399584af783d28a0d1cf5f0568db170e9dd3cbc74a416af"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 14,
+    "file": "Jeremiah/chapter-14.js",
+    "name": "jeremiahChapterFourteen",
+    "verses": 22,
+    "sha256": "b1f5408b8308671ea9bb9884daf3013aee45e3867c3649c20fa4708181c2b46e"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 15,
+    "file": "Jeremiah/chapter-15.js",
+    "name": "jeremiahChapterFifteen",
+    "verses": 21,
+    "sha256": "29aac331647cf5d1abfb7689e60f6480cbb60b7b7bbddb6ff744f9d33fc7859e"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 16,
+    "file": "Jeremiah/chapter-16.js",
+    "name": "jeremiahChapterSixteen",
+    "verses": 21,
+    "sha256": "e30f2ffa54e330025383ede15b6ff7a133eaa550d5c840103a86943a71e37e47"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 17,
+    "file": "Jeremiah/chapter-17.js",
+    "name": "jeremiahChapterSeventeen",
+    "verses": 27,
+    "sha256": "17f0f01fc2dac929b0d67edd7bd86e045adf545b12bb2c0a28186a6b994a705c"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 18,
+    "file": "Jeremiah/chapter-18.js",
+    "name": "jeremiahChapterEighteen",
+    "verses": 23,
+    "sha256": "7b415cda0caf908133843907ee25f58d9be0720f82fb7f62421dd3ed8eca0cef"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 19,
+    "file": "Jeremiah/chapter-19.js",
+    "name": "jeremiahChapterNineteen",
+    "verses": 15,
+    "sha256": "983df1c046f5d10ffb26189896cb937fbcaa5721f833af5e04eaeeb1948e9f00"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 20,
+    "file": "Jeremiah/chapter-20.js",
+    "name": "jeremiahChapterTwenty",
+    "verses": 18,
+    "sha256": "299c3797fb52273b0ffae29e882c929d1f1a20019a85a16b8c2027a9a7027742"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 21,
+    "file": "Jeremiah/chapter-21.js",
+    "name": "jeremiahChapterTwentyOne",
+    "verses": 14,
+    "sha256": "233475d11e536aed68612dc8d65da0b9b78b0f63b424d8e1cbe9ae5229b29c20"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 22,
+    "file": "Jeremiah/chapter-22.js",
+    "name": "jeremiahChapterTwentyTwo",
+    "verses": 30,
+    "sha256": "3fd0da15f1ed4348572fa743da79cdc87dc366115326ff8cd1c170a9c44bc3b4"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 23,
+    "file": "Jeremiah/chapter-23.js",
+    "name": "jeremiahChapterTwentyThree",
+    "verses": 40,
+    "sha256": "f969c399e56e198fc702e6db4fe80829d6082f2193e44f3036775be06058ec01"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 24,
+    "file": "Jeremiah/chapter-24.js",
+    "name": "jeremiahChapterTwentyFour",
+    "verses": 10,
+    "sha256": "76e07ca74f5fa786805846dfccf203a88a868c79b63d0a88620962cb7d9ced8f"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 25,
+    "file": "Jeremiah/chapter-25.js",
+    "name": "jeremiahChapterTwentyFive",
+    "verses": 38,
+    "sha256": "02b2d87f708bde33226475a232fad2d0b5f34513e467f12c2aca73398a0d06ab"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 26,
+    "file": "Jeremiah/chapter-26.js",
+    "name": "jeremiahChapterTwentySix",
+    "verses": 24,
+    "sha256": "76e0b6c783b062f8bfd7c0ef01eb4790dbb1bae0dfac12c756bac4b02adfdbab"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 27,
+    "file": "Jeremiah/chapter-27.js",
+    "name": "jeremiahChapterTwentySeven",
+    "verses": 22,
+    "sha256": "d531afa410f37524cabb6a9bbba98cf3e2e2104b56e27014be573623ca82de0a"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 28,
+    "file": "Jeremiah/chapter-28.js",
+    "name": "jeremiahChapterTwentyEight",
+    "verses": 17,
+    "sha256": "fa8ba2ac43c5f1f6012299a9f46ed3755ac5919284a00198f5417b0bacb01161"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 29,
+    "file": "Jeremiah/chapter-29.js",
+    "name": "jeremiahChapterTwentyNine",
+    "verses": 32,
+    "sha256": "9bcb532fe6accc5c1072c220b8192d37020722ba81f32eb8ee5295ca105300a0"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 30,
+    "file": "Jeremiah/chapter-30.js",
+    "name": "jeremiahChapterThirty",
+    "verses": 24,
+    "sha256": "fe152368de1b3c5fd15fd7eba863055744773000e70893be23e383803906b76c"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 31,
+    "file": "Jeremiah/chapter-31.js",
+    "name": "jeremiahChapterThirtyOne",
+    "verses": 40,
+    "sha256": "e102781619dd24ae5b36c2fff2553dc3669c56b0466095291e6b2980a192766e"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 32,
+    "file": "Jeremiah/chapter-32.js",
+    "name": "jeremiahChapterThirtyTwo",
+    "verses": 44,
+    "sha256": "2cd25da09381e24cecc12c4ac87f7e94493c84791f426b037cbb9f82ec2608b7"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 33,
+    "file": "Jeremiah/chapter-33.js",
+    "name": "jeremiahChapterThirtyThree",
+    "verses": 26,
+    "sha256": "2fa29b038206070c046867239ed95136eb8795e31d86fc21c7785c226a6b771f"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 34,
+    "file": "Jeremiah/chapter-34.js",
+    "name": "jeremiahChapterThirtyFour",
+    "verses": 22,
+    "sha256": "475cd177302c189adaa201864ee93b5c58bcb05b21b19dd42471379106ab4a95"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 35,
+    "file": "Jeremiah/chapter-35.js",
+    "name": "jeremiahChapterThirtyFive",
+    "verses": 19,
+    "sha256": "ed65a78dda23fb6aad0c3bee8028847644fc5fae9764110cb1dd02b10bfc76f4"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 36,
+    "file": "Jeremiah/chapter-36.js",
+    "name": "jeremiahChapterThirtySix",
+    "verses": 32,
+    "sha256": "a434622348a09fecd93c354ed54094f01debad6d28e6337cef19f249b778e918"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 37,
+    "file": "Jeremiah/chapter-37.js",
+    "name": "jeremiahChapterThirtySeven",
+    "verses": 21,
+    "sha256": "9d5a6e5bc100d63914174b449465da032620822669413a3cce65a2e5c0829dba"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 38,
+    "file": "Jeremiah/chapter-38.js",
+    "name": "jeremiahChapterThirtyEight",
+    "verses": 28,
+    "sha256": "ee2512a84a60229a4d8eec515541ee99f93bf39342e2af60cf40c626db9a7446"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 39,
+    "file": "Jeremiah/chapter-39.js",
+    "name": "jeremiahChapterThirtyNine",
+    "verses": 18,
+    "sha256": "282f624d7d49a493fb8527f05b7c977bef4c6fcc6469955326d45c493a3e8f2d"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 40,
+    "file": "Jeremiah/chapter-40.js",
+    "name": "jeremiahChapterForty",
+    "verses": 16,
+    "sha256": "b68b97403a42b1fc151f7ae2e346038f208cb152f393addabce25da575d031b4"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 41,
+    "file": "Jeremiah/chapter-41.js",
+    "name": "jeremiahChapterFortyOne",
+    "verses": 18,
+    "sha256": "bd8dee4b0e050df8b9181804b5f8843e9572675bcce915be8870e80365cef68c"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 42,
+    "file": "Jeremiah/chapter-42.js",
+    "name": "jeremiahChapterFortyTwo",
+    "verses": 22,
+    "sha256": "b3917ec87e232b122e73d9ff7eef669d44572a2be86f8c351ed590284104e152"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 43,
+    "file": "Jeremiah/chapter-43.js",
+    "name": "jeremiahChapterFortyThree",
+    "verses": 13,
+    "sha256": "b3ab66385a3049788620cb8b3eab901f967d106f92128ce0ed69891252859002"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 44,
+    "file": "Jeremiah/chapter-44.js",
+    "name": "jeremiahChapterFortyFour",
+    "verses": 30,
+    "sha256": "81ab76a1188220f1aecec643b7c36e42d085ccb8c2b6edcd987720c9cba2e4eb"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 45,
+    "file": "Jeremiah/chapter-45.js",
+    "name": "jeremiahChapterFortyFive",
+    "verses": 5,
+    "sha256": "641d3a2b962782cd38f3eac477cfde756b27b71fc780d410157873dbb9c62684"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 46,
+    "file": "Jeremiah/chapter-46.js",
+    "name": "jeremiahChapterFortySix",
+    "verses": 28,
+    "sha256": "74f5858ec4567ab2e75d863907b8ec31cca93be0adc39710330b6acb13d92e59"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 47,
+    "file": "Jeremiah/chapter-47.js",
+    "name": "jeremiahChapterFortySeven",
+    "verses": 7,
+    "sha256": "9ebf1b3b54605576fdaa862a91d5ad040134d972fbb20bc36b8b37b2094f14d1"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 48,
+    "file": "Jeremiah/chapter-48.js",
+    "name": "jeremiahChapterFortyEight",
+    "verses": 47,
+    "sha256": "09cabb430f59c5f490149c72e7580613a159bdb570b9b6611b944049f84832cc"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 49,
+    "file": "Jeremiah/chapter-49.js",
+    "name": "jeremiahChapterFortyNine",
+    "verses": 39,
+    "sha256": "859411009e4f5a653e9b4beffae43f6512284771df05812e5aa861da4a3dfd47"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 50,
+    "file": "Jeremiah/chapter-50.js",
+    "name": "jeremiahChapterFifty",
+    "verses": 46,
+    "sha256": "9fe105a33daf5a525cb89a21ebb4253d169c7179e5dc77bd44013e539a277263"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 51,
+    "file": "Jeremiah/chapter-51.js",
+    "name": "jeremiahChapterFiftyOne",
+    "verses": 64,
+    "sha256": "a05cb114f4e33b7423337ba84113b74778eeb818f52157d8a44ac2847fb54c64"
+  },
+  {
+    "code": "JER",
+    "book": "Jeremiah",
+    "number": 52,
+    "file": "Jeremiah/chapter-52.js",
+    "name": "jeremiahChapterFiftyTwo",
+    "verses": 34,
+    "sha256": "f79c28c5af90489810a02a67b921e13dfb451276a05a56087c2b35ed37a13a12"
+  },
+  {
+    "code": "LAM",
+    "book": "Lamentations",
+    "number": 1,
+    "file": "Lamentations/chapter-1.js",
+    "name": "lamentationsChapterOne",
+    "verses": 22,
+    "sha256": "56c728f97f4fce5e3bf7617cf940b88a0110de668eb3914c0091e7638db1c03e"
+  },
+  {
+    "code": "LAM",
+    "book": "Lamentations",
+    "number": 2,
+    "file": "Lamentations/chapter-2.js",
+    "name": "lamentationsChapterTwo",
+    "verses": 22,
+    "sha256": "f67b14c21fe50653a9e9f32487289d9f80b3f0d6b17bd8ede43c2729d432a267"
+  },
+  {
+    "code": "LAM",
+    "book": "Lamentations",
+    "number": 3,
+    "file": "Lamentations/chapter-3.js",
+    "name": "lamentationsChapterThree",
+    "verses": 66,
+    "sha256": "c8fa6242bc59b2df1bfac87715e4333ffbe3f1cfc4823ab030f884c25ceb9393"
+  },
+  {
+    "code": "LAM",
+    "book": "Lamentations",
+    "number": 4,
+    "file": "Lamentations/chapter-4.js",
+    "name": "lamentationsChapterFour",
+    "verses": 22,
+    "sha256": "55850f469461ef87da15e334022d539416ac585ed022cc13a3ac25fe69163c9d"
+  },
+  {
+    "code": "LAM",
+    "book": "Lamentations",
+    "number": 5,
+    "file": "Lamentations/chapter-5.js",
+    "name": "lamentationsChapterFive",
+    "verses": 22,
+    "sha256": "b07ed884dac06197badc31126d19174c7bd5ac8fc387eec9ad6c845b3cda709b"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 1,
+    "file": "Ezekiel/chapter-1.js",
+    "name": "ezekielChapterOne",
+    "verses": 28,
+    "sha256": "edba07dba2cf9497c745218405fa1284ff9762fe2018b51f99bf6e242a4cedad"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 2,
+    "file": "Ezekiel/chapter-2.js",
+    "name": "ezekielChapterTwo",
+    "verses": 10,
+    "sha256": "8ffbd76423a71614868e369d583f039d8577c44d8ad0cde308690a822e5d0654"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 3,
+    "file": "Ezekiel/chapter-3.js",
+    "name": "ezekielChapterThree",
+    "verses": 27,
+    "sha256": "ad86f7228b3373e942d46b3dff98e9e101e25921d858f732d990ea6ed11bb328"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 4,
+    "file": "Ezekiel/chapter-4.js",
+    "name": "ezekielChapterFour",
+    "verses": 17,
+    "sha256": "3cb9e175c2dc8b67714158af47f55ae3117e02965cc852011c10fd3e6a373d83"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 5,
+    "file": "Ezekiel/chapter-5.js",
+    "name": "ezekielChapterFive",
+    "verses": 17,
+    "sha256": "e2b392cdf655de79a3962c8feaa0dabbdaf7f2c99f233415741d57f05ca20ff4"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 6,
+    "file": "Ezekiel/chapter-6.js",
+    "name": "ezekielChapterSix",
+    "verses": 14,
+    "sha256": "e29cb98909a2d110e1687cbfd447f10112fa14e98bdf20f6da94bd25b4fccc7b"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 7,
+    "file": "Ezekiel/chapter-7.js",
+    "name": "ezekielChapterSeven",
+    "verses": 27,
+    "sha256": "4c3dbb738dc3a22487e3047ee4edfff71f400ec703ac49ab08417ffc7174cb42"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 8,
+    "file": "Ezekiel/chapter-8.js",
+    "name": "ezekielChapterEight",
+    "verses": 18,
+    "sha256": "4a4e161acbab141a42f0c700d0797eb1ff1c450495c429185d0eb57bfdc11251"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 9,
+    "file": "Ezekiel/chapter-9.js",
+    "name": "ezekielChapterNine",
+    "verses": 11,
+    "sha256": "697966e22b5f3d803ac02b30b66cf6a1e06b0759ecf56b62bf1f53a846e633c1"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 10,
+    "file": "Ezekiel/chapter-10.js",
+    "name": "ezekielChapterTen",
+    "verses": 22,
+    "sha256": "b7e960e2adf7829ae6f43a34e30d572acbeff94335da27b2b4720b5eb213afe5"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 11,
+    "file": "Ezekiel/chapter-11.js",
+    "name": "ezekielChapterEleven",
+    "verses": 25,
+    "sha256": "5c78ee650c571988e45344bbcc3f777dcdb474da8c6db4536eb8e1ecfb894d13"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 12,
+    "file": "Ezekiel/chapter-12.js",
+    "name": "ezekielChapterTwelve",
+    "verses": 28,
+    "sha256": "ba158be050a86cfaacdacae40811c16ec92803dd58882c2b29d1ab6faed34a18"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 13,
+    "file": "Ezekiel/chapter-13.js",
+    "name": "ezekielChapterThirteen",
+    "verses": 23,
+    "sha256": "9c70f1e42435311bc57167ad95cb316afe683c5f6a8ec7f93d5cce9ddfc6fe80"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 14,
+    "file": "Ezekiel/chapter-14.js",
+    "name": "ezekielChapterFourteen",
+    "verses": 23,
+    "sha256": "7e39a87f56036d5322f814ed28df6ada5ea3d8ea5443999d8a90113fa3842e7c"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 15,
+    "file": "Ezekiel/chapter-15.js",
+    "name": "ezekielChapterFifteen",
+    "verses": 8,
+    "sha256": "d2296cfeeeb6eb8266ae84e4b58853cd43ad9a0b097b612be2167f99b994a03d"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 16,
+    "file": "Ezekiel/chapter-16.js",
+    "name": "ezekielChapterSixteen",
+    "verses": 63,
+    "sha256": "90a9e84cdfb07967beea94bf7c18dba4166bbdf00f30a693266d03f14f0f30dd"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 17,
+    "file": "Ezekiel/chapter-17.js",
+    "name": "ezekielChapterSeventeen",
+    "verses": 24,
+    "sha256": "66e9c44c4a9981afe996d97d892b6aaf34d7ebb3cdf8d9d03566247d1461b5d3"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 18,
+    "file": "Ezekiel/chapter-18.js",
+    "name": "ezekielChapterEighteen",
+    "verses": 32,
+    "sha256": "8eff4c401e3b8cdc9325ee590fed141ffd4428d2d61ad66e73bec915fc5d5e01"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 19,
+    "file": "Ezekiel/chapter-19.js",
+    "name": "ezekielChapterNineteen",
+    "verses": 14,
+    "sha256": "d63baf10490be57a8ae776ec448ae2bf12c3c954022f55b0e4001723499ad8e6"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 20,
+    "file": "Ezekiel/chapter-20.js",
+    "name": "ezekielChapterTwenty",
+    "verses": 49,
+    "sha256": "b3d04ef13a32d1150c43a1063069acc735e6f5c1f92b41df64b36aff393ab01f"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 21,
+    "file": "Ezekiel/chapter-21.js",
+    "name": "ezekielChapterTwentyOne",
+    "verses": 32,
+    "sha256": "80f185bb526c84781b1ced0498d9726cb137edb37f6b65c038b821af4bf1d8d1"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 22,
+    "file": "Ezekiel/chapter-22.js",
+    "name": "ezekielChapterTwentyTwo",
+    "verses": 31,
+    "sha256": "8cd6f151cad0bfc8720b8bb18937a9e55b112f1c05062c4e7857a13f93d653ac"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 23,
+    "file": "Ezekiel/chapter-23.js",
+    "name": "ezekielChapterTwentyThree",
+    "verses": 49,
+    "sha256": "cdedd08a5265c1d0c9ef759fb516c84bd566e8c31d5141503a3bc430a089581d"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 24,
+    "file": "Ezekiel/chapter-24.js",
+    "name": "ezekielChapterTwentyFour",
+    "verses": 27,
+    "sha256": "04907dba43508e263c7bf061ecba98e63cda6c16ae2461715e1a8ef4c49eae84"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 25,
+    "file": "Ezekiel/chapter-25.js",
+    "name": "ezekielChapterTwentyFive",
+    "verses": 17,
+    "sha256": "303bb6ceccb26704dd025b40591efcb58f9b9f07f662657e4f9d06412ae5460d"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 26,
+    "file": "Ezekiel/chapter-26.js",
+    "name": "ezekielChapterTwentySix",
+    "verses": 21,
+    "sha256": "13a8cee526757f1295d290b6d854bc2f1a2c3a54b95437752a7dc06fb2b25ca1"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 27,
+    "file": "Ezekiel/chapter-27.js",
+    "name": "ezekielChapterTwentySeven",
+    "verses": 36,
+    "sha256": "04cff7370d55c08c4a20e2792268d8aa67af73ba9bf1ab57539bea99a1e4fe82"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 28,
+    "file": "Ezekiel/chapter-28.js",
+    "name": "ezekielChapterTwentyEight",
+    "verses": 26,
+    "sha256": "0483ea30e4506ac875fd89c7cffcb2502506cf1f4115e79a21a447e07c50b405"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 29,
+    "file": "Ezekiel/chapter-29.js",
+    "name": "ezekielChapterTwentyNine",
+    "verses": 21,
+    "sha256": "b06cc776fa6d0be0a71cdde0d416b0c906d4e85e3048b8337146b1a28ae1e04e"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 30,
+    "file": "Ezekiel/chapter-30.js",
+    "name": "ezekielChapterThirty",
+    "verses": 26,
+    "sha256": "8987f2df34eda43be54bfa8aaf8194acc99d3911d28f3d2c39d59f7021a6d08a"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 31,
+    "file": "Ezekiel/chapter-31.js",
+    "name": "ezekielChapterThirtyOne",
+    "verses": 18,
+    "sha256": "48348947668090f1640a237aeb3270200d7f746fe3fe9fb571553b57a777e464"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 32,
+    "file": "Ezekiel/chapter-32.js",
+    "name": "ezekielChapterThirtyTwo",
+    "verses": 32,
+    "sha256": "8772dbdc2afad3d25ab6d8a8f80dc1583d2002ae20d4fb10c9167dbb4b698aba"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 33,
+    "file": "Ezekiel/chapter-33.js",
+    "name": "ezekielChapterThirtyThree",
+    "verses": 33,
+    "sha256": "33a91b193bf831b5b0199c06b81017e2c39b681792b16c5ebf53d66dbf071db4"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 34,
+    "file": "Ezekiel/chapter-34.js",
+    "name": "ezekielChapterThirtyFour",
+    "verses": 31,
+    "sha256": "a21f5e53d08d371aa0c4c8fcfd53bd4619cc74ee72ec4dbbf0e256b8455b0dd1"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 35,
+    "file": "Ezekiel/chapter-35.js",
+    "name": "ezekielChapterThirtyFive",
+    "verses": 15,
+    "sha256": "7bbf589fa6aa5c66f73b335b1c423ee14bd4379e2eb77adb74ef98fab334c765"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 36,
+    "file": "Ezekiel/chapter-36.js",
+    "name": "ezekielChapterThirtySix",
+    "verses": 38,
+    "sha256": "f1d56b7f862195a21c7759b7f2787422dc1d7a562c2ee8603a5728c4fa34f842"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 37,
+    "file": "Ezekiel/chapter-37.js",
+    "name": "ezekielChapterThirtySeven",
+    "verses": 28,
+    "sha256": "a757fba887cd9a1f8ef9f3c087d5b42e2d253cc3d9e5a87ea636bb0d791af4cf"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 38,
+    "file": "Ezekiel/chapter-38.js",
+    "name": "ezekielChapterThirtyEight",
+    "verses": 23,
+    "sha256": "d6248262d43b1e5a56b5e2a7c9a1bec6ced11b1da833c03ba2323549f11bf8a1"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 39,
+    "file": "Ezekiel/chapter-39.js",
+    "name": "ezekielChapterThirtyNine",
+    "verses": 29,
+    "sha256": "d6a95993088fdae8218448800b35deedd6a73da9dc726d33e06eedbafb3501ff"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 40,
+    "file": "Ezekiel/chapter-40.js",
+    "name": "ezekielChapterForty",
+    "verses": 49,
+    "sha256": "19d74712726b01d4429c1202c32ad406c8b5c67ab9f86a6cb9772655c36a04b8"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 41,
+    "file": "Ezekiel/chapter-41.js",
+    "name": "ezekielChapterFortyOne",
+    "verses": 26,
+    "sha256": "7aa2c6c0381a77a97be88a5e3707e1360280d2d833167c78a853454bb1e3fd4b"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 42,
+    "file": "Ezekiel/chapter-42.js",
+    "name": "ezekielChapterFortyTwo",
+    "verses": 20,
+    "sha256": "34e566f21febe3e6a71a43d4c2fd629c9abec1edae7b2f07b3b11679c3dfe46b"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 43,
+    "file": "Ezekiel/chapter-43.js",
+    "name": "ezekielChapterFortyThree",
+    "verses": 27,
+    "sha256": "8cb6b4623cc9b17f83223ee38f1718df40d79fea00544fdb9a2a5d46fcf402cf"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 44,
+    "file": "Ezekiel/chapter-44.js",
+    "name": "ezekielChapterFortyFour",
+    "verses": 31,
+    "sha256": "f2e1df6397b16733190c81d2f20991050c76763c4f374557472f7156edd6d87b"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 45,
+    "file": "Ezekiel/chapter-45.js",
+    "name": "ezekielChapterFortyFive",
+    "verses": 25,
+    "sha256": "dc9ba5f5ec7d00207505366f963d1eab93b9d42cecc62af184303b70f219b1ce"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 46,
+    "file": "Ezekiel/chapter-46.js",
+    "name": "ezekielChapterFortySix",
+    "verses": 24,
+    "sha256": "5386658768db7f95fb7973428a89309df485fae71063d879a68329a2919c0ade"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 47,
+    "file": "Ezekiel/chapter-47.js",
+    "name": "ezekielChapterFortySeven",
+    "verses": 23,
+    "sha256": "a1b326f3cd660773bfd4ae938614decb5f5ffc42e585d6dd8b5e8166a7ab727d"
+  },
+  {
+    "code": "EZK",
+    "book": "Ezekiel",
+    "number": 48,
+    "file": "Ezekiel/chapter-48.js",
+    "name": "ezekielChapterFortyEight",
+    "verses": 35,
+    "sha256": "4b5a5504a2489f749c11f68d21ceb44113eff1d1b895ac4cea9f220d23150d8f"
+  },
+  {
+    "code": "DAN",
+    "book": "Daniel",
+    "number": 1,
+    "file": "Daniel/chapter-1.js",
+    "name": "danielChapterOne",
+    "verses": 21,
+    "sha256": "f853de35491bde7d28cca920a54987870f1c7c17b52ea95a3c64c2f3e5f97ae0"
+  },
+  {
+    "code": "DAN",
+    "book": "Daniel",
+    "number": 2,
+    "file": "Daniel/chapter-2.js",
+    "name": "danielChapterTwo",
+    "verses": 49,
+    "sha256": "9d5866dc8f95269cc834333f7d92fcfd9a87f91abc7a1c7dd3030a43d7011f1c"
+  },
+  {
+    "code": "DAN",
+    "book": "Daniel",
+    "number": 3,
+    "file": "Daniel/chapter-3.js",
+    "name": "danielChapterThree",
+    "verses": 30,
+    "sha256": "4be48c87706c44099e7fd9cd309d639b3e8570d64cdcd884f15eb1c39437b3dc"
+  },
+  {
+    "code": "DAN",
+    "book": "Daniel",
+    "number": 4,
+    "file": "Daniel/chapter-4.js",
+    "name": "danielChapterFour",
+    "verses": 37,
+    "sha256": "1d8119ffa54b4200f927a14dcc7fcb267a0c1a58b4d9b3a95ccceb773b985b6c"
+  },
+  {
+    "code": "DAN",
+    "book": "Daniel",
+    "number": 5,
+    "file": "Daniel/chapter-5.js",
+    "name": "danielChapterFive",
+    "verses": 31,
+    "sha256": "ca605f91a495b0764c48485e81a7c008f7b4cfaf71e129f1116f4cf6e5f94cac"
+  },
+  {
+    "code": "DAN",
+    "book": "Daniel",
+    "number": 6,
+    "file": "Daniel/chapter-6.js",
+    "name": "danielChapterSix",
+    "verses": 28,
+    "sha256": "cccffe26c1d4600a0ed2eb96d0aef27939b8593290b1ae390efada7f476a1acb"
+  },
+  {
+    "code": "DAN",
+    "book": "Daniel",
+    "number": 7,
+    "file": "Daniel/chapter-7.js",
+    "name": "danielChapterSeven",
+    "verses": 28,
+    "sha256": "47269af4ab4cdb339af0dea36a0ae1d16fce4c48d461c7cf713cfc9791f94884"
+  },
+  {
+    "code": "DAN",
+    "book": "Daniel",
+    "number": 8,
+    "file": "Daniel/chapter-8.js",
+    "name": "danielChapterEight",
+    "verses": 27,
+    "sha256": "9c299706d11b1dac09abb02a84f1cfc978453165abf2f027dd7ffdb20a9edf64"
+  },
+  {
+    "code": "DAN",
+    "book": "Daniel",
+    "number": 9,
+    "file": "Daniel/chapter-9.js",
+    "name": "danielChapterNine",
+    "verses": 27,
+    "sha256": "52b7ffe110ec312c7bfa08b84c287768a28ffc354039d23d5390900f97def962"
+  },
+  {
+    "code": "DAN",
+    "book": "Daniel",
+    "number": 10,
+    "file": "Daniel/chapter-10.js",
+    "name": "danielChapterTen",
+    "verses": 21,
+    "sha256": "83d529f70c03b42c5870ad537b4e9471845ce79a77f58f90f86d209d5c5c1fd5"
+  },
+  {
+    "code": "DAN",
+    "book": "Daniel",
+    "number": 11,
+    "file": "Daniel/chapter-11.js",
+    "name": "danielChapterEleven",
+    "verses": 45,
+    "sha256": "bf1158de7644dc5ecf33d7ef9b8e7fad6b2667f8066c381a06097132d134c639"
+  },
+  {
+    "code": "DAN",
+    "book": "Daniel",
+    "number": 12,
+    "file": "Daniel/chapter-12.js",
+    "name": "danielChapterTwelve",
+    "verses": 13,
+    "sha256": "253dfd563cedb59eec3ae456161e2cdd55368eed93d77c5e654043b3a70e17bb"
+  },
+  {
+    "code": "HOS",
+    "book": "Hosea",
+    "number": 1,
+    "file": "Hosea/chapter-1.js",
+    "name": "hoseaChapterOne",
+    "verses": 11,
+    "sha256": "6c4cacd75fe2f8293bc0b013ffb3ab0bb0c65f8b5127bf34c69fdd26bb27c8d8"
+  },
+  {
+    "code": "HOS",
+    "book": "Hosea",
+    "number": 2,
+    "file": "Hosea/chapter-2.js",
+    "name": "hoseaChapterTwo",
+    "verses": 23,
+    "sha256": "b03682b71ca2a0250e19dc626e180a68460af6862aa71ab85905e344ec88237d"
+  },
+  {
+    "code": "HOS",
+    "book": "Hosea",
+    "number": 3,
+    "file": "Hosea/chapter-3.js",
+    "name": "hoseaChapterThree",
+    "verses": 5,
+    "sha256": "630840fe95110f7e0281a2350ebef42362885be8952e3646b3c50b116e2c1bbb"
+  },
+  {
+    "code": "HOS",
+    "book": "Hosea",
+    "number": 4,
+    "file": "Hosea/chapter-4.js",
+    "name": "hoseaChapterFour",
+    "verses": 19,
+    "sha256": "d32d31a5783ab5744d6effde12282e5137b75328173935dc510b6d83f4d7ca07"
+  },
+  {
+    "code": "HOS",
+    "book": "Hosea",
+    "number": 5,
+    "file": "Hosea/chapter-5.js",
+    "name": "hoseaChapterFive",
+    "verses": 15,
+    "sha256": "6dca0b4f84648631c4c159ac87a5b79800216f7ab787c501c4467386bc9caeb3"
+  },
+  {
+    "code": "HOS",
+    "book": "Hosea",
+    "number": 6,
+    "file": "Hosea/chapter-6.js",
+    "name": "hoseaChapterSix",
+    "verses": 11,
+    "sha256": "a67770187faa7405fea830fe8c2ec81d482871bcb01c7926d71d1a14bbdf2e18"
+  },
+  {
+    "code": "HOS",
+    "book": "Hosea",
+    "number": 7,
+    "file": "Hosea/chapter-7.js",
+    "name": "hoseaChapterSeven",
+    "verses": 16,
+    "sha256": "6115936af6b46ee820ede1b1f7d2e8bc926c57e45d6af0fe43eff93c23cf7ce6"
+  },
+  {
+    "code": "HOS",
+    "book": "Hosea",
+    "number": 8,
+    "file": "Hosea/chapter-8.js",
+    "name": "hoseaChapterEight",
+    "verses": 14,
+    "sha256": "6f021c0c698a1bcde65844dfdeb6cf1a74678c934231e2785dc04f2049114cf5"
+  },
+  {
+    "code": "HOS",
+    "book": "Hosea",
+    "number": 9,
+    "file": "Hosea/chapter-9.js",
+    "name": "hoseaChapterNine",
+    "verses": 17,
+    "sha256": "ae6d2a4f949e8b42ccca8cc69391ea5949dc0a8c7e407a8d28a9b66969e808ec"
+  },
+  {
+    "code": "HOS",
+    "book": "Hosea",
+    "number": 10,
+    "file": "Hosea/chapter-10.js",
+    "name": "hoseaChapterTen",
+    "verses": 15,
+    "sha256": "20f294eb28a3ea036f3137c3ef422860dd8afd340b452048c041d582528a4c87"
+  },
+  {
+    "code": "HOS",
+    "book": "Hosea",
+    "number": 11,
+    "file": "Hosea/chapter-11.js",
+    "name": "hoseaChapterEleven",
+    "verses": 12,
+    "sha256": "e0247978eeeffdef6d9884d9455bd26f27c78f278e93dcee5d429e144256df88"
+  },
+  {
+    "code": "HOS",
+    "book": "Hosea",
+    "number": 12,
+    "file": "Hosea/chapter-12.js",
+    "name": "hoseaChapterTwelve",
+    "verses": 14,
+    "sha256": "e0ec74bdc849b4774fd46eb17b172f2c607faac7ab92e9213d36bdaefd684bca"
+  },
+  {
+    "code": "HOS",
+    "book": "Hosea",
+    "number": 13,
+    "file": "Hosea/chapter-13.js",
+    "name": "hoseaChapterThirteen",
+    "verses": 16,
+    "sha256": "9ad05bfc7b70dd3ae07119050f5be35494e491ce883a64d4f825436e8b9d8b3c"
+  },
+  {
+    "code": "HOS",
+    "book": "Hosea",
+    "number": 14,
+    "file": "Hosea/chapter-14.js",
+    "name": "hoseaChapterFourteen",
+    "verses": 9,
+    "sha256": "fb003ced7f8f8b07cb3e39b94b88e74ea4842f62cf13c9f7e11ba22d09e3efa1"
+  },
+  {
+    "code": "JOL",
+    "book": "Joel",
+    "number": 1,
+    "file": "Joel/chapter-1.js",
+    "name": "joelChapterOne",
+    "verses": 20,
+    "sha256": "14993767b8ddff09b93b285564f788afa025482df87f3792e2371291e91ebff3"
+  },
+  {
+    "code": "JOL",
+    "book": "Joel",
+    "number": 2,
+    "file": "Joel/chapter-2.js",
+    "name": "joelChapterTwo",
+    "verses": 32,
+    "sha256": "08122eb41571347a34b0d97113c79aac64d72055d74d37a627beda3f9e51a224"
+  },
+  {
+    "code": "JOL",
+    "book": "Joel",
+    "number": 3,
+    "file": "Joel/chapter-3.js",
+    "name": "joelChapterThree",
+    "verses": 21,
+    "sha256": "d11158708345f9a919e041998b90e8c06d8fe5569e8c195ab3cfe8925ab51415"
+  },
+  {
+    "code": "AMO",
+    "book": "Amos",
+    "number": 1,
+    "file": "Amos/chapter-1.js",
+    "name": "amosChapterOne",
+    "verses": 15,
+    "sha256": "8ed3af0fd592fc7c91e1425ca72328c48110e64d4e51b2885b8bc810627ee7b7"
+  },
+  {
+    "code": "AMO",
+    "book": "Amos",
+    "number": 2,
+    "file": "Amos/chapter-2.js",
+    "name": "amosChapterTwo",
+    "verses": 16,
+    "sha256": "0feb39ebecb16ef135723fb78ac2ab757e01f27642852e35c95aa4d4907b6c81"
+  },
+  {
+    "code": "AMO",
+    "book": "Amos",
+    "number": 3,
+    "file": "Amos/chapter-3.js",
+    "name": "amosChapterThree",
+    "verses": 15,
+    "sha256": "fecf99cd1b5a57575029167368154f7a0f78e3f51343913181eef1cc70abd331"
+  },
+  {
+    "code": "AMO",
+    "book": "Amos",
+    "number": 4,
+    "file": "Amos/chapter-4.js",
+    "name": "amosChapterFour",
+    "verses": 13,
+    "sha256": "033e6ba813175729ccf44fc48457b978255325b5e029224b7f7e9e21487c204c"
+  },
+  {
+    "code": "AMO",
+    "book": "Amos",
+    "number": 5,
+    "file": "Amos/chapter-5.js",
+    "name": "amosChapterFive",
+    "verses": 27,
+    "sha256": "a79ef3225f0640dfb25671bce931f9017f3b0d712575d67d8eca91aa0d6b40a3"
+  },
+  {
+    "code": "AMO",
+    "book": "Amos",
+    "number": 6,
+    "file": "Amos/chapter-6.js",
+    "name": "amosChapterSix",
+    "verses": 14,
+    "sha256": "bc748fda594c5b73b36deeb72bb1941dd3a849460678854440bae9fd73bc1622"
+  },
+  {
+    "code": "AMO",
+    "book": "Amos",
+    "number": 7,
+    "file": "Amos/chapter-7.js",
+    "name": "amosChapterSeven",
+    "verses": 17,
+    "sha256": "1ca3f26a341b025d4bcb3b3e97b22e7d48561cf374f61bc29175f6c8bf100b8a"
+  },
+  {
+    "code": "AMO",
+    "book": "Amos",
+    "number": 8,
+    "file": "Amos/chapter-8.js",
+    "name": "amosChapterEight",
+    "verses": 14,
+    "sha256": "2b2fadf66c9d30ebaa025cc86d50d19de2052f454af9fca3123dc707389e35d2"
+  },
+  {
+    "code": "AMO",
+    "book": "Amos",
+    "number": 9,
+    "file": "Amos/chapter-9.js",
+    "name": "amosChapterNine",
+    "verses": 15,
+    "sha256": "3be4f3d88e8a3fdd86d5ec381576db4244b63e4aec0924518fa0d6088f7267f7"
+  },
+  {
+    "code": "OBA",
+    "book": "Obadiah",
+    "number": 1,
+    "file": "Obadiah/chapter-1.js",
+    "name": "obadiahChapterOne",
+    "verses": 21,
+    "sha256": "09b1b0071238aa053422cd1708a1f00e235bd750ac55c2b1ff01675d431e0894"
+  },
+  {
+    "code": "JON",
+    "book": "Jonah",
+    "number": 1,
+    "file": "Jonah/chapter-1.js",
+    "name": "jonahChapterOne",
+    "verses": 17,
+    "sha256": "b5abcdf9d8fda90d5dbf867e1aeaa5c4b3adca0899860f5c66a171fa57ef09c8"
+  },
+  {
+    "code": "JON",
+    "book": "Jonah",
+    "number": 2,
+    "file": "Jonah/chapter-2.js",
+    "name": "jonahChapterTwo",
+    "verses": 10,
+    "sha256": "45b2a9d8aad2d86a3804606810bc943188cb56a1d36e40e37eb0c71392713df5"
+  },
+  {
+    "code": "JON",
+    "book": "Jonah",
+    "number": 3,
+    "file": "Jonah/chapter-3.js",
+    "name": "jonahChapterThree",
+    "verses": 10,
+    "sha256": "fceb8cd15ca485d74dbb803ea31dd6ccda3a2172a9be6bdce71e21ad55d43ed5"
+  },
+  {
+    "code": "JON",
+    "book": "Jonah",
+    "number": 4,
+    "file": "Jonah/chapter-4.js",
+    "name": "jonahChapterFour",
+    "verses": 11,
+    "sha256": "aea638fd36dea0eb7d6848b5a85e9ba0ffb1eb6680a4be0fde9cdfb2a5a42ec4"
+  },
+  {
+    "code": "MIC",
+    "book": "Micah",
+    "number": 1,
+    "file": "Micah/chapter-1.js",
+    "name": "micahChapterOne",
+    "verses": 16,
+    "sha256": "324f96e7599eb2d7d1b5d70506515000813b255550a7ec1540dcfbf32f68bf42"
+  },
+  {
+    "code": "MIC",
+    "book": "Micah",
+    "number": 2,
+    "file": "Micah/chapter-2.js",
+    "name": "micahChapterTwo",
+    "verses": 13,
+    "sha256": "ba7cd82e9971bbd8ec5a8823fc199f23cc33a2bef81040ebfb212855aa4dbed1"
+  },
+  {
+    "code": "MIC",
+    "book": "Micah",
+    "number": 3,
+    "file": "Micah/chapter-3.js",
+    "name": "micahChapterThree",
+    "verses": 12,
+    "sha256": "56428e538feae0933508ad3a7451660f9e7119be533dccb0b8066a67f59fa3a1"
+  },
+  {
+    "code": "MIC",
+    "book": "Micah",
+    "number": 4,
+    "file": "Micah/chapter-4.js",
+    "name": "micahChapterFour",
+    "verses": 13,
+    "sha256": "103e7f46e36fb6967fdbaf65b0c9c66f32a3cf0dedd32d69273813ec66e88799"
+  },
+  {
+    "code": "MIC",
+    "book": "Micah",
+    "number": 5,
+    "file": "Micah/chapter-5.js",
+    "name": "micahChapterFive",
+    "verses": 15,
+    "sha256": "1f7943152b5aa2f7b23dc091a3e31b2537eaf10b92bb2b8d7bda4906b82ab87e"
+  },
+  {
+    "code": "MIC",
+    "book": "Micah",
+    "number": 6,
+    "file": "Micah/chapter-6.js",
+    "name": "micahChapterSix",
+    "verses": 16,
+    "sha256": "d9c654b1f1023acba4a04e659168f40e691e97a0942f6b9fcca993836afc850c"
+  },
+  {
+    "code": "MIC",
+    "book": "Micah",
+    "number": 7,
+    "file": "Micah/chapter-7.js",
+    "name": "micahChapterSeven",
+    "verses": 20,
+    "sha256": "e552527ea75c632095598d41e9268f8a69ec119afa960eac2647b72a7125c644"
+  },
+  {
+    "code": "NAM",
+    "book": "Nahum",
+    "number": 1,
+    "file": "Nahum/chapter-1.js",
+    "name": "nahumChapterOne",
+    "verses": 15,
+    "sha256": "9b8de4fe6adf110e29644a8c18a8258994393d0d65a3ba2864f82a31bfc2c54a"
+  },
+  {
+    "code": "NAM",
+    "book": "Nahum",
+    "number": 2,
+    "file": "Nahum/chapter-2.js",
+    "name": "nahumChapterTwo",
+    "verses": 13,
+    "sha256": "827f229c3597c451be086b321940627fc72e1e55eb525af312b93dafd36e1875"
+  },
+  {
+    "code": "NAM",
+    "book": "Nahum",
+    "number": 3,
+    "file": "Nahum/chapter-3.js",
+    "name": "nahumChapterThree",
+    "verses": 19,
+    "sha256": "31a9b93a37c5d09d876cecb1ac2451f03b2eb5ea6c43e8c622191fd3b0b0da54"
+  },
+  {
+    "code": "HAB",
+    "book": "Habakkuk",
+    "number": 1,
+    "file": "Habakkuk/chapter-1.js",
+    "name": "habakkukChapterOne",
+    "verses": 17,
+    "sha256": "51de7e28a69bf62af8c8dcb60e52ffc8569903af0f19a9d36a25349339221b9a"
+  },
+  {
+    "code": "HAB",
+    "book": "Habakkuk",
+    "number": 2,
+    "file": "Habakkuk/chapter-2.js",
+    "name": "habakkukChapterTwo",
+    "verses": 20,
+    "sha256": "9d449eeaf0a04fa8ba3728584a60fd6dfa8e59764e9604269b45ac49ae60218a"
+  },
+  {
+    "code": "HAB",
+    "book": "Habakkuk",
+    "number": 3,
+    "file": "Habakkuk/chapter-3.js",
+    "name": "habakkukChapterThree",
+    "verses": 19,
+    "sha256": "f443026716c154ab97d4f35f89325a1a053e8e30fb464264953cdbed222b513b"
+  },
+  {
+    "code": "ZEP",
+    "book": "Zephaniah",
+    "number": 1,
+    "file": "Zephaniah/chapter-1.js",
+    "name": "zephaniahChapterOne",
+    "verses": 18,
+    "sha256": "a253baa19aeb8b5dbbe506aeb437e056ce7d5b30c7056d39f16609e7ab23780a"
+  },
+  {
+    "code": "ZEP",
+    "book": "Zephaniah",
+    "number": 2,
+    "file": "Zephaniah/chapter-2.js",
+    "name": "zephaniahChapterTwo",
+    "verses": 15,
+    "sha256": "bff2fb53f52cb18c83009536591d613b9fb4ee6ea64d03ba50057fbc1387c2e6"
+  },
+  {
+    "code": "ZEP",
+    "book": "Zephaniah",
+    "number": 3,
+    "file": "Zephaniah/chapter-3.js",
+    "name": "zephaniahChapterThree",
+    "verses": 20,
+    "sha256": "bc5b0a63d4f0e7844ad65209b474aef72db51455f649cc9fe7b204be1c8e8727"
+  },
+  {
+    "code": "HAG",
+    "book": "Haggai",
+    "number": 1,
+    "file": "Haggai/chapter-1.js",
+    "name": "haggaiChapterOne",
+    "verses": 15,
+    "sha256": "4a092623e774e7115a8e883f8e4426695db0c7db706110230325fb58ed8b2c52"
+  },
+  {
+    "code": "HAG",
+    "book": "Haggai",
+    "number": 2,
+    "file": "Haggai/chapter-2.js",
+    "name": "haggaiChapterTwo",
+    "verses": 23,
+    "sha256": "ba7fa1d93a372a03bc0aeae031c58c030c75bca40dbf72144913616410e7d87a"
+  },
+  {
+    "code": "ZEC",
+    "book": "Zechariah",
+    "number": 1,
+    "file": "Zechariah/chapter-1.js",
+    "name": "zechariahChapterOne",
+    "verses": 21,
+    "sha256": "0ba40cba842f41fc0e09f8ad9e649bddc3c6f05396b1de529a1d1017f2fc9ccb"
+  },
+  {
+    "code": "ZEC",
+    "book": "Zechariah",
+    "number": 2,
+    "file": "Zechariah/chapter-2.js",
+    "name": "zechariahChapterTwo",
+    "verses": 13,
+    "sha256": "84957ffe11522b732a6ed36179c4ebfca2fd5f15e6d4a644293265a962e340cc"
+  },
+  {
+    "code": "ZEC",
+    "book": "Zechariah",
+    "number": 3,
+    "file": "Zechariah/chapter-3.js",
+    "name": "zechariahChapterThree",
+    "verses": 10,
+    "sha256": "d4f6072657294ac08e37934f0509de0e66055e0436ae58abafdba2129de2fb2a"
+  },
+  {
+    "code": "ZEC",
+    "book": "Zechariah",
+    "number": 4,
+    "file": "Zechariah/chapter-4.js",
+    "name": "zechariahChapterFour",
+    "verses": 14,
+    "sha256": "0955dd5042a5d9e540a406a9e2451c0028861703912a27b283b54f29759b0674"
+  },
+  {
+    "code": "ZEC",
+    "book": "Zechariah",
+    "number": 5,
+    "file": "Zechariah/chapter-5.js",
+    "name": "zechariahChapterFive",
+    "verses": 11,
+    "sha256": "c032044fbcc6ba6b6641403c336f5a4da0f8887882b5b585ccf49c71469fed8e"
+  },
+  {
+    "code": "ZEC",
+    "book": "Zechariah",
+    "number": 6,
+    "file": "Zechariah/chapter-6.js",
+    "name": "zechariahChapterSix",
+    "verses": 15,
+    "sha256": "90a57ab1824b9399e9397dc6315526bb18b7c37dc0601b3bc51ef394983653d1"
+  },
+  {
+    "code": "ZEC",
+    "book": "Zechariah",
+    "number": 7,
+    "file": "Zechariah/chapter-7.js",
+    "name": "zechariahChapterSeven",
+    "verses": 14,
+    "sha256": "6bd20f1b296dde3fa97b10084138c172c1712228ae92378ecc59c1d4dcc07379"
+  },
+  {
+    "code": "ZEC",
+    "book": "Zechariah",
+    "number": 8,
+    "file": "Zechariah/chapter-8.js",
+    "name": "zechariahChapterEight",
+    "verses": 23,
+    "sha256": "886ebf66d7d9a45d52b609a213c4c4de875dfadc0cf3b10970986495fc7ef40c"
+  },
+  {
+    "code": "ZEC",
+    "book": "Zechariah",
+    "number": 9,
+    "file": "Zechariah/chapter-9.js",
+    "name": "zechariahChapterNine",
+    "verses": 17,
+    "sha256": "1e9809992dff126cd6e9b3f99acd863c686b6fb68b606891168e509c22bfe6a8"
+  },
+  {
+    "code": "ZEC",
+    "book": "Zechariah",
+    "number": 10,
+    "file": "Zechariah/chapter-10.js",
+    "name": "zechariahChapterTen",
+    "verses": 12,
+    "sha256": "9d2087f47ca491bcd51d1e1790f2eb30682757f0997dc937a6cac7b1e8b7b806"
+  },
+  {
+    "code": "ZEC",
+    "book": "Zechariah",
+    "number": 11,
+    "file": "Zechariah/chapter-11.js",
+    "name": "zechariahChapterEleven",
+    "verses": 17,
+    "sha256": "d3ac08cc51c0a7f798c1930f8ce8f172e2ca94d1aeafb5644e01971c82b8d402"
+  },
+  {
+    "code": "ZEC",
+    "book": "Zechariah",
+    "number": 12,
+    "file": "Zechariah/chapter-12.js",
+    "name": "zechariahChapterTwelve",
+    "verses": 14,
+    "sha256": "7f95ca258e708459649acec9f28bbd2c9e3ffbc0c97b64144c7b6f65903eb8db"
+  },
+  {
+    "code": "ZEC",
+    "book": "Zechariah",
+    "number": 13,
+    "file": "Zechariah/chapter-13.js",
+    "name": "zechariahChapterThirteen",
+    "verses": 9,
+    "sha256": "cf6b4dcc366ce3981f77c0f7bc7e5a59bd908a0b210644e563b7dfc9b35d42f5"
+  },
+  {
+    "code": "ZEC",
+    "book": "Zechariah",
+    "number": 14,
+    "file": "Zechariah/chapter-14.js",
+    "name": "zechariahChapterFourteen",
+    "verses": 21,
+    "sha256": "db12053c85c106c43623c2d4961627e63ea90d6a64f7045f3d8a63e6dae30f87"
+  },
+  {
+    "code": "MAL",
+    "book": "Malachi",
+    "number": 1,
+    "file": "Malachi/chapter-1.js",
+    "name": "malachiChapterOne",
+    "verses": 14,
+    "sha256": "2b4f4a71ea8ff8bef43bb57f34aa15d31f5208eb7cb02e225635e0d25314a567"
+  },
+  {
+    "code": "MAL",
+    "book": "Malachi",
+    "number": 2,
+    "file": "Malachi/chapter-2.js",
+    "name": "malachiChapterTwo",
+    "verses": 17,
+    "sha256": "dc0e18a76d8664a4a18a94572fef4b331a0222e4e31ad24de7bf43a918651152"
+  },
+  {
+    "code": "MAL",
+    "book": "Malachi",
+    "number": 3,
+    "file": "Malachi/chapter-3.js",
+    "name": "malachiChapterThree",
+    "verses": 18,
+    "sha256": "5bae707f1dbbad8904c1da2192906e811557899bacfe2f0a0e38c7313f2bfee0"
+  },
+  {
+    "code": "MAL",
+    "book": "Malachi",
+    "number": 4,
+    "file": "Malachi/chapter-4.js",
+    "name": "malachiChapterFour",
+    "verses": 6,
+    "sha256": "fc1ac358ff6dfd0c54c52840db2823e9bc439524e852d6db167bbf20f6127f11"
+  }
+]
