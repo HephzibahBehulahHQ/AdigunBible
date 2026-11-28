@@ -5,6 +5,7 @@ import worker from '../worker/index.mjs';
 
 const origin = 'https://adigunbible.hephzibahbehulah.com';
 const chapter = '/reader/Matthew/chapter-1.js';
+const releasedChapters = ['/reader/Acts/chapter-8.js', '/reader/1%20Corinthians/chapter-1.js', '/reader/Revelation/chapter-22.js'];
 const env = {
   SUPABASE_URL: 'https://example.supabase.co',
   SUPABASE_PUBLISHABLE_KEY: 'test-publishable',
@@ -35,6 +36,7 @@ test('signed-out visitors can open product forms but cannot access any reader fi
   assert.match(await (await request('/sign-in')).text(), /value="login">Sign in/);
   assert.equal((await request('/reader/')).headers.get('Location'), '/');
   assert.equal((await request(chapter)).status, 401);
+  for (const path of releasedChapters) assert.equal((await request(path)).status, 401);
   assert.equal((await request(chapter, { method: 'HEAD' })).status, 401);
   assert.equal((await request('/Matthew/chapter-1.js')).status, 404);
   for (const name of ['__Host-adigunsps', '__Host-adigunbible-otp-session']) {
@@ -118,7 +120,7 @@ test('a verified shared identity must enter an emailed code to activate, then si
     const sessionCookie = signedIn.headers.getSetCookie().find(value => value.startsWith('__Host-adigunbible-password-session='));
     assert.match(sessionCookie, /; Path=\/; Max-Age=3600; Secure; HttpOnly; SameSite=Lax$/);
     const signedInRequest = {headers: {Cookie: sessionCookie.split(';')[0]}};
-    for (const path of ['/reader/', chapter]) {
+    for (const path of ['/reader/', chapter, ...releasedChapters]) {
       const response = await request(path, signedInRequest);
       assert.equal(response.status, 200);
       assert.equal(response.headers.get('Cache-Control'), 'private, no-store');
@@ -151,6 +153,7 @@ test('a guest can read through 3:59 and cannot restart the trial at 4:00', async
     const headers = { Cookie: cookie };
     mock.timers.setTime(startTime + 239999);
     assert.equal((await request(chapter, { headers })).status, 200);
+    for (const path of releasedChapters) assert.equal((await request(path, { headers })).status, 200);
     const resume = await post('/try', {}, cookie);
     assert.equal(resume.headers.get('Location'), '/reader/');
     assert.equal(resume.headers.get('Set-Cookie'), null);
