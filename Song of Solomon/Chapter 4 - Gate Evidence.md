@@ -9,3 +9,5 @@ Local checks passed: the existing compiler found 16 verses, word-level palette e
 Reader registration, visual hover/rendering, independent language review, and final editorial sign-off are **pending**. No tracked reader file, merge, or deployment was changed in this draft.
 
 Retrofit note: the four core language tails were shortened and distributed among the poem's body, landscape, fragrance, and garden images. The 16-verse compiler, strict cue audit, and 83-gloss hover verifier were rerun successfully. Naturalness and translation precision remain pending independent literary and language review.
+
+Second pass: overlapping core paraphrases in verses 5–7, 10, and 11 were split into breast/gazelle/lily, dawn/hill, beauty/flaw, love/perfume, and honey/milk/clothing details. The tightened strict audit reports zero identical core-gloss flags; independent semantic and language review remains pending.
