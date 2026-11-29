@@ -1,4 +1,5 @@
 // Original local draft from the owner's saved 2 Kings 3 source.
+import revisions from './Chapter 3 - Woven Revision.mjs';
 const core = {
   reign:[
     ['pcm','Jehoram rule Israel for Samaria','Jehoram ruled Israel in Samaria'],
@@ -122,9 +123,15 @@ const verses = [
   ['Moab’s king saw the fight was too fierce. He took 700 swordsmen and tried to break through to Edom’s king, but failed. Hold up, his last military push did not work.', 'crisis'],
   ['Then Moab’s king offered his eldest son, the heir, as a burnt offering on the wall. Great indignation came against Israel; the allied forces withdrew and went home. Seriously, the chapter ends with that horrifying act and retreat.', 'crisis'],
 ];
-export default verses.map(([prose, scene], i) => {
+const sourceRows = verses.map(([prose, scene], i) => {
   const supplement = extra[i + 1];
   if (!core[scene]) throw new Error(`Verse ${i + 1}: unknown scene`);
   return [`${prose.replace(/’/gu, "'")} {{pcm}}; {{yo}}; {{de}}; {{he}}.${supplement ? ` {{${supplement[0]}}}.` : ''}`,
     ...core[scene], ...(supplement ? [[supplement[0], supplement[1], supplement[2]]] : [])];
 });
+if (revisions.length !== sourceRows.length) throw new Error('2 Kings 3 revision count mismatch');
+export default sourceRows.map((row, index) => [
+  revisions[index][0],
+  ...revisions[index].slice(1),
+  ...row.slice(5),
+]);
