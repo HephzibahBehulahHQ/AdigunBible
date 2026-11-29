@@ -64,7 +64,151 @@ const actsNineThroughFourteen = [
   }
 ];
 export const actsNineThroughFourteenPaths = actsNineThroughFourteen.map(entry => entry.path);
-const entries=[
+const actsFifteenThroughTwentyEight = [
+  {
+    "code": "ACT",
+    "book": "Acts",
+    "count": 28,
+    "position": "44",
+    "number": 15,
+    "path": "Acts/chapter-15.js",
+    "name": "actsChapterFifteen",
+    "expected": 41
+  },
+  {
+    "code": "ACT",
+    "book": "Acts",
+    "count": 28,
+    "position": "44",
+    "number": 16,
+    "path": "Acts/chapter-16.js",
+    "name": "actsChapterSixteen",
+    "expected": 40
+  },
+  {
+    "code": "ACT",
+    "book": "Acts",
+    "count": 28,
+    "position": "44",
+    "number": 17,
+    "path": "Acts/chapter-17.js",
+    "name": "actsChapterSeventeen",
+    "expected": 34
+  },
+  {
+    "code": "ACT",
+    "book": "Acts",
+    "count": 28,
+    "position": "44",
+    "number": 18,
+    "path": "Acts/chapter-18.js",
+    "name": "actsChapterEighteen",
+    "expected": 28
+  },
+  {
+    "code": "ACT",
+    "book": "Acts",
+    "count": 28,
+    "position": "44",
+    "number": 19,
+    "path": "Acts/chapter-19.js",
+    "name": "actsChapterNineteen",
+    "expected": 41
+  },
+  {
+    "code": "ACT",
+    "book": "Acts",
+    "count": 28,
+    "position": "44",
+    "number": 20,
+    "path": "Acts/chapter-20.js",
+    "name": "actsChapterTwenty",
+    "expected": 38
+  },
+  {
+    "code": "ACT",
+    "book": "Acts",
+    "count": 28,
+    "position": "44",
+    "number": 21,
+    "path": "Acts/chapter-21.js",
+    "name": "actsChapterTwentyOne",
+    "expected": 40
+  },
+  {
+    "code": "ACT",
+    "book": "Acts",
+    "count": 28,
+    "position": "44",
+    "number": 22,
+    "path": "Acts/chapter-22.js",
+    "name": "actsChapterTwentyTwo",
+    "expected": 30
+  },
+  {
+    "code": "ACT",
+    "book": "Acts",
+    "count": 28,
+    "position": "44",
+    "number": 23,
+    "path": "Acts/chapter-23.js",
+    "name": "actsChapterTwentyThree",
+    "expected": 35
+  },
+  {
+    "code": "ACT",
+    "book": "Acts",
+    "count": 28,
+    "position": "44",
+    "number": 24,
+    "path": "Acts/chapter-24.js",
+    "name": "actsChapterTwentyFour",
+    "expected": 27
+  },
+  {
+    "code": "ACT",
+    "book": "Acts",
+    "count": 28,
+    "position": "44",
+    "number": 25,
+    "path": "Acts/chapter-25.js",
+    "name": "actsChapterTwentyFive",
+    "expected": 27
+  },
+  {
+    "code": "ACT",
+    "book": "Acts",
+    "count": 28,
+    "position": "44",
+    "number": 26,
+    "path": "Acts/chapter-26.js",
+    "name": "actsChapterTwentySix",
+    "expected": 32
+  },
+  {
+    "code": "ACT",
+    "book": "Acts",
+    "count": 28,
+    "position": "44",
+    "number": 27,
+    "path": "Acts/chapter-27.js",
+    "name": "actsChapterTwentySeven",
+    "expected": 44
+  },
+  {
+    "code": "ACT",
+    "book": "Acts",
+    "count": 28,
+    "position": "44",
+    "number": 28,
+    "path": "Acts/chapter-28.js",
+    "name": "actsChapterTwentyEight",
+    "expected": 31
+  }
+];
+export const actsFifteenThroughTwentyEightPaths = actsFifteenThroughTwentyEight.map(entry => entry.path);
+const entries = [
+  ...actsFifteenThroughTwentyEight,
   ...actsNineThroughFourteen,
   {
     "code": "ACT",
