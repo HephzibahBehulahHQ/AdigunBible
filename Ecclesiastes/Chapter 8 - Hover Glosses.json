@@ -1,24 +1,24 @@
 {
   "1": [
     [
-      "Wisdom make person face shine well well",
-      "wisdom brightens a person’s face",
-      "pcm"
-    ],
-    [
-      "Ọgbọ́n mú ojú ènìyàn tàn",
-      "wisdom brightens a person’s face",
-      "yo"
-    ],
-    [
-      "Weisheit lässt das Gesicht eines Menschen leuchten",
-      "wisdom brightens a person’s face",
-      "de"
-    ],
-    [
       "Chochmat adam tair panav",
       "wisdom brightens a person’s face",
       "he"
+    ],
+    [
+      "wisdom make person face glow",
+      "wisdom makes a person’s face shine",
+      "pcm"
+    ],
+    [
+      "ọgbọ́n mú ojú ènìyàn tàn",
+      "wisdom makes a person’s face shine",
+      "yo"
+    ],
+    [
+      "sein strenger Blick wird weich",
+      "his hard look becomes gentle",
+      "de"
     ],
     [
       "la sagesse éclaire le visage",
@@ -33,18 +33,18 @@
       "he"
     ],
     [
-      "Keep king command because God oath dey",
-      "keep the king’s command in view of the oath to God",
+      "keep king command for oath",
+      "keep the king’s command because of the oath",
       "pcm"
     ],
     [
-      "Pa àṣẹ ọba mọ́ nítorí ìbúra Ọlọ́run",
-      "keep the king’s command in view of the oath to God",
+      "pa àṣẹ ọba mọ́",
+      "keep the king’s command",
       "yo"
     ],
     [
-      "Halte das Gebot des Königs wegen Gottes Eid",
-      "keep the king’s command in view of the oath to God",
+      "wegen des Eides vor Gott",
+      "because of the oath before God",
       "de"
     ],
     [
@@ -55,24 +55,24 @@
   ],
   "3": [
     [
-      "No rush comot king face no stand for evil",
-      "do not leave the king hastily or stand in evil",
-      "pcm"
-    ],
-    [
-      "Má yara kúrò lọ́dọ̀ ọba má dúró nínú ibi",
-      "do not leave the king hastily or stand in evil",
-      "yo"
-    ],
-    [
-      "Geh nicht hastig fort steh nicht beim Bösen",
-      "do not leave the king hastily or stand in evil",
-      "de"
-    ],
-    [
       "Al tibahhel mipanav telekh al taamod bedavar ra",
       "do not leave the king hastily or stand in evil",
       "he"
+    ],
+    [
+      "no rush comot king presence",
+      "do not hurry away from the king’s presence",
+      "pcm"
+    ],
+    [
+      "má dúró nínú ohun ibi",
+      "do not stand in an evil matter",
+      "yo"
+    ],
+    [
+      "er tut was ihm gefällt",
+      "he does what he pleases",
+      "de"
     ],
     [
       "Kada ka yi gaggawar barin sarki",
@@ -87,18 +87,18 @@
       "he"
     ],
     [
-      "King word get power who fit question am",
-      "a king’s word has power and few can challenge him",
+      "king word get real power",
+      "the king’s word has real power",
       "pcm"
     ],
     [
-      "Ọ̀rọ̀ ọba ní agbára ta ló lè béèrè",
-      "a king’s word has power and few can challenge him",
+      "ta ló lè béèrè lọ́wọ́ rẹ",
+      "who can question him",
       "yo"
     ],
     [
-      "Das Wort des Königs hat Macht wer fragt ihn",
-      "a king’s word has power and few can challenge him",
+      "was tust du denn",
+      "what are you doing",
       "de"
     ],
     [
@@ -109,24 +109,24 @@
   ],
   "5": [
     [
-      "Wise heart know time and right judgment",
-      "a wise heart knows the right time and judgment",
-      "pcm"
-    ],
-    [
-      "Ọkàn ọlọ́gbọ́n mọ ìgbà àti ìdájọ́",
-      "a wise heart knows the right time and judgment",
-      "yo"
-    ],
-    [
-      "Ein weises Herz kennt Zeit und Urteil",
-      "a wise heart knows the right time and judgment",
-      "de"
-    ],
-    [
       "Et umishpat lev chakham yeda",
       "a wise heart knows the right time and judgment",
       "he"
+    ],
+    [
+      "wise heart sabi correct timing",
+      "a wise heart knows proper timing",
+      "pcm"
+    ],
+    [
+      "ọkàn ọlọ́gbọ́n mọ ìgbà",
+      "a wise heart knows the time",
+      "yo"
+    ],
+    [
+      "Zeit und Urteil gehören zusammen",
+      "time and judgment belong together",
+      "de"
     ],
     [
       "un cœur sage connaît le bon moment",
@@ -141,18 +141,18 @@
       "he"
     ],
     [
-      "Every matter get time and judgment",
-      "every purpose has a time and judgment",
+      "every matter get im time",
+      "every matter has its time",
       "pcm"
     ],
     [
-      "Ohun gbogbo ní ìgbà àti ìdájọ́",
-      "every purpose has a time and judgment",
+      "ohun gbogbo ní ìgbà tirẹ̀",
+      "every matter has its own time",
       "yo"
     ],
     [
-      "Jede Sache hat Zeit und Urteil",
-      "every purpose has a time and judgment",
+      "jedes Vorhaben hat sein Urteil",
+      "every purpose has its judgment",
       "de"
     ],
     [
@@ -163,24 +163,24 @@
   ],
   "7": [
     [
-      "Nobody know wetin come or when e come",
-      "no person knows what comes or when",
-      "pcm"
-    ],
-    [
-      "Kò sí ẹni tí ó mọ ohun tó ń bọ̀",
-      "no person knows what comes or when",
-      "yo"
-    ],
-    [
-      "Niemand weiß was kommt oder wann",
-      "no person knows what comes or when",
-      "de"
-    ],
-    [
       "Einenu yodea mah sheyihyeh mi yagid lo",
       "no person knows what comes or when",
       "he"
+    ],
+    [
+      "nobody sabi wetin dey come",
+      "nobody knows what is coming",
+      "pcm"
+    ],
+    [
+      "kò sí ẹni tó mọ̀",
+      "nobody knows",
+      "yo"
+    ],
+    [
+      "wer kann es verkünden",
+      "who can announce it",
+      "de"
     ],
     [
       "Ba wanda ya san abin da zai faru",
@@ -195,18 +195,18 @@
       "he"
     ],
     [
-      "Nobody fit hold spirit or command death day",
-      "no one controls the spirit or day of death",
+      "nobody fit hold spirit back",
+      "nobody can hold back the spirit",
       "pcm"
     ],
     [
-      "Kò sí ẹni tó lè di ẹ̀mí tàbí ọjọ́ ikú",
-      "no one controls the spirit or day of death",
+      "kò sí ẹni tó lè di ẹ̀mí",
+      "no one can restrain the spirit",
       "yo"
     ],
     [
-      "Niemand beherrscht den Geist oder Todestag",
-      "no one controls the spirit or day of death",
+      "niemand beherrscht den Todestag",
+      "nobody rules the day of death",
       "de"
     ],
     [
@@ -217,24 +217,24 @@
   ],
   "9": [
     [
-      "One person rule another and cause harm",
-      "one person rules another to their harm",
-      "pcm"
-    ],
-    [
-      "Ẹni kan ń ṣàkóso ẹlòmíràn sí ìpalára",
-      "one person rules another to their harm",
-      "yo"
-    ],
-    [
-      "Ein Mensch herrscht über andere zu ihrem Schaden",
-      "one person rules another to their harm",
-      "de"
-    ],
-    [
       "Et kol zeh raiti venaton et libi lekhol maaseh",
       "I saw all this and set my heart to every deed",
       "he"
+    ],
+    [
+      "one person rule another badly",
+      "one person rules another badly",
+      "pcm"
+    ],
+    [
+      "ẹni kan ń ṣàkóso ẹlòmíràn",
+      "one person rules another",
+      "yo"
+    ],
+    [
+      "zu ihrem eigenen Schaden",
+      "to their own harm",
+      "de"
     ],
     [
       "un homme domine un autre pour lui nuire",
@@ -249,18 +249,18 @@
       "he"
     ],
     [
-      "Wicked people bury dem forget dem for town",
-      "wicked people were buried and forgotten in their city",
+      "wicked people bury for town",
+      "wicked people are buried in town",
       "pcm"
     ],
     [
-      "Wọ́n sin ẹni búburú wọ́n gbàgbé wọn ní ìlú",
-      "wicked people were buried and forgotten in their city",
+      "wọ́n gbàgbé wọn ní ìlú",
+      "they were forgotten in the city",
       "yo"
     ],
     [
-      "Böse wurden begraben und in der Stadt vergessen",
-      "wicked people were buried and forgotten in their city",
+      "auch das ist vergänglich",
+      "that too is fleeting",
       "de"
     ],
     [
@@ -276,24 +276,24 @@
   ],
   "11": [
     [
-      "Judgment delay people heart dey do more evil",
-      "delayed judgment emboldens people to do evil",
-      "pcm"
-    ],
-    [
-      "Ìdájọ́ pẹ́ ọkàn ènìyàn sì fẹ́ ibi",
-      "delayed judgment emboldens people to do evil",
-      "yo"
-    ],
-    [
-      "Spätes Urteil ermutigt Menschen zu bösen Taten",
-      "delayed judgment emboldens people to do evil",
-      "de"
-    ],
-    [
       "Asher ein naaseh pitgam maaseh hara meherah",
       "the sentence against an evil deed is not swiftly carried out",
       "he"
+    ],
+    [
+      "judgment delay people heart bold",
+      "delayed judgment emboldens people’s hearts",
+      "pcm"
+    ],
+    [
+      "ọkàn ènìyàn fẹ́ ṣe ibi",
+      "human hearts desire to do evil",
+      "yo"
+    ],
+    [
+      "böse Taten werden häufiger",
+      "evil deeds become more frequent",
+      "de"
     ],
     [
       "Jinkirin hukunci yana ƙarfafa mugunta",
@@ -308,18 +308,18 @@
       "he"
     ],
     [
-      "Sinner do evil hundred times still live long",
-      "a sinner may do evil a hundred times and live long",
+      "sinner do wrong hundred times",
+      "a sinner does wrong a hundred times",
       "pcm"
     ],
     [
-      "Ẹlẹ́ṣẹ̀ ṣe ibi ọgọ́rùn-ún ìgbà ó sì pẹ́",
-      "a sinner may do evil a hundred times and live long",
+      "ó sì tún pẹ́ láyé",
+      "and still lives long",
       "yo"
     ],
     [
-      "Ein Sünder sündigt hundertmal und lebt lange",
-      "a sinner may do evil a hundred times and live long",
+      "Gottesfürchtige werden dennoch bestehen",
+      "those who fear God will nevertheless stand",
       "de"
     ],
     [
@@ -330,24 +330,24 @@
   ],
   "13": [
     [
-      "Wicked no fear God e no go well",
-      "it will not go well for the wicked who do not fear God",
-      "pcm"
-    ],
-    [
-      "Kì yóò dára fún ẹni búburú tí kò bẹ̀rù Ọlọ́run",
-      "it will not go well for the wicked who do not fear God",
-      "yo"
-    ],
-    [
-      "Dem Gottlosen geht es nicht gut ohne Gottesfurcht",
-      "it will not go well for the wicked who do not fear God",
-      "de"
-    ],
-    [
       "Vetov lo yihyeh larasha asher einenu yare milifnei Elohim",
       "it will not go well for the wicked who do not fear God",
       "he"
+    ],
+    [
+      "wicked wey no fear God",
+      "the wicked one who does not fear God",
+      "pcm"
+    ],
+    [
+      "kì yóò dára fún un",
+      "it will not go well for him",
+      "yo"
+    ],
+    [
+      "sein Leben gleicht Schatten",
+      "his life resembles a shadow",
+      "de"
     ],
     [
       "le méchant ne craint pas Dieu",
@@ -362,18 +362,18 @@
       "he"
     ],
     [
-      "Righteous get wicked outcome wicked get righteous own",
-      "righteous and wicked receive reversed outcomes on earth",
+      "righteous get wicked person outcome",
+      "righteous people receive the wicked person’s outcome",
       "pcm"
     ],
     [
-      "Olódodo gba ti ẹni búburú ẹni búburú gba ti olódodo",
-      "righteous and wicked receive reversed outcomes on earth",
+      "ẹni búburú gba ti olódodo",
+      "the wicked receive what belongs to the righteous",
       "yo"
     ],
     [
-      "Gerechte erleiden Böses Böse erhalten Gutes",
-      "righteous and wicked receive reversed outcomes on earth",
+      "Gerechte erleiden Böses hier",
+      "the righteous experience evil here",
       "de"
     ],
     [
@@ -384,24 +384,24 @@
   ],
   "15": [
     [
-      "Chop drink enjoy days God give you",
-      "enjoy eating, drinking, and gladness in the days God gives",
-      "pcm"
-    ],
-    [
-      "Jẹ mu kí o sì yọ̀ ní ọjọ́ Ọlọ́run",
-      "enjoy eating, drinking, and gladness in the days God gives",
-      "yo"
-    ],
-    [
-      "Iss trink und freue dich an Gottes Tagen",
-      "enjoy eating, drinking, and gladness in the days God gives",
-      "de"
-    ],
-    [
       "Veshivachti ani et hasimchah asher ein tov laadam",
       "I commended joy because there is nothing better for a person",
       "he"
+    ],
+    [
+      "chop drink enjoy your days",
+      "eat, drink, and enjoy your days",
+      "pcm"
+    ],
+    [
+      "jẹ mu kí o yọ̀",
+      "eat, drink, and rejoice",
+      "yo"
+    ],
+    [
+      "freue dich bei deiner Arbeit",
+      "rejoice in your work",
+      "de"
     ],
     [
       "Ka ci ka sha ka yi murna",
@@ -416,18 +416,18 @@
       "he"
     ],
     [
-      "I search wisdom watch work day and night",
-      "the Teacher seeks wisdom and watches human work without sleep",
+      "I search wisdom through work",
+      "I seek wisdom by studying work",
       "pcm"
     ],
     [
-      "Mo wá ọgbọ́n mo wo iṣẹ́ láìsùn",
-      "the Teacher seeks wisdom and watches human work without sleep",
+      "mo wo iṣẹ́ láìsùn",
+      "I watch the work without sleep",
       "yo"
     ],
     [
-      "Ich suche Weisheit und beobachte Arbeit ohne Schlaf",
-      "the Teacher seeks wisdom and watches human work without sleep",
+      "Tag und Nacht wach",
+      "awake day and night",
       "de"
     ],
     [
@@ -438,24 +438,24 @@
   ],
   "17": [
     [
-      "Nobody fit find all God work finish",
-      "no human can fully discover God’s work",
-      "pcm"
-    ],
-    [
-      "Kò sí ènìyàn tó lè mọ gbogbo iṣẹ́ Ọlọ́run",
-      "no human can fully discover God’s work",
-      "yo"
-    ],
-    [
-      "Kein Mensch kann Gottes Werk ganz ergründen",
-      "no human can fully discover God’s work",
-      "de"
-    ],
-    [
       "Veraiti et kol maaseh haElohim ki lo yukhal haadam limtzo",
       "no human can fully discover God’s work",
       "he"
+    ],
+    [
+      "nobody fit know God work finish",
+      "nobody can fully know God’s work",
+      "pcm"
+    ],
+    [
+      "kò sí ènìyàn tó lè mọ̀",
+      "no person can know it",
+      "yo"
+    ],
+    [
+      "Gottes Werk bleibt unergründlich",
+      "God’s work remains unfathomable",
+      "de"
     ],
     [
       "Hakuna mtu ajuaye kazi yote ya Mungu",
