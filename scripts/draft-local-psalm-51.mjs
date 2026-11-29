@@ -19,13 +19,13 @@ const rows = [
   { text: `You want truth where nobody else can see—{{pcm}}. {{yo}}; {{de}}. {{he}}—teach wisdom in that hidden place, God. {{ig}}.`, sw: [
     ['pcm','truth for inside my heart','truth within my heart'], ['yo','ìwọ fẹ́ òtítọ́ nínú mi','you desire truth within me'], ['de','lehre mich Weisheit im Verborgenen','teach me wisdom in the hidden place'], ['he','hen emet chafatzta vatuchot uvesatum chokhmah todieni','behold you desire truth inwardly and make me know wisdom secretly'], ['ig','kuziri m amamihe n’ime','teach me wisdom within'],
   ] },
-  { text: `God, {{pcm}}; {{yo}}. {{de}}—clean through and through. {{he}}; {{ha}}. Whiter than snow: that's my plea.`, sw: [
+  { text: `God, {{pcm}}; {{yo}}. {{de}}—clean through and through. {{he}}; {{ha}}.`, sw: [
     ['pcm','clean me with hyssop now','clean me with hyssop now'], ['yo','wẹ̀ mí kí n funfun ju yìnyín lọ','wash me so I am whiter than snow'], ['de','wasch mich weißer als Schnee','wash me whiter than snow'], ['he','techataeni beezov veetahar techabbeseni umisheleg albin','purge me with hyssop and I will be clean; wash me whiter than snow'], ['ha','ka tsarkake ni da hizzob','purify me with hyssop'],
   ] },
-  { text: `Let joy reach me again—{{pcm}}. Even {{yo}}; {{de}}. {{he}}. {{jam}}. Let the bones you broke rejoice.`, sw: [
+  { text: `Let joy reach me again—{{pcm}}. Even {{yo}}; {{de}}. {{he}}. {{jam}}. The bones you broke need to sing again.`, sw: [
     ['pcm','make me hear happy sound','make me hear joyful sounds'], ['yo','egungun tí o fọ́ yọ̀','the bones you broke rejoice'], ['de','lass meine zerschlagenen Knochen jubeln','let my crushed bones rejoice'], ['he','tashmieni sason vesimchah tagelnah atzamot dikhita','make me hear joy and gladness; let the bones you crushed rejoice'], ['jam','Mek mi hear joy again','make me hear joy again'],
   ] },
-  { text: `God, please turn away from the record of my sin: {{pcm}}. {{yo}}; {{de}}, {{he}}—erase every wrong I brought here. {{fr}}.`, sw: [
+  { text: `God, turn your face from my sins: {{pcm}}. {{yo}}; {{de}}, {{he}}—erase the whole weight of my wrong. {{fr}}.`, sw: [
     ['pcm','turn your face from my sin','hide your face from my sin'], ['yo','pa gbogbo ẹ̀ṣẹ̀ mi rẹ́','blot out all my sins'], ['de','lösche alle meine Schuld aus','erase all my guilt'], ['he','haster panekha mechatay vechol avonotai mecheh','hide your face from my sins and blot out all my iniquities'], ['fr','efface toute ma faute','erase all my guilt'],
   ] },
   { text: `God, I need more than a patch: {{pcm}}. {{yo}}; {{de}}. {{he}}—make my heart clean and my spirit steady from the inside. {{ig}}.`, sw: [
@@ -37,10 +37,10 @@ const rows = [
   { text: `Bring back the joy I lost—{{pcm}}. {{yo}}; {{de}}. {{he}}—hold me up with the willing spirit you give. {{jam}}.`, sw: [
     ['pcm','bring back di joy wey your salvation give me','restore the joy of your salvation'], ['yo','ẹ̀mí ìfẹ́gbọràn gbé mi ró','let a willing spirit uphold me'], ['de','gib mir die Freude über dein Heil zurück','restore to me the joy of your salvation'], ['he','hashivah li seson yishecha veruach nedivah tismekheni','restore to me the joy of your salvation and uphold me with a willing spirit'], ['jam','Keep mi steady wid willing spirit','keep me steady with a willing spirit'],
   ] },
-  { text: `Then I'll pass on what you teach: {{pcm}}. {{yo}}; {{de}}—sinners turn back to you, {{he}}. {{fr}}.`, sw: [
+  { text: `Then I'll teach other wrongdoers your way back: {{pcm}}. {{yo}}; {{de}}, {{he}}. {{fr}}.`, sw: [
     ['pcm','I go teach wrongdoers your way','I will teach wrongdoers your ways'], ['yo','ẹlẹ́ṣẹ̀ yóò padà sí ọ','sinners will return to you'], ['de','Sünder kehren zu dir zurück','sinners return to you'], ['he','alamedah poshim derakhekha vechataim eleikha yashuvu','I will teach transgressors your ways and sinners will return to you'], ['fr','les pécheurs reviendront vers toi','sinners will return to you'],
   ] },
-  { text: `God of my rescue, {{pcm}}. {{yo}}; {{de}}. {{he}}—free me from bloodguilt, then my tongue will sing your righteousness out loud. {{ig}}.`, sw: [
+  { text: `God of my rescue, {{pcm}}. Then this tongue will sing your righteousness—{{yo}}, {{de}}. {{he}}; {{ig}}.`, sw: [
     ['pcm','save me from blood guilt','deliver me from bloodguilt'], ['yo','ahọ́n mi yóò kọrin òdodo rẹ','my tongue will sing your righteousness'], ['de','meine Zunge besingt deine Gerechtigkeit','my tongue sings your righteousness'], ['he','hatzileni midamim Elohim elohei teshuati teranen leshoni tzidkatekha','deliver me from bloodguilt God of my salvation; my tongue sings your righteousness'], ['ig','zọpụta m n’ikpe ọbara','rescue me from bloodguilt'],
   ] },
   { text: `Lord, my lips are stuck until you {{pcm}}. {{yo}}; {{de}}. {{he}}—open this mouth and let praise come out. {{ha}}.`, sw: [
@@ -52,10 +52,10 @@ const rows = [
   { text: `God, here's the offering: {{pcm}}. {{yo}}—{{de}}; {{he}}. You won't turn away a heart broken by repentance. {{es}}.`, sw: [
     ['pcm','na my broken spirit be di offering','my broken spirit is the offering'], ['yo','ọkàn tí ó ronú pìwàdà','a heart that repents deeply'], ['de','ein zerbrochenes reumütiges Herz','a broken repentant heart'], ['he','zivchei Elohim ruach nishbarah lev nishbar venidkeh','God’s sacrifices are a broken spirit and a broken contrite heart'], ['es','no desprecias un corazón arrepentido','you do not despise a repentant heart'],
   ] },
-  { text: `God, turn your favor toward Zion: {{pcm}}. {{yo}}; {{de}}. {{he}}—build Jerusalem's walls. {{sw}}.`, sw: [
+  { text: `God, let your good pleasure reach Zion: {{pcm}}. Jerusalem's walls need your hand—{{yo}}, {{de}}. {{he}}; {{sw}}.`, sw: [
     ['pcm','do good for Zion now','do good for Zion now'], ['yo','kọ́ àwọn odi Jerúsálẹ́mù','build the walls of Jerusalem'], ['de','baue Jerusalems Mauern auf','build Jerusalem’s walls'], ['he','heitivah birtzonekha et Tziyon tivneh chomot Yerushalayim','do good in your favor to Zion; build the walls of Jerusalem'], ['sw','jenga kuta za Yerusalemu','build the walls of Jerusalem'],
   ] },
-  { text: `Then righteous sacrifices will please you—{{pcm}}. The burnt offering and the whole burnt offering: {{yo}}; {{de}}. {{he}}. Bulls will be offered on your altar.`, sw: [
+  { text: `Then {{pcm}}. Burnt and whole offerings come too—{{yo}}; {{de}}. {{he}}. They bring bulls onto your altar.`, sw: [
     ['pcm','right sacrifices go please you','righteous sacrifices will please you'], ['yo','ẹbọ sísun pẹ̀lú ẹbọ pípé','burnt offering and whole offering'], ['de','Stiere werden auf deinem Altar geopfert','bulls are offered on your altar'], ['he','az tachpotz zivchei tzedek olah vechalil yaalu farim','then you delight in righteous sacrifices, burnt and whole offerings; bulls are offered'],
   ] },
 ];

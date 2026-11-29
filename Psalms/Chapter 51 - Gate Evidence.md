@@ -22,3 +22,8 @@ Status: **provisional draft; editorial and visual gates pending**. Source: exist
 
 - Read all 19 saved source verses against emoji-stripped prose and glosses. Verse 18's Yoruba and German “rebuild” asserted a prior destroyed-wall condition not in the saved wording; both now say “build” and match their contextual hover glosses. The confession and the transition from broken spirit to accepted righteous offerings remain in source order.
 - Regenerated 19/19 verses and 94/94 reader-matched hover phrases. Strict audit has zero hard failures but 19 main-prose cue advisories. Repeated translated clauses and the full spoken voice, difficult bloodguilt/free-spirit meaning, native-language, actual hover/navigation, and visual rendering remain open.
+
+## Independent final-quality follow-up, 29 November 2026
+
+- Read all 19 source verses against emoji-stripped draft prose. Revised several repetitive English tails, kept the verse 13 promise to teach wrongdoers rather than merely having the ability, and retained the explicit bull offerings in verse 19. The prayer's repentance and request for mercy remain solemn.
+- Regenerated and compiled 19 ordered verses with 94 matched hover glosses; reader-candidate verifier and strict voice audit passed with zero hard flags and 19 voice-cue advisories. Repeated translated clauses still make full spoken voice **pending**. Bloodguilt, the willing spirit, native-language precision, contextual glosses, and current visual hover/rendering remain **pending**. This does not approve the chapter for final release.

@@ -1,10 +1,10 @@
 import { writePsalmsDraft } from './draft-local-psalms-common.mjs';
 
 const rows = [
-  { text: `God, {{pcm}}; let your name {{yo}} and your strength {{de}}. {{he}}—I'm asking you to decide my case. {{fr}}; {{ig}}; {{ha}}.`, sw: [
+  { text: `God, {{pcm}}; by your name, {{yo}}. Let your strength decide my case—{{de}}, {{he}}. {{fr}}; {{ig}}, {{ha}}.`, sw: [
     ['pcm','abeg save me now','please save me now'], ['yo','gbà mí là nísinsin yìí','save me right now'], ['de','sprich Recht für mich','judge my case'], ['he','Elohim beshimkha hoshi-eni u-vigvuratekha tedineini','God save me by your name and judge me by your strength'], ['fr','par ta puissance','by your power'], ['ig','n’aha gị','by your name'], ['ha','ka yi mini shari’a','judge my case'],
   ] },
-  { text: `God, {{pcm}}; {{yo}} when my mouth speaks. {{de}}—I need you to hear this prayer, {{he}}. {{fr}}; {{ig}}; {{jam}}.`, sw: [
+  { text: `God, {{pcm}}; bend your ear to the words coming out of my mouth—{{yo}}, {{de}}, {{he}}. {{fr}}; {{ig}}, {{jam}}.`, sw: [
     ['pcm','hear my prayer well','hear my prayer fully'], ['yo','fetí sí ọ̀rọ̀ ẹnu mi','listen to the words of my mouth'], ['de','höre mein Gebet jetzt','hear my prayer now'], ['he','Elohim shema tefillati haazina le-imrei fi','God hear my prayer; give ear to the words of my mouth'], ['fr','écoute ma prière','listen to my prayer'], ['ig','nụrụ okwu ọnụ m','hear the words of my mouth'], ['jam','Hear di words from mi mouth','hear the words from my mouth'],
   ] },
   { text: `Strangers {{pcm}}; ruthless people {{yo}}. They {{de}}—God isn't even on their radar, {{he}}. Selah. {{fr}}; {{ha}}; {{es}}.`, sw: [
@@ -13,13 +13,13 @@ const rows = [
   { text: `Look—{{pcm}}. The Lord {{yo}} with those holding me up; {{de}}. {{he}}—I'm not carrying this alone. {{ig}}; {{ha}}; {{jam}}.`, sw: [
     ['pcm','God dey help me','God is helping me'], ['yo','wà pẹ̀lú àwọn tí ń gbé mi ró','is with those who uphold me'], ['de','der Herr stützt mein Leben','the Lord sustains my life'], ['he','hinneh Elohim ozer li','behold God is my helper'], ['ig','Onyenwe anyị na-akwado ndụ m','the Lord upholds my life'], ['ha','Ubangiji yana tare da masu taimakona','the Lord is with my helpers'], ['jam','God a mi helper','God is my helper'],
   ] },
-  { text: `Let the evil {{pcm}}. God, by your truth {{yo}}; {{de}}. {{he}}—cut them off. {{fr}}; {{ig}}; {{jam}}.`, sw: [
+  { text: `He will turn their evil back on them—{{pcm}}, {{de}}. God, in your truth {{yo}}; {{he}}. {{fr}}; {{ig}}, {{jam}}.`, sw: [
     ['pcm','turn back pon my enemies','return upon my enemies'], ['yo','pa wọ́n run ní òtítọ́ rẹ','cut them off by your truth'], ['de','vergilt meinen Feinden ihr Böses','repay my enemies their evil'], ['he','yashiv hara le-tsorerai be-amitekha hatmitem','he returns evil to my enemies; cut them off in your truth'], ['fr','rends-leur leur mal','return their evil to them'], ['ig','wepụ ha n’eziokwu gị','cut them off in your truth'], ['jam','Cut dem off by yuh truth','cut them off by your truth'],
   ] },
-  { text: `I {{pcm}}, willingly. Lord, I'll {{yo}} because your name {{de}}. {{he}}—I bring this offering freely. {{fr}}; {{ha}}; {{sw}}.`, sw: [
+  { text: `I'll bring a willing sacrifice—{{pcm}}. LORD, {{yo}}; {{de}}. {{he}}; {{fr}}, {{ha}}, {{sw}}.`, sw: [
     ['pcm','go bring freewill sacrifice','will bring a voluntary sacrifice'], ['yo','èmi yóò yìn orúkọ rẹ','I will praise your name'], ['de','dein Name ist gut','your name is good'], ['he','ezbecha lekha bindavah odeh shimkha','I will sacrifice to you willingly and praise your name'], ['fr','je louerai ton nom','I will praise your name'], ['ha','sunanka yana da kyau','your name is good'], ['sw','nitakusifu jina lako','I will praise your name'],
   ] },
-  { text: `{{pcm}}; my eyes {{yo}} over my enemies. {{de}}—I saw the outcome I longed for, {{he}}. {{ig}}; {{ha}}; {{jam}}.`, sw: [
+  { text: `{{pcm}}. My own eyes {{yo}} over my enemies—{{de}}, {{he}}. {{ig}}; {{ha}}, {{jam}}.`, sw: [
     ['pcm','God don pull me out of every trouble','God has delivered me from every trouble'], ['yo','ti rí ohun tí mo fẹ́','have seen what I desired'], ['de','aus jeder Not gerettet','delivered from every trouble'], ['he','ki mikol tzarah hitzilani u-veoyvai raata eini','for he delivered me from every trouble and my eye saw its desire upon my enemies'], ['ig','anya m ahụla ihe m chọrọ','my eyes have seen what I desired'], ['ha','ya cece ni daga wahala','he delivered me from trouble'], ['jam','Mi eye see di outcome','my eye saw the outcome'],
   ] },
 ];

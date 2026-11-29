@@ -17,7 +17,7 @@ const rows = [
   row(`“But {{pcm}}; {{yo}}. {{de}}—your rank won't hold off death, {{he}}.” {{ha}}; {{jam}}.`,
     ['una go die like men','you will die like men'], ['yóò ṣubú bí ọ̀kan àwọn olóyè','will fall like one of the princes'], ['werdet wie Fürsten fallen','will fall like princes'], ['akhen keadam temutun ucheachad hasarim tipolu','but you shall die like men and fall like one of the princes'], [['ha','za ku mutu kamar mutane','you will die like humans'], ['jam','Dem fall like princes','they fall like princes']]),
   row(`God, {{pcm}}! {{yo}}; {{de}}—the nations are yours, {{he}}. {{ha}}; {{jam}}.`,
-    ['make you rise judge di earth','may you rise and judge the earth'], ['gbogbo orílẹ̀ èdè jẹ́ tirẹ','all nations belong to you'], ['alle Völker gehören dir','all nations belong to you'], ['kumah Elohim shaftah haaretz ki atah tinchal bechol hagoyim','arise God and judge the earth, for you inherit all nations'], [['ha','ka yi hukunci a duniya','judge the earth'], ['jam','Every nation belong to yuh','every nation belongs to you']]),
+    ['make you rise judge di earth','may you rise and judge the earth'], ['ìwọ yóò jogún gbogbo orílẹ̀-èdè','you will inherit every nation'], ['du wirst alle Völker erben','you will inherit all nations'], ['kumah Elohim shaftah haaretz ki atah tinchal bechol hagoyim','arise God and judge the earth, for you inherit all nations'], [['ha','ka yi hukunci a duniya','judge the earth'], ['jam','Yuh wi inherit every nation','you will inherit every nation']]),
 ];
 
 const voice = [
@@ -27,8 +27,8 @@ const voice = [
   `“{{pcm}}; {{yo}}. {{de}}—get them clear of wicked hands, {{he}}, {{fr}}, {{ig}}.”`,
   `They {{pcm}} and don't understand; {{yo}}, while {{de}}. {{he}}—{{ha}}, {{jam}}, {{es}}.`,
   `“{{pcm}}: you are gods, and {{yo}}. {{de}}—{{he}}, {{ha}}, {{jam}}, {{sw}}.”`,
-  `“But {{pcm}} and {{yo}}; {{de}}—no title can stop that fall. {{he}}, {{ha}}, {{jam}}.”`,
-  `God, {{pcm}}; {{yo}}, because {{de}}. {{he}}—{{ha}}, {{jam}}.`,
+  `“But {{pcm}} and {{yo}}; {{de}}. {{he}}; {{ha}}; {{jam}}.”`,
+  `God, {{pcm}}! Every nation—{{yo}}; {{de}}. {{he}}; {{ha}}; {{jam}}.`,
 ];
 for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
 

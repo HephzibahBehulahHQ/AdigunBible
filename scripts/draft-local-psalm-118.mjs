@@ -24,7 +24,7 @@ const rows = [
   row(`{{de}} cannot hold me like the LORD can. {{he}}; {{pcm}}. {{yo}}—he is the shelter I choose; {{ha}}.`,
     ['trust God pass rulers', 'trust God more than rulers'], ['Olúwa ni ibi ààbò', 'the LORD is the place of refuge'], ['Vertrauen auf mächtige Fürsten', 'trust in powerful princes'], ['tov lachasot baAdonai mibetoach bindivim', 'better to take refuge in the LORD than trust princes'], [['ha', 'dogara ga Ubangiji ya fi kyau', 'trusting the LORD is better']]),
   row(`{{ha}} pressed in, {{pcm}}. But {{he}}—in the LORD's name, {{yo}}, I cut them off, {{de}}.`,
-    ['all nations surround me', 'all nations surrounded me'], ['ní orúkọ Olúwa gan', 'in the LORD’s own name'], ['sie endgültig ganz vernichten', 'utterly destroy them'], ['beshem Adonai ki amilam', 'in the LORD’s name I will cut them off'], [['ha', 'al ummai', 'the nations']]),
+    ['all nations surround me', 'all nations surrounded me'], ['ní orúkọ Olúwa gan', 'in the LORD’s own name'], ['sie endgültig ganz vernichten', 'utterly destroy them'], ['beshem Adonai ki amilam', 'in the LORD’s name I will cut them off'], [['ha', "al'ummai", 'the nations']]),
   row(`Again and again, {{pcm}}; {{ha}}—the ring tightened. Still {{he}}: in the LORD's name, {{yo}}, I cut them off, {{de}}.`,
     ['dem surround me plenty', 'they surrounded me repeatedly'], ['ní orúkọ Olúwa gan', 'in the LORD’s own name'], ['sie endgültig ganz vernichten', 'utterly destroy them'], ['beshem Adonai ki amilam', 'in the LORD’s name I will cut them off'], [['ha', 'sun kewaye ni sosai', 'they surrounded me closely']]),
   row(`{{pcm}}—{{ha}}, {{yo}}, buzzing all around me. Then their fire went out like burning thorns, {{de}}. {{he}}—in the LORD's name I cut them off.`,
@@ -64,5 +64,39 @@ const rows = [
   row(`Fam, {{pcm}}: the LORD is good, {{yo}}. {{he}}—his mercy lasts, {{de}}. For real, forever.`,
     ['make una thank am', 'let everyone thank him'], ['ó dára ní gbogbo ìgbà', 'he is good at all times'], ['seine Güte bleibt ewig', 'his mercy remains forever'], ['hodu laAdonai ki tov', 'give thanks to the LORD for he is good']),
 ];
+
+const voice = [
+  `{{pcm}}—the LORD is good, {{yo}}. His mercy keeps going: {{de}}, {{fr}}. {{he}}.`,
+  `Israel, this is your turn—{{fr}}, {{pcm}}: {{yo}}. {{he}}; {{de}}. Keep that answer ringing.`,
+  `Aaron's house, {{fr}}, come forward—{{pcm}}: {{yo}}. {{he}}; {{de}}.`,
+  `And everyone who fears the LORD—{{fr}}—{{pcm}}: {{yo}}. {{he}}; {{de}}.`,
+  `{{yo}}; I called from that squeeze, {{pcm}}, {{he}}. He answered—{{ig}}—and made space for me: {{de}}.`,
+  `{{pcm}}; {{he}}. Why should I fear a human? {{yo}}? {{ig}}; {{de}}.`,
+  `{{pcm}}; {{yo}} stand with me. {{he}}—I'll see the outcome for those who hate me, {{de}}. {{ig}}.`,
+  `{{pcm}}: {{he}}. I choose {{yo}}; {{de}} cannot carry that weight. {{ig}}.`,
+  `Rulers may hold power—{{de}}—but {{pcm}}. The LORD is shelter, {{yo}}; {{he}}, {{ha}}.`,
+  `{{pcm}}—{{ha}} all around. Still, {{he}}: I will cut them off {{yo}}, {{de}}.`,
+  `They circled again, {{pcm}}, {{ha}}. Again I answered {{he}}, {{yo}}; {{de}}.`,
+  `{{pcm}}—{{ha}}, {{yo}}—then they flared out like thorns and vanished, {{de}}. {{he}}: I cut them off in the LORD's name.`,
+  `You hit hard—{{pcm}}—to send me falling, {{yo}}. {{he}}; the LORD held me up, {{de}}, {{jam}}.`,
+  `{{pcm}}, {{yo}}; {{jam}}. He became my rescue—{{he}}, {{de}}—and that is the song in my mouth.`,
+  `{{pcm}}; {{jam}}. Both rise from {{yo}}. {{he}}; {{de}}—the LORD's right hand acts with power.`,
+  `{{yo}} is lifted high—{{pcm}}. Again, {{he}}; {{de}}, {{jam}}. His hand acts with power.`,
+  `{{pcm}}; this {{yo}} means I will {{de}}, {{es}}. {{he}}.`,
+  `{{pcm}}—{{yo}}—but the LORD did not hand me to death, {{he}}, {{de}}, {{sw}}.`,
+  `Open {{yo}}—{{pcm}}, {{he}}—so I can go in and thank the LORD, {{de}}.`,
+  `This gate belongs to the LORD—{{pcm}}, {{yo}}. {{de}}; {{he}}.`,
+  `{{pcm}}; {{yo}}. You became my rescue, {{de}}—{{he}}. That is why I thank you.`,
+  `The stone—{{yo}}—{{pcm}}. Now it tops the corner, {{he}}, {{de}}. What a reversal.`,
+  `{{pcm}}—{{yo}}. {{he}}; {{de}}. We are looking at the LORD's wonder.`,
+  `{{yo}}, {{pcm}}; {{he}}. Let's rejoice in it—{{de}}.`,
+  `LORD, {{pcm}}—{{he}}. Send help now; {{yo}}, {{de}}. Please.`,
+  `{{he}}: {{pcm}} {{yo}}. We bless you {{de}}.`,
+  `{{he}}; {{pcm}}, {{yo}}. Now bind the sacrifice with cords—{{de}}—right up to the altar's horns.`,
+  `{{pcm}}, and {{yo}}. {{he}}; {{de}}. I lift you high, my God.`,
+  `{{pcm}}: he is good, {{yo}}. His mercy lasts—{{de}}—and our thanks will answer it, {{he}}.`,
+];
+if (voice.length !== rows.length) throw new Error('Psalm 118 voice length mismatch');
+for (let index = 0; index < rows.length; index++) rows[index].text = voice[index];
 
 writePsalmsDraft(118, rows, 'saved local Chapter 118.txt');

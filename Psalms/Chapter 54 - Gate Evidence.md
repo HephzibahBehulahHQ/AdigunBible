@@ -15,3 +15,8 @@ Status: **provisional local draft**; no reader or Git edits. Source: existing `P
 - Read all seven saved source verses against the emoji-stripped draft. Removed an unsupported violence detail in verse 5, tied voluntary giving to the sacrifice rather than to the praise in verse 6, and corrected the third-person deliverance and Pidgin grammar in verse 7.
 - Regenerated and compiled: 7/7 verses and 49/49 gloss matches. Strict voice audit has no hard structural failures but flags all seven verses for no main-prose cue. Multilingual repetition and the full spoken voice remain editorial concerns.
 - Independent native-language, theological, current-reader rendering and mouse-hover checks remain **pending**; this is not final approval.
+
+## Independent final-quality follow-up, 29 November 2026
+
+- Compared all seven saved source verses with emoji-stripped prose. Revised the rescue plea and speech joins, kept verse 5's promised repayment distinct from the petition to cut off enemies, kept verse 6 as a future vow of free sacrifice, and removed an extra outcome claim from verse 7.
+- Regenerated/compiled 7 ordered verses and 49 matched hover glosses. Reader-candidate verifier and strict audit pass with zero hard failures and seven advisory voice-cue flags. Switched claims remain dense. Full spoken voice, native-language/contextual gloss, theological, and live reader rendering reviews remain **pending**; no final release approval is claimed.

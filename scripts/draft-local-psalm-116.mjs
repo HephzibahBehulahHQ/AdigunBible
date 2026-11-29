@@ -45,4 +45,28 @@ const rows = [
     ['I dey inside Jerusalem now', 'I am inside Jerusalem now'], ['àárín ìlú Jerúsálẹ́mù gan-an', 'the very middle of Jerusalem'], ['in den Höfen seines Hauses', 'in the courts of his house'], ['Betokheki Yerushalayim halelu Yah', 'in your midst, Jerusalem; praise the LORD']),
 ];
 
+const voice = [
+  `{{pcm}}; {{yo}}. He heard every plea I sent—{{fr}}, {{de}}. {{he}}.`,
+  `{{pcm}}—he leaned in, actually listening. So {{yo}} I'll keep calling; {{fr}}, {{de}}. {{he}}.`,
+  `{{fr}} tightened; {{pcm}} as {{yo}} took hold. {{de}}—all of it, {{he}}—found me.`,
+  `{{pcm}} when there was nowhere else to turn. “{{yo}}!” That was my cry—{{he}}—{{de}}, {{fr}}.`,
+  `{{pcm}}—gracious and righteous, {{he}}. {{yo}}: his mercy is real for us, {{de}}, {{ig}}.`,
+  `{{de}}—the LORD guards the simple. Then {{pcm}}; {{yo}}. {{he}}; {{ig}}.`,
+  `“{{pcm}},” I tell my soul. {{yo}}—the LORD has dealt well with you, {{he}}. Breathe in that {{ig}}; {{de}}.`,
+  `You kept death from taking me—{{pcm}}, {{he}}. You took the tears from my eyes, {{yo}}, and stopped my feet from slipping, {{de}}, {{ig}}.`,
+  `{{pcm}}—alive, {{de}}. I will keep my steps in the LORD's presence, {{yo}}, {{ha}}. {{he}}.`,
+  `{{ha}} and I spoke—{{pcm}}—even in {{yo}}. {{he}}: belief did not go silent. {{de}}.`,
+  `{{pcm}}, {{ha}}, {{de}}. What came out? “{{yo}}.” {{he}}—I said it in haste.`,
+  `{{pcm}}—after {{yo}}? {{de}} hardly covers it. {{ha}}, what could I give in return? {{he}}.`,
+  `{{ha}} in my hand—{{pcm}}—and the LORD's name on my lips, {{jam}}. {{yo}}; {{de}}. {{he}}.`,
+  `{{pcm}}—now, while {{yo}} can see it. {{jam}}, {{de}}. {{he}}.`,
+  `{{yo}} do not pass unnoticed when they die. To the LORD, their death is {{de}}—{{he}}. {{pcm}}; {{jam}}.`,
+  `LORD, {{pcm}}—{{he}}. As {{yo}}, I still belong to you. And these bonds? {{de}}; {{jam}}.`,
+  `{{pcm}}—{{yo}}. I'll call on the LORD's name as I bring {{es}} before you; {{de}}, {{he}}.`,
+  `{{pcm}} again, now with {{yo}} looking on. {{he}}; {{de}}. {{sw}}.`,
+  `{{pcm}}—here, {{de}}, {{yo}}. {{he}}: Praise the LORD!`,
+];
+if (voice.length !== rows.length) throw new Error('Psalm 116 voice length mismatch');
+for (let index = 0; index < rows.length; index++) rows[index].text = voice[index];
+
 writePsalmsDraft(116, rows, 'saved local Chapter 116.txt');

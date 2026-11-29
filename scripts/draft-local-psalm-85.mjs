@@ -31,19 +31,19 @@ const rows = [
 ];
 
 const voice = [
-  `LORD, {{pcm}}; you brought Jacob back from captivity, {{yo}}. {{de}}—{{he}}, {{fr}}.`,
-  `{{pcm}} and {{yo}}; {{de}}—{{he}}. Selah. {{fr}}.`,
-  `{{pcm}} and {{yo}}; your fiercest anger has turned away, {{de}}—{{he}}, {{fr}}, {{es}}.`,
-  `Now, God who saves us, {{pcm}}; {{yo}}. {{de}}—{{he}}, {{fr}}, {{ig}}.`,
-  `{{pcm}}? {{yo}}? {{de}}—{{he}}, {{ig}}.`,
-  `Won't you {{pcm}} again so your people {{yo}}? {{de}}—{{he}}, {{ig}}.`,
-  `LORD, {{pcm}} and {{yo}}; {{de}}—{{he}}, {{ig}}, {{ha}}.`,
-  `{{pcm}}; God speaks peace to his people and faithful ones, {{yo}}. Let them not slide back into folly—{{de}}, {{he}}, {{ha}}.`,
-  `{{pcm}}; {{yo}}. {{de}}—{{he}}, {{ha}}.`,
-  `{{pcm}}—see how {{yo}}! {{de}}—{{he}}, {{ha}}, {{jam}}.`,
-  `{{pcm}}; righteousness {{yo}}. {{de}}—{{he}}, {{jam}}, {{sw}}.`,
-  `Yes, {{pcm}} and our land {{yo}}; {{de}}—{{he}}, {{jam}}.`,
-  `{{pcm}}; {{yo}}, {{de}}—{{he}}, {{jam}}.`,
+  `LORD, {{pcm}}—and Jacob's captives? {{yo}}. {{de}}; {{he}}, {{fr}}. For real, you brought them home.`,
+  `You {{pcm}} and {{yo}}. {{de}}; {{he}}. Selah—let that mercy sit with us, {{fr}}.`,
+  `The heat has lifted: {{pcm}}, {{yo}}. {{de}}; {{he}}, {{fr}}, {{es}}.`,
+  `Now bring us back, God who saves: {{pcm}}. Let the anger stop—{{yo}}, {{de}}; {{he}}, {{fr}}, {{ig}}.`,
+  `For real, forever? {{pcm}}? Will this reach every generation—{{yo}}? {{de}}; {{he}}, {{ig}}.`,
+  `Won't you {{pcm}} again, so your people {{yo}}? That joy is the plea—{{de}}, {{he}}, {{ig}}.`,
+  `LORD, let us see it: {{pcm}} and {{yo}}. {{de}}; {{he}}, {{ig}}, {{ha}}.`,
+  `I'll listen—{{pcm}}. God speaks peace to his people and faithful ones: {{yo}}. But they must not slide back into folly—{{de}}, {{he}}, {{ha}}.`,
+  `Surely {{pcm}}; when they fear him, {{yo}}. His glory gets a place to stay—{{de}}, {{he}}, {{ha}}.`,
+  `Look: {{pcm}} and {{yo}}. Even righteousness and peace meet like this—{{de}}, {{he}}, {{ha}}, {{jam}}.`,
+  `{{pcm}} while righteousness {{yo}}. Earth below, heaven above—{{de}}, {{he}}, {{jam}}, {{sw}}.`,
+  `Yes, {{pcm}} and our land {{yo}}. {{de}}; {{he}}, {{jam}}.`,
+  `Righteousness leads: {{pcm}}. It lays the road for his steps—{{yo}}, {{de}}, {{he}}, {{jam}}.`,
 ];
 for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
 

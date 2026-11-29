@@ -37,22 +37,22 @@ const rows = [
 ];
 
 const voice = [
-  `Y'all, {{pcm}} to God our strength; {{yo}} for Jacob's God! {{de}}—{{he}}; {{fr}}.`,
-  `Lift a psalm, {{pcm}}; {{yo}}, while {{de}} beside the psaltery—{{he}}, {{fr}}.`,
-  `At the new moon, {{pcm}}; the appointed feast is here, {{yo}}, {{de}}—{{he}}, {{fr}}, {{es}}.`,
-  `Israel's feast follows a statute: {{pcm}}; {{yo}}, {{de}}—{{he}}, {{fr}}.`,
-  `{{pcm}} as a witness for Joseph when he {{yo}}; I heard a voice I couldn't recognize—{{de}}, {{he}}, {{ig}}.`,
-  `“I {{pcm}} from his shoulder; his hands came free from the pots, {{yo}}. {{de}}—{{he}}, {{ig}}.”`,
-  `“{{pcm}}, and {{yo}}; I answered from thunder's hidden place, {{de}}, and tested you at Meribah—{{he}}, {{ig}}.” Selah.`,
-  `“My people, {{pcm}}; {{yo}}. Israel, if only you'd listen—{{de}}, {{he}}, {{ig}}.”`,
-  `“{{pcm}} among you; {{yo}}. {{de}}—{{he}}, {{ha}}.”`,
-  `“I'm the LORD your God; {{pcm}}. Now {{yo}}, and {{de}}—{{he}}, {{ha}}.”`,
-  `“But my people {{pcm}}; Israel {{yo}}, {{de}}. {{he}}—{{ha}}.”`,
-  `“So {{pcm}} and they {{yo}}; {{de}}. {{he}}—{{ha}}, {{sw}}.”`,
-  `“If only {{pcm}} and Israel {{yo}}! {{de}}—{{he}}, {{jam}}.”`,
-  `“Then {{pcm}} and {{yo}}; {{de}}—{{he}}, {{jam}}.”`,
-  `“The LORD's haters would cower before him, their humiliation lasting: {{pcm}}, {{yo}}, {{de}}—{{he}}, {{jam}}.”`,
-  `“{{pcm}}; with {{yo}} I'd satisfy you—{{de}}, {{he}}, {{jam}}.”`,
+  `Y'all, {{pcm}}! {{de}}. {{yo}} for Jacob's God; {{he}}. {{fr}}!`,
+  `Bring the music: {{pcm}}; {{yo}}! Hear that {{de}} beside the psaltery? {{he}}; {{fr}}.`,
+  `New moon? {{pcm}}! {{yo}}; {{de}}. It's the appointed feast: {{he}}; {{fr}}; {{es}}.`,
+  `This feast carries a command, fam: {{pcm}}. {{yo}}; {{de}}. {{he}}; {{fr}}.`,
+  `{{pcm}} as Joseph's witness when he {{yo}}. Then I heard a voice I couldn't recognize—{{de}}. {{he}}; {{ig}}.`,
+  `“That load? I {{pcm}} from his shoulder. His hands came free from the pots: {{yo}}. {{de}}; {{he}}; {{ig}}.”`,
+  `“{{pcm}}, and {{yo}}. My answer came from thunder's hidden place: {{de}}. At Meribah's waters I tested you—{{he}}; {{ig}}.” Selah.`,
+  `“My people, {{pcm}}; {{yo}}. Israel, if you'd only listen to me: {{de}}. {{he}}; {{ig}}.”`,
+  `“{{pcm}} among you; {{yo}}. {{de}}—{{he}}; {{ha}}.”`,
+  `“I'm the LORD your God; {{pcm}}. Open wide: {{yo}}—{{de}}. {{he}}; {{ha}}.”`,
+  `“But my people {{pcm}}; Israel {{yo}}. {{de}}; {{he}}—{{ha}}.”`,
+  `“So {{pcm}}; they {{yo}}. {{de}}; {{he}}; {{ha}}; {{sw}}.”`,
+  `“If only {{pcm}}! Israel, if only you had {{yo}}. {{de}}; {{he}}; {{jam}}.”`,
+  `“Then {{pcm}}; my hand would turn on their adversaries: {{yo}}. {{de}}; {{he}}; {{jam}}.”`,
+  `“The LORD's haters—{{pcm}}. {{yo}}; {{de}}. {{he}}; {{jam}}.”`,
+  `“And {{pcm}}; {{yo}} would satisfy you. {{de}}; {{he}}; {{jam}}.”`,
 ];
 for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
 

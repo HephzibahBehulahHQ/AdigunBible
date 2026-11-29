@@ -18,3 +18,8 @@ Status: **provisional local draft**; no reader or Git edits. Source: existing `P
 - Compared all six source verses with the emoji-stripped draft. Corrected the awkward heart wording in verse 1, removed the trivializing tag from the universal corruption in verse 3, and kept the second-person agent of shame in verse 5 rather than attributing it to God. The German and Hausa glosses in verse 5 were adjusted to match their new phrases.
 - Regenerated and compiled: 6/6 verses and 42/42 gloss matches. Strict voice audit has no hard structural failures; all six verses remain flagged by its plain-prose cue heuristic. Repeated translated clauses remain an editorial voice concern.
 - Independent native-language, theological, final whole-verse voice, reader rendering and hover checks remain **pending**. This draft is not release approved.
+
+## Independent final-quality follow-up, 29 November 2026
+
+- Read all six source verses against emoji-stripped draft prose. Revised the fool's denial, God's past-tense search from heaven, the repeated universal-corruption line, and the workers' failure to call on God. Verse 4 no longer asserts an unspoken refusal motive; verse 6 retains Israel's return from captivity and Jacob's joy.
+- Regenerated and compiled 6 ordered verses and 42 matched glosses; reader-candidate verifier and strict audit pass with zero hard failures and six advisory voice-cue flags. Full spoken voice still has crowded translated claims; independent native-language/contextual gloss, theological, and live reader rendering checks remain **pending**. No final approval is claimed.

@@ -23,3 +23,8 @@ Reverse Yoruba possessive audit (2026-11-29): verse 7 addresses a man in the thi
 
 - Reread all nine saved source verses against emoji-stripped prose and gloss strings. Verse 5's out-of-verse narrator label “God's answer is severe” was replaced with the source's direct divine overthrow claim; the dwelling/land-of-the-living details and `Selah` remain.
 - Regenerated 9/9 ordered verses and 54/54 reader-matched glosses; strict audit has zero hard failures and eight advisory main-prose cue flags. Repeated translations, native-language accuracy, final spoken voice/meaning, actual hover/navigation, and rendering remain pending.
+
+## Independent final-quality follow-up, 29 November 2026
+
+- Compared all nine source verses with emoji-stripped prose. Revised the boast, deceptive tongue, divine uprooting, righteous response, olive-tree trust, and closing praise for spoken flow. Removed an added root metaphor from verse 8. The wicked man's reliance on riches remains distinct from the psalmist's trust in God's mercy.
+- Regenerated/compiled 9 ordered verses and 54 matched glosses; reader-candidate verifier and strict audit pass with zero hard failures and eight advisory voice-cue flags. Some switched clauses still echo one another. Full natural voice, independent native-language/contextual gloss and theological review, and current reader hover/rendering are **pending**; this is not final release approval.
