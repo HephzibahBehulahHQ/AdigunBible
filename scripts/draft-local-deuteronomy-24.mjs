@@ -54,6 +54,52 @@ const woven = [
 if (woven.length !== data.length) throw new Error('One woven template is required per verse');
 data.forEach((row, index) => { row[0] = woven[index]; });
 
+const refined = new Map([
+  [1, {text: `If {{pcm}}, {{yo}}; {{he}}, {{de}}. The written dismissal goes into her hand, for real. {{fr}}.`,
+    sw: [['pcm','e find indecency for wife','he finds something indecent concerning his wife'],['yo','ó kọ ìwé ìkọ̀sílẹ̀ fún un','he writes her a divorce certificate'],['he','sefer keritut venatan beyadah','a divorce certificate put in her hand'],['de','und entlässt sie aus dem Haus','and sends her out of the house']] }],
+  [2, {text: `After {{yo}}, {{he}}—{{pcm}}; {{de}}. Her next marriage is part of this case, no cap. {{ig}}.`,
+    sw: [['yo','ó jáde kúrò ní ilé','she leaves the house'],['he','Veyatzah mibeito vehalekhah vehayetah leish acher','she leaves his house and becomes another man’s wife'],['pcm','she fit marry another man','she may marry another man'],['de','nach dem Weggehen von dort','after departing from there']] }],
+  [3, {text: `If {{he}}, {{de}}, or {{yo}}—{{pcm}}. Either divorce or death leads to the next rule, seriously. {{ha}}.`,
+    sw: [['he','Veseneah haish haacharon vekhatav lah','the later husband hates her and writes her a certificate'],['de','mit einem Scheidebrief entlassen','sent away with a divorce certificate'],['yo','tàbí kí ó kú','or he dies'],['pcm','second husband fit divorce her','the second husband may divorce her']] }],
+  [4, {text: `After {{pcm}}, {{he}}; {{yo}}, and {{de}}. The first husband cannot take her back, no cap. {{jam}}.`,
+    sw: [['pcm','after she don marry again','after she has married again'],['he','Lo yukhal baalah harishon lashuv lekachtah','her first husband may not take her back'],['yo','Olúwa kórìíra ìṣe yẹn','the LORD detests that act'],['de','bringt keine Sünde über das Land','do not bring sin upon the land']] }],
+  [5, {text: `For the newlywed, {{he}}: {{pcm}}, {{de}}, so {{yo}}. Let that first year bring his wife joy, for real. {{fr}}.`,
+    sw: [['he','Naki yihyeh leveito shanah echat','he is free at home for one year'],['pcm','new husband no go war','a new husband does not go to war'],['de','kein öffentlicher Dienst in diesem Jahr','no public duty during this year'],['yo','yóò mú aya rẹ̀ yọ̀','he will bring his wife joy']] }],
+  [6, {text: `For a loan, {{he}} {{de}}. {{pcm}}; {{yo}}. Leave the family's food-making tools, seriously. {{ig}}.`,
+    sw: [['he','Lo yachavol rechayim varechev','do not take either millstone as collateral'],['de','als Pfand für Schulden','as a pledge for a debt'],['pcm','family dey grind food with am','the family grinds food with it'],['yo','ìgbésí ayé ni o ń gba','you would be taking a livelihood']] }],
+  [7, {text: `If {{he}}, {{pcm}}, then {{yo}}; {{de}}. Kidnapping a fellow Israelite is a capital crime, seriously. {{ha}}.`,
+    sw: [['he','Ki yimatze ish gonev nefesh meechav','if a man is caught stealing one of his kin'],['pcm','e sell am or enslave am','he sells or enslaves the person'],['yo','ajínigbé náà yóò kú','the kidnapper shall die'],['de','entfernt das Böse aus eurer Mitte','remove evil from among you']] }],
+  [8, {text: `With a serious skin disease, {{he}}: {{de}}, {{pcm}}, {{yo}}. Follow their instructions carefully, no cap. {{jam}}.`,
+    sw: [['he','Hishamer benega hatzaraat lishmor meod','be very careful concerning the skin disease'],['de','die levitischen Priester lehren','the Levitical priests teach'],['pcm','follow wetin priests teach una','follow what the priests teach you'],['yo','gẹ́gẹ́ bí mo ti pàṣẹ','as I commanded']] }],
+  [9, {text: `On the road {{pcm}}, {{he}}: {{yo}}, {{de}}. Keep Miriam's story in view, for real. {{fr}}.`,
+    sw: [['pcm','after una comot from Egypt','after you left Egypt'],['he','Zakhor et asher asah Adonai Elohekha leMiryam','remember what the LORD your God did to Miriam'],['yo','rántí Miriamu ní ọ̀nà','remember Miriam on the road'],['de','haltet diese Erinnerung wach','keep this memory alive']] }],
+  [10, {text: `When {{de}}, {{he}}. {{pcm}}; {{yo}}. Do not cross that doorway for a pledge, no cap. {{ig}}.`,
+    sw: [['de','wenn du ihm etwas leihst','when you lend something to him'],['he','Lo tavo el beito laavot avoto','do not enter his house to take a pledge'],['pcm','borrower house no be your own','the borrower’s home is not yours'],['yo','dúró síta fún ìdógò','wait outside for collateral']] }],
+  [11, {text: `Instead, {{he}}: {{yo}} while {{pcm}}; {{de}}. The lender waits outside, for real. {{ha}}.`,
+    sw: [['he','Bachutz taamod vehaish yotzi eleikha et haavot','stand outside and the borrower brings you the pledge'],['yo','ìwọ yóò dúró níta','you shall stand outside'],['pcm','borrower carry pledge come meet you','the borrower brings the pledge to you'],['de','er bringt es selbst heraus','he brings it out himself']] }],
+  [12, {text: `If {{pcm}}, {{he}}; {{yo}}, {{de}}. That poor neighbor needs their garment overnight, seriously. {{jam}}.`,
+    sw: [['pcm','poor neighbor need that cloak','the poor neighbor needs that cloak'],['he','Veim ish ani hu lo tishkav baavoto','if he is poor, do not sleep with his pledge'],['yo','má fi aṣọ rẹ sùn','do not sleep while holding his garment'],['de','das Pfand bleibt nicht über Nacht','the pledge must not stay overnight']] }],
+  [13, {text: `By sunset, {{he}} so {{pcm}} and {{yo}}; {{de}}. Return the cloak on time, for real. {{fr}}.`,
+    sw: [['he','Hashev tashiv lo et haavot kevo hashemesh','return the pledge to him at sunset'],['pcm','person sleep with own cloak','the person sleeps in their own cloak'],['yo','yóò súre fún ọ','they will bless you'],['de','vor dem HERRN gilt es als gerecht','the LORD counts this as righteousness']] }],
+  [14, {text: `For a worker, {{he}}. {{pcm}} {{yo}}—{{de}}. Neither local nor foreign poor laborers may be exploited, seriously. {{ig}}.`,
+    sw: [['he','Lo taashok sakhir ani veevyon','do not exploit a poor hired worker'],['pcm','local worker or foreigner too','both local worker and foreigner'],['yo','ní àwọn ìlú yín','in your towns'],['de','kein Lohnraub am Bedürftigen','no wage theft from the needy']] }],
+  [15, {text: `Pay promptly: {{he}} because {{pcm}}. If {{yo}}, {{de}}. Their needed wage cannot wait, for real. {{ha}}.`,
+    sw: [['he','Beyomo titen sekharo velo tavo alav hashemesh','pay the wage that day before sunset'],['pcm','worker need dat pay today','the worker needs that pay today'],['yo','bí ó ké pe Olúwa','if they cry out to the LORD'],['de','die Schuld fällt auf dich','the guilt falls on you']] }],
+  [16, {text: `For punishment, {{he}}; {{pcm}}. {{yo}}—{{de}}. Each person answers for their own offense, no cap. {{jam}}.`,
+    sw: [['he','Lo yumtu avot al banim','parents must not die for children'],['pcm','pikin no die for parent sin','children must not die for a parent’s sin'],['yo','olúkúlùkù yóò kú fún ẹ̀ṣẹ̀ tirẹ̀','each person dies for their own sin'],['de','nicht für fremde Schuld','not for another person’s guilt']] }],
+  [17, {text: `At court, {{he}}—{{pcm}}. And for a widow, {{yo}} {{de}}. Protect those with less power, seriously. {{es}}.`,
+    sw: [['he','Lo tateh mishpat ger yatom','do not pervert justice for foreigner or orphan'],['pcm','no cheat stranger or orphan','do not cheat the foreigner or orphan'],['yo','má gba aṣọ opó','do not take a widow’s garment'],['de','nicht als Pfand nehmen','do not take it as collateral']] }],
+  [18, {text: `Remember {{he}} and how {{pcm}}—{{yo}}. {{de}}. Let Egypt's slavery shape your justice, for real. {{sw}}.`,
+    sw: [['he','Vezakharta ki eved hayita bemitzrayim','remember you were a slave in Egypt'],['pcm','God don free una','God has set you free'],['yo','Olúwa rà yín padà','the LORD redeemed you'],['de','deshalb gilt dieses Gebot','therefore this command applies']] }],
+  [19, {text: `When {{he}}, {{pcm}}—{{de}}—so {{yo}}. Leave that forgotten sheaf for the foreigner, orphan, and widow, no cap.`,
+    sw: [['he','Veshakhakhta omer basadeh lo tashuv lekachto','if you forget a sheaf in the field, do not return for it'],['pcm','leave am for stranger orphan widow','leave it for the foreigner, orphan, and widow'],['de','die Garbe bleibt auf dem Feld','the sheaf remains in the field'],['yo','kí Olúwa bù kún iṣẹ́ rẹ','so the LORD blesses your work']] }],
+  [20, {text: `When {{he}}, {{pcm}}. {{yo}} {{de}}. Let the foreigner, orphan, and widow gather the rest, for real.`,
+    sw: [['he','Ki tachbot zeytekha lo tefaer acharekha','when beating your olives, do not revisit the branches'],['pcm','no sweep tree second time','do not sweep the tree a second time'],['yo','fi tó kù sílẹ̀','leave what remains'],['de','für Fremde Waisen und Witwen','for foreigners, orphans, and widows']] }],
+  [21, {text: `At the grape harvest, {{he}}; {{pcm}}. {{yo}} {{de}}. The rest belongs to those with less, no cap.`,
+    sw: [['he','Ki tivtzor karmekha lo teolel acharekha','when gathering your vineyard, do not glean after yourself'],['pcm','no strip grape vine again','do not strip the grapevine again'],['yo','fi èso tó kù sílẹ̀','leave the remaining fruit'],['de','für Fremde Waisen und Witwen','for foreigners, orphans, and widows']] }],
+  [22, {text: `One more time, {{he}}: {{pcm}}. {{yo}}; {{de}}. That memory is why this command stands, for real.`,
+    sw: [['he','Vezakharta ki eved hayita beeretz mitzrayim','remember that you were a slave in Egypt'],['pcm','una be slave for Egypt','you were slaves in Egypt'],['yo','ẹ má ṣe gbàgbé rẹ','do not forget it'],['de','darum gebiete ich euch dies','therefore I command you this']] }],
+]);
 const extras = {fr:new Set([1,5,9,13]),ig:new Set([2,6,10,14]),ha:new Set([3,7,11,15]),jam:new Set([4,8,12,16]),es:new Set([17]),sw:new Set([18])};
 const meanings = [
   'the husband gives his wife a written divorce certificate',
@@ -84,6 +130,8 @@ const rows = data.map(([text, pcm, yo, de, he, extra], index) => {
   const verse = index + 1;
   const language = Object.entries(extras).find(([, verses]) => verses.has(verse))?.[0];
   const meaning = meanings[index];
+  const custom = refined.get(verse);
+  if (custom) return {text: custom.text, sw: [...custom.sw, ...(language ? [[language, extra, meaning]] : [])]};
   return {text,sw:[['pcm',pcm,meaning],['yo',yo,meaning],['de',de,meaning],['he',he,meaning],...(language?[[language,extra,meaning]]:[])]};
 });
 saveDeuteronomyDraft(24, rows);
