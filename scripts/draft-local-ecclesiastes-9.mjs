@@ -2,8 +2,8 @@ import { writeWisdomDraft } from './draft-local-wisdom-common.mjs';
 
 const row = (text, meaning, pcm, yo, de, he, extra = []) => ({ text, sw: [['pcm', ...(Array.isArray(pcm) ? pcm : [pcm, meaning])], ['yo', ...(Array.isArray(yo) ? yo : [yo, meaning])], ['de', ...(Array.isArray(de) ? de : [de, meaning])], ['he', ...(Array.isArray(he) ? he : [he, meaning])], ...extra] });
 const rows = [
-  row(`I took this to heart: {{he}}—{{pcm}}, and {{yo}}. Their work, too, rests {{de}}. But love or hatred ahead? Nobody can tell, for real. {{fr}}.`, 'the righteous and wise are in God’s hand',
-    ['righteous and wise dey God hand', 'the righteous and wise are in God’s hand'], ['olódodo àti ọlọ́gbọ́n wà lọ́wọ́ Ọlọ́run', 'the righteous and wise are in God’s hand'], ['in Gottes Hand geborgen', 'held in God’s hand'], 'Hatzadikim vehachakhamim vaavodeihem beyad haElohim',
+  row(`TBH, I took this to heart: {{he}}—{{pcm}}. Yet {{yo}} ahead? {{de}}. No cap, even the wise cannot tell whether love or hate is coming. {{fr}}.`, 'the righteous and wise and their work are in God’s hand',
+    ['even their work dey God hand', 'even their work is in God’s hand'], ['ìfẹ́ tàbí ìkórìíra tó ń bọ̀', 'love or hatred that is coming'], ['niemand kennt die Zukunft', 'nobody knows the future'], 'Hatzadikim vehachakhamim vaavodeihem beyad haElohim',
     [['fr', 'les justes sont dans la main de Dieu', 'the righteous are in God’s hand']]),
   row(`{{he}}—{{pcm}}. {{yo}}, {{de}}. The good and bad, clean and unclean, sacrificer and non-sacrificer, oath-taker and oath-fearer all meet that same end. Hold up, nobody gets a pass. {{ig}}.`, 'one fate reaches the righteous and the wicked',
     ['same end meet righteous wicked', 'the same end meets righteous and wicked'], ['ìpín kan dé bá gbogbo', 'one fate reaches everyone'], ['ein Schicksal trifft alle Menschen', 'one fate reaches all people'], 'Hakol kaasher lakol mikreh echad latzadik velarasha',
@@ -11,8 +11,8 @@ const rows = [
   row(`{{he}}—a bitter thing under the sun. {{pcm}}; {{yo}} while they live, and {{de}}. Then they join the dead. Seriously, the Teacher does not soften it. {{ha}}.`, 'one end comes to all and human hearts hold evil',
     ['one end meet everybody here', 'one end meets everyone here'], ['ọkàn ènìyàn kún fún ibi', 'the human heart is full of evil'], ['Wahnsinn wohnt in ihren Herzen', 'madness dwells in their hearts'], 'Ze ra bekhol asher naasah tachat hashemesh',
     [['ha', 'Zuciyar mutane tana cike da mugunta', 'human hearts are full of evil']]),
-  row(`{{he}}—{{pcm}}. {{yo}}; {{de}}. No cap, if you are still breathing, hope has room, even when you are a living dog beside a dead lion. {{jam}}.`, 'the living still have hope, even a living dog over a dead lion',
-    ['living dog still get hope', 'a living dog still has hope'], ['ajá alààyè sàn ju kìnnìún òkú', 'a living dog is better than a dead lion'], ['ein lebender Hund hat Hoffnung', 'a living dog has hope'], 'Ki mi asher yibachar el kol hachayim yesh bitachon',
+  row(`{{he}}—{{pcm}}. {{yo}} still counts; {{de}}. No cap, even a living dog has the edge over a dead lion. {{jam}}.`, 'whoever is among the living still has hope',
+    ['hope still dey for living', 'hope still remains for the living'], ['ajá alààyè sàn ju kìnnìún òkú', 'a living dog is better than a dead lion'], ['selbst der Löwe ist tot', 'even the lion is dead'], 'Ki mi asher yibachar el kol hachayim yesh bitachon',
     [['jam', 'Living dog have hope dead lion nuh', 'a living dog still has hope, unlike a dead lion']]),
   row(`{{he}}—{{pcm}}. But {{yo}}, and {{de}}. For real, the dead have no further reward under this sun and even their memory fades. {{fr}}.`, 'the living know they will die while the dead know nothing',
     ['living know say death dey come', 'the living know death is coming'], ['òkú kò mọ̀ nǹkan kan', 'the dead know nothing'], ['ihre Erinnerung verblasst auch', 'even their memory fades'], 'Ki hachayim yodim sheyamutu vehametim einam yodim meumah',
@@ -44,8 +44,8 @@ const rows = [
   row(`{{he}}—{{pcm}}. {{yo}} when {{de}}. No cap, that great king marched against the tiny city, surrounded it, and raised huge siege works. {{ig}}.`, 'a great king besieged a small city',
     ['big king surround small town', 'a great king surrounded a small town'], ['ìlú kékeré ní ènìyàn díẹ̀', 'a small city has few people'], ['er baute große Belagerungswerke', 'he built great siege works'], 'Ir ketanah vaanashim bah meat uva eleha melekh gadol',
     [['ig', 'Eze ukwu gbara obere obodo gburugburu', 'a great king besieged a small city']]),
-  row(`{{he}}—{{pcm}}. {{yo}}, yet {{de}}. Seriously, the city was rescued by a poor wise man and then nobody remembered him. {{ha}}.`, 'a poor wise man saved the city but was forgotten',
-    ['poor wise man save town', 'a poor wise man saved the town'], ['ọlọ́gbọ́n aláìní gba ìlú là', 'a poor wise man rescued the city'], ['niemand erinnerte sich an ihn', 'nobody remembered him'], 'Umatza vah ish misken chakham umillat hu et hair',
+  row(`{{he}}—a poor wise man turned up there. {{pcm}} and {{yo}}, yet {{de}}. Seriously, the city owed him its rescue, then erased him from memory. {{ha}}.`, 'a poor wise man saved the city but was forgotten',
+    ['poor wise man dey there', 'a poor wise man was there'], ['ó gba ìlú náà là', 'he rescued that city'], ['niemand erinnerte sich an ihn', 'nobody remembered him'], 'Umatza vah ish misken chakham umillat hu et hair',
     [['ha', 'Talaka mai hikima ya ceci gari', 'a poor wise man saved the city']]),
   row(`{{he}}—{{pcm}}. Yet {{yo}}, and {{de}}. For real, people despised the poor man's wisdom and refused to hear his words. {{jam}}.`, 'wisdom is better than strength but the poor wise man is ignored',
     ['wisdom better pass raw power', 'wisdom is better than brute strength'], ['wọ́n kọ ọgbọ́n aláìní', 'they rejected the poor man’s wisdom'], ['seine Worte bleiben ungehört', 'his words go unheard'], 'Tovah chokhmah migvurah vechokhmat hamisken bezuyah',

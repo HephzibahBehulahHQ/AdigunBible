@@ -8,4 +8,6 @@ Local checks passed: the existing compiler found 18 verses, word-level palette e
 
 Retrofit: each verse now spreads shorter Pidgin, Yoruba, and German clauses through its counsel or imagery alongside the Hebrew text. This remains a local editorial draft; source fidelity, literary voice, and language/gloss precision need independent review beyond the mechanical checks.
 
+Second pass: verses 1, 4, and 15 now give the four core switches distinct source details instead of repeating one gloss. The tightened strict audit reported `repeated-core-gloss=0`; the compiler and hover verifier still pass for all 18 verses and 90 phrases. This heuristic does not replace independent semantic or language review.
+
 Reader registration, visual hover/rendering, independent language review, and final editorial sign-off are **pending**. No tracked reader file, merge, or deployment was changed in this draft.
