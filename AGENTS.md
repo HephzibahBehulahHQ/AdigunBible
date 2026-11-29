@@ -2,6 +2,10 @@
 
 These rules govern work across all 66 books, every chapter, and every verse.
 
+## Current production baseline
+
+The reader registers all 66 books and 1,189 canonical chapters. This is a coverage count, not final editorial approval. The owner-authorized batch identified in `release-evidence/owner-provisional-batch.json` remains visibly provisional while the listed editorial and visual checks are pending. The active site runs on the Cloudflare Worker; GitHub Pages supplies a legacy redirect. Use `README.md` for the current repository layout and supported commands.
+
 ## Canonical edition
 
 * AdigunBible is the product's one and only Bible edition.
@@ -39,7 +43,7 @@ This is one AdigunBible verse with words from several languages woven into one s
 
 ## Build and publish
 
-* Phase 3 is Bible content first. Work locally on a branch and validate one complete chapter at a time in canonical order from Genesis through Revelation.
+* Bible content and its independent review remain the editorial priority. Validate each complete chapter and track its release status; do not infer approval from its presence in the reader.
 * Before merging a chapter, record evidence for original Gen Z voice, every word paired with an emoji from the palette, required and accurate code-switches, faithful meaning, complete and ordered verses, source syntax, reader navigation, and rendering.
 * Read every verse without its emojis as part of voice review. Rewrite any line that still sounds like plain or formal English. Check the phrasing, rhythm, and mood across the whole verse while preserving the speaker, meaning, and emotional weight.
 * For a final chapter release, never merge any verse, chapter, or book until its full Gen Z voice, slang, mood, emotional weight, word-level emoji coverage, multilingual code-switching, Scripture meaning, completeness, and reader rendering all pass. An incomplete or unverified check blocks final approval.
