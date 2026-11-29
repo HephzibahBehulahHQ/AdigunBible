@@ -1,5 +1,6 @@
-// Original AdigunBible wording from the owner's saved 1 Kings 17 chapter.
-export default [
+// Source scaffold retained for comparison; the revised, woven draft is exported below.
+import revisions from './Chapter 17 - Woven Revision.mjs';
+const sourceRows = [
   [
     `Elijah the Tishbite from Gilead told Ahab, “The LORD, Israel's God, lives, and I stand before him. No dew or rain will fall in these years except by my word”—{{he}}. {{pcm}}; {{yo}}; {{de}}. For real, the drought warning carried God's authority. {{fr}}.`,
     ['pcm', 'No dew no rain until word', 'no dew or rain until the word'],
@@ -187,3 +188,9 @@ export default [
     ['ig', 'Okwu Onyenweanyị n’ọnụ gị bụ eziokwu', 'the LORD’s word in your mouth is truth'],
   ],
 ];
+
+export default sourceRows.map((row, index) => [
+  revisions[index][0],
+  ...revisions[index].slice(1),
+  ...row.slice(5),
+]);
