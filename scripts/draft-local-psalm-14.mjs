@@ -13,8 +13,8 @@ const rows = [
   { text: `{{he}}—{{de}}. {{pcm}}; {{yo}}. For real, {{fr}}; {{ha}}; {{jam}}—does anyone seek him?`, sw: [
     ['pcm', 'God dey search for who understand', 'God searches for anyone who understands'],
     ['yo', 'ẹni tó ń wá Ọlọ́run', 'someone who seeks God'],
-    ['de', 'vom Himmel schaut er herab', 'from heaven he looks down'],
-    ['he', 'Adonai mishamayim hishkif al bnei adam', 'the LORD looks from heaven upon humankind'],
+    ['de', 'auf alle Kinder der Menschen', 'upon all children of humanity'],
+    ['he', 'Adonai mishamayim hishkif lematah', 'the LORD looks down from heaven'],
     ['fr', 'qui cherche Dieu avec intelligence', 'who seeks God with understanding'],
     ['ha', 'Ubangiji ya duba daga sama', 'the LORD looked down from heaven'],
     ['jam', 'God look fi who seek him', 'God looks for who seeks him'],
@@ -22,14 +22,14 @@ const rows = [
   { text: `{{pcm}}—{{he}}. {{yo}}; {{de}}. For real, {{fr}}; {{ig}}—not even one does good.`, sw: [
     ['pcm', 'Everybody don sidestep right path', 'everyone has turned aside from the right path'],
     ['yo', 'kò sí ẹni rere kan', 'there is not one good person'],
-    ['de', 'niemand tut noch Gutes', 'no one does good anymore'],
-    ['he', 'hakol sar yachdav neelachu', 'all have turned aside and together become corrupt'],
+    ['de', 'nicht einmal ein Einziger', 'not even a single one'],
+    ['he', 'yachdav neelachu Adonai Elohai', 'together they became corrupt, LORD my God'],
     ['fr', 'pas même un seul fait le bien', 'not even one does good'],
     ['ig', 'Ọ dịghị otu onye na-eme ezi ihe', 'not a single one does good'],
   ] },
   { text: `Hold up, {{he}}? {{pcm}}—{{yo}}. {{de}}. No cap, {{fr}}; {{ha}}—they do not call on the LORD.`, sw: [
     ['pcm', 'Dem chop my people like bread', 'they devour my people like bread'],
-    ['yo', 'wọ́n ń jẹ àwọn ènìyàn mi', 'they consume my people'],
+    ['yo', 'bí wọ́n ṣe ń jẹ búrẹ́dì', 'as they eat bread'],
     ['de', 'sie rufen den HERRN nicht an', 'they do not call on the LORD'],
     ['he', 'halo yadeu kol poalei aven', 'do all workers of evil not know'],
     ['fr', 'ils ne prient jamais le Seigneur', 'they never call on the LORD'],
