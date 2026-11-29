@@ -207,7 +207,91 @@ const actsFifteenThroughTwentyEight = [
   }
 ];
 export const actsFifteenThroughTwentyEightPaths = actsFifteenThroughTwentyEight.map(entry => entry.path);
+const johnRelease = [
+  {
+    "code": "JHN",
+    "book": "John",
+    "count": 21,
+    "position": "43",
+    "number": 14,
+    "path": "John/chapter-14.js",
+    "name": "johnChapterFourteen",
+    "expected": 31
+  },
+  {
+    "code": "JHN",
+    "book": "John",
+    "count": 21,
+    "position": "43",
+    "number": 15,
+    "path": "John/chapter-15.js",
+    "name": "johnChapterFifteen",
+    "expected": 27
+  },
+  {
+    "code": "JHN",
+    "book": "John",
+    "count": 21,
+    "position": "43",
+    "number": 16,
+    "path": "John/chapter-16.js",
+    "name": "johnChapterSixteen",
+    "expected": 33
+  },
+  {
+    "code": "JHN",
+    "book": "John",
+    "count": 21,
+    "position": "43",
+    "number": 17,
+    "path": "John/chapter-17.js",
+    "name": "johnChapterSeventeen",
+    "expected": 26
+  },
+  {
+    "code": "JHN",
+    "book": "John",
+    "count": 21,
+    "position": "43",
+    "number": 18,
+    "path": "John/chapter-18.js",
+    "name": "johnChapterEighteen",
+    "expected": 40
+  },
+  {
+    "code": "JHN",
+    "book": "John",
+    "count": 21,
+    "position": "43",
+    "number": 19,
+    "path": "John/chapter-19.js",
+    "name": "johnChapterNineteen",
+    "expected": 42
+  },
+  {
+    "code": "JHN",
+    "book": "John",
+    "count": 21,
+    "position": "43",
+    "number": 20,
+    "path": "John/chapter-20.js",
+    "name": "johnChapterTwenty",
+    "expected": 31
+  },
+  {
+    "code": "JHN",
+    "book": "John",
+    "count": 21,
+    "position": "43",
+    "number": 21,
+    "path": "John/chapter-21.js",
+    "name": "johnChapterTwentyOne",
+    "expected": 25
+  }
+];
+export const johnReleasePaths = johnRelease.map(entry => entry.path);
 const entries = [
+  ...johnRelease,
   ...actsFifteenThroughTwentyEight,
   ...actsNineThroughFourteen,
   {
