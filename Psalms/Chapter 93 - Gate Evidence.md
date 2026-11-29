@@ -1,0 +1,11 @@
+# Psalm 93 — local draft evidence
+
+Status: **provisional local draft**; no reader or Git edits. Source: existing `Psalms/Chapter 93.txt` (5 numbered verses).
+
+- Completeness: source and draft each have ordered verses 1–5.
+- Compiler: word-level palette emoji and four or more switched words from Nigerian Pidgin, Yoruba, German, and Hebrew in each verse passed; 38 hover glosses generated.
+- Chapter mix: French, Igbo, Hausa, and Jamaican Patois each appear four times; Spanish and Swahili appear.
+- Strict structural voice audit: zero hard flags; **all 5 verses lack a cue in the prose heuristic**. Editorial Gen Z voice and natural switch flow are **pending**.
+- Reader token matcher: 38/38 glosses matched draft tokens. Actual reader integration, hover rendering, navigation, and visual checks are **pending**.
+- Source-meaning spot check: the LORD reigns in majesty and strength, and the world stands firm (1); ancient throne and everlasting God (2); rising floods (3); God mightier than their waters and waves (4); sure testimonies and lasting holiness in God's house (5).
+- Manual review remains for voice, language accuracy, gloss precision, and full Scripture meaning. **Do not mark release-ready.**

@@ -1,0 +1,40 @@
+import { writePsalmsDraft } from './draft-local-psalms-common.mjs';
+
+const row = (text, pcm, yo, de, he, extra = []) => ({ text, sw: [['pcm', ...pcm], ['yo', ...yo], ['de', ...de], ['he', ...he], ...extra] });
+const rows = [
+  row(`Whoever {{pcm}} with the Most High {{yo}} under the Almighty's shadow. {{de}}—{{he}}. {{fr}}.`,
+    ['dey stay for secret place','dwells in the secret place'], ['yóò sinmi lábẹ́ òjìji rẹ','will rest beneath his shadow'], ['wohnt beim Höchsten verborgen','dwells hidden with the Most High'], ['yoshev beseter Elyon betzel Shaddai yitlonan','the one dwelling in the Most High’s secret place rests in Almighty’s shadow'], [['fr','à l’ombre du Tout-Puissant','in the Almighty’s shadow']]),
+  row(`I'll say this of the Lord: {{pcm}} and fortress. {{yo}} in my God; {{de}}—{{he}}. {{fr}}.`,
+    ['na my safe refuge','is my safe refuge'], ['èmi yóò gbẹ́kẹ̀ lé e','I will trust in him'], ['meine Burg und Zuflucht','my fortress and refuge'], ['omar laAdonai machsi umtzudati Elohai evtach bo','I say of the LORD my refuge and fortress, my God in whom I trust'], [['fr','mon refuge et ma forteresse','my refuge and fortress']]),
+  row(`He {{pcm}} from the fowler's trap and {{yo}} from deadly pestilence. {{de}}—{{he}}. {{fr}}.`,
+    ['go pull you free','will pull you free'], ['gbà ọ lọ́wọ́ àjàkálẹ̀ àrùn','save you from the pestilence'], ['aus der Vogelfalle retten','rescue from the fowler’s snare'], ['ki hu yatzilekha mipach yakush middever havvot','for he delivers you from the fowler’s snare and deadly pestilence'], [['fr','de la peste destructrice','from destructive pestilence']]),
+  row(`His feathers {{pcm}} you; {{yo}}. {{de}}—his truth is shield and buckler, {{he}}. {{fr}}; {{es}}.`,
+    ['go cover you well','will cover you securely'], ['wá ààbò lábẹ́ ìyẹ́ rẹ','find refuge beneath his wings'], ['seine Treue ist dein Schild','his faithfulness is your shield'], ['be-evrato yasech lakh vetachat kenafav techseh tzinnah vesochera amitto','with his feathers he covers you; under his wings take refuge; his truth is shield'], [['fr','sous ses ailes tu te réfugies','under his wings you find refuge'], ['es','su verdad es escudo','his truth is a shield']]),
+  row(`Night terror? You {{pcm}}; day-flying arrows {{yo}}. {{de}}—{{he}}. {{ig}}.`,
+    ['no go fear am','will not fear it'], ['kì yóò dẹ́rù bà ọ','will not frighten you'], ['keine Angst vor Tagespfeilen','no fear of daytime arrows'], ['lo tira mipachad lailah mechetz yauf yomam','you will not fear night terror or an arrow flying by day'], [['ig','atụla egwu n’abalị','do not fear at night']]),
+  row(`Neither {{pcm}} in darkness nor destruction {{yo}} at noon. {{de}}—{{he}}. {{ig}}.`,
+    ['pestilence wey dey move','pestilence that moves'], ['ń pa ní ọ̀sán gangan','destroys at high noon'], ['Seuche schleicht durch Dunkelheit','pestilence stalks through darkness'], ['middever baofel yahalokh miketev yashud tzohorayim','pestilence walks in darkness and destruction wastes at noon'], [['ig','ọrịa na-eje n’ọchịchịrị','pestilence walks in darkness']]),
+  row(`A thousand {{pcm}} by your side, ten thousand {{yo}}—yet it won't reach you. {{de}}; {{he}}. {{ig}}.`,
+    ['go fall for your side','will fall beside you'], ['ní ọwọ́ ọ̀tún rẹ̀','at your right hand'], ['dir kommt es nicht nahe','it does not come near you'], ['yipol mitziddekha elef urevavah mimeenekha eleikha lo yigash','a thousand fall beside you and ten thousand at your right, yet it will not approach you'], [['ig','ọ gaghị abịaru gị nso','it will not come near you']]),
+  row(`Your eyes {{pcm}} and see the wicked's reward; {{yo}}. {{de}}—{{he}}. {{ig}}.`,
+    ['go witness am clear','will witness it clearly'], ['ìdájọ́ àwọn búburú hàn','the wicked’s judgment is visible'], ['siehst die Vergeltung der Bösen','see the wicked’s recompense'], ['rak beeinekha tabbit veshillumat reshaim tireh','only with your eyes you behold and see the wicked’s reward'], [['ig','anya gị ga-ahụ ụgwọ ndị ajọ','your eyes will see the wicked’s recompense']]),
+  row(`Because you {{pcm}} the Lord your dwelling—my refuge, the Most High—{{yo}}. {{de}}; {{he}}. {{ha}}.`,
+    ['make am your home','made him your home'], ['gbé inú Olúwa gẹ́gẹ́ bí ààbò','dwell in the LORD as refuge'], ['den Höchsten zur Wohnung gemacht','made the Most High your dwelling'], ['ki atah Adonai machsi Elyon samta meonekha','because you made the LORD my refuge, the Most High your habitation'], [['ha','ka mai da Ubangiji mafaka','you made the LORD your refuge']]),
+  row(`{{pcm}}; no plague {{yo}}. {{de}}—{{he}}. {{ha}}.`,
+    ['No evil go land on you','no evil will befall you'], ['yóò sún mọ́ ilé rẹ','will approach your home'], ['kein Unheil trifft dich','no evil befalls you'], ['lo teuneh eleikha raah venega lo yikrav beaholekha','no evil befalls you and no plague approaches your dwelling'], [['ha','masifa ba za ta kusanto ba','no plague will come near']]),
+  row(`He'll {{pcm}} to his angels about you; {{yo}} in every way. {{de}}—{{he}}. {{ha}}.`,
+    ['give dem charge for you','give them charge over you'], ['ṣọ́ ọ ní gbogbo ọ̀nà','guard you in all ways'], ['seine Engel behüten dich','his angels guard you'], ['ki malakhav yetzaveh lakh lishmorkha bechol derakhekha','for he commands his angels concerning you to guard all your ways'], [['ha','mala’iku za su kiyaye ka','angels will protect you']]),
+  row(`{{pcm}}; {{yo}}. {{de}}—{{he}}. {{ha}}.`,
+    ['Dem go carry you for hand','they will carry you in their hands'], ['ẹsẹ̀ rẹ kì yóò lu òkúta','your foot will not strike a stone'], ['tragen dich auf Händen','carry you on hands'], ['al kapayim yissaunekha pen tiggof baeven raglekha','on their hands they lift you so your foot does not strike a stone'], [['ha','za su ɗauke ka da hannuwa','they will carry you in their hands']]),
+  row(`Lion and adder? {{pcm}}; young lion and dragon {{yo}}. {{de}}—{{he}}. {{jam}}; {{sw}}.`,
+    ['You go tread dem down','you will tread them down'], ['tẹ̀ wọ́n mọ́lẹ̀ ní ẹsẹ̀','trample them beneath your feet'], ['Löwen und Schlangen zertreten','trample lions and serpents'], ['al shachal vafeten tidrokh tirmos kefir vetannin','you tread on lion and adder and trample young lion and dragon'], [['jam','Yuh step pon lion','you tread on the lion'], ['sw','utawakanyaga simba na nyoka','you trample the lion and snake']]),
+  row(`God says, “Because {{pcm}} and knows my name, I {{yo}}. {{de}}—{{he}}.” {{jam}}.`,
+    ['he don set him love on me','he has set his love on me'], ['gbà á là kí n gbé e ga','deliver him and lift him high'], ['ich bringe ihn in Sicherheit','I bring him to safety'], ['ki vi chashak vaafaltehu asagvehu ki yada shemi','because he loves me I deliver and exalt him, for he knows my name'], [['jam','God lift him up high','God lifts him up high']]),
+  row(`“{{pcm}} and I will answer; {{yo}}. I'll deliver and honor him, {{de}}—{{he}}.” {{jam}}.`,
+    ['He go call out to me','he will call out to me'], ['wà pẹ̀lú rẹ ní ìpọ́njú','be with him in trouble'], ['ihn retten und ehren','save and honor him'], ['yikraeni ve-eenehu imo anochi vetzarah achaltzehu vaachabdehu','he calls on me and I answer; I am with him in trouble, deliver and honor him'], [['jam','Mi answer when him call','I answer when he calls']]),
+  row(`“{{pcm}} with long life; I {{yo}}. {{de}}—{{he}}.” {{jam}}.`,
+    ['I go satisfy him','I will satisfy him'], ['fi ìgbàlà mi hàn án','show him my salvation'], ['langes Leben schenke ich','I grant long life'], ['orekh yamim asbiehu vearehu bishuati','with long life I satisfy him and show him my salvation'], [['jam','Mi show him salvation','I show him salvation']]),
+];
+
+if (rows.length !== 16) throw new Error(`Psalm 91 draft incomplete: ${rows.length}/16 verses`);
+writePsalmsDraft(91, rows, 'saved local Psalm 91 (16 verses)');

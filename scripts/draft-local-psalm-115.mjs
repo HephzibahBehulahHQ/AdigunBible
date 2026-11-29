@@ -1,0 +1,46 @@
+import { writePsalmsDraft } from './draft-local-psalms-common.mjs';
+
+const row = (text, pcm, yo, de, he, extra = []) => ({
+  text,
+  sw: [['pcm', ...pcm], ['yo', ...yo], ['de', ...de], ['he', ...he], ...extra],
+});
+const rows = [
+  row(`{{he}}—{{pcm}}, LORD; let {{yo}} take the glory because {{de}} stay true. For real, your mercy and faithfulness make the case. {{fr}}.`,
+    ['no give us glory', 'do not give us glory'], ['orúkọ rẹ̀ gba ògo', 'your name receives glory'], ['Güte und Treue bleiben', 'mercy and faithfulness remain'], ['lo lanu Adonai lo lanu ki leshimkha ten kavod', 'not to us, LORD, but to your name give glory'], [['fr', 'pour ta miséricorde et vérité', 'for your mercy and truth']]),
+  row(`{{he}}—{{pcm}} ask, “{{yo}}?” {{de}} should not have the last word. Seriously, the nations question where our God is. {{fr}}.`,
+    ['other nations dey ask', 'other nations are asking'], ['níbo ni Ọlọ́run wọn wà', 'where is their God'], ['warum fragen die Völker', 'why do the nations ask'], ['lamah yomru hagoyim ayeh na Eloheihem', 'why should the nations say, where is their God'], [['fr', 'où est leur Dieu maintenant', 'where is their God now']]),
+  row(`{{he}}—our God is {{yo}} and {{pcm}}; {{de}}. No cap, heaven is no limit on what he wills to do. {{fr}}.`,
+    ['God do wetin please am', 'God does what pleases him'], ['ní ọ̀run tí ó ga', 'in the high heavens'], ['alles tun was ihm gefällt', 'do everything that pleases him'], ['veEloheinu vashamayim kol asher chafetz asah', 'our God is in heaven and does all he pleases'], [['fr', 'il fait tout ce qui lui plaît', 'he does all that pleases him']]),
+  row(`{{he}}—{{pcm}} shape {{yo}} and {{de}}. Hold up, those idols are silver and gold produced by human hands. {{fr}}.`,
+    ['people hand make idols', 'human hands make the idols'], ['fàdákà àti wúrà tí wọ́n ní', 'the silver and gold they have'], ['von menschlichen Händen gemacht', 'made by human hands'], ['atzabeihem kesef vezahav maaseh yedei adam', 'their idols are silver and gold made by human hands'], [['fr', 'ouvrages des mains humaines', 'works of human hands']]),
+  row(`{{he}}—{{pcm}} have {{yo}} but {{de}}. Seriously, mouths cannot speak and eyes cannot see. {{ig}}.`,
+    ['idol mouth no fit talk', 'the idol’s mouth cannot speak'], ['ojú tí kò ríran', 'eyes that do not see'], ['Augen sehen dennoch nicht', 'eyes still do not see'], ['peh lahem velo yedaberu einayim lahem velo yiru', 'they have mouths but do not speak, eyes but do not see'], [['ig', 'ọnụ dị ha ma ha anaghị ekwu', 'they have mouths but do not speak']]),
+  row(`{{he}}—{{pcm}} stay {{yo}}; {{de}} cannot smell either. Hold up, carved ears and noses have no life in them. {{ig}}.`,
+    ['idol ear no hear', 'the idol’s ear does not hear'], ['etí tí kò gbọ́ràn', 'ears that do not hear'], ['Nasen riechen überhaupt nichts', 'noses smell nothing at all'], ['oznayim lahem velo yishmau af lahem velo yerichun', 'they have ears but do not hear and noses but do not smell'], [['ig', 'ntị ha anaghị anụ olu', 'their ears hear no voice']]),
+  row(`{{he}}—{{pcm}} cannot {{yo}}; {{de}} cannot walk, and their throats make no sound. Seriously, even the sculpted body cannot act. {{ig}}.`,
+    ['idol hands no touch', 'the idol’s hands do not touch'], ['ọwọ́ tí kò lè mú', 'hands that cannot grasp'], ['Füße können nicht gehen', 'feet cannot walk'], ['yedeihem velo yemishun ragleihem velo yehalekhu', 'their hands cannot feel and feet cannot walk'], [['ig', 'olu adịghị n akpịrị ha', 'there is no voice in their throat']]),
+  row(`{{he}}—{{pcm}} become {{yo}}, and {{de}} share that likeness. No cap, putting trust in an idol makes its maker like it. {{ig}}.`,
+    ['idol makers become like idols', 'idol makers become like the idols'], ['àwọn tí ń gbẹ́kẹ̀lé wọn', 'those trusting in them'], ['ihnen werden sie gleich', 'they become like them'], ['kemohem yihyu oseihem kol asher boteach bahem', 'those making and trusting idols become like them'], [['ig', 'ndị tụkwasịrị ha obi yiri ha', 'those trusting them become like them']]),
+  row(`{{he}}—Israel, {{pcm}} in {{yo}}; {{de}}. For real, the LORD is your help and shield. {{ha}}.`,
+    ['Israel trust the Lord', 'Israel, trust the LORD'], ['Olúwa tó ń ràn ọ́ lọ́wọ́', 'the LORD who helps you'], ['Hilfe und schützender Schild', 'help and a protective shield'], ['Yisrael betach baAdonai ezram umaginam hu', 'Israel, trust the LORD; he is their help and shield'], [['ha', 'Isra ila ka dogara ga Ubangiji', 'Israel, trust the LORD']]),
+  row(`{{he}}—house of Aaron, {{pcm}} in {{yo}}; {{de}}. For real, the LORD is your help and shield too. {{ha}}.`,
+    ['Aaron family trust God', 'Aaron’s family trusts God'], ['Olúwa tó ń dáàbò bò wọ́n', 'the LORD who protects them'], ['Hilfe und schützender Schild', 'help and a protective shield'], ['beit Aharon bitchu baAdonai ezram umaginam hu', 'house of Aaron, trust the LORD; he is their help and shield'], [['ha', 'gidan Haruna ku dogara gare shi', 'house of Aaron, trust in him']]),
+  row(`{{he}}—you who {{pcm}}, {{yo}}; {{de}}. No cap, the LORD is help and shield for everyone who fears him. {{ha}}.`,
+    ['fear God for real', 'revere God sincerely'], ['ẹ gbẹ́kẹ̀lé Olúwa pátápátá', 'trust the LORD completely'], ['eure Hilfe und euer Schild', 'your help and your shield'], ['yirei Adonai bitchu baAdonai ezram umaginam hu', 'those fearing the LORD, trust him; he is their help and shield'], [['ha', 'masu tsoron Ubangiji ku dogara', 'those fearing the LORD, trust him']]),
+  row(`{{he}}—{{pcm}} holds {{yo}} in mind; {{de}} flows to Israel and Aaron's houses. For real, the LORD remembers and blesses us. {{ha}}.`,
+    ['God remember all of us', 'God remembers all of us'], ['ilé Ísírẹ́lì àti ti Áárónì', 'the houses of Israel and Aaron'], ['er segnet beide Häuser', 'he blesses both houses'], ['Adonai zecharanu yevarekh yevarekh et beit Yisrael', 'the LORD remembers us and blesses the house of Israel'], [['ha', 'ya albarkaci gidan Haruna', 'he blesses the house of Aaron']]),
+  row(`{{he}}—{{pcm}} reaches {{yo}} and {{de}} alike. No cap, everyone who fears the LORD receives his blessing. {{jam}}.`,
+    ['God bless people wey fear', 'God blesses people who revere him'], ['àwọn kékeré àti ńlá', 'the small and the great'], ['die Kleinen und Großen', 'the little and the great'], ['yevarekh yirei Adonai haketanim im hagedolim', 'he blesses those fearing the LORD, small and great'], [['jam', 'small an big get blessing', 'small and great receive blessing']]),
+  row(`{{he}}—{{pcm}} grow {{yo}}; {{de}} share the increase. For real, the LORD multiply you and your children more and more. {{jam}}.`,
+    ['Lord make una increase', 'the LORD makes you increase'], ['ìwọ àti àwọn ọmọ rẹ', 'you and your children'], ['immer weiter zahlreicher werden', 'keep becoming more numerous'], ['yosef Adonai aleikhem aleikhem veal beneikhem', 'may the LORD increase you and your children'], [['jam', 'yuh an pickney multiply', 'you and your children multiply']]),
+  row(`{{he}}—{{pcm}} from {{yo}}, the Maker of {{de}}. No cap, the LORD's blessing rests on you. {{jam}}.`,
+    ['una blessed by Lord', 'you are blessed by the LORD'], ['Olúwa tí ó dá wa', 'the LORD who made us'], ['Himmel und Erde geschaffen', 'created heaven and earth'], ['berukhim atem laAdonai oseh shamayim vaaretz', 'you are blessed by the LORD, maker of heaven and earth'], [['jam', 'di Maker bless una', 'the Maker blesses you']]),
+  row(`{{he}}—{{pcm}} belong to the LORD, but {{yo}} he gave to {{de}}. Seriously, heaven is his, and earth is humanity's entrusted place. {{jam}}.`,
+    ['heaven belong to God', 'the heavens belong to God'], ['ilẹ̀ ayé tí ó fúnni', 'the earth that he gave'], ['den Kindern der Menschen', 'to the children of humanity'], ['hashamayim shamayim laAdonai vehaaretz natan livnei adam', 'the heavens are the LORD’s but he gave earth to humankind'], [['jam', 'earth God give people', 'God gave earth to people']]),
+  row(`{{he}}—{{pcm}} cannot {{yo}}; {{de}} holds those who descend. Seriously, the dead do not praise the LORD in that silence. {{es}}.`,
+    ['dead people no praise God', 'dead people do not praise God'], ['ìyìn Olúwa nínú ìdákẹ́jẹ', 'praise of the LORD in silence'], ['wer ins Schweigen hinabsteigt', 'one who goes down into silence'], ['lo hametim yehalelu Yah velo kol yordei dumah', 'the dead do not praise the LORD, nor those descending to silence'], [['es', 'los muertos no alaban', 'the dead do not praise']]),
+  row(`{{he}}—but {{pcm}} will {{yo}} from {{de}}. Praise the LORD! For real, our living voices will bless him forever. {{sw}}.`,
+    ['we go bless the Lord', 'we will bless the LORD'], ['orúkọ Olúwa ní ìyìn', 'the LORD’s name in praise'], ['jetzt an bis in Ewigkeit', 'from now into eternity'], ['vaanachnu nevarekh Yah meatah vead olam halelu Yah', 'we will bless the LORD from now forever; praise the LORD'], [['sw', 'tutamsifu Bwana milele yote', 'we will praise the LORD forever']]),
+];
+
+writePsalmsDraft(115, rows, 'saved local Chapter 115.txt');

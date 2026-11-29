@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "provisional_owner_authorized",
-  "authorization": "Owner directed one aggregate live release in the 2026-11-29 Codex chat, explicitly allowing pending editorial and visual reviews.",
+  "authorization": "Owner directed one aggregate live release in the 2026-11-29 Codex chat, explicitly allowing pending editorial and visual reviews. Owner separately directed a Psalms 50–150 aggregate release on 2026-11-29.",
   "pending": [
     "independent verse voice",
     "Scripture meaning",
@@ -1107,6 +1107,713 @@
       "verses": 38,
       "glosses": 173,
       "sha256": "59535bf5f33c3bbbf4341fc71f4fc14dd74ab9c6519cb3bf97c6ae09daa68961"
+    },
+    {
+      "book": "PSA",
+      "chapter": 50,
+      "verses": 23,
+      "glosses": 115,
+      "sha256": "e617469f34ed8efef5cc5cb5df757c3aa4cd9259ed7eeae5c027e1013a231d81"
+    },
+    {
+      "book": "PSA",
+      "chapter": 51,
+      "verses": 19,
+      "glosses": 94,
+      "sha256": "3111c6bd2ddba7c943fcd389a823f9a3a4d2102091c6be564eeec0d4299ed2fc"
+    },
+    {
+      "book": "PSA",
+      "chapter": 52,
+      "verses": 9,
+      "glosses": 54,
+      "sha256": "c2e53e122a9c31697642e26132fbadb1857fef67cf0360c68f977728c17beea1"
+    },
+    {
+      "book": "PSA",
+      "chapter": 53,
+      "verses": 6,
+      "glosses": 42,
+      "sha256": "48819af7658f98da73df514e56e546880afa8cb2aba5d194feb5adb30ea0c706"
+    },
+    {
+      "book": "PSA",
+      "chapter": 54,
+      "verses": 7,
+      "glosses": 49,
+      "sha256": "af4510defd72e3cfb2cee27786e6831a4fb01a13890c81405ed85c71e7f7ce8d"
+    },
+    {
+      "book": "PSA",
+      "chapter": 55,
+      "verses": 23,
+      "glosses": 161,
+      "sha256": "cf0ea8b316d8a2b0ba5d482377bf6c0ce52797f32d90760865a4a76a14effd39"
+    },
+    {
+      "book": "PSA",
+      "chapter": 56,
+      "verses": 13,
+      "glosses": 91,
+      "sha256": "5975c2eff04254b96c3958172bb315227b3883297d71db5d615d5f1fad6cc483"
+    },
+    {
+      "book": "PSA",
+      "chapter": 57,
+      "verses": 11,
+      "glosses": 77,
+      "sha256": "c694fd950f50dee04eb0a9c89933741bfbd23483e6c8e4dcb3c9ea04c2711df6"
+    },
+    {
+      "book": "PSA",
+      "chapter": 58,
+      "verses": 11,
+      "glosses": 77,
+      "sha256": "bfafa68a3b096e312572093c5064ca6946a53e61fe8cb74cb682a6f05080a513"
+    },
+    {
+      "book": "PSA",
+      "chapter": 59,
+      "verses": 17,
+      "glosses": 119,
+      "sha256": "96fc81a44c74b4b171df9100bcaed0ed3b317d2b1fa041cd9f1591d4d2649a82"
+    },
+    {
+      "book": "PSA",
+      "chapter": 60,
+      "verses": 12,
+      "glosses": 84,
+      "sha256": "aaea4f51988e8dffe29726ad1c9c80a0604553428135651e15e3311e89350bb1"
+    },
+    {
+      "book": "PSA",
+      "chapter": 61,
+      "verses": 8,
+      "glosses": 50,
+      "sha256": "5acd98de3415eba76a0b39af9afd2a4d8c63f23a55e13c765bbeca79728674cf"
+    },
+    {
+      "book": "PSA",
+      "chapter": 62,
+      "verses": 12,
+      "glosses": 66,
+      "sha256": "03c7aa9bd6b607de6954065269bcaf29d951403bb8a6d4406e863abd77d87aa7"
+    },
+    {
+      "book": "PSA",
+      "chapter": 63,
+      "verses": 11,
+      "glosses": 64,
+      "sha256": "6e11c07889a95de5348c34e5b03437f3b55f97bd4049317db72cd5860d59bf88"
+    },
+    {
+      "book": "PSA",
+      "chapter": 64,
+      "verses": 10,
+      "glosses": 58,
+      "sha256": "27c542e586218ff772af587e5c40d322ba1a147837d32fb17e2ed7e1683ebbc3"
+    },
+    {
+      "book": "PSA",
+      "chapter": 65,
+      "verses": 13,
+      "glosses": 70,
+      "sha256": "8706a26305d4a8bbe574ef5328c82e8bb4e0c5f5a5586b886e66e33622fcad16"
+    },
+    {
+      "book": "PSA",
+      "chapter": 66,
+      "verses": 20,
+      "glosses": 98,
+      "sha256": "683060f1ddabcdf1434c1c4edce1f3552e7c5d89f97c6ae2f67af17a0cdf82a6"
+    },
+    {
+      "book": "PSA",
+      "chapter": 67,
+      "verses": 7,
+      "glosses": 46,
+      "sha256": "8894f003b69810d139f4b6715f880bd38eb023a857a5f05e2a87a2052462ad96"
+    },
+    {
+      "book": "PSA",
+      "chapter": 68,
+      "verses": 35,
+      "glosses": 158,
+      "sha256": "aadba6d7f5a088f49608d3c27b841b95ef9c05f7a067dbe08eb71ffc2e65b491"
+    },
+    {
+      "book": "PSA",
+      "chapter": 69,
+      "verses": 36,
+      "glosses": 162,
+      "sha256": "27e4e9f720f187877ed152b00c30cac8af7798962d39141b3656dbddf360b8f1"
+    },
+    {
+      "book": "PSA",
+      "chapter": 70,
+      "verses": 5,
+      "glosses": 38,
+      "sha256": "1062e60caddcf90c12c9039b5dfb4935198da060d879f35572ff5200c11e67db"
+    },
+    {
+      "book": "PSA",
+      "chapter": 71,
+      "verses": 24,
+      "glosses": 114,
+      "sha256": "4d1f10aac35fda962285e54fb0aed0a8cfcb92e412ecb4c94fd886e8675b132d"
+    },
+    {
+      "book": "PSA",
+      "chapter": 72,
+      "verses": 20,
+      "glosses": 98,
+      "sha256": "b8f93e472b5d03b789ee3de219b992a7a5984500559d2ed5dd9696685657ec4e"
+    },
+    {
+      "book": "PSA",
+      "chapter": 73,
+      "verses": 28,
+      "glosses": 130,
+      "sha256": "63394cb26163277a8f12bc3907219b95e384cb8d04bc94809a1a5db3d91038f9"
+    },
+    {
+      "book": "PSA",
+      "chapter": 74,
+      "verses": 23,
+      "glosses": 110,
+      "sha256": "3db299d7707cc838d81a63bb58606da5d86d3df92b68f6bdcaa843b9e7217744"
+    },
+    {
+      "book": "PSA",
+      "chapter": 75,
+      "verses": 10,
+      "glosses": 58,
+      "sha256": "688ead5bb966788728bb3ab1f3d86881ba9259f52e23c024dbd133d0dba7fd57"
+    },
+    {
+      "book": "PSA",
+      "chapter": 76,
+      "verses": 12,
+      "glosses": 66,
+      "sha256": "7c1e0613bfab7984ea2d8f60d15435ed56c81454475aa90f0891d156e8202ee7"
+    },
+    {
+      "book": "PSA",
+      "chapter": 77,
+      "verses": 20,
+      "glosses": 98,
+      "sha256": "f0e5d92937c2adc3429536f549851f4bb1ebe101edbb3f267554fffc99539e97"
+    },
+    {
+      "book": "PSA",
+      "chapter": 78,
+      "verses": 72,
+      "glosses": 306,
+      "sha256": "7bc4c414f1d3d3d351b971d967612c8a1be220f541e3cf9f3d51aac53706401b"
+    },
+    {
+      "book": "PSA",
+      "chapter": 79,
+      "verses": 13,
+      "glosses": 70,
+      "sha256": "1e050b712637207c7122d56821dd3704b4178bf02d13a0155d6d2d3f42614646"
+    },
+    {
+      "book": "PSA",
+      "chapter": 80,
+      "verses": 19,
+      "glosses": 94,
+      "sha256": "d8169339f429d4bbea7372802dc8cf8f19734dc1d2449b04cdd2447f9e281e8e"
+    },
+    {
+      "book": "PSA",
+      "chapter": 81,
+      "verses": 16,
+      "glosses": 82,
+      "sha256": "207e8776462c207befde6e65f6f57cc8f17ac5811fe5f1fc0f9e4ea5343f5e56"
+    },
+    {
+      "book": "PSA",
+      "chapter": 82,
+      "verses": 8,
+      "glosses": 50,
+      "sha256": "adecc4eb61c4b036bd50400f4fa304a9dcde670530951fd9b9025207afbea7d3"
+    },
+    {
+      "book": "PSA",
+      "chapter": 83,
+      "verses": 18,
+      "glosses": 90,
+      "sha256": "337de8727abedfc2a5d00e734327891afe01bd1db3d54fba1c215196a1e77de8"
+    },
+    {
+      "book": "PSA",
+      "chapter": 84,
+      "verses": 12,
+      "glosses": 66,
+      "sha256": "7d94016727982d194b063a28838d3fcfca7081674a41118d7ed3d226f44e9d2f"
+    },
+    {
+      "book": "PSA",
+      "chapter": 85,
+      "verses": 13,
+      "glosses": 70,
+      "sha256": "487bc4ac1bcf2fffd23f61d2bd91839e21452d18a5942606ec17dcae9f5164eb"
+    },
+    {
+      "book": "PSA",
+      "chapter": 86,
+      "verses": 17,
+      "glosses": 86,
+      "sha256": "a89d88b0049cb42e755b61d66b48f6fbd99bbae1e7c7557a5011d7265d2da1b2"
+    },
+    {
+      "book": "PSA",
+      "chapter": 87,
+      "verses": 7,
+      "glosses": 49,
+      "sha256": "d95d083d1339ab1ec09ed793e6e2e3af1a6e0f8a4ccf8f9ae7c4eef09d1a9bcb"
+    },
+    {
+      "book": "PSA",
+      "chapter": 88,
+      "verses": 18,
+      "glosses": 90,
+      "sha256": "7d9a399f2c42bf187373db55de34886f384f0d16de78bd32d2e50f8ac50e8133"
+    },
+    {
+      "book": "PSA",
+      "chapter": 89,
+      "verses": 52,
+      "glosses": 226,
+      "sha256": "14fbf42ead9a1bfd820765ecc58c9a68d5e8e82ab5f503f9f811865431731892"
+    },
+    {
+      "book": "PSA",
+      "chapter": 90,
+      "verses": 17,
+      "glosses": 86,
+      "sha256": "d2c78d7ae88b374e8bcbbab1c90bdc016cb5d50f9eec0367882fa8601e4515b9"
+    },
+    {
+      "book": "PSA",
+      "chapter": 91,
+      "verses": 16,
+      "glosses": 82,
+      "sha256": "02dff097dd383082da9b2cafdd28334dd18fdc23776b79ac305a894c191b91cb"
+    },
+    {
+      "book": "PSA",
+      "chapter": 92,
+      "verses": 15,
+      "glosses": 78,
+      "sha256": "8d7308c1e5f07e89738675a21cb747cd87d1979cff62d5ff52952577cf1564bf"
+    },
+    {
+      "book": "PSA",
+      "chapter": 93,
+      "verses": 5,
+      "glosses": 38,
+      "sha256": "4d2a01b3ec4f0b3f96a47c317d1af39589473b20c31a2c9282e90c0a5b978881"
+    },
+    {
+      "book": "PSA",
+      "chapter": 94,
+      "verses": 23,
+      "glosses": 122,
+      "sha256": "50f38a7eb9cee235a16c125816f0ab36738548608c278e4e076334b2ed595a9a"
+    },
+    {
+      "book": "PSA",
+      "chapter": 95,
+      "verses": 11,
+      "glosses": 62,
+      "sha256": "b56485c2d55b513bda54c4807c79ead6c14aa4e3bd738736b65990f600d48b1f"
+    },
+    {
+      "book": "PSA",
+      "chapter": 96,
+      "verses": 13,
+      "glosses": 70,
+      "sha256": "783051806423112e0d764c864fd9bd5c081133a2e14efa530e5667bd33bf4d2c"
+    },
+    {
+      "book": "PSA",
+      "chapter": 97,
+      "verses": 12,
+      "glosses": 66,
+      "sha256": "d0a71ac52a4bdd7db30bacc22e5072939b9330985c65337ec848ece5e7186184"
+    },
+    {
+      "book": "PSA",
+      "chapter": 98,
+      "verses": 9,
+      "glosses": 56,
+      "sha256": "6fd8cb4ae40c967b1d8e5f94d9bf3df69938d8933bab8c6d19b534b9a5832c06"
+    },
+    {
+      "book": "PSA",
+      "chapter": 99,
+      "verses": 9,
+      "glosses": 55,
+      "sha256": "41b3deb2cbe808881ffe6e6188986d01a70cbf9c14a17205bd2a2a8e121f0728"
+    },
+    {
+      "book": "PSA",
+      "chapter": 100,
+      "verses": 5,
+      "glosses": 42,
+      "sha256": "f3592e425879925871fdf82d2937645d991501bb1b996caeb847c75b4a23b486"
+    },
+    {
+      "book": "PSA",
+      "chapter": 101,
+      "verses": 8,
+      "glosses": 50,
+      "sha256": "8d4fe0c7e9dccfa097055eaae5acfb375025661e9152ccea7c69ef35f1c6467c"
+    },
+    {
+      "book": "PSA",
+      "chapter": 102,
+      "verses": 28,
+      "glosses": 142,
+      "sha256": "37218217ca874366a1d926a44c287c5d651da05423a8a0d5f7d1c69ed0a6564b"
+    },
+    {
+      "book": "PSA",
+      "chapter": 103,
+      "verses": 22,
+      "glosses": 112,
+      "sha256": "5d10bf604fa96e5b8cb8ce40bc48dc78677b617ffbf6ec734bcc5431c21ab325"
+    },
+    {
+      "book": "PSA",
+      "chapter": 104,
+      "verses": 35,
+      "glosses": 178,
+      "sha256": "f430aa2370f49d7b2368664bc91d9e8fabdde8653caae14f49daf0d8bf68356d"
+    },
+    {
+      "book": "PSA",
+      "chapter": 105,
+      "verses": 45,
+      "glosses": 198,
+      "sha256": "48f8251d8abcd415313901f157f3e75291bb7ddab944af26e0f103d525e1976a"
+    },
+    {
+      "book": "PSA",
+      "chapter": 106,
+      "verses": 48,
+      "glosses": 210,
+      "sha256": "b56353bc557d107b6cc0104ba027f3be7caeb41b1ba53b6885fce2bc2d9443d5"
+    },
+    {
+      "book": "PSA",
+      "chapter": 107,
+      "verses": 43,
+      "glosses": 190,
+      "sha256": "7ca4c619d5903461e64219a81d4160b01d22c9549df8cf7168641e70456b33f7"
+    },
+    {
+      "book": "PSA",
+      "chapter": 108,
+      "verses": 13,
+      "glosses": 70,
+      "sha256": "807ec676951fa80c961cf64ad4e8825f643eb09c72fa8aa0bf9c94a8a39e86da"
+    },
+    {
+      "book": "PSA",
+      "chapter": 109,
+      "verses": 31,
+      "glosses": 142,
+      "sha256": "8a372c85203474ad4f04de8a806718e6c6abb8d66fe8dd31783f5da8cc91daf8"
+    },
+    {
+      "book": "PSA",
+      "chapter": 110,
+      "verses": 7,
+      "glosses": 46,
+      "sha256": "8fe2a87f1a3b2fafc5cdd1166ba61f70d8dde1e80ea7eb148ccbd337e6e6949a"
+    },
+    {
+      "book": "PSA",
+      "chapter": 111,
+      "verses": 10,
+      "glosses": 60,
+      "sha256": "ed094c5965f3877c184ff2fbc6c85fc544a58b232d4a431aa10b7cb828f7e066"
+    },
+    {
+      "book": "PSA",
+      "chapter": 112,
+      "verses": 10,
+      "glosses": 60,
+      "sha256": "48aa5d6b3239c0ccd9880fbb8a9a73d3e47cc70b9210dda3d1db4aa9a8324efb"
+    },
+    {
+      "book": "PSA",
+      "chapter": 113,
+      "verses": 9,
+      "glosses": 56,
+      "sha256": "640468d36fbc1eeac85a5d73434409c7e52f87607619046c09dd2c5fe1a673e8"
+    },
+    {
+      "book": "PSA",
+      "chapter": 114,
+      "verses": 8,
+      "glosses": 50,
+      "sha256": "15872427d321c5040fcc30778312e7fdbbf1c549f95cb6cb748912589e18466e"
+    },
+    {
+      "book": "PSA",
+      "chapter": 115,
+      "verses": 18,
+      "glosses": 90,
+      "sha256": "334135b6cf43d684182d3509592f94e027b25c4f4cd97159cf50c2ff19a66846"
+    },
+    {
+      "book": "PSA",
+      "chapter": 116,
+      "verses": 19,
+      "glosses": 95,
+      "sha256": "b8be693e79c8c8192695a81fdac2151bb935128b91bb7fe1abb7851a0c0c440c"
+    },
+    {
+      "book": "PSA",
+      "chapter": 117,
+      "verses": 2,
+      "glosses": 26,
+      "sha256": "9bd52417d6dce6f24cf2df5d20704d5d047b875c4c102df5d4113b530a23c908"
+    },
+    {
+      "book": "PSA",
+      "chapter": 118,
+      "verses": 29,
+      "glosses": 134,
+      "sha256": "f35526067b471ced8a035da06212dca38acf2ab59497d4b0862bbcb23ceea6a1"
+    },
+    {
+      "book": "PSA",
+      "chapter": 119,
+      "verses": 176,
+      "glosses": 882,
+      "sha256": "15cd920c8108a8b2261cfbe33d9da75d75ffb70d18dfaf245f09dcc0efd8fa63"
+    },
+    {
+      "book": "PSA",
+      "chapter": 120,
+      "verses": 7,
+      "glosses": 46,
+      "sha256": "76c0ef12d9bfba18e1ea94f7240b89dec9fd4c0a8bd07ebf83046a4e0898f2e7"
+    },
+    {
+      "book": "PSA",
+      "chapter": 121,
+      "verses": 8,
+      "glosses": 50,
+      "sha256": "136b4a619429a7a490e062d0917924f543fa019a36a8a485df32126bebdc01cd"
+    },
+    {
+      "book": "PSA",
+      "chapter": 122,
+      "verses": 9,
+      "glosses": 54,
+      "sha256": "1bab1b8d868f9019b6312dd790e2f55f6ee59aff0a91729bcf297dee189e2057"
+    },
+    {
+      "book": "PSA",
+      "chapter": 123,
+      "verses": 4,
+      "glosses": 34,
+      "sha256": "979508c681b6b7968dea19c9aa030f56b5dc44c7a554c7490200458df5c85cf3"
+    },
+    {
+      "book": "PSA",
+      "chapter": 124,
+      "verses": 8,
+      "glosses": 50,
+      "sha256": "520e34c0d249fb083d4fce2c263a8393bc1d83149323b905c4c1ba79bb0aa3cd"
+    },
+    {
+      "book": "PSA",
+      "chapter": 125,
+      "verses": 5,
+      "glosses": 38,
+      "sha256": "e2bd38a87f01cf4fc374caca37d93f1a146b764e99934e6ae6a673adb3740102"
+    },
+    {
+      "book": "PSA",
+      "chapter": 126,
+      "verses": 6,
+      "glosses": 42,
+      "sha256": "81d61d64dec9481663f3718c20cd645f114f2ad7a7063b75db68e75ccd902417"
+    },
+    {
+      "book": "PSA",
+      "chapter": 127,
+      "verses": 5,
+      "glosses": 38,
+      "sha256": "9c51ec883f959249e8dee9e722c3ead88e0cdc1c80c0fa591763802c76feaf4b"
+    },
+    {
+      "book": "PSA",
+      "chapter": 128,
+      "verses": 6,
+      "glosses": 42,
+      "sha256": "57c9d8a9612719da69b9648655c5617462a8aee1345c961949119f1f78dd0ca0"
+    },
+    {
+      "book": "PSA",
+      "chapter": 129,
+      "verses": 8,
+      "glosses": 50,
+      "sha256": "0b819d72176b1deb3242879985f708304ebcce3346def96ac6aaa1ef369c6082"
+    },
+    {
+      "book": "PSA",
+      "chapter": 130,
+      "verses": 8,
+      "glosses": 50,
+      "sha256": "220a87a2aa6c19ff6e4716196b5d452e43c6c29b6ea87e413a75b1df58dda929"
+    },
+    {
+      "book": "PSA",
+      "chapter": 131,
+      "verses": 3,
+      "glosses": 30,
+      "sha256": "0ff9194097ea30d77723357affdc14f64c0356eb71cac2e386df844e3f8c9eb3"
+    },
+    {
+      "book": "PSA",
+      "chapter": 132,
+      "verses": 18,
+      "glosses": 90,
+      "sha256": "91534b3687f61fa70a5ba2813cb31afb9a1799b4c7ac55f6b212b9cc2fc8bd43"
+    },
+    {
+      "book": "PSA",
+      "chapter": 133,
+      "verses": 3,
+      "glosses": 30,
+      "sha256": "655b26db218d91478bbd692c615d085e25ca1620332dd352ce8b54d1d12cb510"
+    },
+    {
+      "book": "PSA",
+      "chapter": 134,
+      "verses": 3,
+      "glosses": 30,
+      "sha256": "bd91d8da0fcf7c3d538d678618e317e1715923c5ef7e6b7e8440f09a7d9cac1f"
+    },
+    {
+      "book": "PSA",
+      "chapter": 135,
+      "verses": 21,
+      "glosses": 102,
+      "sha256": "96e1006b41b68117f3faf238540c3fe78fe2516de451f182e81c9c558a1ad236"
+    },
+    {
+      "book": "PSA",
+      "chapter": 136,
+      "verses": 26,
+      "glosses": 122,
+      "sha256": "a23dbbc3c3e834c443cb774c04093688a8a40579f9764af5acfdda226591766b"
+    },
+    {
+      "book": "PSA",
+      "chapter": 137,
+      "verses": 9,
+      "glosses": 54,
+      "sha256": "5de67d1455ae76be2e6d969e19c2ddcb1652f392aa6e318e2d548a3861460835"
+    },
+    {
+      "book": "PSA",
+      "chapter": 138,
+      "verses": 8,
+      "glosses": 50,
+      "sha256": "118c4199949d6df9992f20ce4ae88f97a729aa0aafbacbf6ded904eb212c09e8"
+    },
+    {
+      "book": "PSA",
+      "chapter": 139,
+      "verses": 24,
+      "glosses": 114,
+      "sha256": "f4371434fbde58d8aff1551e9ee6864759aed1cc43bf0321d11d941765148c52"
+    },
+    {
+      "book": "PSA",
+      "chapter": 140,
+      "verses": 13,
+      "glosses": 70,
+      "sha256": "b2b3fcca12fd5c8fb511856d77fa55281455e57a5738dcafe1b6f8263d973513"
+    },
+    {
+      "book": "PSA",
+      "chapter": 141,
+      "verses": 10,
+      "glosses": 58,
+      "sha256": "63ecfe2ecdea92ea79c3dd0fb7b02934d4b2dd76a709c53a3bc4e02be7f9d787"
+    },
+    {
+      "book": "PSA",
+      "chapter": 142,
+      "verses": 7,
+      "glosses": 46,
+      "sha256": "a00040b7d63be246feb3f5dc808d539be4a367c0973df05dc088f0c9e9e53532"
+    },
+    {
+      "book": "PSA",
+      "chapter": 143,
+      "verses": 12,
+      "glosses": 66,
+      "sha256": "433cafe520c1d8a725e3d1af8e8110b098003923cc58f102c82a737337575eae"
+    },
+    {
+      "book": "PSA",
+      "chapter": 144,
+      "verses": 15,
+      "glosses": 78,
+      "sha256": "5f6149222f93619474b2746e3713e9300d75a9ebef3fee5513ec4246d32e8af9"
+    },
+    {
+      "book": "PSA",
+      "chapter": 145,
+      "verses": 21,
+      "glosses": 107,
+      "sha256": "68a08eec0bdbb840437c0f322c5e8fd7b018629c8a8d2cd5fc26690ac18374f0"
+    },
+    {
+      "book": "PSA",
+      "chapter": 146,
+      "verses": 10,
+      "glosses": 58,
+      "sha256": "2b948d2a5c9f1c770a77554cb183035de277a75872b51f0ae1e7e97c9c02d883"
+    },
+    {
+      "book": "PSA",
+      "chapter": 147,
+      "verses": 20,
+      "glosses": 103,
+      "sha256": "437063ce807d1a9338da741e0b50aa6fd4c822fbb1707d63c216cc68b48494bb"
+    },
+    {
+      "book": "PSA",
+      "chapter": 148,
+      "verses": 14,
+      "glosses": 74,
+      "sha256": "d9043171b932bfe71cec4ad31ee2e64d06ac8d06e18d3753d3bb002b67b5ae38"
+    },
+    {
+      "book": "PSA",
+      "chapter": 149,
+      "verses": 9,
+      "glosses": 56,
+      "sha256": "7f2badf1c2cd2b15492cd0341b4bf32a769f689dc83bc1418498b1ba09067057"
+    },
+    {
+      "book": "PSA",
+      "chapter": 150,
+      "verses": 6,
+      "glosses": 50,
+      "sha256": "f5f496efd689a659caeed8a7b58acd3366090c34059cbd58b1110174c4d17614"
     }
   ]
 }

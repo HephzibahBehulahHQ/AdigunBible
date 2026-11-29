@@ -1,0 +1,48 @@
+import { writePsalmsDraft } from './draft-local-psalms-common.mjs';
+
+const row = (text, pcm, yo, de, he, extra = []) => ({
+  text,
+  sw: [['pcm', ...pcm], ['yo', ...yo], ['de', ...de], ['he', ...he], ...extra],
+});
+const rows = [
+  row(`{{he}}—I {{pcm}} because {{yo}}; {{de}} reached him. For real, the LORD heard my voice when I pleaded. {{fr}}.`,
+    ['love the Lord plenty', 'love the LORD deeply'], ['ó gbọ́ ohùn mi', 'he heard my voice'], ['mein Flehen erreichte ihn', 'my plea reached him'], ['ahavti ki yishma Adonai et koli tachanunai', 'I love the LORD because he heard my voice and pleas'], [['fr', 'il a entendu ma supplication', 'he heard my plea']]),
+  row(`{{he}}—{{pcm}} toward me; {{yo}} I will {{de}}. No cap, as long as I live, I will call on him. {{fr}}.`,
+    ['God bend ear for me', 'God bent his ear to me'], ['ní gbogbo ọjọ́ ayé mi', 'all the days of my life'], ['ihn immer wieder anrufen', 'call on him again and again'], ['ki hitah ozno li uveyamai ekra', 'he inclined his ear to me, so I will call all my days'], [['fr', 'je l appellerai toute ma vie', 'I will call on him all my life']]),
+  row(`{{he}}—{{pcm}} boxed me in; {{yo}} got hold, and {{de}} found me. Seriously, death, the grave, trouble, and grief were all near. {{fr}}.`,
+    ['death sorrow surround me', 'death’s sorrow surrounded me'], ['ìrora ibojì dì mí mú', 'the grave’s pain seized me'], ['Not und Kummer fanden mich', 'trouble and sorrow found me'], ['afafuni chevlei mavet umetzarei sheol metzauni', 'death’s cords encircled me and Sheol’s pains found me'], [['fr', 'les liens de mort m entouraient', 'death’s cords surrounded me']]),
+  row(`{{he}}—from that place I {{pcm}}: “{{yo}}.” {{de}} was my plea. Lord, rescue my soul. {{fr}}.`,
+    ['call on the Lord', 'call on the LORD'], ['Olúwa gba ẹ̀mí mi là', 'LORD, save my soul'], ['bitte rette meine Seele', 'please save my soul'], ['uveshem Adonai ekra anna Adonai malta nafshi', 'I called on the LORD’s name: please rescue my soul'], [['fr', 'Seigneur délivre mon âme', 'LORD, deliver my soul']]),
+  row(`{{he}}—{{pcm}} is {{yo}}, and {{de}} too. For real, the LORD is gracious, just, and rich in mercy. {{ig}}.`,
+    ['God kind and just', 'God is kind and just'], ['Olúwa kún fún àánú', 'the LORD is full of mercy'], ['unser Gott ist barmherzig', 'our God is merciful'], ['chanun Adonai vetzadik veEloheinu merachem', 'the LORD is gracious and righteous; our God is merciful'], [['ig', 'Chineke anyị nwere obi ebere', 'our God has mercy']]),
+  row(`{{he}}—{{pcm}} was low, but {{yo}}; {{de}} keeps the simple safe. No cap, the LORD did not leave me there. {{ig}}.`,
+    ['I dey low down', 'I was brought low'], ['ó ràn mí lọ́wọ́', 'he helped me'], ['er behütet die Einfachen', 'he preserves the simple'], ['shomer petaim Adonai daloti veli yehoshia', 'the LORD guards the simple; I was low and he helped me'], [['ig', 'o nyeere m aka', 'he helped me']]),
+  row(`{{he}}—my soul, {{pcm}} to {{yo}}; {{de}} has been good to you. For real, go home to rest. {{ig}}.`,
+    ['return to your rest', 'return to your rest'], ['ìsinmi tí Ọlọ́run fún ọ', 'the rest God gave you'], ['der HERR war gütig', 'the LORD was gracious'], ['shuvi nafshi limnuchaykhi ki Adonai gamal alaykhi', 'return to rest, my soul, because the LORD has dealt generously'], [['ig', 'laghachi n izu ike gị', 'return to your rest']]),
+  row(`{{he}}—you {{pcm}} from {{yo}}, wiped {{de}}, and kept my feet from falling. Lord, every part of me knows that rescue. {{ig}}.`,
+    ['save my soul from death', 'save my soul from death'], ['ojú mi kúrò nínú ẹkún', 'my eyes away from tears'], ['meine Füße vor dem Sturz', 'my feet from falling'], ['ki chilatzta nafshi mimavet et eini min dimah', 'you delivered my soul from death and my eyes from tears'], [['ig', 'ụkwụ m agaghị ada', 'my feet will not fall']]),
+  row(`{{he}}—{{pcm}} before {{yo}} across {{de}}. For real, I will keep walking in the LORD's presence while I live. {{ha}}.`,
+    ['I go walk before God', 'I will walk before God'], ['iwájú Olúwa nígbà gbogbo', 'before the LORD always'], ['im Land der Lebenden', 'in the land of the living'], ['ethalekh lifnei Adonai beeretzot hachayim', 'I will walk before the LORD in the lands of the living'], [['ha', 'zan yi tafiya a gabansa', 'I will walk before him']]),
+  row(`{{he}}—{{pcm}} even while {{yo}} pressed hard; {{de}} came out of my mouth. Seriously, faith and affliction met in the same breath. {{ha}}.`,
+    ['I believe so I speak', 'I believed, so I spoke'], ['ìpọ́njú tó pọ̀ gan', 'the great affliction'], ['trotz schwerer Bedrängnis reden', 'speak despite severe affliction'], ['heemanti ki adaber ani aniti meod', 'I believed and spoke although greatly afflicted'], [['ha', 'na gaskata don haka na yi magana', 'I believed, so I spoke']]),
+  row(`{{he}}—{{pcm}} in my haste: “{{yo}}.” {{de}} was the fear behind it. Seriously, that was my rushed cry, not a calm verdict. {{ha}}.`,
+    ['I talk quick quick', 'I spoke in great haste'], ['gbogbo ènìyàn ni òpùrọ́', 'all people are liars'], ['aus meiner Hast heraus', 'out of my haste'], ['ani amarti bechofzi kol haadam kozev', 'I said in my haste, all people are liars'], [['ha', 'na ce cikin gaggawa', 'I said in haste']]),
+  row(`{{he}}—{{pcm}} back to the LORD for {{yo}}? {{de}} outruns my counting. For real, what can I give for all his benefits? {{ha}}.`,
+    ['wetin I fit give God', 'what can I give God'], ['oore gbogbo tí ó ṣe', 'all the good he has done'], ['seine Wohltaten sind zahlreich', 'his benefits are many'], ['mah ashiv laAdonai kol tagmulohi alai', 'what shall I return to the LORD for all his benefits to me'], [['ha', 'me zan mayar wa Ubangiji', 'what shall I return to the LORD']]),
+  row(`{{he}}—{{pcm}} lift {{yo}} and {{de}}. No cap, I will take salvation's cup and call on the LORD's name. {{ha}}; {{jam}}.`,
+    ['I go lift rescue cup', 'I will lift the cup of salvation'], ['ife ìgbàlà tó fún mi', 'the cup of salvation he gave me'], ['den Namen des HERRN anrufen', 'call on the LORD’s name'], ['kos yeshuot esa uveshem Adonai ekra', 'I will lift the cup of salvation and call on the LORD’s name'], [['ha', 'zan ɗaga ƙoƙon ceto', 'I will raise the cup of salvation'], ['jam', 'mi call pon di Lord', 'I call on the LORD']]),
+  row(`{{he}}—{{pcm}} before {{yo}}; {{de}} will hear my promise. For real, I will pay my vows to the LORD in public. {{jam}}.`,
+    ['I go pay my vows', 'I will fulfill my vows'], ['gbogbo àwọn ènìyàn rẹ̀', 'all his people'], ['vor allen öffentlich erfüllen', 'fulfill publicly before everyone'], ['nedarai laAdonai ashalem negdah na lechol amo', 'I will pay my vows to the LORD before all his people'], [['jam', 'mi fulfill vow before people', 'I fulfill my vow before the people']]),
+  row(`{{he}}—{{pcm}} of {{yo}} is {{de}} to the LORD. Seriously, the death of his faithful ones is never treated as nothing. {{jam}}.`,
+    ['death of God people precious', 'the death of God’s people is precious'], ['àwọn ẹni mímọ́ tirẹ̀', 'his holy ones'], ['kostbar in seinen Augen', 'precious in his eyes'], ['yakar beeinei Adonai hamavetah lachasidav', 'precious in the LORD’s sight is the death of his faithful ones'], [['jam', 'God see faithful death precious', 'God sees the faithful one’s death as precious']]),
+  row(`{{he}}—LORD, {{pcm}}, the child of {{yo}}; {{de}} are off me now. For real, you freed your own servant from bonds. {{jam}}.`,
+    ['I be your servant', 'I am your servant'], ['ọmọ ìránṣẹ́bìnrin rẹ̀ gan-an', 'child of your very own maidservant'], ['meine Fesseln hast du gelöst', 'you have loosened my bonds'], ['annah Adonai ki ani avdekha ben amatekha pitachta lemoserai', 'LORD, I am your servant, son of your maidservant; you loosened my bonds'], [['jam', 'yuh loose mi chains', 'you loosed my chains']]),
+  row(`{{he}}—{{pcm}} will bring {{yo}} and {{de}}. No cap, I will offer thanksgiving and call on the LORD's name. {{es}}.`,
+    ['I bring thanks offering', 'I bring a thanksgiving offering'], ['ẹbọ ọpẹ́ sí ọ', 'an offering of thanks to you'], ['seinen Namen laut anrufen', 'call on his name aloud'], ['lekha ezbach zevach todah uveshem Adonai ekra', 'I will offer a sacrifice of thanks and call on the LORD’s name'], [['es', 'ofreceré sacrificio de gratitud', 'I will offer a sacrifice of gratitude']]),
+  row(`{{he}}—{{pcm}} before {{yo}} again; {{de}} will witness it. For real, I will keep my vows to the LORD among his people. {{sw}}.`,
+    ['I go keep my vow', 'I will keep my vow'], ['gbogbo àwọn ènìyàn rẹ̀', 'all his people'], ['vor allen Menschen erfüllen', 'fulfill before all people'], ['nedarai laAdonai ashalem negdah na lechol amo', 'I will pay my vows to the LORD before all his people'], [['sw', 'nitazitimiza nadhiri zangu mbele yao', 'I will fulfill my vows before them']]),
+  row(`{{he}}—{{pcm}} in {{yo}}, inside {{de}}. Praise the LORD! For real, the thanksgiving belongs in his house in Jerusalem.`,
+    ['I stand for God court', 'I stand in God’s court'], ['àárín ìlú Jerúsálẹ́mù gan-an', 'the very middle of Jerusalem'], ['in den Höfen seines Hauses', 'in the courts of his house'], ['bechatzrot beit Adonai betokheki Yerushalayim halelu Yah', 'in the courts of the LORD’s house, in Jerusalem’s midst, praise the LORD']),
+];
+
+writePsalmsDraft(116, rows, 'saved local Chapter 116.txt');

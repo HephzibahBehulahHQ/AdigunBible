@@ -1,0 +1,11 @@
+# Psalm 67 — local draft evidence
+
+Status: **draft; editorial quality gate not passed**. Independent voice, meaning, native-language, hover, navigation, and visual review remain pending.
+
+- Source: existing local `Psalms/Chapter 67.txt`; seven source verses. No download.
+- Source-order verse data: `Chapter 67 - Verse Data.mjs` generated `Chapter 67 - Working Draft.md`. Compiler produced seven emoji-decorated verses and 46 hover glosses.
+- Strict voice heuristic: seven verses; `parallel=0`, `repeated-core-gloss=0`, `overused-core-phrase=0`, `main-prose-without-voice-cue=0`, `sparkle-heavy=0`.
+- **Editorial concern:** Psalm 67 is short and repeats praise. In verses 1–4 especially, the required ten-language mix causes several parallel translated clauses. The heuristic misses that. Rewrite these verses with distinct grammatical roles and verify natural speaker voice and contextual glosses before any release claim.
+- Reader data verifier: seven source/draft verses in order; 46 reader-matched glosses; per-verse Pidgin/Yoruba/German/Hebrew minimums pass. Chapter totals: `pcm=7`, `yo=7`, `de=7`, `he=7`, `fr=4`, `ig=4`, `ha=4`, `jam=4`, `es=1`, `sw=1`.
+- Source meaning review still needed for blessing and the shining face, God's saving way among nations, universal praise, righteous judgment, harvest, and reverent fear.
+- No HTML candidate was supplied: reader navigation, actual hover behavior, and visual rendering remain pending. This chapter has not passed the release gate.
