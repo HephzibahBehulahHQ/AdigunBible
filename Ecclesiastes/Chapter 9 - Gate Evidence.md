@@ -6,4 +6,6 @@ The saved `bible.zip` source was extracted to `Chapter 9.txt` (18 ordered verses
 
 Local checks passed: the existing compiler found 18 verses, word-level palette emojis, and 90 contextual glosses; the strict voice audit found zero plain-cue, parallel-layout, or sparkle-heavy verses; `node scripts/verify-local-wisdom.mjs Ecclesiastes 9` confirmed sequential source/draft verses, 4+ Nigerian Pidgin/Yoruba/German/Hebrew words per verse, 4 phrases each in French/Igbo/Hausa/Jamaican Patois across the chapter, Spanish and Swahili, and all 90 gloss phrases matching reader tokens.
 
+Retrofit: each verse now spreads shorter Pidgin, Yoruba, and German clauses through its counsel or imagery alongside the Hebrew text. This remains a local editorial draft; source fidelity, literary voice, and language/gloss precision need independent review beyond the mechanical checks.
+
 Reader registration, visual hover/rendering, independent language review, and final editorial sign-off are **pending**. No tracked reader file, merge, or deployment was changed in this draft.
