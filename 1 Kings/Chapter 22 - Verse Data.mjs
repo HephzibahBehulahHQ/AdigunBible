@@ -1,4 +1,5 @@
-// Original AdigunBible local draft from the owner's saved 1 Kings 22 source.
+// Source scaffold retained for comparison; the revised, woven draft is exported below.
+import revisions from './Chapter 22 - Woven Revision.mjs';
 import { core as previous } from './Chapter 20 - Verse Data.mjs';
 const core = {
   ...previous,
@@ -132,9 +133,15 @@ const verses = [
   ['He did evil in the LORD’s sight, following his father, mother, and Jeroboam son of Nebat, who led Israel into sin. Seriously, he repeated their path.', 'ahaziah'],
   ['Ahaziah served and worshiped Baal, angering the LORD God of Israel as his father had. For real, the chapter ends with that verdict.', 'ahaziah'],
 ];
-export default verses.map(([prose, scene], i) => {
+const sourceRows = verses.map(([prose, scene], i) => {
   const supplement = extra[i + 1];
   if (!core[scene]) throw new Error(`Verse ${i + 1}: unknown scene`);
   return [`${prose.replace(/’/gu, "'")} {{pcm}}; {{yo}}; {{de}}; {{he}}.${supplement ? ` {{${supplement[0]}}}.` : ''}`,
     ...core[scene], ...(supplement ? [[supplement[0], supplement[1], supplement[2]]] : [])];
 });
+
+export default sourceRows.map((row, index) => [
+  revisions[index][0],
+  ...revisions[index].slice(1),
+  ...row.slice(5),
+]);
