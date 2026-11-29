@@ -48,6 +48,46 @@ const woven = [
 if (woven.length !== data.length) throw new Error('One woven template is required per verse');
 data.forEach((row, index) => { row[0] = woven[index]; });
 
+const refined = new Map([
+  [1, {text: `When {{he}}—{{pcm}}—{{yo}} {{de}}, the firstfruits command begins there. For real, live in the land he gives. {{fr}}.`,
+    sw: [['he','Ki tavo el haaretz asher Adonai Elohekha noten lekha','when you enter the land the LORD your God gives'],['pcm','God give land una','God gives you the land'],['yo','ẹ gba ilẹ̀ náà','you take possession of the land'],['de','und wohnt dauerhaft darin','and live there permanently']] }],
+  [2, {text: `From that land, {{he}}; {{pcm}}, {{yo}} {{de}}. Firstfruits go to the place of his name, no cap. {{ig}}.`,
+    sw: [['he','Velakachta mereshit kol peri haadamah','take the first of every fruit of the ground'],['pcm','put am for basket','put it in a basket'],['yo','lọ sí ibi tí Olúwa yàn','go to the place the LORD chooses'],['de','wo sein Name wohnen soll','where his name is to dwell']] }],
+  [3, {text: `To the serving priest, say, “{{he}}—{{pcm}}; {{de}} in {{yo}}.” Declare the ancestral promise aloud, for real. {{ha}}.`,
+    sw: [['he','Higadti hayom laAdonai Elohekha ki vati el haaretz','today I declare before the LORD that I reached the land'],['pcm','tell serving priest today','tell the serving priest today'],['de','ich bin hier angekommen','I have arrived here'],['yo','ilẹ̀ tí ó búra fún àwọn baba','the land he swore to the ancestors']] }],
+  [4, {text: `Then {{he}}—{{pcm}}—and {{yo}} {{de}}. The basket rests before the LORD's altar, no cap. {{jam}}.`,
+    sw: [['he','Velakach hakohen hatene miyadekha','the priest takes the basket from your hand'],['pcm','priest collect am from hand','the priest collects it from your hand'],['yo','ó gbé e síwájú pẹpẹ','he places it before the altar'],['de','vor dem HERRN deinem Gott','before the LORD your God']] }],
+  [5, {text: `Say before the LORD, “{{he}}—{{pcm}}; {{yo}} {{de}}.” Remember the tiny beginning and the nation that grew, for real. {{fr}}.`,
+    sw: [['he','Arami oved avi vayered mitzraymah','my wandering Aramean ancestor went down to Egypt'],['pcm','small handful of people follow','only a few people went with him'],['yo','wọ́n di orílẹ̀ èdè ńlá','they became a great nation'],['de','stark und zahlreich dort','strong and numerous there']] }],
+  [6, {text: `The declaration continues: “{{he}}; {{pcm}}, {{yo}} {{de}}.” Egypt's cruelty and forced labor are named, seriously. {{ig}}.`,
+    sw: [['he','Vayareu otanu hamitzrim vayaanunu','the Egyptians treated us cruelly and oppressed us'],['pcm','dem force hard labour on us','they forced harsh labor on us'],['yo','wọ́n ni wá lára','they oppressed us'],['de','mit harter schwerer Fronarbeit','with harsh forced labor']] }],
+  [7, {text: `“Then {{he}}; {{pcm}}, {{yo}} and saw {{de}}.” Our cry reached the God of our ancestors, for real. {{ha}}.`,
+    sw: [['he','Vanitzak el Adonai Elohei avoteinu','we cried to the LORD God of our ancestors'],['pcm','God hear our cry','God heard our cry'],['yo','ó rí ìrora wa','he saw our suffering'],['de','unsere Mühe und Bedrängnis','our toil and oppression']] }],
+  [8, {text: `“And {{he}}—{{pcm}}—{{yo}} {{de}}.” The LORD's rescue carried signs and wonders, no cap. {{jam}}.`,
+    sw: [['he','Vayotzienu Adonai mimitzrayim beyad chazakah','the LORD brought us from Egypt with a strong hand'],['pcm','God stretch arm rescue una','God stretched out his arm to rescue you'],['yo','pẹ̀lú ààmì àti iṣẹ́ ìyanu','with signs and wonders'],['de','mit großer Furcht und Macht','with great awe and power']] }],
+  [9, {text: `“He {{he}}; {{pcm}}—{{yo}}, {{de}}.” This place is his gift, rich as milk and honey, for real. {{fr}}.`,
+    sw: [['he','Vayevienu el hamakom hazeh','he brought us to this place'],['pcm','God give us dis land','God gives us this land'],['yo','ilẹ̀ wàrà àti oyin','a land of milk and honey'],['de','ein fruchtbares Geschenk für uns','a fruitful gift for us']] }],
+  [10, {text: `“And now {{he}}—{{pcm}}.” Then {{yo}} and {{de}}. Bring the basket and worship the LORD, no cap. {{ig}}.`,
+    sw: [['he','Veatah hineh heveti et reshit peri haadamah','and now I bring the first fruit of the ground'],['pcm','first harvest wey you give','the first harvest you gave'],['yo','gbé e síwájú Olúwa','place it before the LORD'],['de','beuge dich vor ihm nieder','bow down before him']] }],
+  [11, {text: `Over {{he}}, {{pcm}} with {{yo}} {{de}}. Let the household, Levite, and resident foreigner rejoice, for real. {{ha}}.`,
+    sw: [['he','Vesamakhta bekhol hatov asher natan lekha Adonai','rejoice over every good thing the LORD gave you'],['pcm','whole family dey celebrate','the whole household celebrates'],['yo','Lefi pẹ̀lú àlejò náà','the Levite and the foreigner too'],['de','die unter euch wohnen','who live among you']] }],
+  [12, {text: `In year three, {{he}}; {{pcm}} and {{yo}}, so {{de}}. Let the tithe feed them in your towns, no cap. {{jam}}.`,
+    sw: [['he','Ki tekhaleh laaser et kol maasar tevuatekha bashanah hashlishit','finish the tithe of your harvest in the third year'],['pcm','give share to Levite','give a share to the Levite'],['yo','àlejò ọmọ aláìní àti opó','foreigner, orphan, and widow'],['de','sie essen in euren Städten','they eat in your towns']] }],
+  [13, {text: `Declare to the LORD, “{{he}}; {{pcm}} {{yo}}, and {{de}}.” The holy portion went where he commanded, for real. {{fr}}.`,
+    sw: [['he','Biarti hakodesh min habayit','I removed the holy portion from the house'],['pcm','I give am as God command','I gave it as God commanded'],['yo','sí Lefi àlejò ọmọ aláìní opó','to Levite, foreigner, orphan, and widow'],['de','kein Gebot vergessen oder übertreten','no command forgotten or broken']] }],
+  [14, {text: `“{{he}}; {{pcm}} or {{yo}}. {{de}}.” The speaker says the tithe was kept holy and commands obeyed, seriously. {{ig}}.`,
+    sw: [['he','Lo akhalti veoni mimenu','I did not eat it while mourning'],['pcm','I no use am unclean','I did not use it for impurity'],['yo','kò fún òkú ní ohunkóhun','I gave none of it to the dead'],['de','ich gehorchte Gottes Gebot vollständig','I obeyed God’s command fully']] }],
+  [15, {text: `Pray, “{{he}}; {{pcm}} and bless {{de}}—{{yo}}.” Ask from heaven for the land and people, for real. {{ha}}.`,
+    sw: [['he','Hashkifah mimon kodshekha min hashamayim','look down from your holy dwelling in heaven'],['pcm','God bless Israel people','God bless the people of Israel'],['de','das den Vätern versprochene Land','the land promised to the ancestors'],['yo','ilẹ̀ wàrà àti oyin','a land of milk and honey']] }],
+  [16, {text: `Today {{he}}: {{de}}, {{pcm}} {{yo}}. Obey with all your heart and soul, no cap. {{jam}}.`,
+    sw: [['he','Hayom hazeh Adonai Elohekha metzavekha laasot et hachukim','today the LORD your God commands you to do these statutes'],['de','bewahrt diese Rechte sorgfältig','keep these laws carefully'],['pcm','obey am with your heart','obey them with your heart'],['yo','pẹ̀lú gbogbo ọkàn àti ẹ̀mí','with all heart and soul']] }],
+  [17, {text: `Today {{he}}: {{pcm}}, {{yo}}, and {{de}}. Your declaration that the LORD is God has a path, for real. {{es}}.`,
+    sw: [['he','Et Adonai heemarta hayom lihyot lekha lelohim','today you declared the LORD to be your God'],['pcm','walk God way now','walk in God’s way now'],['yo','pa àṣẹ rẹ mọ́','keep his commandments'],['de','höre auf seine Stimme','listen to his voice']] }],
+  [18, {text: `And {{he}}: {{pcm}} {{yo}}; {{de}}. The LORD calls you his treasured people and asks obedience, no cap. {{sw}}.`,
+    sw: [['he','VaAdonai heemirkha hayom lihyot lo leam segulah','the LORD declared you his treasured people today'],['pcm','God don claim una','God has claimed you'],['yo','gẹ́gẹ́ bí ó ti ṣèlérí','just as he promised'],['de','haltet alle seine Gebote','keep all his commands']] }],
+  [19, {text: `He will {{he}}—{{pcm}}—in {{yo}}, making you {{de}}. Praise, name, honor, and holiness are promised here, for real.`,
+    sw: [['he','Uletitkha elyon al kol hagoyim asher asah','to set you above all the nations he made'],['pcm','God lift una high','God lifts you high'],['yo','ní orúkọ àti ọlá','in name and honor'],['de','ein heiliges Volk für ihn','a holy people for him']] }],
+]);
 const extras = {fr:new Set([1,5,9,13]),ig:new Set([2,6,10,14]),ha:new Set([3,7,11,15]),jam:new Set([4,8,12,16]),es:new Set([17]),sw:new Set([18])};
 const meanings = [
   'settle in the land the LORD gives',
@@ -75,6 +115,8 @@ const rows = data.map(([text, pcm, yo, de, he, extra], index) => {
   const verse = index + 1;
   const language = Object.entries(extras).find(([, verses]) => verses.has(verse))?.[0];
   const meaning = meanings[index];
+  const custom = refined.get(verse);
+  if (custom) return {text: custom.text, sw: [...custom.sw, ...(language ? [[language, extra, meaning]] : [])]};
   return {text,sw:[['pcm',pcm,meaning],['yo',yo,meaning],['de',de,meaning],['he',he,meaning],...(language?[[language,extra,meaning]]:[])]};
 });
 saveDeuteronomyDraft(26, rows);
