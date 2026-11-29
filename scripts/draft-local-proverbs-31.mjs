@@ -97,6 +97,79 @@ const rows = [
   ),
 ];
 
+// Keep the four core switches inside the verse's own argument, with narrower hover meanings.
+const reframe = (verse, text, pcm, yo, de) => {
+  const item = rows[verse - 1];
+  item.text = text;
+  for (const [language, phrase, gloss] of [['pcm', ...pcm], ['yo', ...yo], ['de', ...de]]) {
+    const switchItem = item.sw.find(([key]) => key === language);
+    switchItem[1] = phrase;
+    switchItem[2] = gloss;
+  }
+};
+reframe(1, `{{he}}—these are King Lemuel's words, for real. {{pcm}} came through {{yo}} as {{de}}. His mother handed him weighty counsel. {{fr}}.`,
+  ['this teaching na for king', 'this teaching is for a king'], ['ìyá rẹ ló sọ ọ́', 'his mother spoke it'], ['eine ernste mütterliche Lehre', 'a serious teaching from his mother']);
+reframe(2, `“{{he}}”—my son, {{pcm}}; {{yo}}. {{de}}? Seriously, my son of my own womb and vows, hear me. {{ig}}.`,
+  ['my pikin wey I born', 'my child whom I bore'], ['ọmọ ìbúra mi ni ọ', 'you are the child of my vow'], ['was soll ich dir sagen', 'what shall I say to you']);
+reframe(3, `“{{he}}”—{{pcm}}; {{yo}}. {{de}}. Hold up, Lemuel's mother warns him about a path that ruins rulers. {{ha}}.`,
+  ['no give women your strength', 'do not give your strength to women'], ['ọ̀nà tó ń pa ọba run', 'the path that ruins kings'], ['Könige können daran zugrunde gehen', 'kings can perish through it']);
+reframe(4, `“{{he}}”—Lemuel, {{pcm}}; {{yo}}. {{de}}. No cap, a ruler needs clear judgment. {{jam}}.`,
+  ['king no suppose chase wine', 'a king should not pursue wine'], ['ọmọ ọba má mu ọtí líle', 'prince, do not drink strong liquor'], ['es steht Königen nicht zu', 'it is not fitting for kings']);
+reframe(5, `{{he}}—{{pcm}}, then {{yo}} for {{de}}. Seriously, the vulnerable pay when a ruler's judgment goes foggy. {{fr}}.`,
+  ['drink fit make ruler forget law', 'drink can make a ruler forget the law'], ['yí ìdájọ́ talákà padà', 'distort judgment for the poor'], ['das Recht der Bedrängten', 'the rights of the afflicted']);
+reframe(6, `{{he}}—{{pcm}}; {{yo}} for {{de}}. For real, give the strong drink to the perishing and wine to the bitter-hearted. {{ig}}.`,
+  ['strong drink for person wey perish', 'strong drink for one who is perishing'], ['wáìnì fún ẹni tí ọkàn rẹ korò', 'wine for someone whose heart is bitter'], ['Menschen mit bitterer Seele', 'people with a bitter soul']);
+reframe(7, `{{he}}—{{pcm}}, {{yo}}, and {{de}}. Seriously, let his poverty and misery leave his memory. {{ha}}.`,
+  ['make suffering person drink am', 'let the suffering person drink it'], ['kí ó gbàgbé òṣì rẹ', 'so that he forgets his poverty'], ['an sein Elend nicht mehr denken', 'no longer think about his misery']);
+reframe(8, `{{he}}—{{pcm}} for {{yo}}, and stand up for {{de}}. No cap, use a ruler's platform for people who cannot plead their own case. {{jam}}.`,
+  ['open your mouth speak up', 'open your mouth and speak'], ['àwọn tí kò lè sọ̀rọ̀', 'those who cannot speak'], ['alle vom Untergang Bedrohten', 'all who face destruction']);
+reframe(9, `{{he}}—{{pcm}}. {{yo}} need {{de}}. For real, fair judgment is the king's assignment. {{fr}}.`,
+  ['judge with fairness for real', 'judge with genuine fairness'], ['talákà àti aláìní náà', 'the poor and needy too'], ['Schutz vor ungerechtem Urteil', 'protection from unjust judgment']);
+reframe(10, `{{he}}—{{pcm}}? {{yo}} carries worth {{de}}. Highkey, no pile of rubies can match her value. {{ig}}.`,
+  ['who fit find this woman', 'who can find this woman'], ['obìnrin alágbára àti oníwà', 'a strong and virtuous woman'], ['weit über kostbaren Rubinen', 'far above precious rubies']);
+reframe(11, `{{he}}—{{pcm}}. {{yo}} through {{de}}. For real, her husband trusts her deeply, and he lacks no gain through her. {{ha}}.`,
+  ['her husband trust her heart', 'her husband trusts her with his heart'], ['kò ṣe aláìní èrè', 'he does not lack gain'], ['ihm fehlt kein Gewinn', 'he lacks no gain']);
+reframe(12, `{{he}}—{{pcm}}, {{yo}}, {{de}}. No cap, she brings him good without harm throughout her life. {{jam}}.`,
+  ['she do husband good always', 'she always does good to her husband'], ['kì í ṣe ibi fún un', 'she does not do harm to him'], ['alle Tage ihres Lebens', 'all the days of her life']);
+reframe(13, `{{he}}—{{pcm}}, {{yo}}, then {{de}}. Lowkey, she seeks wool and flax and works them with willing hands. {{fr}}.`,
+  ['she dey look for wool', 'she seeks wool'], ['ọ̀gbọ̀ náà wà lọ́wọ́ rẹ', 'the flax too is in her hands'], ['ihre Hände arbeiten mit Freude', 'her hands work with pleasure']);
+reframe(14, `{{he}}—{{pcm}}, bringing {{yo}} from {{de}}. For real, her planning reaches beyond the neighborhood. {{ig}}.`,
+  ['she be like merchant ship', 'she is like a merchant ship'], ['ó ń mú oúnjẹ wá', 'she brings food'], ['aus der weiten Ferne', 'from far away']);
+reframe(15, `{{he}}—{{pcm}}, {{yo}}, and {{de}}. Seriously, everyone under her care gets a portion. {{ha}}.`,
+  ['she wake before dawn break', 'she rises before daybreak'], ['ó fún ilé ní oúnjẹ', 'she gives food to the household'], ['den Dienerinnen ihre Portionen', 'their portions to the servant women']);
+reframe(16, `{{he}}—{{pcm}}, {{yo}}, then {{de}}. Highkey, she evaluates land, buys it, and plants a vineyard from what her hands earned. {{jam}}.`,
+  ['she check that field well', 'she evaluates that field carefully'], ['ó rà á fúnra rẹ', 'she buys it herself'], ['vom Ertrag ihrer Hände ein Weinberg', 'a vineyard from the fruit of her hands']);
+reframe(17, `{{he}}—{{pcm}}. {{yo}} for {{de}}. No cap, she puts real strength into the work before her. {{fr}}.`,
+  ['she put strength for waist', 'she girds her waist with strength'], ['ó mú apá rẹ lágbára', 'she strengthens her arms'], ['die Arbeit mit ihren Händen', 'the work with her hands']);
+reframe(18, `{{he}}—{{pcm}}, and {{yo}} stays bright {{de}}. For real, she sees that her trade is profitable and her lamp keeps burning at night. {{ig}}.`,
+  ['her trade dey bring profit', 'her trade brings profit'], ['fìtílà rẹ ń jó', 'her lamp is burning'], ['bis tief in die Nacht', 'until deep into the night']);
+reframe(19, `{{he}}—{{pcm}}. {{yo}} grips it while {{de}}. Lowkey, her craft has practiced hands. {{ha}}.`,
+  ['her fingers work the spindle', 'her fingers work the spindle'], ['ọwọ́ rẹ di ọ̀pá irun mú', 'her hand grips the distaff'], ['beide Hände bleiben beschäftigt', 'both hands stay occupied']);
+reframe(20, `{{he}}—{{pcm}} to {{yo}}; {{de}}. No cap, her strength moves outward toward people in need. {{jam}}.`,
+  ['she open her hand wide', 'she opens her hand wide'], ['àwọn talákà àti aláìní', 'the poor and needy'], ['sie reicht ihnen Hilfe', 'she extends help to them']);
+reframe(21, `{{he}}—{{pcm}}. {{yo}} wear {{de}}. For real, snow does not frighten her for her household because everyone is clothed in scarlet. {{fr}}.`,
+  ['snow no frighten her house', 'snow does not frighten her household'], ['gbogbo ilé rẹ wọ aṣọ', 'her whole household wears clothing'], ['ein warmes scharlachrotes Gewand', 'a warm scarlet garment']);
+reframe(22, `{{he}}—{{pcm}}. {{yo}} meets {{de}} in her own clothing. Highkey, her craft shows in the coverings she makes and the linen and purple she wears. {{ig}}.`,
+  ['she make covers for herself', 'she makes coverings for herself'], ['aṣọ ọ̀gbọ̀ dídára ni ó wọ', 'she wears fine linen'], ['Purpur in ihrer Kleidung', 'purple in her clothing']);
+reframe(23, `{{he}}—{{pcm}}. {{yo}} among {{de}}. For real, her husband is known at the city gates, seated with the land's elders. {{ha}}.`,
+  ['her husband known for gate', 'her husband is known at the gate'], ['ó jókòó níbẹ̀ pẹ̀lú wọn', 'he sits there with them'], ['den Ältesten des Landes', 'the elders of the land']);
+reframe(24, `{{he}}—{{pcm}}, {{yo}}, and {{de}}. No cap, her work reaches the market. {{jam}}.`,
+  ['she make fine linen cloth', 'she makes fine linen garments'], ['ó ń tà á fún wọn', 'she sells it to them'], ['Gürtel an die Händler', 'belts to the merchants']);
+reframe(25, `{{he}}—{{pcm}} and {{yo}} clothe her; {{de}}. For real, her strength and dignity let her meet the days ahead with joy. {{es}}.`,
+  ['strength dey her like cloth', 'strength clothes her'], ['ọlá ń bo ara rẹ', 'dignity covers her'], ['sie lacht dem kommenden Tag entgegen', 'she laughs at the coming day']);
+reframe(26, `{{he}}—{{pcm}}; {{yo}} sits {{de}}. No cap, her speech joins wisdom with kind instruction. {{sw}}.`,
+  ['she open mouth with wisdom', 'she opens her mouth with wisdom'], ['ẹ̀kọ́ inú rere wà', 'kind teaching is present'], ['auf ihrer eigenen Zunge', 'on her own tongue']);
+reframe(27, `{{he}}—{{pcm}}; {{yo}} does not {{de}}. For real, she watches her household's ways and refuses the bread of idleness.`,
+  ['she watch how house move', 'she watches how her household goes'], ['oúnjẹ ọ̀lẹ kì í jẹ', 'she does not eat the bread of idleness'], ['vom Brot der Untätigkeit leben', 'live on the bread of idleness']);
+reframe(28, `{{he}}—{{pcm}}. {{yo}}, and {{de}}. Seriously, her household speaks gratitude aloud.`,
+  ['her children stand bless am', 'her children rise and call her blessed'], ['ọkọ rẹ náà dìde', 'her husband also rises'], ['auch er lobt sie', 'he too praises her']);
+reframe(29, `“{{he}}”—{{pcm}}, yet {{yo}}. {{de}}. No cap, he tells her she rises above them all.`,
+  ['many women do strong work', 'many women act with strength'], ['ìwọ sàn ju gbogbo wọn lọ', 'you surpass them all'], ['du übertriffst sie alle', 'you surpass them all']);
+reframe(30, `{{he}}—{{pcm}}, {{yo}}, but {{de}}. For real, the woman who fears the LORD is the one to praise.`,
+  ['charm fit deceive person well', 'charm can deceive a person'], ['ẹwà ara ń kọjá lọ', 'physical beauty passes away'], ['die Gottesfürchtige verdient Lob', 'the God-fearing woman deserves praise']);
+reframe(31, `{{he}}—{{pcm}}. {{yo}} shall praise her {{de}}. Highkey, let the work of her own hands be recognized in public.`,
+  ['give her fruit of work', 'give her the fruit of her labor'], ['iṣẹ́ ọwọ́ rẹ yìn ín', 'the work of her hands praises her'], ['an den Toren der Stadt', 'at the city gates']);
+
 for (const [verse, meaning] of [
   [3, 'do not give your strength to women or your ways to what destroys kings'],
   [4, 'it is not for kings to drink wine or for princes strong drink'],

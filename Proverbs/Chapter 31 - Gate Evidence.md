@@ -6,4 +6,6 @@ The saved `bible.zip` source was extracted to `Chapter 31.txt` (31 ordered verse
 
 Local checks passed: the existing compiler found 31 verses, word-level palette emojis, and 150 contextual glosses; the strict voice audit found zero plain-cue, parallel-layout, or sparkle-heavy verses; `node scripts/verify-local-wisdom.mjs Proverbs 31` confirmed sequential source/draft verses, 4+ Nigerian Pidgin/Yoruba/German/Hebrew words per verse, 6 phrases each in French/Igbo/Hausa/Jamaican Patois across the chapter, Spanish and Swahili, and all 150 gloss phrases matching reader tokens.
 
+Local retrofit: all 31 verses now place four shorter core switches inside the counsel or poem, with phrase-specific hover meanings, instead of appending four full translations. The tightened strict audit also reports `repeated-core-gloss=0` and `overused-core-phrase=0`; compiler and hover verifier pass for the complete 31 verses and 150 phrases. These automated checks are a floor, not independent language, literary, gender-context, or source approval.
+
 Reader registration, visual hover/rendering, independent language review, and final editorial sign-off are **pending**. No tracked reader file, merge, or deployment was changed in this draft.
