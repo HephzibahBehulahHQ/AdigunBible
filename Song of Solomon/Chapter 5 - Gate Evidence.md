@@ -9,3 +9,5 @@ Local checks passed: the existing compiler found 16 verses, word-level palette e
 Reader registration, visual hover/rendering, independent language review, and final editorial sign-off are **pending**. No tracked reader file, merge, or deployment was changed in this draft.
 
 Retrofit note: the four core language tails were shortened and distributed among the garden, doorway, search, and body images. The 16-verse compiler, strict cue audit, and 82-gloss hover verifier were rerun successfully. The violence in verses 6–7 and the language choices remain pending independent review.
+
+Second pass: verses 4, 8, and 9 had overlapping core paraphrases; door, address, and comparison roles were separated and glosses narrowed. Verse 7 now keeps the watchmen's violence explicit and serious. Tightened strict audit found zero identical core-gloss flags, but semantic and literary review remains pending.
