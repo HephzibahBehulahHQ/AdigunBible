@@ -35,4 +35,4 @@ Source: `bible.zip` → `bible/Song Of Solomon/Chapter 8.txt`, saved locally as 
 | 13 | Garden dweller, listening companions, and request to hear her voice. |
 | 14 | Beloved urged to hurry like gazelle or young stag over spice mountains. |
 
-Local checks: `node scripts/draft-local-song-8.mjs`, `node scripts/compile-local-chapter.mjs "Song of Solomon/Chapter 8 - Working Draft.md"`, `node scripts/audit-local-voice.mjs --strict --details "Song of Solomon/Chapter 8 - Working Draft.md"`, `node scripts/verify-local-song-8.mjs`.
+Local checks: `node scripts/draft-local-song-8.mjs`, `node scripts/compile-local-chapter.mjs "Song of Solomon/Chapter 8 - Working Draft.md"`, `node scripts/audit-local-voice.mjs --strict --details "Song of Solomon/Chapter 8 - Working Draft.md"`, `node scripts/verify-local-song.mjs 8`.
