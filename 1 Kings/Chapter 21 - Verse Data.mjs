@@ -1,4 +1,5 @@
-// Original local draft, using the owner's saved source chapter.
+// Source scaffold retained for comparison; the revised, woven draft is exported below.
+import revisions from './Chapter 21 - Woven Revision.mjs';
 const core = {
   vineyard: [
     ['pcm','Naboth get vineyard for Jezreel','Naboth had a vineyard in Jezreel'],
@@ -106,9 +107,15 @@ const verses = [
   ['Then the LORD’s word came again to Elijah the Tishbite. Hold up, God answered what Ahab did.', 'word'],
   ['The LORD said, “See how Ahab has humbled himself before me? Because he has, I will not bring the disaster in his days; it will come on his house in his son’s days.” No cap, the timing changed.', 'humble'],
 ];
-export default verses.map(([prose, scene], i) => {
+const sourceRows = verses.map(([prose, scene], i) => {
   const supplement = extra[i + 1];
   if (!core[scene]) throw new Error(`Verse ${i + 1}: unknown scene`);
   return [`${prose.replace(/’/gu, "'")} {{pcm}}; {{yo}}; {{de}}; {{he}}.${supplement ? ` {{${supplement[0]}}}.` : ''}`,
     ...core[scene], ...(supplement ? [[supplement[0], supplement[1], supplement[2]]] : [])];
 });
+
+export default sourceRows.map((row, index) => [
+  revisions[index][0],
+  ...revisions[index].slice(1),
+  ...row.slice(5),
+]);
