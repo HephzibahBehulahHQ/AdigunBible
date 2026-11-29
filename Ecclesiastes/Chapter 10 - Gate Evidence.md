@@ -6,4 +6,6 @@ The saved `bible.zip` source was extracted to `Chapter 10.txt` (20 ordered verse
 
 Local checks passed: the existing compiler found 20 verses, word-level palette emojis, and 98 contextual glosses; the strict voice audit found zero plain-cue, parallel-layout, or sparkle-heavy verses; `node scripts/verify-local-wisdom.mjs Ecclesiastes 10` confirmed sequential source/draft verses, 4+ Nigerian Pidgin/Yoruba/German/Hebrew words per verse, 4 phrases each in French/Igbo/Hausa/Jamaican Patois across the chapter, Spanish and Swahili, and all 98 gloss phrases matching reader tokens.
 
+Retrofit: the four core switches in each verse have shorter, contextual glosses and now appear among the verse images and counsel instead of as a separate translation block. Mechanical passing results do not establish literary naturalness or source fidelity; those remain for independent review.
+
 Reader registration, visual hover/rendering, independent language review, and final editorial sign-off are **pending**. No tracked reader file, merge, or deployment was changed in this draft.
