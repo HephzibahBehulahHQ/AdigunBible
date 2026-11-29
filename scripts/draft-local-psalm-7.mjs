@@ -14,7 +14,7 @@ const rows = [
   {
     text: `Hold up, {{de}}; {{he}}. {{pcm}}, and {{yo}}. No cap, {{ig}}.`,
     sw: [
-      ['pcm', 'e go tear me scatter', 'he will tear me apart'],
+      ['pcm', 'danger dey near my soul', 'danger is close to my soul'],
       ['yo', 'kò sí ẹni tó máa gbà mí', 'there is no one to rescue me'],
       ['de', 'wie ein Löwe reißt er', 'like a lion he tears'],
       ['he', 'pen yitrof kearieh nafshi', 'lest he tear my soul like a lion'],
@@ -22,11 +22,11 @@ const rows = [
     ],
   },
   {
-    text: `LORD my God, {{he}}—{{pcm}}? {{yo}}? {{de}}? No cap, I put my own actions on the line—{{ha}}.`,
+    text: `LORD my God, {{he}}—{{pcm}}. {{yo}}? {{de}}. No cap, I put my own actions on the line—{{ha}}.`,
     sw: [
-      ['pcm', 'wrong dey my hand now', 'wrongdoing is in my hands now'],
+      ['pcm', 'I no dey hide my hands', 'I am not hiding my hands'],
       ['yo', 'Bí àìṣòdodo bá wà lọ́wọ́ mi', 'if injustice is in my hands'],
-      ['de', 'liegt Unrecht in meinen Händen', 'is injustice in my hands'],
+      ['de', 'meine Hände liegen vor dir', 'my hands are before you'],
       ['he', 'Adonai Elohai im asiti zot', 'LORD my God, if I did this'],
       ['ha', 'idan zalunci yana hannuna', 'if injustice is in my hands'],
     ],
@@ -45,7 +45,7 @@ const rows = [
     text: `If that guilt is mine, {{de}}—{{he}}. {{pcm}}; {{yo}}. {{fr}}. No cap, this oath is that serious. Selah.`,
     sw: [
       ['pcm', 'make e trample my life', 'let him trample my life'],
-      ['yo', 'Kí ọ̀tá mi tẹ ẹ̀mí mi mọ́lẹ̀', 'let my enemy trample my life down'],
+      ['yo', 'kí ògo mi ṣubú sí erùpẹ̀', 'let my honor fall to dust'],
       ['de', 'mein Feind verfolge mein Leben', 'let my enemy pursue my life'],
       ['he', 'yirdof oyev nafshi veyaseg', 'let the enemy pursue and overtake my soul'],
       ['fr', 'que mon honneur tombe dans la poussière', 'let my honor fall into dust'],
@@ -67,7 +67,7 @@ const rows = [
     sw: [
       ['pcm', 'God take your high place', 'God, take your high place'],
       ['yo', 'Kí àwọn ènìyàn péjọ yí ọ ká', 'let the people gather around you'],
-      ['de', 'Die Völker versammeln sich rings um dich', 'the peoples gather around you'],
+      ['de', 'die Versammlung schaut zu dir auf', 'the assembly looks up to you'],
       ['he', 'vealeha lamarom shuvah Adonai', 'return above them on high, LORD'],
       ['ha', 'jama’a su taru kewaye da kai', 'let the people gather around you'],
     ],
@@ -75,9 +75,9 @@ const rows = [
   {
     text: `{{he}}—you judge whole peoples, LORD. So {{pcm}}; {{yo}}. My integrity is before you, {{de}}. For real, {{jam}}.`,
     sw: [
-      ['pcm', 'God judge me by my right conduct', 'God, judge me by my righteous conduct'],
+      ['pcm', 'God see my clean conduct', 'God sees my upright conduct'],
       ['yo', 'Olúwa dá mi lẹ́jọ́ gẹ́gẹ́ bí òdodo mi', 'LORD, judge me according to my righteousness'],
-      ['de', 'HERR richte mich nach meiner Unschuld', 'LORD, judge me according to my innocence'],
+      ['de', 'mein Herz trägt Unschuld', 'my heart bears innocence'],
       ['he', 'Adonai yadin amim shofteni', 'the LORD judges peoples; judge me'],
       ['jam', 'Judge mi true heart LORD', 'judge my honest heart, LORD'],
     ],
@@ -95,7 +95,7 @@ const rows = [
   {
     text: `{{pcm}}—{{he}}. And {{yo}}, especially {{de}}. For real, I lean on that shield—{{ig}}.`,
     sw: [
-      ['pcm', 'my shield dey with God', 'my shield is with God'],
+      ['pcm', 'my safety dey in God hand', 'my safety rests in God’s hand'],
       ['yo', 'ó gba olóòótọ́ là', 'he saves the upright'],
       ['de', 'Menschen mit aufrichtigem Herzen', 'people with upright hearts'],
       ['he', 'Magini al Elohim moshia yishrei lev', 'my shield is with God, who saves the upright in heart'],
@@ -106,7 +106,7 @@ const rows = [
     text: `{{pcm}}—{{he}}. His judgment does not clock out: {{yo}}, {{de}}. For real, {{ha}}—God meets evil with daily indignation.`,
     sw: [
       ['pcm', 'God dey judge with justice', 'God judges with justice'],
-      ['yo', 'bínú sí ibi lójoojúmọ́', 'angry at evil every day'],
+      ['yo', 'ìbínú rẹ lòdì sí ẹlẹ́ṣẹ̀', 'his anger is against the wicked'],
       ['de', 'sein Zorn währt täglich', 'his wrath endures daily'],
       ['he', 'Elohim shofet tzadik veEl zoem bekhol yom', 'God is a righteous judge and has indignation every day'],
       ['ha', 'Allah mai adalci yana fushi kowace rana', 'God the righteous one is angry every day'],
@@ -116,8 +116,8 @@ const rows = [
     text: `If {{pcm}}, {{yo}}. Then {{he}}—{{de}}. No cap, {{jam}}; the warning is real.`,
     sw: [
       ['pcm', 'e no turn back at all', 'he does not turn back at all'],
-      ['yo', 'Bí kò bá yí padà idà ti múra', 'if he does not turn, the sword is ready'],
-      ['de', 'Gott spannt seinen Bogen', 'God bends his bow'],
+      ['yo', 'idà Ọlọ́run ti múra tán', 'God’s sword is fully ready'],
+      ['de', 'die Sehne steht gespannt', 'the bowstring stands taut'],
       ['he', 'charbo yiltosh kashto darakh', 'he sharpens his sword and bends his bow'],
       ['jam', 'God bend di bow ready', 'God bends the bow ready'],
     ],
@@ -125,7 +125,7 @@ const rows = [
   {
     text: `No cap, {{he}}. {{pcm}}; {{yo}} and {{de}}. For real, {{fr}}—the pursuers are the targets.`,
     sw: [
-      ['pcm', 'God don prepare deadly weapons', 'God has prepared deadly weapons'],
+      ['pcm', 'God don load di arsenal', 'God has readied the arsenal'],
       ['yo', 'ọfà fún àwọn tó ń lé mi', 'arrows for those pursuing me'],
       ['de', 'seine Pfeile zielen auf Verfolger', 'his arrows aim at pursuers'],
       ['he', 'velo hekhin klei mavet', 'he has prepared weapons of death'],
@@ -145,7 +145,7 @@ const rows = [
   {
     text: `{{pcm}}—{{he}}. Then {{yo}}; {{de}}. For real, {{ha}}—his own trap caught him.`,
     sw: [
-      ['pcm', 'e dig pit well deep', 'he digs a pit very deep'],
+      ['pcm', 'e dey set trap for others', 'he sets a trap for others'],
       ['yo', 'ó ṣubú sínú rẹ̀', 'he falls into it'],
       ['de', 'seine eigene Grube fängt ihn', 'his own pit catches him'],
       ['he', 'bor karah vayachperehu vayipol', 'he dug a pit deeply and fell'],
@@ -157,7 +157,7 @@ const rows = [
     sw: [
       ['pcm', 'im own trouble turn back', 'his own trouble turns back'],
       ['yo', 'Ìwà búburú rẹ yóò padà sórí rẹ̀', 'his evil will return upon his head'],
-      ['de', 'seine Gewalt trifft seinen Schädel', 'his violence strikes his skull'],
+      ['de', 'sein Schädel trägt die Folgen', 'his skull bears the consequences'],
       ['he', 'veal kodkodo chamaso yered', 'his violence falls upon his skull'],
       ['jam', 'Im own violence drop pon im head', 'his own violence falls on his head'],
     ],
