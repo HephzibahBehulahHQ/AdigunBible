@@ -1,5 +1,6 @@
-// Original AdigunBible wording from the owner's saved 1 Kings 18 chapter.
-export default [
+// Source scaffold retained for comparison; the revised, woven draft is exported below.
+import revisions from './Chapter 18 - Woven Revision.mjs';
+const sourceRows = [
   [
     `After many days, in the third year, the LORD told Elijah, “Go show yourself to Ahab. I will send rain on the land”—{{he}}. {{pcm}}; {{yo}}; {{de}}. For real, the drought was about to break by God's word. {{fr}}.`,
     ['pcm', 'Go meet Ahab rain dey come', 'go meet Ahab; rain is coming'],
@@ -341,3 +342,9 @@ export default [
     ['he', 'yad Adonai hayta el Eliyahu', 'the LORD’s hand was upon Elijah'],
   ],
 ];
+
+export default sourceRows.map((row, index) => [
+  revisions[index][0],
+  ...revisions[index].slice(1),
+  ...row.slice(5),
+]);
