@@ -1,24 +1,24 @@
 {
   "1": [
     [
-      "LAdonai haaretz umloah tevel veyoshvei vah",
-      "the earth and all it holds, the world and its inhabitants, are the LORD’s",
-      "he"
+      "die Erde gehört dem HERRN",
+      "the earth belongs to the LORD",
+      "de"
     ],
     [
-      "Whole earth belong to God alone",
-      "the whole earth belongs to God alone",
-      "pcm"
-    ],
-    [
-      "Gbogbo ayé àti ohun inú rẹ jẹ́ ti Olúwa",
-      "the whole earth and everything in it belong to the LORD",
+      "gbogbo ohun inú ayé",
+      "everything within the world",
       "yo"
     ],
     [
-      "Die ganze Erde gehört dem HERRN",
-      "the whole earth belongs to the LORD",
-      "de"
+      "everybody wey dey inside am",
+      "everyone who lives in it",
+      "pcm"
+    ],
+    [
+      "tevel veyoshvei vah laAdonai",
+      "the world and its inhabitants belong to the LORD",
+      "he"
     ],
     [
       "toute la terre appartient au Seigneur",
@@ -33,24 +33,24 @@
   ],
   "2": [
     [
-      "God set earth firm over waters",
-      "God established earth firmly over waters",
-      "pcm"
-    ],
-    [
-      "Ó fi ilẹ̀ múlẹ̀ lórí omi",
-      "he established the earth over waters",
+      "lórí àwọn omi ńlá",
+      "over the great waters",
       "yo"
     ],
     [
-      "Er gründete die Erde über Meeren",
-      "he founded the earth over seas",
+      "al yamim yesadah Adonai",
+      "upon seas the LORD founded it",
+      "he"
+    ],
+    [
+      "fest über den Flüssen",
+      "firmly above the rivers",
       "de"
     ],
     [
-      "Ki hu al yamim yesadah veal neharot yekhoneneha",
-      "he founded it upon seas and established it over rivers",
-      "he"
+      "e make am stand gidigba",
+      "he made it stand firm",
+      "pcm"
     ],
     [
       "Ọ tọrọ ụwa n’elu mmiri",
@@ -65,13 +65,8 @@
   ],
   "3": [
     [
-      "Mi yaaleh behar Adonai umi yakum bimkom kodsho",
-      "who may climb the LORD’s hill and stand in his holy place",
-      "he"
-    ],
-    [
-      "Who fit climb God holy mountain",
-      "who can climb God’s holy mountain",
+      "who fit climb dat hill",
+      "who can climb that hill",
       "pcm"
     ],
     [
@@ -80,9 +75,14 @@
       "yo"
     ],
     [
-      "Wer darf den Berg des HERRN besteigen",
-      "who may climb the LORD’s mountain",
+      "wer darf dort oben stehen",
+      "who may stand up there",
       "de"
+    ],
+    [
+      "umi yakum bimkom kodsho",
+      "and who may stand in his holy place",
+      "he"
     ],
     [
       "qui montera sur la montagne du Seigneur",
@@ -97,24 +97,24 @@
   ],
   "4": [
     [
-      "Clean hands pure heart no false oath",
-      "clean hands, pure heart, no false oath",
+      "hand clean no dirty move",
+      "hands clean, no crooked action",
       "pcm"
     ],
     [
-      "Ọwọ́ mímọ́ ọkàn mímọ́ kò búra èké",
-      "clean hands, pure heart, no false oath",
+      "ọkàn rẹ̀ sì mọ́",
+      "and the heart is pure",
       "yo"
     ],
     [
-      "Reine Hände reines Herz kein falscher Eid",
-      "clean hands, pure heart, no false oath",
-      "de"
+      "lo nasa lashav nafsho",
+      "he has not lifted his soul to falsehood",
+      "he"
     ],
     [
-      "Neki chapayim uvar levav asher lo nishba lemirmah",
-      "clean hands and pure heart, one who did not swear deceitfully",
-      "he"
+      "kein falscher Eid auf Lippen",
+      "no false oath on the lips",
+      "de"
     ],
     [
       "des mains propres et un cœur pur",
@@ -134,23 +134,23 @@
   ],
   "5": [
     [
-      "Yisa verakhah meet Adonai utzedakah meelohei yisho",
-      "he receives blessing from the LORD and righteousness from the God of his salvation",
-      "he"
-    ],
-    [
-      "God give blessing and right standing",
-      "God gives blessing and right standing",
+      "God go bless dat person",
+      "God will bless that person",
       "pcm"
     ],
     [
-      "Olúwa fún un ní ìbùkún àti òdodo",
-      "the LORD gives him blessing and righteousness",
+      "yisa verakhah meet Adonai",
+      "he will receive blessing from the LORD",
+      "he"
+    ],
+    [
+      "òdodo láti ọ̀dọ̀ Ọlọ́run",
+      "righteousness from God",
       "yo"
     ],
     [
-      "Der HERR schenkt Segen und Gerechtigkeit",
-      "the LORD gives blessing and righteousness",
+      "vom Gott seiner Rettung",
+      "from the God of his salvation",
       "de"
     ],
     [
@@ -166,24 +166,24 @@
   ],
   "6": [
     [
-      "This generation dey seek God face",
-      "this generation seeks God’s face",
+      "zeh dor dorshav selah",
+      "this is the generation seeking him; Selah",
+      "he"
+    ],
+    [
+      "na dis generation dey find am",
+      "this generation is seeking him",
       "pcm"
     ],
     [
-      "Ìran yìí ń wá ojú Ọlọ́run",
-      "this generation seeks God’s face",
+      "ń wá ojú rẹ",
+      "seeking your face",
       "yo"
     ],
     [
-      "Diese Generation sucht Gottes Angesicht",
-      "this generation seeks God’s face",
+      "Jakobs Leute suchen dich",
+      "Jacob’s people seek you",
       "de"
-    ],
-    [
-      "Zeh dor dorshav mevakshei fanekha Yaakov selah",
-      "this is the generation seeking him, seeking your face, Jacob; Selah",
-      "he"
     ],
     [
       "ọgbọ a na achọ ihu gị",
@@ -198,23 +198,23 @@
   ],
   "7": [
     [
-      "Seu shearim rasheikhem vehinaseu pitchei olam veyavo melekh hakavod",
-      "lift your heads, gates; rise, ancient doors, that the King of glory may come",
-      "he"
-    ],
-    [
-      "Gates raise your heads for glory King",
-      "gates, lift your heads for the King of glory",
+      "gate make una raise head",
+      "gates, lift your heads",
       "pcm"
     ],
     [
-      "Ẹnu-ọ̀nà gbé orí sókè fún Ọba ògo",
-      "gates, lift your heads for the King of glory",
+      "ẹyin ilẹ̀kùn ayérayé wọ̀nyí",
+      "you everlasting doors",
       "yo"
     ],
     [
-      "Tore hebt eure Häupter für den König",
-      "gates, lift your heads for the King",
+      "seu shearim rasheikhem veyavo",
+      "lift your heads, gates, so he may enter",
+      "he"
+    ],
+    [
+      "der König der Herrlichkeit kommt",
+      "the King of glory comes",
       "de"
     ],
     [
@@ -230,23 +230,23 @@
   ],
   "8": [
     [
-      "God strong for battle glory King",
-      "God is strong in battle, the King of glory",
+      "who be dis glory King",
+      "who is this King of glory",
       "pcm"
     ],
     [
-      "Olúwa lágbára nínú ogun Ọba ògo",
-      "the LORD is mighty in battle, the King of glory",
+      "Olúwa lágbára nínú ogun",
+      "the LORD is mighty in battle",
       "yo"
     ],
     [
-      "Der HERR ist mächtig im Kampf",
-      "the LORD is mighty in battle",
+      "stark und gewaltig im Kampf",
+      "strong and mighty in battle",
       "de"
     ],
     [
-      "Mi zeh melekh hakavod Adonai izuz vegibor Adonai gibor milchamah",
-      "who is the King of glory? The LORD, strong and mighty in battle",
+      "Adonai izuz vegibor milchamah",
+      "the LORD is strong and mighty in battle",
       "he"
     ],
     [
@@ -262,23 +262,23 @@
   ],
   "9": [
     [
-      "Seu shearim rasheikhem vehinaseu pitchei olam veyavo melekh hakavod",
-      "lift your heads, gates; rise, ancient doors, that the King of glory may come",
-      "he"
-    ],
-    [
-      "Gates raise your heads for glory King",
-      "gates, lift your heads for the King of glory",
+      "gate make una raise head",
+      "gates, lift your heads",
       "pcm"
     ],
     [
-      "Ẹnu-ọ̀nà gbé orí sókè fún Ọba ògo",
-      "gates, lift your heads for the King of glory",
+      "ẹyin ilẹ̀kùn ayérayé wọ̀nyí",
+      "you everlasting doors",
       "yo"
     ],
     [
-      "Tore hebt eure Häupter für den König",
-      "gates, lift your heads for the King",
+      "seu shearim rasheikhem veyavo",
+      "lift your heads, gates, so he may enter",
+      "he"
+    ],
+    [
+      "der König der Herrlichkeit kommt",
+      "the King of glory comes",
       "de"
     ],
     [
@@ -289,23 +289,23 @@
   ],
   "10": [
     [
-      "God of armies na glory King",
-      "God of armies is the King of glory",
+      "na who be dis King",
+      "who is this King",
       "pcm"
     ],
     [
-      "Olúwa àwọn ọmọ-ogun ni Ọba ògo",
-      "the LORD of armies is the King of glory",
-      "yo"
-    ],
-    [
-      "Der HERR der Heerscharen ist der König",
-      "the LORD of hosts is the King",
+      "der HERR der Heerscharen",
+      "the LORD of hosts",
       "de"
     ],
     [
-      "Adonai tzevaot hu melekh hakavod selah",
-      "the LORD of hosts is the King of glory; Selah",
+      "Ọba ògo ni Olúwa",
+      "the LORD is the King of glory",
+      "yo"
+    ],
+    [
+      "Adonai tzevaot hu melekh hakavod",
+      "the LORD of hosts is the King of glory",
       "he"
     ]
   ]
