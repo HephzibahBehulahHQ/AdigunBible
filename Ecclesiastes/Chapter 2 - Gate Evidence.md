@@ -8,4 +8,6 @@ Local checks passed: the existing compiler found 26 verses, word-level palette e
 
 Retrofit: shorter core switches are now placed in the Teacher's experiment, inventory, and later questions instead of appended as four full paraphrases. The list of delights in verse 8 and the closing theological claim in verse 26 need independent source review; literary voice, language/gloss precision, and reader visual checks remain pending.
 
+Second pass: revised verses 1, 3, 4, 13, 16–20, 22, 24, and 25 to spread different parts of the Teacher’s experiment and questions across the core switches. The tightened strict audit reported `repeated-core-gloss=0` and `overused-core-phrase=0`; compiler and hover verifier pass for 26 verses and 122 phrases. This is mechanical evidence only; disputed wording and pastoral tone remain pending review.
+
 Reader registration, visual hover/rendering, independent language review, and final editorial sign-off are **pending**. No tracked reader file, merge, or deployment was changed in this draft.
