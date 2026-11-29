@@ -6,18 +6,18 @@
       "he"
     ],
     [
-      "Levite priest no get land share",
-      "Levitical priests do not receive a land share",
+      "among una Israel tribe land",
+      "among the land of your Israelite tribes",
       "pcm"
     ],
     [
-      "Àwọn àlùfáà Lefi kò ní ìpín ilẹ̀",
-      "the Levitical priests have no land portion",
+      "wọ́n yóò jẹ ẹbọ Olúwa",
+      "they will eat the LORD’s offerings",
       "yo"
     ],
     [
-      "Leviten erhalten keinen Landanteil mit Israel",
-      "Levites receive no land portion with Israel",
+      "vom Anteil des HERRN leben",
+      "live from the LORD’s portion",
       "de"
     ],
     [
@@ -28,13 +28,8 @@
   ],
   "2": [
     [
-      "Adonai hu nachalato kaasher diber lo",
-      "the LORD is his inheritance as he said to him",
-      "he"
-    ],
-    [
-      "God himself na their own inheritance",
-      "God himself is their inheritance",
+      "no get family land share",
+      "receive no family land share",
       "pcm"
     ],
     [
@@ -43,8 +38,13 @@
       "yo"
     ],
     [
-      "Der HERR selbst ist ihr Erbteil",
-      "the LORD himself is their inheritance",
+      "Adonai hu nachalato kaasher diber lo",
+      "the LORD is his inheritance as he said to him",
+      "he"
+    ],
+    [
+      "wie er ihnen versprochen hat",
+      "as he promised them",
       "de"
     ],
     [
@@ -55,23 +55,23 @@
   ],
   "3": [
     [
-      "Hazeróa vehalechayayim vehakevah lakohen",
-      "the shoulder, cheeks, and stomach for the priest",
-      "he"
-    ],
-    [
-      "Give priest shoulder cheeks and stomach",
-      "give the priest shoulder, cheeks, and stomach",
+      "when people sacrifice cow sheep",
+      "when people sacrifice an ox or sheep",
       "pcm"
     ],
     [
-      "Fún àlùfáà ní èjìká ẹrẹ̀kẹ́ àti ikùn",
-      "give the priest shoulder, cheeks, and stomach",
+      "Mishpat hakohanim me'et ha'am",
+      "the right of the priests from the people",
+      "he"
+    ],
+    [
+      "fún àlùfáà ní èjìká",
+      "give the priest the shoulder",
       "yo"
     ],
     [
-      "Gib dem Priester Schulter Backen und Magen",
-      "give the priest shoulder, cheeks, and stomach",
+      "beide Backen und den Magen",
+      "both cheeks and the stomach",
       "de"
     ],
     [
@@ -82,23 +82,23 @@
   ],
   "4": [
     [
-      "Reshit degankha tiroshkha veyitzharekha titten lo",
-      "give him the first of your grain, wine, and oil",
-      "he"
-    ],
-    [
-      "Give first grain wine oil wool",
-      "give first grain, wine, oil, and wool",
+      "give priest first grain harvest",
+      "give the priest the first grain harvest",
       "pcm"
     ],
     [
-      "Fún un ní àkọ́so ọkà wáìnì òróró",
-      "give him the first grain, wine, and oil",
+      "Reshit degankha titten lo",
+      "give him the first of your grain",
+      "he"
+    ],
+    [
+      "ọti wáìnì àti òróró",
+      "wine and oil",
       "yo"
     ],
     [
-      "Gib Erstlinge von Korn Wein Öl Wolle",
-      "give firstfruits of grain, wine, oil, and wool",
+      "und die erste Schafwolle",
+      "and the first sheep’s fleece",
       "de"
     ],
     [
@@ -109,23 +109,23 @@
   ],
   "5": [
     [
-      "Ki vo bachar Adonai Elohekha laamod lesharet",
-      "for the LORD your God chose him to stand and minister",
+      "Ki vo bachar Adonai Elohekha",
+      "for the LORD your God chose him",
       "he"
     ],
     [
-      "God choose priest serve for him",
-      "God chose the priest to serve him",
+      "God pick am from tribes",
+      "God picked him from the tribes",
       "pcm"
     ],
     [
-      "Olúwa yan án láti ṣe ìránṣẹ́",
-      "the LORD chose him to serve",
+      "láti dúró ṣe ìránṣẹ́",
+      "to stand and serve",
       "yo"
     ],
     [
-      "Der HERR erwählte ihn zum Dienst",
-      "the LORD chose him for service",
+      "in seinem Namen immerfort",
+      "in his name continually",
       "de"
     ],
     [
@@ -141,18 +141,18 @@
       "he"
     ],
     [
-      "Levite fit come from any town",
-      "a Levite may come from any town",
+      "Levite fit leave any town",
+      "a Levite may leave any town",
       "pcm"
     ],
     [
-      "Ọmọ Lefi lè wá láti ìlú kankan",
-      "a Levite may come from any town",
+      "pẹ̀lú gbogbo ìfẹ́ ọkàn rẹ",
+      "with all the desire of his heart",
       "yo"
     ],
     [
-      "Ein Levit darf aus jeder Stadt kommen",
-      "a Levite may come from any town",
+      "an den erwählten Ort",
+      "to the chosen place",
       "de"
     ],
     [
@@ -163,23 +163,23 @@
   ],
   "7": [
     [
-      "Vesheret beshem Adonai Elohav kekhol echav haleviyim",
-      "he ministers in the LORD his God’s name like his fellow Levites",
+      "Vesheret beshem Adonai Elohav",
+      "and he ministers in the name of the LORD his God",
       "he"
     ],
     [
-      "Serve God with other Levite brothers",
-      "serve God with the other Levites",
-      "pcm"
-    ],
-    [
-      "Ó sin Olúwa pẹ̀lú àwọn Lefi mìíràn",
-      "he serves the LORD with other Levites",
+      "ní orúkọ Olúwa Ọlọ́run rẹ",
+      "in the name of the LORD his God",
       "yo"
     ],
     [
-      "Er dient mit den anderen Leviten",
-      "he serves with the other Levites",
+      "with other Levite brothers dem",
+      "with his other Levite brothers",
+      "pcm"
+    ],
+    [
+      "die dort vor ihm stehen",
+      "who stand there before him",
       "de"
     ],
     [
@@ -190,23 +190,23 @@
   ],
   "8": [
     [
-      "Chelek kechelek yokhelu levado mimkarav al haavot",
-      "they eat equal portions apart from proceeds of family property",
-      "he"
-    ],
-    [
-      "Give am same food share still",
-      "still give him the same food portion",
+      "give am equal food share",
+      "give him an equal food portion",
       "pcm"
     ],
     [
-      "Fún un ní ìpín oúnjẹ tó dọ́gba",
-      "give him an equal food portion",
+      "pẹ̀lú àwọn Lefi mìíràn",
+      "with the other Levites",
       "yo"
     ],
     [
-      "Gib ihm den gleichen Anteil am Essen",
-      "give him the same food portion",
+      "Chelek kechelek yokhelu levado",
+      "they eat equal portions apart",
+      "he"
+    ],
+    [
+      "trotz Verkauf des Familienbesitzes",
+      "despite the sale of family property",
       "de"
     ],
     [
@@ -217,23 +217,23 @@
   ],
   "9": [
     [
+      "as una enter new land",
+      "as you enter the new land",
+      "pcm"
+    ],
+    [
       "Lo tilmad laasot ketoavot hagoyim hahem",
       "do not learn to do those nations’ detestable practices",
       "he"
     ],
     [
-      "No copy bad ways of nations",
-      "do not copy the nations’ detestable ways",
-      "pcm"
-    ],
-    [
-      "Má kọ́ ìṣe ìríra àwọn orílẹ̀ èdè",
-      "do not learn the nations’ detestable practices",
+      "Má kọ́ ìṣe ìríra wọn",
+      "do not learn their detestable practices",
       "yo"
     ],
     [
-      "Lerne die abscheulichen Bräuche nicht",
-      "do not learn the detestable customs",
+      "der Völker um euch",
+      "of the nations around you",
       "de"
     ],
     [
@@ -249,18 +249,18 @@
       "he"
     ],
     [
-      "No pass child through fire ever",
-      "never pass a child through fire",
+      "no pass child through fire",
+      "do not pass a child through fire",
       "pcm"
     ],
     [
-      "Má mú ọmọ kọjá inú iná",
-      "do not pass a child through fire",
+      "má ṣe iṣẹ́ àjẹ́",
+      "do not practice sorcery",
       "yo"
     ],
     [
-      "Lass kein Kind durchs Feuer gehen",
-      "do not let a child pass through fire",
+      "keine Zeichen oder Omen deuten",
+      "do not interpret signs or omens",
       "de"
     ],
     [
@@ -276,18 +276,18 @@
       "he"
     ],
     [
-      "No ask spirits or call dead",
-      "do not consult spirits or call the dead",
+      "no charm person at all",
+      "do not charm anyone",
       "pcm"
     ],
     [
-      "Má pe ẹ̀mí tàbí béèrè lọ́wọ́ òkú",
-      "do not call spirits or inquire of the dead",
+      "má ṣe bá ẹ̀mí sọ̀rọ̀",
+      "do not speak with spirits",
       "yo"
     ],
     [
-      "Befrage keine Geister oder die Toten",
-      "do not consult spirits or the dead",
+      "oder die Toten befragen",
+      "or consult the dead",
       "de"
     ],
     [
@@ -303,18 +303,18 @@
       "he"
     ],
     [
-      "God drive dem out for bad ways",
-      "God drives them out for detestable ways",
-      "pcm"
-    ],
-    [
-      "Olúwa lé wọn jáde nítorí ìṣe ìríra",
-      "the LORD drives them out for detestable practices",
+      "nítorí gbogbo ìṣe ìríra wọ̀nyí",
+      "because of all these detestable practices",
       "yo"
     ],
     [
-      "Der HERR vertreibt sie wegen solcher Taten",
-      "the LORD drives them out because of such deeds",
+      "God drive dem nation comot",
+      "God drives those nations out",
+      "pcm"
+    ],
+    [
+      "vor euren Augen hinaus",
+      "out before your eyes",
       "de"
     ],
     [
@@ -330,18 +330,18 @@
       "he"
     ],
     [
-      "Stay true to God with whole heart",
-      "stay wholly faithful to God",
+      "no divide your heart two ways",
+      "do not divide your heart two ways",
       "pcm"
     ],
     [
-      "Jẹ́ olóòótọ́ pátápátá sí Olúwa",
-      "be completely faithful to the LORD",
+      "jẹ́ olóòótọ́ fún Olúwa",
+      "be loyal to the LORD",
       "yo"
     ],
     [
-      "Bleib dem HERRN ganz und gar treu",
-      "remain wholly faithful to the LORD",
+      "bleib ganz bei ihm",
+      "stay wholly with him",
       "de"
     ],
     [
@@ -357,18 +357,18 @@
       "he"
     ],
     [
-      "Nations follow diviners but una no",
-      "nations follow diviners, but you must not",
+      "but God no give una dat",
+      "but God did not give you that",
       "pcm"
     ],
     [
-      "Àwọn orílẹ̀ èdè gbọ́ afọṣẹ ṣùgbọ́n ẹ má ṣe bẹ́ẹ̀",
-      "the nations listen to diviners, but you must not",
+      "má tẹ̀lé àwọn afọṣẹ wọ̀nyí",
+      "do not follow these diviners",
       "yo"
     ],
     [
-      "Die Völker hören Wahrsager ihr aber nicht",
-      "the nations listen to diviners, but you must not",
+      "nicht euer Weg vor Gott",
+      "not your way before God",
       "de"
     ],
     [
@@ -379,24 +379,24 @@
   ],
   "15": [
     [
-      "Navi mikirbekha meachekha kamoni yakim lekha Adonai",
-      "the LORD raises a prophet like me from your own people",
-      "he"
-    ],
-    [
-      "God raise prophet from una people",
-      "God raises a prophet from your people",
+      "God go raise am up",
+      "God will raise him up",
       "pcm"
     ],
     [
-      "Olúwa yóò gbé wòlíì dìde láàárín yín",
-      "the LORD will raise a prophet among you",
-      "yo"
+      "Navi mikirbekha meachekha kamoni",
+      "a prophet from your brothers like me",
+      "he"
     ],
     [
-      "Der HERR erweckt einen Propheten aus euch",
-      "the LORD raises a prophet from among you",
+      "aus eurer eigenen Mitte",
+      "from your own midst",
       "de"
+    ],
+    [
+      "ẹ gbọ́ ọ̀rọ̀ rẹ dáadáa",
+      "listen carefully to his words",
+      "yo"
     ],
     [
       "Ku saurare shi da kyau",
@@ -406,23 +406,23 @@
   ],
   "16": [
     [
+      "for Horeb big assembly dat day",
+      "at Horeb’s great assembly that day",
+      "pcm"
+    ],
+    [
       "Lo osef lishmoa et kol Adonai Elohai",
       "let me not again hear the voice of the LORD my God",
       "he"
     ],
     [
-      "For Horeb una fear God fire",
-      "at Horeb you feared God’s fire",
-      "pcm"
-    ],
-    [
-      "Ní Horebu ẹ bẹ̀rù iná ńlá náà",
-      "at Horeb you feared the great fire",
+      "kí n má rí iná ńlá náà",
+      "let me not see that great fire",
       "yo"
     ],
     [
-      "Am Horeb fürchtetet ihr die große Flamme",
-      "at Horeb you feared the great flame",
+      "sonst muss ich sterben",
+      "otherwise I must die",
       "de"
     ],
     [
@@ -438,18 +438,18 @@
       "he"
     ],
     [
-      "God say dem talk well",
-      "God said they spoke rightly",
+      "wetin dem talk dey right",
+      "what they said is right",
       "pcm"
     ],
     [
-      "Olúwa ní wọ́n sọ ọ́ dáadáa",
-      "the LORD said they spoke well",
+      "wọn sọ ọ́ dáadáa",
+      "they spoke well",
       "yo"
     ],
     [
-      "Der HERR sagte sie haben gut gesprochen",
-      "the LORD said they spoke well",
+      "das war gut gesagt",
+      "that was well said",
       "de"
     ],
     [
@@ -460,23 +460,23 @@
   ],
   "18": [
     [
-      "Venatati devarai befiv vediber aleihem",
-      "I will put my words in his mouth and he will speak to them",
+      "Navi akim lahem mikerev acheihem kamokha",
+      "I will raise a prophet for them from their people like you",
       "he"
     ],
     [
-      "God put his words for prophet mouth",
-      "God puts his words in the prophet’s mouth",
+      "I go put my words for him mouth",
+      "I will put my words in his mouth",
       "pcm"
     ],
     [
-      "Olúwa fi ọ̀rọ̀ rẹ sí ẹnu wòlíì",
-      "the LORD puts his words in the prophet’s mouth",
+      "kí ó sọ gbogbo àṣẹ mi",
+      "so he speaks all my commands",
       "yo"
     ],
     [
-      "Gott legt seine Worte in den Mund",
-      "God puts his words in the mouth",
+      "zu seinem eigenen Volk",
+      "to his own people",
       "de"
     ],
     [
@@ -487,23 +487,23 @@
   ],
   "19": [
     [
-      "Asher lo yishma el devarai anokhi edrosh meimo",
-      "the one who does not hear my words, I will require it from him",
+      "Asher lo yishma el devarai",
+      "whoever does not hear my words",
       "he"
     ],
     [
-      "No ignore God word from prophet",
-      "do not ignore God’s word through the prophet",
+      "wey prophet talk for my name",
+      "which the prophet speaks in my name",
       "pcm"
     ],
     [
-      "Má kọ̀ láti gbọ́ ọ̀rọ̀ Olúwa",
-      "do not refuse to hear the LORD’s word",
+      "èmi yóò béèrè lọwọ rẹ̀",
+      "I will require it from that person",
       "yo"
     ],
     [
-      "Wer seine Worte nicht hört verantwortet sich",
-      "whoever does not hear his words answers for it",
+      "ihn werde ich zur Rechenschaft ziehen",
+      "I will hold him accountable",
       "de"
     ],
     [
@@ -519,18 +519,18 @@
       "he"
     ],
     [
-      "Prophet no speak lie for God name",
-      "a prophet must not speak falsely in God’s name",
+      "wey I no command am",
+      "which I did not command him",
       "pcm"
     ],
     [
-      "Wòlíì má sọ ohun tí Olúwa kò pa láṣẹ",
-      "the prophet must not say what the LORD did not command",
+      "tàbí ní orúkọ òrìṣà mìíràn",
+      "or in the name of another god",
       "yo"
     ],
     [
-      "Ein Prophet spricht nicht ohne Gottes Auftrag",
-      "a prophet does not speak without God’s commission",
+      "muss dieser Prophet sterben",
+      "this prophet must die",
       "de"
     ],
     [
@@ -541,23 +541,23 @@
   ],
   "21": [
     [
-      "Eikhah neda et hadavar asher lo dibero Adonai",
-      "how do we know the word the LORD has not spoken",
-      "he"
-    ],
-    [
-      "How we go know God no talk",
-      "how can we know God did not speak",
-      "pcm"
-    ],
-    [
-      "Báwo la ṣe mọ̀ pé Olúwa kò sọ",
-      "how do we know the LORD did not speak",
+      "a ń béèrè ní ọkàn",
+      "we ask within our hearts",
       "yo"
     ],
     [
-      "Woran erkennen wir Gottes Wort nicht",
-      "how do we recognize a word not from God",
+      "Eikhah neda et hadavar",
+      "how can we know the word",
+      "he"
+    ],
+    [
+      "wey God no talk at all",
+      "which God did not speak at all",
+      "pcm"
+    ],
+    [
+      "ob es vom HERRN kommt",
+      "whether it comes from the LORD",
       "de"
     ],
     [
@@ -573,19 +573,19 @@
       "he"
     ],
     [
-      "If word no happen God no talk",
-      "if the word does not happen, God did not speak",
+      "God no send dat word",
+      "God did not send that word",
       "pcm"
     ],
     [
-      "Bí kò bá ṣẹ Olúwa kò sọ ọ́",
-      "if it does not happen, the LORD did not say it",
-      "yo"
+      "er sprach aus eigener Vermessenheit",
+      "he spoke from his own presumption",
+      "de"
     ],
     [
-      "Wenn es nicht eintrifft sprach Gott nicht",
-      "if it does not happen, God did not speak",
-      "de"
+      "má ṣe bẹ̀rù wòlíì náà",
+      "do not fear that prophet",
+      "yo"
     ],
     [
       "msimwogope nabii huyo",
