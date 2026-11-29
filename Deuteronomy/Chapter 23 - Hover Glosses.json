@@ -1,23 +1,23 @@
 {
   "1": [
     [
-      "Lo yavo petzua daka ukhrut shofkhah bikhal Adonai",
-      "a man with the named genital injury may not enter the assembly",
+      "Lo yavo petzua daka",
+      "one with crushed genitals may not enter",
       "he"
     ],
     [
-      "Man with injured genitals no enter assembly",
-      "a man with the named genital injury may not enter the assembly",
+      "man wey body don wound",
+      "a man whose body has been injured",
       "pcm"
     ],
     [
-      "Ọkùnrin tí ara ìbímọ rẹ bàjẹ́ kò wọ ìpéjọ",
-      "a man with the named genital injury may not enter the assembly",
+      "ẹni tí ara ìbímọ rẹ̀ bàjẹ́",
+      "someone whose genitals have been injured",
       "yo"
     ],
     [
-      "Ein Mann mit verletzten Genitalien tritt nicht ein",
-      "a man with the named genital injury may not enter the assembly",
+      "nicht in die Versammlung des HERRN",
+      "not into the LORD’s assembly",
       "de"
     ],
     [
@@ -28,23 +28,23 @@
   ],
   "2": [
     [
-      "Lo yavo mamzer bikhal Adonai",
-      "a child from a forbidden union may not enter the assembly",
-      "he"
-    ],
-    [
-      "Child from forbidden union no enter assembly",
-      "a child from a forbidden union may not enter the assembly",
+      "pikin wey come from forbidden union",
+      "a child born from a forbidden union",
       "pcm"
     ],
     [
-      "Ọmọ tí ìbáṣepọ̀ èèwọ̀ bí kò wọ ìpéjọ",
-      "a child from a forbidden union may not enter the assembly",
+      "Lo yavo mamzer bikhal Adonai",
+      "such a child may not enter the LORD’s assembly",
+      "he"
+    ],
+    [
+      "kò wọ ìpéjọ Olúwa",
+      "does not enter the LORD’s assembly",
       "yo"
     ],
     [
-      "Ein Kind aus verbotener Verbindung tritt nicht ein",
-      "a child from a forbidden union may not enter the assembly",
+      "bis in die zehnte Generation",
+      "through the tenth generation",
       "de"
     ],
     [
@@ -55,23 +55,23 @@
   ],
   "3": [
     [
-      "Lo yavo ammoni umoavi bikhal Adonai",
-      "Ammonites and Moabites may not enter the assembly",
-      "he"
-    ],
-    [
-      "Ammonite Moabite no enter God assembly",
-      "Ammonites and Moabites may not enter the assembly",
+      "Ammon and Moab people dem",
+      "the Ammonite and Moabite peoples",
       "pcm"
     ],
     [
-      "Àwọn ọmọ Ammoni àti Moabu kò wọ ìpéjọ",
-      "Ammonites and Moabites may not enter the assembly",
+      "Lo yavo ammoni umoavi bikhal Adonai",
+      "Ammonite or Moabite may not enter the LORD’s assembly",
+      "he"
+    ],
+    [
+      "títí dé ìran kẹwàá",
+      "through the tenth generation",
       "yo"
     ],
     [
-      "Ammoniter und Moabiter treten nicht zur Versammlung",
-      "Ammonites and Moabites may not enter the assembly",
+      "auch danach nicht hinein",
+      "not even after that",
       "de"
     ],
     [
@@ -82,23 +82,23 @@
   ],
   "4": [
     [
-      "Al devar asher lo kidmu etkhem balechem uvamayim",
-      "they withheld food and water and hired Balaam to curse Israel",
+      "lo kidmu etkhem balechem uvamayim",
+      "they did not meet you with bread and water",
       "he"
     ],
     [
-      "Dem no bring bread water hire Balaam",
-      "they withheld food and water and hired Balaam to curse Israel",
+      "dem hire Balaam to curse una",
+      "they hired Balaam to curse you",
       "pcm"
     ],
     [
-      "Wọ́n kò mú búrẹ́dì omi wọ́n bẹ Balaamu",
-      "they withheld food and water and hired Balaam to curse Israel",
+      "ọmọ Beori láti Petori",
+      "son of Beor from Pethor",
       "yo"
     ],
     [
-      "Sie brachten kein Brot Wasser und mieteten Bileam",
-      "they withheld food and water and hired Balaam to curse Israel",
+      "aus Mesopotamien auf eurem Weg",
+      "from Mesopotamia on your road",
       "de"
     ],
     [
@@ -109,23 +109,23 @@
   ],
   "5": [
     [
-      "Vayahafoh Adonai Elohekha lekha et hakelalah livrakhah",
-      "the LORD changed the curse into a blessing",
-      "he"
-    ],
-    [
-      "God turn curse into blessing for una",
-      "the LORD changed the curse into a blessing",
+      "God no gree hear Balaam",
+      "God would not listen to Balaam",
       "pcm"
     ],
     [
-      "Olúwa yí èpè padà sí ìbùkún",
-      "the LORD changed the curse into a blessing",
+      "Vayahafoh Adonai Elohekha lekha et hakelalah livrakhah",
+      "the LORD your God turned the curse into blessing for you",
+      "he"
+    ],
+    [
+      "nítorí ó fẹ́ràn yín",
+      "because he loves you",
       "yo"
     ],
     [
-      "Der HERR verwandelte Fluch in Segen",
-      "the LORD changed the curse into a blessing",
+      "aus Fluch wurde Segen",
+      "the curse became blessing",
       "de"
     ],
     [
@@ -137,22 +137,22 @@
   "6": [
     [
       "Lo tidrosh shelomam vetovatam kol yamekha",
-      "do not seek their peace or prosperity",
+      "do not seek their peace or good throughout your days",
       "he"
     ],
     [
-      "No seek their peace or success",
-      "do not seek their peace or prosperity",
+      "no chase their peace",
+      "do not pursue their peace",
       "pcm"
     ],
     [
-      "Má wá àlàáfíà tàbí àṣeyọrí wọn",
-      "do not seek their peace or prosperity",
+      "aṣeyọrí wọn ní gbogbo ọjọ́",
+      "their prosperity on any day",
       "yo"
     ],
     [
-      "Suche weder ihren Frieden noch ihr Wohlergehen",
-      "do not seek their peace or prosperity",
+      "an keinem deiner Tage",
+      "on none of your days",
       "de"
     ],
     [
@@ -164,22 +164,22 @@
   "7": [
     [
       "Lo tetaev edomi ki achikha hu",
-      "do not despise Edomites or Egyptians",
+      "do not despise an Edomite, for he is your brother",
       "he"
     ],
     [
-      "No hate Edomite brother nor Egyptian",
-      "do not despise Edomites or Egyptians",
+      "Edom na your brother",
+      "Edom is your kin",
       "pcm"
     ],
     [
-      "Má kórìíra ọmọ Edomu tàbí ọmọ Ejibiti",
-      "do not despise Edomites or Egyptians",
+      "má kórìíra ọmọ Ejibiti",
+      "do not despise an Egyptian",
       "yo"
     ],
     [
-      "Verachte Edomiter und Ägypter nicht",
-      "do not despise Edomites or Egyptians",
+      "du warst Fremder in seinem Land",
+      "you lived as a foreigner in his land",
       "de"
     ],
     [
@@ -191,23 +191,23 @@
   "8": [
     [
       "Banim asher yivaldu lahem dor shlishi yavo",
-      "their children may enter in the third generation",
+      "their children born in the third generation may enter",
       "he"
     ],
     [
-      "Third generation children fit enter assembly",
-      "their children may enter in the third generation",
+      "aus Edom und Ägypten",
+      "from Edom and Egypt",
+      "de"
+    ],
+    [
+      "third generation pikin fit enter",
+      "third generation children may enter",
       "pcm"
     ],
     [
-      "Ọmọ ìran kẹta lè wọ ìpéjọ Olúwa",
-      "their children may enter in the third generation",
+      "wọ́n lè wọ ìpéjọ Olúwa",
+      "they may enter the LORD’s assembly",
       "yo"
-    ],
-    [
-      "Kinder der dritten Generation dürfen eintreten",
-      "their children may enter in the third generation",
-      "de"
     ],
     [
       "Third generation pickney can join assembly",
@@ -217,23 +217,23 @@
   ],
   "9": [
     [
-      "Ki tetzeh machaneh al oyvekha venishmarta mikol davar ra",
-      "keep evil away from the war camp",
+      "Ki tetzeh machaneh al oyvekha",
+      "when your camp goes out against your enemies",
       "he"
     ],
     [
-      "War camp stay clear from evil",
-      "keep evil away from the war camp",
+      "war camp no carry evil",
+      "the war camp must avoid evil",
       "pcm"
     ],
     [
-      "Àgọ́ ogun yà kúrò nínú ibi",
-      "keep evil away from the war camp",
+      "ẹ yà kúrò ní ibi",
+      "keep apart from evil",
       "yo"
     ],
     [
-      "Das Kriegslager hält sich vom Bösen fern",
-      "keep evil away from the war camp",
+      "haltet euch vom Bösen fern",
+      "keep yourselves away from evil",
       "de"
     ],
     [
@@ -245,22 +245,22 @@
   "10": [
     [
       "Ki yihyeh vekha ish asher lo yihyeh tahor",
-      "a man made unclean at night stays outside the camp",
+      "if among you a man is unclean",
       "he"
     ],
     [
-      "Night uncleanness make man leave camp",
-      "a man made unclean at night stays outside the camp",
+      "night thing make am unclean",
+      "a nighttime occurrence makes him unclean",
       "pcm"
     ],
     [
-      "Àìmọ́ alẹ́ mú ọkùnrin jáde kúrò ní àgọ́",
-      "a man made unclean at night stays outside the camp",
+      "kí ó jáde kúrò ní àgọ́",
+      "he must leave the camp",
       "yo"
     ],
     [
-      "Nächtliche Unreinheit schickt ihn aus dem Lager",
-      "a man made unclean at night stays outside the camp",
+      "bleibt er draußen bis zum Abend",
+      "he stays outside until evening",
       "de"
     ],
     [
@@ -272,22 +272,22 @@
   "11": [
     [
       "Vehayah lifnot erev yirchatz bamayim",
-      "wash in the evening and return after sunset",
+      "toward evening he washes with water",
       "he"
     ],
     [
-      "Wash for evening return after sunset",
-      "wash in the evening and return after sunset",
+      "when sun don set",
+      "when the sun has set",
       "pcm"
     ],
     [
-      "Wẹ̀ ní alẹ́ padà lẹ́yìn ìwọ̀ oòrùn",
-      "wash in the evening and return after sunset",
+      "ó lè padà sínú àgọ́",
+      "he may return into camp",
       "yo"
     ],
     [
-      "Abends waschen nach Sonnenuntergang zurückkehren",
-      "wash in the evening and return after sunset",
+      "erst nach dem Sonnenuntergang",
+      "only after sunset",
       "de"
     ],
     [
@@ -299,23 +299,23 @@
   "12": [
     [
       "Veyad tihyeh lekha michutz lamachaneh",
-      "set a place outside the camp for relieving yourself",
+      "you shall have a place outside the camp",
       "he"
     ],
     [
-      "Make toilet place outside camp",
-      "set a place outside the camp for relieving yourself",
+      "ein eigener Ort dafür",
+      "a dedicated place for this",
+      "de"
+    ],
+    [
+      "go there when nature call",
+      "go there to relieve yourself",
       "pcm"
     ],
     [
-      "Ṣe ibi ìgbẹ̀yà sí òde àgọ́",
-      "set a place outside the camp for relieving yourself",
+      "ní òde àgọ́ náà",
+      "outside that camp",
       "yo"
-    ],
-    [
-      "Richte einen Ort außerhalb des Lagers ein",
-      "set a place outside the camp for relieving yourself",
-      "de"
     ],
     [
       "Keep di place outside di camp",
@@ -326,22 +326,22 @@
   "13": [
     [
       "Veyated tihyeh lekha al azenecha",
-      "dig and cover your waste outside the camp",
+      "you shall have a digging tool among your equipment",
       "he"
     ],
     [
-      "Dig hole cover waste after toilet",
-      "dig and cover your waste outside the camp",
+      "dig hole when you go",
+      "dig a hole when you go out",
       "pcm"
     ],
     [
-      "Walẹ̀ kí o sì bo ìgbẹ̀ rẹ",
-      "dig and cover your waste outside the camp",
+      "bo ìgbẹ̀ rẹ mọ́lẹ̀",
+      "cover your waste in the ground",
       "yo"
     ],
     [
-      "Grabe ein Loch und decke Unrat zu",
-      "dig and cover your waste outside the camp",
+      "weit außerhalb des Lagers",
+      "well outside the camp",
       "de"
     ],
     [
@@ -353,22 +353,22 @@
   "14": [
     [
       "Ki Adonai Elohekha mithalekh bekerev machanekha",
-      "the LORD walks in the camp, so keep it holy",
+      "the LORD your God walks through your camp",
       "he"
     ],
     [
-      "God walk camp keep am holy",
-      "the LORD walks in the camp, so keep it holy",
+      "God dey rescue una",
+      "God is rescuing you",
       "pcm"
     ],
     [
-      "Olúwa rìn ní àgọ́ ẹ jẹ́ kí ó mọ́",
-      "the LORD walks in the camp, so keep it holy",
+      "ó fi ọ̀tá lé yín lọ́wọ́",
+      "he gives the enemy into your hands",
       "yo"
     ],
     [
-      "Der HERR geht im Lager haltet es heilig",
-      "the LORD walks in the camp, so keep it holy",
+      "haltet euer Lager heilig",
+      "keep your camp holy",
       "de"
     ],
     [
@@ -379,23 +379,23 @@
   ],
   "15": [
     [
-      "Lo tasgir eved el adonav",
-      "do not return the escaped servant to his master",
-      "he"
-    ],
-    [
-      "No carry escaped servant back master",
-      "do not return the escaped servant to his master",
+      "servant don escape reach una",
+      "a servant has escaped to you",
       "pcm"
     ],
     [
-      "Má dá ìránṣẹ́ tó sá padà fún olúwa",
-      "do not return the escaped servant to his master",
+      "Lo tasgir eved el adonav",
+      "do not hand a servant over to his master",
+      "he"
+    ],
+    [
+      "má dá a padà",
+      "do not send him back",
       "yo"
     ],
     [
-      "Liefere den geflohenen Diener nicht zurück",
-      "do not return the escaped servant to his master",
+      "an seinen früheren Herrn",
+      "to his former master",
       "de"
     ],
     [
@@ -407,23 +407,23 @@
   "16": [
     [
       "Imkha yeshev bekirbekha bamakom asher yivchar",
-      "let the escaped person live where they choose without oppression",
+      "he shall live among you in a place he chooses",
       "he"
     ],
     [
-      "Let escaped person choose town no oppress",
-      "let the escaped person live where they choose without oppression",
+      "e fit choose any town",
+      "he may choose any town",
       "pcm"
     ],
     [
-      "Jẹ́ kí ó yan ìlú má ṣe ni í lára",
-      "let the escaped person live where they choose without oppression",
-      "yo"
+      "an dem Ort seiner Wahl",
+      "at the place of his choosing",
+      "de"
     ],
     [
-      "Lass ihn seinen Wohnort wählen bedrücke ihn nicht",
-      "let the escaped person live where they choose without oppression",
-      "de"
+      "má ṣe ni í lára",
+      "do not oppress him",
+      "yo"
     ],
     [
       "Let dem choose place nuh oppress",
@@ -433,23 +433,23 @@
   ],
   "17": [
     [
-      "Lo tihyeh kedeshah mibnot Yisrael velo yihyeh kadesh",
-      "women and men of Israel must not become cult prostitutes",
+      "Lo tihyeh kedeshah mibnot Yisrael",
+      "no cult prostitute among Israel’s daughters",
       "he"
     ],
     [
-      "No woman man become shrine prostitute",
-      "women and men of Israel must not become cult prostitutes",
+      "Israel man no join dat work",
+      "an Israelite man must not join that work",
       "pcm"
     ],
     [
-      "Obìnrin tàbí ọkùnrin má ṣe iṣẹ́ àgbèrè ilé òrìṣà",
-      "women and men of Israel must not become cult prostitutes",
+      "àwọn ọmọ Israẹli ni",
+      "this concerns the children of Israel",
       "yo"
     ],
     [
-      "Frau und Mann sollen keine Kultprostitution ausüben",
-      "women and men of Israel must not become cult prostitutes",
+      "keine Tempelprostitution unter euch",
+      "no cult prostitution among you",
       "de"
     ],
     [
@@ -461,22 +461,22 @@
   "18": [
     [
       "Lo tavi etnan zonah umechir kelev beit Adonai",
-      "do not bring prostitution earnings as payment for a vow",
+      "do not bring a prostitute’s fee or dog’s price into the LORD’s house",
       "he"
     ],
     [
-      "No bring prostitution pay for vow",
-      "do not bring prostitution earnings as payment for a vow",
+      "vow money no come from prostitution",
+      "vow money must not come from prostitution",
       "pcm"
     ],
     [
-      "Má mú owó iṣẹ́ àgbèrè wá fún ẹ̀jẹ̀",
-      "do not bring prostitution earnings as payment for a vow",
+      "tàbí owó tí a ta ajá",
+      "or money from the sale of a dog",
       "yo"
     ],
     [
-      "Bring keinen Prostitutionslohn für ein Gelübde",
-      "do not bring prostitution earnings as payment for a vow",
+      "beides ist dem HERRN verhasst",
+      "both are detestable to the LORD",
       "de"
     ],
     [
@@ -488,154 +488,154 @@
   "19": [
     [
       "Lo tashikh leachikha neshekh kesef neshekh okhel",
-      "do not charge a fellow Israelite interest on loans",
+      "do not charge your kin interest on money or food",
       "he"
     ],
     [
-      "No charge brother interest for loan",
-      "do not charge a fellow Israelite interest on loans",
+      "no charge your own people interest",
+      "do not charge interest to your own people",
       "pcm"
     ],
     [
-      "Má gba èlé lọ́wọ́ arákùnrin rẹ",
-      "do not charge a fellow Israelite interest on loans",
+      "lórí owó tàbí oúnjẹ",
+      "on money or food",
       "yo"
     ],
     [
-      "Verlange keine Zinsen von deinem Bruder",
-      "do not charge a fellow Israelite interest on loans",
+      "auch nicht auf andere Darlehen",
+      "nor on any other loan",
       "de"
     ]
   ],
   "20": [
     [
       "Lanokhri tashikh uleachikha lo tashikh",
-      "interest may be charged to a foreigner, not a fellow Israelite",
+      "charge a foreigner interest but not your kin",
       "he"
     ],
     [
-      "Foreigner interest fit brother interest no",
-      "interest may be charged to a foreigner, not a fellow Israelite",
+      "foreigner fit pay interest",
+      "a foreigner may pay interest",
       "pcm"
     ],
     [
-      "Àlejò lè san èlé arákùnrin má san",
-      "interest may be charged to a foreigner, not a fellow Israelite",
+      "arákùnrin rẹ kò san èlé",
+      "your kin does not pay interest",
       "yo"
     ],
     [
-      "Von Fremden Zinsen vom Bruder keine",
-      "interest may be charged to a foreigner, not a fellow Israelite",
+      "der HERR segnet deine Arbeit im Land",
+      "the LORD blesses your work in the land",
       "de"
     ]
   ],
   "21": [
     [
-      "Ki tidor neder laAdonai Elohekha lo teakher leshalmo",
-      "pay a vow made to the LORD without delay",
+      "Ki tidor neder laAdonai Elohekha",
+      "if you make a vow to the LORD your God",
       "he"
     ],
     [
-      "Vow to God pay am quick",
-      "pay a vow made to the LORD without delay",
+      "pay am sharp sharp",
+      "pay it promptly",
       "pcm"
     ],
     [
-      "Ṣe ẹ̀jẹ̀ fún Olúwa san án kánkán",
-      "pay a vow made to the LORD without delay",
-      "yo"
+      "Gott wird es einfordern",
+      "God will require it",
+      "de"
     ],
     [
-      "Erfülle dein Gelübde vor Gott ohne Verzug",
-      "pay a vow made to the LORD without delay",
-      "de"
+      "bí o bá pẹ́ ẹ̀ṣẹ̀ ni",
+      "if you delay, it becomes sin",
+      "yo"
     ]
   ],
   "22": [
     [
-      "Vekhi techdal lindor lo yihyeh vekha chet",
-      "not making a vow is not a sin",
-      "he"
-    ],
-    [
-      "No vow no sin for you",
-      "not making a vow is not a sin",
+      "you no make any vow",
+      "you make no vow",
       "pcm"
     ],
     [
-      "Bí o kò ṣe ẹ̀jẹ̀ ẹ̀ṣẹ̀ kò sí",
-      "not making a vow is not a sin",
+      "Vekhi techdal lindor lo yihyeh vekha chet",
+      "if you refrain from a vow, you have no sin",
+      "he"
+    ],
+    [
+      "ẹ̀ṣẹ̀ kò sí fún ọ",
+      "there is no sin for you",
       "yo"
     ],
     [
-      "Ohne Gelübde liegt keine Sünde vor",
-      "not making a vow is not a sin",
+      "freiwillig darfst du schweigen",
+      "you may choose to make no vow",
       "de"
     ]
   ],
   "23": [
     [
-      "Motza sefatekha tishmor veasita",
-      "fulfill a freewill vow spoken to the LORD",
-      "he"
-    ],
-    [
-      "Do wetin you promise God mouth",
-      "fulfill a freewill vow spoken to the LORD",
+      "wetin your mouth promise God",
+      "what your mouth promises God",
       "pcm"
     ],
     [
-      "Ṣe ohun tí ẹnu rẹ ṣèlérí fún Olúwa",
-      "fulfill a freewill vow spoken to the LORD",
+      "Motza sefatekha tishmor veasita",
+      "guard and do what your lips utter",
+      "he"
+    ],
+    [
+      "ṣe gẹ́gẹ́ bí o ti sọ",
+      "do as you said",
       "yo"
     ],
     [
-      "Halte und erfülle dein ausgesprochenes Gelübde",
-      "fulfill a freewill vow spoken to the LORD",
+      "das freiwillige Gelübde vor ihm",
+      "the voluntary vow made before him",
       "de"
     ]
   ],
   "24": [
     [
       "Ki tavo bekerem reekha veakhalta anavim",
-      "eat grapes in the vineyard but do not carry any away",
+      "when you enter your neighbor’s vineyard, eat grapes",
       "he"
     ],
     [
-      "Chop grapes there no fill basket",
-      "eat grapes in the vineyard but do not carry any away",
+      "chop till belle full",
+      "eat until you are satisfied",
       "pcm"
     ],
     [
-      "Jẹ èso àjàrà má kó sínú àpò",
-      "eat grapes in the vineyard but do not carry any away",
+      "má kó sí àpò rẹ",
+      "do not carry any into your bag",
       "yo"
     ],
     [
-      "Iss Trauben fülle keinen Behälter",
-      "eat grapes in the vineyard but do not carry any away",
+      "nur dort essen nicht mitnehmen",
+      "eat only there; do not take any away",
       "de"
     ]
   ],
   "25": [
     [
       "Ki tavo bekamat reekha vekatafta melilot",
-      "pluck grain by hand but do not use a sickle",
+      "when you enter a neighbor’s grain, pluck ears",
       "he"
     ],
     [
-      "Pluck grain hand no use sickle",
-      "pluck grain by hand but do not use a sickle",
+      "pluck am with your hand",
+      "pluck them with your hand",
       "pcm"
     ],
     [
-      "Fi ọwọ́ já ọkà má lo dòjé",
-      "pluck grain by hand but do not use a sickle",
+      "má lo dòjé rẹ",
+      "do not use your sickle",
       "yo"
     ],
     [
-      "Pflücke Ähren mit Hand nicht Sichel",
-      "pluck grain by hand but do not use a sickle",
+      "nicht mit der Sichel ernten",
+      "do not harvest with a sickle",
       "de"
     ]
   ]

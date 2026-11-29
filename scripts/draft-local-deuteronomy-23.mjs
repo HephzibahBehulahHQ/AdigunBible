@@ -60,6 +60,58 @@ const woven = [
 if (woven.length !== data.length) throw new Error('One woven template is required per verse');
 data.forEach((row, index) => { row[0] = woven[index]; });
 
+const refined = new Map([
+  [1, {text: `This assembly limit is severe: {{he}}—{{pcm}}; {{yo}} {{de}}. The injury named here excludes him, seriously. {{fr}}.`,
+    sw: [['he','Lo yavo petzua daka','one with crushed genitals may not enter'],['pcm','man wey body don wound','a man whose body has been injured'],['yo','ẹni tí ara ìbímọ rẹ̀ bàjẹ́','someone whose genitals have been injured'],['de','nicht in die Versammlung des HERRN','not into the LORD’s assembly']] }],
+  [2, {text: `For {{pcm}}, {{he}}. {{yo}} {{de}}—the exclusion reaches ten generations, for real. {{ig}}.`,
+    sw: [['pcm','pikin wey come from forbidden union','a child born from a forbidden union'],['he','Lo yavo mamzer bikhal Adonai','such a child may not enter the LORD’s assembly'],['yo','kò wọ ìpéjọ Olúwa','does not enter the LORD’s assembly'],['de','bis in die zehnte Generation','through the tenth generation']] }],
+  [3, {text: `For {{pcm}}, {{he}}; {{yo}}, {{de}}. The ban reaches beyond the tenth generation, seriously. {{ha}}.`,
+    sw: [['pcm','Ammon and Moab people dem','the Ammonite and Moabite peoples'],['he','Lo yavo ammoni umoavi bikhal Adonai','Ammonite or Moabite may not enter the LORD’s assembly'],['yo','títí dé ìran kẹwàá','through the tenth generation'],['de','auch danach nicht hinein','not even after that']] }],
+  [4, {text: `Remember the Egypt road: {{he}}. Worse, {{pcm}}—{{yo}} {{de}}. They hired him to curse you, no cap. {{jam}}.`,
+    sw: [['he','lo kidmu etkhem balechem uvamayim','they did not meet you with bread and water'],['pcm','dem hire Balaam to curse una','they hired Balaam to curse you'],['yo','ọmọ Beori láti Petori','son of Beor from Pethor'],['de','aus Mesopotamien auf eurem Weg','from Mesopotamia on your road']] }],
+  [5, {text: `But {{pcm}}; {{he}}. {{yo}}—{{de}}. The LORD turned the curse around because he loved you, for real. {{fr}}.`,
+    sw: [['pcm','God no gree hear Balaam','God would not listen to Balaam'],['he','Vayahafoh Adonai Elohekha lekha et hakelalah livrakhah','the LORD your God turned the curse into blessing for you'],['yo','nítorí ó fẹ́ràn yín','because he loves you'],['de','aus Fluch wurde Segen','the curse became blessing']] }],
+  [6, {text: `So {{he}}: {{pcm}} or {{yo}} {{de}}. Do not seek their welfare throughout your days, seriously. {{ig}}.`,
+    sw: [['he','Lo tidrosh shelomam vetovatam kol yamekha','do not seek their peace or good throughout your days'],['pcm','no chase their peace','do not pursue their peace'],['yo','aṣeyọrí wọn ní gbogbo ọjọ́','their prosperity on any day'],['de','an keinem deiner Tage','on none of your days']] }],
+  [7, {text: `Yet {{he}}: {{pcm}}. Also {{yo}}, for {{de}}. Kinship and past refuge matter here, for real. {{ha}}.`,
+    sw: [['he','Lo tetaev edomi ki achikha hu','do not despise an Edomite, for he is your brother'],['pcm','Edom na your brother','Edom is your kin'],['yo','má kórìíra ọmọ Ejibiti','do not despise an Egyptian'],['de','du warst Fremder in seinem Land','you lived as a foreigner in his land']] }],
+  [8, {text: `Their children {{he}}: {{de}}, {{pcm}}, {{yo}}. The third generation may join the LORD's assembly, no cap. {{jam}}.`,
+    sw: [['he','Banim asher yivaldu lahem dor shlishi yavo','their children born in the third generation may enter'],['de','aus Edom und Ägypten','from Edom and Egypt'],['pcm','third generation pikin fit enter','third generation children may enter'],['yo','wọ́n lè wọ ìpéjọ Olúwa','they may enter the LORD’s assembly']] }],
+  [9, {text: `When {{he}}, {{pcm}}—{{yo}}, {{de}}. Even in war, keep every evil thing away, for real. {{fr}}.`,
+    sw: [['he','Ki tetzeh machaneh al oyvekha','when your camp goes out against your enemies'],['pcm','war camp no carry evil','the war camp must avoid evil'],['yo','ẹ yà kúrò ní ibi','keep apart from evil'],['de','haltet euch vom Bösen fern','keep yourselves away from evil']] }],
+  [10, {text: `If {{he}} because {{pcm}}, {{yo}} and {{de}}. The camp boundary applies for now, seriously. {{ig}}.`,
+    sw: [['he','Ki yihyeh vekha ish asher lo yihyeh tahor','if among you a man is unclean'],['pcm','night thing make am unclean','a nighttime occurrence makes him unclean'],['yo','kí ó jáde kúrò ní àgọ́','he must leave the camp'],['de','bleibt er draußen bis zum Abend','he stays outside until evening']] }],
+  [11, {text: `At evening, {{he}}; {{pcm}}, then {{yo}} {{de}}. Water and sunset both matter, for real. {{ha}}.`,
+    sw: [['he','Vehayah lifnot erev yirchatz bamayim','toward evening he washes with water'],['pcm','when sun don set','when the sun has set'],['yo','ó lè padà sínú àgọ́','he may return into camp'],['de','erst nach dem Sonnenuntergang','only after sunset']] }],
+  [12, {text: `Set {{he}}—{{de}}—and {{pcm}} {{yo}}. Keep that place beyond the tents, no cap. {{jam}}.`,
+    sw: [['he','Veyad tihyeh lekha michutz lamachaneh','you shall have a place outside the camp'],['de','ein eigener Ort dafür','a dedicated place for this'],['pcm','go there when nature call','go there to relieve yourself'],['yo','ní òde àgọ́ náà','outside that camp']] }],
+  [13, {text: `With your gear, {{he}}. Then {{pcm}}; {{yo}} {{de}}. Cover what you leave outside, for real. {{fr}}.`,
+    sw: [['he','Veyated tihyeh lekha al azenecha','you shall have a digging tool among your equipment'],['pcm','dig hole when you go','dig a hole when you go out'],['yo','bo ìgbẹ̀ rẹ mọ́lẹ̀','cover your waste in the ground'],['de','weit außerhalb des Lagers','well outside the camp']] }],
+  [14, {text: `Because {{he}}, {{pcm}} and {{yo}}. {{de}} so he sees no uncleanness and turns away, seriously. {{ig}}.`,
+    sw: [['he','Ki Adonai Elohekha mithalekh bekerev machanekha','the LORD your God walks through your camp'],['pcm','God dey rescue una','God is rescuing you'],['yo','ó fi ọ̀tá lé yín lọ́wọ́','he gives the enemy into your hands'],['de','haltet euer Lager heilig','keep your camp holy']] }],
+  [15, {text: `If {{pcm}}, {{he}}. {{yo}} {{de}}—do not deliver a fugitive back to that master, for real. {{ha}}.`,
+    sw: [['pcm','servant don escape reach una','a servant has escaped to you'],['he','Lo tasgir eved el adonav','do not hand a servant over to his master'],['yo','má dá a padà','do not send him back'],['de','an seinen früheren Herrn','to his former master']] }],
+  [16, {text: `Instead, {{he}}. {{pcm}} {{de}}; {{yo}}. Let that person live freely among you, no cap. {{jam}}.`,
+    sw: [['he','Imkha yeshev bekirbekha bamakom asher yivchar','he shall live among you in a place he chooses'],['pcm','e fit choose any town','he may choose any town'],['de','an dem Ort seiner Wahl','at the place of his choosing'],['yo','má ṣe ni í lára','do not oppress him']] }],
+  [17, {text: `For Israelite women, {{he}}; for men, {{pcm}}. {{yo}}—{{de}}. No cult prostitution among the people, seriously. {{es}}.`,
+    sw: [['he','Lo tihyeh kedeshah mibnot Yisrael','no cult prostitute among Israel’s daughters'],['pcm','Israel man no join dat work','an Israelite man must not join that work'],['yo','àwọn ọmọ Israẹli ni','this concerns the children of Israel'],['de','keine Tempelprostitution unter euch','no cult prostitution among you']] }],
+  [18, {text: `For a vow in the LORD's house, {{he}}. {{pcm}} or {{yo}}—{{de}}. The source of that payment matters, for real. {{sw}}.`,
+    sw: [['he','Lo tavi etnan zonah umechir kelev beit Adonai','do not bring a prostitute’s fee or dog’s price into the LORD’s house'],['pcm','vow money no come from prostitution','vow money must not come from prostitution'],['yo','tàbí owó tí a ta ajá','or money from the sale of a dog'],['de','beides ist dem HERRN verhasst','both are detestable to the LORD']] }],
+  [19, {text: `For a fellow Israelite, {{he}}: {{pcm}}—{{yo}} and {{de}}. No interest on any kind of loan, no cap.`,
+    sw: [['he','Lo tashikh leachikha neshekh kesef neshekh okhel','do not charge your kin interest on money or food'],['pcm','no charge your own people interest','do not charge interest to your own people'],['yo','lórí owó tàbí oúnjẹ','on money or food'],['de','auch nicht auf andere Darlehen','nor on any other loan']] }],
+  [20, {text: `Here is the distinction: {{he}}. {{pcm}}, but {{yo}}; {{de}}. The LORD blesses your work in the land, for real.`,
+    sw: [['he','Lanokhri tashikh uleachikha lo tashikh','charge a foreigner interest but not your kin'],['pcm','foreigner fit pay interest','a foreigner may pay interest'],['yo','arákùnrin rẹ kò san èlé','your kin does not pay interest'],['de','der HERR segnet deine Arbeit im Land','the LORD blesses your work in the land']] }],
+  [21, {text: `If {{he}}, {{pcm}}. {{de}}; {{yo}}. Keep your promise to the LORD on time, seriously.`,
+    sw: [['he','Ki tidor neder laAdonai Elohekha','if you make a vow to the LORD your God'],['pcm','pay am sharp sharp','pay it promptly'],['de','Gott wird es einfordern','God will require it'],['yo','bí o bá pẹ́ ẹ̀ṣẹ̀ ni','if you delay, it becomes sin']] }],
+  [22, {text: `But if {{pcm}}, {{he}}—{{yo}}. {{de}}; no unpaid promise exists, no cap.`,
+    sw: [['pcm','you no make any vow','you make no vow'],['he','Vekhi techdal lindor lo yihyeh vekha chet','if you refrain from a vow, you have no sin'],['yo','ẹ̀ṣẹ̀ kò sí fún ọ','there is no sin for you'],['de','freiwillig darfst du schweigen','you may choose to make no vow']] }],
+  [23, {text: `Once {{pcm}}, {{he}}: {{yo}} with {{de}}. What you freely promised the LORD counts, for real.`,
+    sw: [['pcm','wetin your mouth promise God','what your mouth promises God'],['he','Motza sefatekha tishmor veasita','guard and do what your lips utter'],['yo','ṣe gẹ́gẹ́ bí o ti sọ','do as you said'],['de','das freiwillige Gelübde vor ihm','the voluntary vow made before him']] }],
+  [24, {text: `In your neighbor's vineyard, {{he}}. {{pcm}}, but {{yo}}; {{de}}. Eat there without packing a harvest, no cap.`,
+    sw: [['he','Ki tavo bekerem reekha veakhalta anavim','when you enter your neighbor’s vineyard, eat grapes'],['pcm','chop till belle full','eat until you are satisfied'],['yo','má kó sí àpò rẹ','do not carry any into your bag'],['de','nur dort essen nicht mitnehmen','eat only there; do not take any away']] }],
+  [25, {text: `When {{he}}, {{pcm}}, yet {{yo}}—{{de}}. Handfuls are allowed; a sickle harvest is not, for real.`,
+    sw: [['he','Ki tavo bekamat reekha vekatafta melilot','when you enter a neighbor’s grain, pluck ears'],['pcm','pluck am with your hand','pluck them with your hand'],['yo','má lo dòjé rẹ','do not use your sickle'],['de','nicht mit der Sichel ernten','do not harvest with a sickle']] }],
+]);
 const extras = {fr:new Set([1,5,9,13]),ig:new Set([2,6,10,14]),ha:new Set([3,7,11,15]),jam:new Set([4,8,12,16]),es:new Set([17]),sw:new Set([18])};
 const meanings = [
   'a man with the named genital injury may not enter the assembly',
@@ -93,6 +145,8 @@ const rows = data.map(([text, pcm, yo, de, he, extra], index) => {
   const verse = index + 1;
   const language = Object.entries(extras).find(([, verses]) => verses.has(verse))?.[0];
   const meaning = meanings[index];
+  const custom = refined.get(verse);
+  if (custom) return {text: custom.text, sw: [...custom.sw, ...(language ? [[language, extra, meaning]] : [])]};
   return {text,sw:[['pcm',pcm,meaning],['yo',yo,meaning],['de',de,meaning],['he',he,meaning],...(language?[[language,extra,meaning]]:[])]};
 });
 saveDeuteronomyDraft(23, rows);
