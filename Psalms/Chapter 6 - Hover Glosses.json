@@ -1,55 +1,55 @@
 {
   "1": [
     [
-      "Adonai al beapekha tokhikhēni veal bachamatkha teyasserēni",
-      "LORD, do not rebuke me in anger or discipline me in wrath",
-      "he"
-    ],
-    [
-      "God no rebuke me with vex",
-      "God, do not rebuke me in anger",
+      "no rebuke me with vex",
+      "do not rebuke me in anger",
       "pcm"
     ],
     [
-      "Olúwa má bá mi wí nínú ìbínú rẹ",
-      "LORD, do not rebuke me in your anger",
-      "yo"
-    ],
-    [
-      "HERR strafe mich nicht in deinem Zorn",
-      "LORD, do not punish me in your anger",
+      "dein Zorn brennt so heiß",
+      "your anger burns so hot",
       "de"
     ],
     [
-      "ne me reprends pas dans ta colère",
-      "do not rebuke me in your anger",
+      "má bá mi wí nínú ìbínú",
+      "do not rebuke me in anger",
+      "yo"
+    ],
+    [
+      "al bachamatkha teyasserēni Adonai",
+      "do not discipline me in your wrath, LORD",
+      "he"
+    ],
+    [
+      "ne me reprends pas en colère",
+      "do not rebuke me in anger",
       "fr"
     ],
     [
-      "Ubangiji kada ka tsauta mini cikin fushi",
-      "LORD, do not rebuke me in anger",
+      "kada ka tsauta mini cikin fushi",
+      "do not rebuke me in anger",
       "ha"
     ]
   ],
   "2": [
     [
-      "Channeni Adonai ki umlal ani refaeni Adonai ki nivhalu atzamai",
-      "be gracious, LORD, for I am weak; heal me, for my bones are troubled",
-      "he"
-    ],
-    [
-      "God pity me heal my bones",
-      "God, have mercy and heal my bones",
-      "pcm"
-    ],
-    [
-      "Olúwa ṣàánú mi mo rẹ̀",
-      "LORD, have mercy on me; I am weak",
+      "Olúwa ṣàánú mi jọ̀wọ́",
+      "LORD, have mercy on me, please",
       "yo"
     ],
     [
-      "HERR heile mich meine Knochen zittern",
-      "LORD, heal me; my bones tremble",
+      "I weak well well",
+      "I am very weak",
+      "pcm"
+    ],
+    [
+      "refaeni Adonai ki nivhalu atzamai",
+      "heal me, LORD, for my bones are troubled",
+      "he"
+    ],
+    [
+      "meine Knochen zittern heftig",
+      "my bones tremble violently",
       "de"
     ],
     [
@@ -58,58 +58,58 @@
       "ig"
     ],
     [
-      "LORD heal mi bones dem shake",
-      "LORD, heal me; my bones shake",
+      "Heal mi bones dem a shake",
+      "heal my bones; they are shaking",
       "jam"
     ]
   ],
   "3": [
     [
-      "Venafshi nivhalah meod veatah Adonai ad matai",
-      "my soul is greatly troubled; and you, LORD, how long",
-      "he"
-    ],
-    [
-      "My soul dey shake God how long",
-      "my soul trembles; God, how long",
+      "My soul dey shake badly",
+      "my soul is trembling badly",
       "pcm"
     ],
     [
-      "Ọkàn mi dàrú gan Olúwa títí di ìgbà wo",
-      "my soul is greatly troubled; LORD, how long",
+      "Ọkàn mi dàrú gan",
+      "my soul is greatly troubled",
       "yo"
     ],
     [
-      "Meine Seele zittert HERR wie lange noch",
-      "my soul trembles; LORD, how much longer",
+      "veatah Adonai ad matai",
+      "and you, LORD, how long",
+      "he"
+    ],
+    [
+      "HERR wie lange noch",
+      "LORD, how much longer",
       "de"
     ],
     [
-      "raina ta damu sosai har yaushe",
-      "my soul is greatly distressed; how long",
+      "har yaushe zan jira haka",
+      "how long must I wait like this",
       "ha"
     ]
   ],
   "4": [
     [
-      "Shuvah Adonai chaltzah nafshi hoshieni lemaan chasdekha",
-      "return, LORD, deliver my soul; save me for your mercy’s sake",
-      "he"
-    ],
-    [
-      "God return save my soul for mercy",
-      "God, return and save my soul for mercy’s sake",
-      "pcm"
-    ],
-    [
-      "Padà Olúwa gba ẹ̀mí mi là",
-      "return, LORD, save my life",
+      "Padà Olúwa padà wá",
+      "return, LORD, come back",
       "yo"
     ],
     [
-      "Kehre zurück HERR rette mein Leben",
-      "return, LORD, save my life",
+      "save my soul abeg",
+      "save my soul, please",
+      "pcm"
+    ],
+    [
+      "rette mein Leben jetzt",
+      "save my life now",
       "de"
+    ],
+    [
+      "lemaan chasdekha hoshieni Adonai",
+      "for your mercy’s sake save me, LORD",
+      "he"
     ],
     [
       "sauve-moi à cause de ta bonté",
@@ -124,24 +124,24 @@
   ],
   "5": [
     [
-      "Ki ein bamavet zikhrekha bishol mi yodeh lakh",
-      "in death there is no remembrance of you; in Sheol who gives thanks",
+      "ein bamavet zikhrekha Adonai",
+      "there is no remembrance of you in death, LORD",
       "he"
     ],
     [
-      "For grave who go thank God",
-      "in the grave who will thank God",
+      "who go remember you there",
+      "who will remember you there",
       "pcm"
     ],
     [
-      "Nínú ikú ta ni yóò dúpẹ́ lọwọ rẹ",
-      "in death who will give you thanks",
-      "yo"
+      "dem tiefen Grab unten",
+      "the deep grave below",
+      "de"
     ],
     [
-      "Im Grab wer wird dir danken",
-      "in the grave who will thank you",
-      "de"
+      "ta ni yóò dúpẹ́ lọwọ rẹ",
+      "who will give you thanks",
+      "yo"
     ],
     [
       "N’ili onye ga-ekele gị",
@@ -151,56 +151,56 @@
   ],
   "6": [
     [
-      "Yagati beanchati ascheh bekhol laylah mitati",
-      "I am weary with groaning; each night I flood my bed",
-      "he"
-    ],
-    [
-      "I tire cry every night wet bed",
-      "I am weary from crying and wet my bed every night",
+      "I don tire from crying",
+      "I am worn out from crying",
       "pcm"
     ],
     [
-      "Omijé mi ń rọ̀ sórí ibùsùn mi",
-      "my tears fall on my bed",
+      "ascheh bekhol laylah mitati",
+      "I flood my bed every night",
+      "he"
+    ],
+    [
+      "omijé mi ń rọ̀ sórí ibùsùn",
+      "my tears are falling on the bed",
       "yo"
     ],
     [
-      "Meine Tränen durchnässen jede Nacht mein Bett",
-      "my tears soak my bed every night",
+      "von Tränen völlig durchnässt",
+      "completely soaked with tears",
       "de"
+    ],
+    [
+      "mi couch wet wid tears",
+      "my couch is wet with tears",
+      "jam"
     ],
     [
       "mes larmes trempent mon lit",
       "my tears soak my bed",
       "fr"
-    ],
-    [
-      "Mi tears soak di bed all night",
-      "my tears soak the bed all night",
-      "jam"
     ]
   ],
   "7": [
     [
-      "Asheshah mikaas eini atkah bekhol tzorerei",
-      "my eye wastes away with grief and grows old because of my foes",
-      "he"
-    ],
-    [
-      "My eye weak from grief an enemies",
-      "my eye is worn by grief and enemies",
+      "My eye don weak from sorrow",
+      "my eye has grown weak from sorrow",
       "pcm"
     ],
     [
-      "Ojú mi rẹ̀ nítorí ìbànújẹ́",
-      "my eye is worn out from grief",
+      "ojú mi rẹ̀ gidigidi",
+      "my eye is deeply worn out",
       "yo"
     ],
     [
-      "Meine Augen sind vor Kummer müde",
-      "my eyes are weary from sorrow",
+      "durch Kummer alt geworden",
+      "grown old through grief",
       "de"
+    ],
+    [
+      "bekhol tzorerei atkah eini",
+      "my eye grows old because of all my foes",
+      "he"
     ],
     [
       "Anya m agwụla n’ihi mwute",
@@ -215,23 +215,23 @@
   ],
   "8": [
     [
-      "Suru mimeni kol poalei aven ki shama Adonai kol bikhyi",
-      "depart from me, evildoers, for the LORD has heard my weeping",
-      "he"
-    ],
-    [
-      "Wicked people leave me God hear cry",
-      "evildoers leave me; God hears my crying",
-      "pcm"
-    ],
-    [
-      "Ẹ kúrò lọ́dọ̀ mi ẹlẹ́ṣẹ̀",
-      "depart from me, evildoers",
+      "Ẹ kúrò lọ́dọ̀ mi",
+      "depart from me",
       "yo"
     ],
     [
-      "Weicht von mir der HERR hört mein Weinen",
-      "depart from me; the LORD hears my weeping",
+      "una no fit stay here",
+      "you cannot stay here",
+      "pcm"
+    ],
+    [
+      "ki shama Adonai kol bikhyi",
+      "for the LORD has heard my weeping",
+      "he"
+    ],
+    [
+      "der HERR hört mein Weinen",
+      "the LORD hears my weeping",
       "de"
     ],
     [
@@ -247,23 +247,23 @@
   ],
   "9": [
     [
-      "Shama Adonai techinati Adonai tefilati yikach",
-      "the LORD has heard my plea; the LORD accepts my prayer",
-      "he"
-    ],
-    [
-      "God don hear my prayer well",
-      "God has truly heard my prayer",
-      "pcm"
-    ],
-    [
       "Olúwa ti gbọ́ ẹ̀bẹ̀ mi",
       "the LORD has heard my plea",
       "yo"
     ],
     [
-      "Der HERR hört mein Flehen und Gebet",
-      "the LORD hears my plea and prayer",
+      "my prayer no waste",
+      "my prayer is not wasted",
+      "pcm"
+    ],
+    [
+      "Shama Adonai techinati Adonai tefilati yikach",
+      "the LORD has heard my plea; the LORD accepts my prayer",
+      "he"
+    ],
+    [
+      "Der HERR nimmt mein Gebet an",
+      "the LORD accepts my prayer",
       "de"
     ],
     [
@@ -279,24 +279,24 @@
   ],
   "10": [
     [
-      "Yevoshu veyibahalu meod kol oyvai yashuvu yevoshu raga",
-      "all my enemies will be greatly ashamed and troubled; they will turn back suddenly in shame",
-      "he"
-    ],
-    [
-      "Make my enemies turn back shame quick",
-      "let my enemies turn back in sudden shame",
+      "Make dem shame well well",
+      "let them be greatly ashamed",
       "pcm"
     ],
     [
-      "Kí àwọn ọ̀tá mi tìjú lójijì",
-      "let my enemies be ashamed suddenly",
+      "kí wọ́n dàrú gan-an",
+      "let them be deeply troubled",
       "yo"
     ],
     [
-      "Meine Feinde sollen plötzlich beschämt zurückweichen",
-      "my enemies should retreat suddenly in shame",
+      "plötzlich tief beschämt zurückweichen",
+      "retreat suddenly in deep shame",
       "de"
+    ],
+    [
+      "kol oyvai yashuvu yevoshu raga",
+      "all my enemies turn back suddenly in shame",
+      "he"
     ],
     [
       "Ka ndị iro m laghachi n’ihere",
