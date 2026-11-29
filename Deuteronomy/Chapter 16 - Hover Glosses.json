@@ -1,23 +1,23 @@
 {
   "1": [
     [
-      "Shamor et chodesh haaviv veasita pesach",
-      "observe the month of Abib and keep Passover",
-      "he"
-    ],
-    [
-      "Mark Abib keep Passover for God",
-      "observe Abib and keep Passover for God",
-      "pcm"
-    ],
-    [
-      "Ṣọ́ oṣù Abib kí o ṣe Ìrékọjá",
-      "observe Abib and keep Passover",
+      "Ṣọ́ oṣù Abib dáadáa",
+      "observe the month of Abib carefully",
       "yo"
     ],
     [
-      "Beachte den Monat Abib und feiere Passa",
-      "observe Abib and celebrate Passover",
+      "Veasita pesach laAdonai Elohekha",
+      "celebrate Passover to the LORD your God",
+      "he"
+    ],
+    [
+      "God carry una comot",
+      "God brought you out",
+      "pcm"
+    ],
+    [
+      "bei Nacht aus Ägypten",
+      "out of Egypt at night",
       "de"
     ],
     [
@@ -28,23 +28,23 @@
   ],
   "2": [
     [
-      "Vezavachta pesach laAdonai Elohekha",
-      "offer Passover sacrifice to the LORD your God",
-      "he"
-    ],
-    [
-      "Carry flock and cattle go God place",
-      "bring flock and cattle to God’s place",
+      "from una flock and cattle",
+      "from your flock and cattle",
       "pcm"
     ],
     [
-      "Rú ẹran agbo ní ibi tí Olúwa yàn",
-      "sacrifice flock animals at the place the LORD chooses",
+      "Vezavachta pesach laAdonai Elohekha",
+      "offer the Passover sacrifice to the LORD your God",
+      "he"
+    ],
+    [
+      "ní ibi tí Olúwa yàn",
+      "at the place the LORD chose",
       "yo"
     ],
     [
-      "Opfere Herde und Rinder am erwählten Ort",
-      "sacrifice flock and cattle at the chosen place",
+      "wo sein Name wohnt",
+      "where his name dwells",
       "de"
     ],
     [
@@ -55,24 +55,24 @@
   ],
   "3": [
     [
-      "Lo tokhal alav chametz shivat yamim",
-      "do not eat leaven with it for seven days",
-      "he"
-    ],
-    [
-      "No chop bread wey get yeast",
-      "do not eat bread with leaven",
+      "no chop bread wey rise",
+      "do not eat leavened bread",
       "pcm"
     ],
     [
-      "Má jẹ akara tí ó ní ìwúkàrà",
-      "do not eat bread containing leaven",
+      "fún ọjọ́ méje jẹ àkàrà ìpọ́njú",
+      "for seven days eat the bread of affliction",
       "yo"
     ],
     [
-      "Iss sieben Tage Brot ohne Sauerteig",
-      "eat bread without leaven for seven days",
+      "weil ihr eilig auszogt",
+      "because you departed in haste",
       "de"
+    ],
+    [
+      "Lema'an tizkor et yom tzetkha",
+      "so you remember the day of your departure",
+      "he"
     ],
     [
       "Ku tuna ranar fita daga Masar",
@@ -87,18 +87,18 @@
       "he"
     ],
     [
-      "No yeast anywhere for seven days",
-      "no leaven anywhere for seven days",
+      "for all una land",
+      "throughout all your land",
       "pcm"
     ],
     [
-      "Má jẹ́ kí ìwúkàrà hàn fún ọjọ́ méje",
-      "do not let leaven appear for seven days",
+      "Ẹ má fi ẹran sílẹ̀ títí di òwúrọ̀",
+      "do not leave the meat until morning",
       "yo"
     ],
     [
-      "Kein Sauerteig sieben Tage im Gebiet",
-      "no leaven in the land for seven days",
+      "das Opferfleisch bleibt nicht liegen",
+      "the sacrifice meat must not remain",
       "de"
     ],
     [
@@ -109,23 +109,23 @@
   ],
   "5": [
     [
-      "Lo tukhal lizboach et hapesach",
-      "you may not offer the Passover sacrifice",
-      "he"
-    ],
-    [
-      "No sacrifice Passover for any town",
-      "do not sacrifice Passover in any town",
-      "pcm"
-    ],
-    [
-      "Má rú Ìrékọjá ní ìlú rẹ",
-      "do not sacrifice Passover in your town",
+      "Àwọn ìlú tí Olúwa fún ọ",
+      "the towns the LORD gave you",
       "yo"
     ],
     [
-      "Schlachte Passa nicht in deinen Städten",
-      "do not slaughter Passover in your towns",
+      "et hapesach laAdonai Elohekha",
+      "the Passover for the LORD your God",
+      "he"
+    ],
+    [
+      "no do am for town",
+      "do not offer it in town",
+      "pcm"
+    ],
+    [
+      "nicht in deinen Städten",
+      "not in your towns",
       "de"
     ]
   ],
@@ -136,18 +136,18 @@
       "he"
     ],
     [
-      "Go place God choose at sunset",
-      "go to God’s chosen place at sunset",
+      "to place wey God choose",
+      "to the place God chooses",
       "pcm"
     ],
     [
-      "Ní ìwọ̀ oòrùn rúbọ ní ibi tí Olúwa yàn",
-      "at sunset sacrifice in the place the LORD chooses",
+      "ní ìwọ̀ oòrùn ọjọ́ náà",
+      "at sunset that day",
       "yo"
     ],
     [
-      "Opfere bei Sonnenuntergang am erwählten Ort",
-      "sacrifice at sunset in the chosen place",
+      "zur Stunde eures Auszugs",
+      "at the hour of your departure",
       "de"
     ],
     [
@@ -158,23 +158,23 @@
   ],
   "7": [
     [
+      "ibi tí Olúwa yàn",
+      "the place the LORD chose",
+      "yo"
+    ],
+    [
       "Uvishalta veakhalta bamakom asher yivchar",
       "cook and eat it at the chosen place",
       "he"
     ],
     [
-      "Cook am chop for God place",
-      "cook it and eat at God’s place",
+      "cook am chop am there",
+      "cook and eat it there",
       "pcm"
     ],
     [
-      "Sè é kí o jẹ ní ibi tí Olúwa yàn",
-      "cook and eat it where the LORD chooses",
-      "yo"
-    ],
-    [
-      "Bereite es zu und iss am erwählten Ort",
-      "prepare and eat it in the chosen place",
+      "geht zurück zu euren Zelten",
+      "go back to your tents",
       "de"
     ],
     [
@@ -185,14 +185,14 @@
   ],
   "8": [
     [
+      "six days chop bread without yeast",
+      "eat unleavened bread for six days",
+      "pcm"
+    ],
+    [
       "Uvayom hashvii atzeret laAdonai Elohekha",
       "on the seventh day an assembly for the LORD your God",
       "he"
-    ],
-    [
-      "Six days chop bread without yeast",
-      "eat bread without leaven for six days",
-      "pcm"
     ],
     [
       "Ọjọ́ kẹje jẹ ìpéjọpọ̀ fún Olúwa",
@@ -200,8 +200,8 @@
       "yo"
     ],
     [
-      "Am siebten Tag versammelt euch feierlich",
-      "assemble solemnly on the seventh day",
+      "arbeitet an diesem Tag nicht",
+      "do not work on that day",
       "de"
     ],
     [
@@ -212,23 +212,23 @@
   ],
   "9": [
     [
+      "dòjé kọ́kọ́ gé ọkà dúró",
+      "the sickle first cuts standing grain",
+      "yo"
+    ],
+    [
       "Shivah shavuot tispor lakh",
       "count seven weeks for yourself",
       "he"
     ],
     [
-      "Count seven weeks from first harvest",
-      "count seven weeks from the first harvest",
+      "start from di first harvest",
+      "start from the first harvest",
       "pcm"
     ],
     [
-      "Ka ọ̀sẹ̀ méje láti ìbẹ̀rẹ̀ ìkórè",
-      "count seven weeks from the start of harvest",
-      "yo"
-    ],
-    [
-      "Zähle sieben Wochen ab dem ersten Schnitt",
-      "count seven weeks from the first cut",
+      "sieben Wochen ab jetzt",
+      "seven weeks from now",
       "de"
     ],
     [
@@ -244,19 +244,19 @@
       "he"
     ],
     [
-      "Bring free gift as God bless",
-      "bring a freewill gift according to God’s blessing",
+      "make una celebrate with God",
+      "celebrate with God",
       "pcm"
     ],
     [
-      "Mú ẹbọ àtinúwá bí Olúwa ṣe bù kún ọ",
-      "bring a freewill offering as the LORD has blessed you",
-      "yo"
+      "eine freiwillige Gabe aus deiner Hand",
+      "a freewill gift from your hand",
+      "de"
     ],
     [
-      "Bring eine freiwillige Gabe nach dem Segen",
-      "bring a freewill gift according to the blessing",
-      "de"
+      "bí Olúwa ṣe bù kún ọ",
+      "as the LORD has blessed you",
+      "yo"
     ],
     [
       "offre selon la bénédiction reçue",
@@ -271,19 +271,19 @@
       "he"
     ],
     [
-      "Everybody join joy before God there",
-      "everyone joins in joy before God there",
-      "pcm"
-    ],
-    [
-      "Ẹ yọ̀ níwájú Olúwa pẹ̀lú gbogbo wọn",
-      "rejoice before the LORD with all of them",
+      "àwọn ọmọkùnrin àti ọmọbìnrin rẹ",
+      "your sons and daughters",
       "yo"
     ],
     [
-      "Freut euch gemeinsam vor dem HERRN",
-      "rejoice together before the LORD",
+      "deine Knechte und deine Mägde",
+      "your male and female servants",
       "de"
+    ],
+    [
+      "make all dem rejoice there",
+      "let all of them rejoice there",
+      "pcm"
     ],
     [
       "Kpọọ ndị ọbịa na ụmụ mgbei",
@@ -293,14 +293,14 @@
   ],
   "12": [
     [
+      "una bin slaves for Egypt",
+      "you were slaves in Egypt",
+      "pcm"
+    ],
+    [
       "Vezakharta ki eved hayita bemitzrayim",
       "remember that you were a servant in Egypt",
       "he"
-    ],
-    [
-      "Remember say una serve for Egypt",
-      "remember that you were enslaved in Egypt",
-      "pcm"
     ],
     [
       "Rántí pé ẹrú ni ọ ní Ejibiti",
@@ -308,21 +308,21 @@
       "yo"
     ],
     [
-      "Denk daran dass du Sklave in Ägypten warst",
-      "remember that you were a slave in Egypt",
+      "haltet diese Gebote sorgfältig ein",
+      "keep these commands carefully",
       "de"
     ]
   ],
   "13": [
     [
+      "una gather grain and wine",
+      "you gather grain and wine",
+      "pcm"
+    ],
+    [
       "Chag hasukot taaseh lekha shivat yamim",
       "celebrate the Feast of Booths for seven days",
       "he"
-    ],
-    [
-      "After harvest keep seven day booths",
-      "after harvest keep the seven-day Booths festival",
-      "pcm"
     ],
     [
       "Ṣe àjọ̀dún Àgọ́ fún ọjọ́ méje",
@@ -330,8 +330,8 @@
       "yo"
     ],
     [
-      "Feiere das Laubhüttenfest sieben Tage lang",
-      "celebrate the Feast of Booths for seven days",
+      "mit Freude nach der Ernte",
+      "with joy after the harvest",
       "de"
     ],
     [
@@ -347,18 +347,18 @@
       "he"
     ],
     [
-      "Make everybody rejoice for dis feast",
-      "let everyone rejoice at this feast",
-      "pcm"
-    ],
-    [
       "Ẹ yọ̀ pẹ̀lú gbogbo ènìyàn ní àjọ̀dún",
       "rejoice with everyone at the festival",
       "yo"
     ],
     [
-      "Freut euch beim Fest mit allen",
-      "rejoice at the feast with everyone",
+      "your sons and daughters dem",
+      "your sons and daughters",
+      "pcm"
+    ],
+    [
+      "männlichen und weiblichen Dienern",
+      "male and female servants",
       "de"
     ],
     [
@@ -374,41 +374,41 @@
       "he"
     ],
     [
-      "Seven days celebrate wetin God bless",
-      "celebrate seven days because of God’s blessing",
-      "pcm"
-    ],
-    [
-      "Ṣe àjọ̀dún ọjọ́ méje ní ibi tí Olúwa yàn",
-      "celebrate seven days at the place the LORD chooses",
+      "ní ibi tí Olúwa yàn",
+      "at the place the LORD chose",
       "yo"
     ],
     [
-      "Sieben Tage feiern wo der HERR erwählt",
-      "celebrate seven days where the LORD chooses",
+      "sieben Tage voller Freude",
+      "seven days full of joy",
       "de"
+    ],
+    [
+      "God bless una harvest and work",
+      "God blessed your harvest and work",
+      "pcm"
     ]
   ],
   "16": [
     [
-      "Shalosh peamim bashanah yeraeh kol zekhurkha",
-      "all your males appear three times in the year",
-      "he"
-    ],
-    [
-      "Three times men come before God",
-      "three times the men appear before God",
+      "three time every year come",
+      "come three times every year",
       "pcm"
     ],
     [
-      "Ẹ wá níwájú Olúwa lẹ́ẹ̀mẹ́ta lọ́dún",
-      "appear before the LORD three times a year",
+      "gbogbo ọkùnrin níwájú Olúwa",
+      "all men before the LORD",
       "yo"
     ],
     [
-      "Dreimal im Jahr erscheinen alle Männer",
-      "all men appear three times a year",
+      "am Ort den er erwählt",
+      "at the place he chose",
       "de"
+    ],
+    [
+      "Shalosh peamim bashanah yeraeh kol zekhurkha",
+      "all your males appear three times in the year",
+      "he"
     ],
     [
       "ne viens pas les mains vides",
@@ -423,18 +423,18 @@
       "he"
     ],
     [
-      "Give as you fit from blessing",
-      "give as you are able from the blessing",
+      "give wetin your hand fit give",
+      "give what your hand can give",
       "pcm"
     ],
     [
-      "Fún ni bí agbára rẹ ṣe tó",
-      "give according to your ability",
+      "gẹ́gẹ́ bí ìbùkún Olúwa",
+      "according to the LORD’s blessing",
       "yo"
     ],
     [
-      "Jeder gibt entsprechend dem empfangenen Segen",
-      "each gives according to the blessing received",
+      "nach dem empfangenen Segen",
+      "according to the blessing received",
       "de"
     ],
     [
@@ -450,18 +450,18 @@
       "he"
     ],
     [
-      "Put judges for every town gate",
-      "appoint judges for every town gate",
-      "pcm"
-    ],
-    [
-      "Yan onídàájọ́ ní gbogbo ìlú yín",
-      "appoint judges in all your towns",
+      "ní gbogbo ìlú yín",
+      "in all your towns",
       "yo"
     ],
     [
-      "Setze Richter in allen deinen Städten ein",
-      "appoint judges in all your towns",
+      "for every town gate una get",
+      "for every town gate you have",
+      "pcm"
+    ],
+    [
+      "die Leute gerecht richten",
+      "judge the people fairly",
       "de"
     ],
     [
@@ -472,24 +472,24 @@
   ],
   "19": [
     [
-      "Lo tateh mishpat lo takir panim",
-      "do not pervert justice or show partiality",
-      "he"
-    ],
-    [
-      "No bend judgment or collect bribe",
-      "do not distort justice or take a bribe",
-      "pcm"
-    ],
-    [
-      "Má gba àbẹ̀tẹ́lẹ̀ tàbí yí ìdájọ́ padà",
-      "do not take a bribe or pervert judgment",
+      "Má ṣe yí ìdájọ́ padà",
+      "do not pervert judgment",
       "yo"
     ],
     [
-      "Beuge das Recht nicht und nimm kein Bestechungsgeld",
-      "do not bend justice or take a bribe",
+      "bevorzuge keine Person im Gericht",
+      "do not favor anyone in court",
       "de"
+    ],
+    [
+      "no take bribe at all",
+      "do not take any bribe",
+      "pcm"
+    ],
+    [
+      "Lo tateh mishpat lo takir panim",
+      "do not pervert justice or show partiality",
+      "he"
     ],
     [
       "Bribe blind even wise people eye",
@@ -504,19 +504,19 @@
       "he"
     ],
     [
-      "Chase justice make una live there",
-      "pursue justice so you may live there",
+      "chase justice make una live",
+      "pursue justice so you may live",
       "pcm"
     ],
     [
-      "Máa lépa òdodo kí o lè yè",
-      "pursue justice so you may live",
-      "yo"
+      "und nehmt das Land ein",
+      "and take possession of the land",
+      "de"
     ],
     [
-      "Jage der Gerechtigkeit nach damit du lebst",
-      "pursue justice so you may live",
-      "de"
+      "ní ilẹ̀ tí Olúwa fún yín",
+      "in the land the LORD gave you",
+      "yo"
     ],
     [
       "persigue la justicia para vivir",
@@ -526,24 +526,24 @@
   ],
   "21": [
     [
+      "Lẹ́gbẹ̀ẹ́ pẹpẹ Olúwa Ọlọ́run rẹ",
+      "beside the altar of the LORD your God",
+      "yo"
+    ],
+    [
+      "einen Baum zu Ehren Ascheras",
+      "a tree honoring Asherah",
+      "de"
+    ],
+    [
       "Lo tita lekha asherah kol etz",
       "do not plant any Asherah tree for yourself",
       "he"
     ],
     [
-      "No plant Asherah tree near altar",
-      "do not plant an Asherah tree near the altar",
+      "no plant am near altar",
+      "do not plant it near the altar",
       "pcm"
-    ],
-    [
-      "Má gbin igi Aṣera lẹ́gbẹ̀ẹ́ pẹpẹ",
-      "do not plant an Asherah tree beside the altar",
-      "yo"
-    ],
-    [
-      "Pflanze keinen Aschera Baum neben dem Altar",
-      "do not plant an Asherah tree beside the altar",
-      "de"
     ],
     [
       "Usipande mti karibu na madhabahu",
@@ -558,19 +558,19 @@
       "he"
     ],
     [
-      "No stand image wey God hate",
-      "do not set up an image God hates",
+      "no set up stone pillar",
+      "do not set up a stone pillar",
       "pcm"
     ],
     [
-      "Má gbé ère tí Olúwa kórìíra kalẹ̀",
-      "do not set up an image the LORD hates",
-      "yo"
+      "kein heiliges Standbild errichten",
+      "do not erect a sacred pillar",
+      "de"
     ],
     [
-      "Errichte kein Standbild das der HERR hasst",
-      "do not erect an image the LORD hates",
-      "de"
+      "tí Olúwa Ọlọ́run rẹ kórìíra",
+      "which the LORD your God hates",
+      "yo"
     ]
   ]
 }
