@@ -1,23 +1,23 @@
 {
   "1": [
     [
-      "Your feet for sandals fine well well",
-      "your feet look very beautiful in sandals",
+      "Your feet fine for sandals",
+      "your feet are beautiful in sandals",
       "pcm"
     ],
     [
-      "Ẹsẹ̀ rẹ lẹ́wà nínú bàtà ọmọ ọba",
-      "your feet are beautiful in sandals, royal daughter",
+      "ọmọ ọba obìnrin lẹ́wà",
+      "beautiful royal daughter",
       "yo"
     ],
     [
-      "Deine Füße in Sandalen sind wunderschön",
-      "your feet in sandals are beautiful",
+      "deine Hüften sind wie Juwelen",
+      "your hips are like jewels",
       "de"
     ],
     [
-      "Mah yafu paamayikh banealim bat nadiv",
-      "how beautiful your feet in sandals, noble daughter",
+      "Chalaim maaseh yedei aman",
+      "jewels made by an artisan’s hands",
       "he"
     ],
     [
@@ -28,24 +28,24 @@
   ],
   "2": [
     [
-      "Shorrekh agan hasahar bitnekh aremat chittim",
-      "your navel is a round bowl, your belly a heap of wheat",
-      "he"
-    ],
-    [
-      "Your belle like heap of wheat with lilies",
-      "your belly is like a mound of wheat with lilies",
+      "Your navel be round cup",
+      "your navel is a round cup",
       "pcm"
     ],
     [
-      "Ikùn rẹ bí òkìtì ọkà pẹ̀lú lílì",
-      "your belly is like a mound of grain with lilies",
+      "ọtí wáìnì kò tán nínú rẹ",
+      "wine does not run out inside it",
       "yo"
     ],
     [
-      "Dein Bauch gleicht einem Weizenhaufen mit Lilien",
-      "your belly is like a heap of wheat with lilies",
+      "dein Bauch gleicht einem Weizenhaufen",
+      "your belly is like a heap of wheat",
       "de"
+    ],
+    [
+      "Aremat chittim sugah bashoshanim",
+      "a wheat mound ringed by lilies",
+      "he"
     ],
     [
       "Afọ gị yiri ikpo ọka",
@@ -82,24 +82,24 @@
   ],
   "4": [
     [
-      "Tzavarekh kemigdal hashen einayikh berekhot becheshbon",
-      "your neck is an ivory tower, your eyes pools in Heshbon",
-      "he"
-    ],
-    [
-      "Your neck like ivory tower eyes like pools",
-      "your neck is like an ivory tower, eyes like pools",
+      "Your neck like ivory tower",
+      "your neck is like an ivory tower",
       "pcm"
     ],
     [
-      "Ọrùn rẹ bí ilé ìṣọ́ eyín erin",
-      "your neck is like an ivory tower",
+      "ojú rẹ bí adágún Heṣiboni",
+      "your eyes are like Heshbon’s pools",
       "yo"
     ],
     [
-      "Dein Hals gleicht einem Turm aus Elfenbein",
-      "your neck resembles an ivory tower",
+      "wie der Turm des Libanon",
+      "like the tower of Lebanon",
       "de"
+    ],
+    [
+      "Migdal halevanon tzofeh pnei Damesek",
+      "the tower of Lebanon faces Damascus",
+      "he"
     ],
     [
       "Yuh neck like one ivory tower",
@@ -109,23 +109,23 @@
   ],
   "5": [
     [
-      "Your head like Carmel hair shine purple",
-      "your head is like Carmel and hair like purple",
+      "Your head high like Carmel",
+      "your head is high like Carmel",
       "pcm"
     ],
     [
-      "Orí rẹ bí Karmeli irun rẹ bí àlùkò",
-      "your head is like Carmel, your hair like purple",
+      "irun rẹ dà bí àlùkò",
+      "your hair is like purple cloth",
       "yo"
     ],
     [
-      "Dein Haupt gleicht Karmel dein Haar Purpur",
-      "your head resembles Carmel and your hair purple",
+      "der König bleibt darin gefangen",
+      "the king is caught in it",
       "de"
     ],
     [
-      "Roshekh alayikh kakarmel vedalat roshekh kaargaman",
-      "your head is like Carmel and your hair like purple",
+      "Melekh asur barhatim bisearekha",
+      "the king is held by your flowing locks",
       "he"
     ],
     [
@@ -173,14 +173,14 @@
       "yo"
     ],
     [
-      "Deine Gestalt gleicht einer Palme",
-      "your stature resembles a palm tree",
-      "de"
-    ],
-    [
       "Zot komatekh damtah letamar veshadayikh leeshkolot",
       "your stature is like a palm, your breasts like clusters",
       "he"
+    ],
+    [
+      "Deine Gestalt gleicht einer Palme",
+      "your stature resembles a palm tree",
+      "de"
     ],
     [
       "Tsayinki kamar itacen dabino",
@@ -189,11 +189,6 @@
     ]
   ],
   "8": [
-    [
-      "Amarti eeleh vetamar ochazah besansinnav",
-      "I said I will climb the palm and take its branches",
-      "he"
-    ],
     [
       "I go climb palm tree hold branches",
       "I will climb the palm and hold its branches",
@@ -205,8 +200,13 @@
       "yo"
     ],
     [
-      "Ich steige auf die Palme und fasse Zweige",
-      "I climb the palm and grasp its branches",
+      "Amarti eeleh vetamar ochazah besansinnav",
+      "I said I will climb the palm and take its branches",
+      "he"
+    ],
+    [
+      "dein Atem duftet nach Äpfeln",
+      "your breath smells of apples",
       "de"
     ],
     [
@@ -227,14 +227,14 @@
       "yo"
     ],
     [
-      "Dein Mund ist wie der beste Wein",
-      "your mouth is like the best wine",
-      "de"
-    ],
-    [
       "Vechikekh keyein hatov holekh ledodi lemeisharim",
       "your mouth is like fine wine flowing smoothly to my beloved",
       "he"
+    ],
+    [
+      "schlafende Lippen beginnen zu sprechen",
+      "sleeping lips begin to speak",
+      "de"
     ],
     [
       "ta bouche est comme le meilleur vin",
@@ -286,14 +286,14 @@
       "yo"
     ],
     [
-      "Komm mein Geliebter wir gehen aufs Feld",
-      "come my beloved, we go into the field",
-      "de"
-    ],
-    [
       "Lekha dodi netze hasadeh nalinah bakfarim",
       "come my beloved, let us go to the fields and stay in villages",
       "he"
+    ],
+    [
+      "Komm mein Geliebter wir gehen aufs Feld",
+      "come my beloved, we go into the field",
+      "de"
     ],
     [
       "Zo mu tafi zuwa filin",
@@ -302,11 +302,6 @@
     ]
   ],
   "12": [
-    [
-      "Nashkimah lakramim nireh im parchah hagefen",
-      "let us rise early to vineyards and see whether the vine blossomed",
-      "he"
-    ],
     [
       "Make we wake early go vineyard",
       "let us wake early and go to the vineyard",
@@ -318,8 +313,13 @@
       "yo"
     ],
     [
-      "Wir gehen früh in die Weinberge",
-      "we go early into the vineyards",
+      "Nashkimah lakramim nireh im parchah hagefen",
+      "let us rise early to vineyards and see whether the vine blossomed",
+      "he"
+    ],
+    [
+      "mein Geliebter ich schenke dir Liebe",
+      "my beloved, I give you love",
       "de"
     ],
     [
@@ -335,6 +335,11 @@
   ],
   "13": [
     [
+      "Hadudaim natnu reach veal petacheinu kol megadim",
+      "mandrakes give fragrance and all delights are at our doors",
+      "he"
+    ],
+    [
       "New and old fruit dey our door",
       "new and old fruit are at our door",
       "pcm"
@@ -348,11 +353,6 @@
       "Neue und alte Früchte liegen vor unseren Türen",
       "new and old fruit lie before our doors",
       "de"
-    ],
-    [
-      "Hadudaim natnu reach veal petacheinu kol megadim",
-      "mandrakes give fragrance and all delights are at our doors",
-      "he"
     ],
     [
       "des fruits nouveaux et anciens t’attendent",

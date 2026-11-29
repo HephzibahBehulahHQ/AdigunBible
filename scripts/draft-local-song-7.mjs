@@ -2,27 +2,27 @@ import { writeSongDraft } from './song-local-common.mjs';
 
 const rows = [
   {
-    text: `Seriously, your feet look beautiful in sandals, prince's daughter; even the curve of your thighs is like jewels shaped by a master craftsperson. {{pcm}}; {{yo}}; {{de}}; {{he}}. {{fr}}.`,
+    text: `Seriously, {{pcm}}, prince's daughter—{{yo}}. Even the curves of your thighs, {{de}}, {{he}}: jewels shaped by a master craftsperson. {{fr}}.`,
     sw: [
-      ['pcm', 'Your feet for sandals fine well well', 'your feet look very beautiful in sandals'],
-      ['yo', 'Ẹsẹ̀ rẹ lẹ́wà nínú bàtà ọmọ ọba', 'your feet are beautiful in sandals, royal daughter'],
-      ['de', 'Deine Füße in Sandalen sind wunderschön', 'your feet in sandals are beautiful'],
-      ['he', 'Mah yafu paamayikh banealim bat nadiv', 'how beautiful your feet in sandals, noble daughter'],
+      ['pcm', 'Your feet fine for sandals', 'your feet are beautiful in sandals'],
+      ['yo', 'ọmọ ọba obìnrin lẹ́wà', 'beautiful royal daughter'],
+      ['de', 'deine Hüften sind wie Juwelen', 'your hips are like jewels'],
+      ['he', 'Chalaim maaseh yedei aman', 'jewels made by an artisan’s hands'],
       ['fr', 'tes pieds chaussés sont si beaux', 'your sandaled feet are so beautiful'],
     ],
   },
   {
-    text: `Your navel is a round cup that never runs out of wine; your belly rises like a mound of wheat framed by lilies. Hold up, each image stays bright. {{he}}; {{pcm}}; {{yo}}; {{de}}. {{ig}}.`,
+    text: `{{pcm}}—a round cup, {{yo}}. Your belly, {{de}}, {{he}}. Hold up, wheat and lilies all in one image. {{ig}}.`,
     sw: [
-      ['pcm', 'Your belle like heap of wheat with lilies', 'your belly is like a mound of wheat with lilies'],
-      ['yo', 'Ikùn rẹ bí òkìtì ọkà pẹ̀lú lílì', 'your belly is like a mound of grain with lilies'],
-      ['de', 'Dein Bauch gleicht einem Weizenhaufen mit Lilien', 'your belly is like a heap of wheat with lilies'],
-      ['he', 'Shorrekh agan hasahar bitnekh aremat chittim', 'your navel is a round bowl, your belly a heap of wheat'],
+      ['pcm', 'Your navel be round cup', 'your navel is a round cup'],
+      ['yo', 'ọtí wáìnì kò tán nínú rẹ', 'wine does not run out inside it'],
+      ['de', 'dein Bauch gleicht einem Weizenhaufen', 'your belly is like a heap of wheat'],
+      ['he', 'Aremat chittim sugah bashoshanim', 'a wheat mound ringed by lilies'],
       ['ig', 'Afọ gị yiri ikpo ọka', 'your belly resembles a heap of grain'],
     ],
   },
   {
-    text: `Your two breasts look like twin young gazelles, side by side. For real, that is the comparison he gives. {{pcm}}; {{yo}}; {{de}}; {{he}}. {{ha}}.`,
+    text: `Your two breasts, {{pcm}}—{{yo}}, {{de}}, {{he}}. For real, twin young gazelles side by side. {{ha}}.`,
     sw: [
       ['pcm', 'Your two breast like twin young deer', 'your two breasts are like twin young deer'],
       ['yo', 'Ọmú rẹ méjì bí ọmọ àgbọ̀nrín ìbejì', 'your two breasts are like twin fawns'],
@@ -32,27 +32,27 @@ const rows = [
     ],
   },
   {
-    text: `Your neck stands like an ivory tower; your eyes shine like Heshbon's pools by Bathrabbim gate. Your nose rises like Lebanon's tower facing Damascus. No cap, the whole landscape shows up in his praise. {{he}}; {{pcm}}; {{yo}}; {{de}}. {{jam}}.`,
+    text: `{{pcm}}; {{yo}} by Bathrabbim gate. Your nose, {{de}}, {{he}} toward Damascus. No cap, the whole landscape shows up in his praise. {{jam}}.`,
     sw: [
-      ['pcm', 'Your neck like ivory tower eyes like pools', 'your neck is like an ivory tower, eyes like pools'],
-      ['yo', 'Ọrùn rẹ bí ilé ìṣọ́ eyín erin', 'your neck is like an ivory tower'],
-      ['de', 'Dein Hals gleicht einem Turm aus Elfenbein', 'your neck resembles an ivory tower'],
-      ['he', 'Tzavarekh kemigdal hashen einayikh berekhot becheshbon', 'your neck is an ivory tower, your eyes pools in Heshbon'],
+      ['pcm', 'Your neck like ivory tower', 'your neck is like an ivory tower'],
+      ['yo', 'ojú rẹ bí adágún Heṣiboni', 'your eyes are like Heshbon’s pools'],
+      ['de', 'wie der Turm des Libanon', 'like the tower of Lebanon'],
+      ['he', 'Migdal halevanon tzofeh pnei Damesek', 'the tower of Lebanon faces Damascus'],
       ['jam', 'Yuh neck like one ivory tower', 'your neck is like an ivory tower'],
     ],
   },
   {
-    text: `Your head has Mount Carmel's proud shape; your hair glows like purple cloth, and even the king is caught by those flowing locks. Highkey, he cannot look away. {{pcm}}; {{yo}}; {{de}}; {{he}}. {{fr}}.`,
+    text: `{{pcm}}—Mount Carmel high; {{yo}} like purple cloth. {{de}} in those flowing locks, {{he}}. Highkey, even the king cannot look away. {{fr}}.`,
     sw: [
-      ['pcm', 'Your head like Carmel hair shine purple', 'your head is like Carmel and hair like purple'],
-      ['yo', 'Orí rẹ bí Karmeli irun rẹ bí àlùkò', 'your head is like Carmel, your hair like purple'],
-      ['de', 'Dein Haupt gleicht Karmel dein Haar Purpur', 'your head resembles Carmel and your hair purple'],
-      ['he', 'Roshekh alayikh kakarmel vedalat roshekh kaargaman', 'your head is like Carmel and your hair like purple'],
+      ['pcm', 'Your head high like Carmel', 'your head is high like Carmel'],
+      ['yo', 'irun rẹ dà bí àlùkò', 'your hair is like purple cloth'],
+      ['de', 'der König bleibt darin gefangen', 'the king is caught in it'],
+      ['he', 'Melekh asur barhatim bisearekha', 'the king is held by your flowing locks'],
       ['fr', 'tes cheveux brillent comme la pourpre', 'your hair shines like purple cloth'],
     ],
   },
   {
-    text: `How beautiful you are, my love; how much delight there is in you. For real, his praise is overflowing. {{he}}; {{pcm}}; {{yo}}; {{de}}. {{ig}}.`,
+    text: `{{he}}—{{pcm}}, my love. {{yo}}, {{de}}; every bit of you brings delight. For real, his praise is overflowing. {{ig}}.`,
     sw: [
       ['pcm', 'You fine well well my love', 'you are very beautiful, my love'],
       ['yo', 'Ìwọ lẹ́wà ó sì dùn láti fẹ́', 'you are beautiful and delightful to love'],
@@ -62,7 +62,7 @@ const rows = [
     ],
   },
   {
-    text: `Your figure rises like a palm tree; your breasts hang like clusters of grapes. Hold up, the garden imagery keeps growing. {{pcm}}; {{yo}}; {{de}}; {{he}}. {{ha}}.`,
+    text: `{{pcm}}—{{yo}}; your breasts, {{he}}, clustered like fruit. {{de}}. Hold up, the palm-tree image keeps growing. {{ha}}.`,
     sw: [
       ['pcm', 'Your body tall like palm tree', 'your stature is tall like a palm tree'],
       ['yo', 'Ìdúró rẹ dà bí igi ọ̀pẹ', 'your stature is like a palm tree'],
@@ -72,27 +72,27 @@ const rows = [
     ],
   },
   {
-    text: `He says he will climb that palm and take hold of its branches; may her breasts be like vine clusters and her breath smell of apples. For real, the fruit imagery turns intimate. {{he}}; {{pcm}}; {{yo}}; {{de}}. {{jam}}.`,
+    text: `{{pcm}}—{{yo}}—I will take hold of its branches, {{he}}. May your breasts cluster like grapes and your breath, {{de}}, smell of apples. For real, the fruit imagery turns intimate. {{jam}}.`,
     sw: [
       ['pcm', 'I go climb palm tree hold branches', 'I will climb the palm and hold its branches'],
       ['yo', 'Màá gun igi ọ̀pẹ kí n di ẹ̀ka', 'I will climb the palm and hold its branches'],
-      ['de', 'Ich steige auf die Palme und fasse Zweige', 'I climb the palm and grasp its branches'],
+      ['de', 'dein Atem duftet nach Äpfeln', 'your breath smells of apples'],
       ['he', 'Amarti eeleh vetamar ochazah besansinnav', 'I said I will climb the palm and take its branches'],
       ['jam', 'Mi ago climb di palm tree', 'I will climb the palm tree'],
     ],
   },
   {
-    text: `Your mouth is like the finest wine; it flows gently to my beloved and even sets sleeping lips speaking. No cap, this sweetness has a voice. {{pcm}}; {{yo}}; {{de}}; {{he}}. {{fr}}.`,
+    text: `{{pcm}}—{{yo}}. {{he}} flows gently to my beloved; {{de}}, even sleeping lips start speaking. No cap, this sweetness has a voice. {{fr}}.`,
     sw: [
       ['pcm', 'Your mouth sweet like best wine', 'your mouth is sweet like the best wine'],
       ['yo', 'Ẹnu rẹ bí ọtí wáìnì dídùn jù', 'your mouth is like the sweetest wine'],
-      ['de', 'Dein Mund ist wie der beste Wein', 'your mouth is like the best wine'],
+      ['de', 'schlafende Lippen beginnen zu sprechen', 'sleeping lips begin to speak'],
       ['he', 'Vechikekh keyein hatov holekh ledodi lemeisharim', 'your mouth is like fine wine flowing smoothly to my beloved'],
       ['fr', 'ta bouche est comme le meilleur vin', 'your mouth is like the best wine'],
     ],
   },
   {
-    text: `I belong to my beloved, and his desire turns toward me. For real, she says where her heart stands. {{he}}; {{pcm}}; {{yo}}; {{de}}. {{ig}}; {{es}}.`,
+    text: `{{he}}—{{pcm}}. {{yo}}, {{de}}; his desire turns toward me. For real, she knows where her heart stands. {{ig}}, {{es}}.`,
     sw: [
       ['pcm', 'I belong to my love e want me', 'I belong to my beloved and he desires me'],
       ['yo', 'Èmi jẹ́ ti olólùfẹ́ mi ó fẹ́ mí', 'I belong to my beloved and he desires me'],
@@ -103,7 +103,7 @@ const rows = [
     ],
   },
   {
-    text: `Come on, my beloved; let us head into the fields and spend the night in the villages. For real, she invites him to go with her. {{pcm}}; {{yo}}; {{de}}; {{he}}. {{ha}}.`,
+    text: `{{pcm}}—{{yo}}. {{he}}, beloved; {{de}} and spend the night in the villages. For real, come with me. {{ha}}.`,
     sw: [
       ['pcm', 'Come my love make we go field', 'come, my beloved, let us go into the fields'],
       ['yo', 'Wá olólùfẹ́ mi ká lọ sí pápá', 'come, my beloved, let us go to the field'],
@@ -113,18 +113,18 @@ const rows = [
     ],
   },
   {
-    text: `At first light we will check the vineyards: have vines budded, have tender grapes appeared, have pomegranates flowered? There, my love, I will give you my affection—no cap. {{he}}; {{pcm}}; {{yo}}; {{de}}. {{jam}}; {{sw}}.`,
+    text: `{{pcm}}—{{yo}} at first light. {{he}}: have the vines budded, tender grapes appeared, pomegranates flowered? There, {{de}}, I will give you my affection—no cap. {{jam}}, {{sw}}.`,
     sw: [
       ['pcm', 'Make we wake early go vineyard', 'let us wake early and go to the vineyard'],
       ['yo', 'Ká jí kutukutu lọ sí ọgbà àjàrà', 'let us rise early and go to the vineyard'],
-      ['de', 'Wir gehen früh in die Weinberge', 'we go early into the vineyards'],
+      ['de', 'mein Geliebter ich schenke dir Liebe', 'my beloved, I give you love'],
       ['he', 'Nashkimah lakramim nireh im parchah hagefen', 'let us rise early to vineyards and see whether the vine blossomed'],
       ['jam', 'We wake early go a di vineyard', 'we rise early and go to the vineyard'],
       ['sw', 'Twende mapema kwenye shamba la mizabibu', 'let us go early to the vineyard'],
     ],
   },
   {
-    text: `Mandrakes send up their fragrance; at our doors wait every kind of good fruit, new and old, saved for you, my beloved. For real, she has kept them ready. {{pcm}}; {{yo}}; {{de}}; {{he}}. {{fr}}; {{ig}}; {{ha}}; {{jam}}.`,
+    text: `{{he}}—mandrakes perfume the air. {{pcm}} at our doors; {{yo}}, {{de}}, all saved for you, my beloved. For real, {{fr}}, {{ig}}, {{ha}}, {{jam}}—new and old gifts ready.`,
     sw: [
       ['pcm', 'New and old fruit dey our door', 'new and old fruit are at our door'],
       ['yo', 'Èso tuntun àti àtijọ́ wà lẹ́nu ibodè', 'new and old fruit are by the gate'],
