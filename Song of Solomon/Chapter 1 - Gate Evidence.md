@@ -7,3 +7,5 @@ The saved `bible.zip` source was extracted to `Chapter 1.txt` (17 ordered verses
 Local checks passed: the existing compiler found 17 verses, word-level palette emojis, and 86 contextual glosses; the strict voice audit found zero plain-cue, parallel-layout, or sparkle-heavy verses; `node scripts/verify-local-song.mjs 1` confirmed sequential source/draft verses, 4+ Nigerian Pidgin/Yoruba/German/Hebrew words per verse, 4 phrases each in French/Igbo/Hausa/Jamaican Patois across the chapter, Spanish and Swahili, and all 86 gloss phrases matching reader tokens.
 
 Reader registration, visual hover/rendering, independent language review, and final editorial sign-off are **pending**. No tracked reader file, merge, or deployment was changed in this draft.
+
+Retrofit note: the earlier four-language tail lists were shortened and distributed among the kiss, fragrance, vineyard, flock, ornament, and garden images. The 17-verse compiler, strict cue audit, and 86-gloss hover verifier were rerun successfully. Naturalness and translation precision still require independent literary and language review.
