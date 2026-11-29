@@ -1,4 +1,5 @@
 // Original local draft from the owner's saved 2 Kings 11 source.
+import revisions from './Chapter 11 - Woven Revision.mjs';
 const core = {
   hidden:[
     ['pcm','Jehosheba hide Joash from Athaliah','Jehosheba hid Joash from Athaliah'],
@@ -80,9 +81,15 @@ const verses = [
   ['The people rejoiced and the city grew quiet after Athaliah was killed by the royal house. For real, the account closes the upheaval with calm.', 'covenant'],
   ['Jehoash was seven years old when he began to reign. Hold up, the new king was still a child.', 'reign'],
 ];
-export default verses.map(([prose, scene], i) => {
+const sourceRows = verses.map(([prose, scene], i) => {
   const supplement = extra[i + 1];
   if (!core[scene]) throw new Error(`Verse ${i + 1}: unknown scene`);
   return [`${prose.replace(/’/gu, "'")} {{pcm}}; {{yo}}; {{de}}; {{he}}.${supplement ? ` {{${supplement[0]}}}.` : ''}`,
     ...core[scene], ...(supplement ? [[supplement[0], supplement[1], supplement[2]]] : [])];
 });
+if (revisions.length !== sourceRows.length) throw new Error('2 Kings 11 revision count mismatch');
+export default sourceRows.map((row, index) => [
+  revisions[index][0],
+  ...revisions[index].slice(1),
+  ...row.slice(5),
+]);
