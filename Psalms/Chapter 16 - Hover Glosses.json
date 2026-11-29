@@ -6,18 +6,18 @@
       "he"
     ],
     [
-      "God keep me safe I trust you",
-      "God, keep me safe; I trust you",
+      "God keep me safe abeg",
+      "God, please keep me safe",
       "pcm"
     ],
     [
-      "Ọlọ́run dáàbò bò mí mo gbẹ́kẹ̀lé ọ",
-      "God, protect me; I trust you",
+      "Ọlọ́run mo gbẹ́kẹ̀lé ọ",
+      "God, I trust you",
       "yo"
     ],
     [
-      "Gott bewahre mich ich vertraue dir",
-      "God, preserve me; I trust you",
+      "bei dir finde ich Zuflucht",
+      "with you I find refuge",
       "de"
     ],
     [
@@ -28,23 +28,23 @@
   ],
   "2": [
     [
-      "Amart laAdonai Adonai atah tovati bal alekha",
-      "I said to the LORD, you are my Lord; my good is not beyond you",
-      "he"
-    ],
-    [
-      "You be my Lord good come from you",
-      "you are my Lord and my good comes from you",
+      "You be my Lord",
+      "you are my Lord",
       "pcm"
     ],
     [
-      "Ìwọ ni Olúwa mi ire mi wá láti ọ̀dọ̀ rẹ",
-      "you are my Lord and my good comes from you",
+      "Adonai atah tovati bal alekha",
+      "you are my Lord; my good is not beyond you",
+      "he"
+    ],
+    [
+      "ire mi kò ga ju ọ lọ",
+      "my good does not rise above you",
       "yo"
     ],
     [
-      "Du bist mein Herr mein Gutes kommt von dir",
-      "you are my Lord; my good comes from you",
+      "mein Gutes vermehrt dich nicht",
+      "my good does not enrich you",
       "de"
     ],
     [
@@ -60,23 +60,23 @@
   ],
   "3": [
     [
-      "Likdoshim asher baaretz hemah vaadirei kol cheftzi vam",
-      "the holy ones on earth are the excellent in whom is all my delight",
-      "he"
-    ],
-    [
-      "I love God people wey dey earth",
-      "I delight in God’s people on earth",
+      "God people dey on earth",
+      "God’s people live on earth",
       "pcm"
     ],
     [
-      "Mo ní inú dídùn sí àwọn ènìyàn mímọ́ ní ayé",
-      "I delight in the holy people on earth",
+      "likdoshim asher baaretz hemah",
+      "the holy ones who are on earth",
+      "he"
+    ],
+    [
+      "mo ní inú dídùn sí wọn",
+      "I delight in them",
       "yo"
     ],
     [
-      "An den Heiligen im Land habe ich Freude",
-      "I delight in the holy people of the land",
+      "die Edlen sind meine Freude",
+      "the excellent ones are my delight",
       "de"
     ],
     [
@@ -87,23 +87,23 @@
   ],
   "4": [
     [
-      "Yirbu atzvotam acher maharu bal asikh niskeihem midam",
-      "their sorrows multiply who rush after another; I will not pour their blood offerings",
+      "Yirbu atzvotam acher maharu",
+      "their sorrows multiply who rush after another",
       "he"
     ],
     [
-      "People chase other gods collect sorrow",
-      "people pursuing other gods gather sorrow",
+      "other god chase bring sorrow",
+      "pursuing another god brings sorrow",
       "pcm"
     ],
     [
-      "Àwọn tó ń lé ọlọ́run mìíràn ní ìbànújẹ́ púpọ̀",
-      "those chasing another god have many sorrows",
+      "mi ò ní tú ẹbọ ẹ̀jẹ̀",
+      "I will not pour blood offerings",
       "yo"
     ],
     [
-      "Wer anderen Göttern nachläuft vermehrt sein Leid",
-      "those following other gods multiply sorrow",
+      "ihre Namen bleiben von meinen Lippen",
+      "their names stay off my lips",
       "de"
     ],
     [
@@ -119,23 +119,23 @@
   ],
   "5": [
     [
-      "Adonai menat chelki vekosi atah tomikh gorali",
-      "the LORD is my portion and cup; you maintain my lot",
+      "Adonai menat chelki vekosi",
+      "the LORD is my portion and my cup",
       "he"
     ],
     [
-      "God na my portion hold my lot",
-      "God is my portion and holds my lot",
+      "God na my inheritance share",
+      "God is my inheritance portion",
       "pcm"
     ],
     [
-      "Olúwa ni ìpín ogún mi ó sì di ìpín mi mú",
-      "the LORD is my inheritance portion and holds my lot",
+      "ó dì ípín mi mú",
+      "he holds my allotment firmly",
       "yo"
     ],
     [
-      "Der HERR ist mein Anteil und hält mein Los",
-      "the LORD is my portion and maintains my lot",
+      "du hältst mein Los fest",
+      "you hold my lot firmly",
       "de"
     ],
     [
@@ -146,23 +146,23 @@
   ],
   "6": [
     [
-      "Chavalim naflu li banemim af nachalat shafrah alai",
-      "the boundary lines fell in pleasant places; my inheritance is beautiful",
+      "Chavalim naflu li banemim",
+      "the boundary lines fell to me in pleasant places",
       "he"
     ],
     [
-      "My share land for pleasant place",
-      "my inheritance lies in a pleasant place",
+      "my land share sweet well",
+      "my land allotment is very pleasant",
       "pcm"
     ],
     [
-      "Ìpín mi wà ní ibi dídùn",
-      "my portion lies in a pleasant place",
+      "ìpín ogún mi dára gan",
+      "my inheritance is very good",
       "yo"
     ],
     [
-      "Mein Erbteil liegt an schönen Orten",
-      "my inheritance lies in beautiful places",
+      "Grenzen liegen an schönen Orten",
+      "boundaries lie in beautiful places",
       "de"
     ],
     [
@@ -178,23 +178,23 @@
   ],
   "7": [
     [
-      "Avarekh et Adonai asher yeatzani af leilot yisruni khilyotai",
-      "I bless the LORD who counsels me; at night my inward parts instruct me",
+      "avarekh et Adonai asher yeatzani",
+      "I bless the LORD who counsels me",
       "he"
     ],
     [
-      "God give me counsel for night",
-      "God gives me counsel in the night",
+      "God give me counsel",
+      "God gives me counsel",
       "pcm"
     ],
     [
-      "Olúwa fún mi ní ìmọ̀ràn ní alẹ́",
-      "the LORD gives me counsel at night",
+      "ní alẹ́ ọkàn mi ń kọ́ mi",
+      "at night my heart instructs me",
       "yo"
     ],
     [
-      "Der HERR berät mich auch nachts",
-      "the LORD counsels me even at night",
+      "nachts mahnt mich mein Inneres",
+      "at night my inward self instructs me",
       "de"
     ],
     [
@@ -210,23 +210,23 @@
   ],
   "8": [
     [
-      "Shiviti Adonai lenegdi tamid ki mimini bal emot",
-      "I set the LORD before me always; at my right hand I will not be moved",
+      "Shiviti Adonai lenegdi tamid",
+      "I set the LORD before me always",
       "he"
     ],
     [
-      "God dey my right hand I stand",
-      "God is at my right hand; I stand firm",
+      "God dey my right hand",
+      "God is at my right hand",
       "pcm"
     ],
     [
-      "Olúwa wà ní ọwọ́ ọ̀tún mi mi ò ní mì",
-      "the LORD is at my right hand; I will not be shaken",
+      "mi ò ní mì",
+      "I will not be shaken",
       "yo"
     ],
     [
-      "Der HERR steht rechts von mir ich wanke nicht",
-      "the LORD stands at my right; I do not waver",
+      "deshalb wanke ich niemals",
+      "therefore I never waver",
       "de"
     ],
     [
@@ -237,23 +237,23 @@
   ],
   "9": [
     [
-      "Laken samach libi vayagel kevodi af besari yishkon lavetach",
-      "therefore my heart is glad and my glory rejoices; my flesh dwells secure",
+      "Laken samach libi vayagel kevodi",
+      "therefore my heart is glad and my glory rejoices",
       "he"
     ],
     [
-      "My heart glad body rest for hope",
-      "my heart is glad and my body rests in hope",
+      "my heart dey glad",
+      "my heart is glad",
       "pcm"
     ],
     [
-      "Ọkàn mi yọ̀ ara mi sì sinmi ní ìrètí",
-      "my heart rejoices and my body rests in hope",
+      "ara mi sinmi ní ìrètí",
+      "my body rests in hope",
       "yo"
     ],
     [
-      "Mein Herz freut sich mein Leib ruht in Hoffnung",
-      "my heart rejoices and my body rests in hope",
+      "mein Leib wohnt sicher",
+      "my body dwells securely",
       "de"
     ],
     [
@@ -269,23 +269,23 @@
   ],
   "10": [
     [
-      "Ki lo taazov nafshi lishol lo titen chasidekha lirot shachat",
-      "you do not abandon my soul to Sheol or let your faithful one see decay",
+      "Lo taazov nafshi lishol",
+      "you will not abandon my soul to Sheol",
       "he"
     ],
     [
-      "God no leave my soul for grave",
-      "God will not leave my soul in the grave",
+      "God no leave my soul",
+      "God will not abandon my soul",
       "pcm"
     ],
     [
-      "Ìwọ kò ní fi ẹ̀mí mi sílẹ̀ nínú ibojì",
-      "you will not leave my soul in the grave",
+      "nínú ibojì mi ò ní sọnù",
+      "I will not be lost in the grave",
       "yo"
     ],
     [
-      "Du lässt meinen Heiligen Verwesung nicht sehen",
-      "you do not let your Holy One see corruption",
+      "dein Heiliger wird keine Verwesung sehen",
+      "your Holy One will not see corruption",
       "de"
     ],
     [
@@ -296,23 +296,23 @@
   ],
   "11": [
     [
-      "Todi'eni orach chayim sova semachot et panekha neemot biminhekha netzach",
-      "you show me life’s path; fullness of joy is before you, pleasures forever at your right hand",
+      "Todi'eni orach chayim Adonai",
+      "you show me the path of life, LORD",
       "he"
     ],
     [
-      "God show life road full joy forever",
-      "God shows the path of life and lasting joy",
+      "God show me life road",
+      "God shows me the path of life",
       "pcm"
     ],
     [
-      "O fi ọ̀nà ìyè hàn mí àti ayọ̀ pípé",
-      "you show me the path of life and full joy",
+      "ayọ̀ pípé wà níwájú rẹ",
+      "full joy is before you",
       "yo"
     ],
     [
-      "Du zeigst mir den Weg des Lebens voller Freude",
-      "you show me the way of life full of joy",
+      "an deiner Rechten Freude für immer",
+      "at your right hand delight lasts forever",
       "de"
     ],
     [
