@@ -8,4 +8,6 @@ Local checks passed: the existing compiler found 10 verses, word-level palette e
 
 Retrofit: shorter Pidgin/Yoruba/German/Hebrew clauses now carry parts of each image or instruction within the verse flow. The chapter still needs independent source, literary voice, and language/gloss review; these mechanical checks do not certify editorial readiness.
 
+Second pass: verses 2 and 8 still overlapped across core switches. The share to seven/eight now separates recipients and the uncertainty of coming trouble; the long-years verse separates joy, dark days, and transience. The tightened strict audit reports zero identical core-gloss flags, while independent semantic review remains pending.
+
 Reader registration, visual hover/rendering, independent language review, and final editorial sign-off are **pending**. No tracked reader file, merge, or deployment was changed in this draft.
