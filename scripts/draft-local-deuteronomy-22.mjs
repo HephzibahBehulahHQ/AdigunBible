@@ -33,6 +33,43 @@ const data = [
   [`A man must not marry his father's wife or uncover his father's marital bed. {{he}}; {{pcm}}; {{yo}}; {{de}}. For real, that boundary is stated at the close.`, 'No man take him father wife','Ọkùnrin má fẹ́ aya baba rẹ','Ein Mann nimmt die Frau seines Vaters nicht','Lo yikach ish et eshet aviv'],
 ];
 
+// Keep each language switch inside the verse's action rather than appending
+// four translated restatements after the complete English sentence.
+const woven = [
+  `See your neighbor's stray ox or sheep? {{he}}; {{pcm}}. {{yo}}—{{de}}. Take it back, fam. {{fr}}.`,
+  `If the owner is far off or unknown, {{he}}: {{pcm}}, {{yo}}, then {{de}} when they come looking. Care for it, no cap. {{ig}}.`,
+  `A donkey, coat, or any lost thing gets the same care: {{he}}. {{pcm}}; {{yo}} and {{de}}. Do not act like you never saw it, for real. {{ha}}.`,
+  `When your neighbor's animal falls on the road, {{he}}. {{pcm}}; {{yo}}—{{de}}. Put your hands to work, fam. {{jam}}.`,
+  `Here the LORD draws a clothing boundary: {{he}}. {{pcm}}; {{yo}}; {{de}}. He calls crossing it detestable, seriously. {{fr}}.`,
+  `Find a nest with a mother sitting over eggs or chicks? {{he}}. {{pcm}}; {{yo}}—{{de}}. Leave the mother, for real. {{ig}}.`,
+  `But {{he}}: {{pcm}}, {{yo}}; {{de}}. The young may be taken, and obedience brings well-being and long days, no cap. {{ha}}.`,
+  `New house? {{he}}; {{pcm}}, {{yo}}, {{de}}. A roof without a guard can spill blood on your household, seriously. {{jam}}.`,
+  `In the vineyard, {{he}}. {{pcm}}; {{yo}}—{{de}}. The mixed planting would defile both crop and yield, for real. {{fr}}.`,
+  `At the plow, {{he}}. {{pcm}}; {{yo}} and {{de}}. Do not yoke ox and donkey together, no cap. {{ig}}.`,
+  `For this garment, {{he}}: {{pcm}}, {{yo}} and {{de}}. Wool woven with linen is barred here, for real. {{ha}}.`,
+  `On your wrap, {{he}}; {{pcm}}, {{yo}}, {{de}}. Four corners, four tassels, no cap. {{jam}}.`,
+  `When {{he}}, {{pcm}} and {{yo}}, {{de}}. He has married and slept with her, then turned hostile; hold up, that matters. {{fr}}.`,
+  `He {{he}}—{{pcm}}; {{yo}} and {{de}}. His accusation says he found no sign of virginity; her name is on the line, seriously. {{ig}}.`,
+  `Her father and mother {{he}}: {{pcm}}, {{yo}}, {{de}}. Both parents bring the evidence to the elders at the gate, for real. {{ha}}.`,
+  `Her father {{he}} and says, “{{pcm}}; {{yo}}, {{de}}.” He gave this daughter as a wife, and the husband now hates her, for real. {{jam}}.`,
+  `He answers the charge: “He says she was no virgin; here is the proof.” {{he}}—{{pcm}}, {{yo}}, {{de}}. The cloth goes before the elders, no cap. {{es}}.`,
+  `Then {{he}}; {{pcm}}, {{yo}}, {{de}}. The elders discipline the accusing husband, seriously. {{sw}}.`,
+  `The penalty is {{he}}: {{pcm}}, {{yo}}, {{de}}. One hundred silver shekels go to her father; she stays his wife, and he may never divorce her, for real.`,
+  `But if {{he}}—{{pcm}}, {{yo}}, {{de}}—the accusation is true and the proof is absent. The verdict changes, seriously.`,
+  `Then {{he}}: {{pcm}}, {{yo}}, {{de}}. The town's men stone her at her father's doorway; the law calls this a disgrace and says remove the evil, seriously.`,
+  `If a man lies with a married woman, {{he}}: {{pcm}}, {{yo}}, {{de}}. Both die under this law, and evil is removed from Israel, seriously.`,
+  `Suppose {{he}} and another man {{pcm}}: {{yo}}, {{de}}. She is pledged to marry; the encounter is in town, and that location matters, hold up.`,
+  `Under this case, {{he}}: {{pcm}}, {{yo}}, {{de}}. Both are stoned at the gate—she did not cry out in town, and he violated his neighbor's pledged wife. Seriously.`,
+  `But out in the field, {{he}}; {{pcm}}, {{yo}}, {{de}}. He forces the betrothed woman; only the attacker dies, for real.`,
+  `For the young woman, {{he}}: {{pcm}}, {{yo}}, {{de}}. She has no death-worthy crime; this assault is like murder, seriously.`,
+  `She was in the field: {{he}}; {{pcm}}, {{yo}}, {{de}}. She cried out and nobody came to rescue her, for real.`,
+  `If {{he}}, {{pcm}}; {{yo}}, {{de}}. He seizes an unbetrothed virgin, lies with her, and they are discovered—do not erase the seizure, seriously.`,
+  `His required payment is {{he}}: {{pcm}}, {{yo}}, {{de}}. Fifty silver shekels go to her father; he must marry her and may never divorce her, for real.`,
+  `Finally, {{he}}: {{pcm}}, {{yo}}, {{de}}. A man must not take his father's wife or violate his father's marriage bed, no cap.`,
+];
+if (woven.length !== data.length) throw new Error('One woven template is required per verse');
+data.forEach((row, index) => { row[0] = woven[index]; });
+
 const extras = {fr:new Set([1,5,9,13]),ig:new Set([2,6,10,14]),ha:new Set([3,7,11,15]),jam:new Set([4,8,12,16]),es:new Set([17]),sw:new Set([18])};
 const meanings = [
   'return your neighbor’s stray ox or sheep',
