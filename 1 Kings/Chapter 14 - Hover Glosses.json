@@ -1,24 +1,24 @@
 {
   "1": [
     [
+      "jener Zeit im Königshaus",
+      "that time in the royal house",
+      "de"
+    ],
+    [
       "Abiyah ben Yarovam chalah",
       "Abijah son of Jeroboam was ill",
       "he"
     ],
     [
-      "Jeroboam boy Abijah fall sick",
-      "Jeroboam’s son Abijah became sick",
-      "pcm"
-    ],
-    [
-      "Ábíjà ọmọ Jèróbóámù ṣàìsàn",
-      "Abijah son of Jeroboam became ill",
+      "ọmọ ọba Jèróbóámù náà",
+      "the son of King Jeroboam",
       "yo"
     ],
     [
-      "Jerobeams Sohn Abija wurde krank",
-      "Jeroboam’s son Abijah became ill",
-      "de"
+      "di family get bad news",
+      "the family received bad news",
+      "pcm"
     ],
     [
       "le fils Abija tomba malade",
@@ -33,18 +33,18 @@
       "he"
     ],
     [
-      "Hide yourself go meet prophet",
-      "disguise yourself and meet the prophet",
+      "go meet di prophet Ahijah",
+      "go meet the prophet Ahijah",
       "pcm"
     ],
     [
-      "Pa ara rẹ mọ́ kí o lọ",
-      "disguise yourself and go",
+      "Àhíjà wòlíì náà wà níbẹ̀",
+      "Ahijah the prophet is there",
       "yo"
     ],
     [
-      "Verkleide dich und geh nach Silo",
-      "disguise yourself and go to Shiloh",
+      "der deine Herrschaft ankündigte",
+      "who foretold your rule",
       "de"
     ],
     [
@@ -60,18 +60,18 @@
       "he"
     ],
     [
-      "Carry bread cakes honey go",
-      "take bread, cakes, and honey and go",
+      "carry dem go meet am",
+      "take them and go meet him",
       "pcm"
     ],
     [
-      "Mú búrẹ́dì àti oyin lọ",
-      "take bread and honey",
+      "yóò sọ ohun tó máa ṣẹlẹ̀",
+      "he will tell what will happen",
       "yo"
     ],
     [
-      "Nimm Brote Kuchen und Honig",
-      "take loaves, cakes, and honey",
+      "mit unserem kranken Kind",
+      "with our sick child",
       "de"
     ],
     [
@@ -82,23 +82,23 @@
   ],
   "4": [
     [
+      "do wetin her husband talk",
+      "did what her husband told her",
+      "pcm"
+    ],
+    [
+      "dé ilé Àhíjà ní Ṣílòhù",
+      "reached Ahijah’s house in Shiloh",
+      "yo"
+    ],
+    [
       "Achiyah lo yakhol lirot",
       "Ahijah could not see",
       "he"
     ],
     [
-      "Ahijah eyes no see again",
-      "Ahijah’s eyes could no longer see",
-      "pcm"
-    ],
-    [
-      "Ojú Áhíjà kò rí mọ́",
-      "Ahijah’s eyes could no longer see",
-      "yo"
-    ],
-    [
-      "Ahija konnte nicht mehr sehen",
-      "Ahijah could no longer see",
+      "seine Augen waren altersblind",
+      "his eyes were blind with age",
       "de"
     ],
     [
@@ -114,19 +114,19 @@
       "he"
     ],
     [
-      "God know who she be",
-      "God knew who she was",
-      "pcm"
-    ],
-    [
-      "Olúwa mọ ẹni tí ó jẹ́",
-      "the LORD knew who she was",
+      "sọ ohun tí mo fún ọ",
+      "say what I give you",
       "yo"
     ],
     [
       "Sie wird sich anders ausgeben",
       "she will pretend to be someone else",
       "de"
+    ],
+    [
+      "God sabi who she be",
+      "God knew who she was",
+      "pcm"
     ],
     [
       "Dios sabía quién era ella",
@@ -136,23 +136,23 @@
   ],
   "6": [
     [
+      "hear her step dem come",
+      "heard her footsteps approaching",
+      "pcm"
+    ],
+    [
       "boi eshet Yarovam lamah at mitnakeret",
       "come, Jeroboam’s wife; why are you disguised",
       "he"
     ],
     [
-      "Come inside Jeroboam wife",
-      "come inside, Jeroboam’s wife",
-      "pcm"
-    ],
-    [
-      "Wọlé báyìí aya Jèróbóámù",
-      "come in now, Jeroboam’s wife",
+      "ìwọ ò le fi ara pamọ́",
+      "you cannot hide yourself",
       "yo"
     ],
     [
-      "Warum gibst du dich anders aus",
-      "why do you pretend to be someone else",
+      "ich habe schwere Nachricht",
+      "I have hard news",
       "de"
     ]
   ],
@@ -163,17 +163,17 @@
       "he"
     ],
     [
-      "God raise you from people",
-      "God raised you from the people",
-      "pcm"
-    ],
-    [
-      "Mo gbé ọ dìde lára wọn",
-      "I raised you from among them",
+      "lórí Ísírẹ́lì ènìyàn mi",
+      "over Israel my people",
       "yo"
     ],
     [
-      "Ich setzte dich als Herrscher ein",
+      "I make you di ruler",
+      "I made you the ruler",
+      "pcm"
+    ],
+    [
+      "ich setzte dich als Herrscher ein",
       "I appointed you as ruler",
       "de"
     ]
@@ -185,8 +185,8 @@
       "he"
     ],
     [
-      "You no follow God like David",
-      "you did not follow God like David",
+      "I hand am to you",
+      "I gave it to you",
       "pcm"
     ],
     [
@@ -212,13 +212,13 @@
       "he"
     ],
     [
-      "You make idols forget God",
-      "you made idols and forgot God",
+      "you don make other gods",
+      "you have made other gods",
       "pcm"
     ],
     [
-      "O ṣe òrìṣà o sì kọ mí",
-      "you made idols and rejected me",
+      "àwọn ère irin dídà náà",
+      "those cast metal images",
       "yo"
     ],
     [
@@ -239,19 +239,19 @@
       "he"
     ],
     [
-      "Jeroboam house go finish completely",
-      "Jeroboam’s house will be completely ended",
+      "I go cut off every",
+      "I will cut off every",
       "pcm"
     ],
     [
-      "Ilé Jèróbóámù yóò parí",
-      "Jeroboam’s house will end",
-      "yo"
+      "männlichen Nachkommen seines Hauses",
+      "male descendant of his house",
+      "de"
     ],
     [
-      "Kein männlicher Nachkomme bleibt",
-      "no male descendant remains",
-      "de"
+      "gbá gbogbo ìyókù kúrò",
+      "sweep away all the rest",
+      "yo"
     ],
     [
       "Gidan Yerobowam zai ƙare",
@@ -261,23 +261,23 @@
   ],
   "11": [
     [
+      "ẹbí Jèróbóámù tí ó kú",
+      "Jeroboam’s family members who die",
+      "yo"
+    ],
+    [
       "hameit laYarovam bair yokhlu hakelavim",
       "dogs will eat Jeroboam’s dead in the city",
       "he"
     ],
     [
-      "Dogs town birds field eat",
-      "dogs eat in town, birds in the field",
+      "bird go eat dem outside",
+      "birds will eat those who die outside",
       "pcm"
     ],
     [
-      "Ajá ní ìlú ẹyẹ ní pápá",
-      "dogs in town, birds in the field",
-      "yo"
-    ],
-    [
-      "Hunde und Vögel fressen Leichen",
-      "dogs and birds eat the bodies",
+      "der HERR hat gesprochen",
+      "the LORD has spoken",
       "de"
     ],
     [
@@ -288,23 +288,23 @@
   ],
   "12": [
     [
+      "go house now no delay",
+      "go home now without delay",
+      "pcm"
+    ],
+    [
+      "nígbà tí ẹsẹ̀ rẹ̀ wọ ìlú",
+      "when your feet enter the town",
+      "yo"
+    ],
+    [
       "bevo raglaikh haira yamot hayeled",
       "when your feet enter the city the child will die",
       "he"
     ],
     [
-      "When you reach town child die",
-      "when you reach town the child dies",
-      "pcm"
-    ],
-    [
-      "Nígbà tí o dé ìlú ọmọ yóò kú",
-      "when you reach town the child will die",
-      "yo"
-    ],
-    [
-      "Beim Betreten der Stadt stirbt er",
-      "when you enter the city he dies",
+      "das Kind wird sterben",
+      "the child will die",
       "de"
     ]
   ],
@@ -315,18 +315,18 @@
       "he"
     ],
     [
-      "Everybody mourn child bury am",
-      "everyone mourns the child and buries him",
+      "dem go bury di boy",
+      "they will bury the boy",
       "pcm"
     ],
     [
-      "Gbogbo Ísírẹ́lì yóò ṣọ̀fọ̀ rẹ",
-      "all Israel will mourn him",
+      "òun nìkan ni yóò dé ibojì",
+      "he alone will reach a grave",
       "yo"
     ],
     [
-      "Nur er bekommt ein Grab",
-      "he alone receives a grave",
+      "Gott fand Gutes in ihm",
+      "God found something good in him",
       "de"
     ]
   ],
@@ -337,40 +337,40 @@
       "he"
     ],
     [
-      "New king go end Jeroboam house",
-      "a new king will end Jeroboam’s house",
+      "über das Volk Israel",
+      "over the people of Israel",
+      "de"
+    ],
+    [
+      "e go cut Jeroboam house",
+      "he will cut off Jeroboam’s house",
       "pcm"
     ],
     [
-      "Ọba tuntun yóò pa ilé rẹ run",
-      "a new king will destroy his house",
+      "lónìí ní báyìí gan",
+      "today, even right now",
       "yo"
-    ],
-    [
-      "Ein neuer König beendet seine Dynastie",
-      "a new king ends his dynasty",
-      "de"
     ]
   ],
   "15": [
+    [
+      "like reed wey water shake",
+      "like a reed shaken by water",
+      "pcm"
+    ],
     [
       "yiten et Yisrael meal haadamah",
       "he will remove Israel from the land",
       "he"
     ],
     [
-      "Israel go scatter beyond river",
-      "Israel will scatter beyond the river",
-      "pcm"
-    ],
-    [
-      "Wọ́n yóò tú ká kọjá odò",
-      "they will scatter beyond the river",
+      "wọn yóò tú ká kọjá odò",
+      "they will scatter beyond the River",
       "yo"
     ],
     [
-      "Das Volk wird zerstreut werden",
-      "the people will be scattered",
+      "ihre Ascherapfähle reizten ihn",
+      "their Asherah poles provoked him",
       "de"
     ]
   ],
@@ -381,18 +381,18 @@
       "he"
     ],
     [
-      "Jeroboam sin make Israel sin",
-      "Jeroboam sinned and made Israel sin",
+      "e make Israel sin too",
+      "he made Israel sin too",
       "pcm"
     ],
     [
-      "Ó mú Ísírẹ́lì ṣẹ̀ pẹ̀lú",
-      "he also caused Israel to sin",
+      "ẹ̀ṣẹ̀ rẹ̀ tàn sí wọn",
+      "his sin spread to them",
       "yo"
     ],
     [
-      "Er verführte Israel zur Sünde",
-      "he led Israel into sin",
+      "ganz Israel wurde mitgerissen",
+      "all Israel was drawn into it",
       "de"
     ],
     [
@@ -403,22 +403,22 @@
   ],
   "17": [
     [
+      "leave di prophet house o",
+      "left the prophet’s house",
+      "pcm"
+    ],
+    [
+      "ó dé ìlú Tírísà",
+      "she reached Tirzah",
+      "yo"
+    ],
+    [
       "vayehi kevoah besaf habayit hayeled met",
       "when she entered the threshold of the house the child died",
       "he"
     ],
     [
-      "She reach doorway child die",
-      "she reached the doorway and the child died",
-      "pcm"
-    ],
-    [
-      "Ní ẹnu-ọ̀nà ọmọ náà kú",
-      "at the doorway the child died",
-      "yo"
-    ],
-    [
-      "An der Schwelle starb das Kind",
+      "an der Schwelle starb das Kind",
       "at the threshold the child died",
       "de"
     ],
@@ -435,18 +435,18 @@
       "he"
     ],
     [
-      "Dem bury child everybody mourn",
-      "they buried the child and everyone mourned",
+      "dem bury di boy o",
+      "they buried the boy",
       "pcm"
     ],
     [
-      "Wọ́n sin ín gbogbo Ísírẹ́lì ṣọ̀fọ̀",
-      "they buried him and all Israel mourned",
+      "gẹ́gẹ́ bí Olúwa ti sọ",
+      "as the LORD had said",
       "yo"
     ],
     [
-      "Ganz Israel trauerte um ihn",
-      "all Israel mourned him",
+      "durch seinen Propheten Ahija",
+      "through his prophet Ahijah",
       "de"
     ],
     [
@@ -457,24 +457,24 @@
   ],
   "19": [
     [
-      "sefer divrei hayamim lemalkhei Yisrael",
-      "the book of the chronicles of the kings of Israel",
-      "he"
-    ],
-    [
-      "Other king deeds dey written",
-      "the king’s other deeds are written",
+      "Jeroboam other deed dem",
+      "Jeroboam’s other deeds",
       "pcm"
     ],
     [
-      "Ìwé àwọn ọba kọ iṣẹ́ rẹ",
-      "the book of kings records his deeds",
+      "ogun àti ìjọba rẹ̀",
+      "his wars and his reign",
       "yo"
     ],
     [
-      "Seine Kriege stehen im Königsbuch",
-      "his wars are in the kings’ book",
+      "sind dort genau aufgeschrieben",
+      "are recorded there",
       "de"
+    ],
+    [
+      "sefer divrei hayamim lemalkhei Yisrael",
+      "the book of the chronicles of the kings of Israel",
+      "he"
     ],
     [
       "Di king story deh in di book",
@@ -489,18 +489,18 @@
       "he"
     ],
     [
-      "Twenty two years him rule",
-      "he ruled twenty-two years",
+      "e die after dat o",
+      "he died after that",
       "pcm"
     ],
     [
-      "Ó jẹ ọba ọdún méjìlélógún",
-      "he reigned twenty-two years",
+      "Nádábù ọmọ rẹ̀ náà",
+      "Nadab his son",
       "yo"
     ],
     [
-      "Nadab folgte seinem Vater",
-      "Nadab succeeded his father",
+      "folgte ihm auf den Thron",
+      "succeeded him to the throne",
       "de"
     ],
     [
@@ -516,18 +516,18 @@
       "he"
     ],
     [
-      "Rehoboam rule Judah seventeen years",
-      "Rehoboam ruled Judah seventeen years",
+      "Solomon son Rehoboam rule Judah",
+      "Solomon’s son Rehoboam ruled Judah",
       "pcm"
     ],
     [
-      "Rèhóbóámù jẹ ọba Júdà ọdún mẹ́tàdínlógún",
-      "Rehoboam ruled Judah seventeen years",
+      "fún ọdún mẹ́tàdínlógún gbáko",
+      "for a full seventeen years",
       "yo"
     ],
     [
-      "Seine Mutter hieß Naama",
-      "his mother was named Naamah",
+      "seine Mutter Naama die Ammoniterin",
+      "his mother Naamah the Ammonite",
       "de"
     ]
   ],
@@ -538,19 +538,19 @@
       "he"
     ],
     [
-      "Judah do evil before God",
-      "Judah did evil before God",
+      "provoke God jealous heart o",
+      "provoked God’s jealousy",
       "pcm"
     ],
     [
-      "Júdà ṣe búburú níwájú Olúwa",
-      "Judah did evil before the LORD",
-      "yo"
+      "noch stärker als zuvor",
+      "still more strongly than before",
+      "de"
     ],
     [
-      "Ihre Sünden reizten Gottes Eifer",
-      "their sins provoked God’s jealousy",
-      "de"
+      "ju ẹ̀ṣẹ̀ àwọn baba wọn lọ",
+      "more than their ancestors’ sins",
+      "yo"
     ]
   ],
   "23": [
@@ -560,19 +560,19 @@
       "he"
     ],
     [
-      "Dem build shrines everywhere",
-      "they built shrines everywhere",
+      "auf jedem hohen Hügel",
+      "on every tall hill",
+      "de"
+    ],
+    [
+      "dem build am under trees",
+      "they built them under trees",
       "pcm"
     ],
     [
-      "Wọ́n kọ́ ibi gíga káàkiri",
-      "they built high places everywhere",
+      "láàárín gbogbo igi aláwọ̀ ewé",
+      "among every leafy tree",
       "yo"
-    ],
-    [
-      "Höhen und Kultpfähle standen überall",
-      "high places and cult poles stood everywhere",
-      "de"
     ]
   ],
   "24": [
@@ -582,19 +582,19 @@
       "he"
     ],
     [
-      "Dem copy foreign shrine practices",
-      "they copied foreign shrine practices",
+      "copy di foreign worship ways",
+      "copied foreign worship practices",
       "pcm"
     ],
     [
-      "Wọ́n tẹ̀lé àṣà ibi ìbọ̀rìṣà",
-      "they followed idol shrine customs",
-      "yo"
+      "die verabscheuungswürdigen Bräuche jener Völker",
+      "the detestable practices of those peoples",
+      "de"
     ],
     [
-      "Männliche Tempelprostituierte waren im Land",
-      "male shrine prostitutes were in the land",
-      "de"
+      "tí Olúwa lé jáde",
+      "whom the LORD drove out",
+      "yo"
     ],
     [
       "ils imitèrent les cultes étrangers",
@@ -609,18 +609,18 @@
       "he"
     ],
     [
-      "Shishak attack Jerusalem fifth year",
-      "Shishak attacked Jerusalem in the fifth year",
-      "pcm"
-    ],
-    [
-      "Ṣíṣákì ọba Ejibiti kọlu Jerúsálẹ́mù",
-      "Shishak king of Egypt attacked Jerusalem",
+      "ní ọdún karùn-ún ìjọba rẹ̀",
+      "in the fifth year of his reign",
       "yo"
     ],
     [
-      "Ägyptens König griff Jerusalem an",
-      "Egypt’s king attacked Jerusalem",
+      "Egypt king Shishak attack",
+      "Egypt’s king Shishak attacked",
+      "pcm"
+    ],
+    [
+      "gegen die Stadt Jerusalem",
+      "against the city of Jerusalem",
       "de"
     ],
     [
@@ -636,18 +636,18 @@
       "he"
     ],
     [
-      "Shishak carry all gold shields",
-      "Shishak carried off all the gold shields",
+      "di royal house treasure dem",
+      "the royal palace’s treasures",
       "pcm"
     ],
     [
-      "Ó kó gbogbo asà wúrà lọ",
-      "he carried away all the gold shields",
+      "gbogbo asà wúrà Sólómọ́nì",
+      "all Solomon’s gold shields",
       "yo"
     ],
     [
-      "Er nahm alle Goldschilde mit",
-      "he took all the gold shields",
+      "er nahm alles mit",
+      "he took everything",
       "de"
     ],
     [
@@ -663,18 +663,18 @@
       "he"
     ],
     [
-      "King replace gold with bronze",
-      "the king replaced gold with bronze",
+      "e replace di gold ones",
+      "he replaced the gold ones",
       "pcm"
     ],
     [
-      "Ó fi asà idẹ rọ́pò wúrà",
-      "he replaced gold with bronze shields",
+      "fún àwọn olórí ẹ̀ṣọ́",
+      "to the guard captains",
       "yo"
     ],
     [
-      "Wachen bewachten die Bronzeschilde",
-      "guards watched over the bronze shields",
+      "am Eingang des Palastes",
+      "at the palace entrance",
       "de"
     ],
     [
@@ -685,46 +685,46 @@
   ],
   "28": [
     [
+      "king go Lord house o",
+      "the king went to the LORD’s house",
+      "pcm"
+    ],
+    [
       "haratzim yisau otam veyashivum",
       "the guards carried them and returned them",
       "he"
     ],
     [
-      "Guards carry shields bring back",
-      "guards carried the shields and brought them back",
-      "pcm"
-    ],
-    [
-      "Ẹ̀ṣọ́ gbé asà padà sí yàrá",
-      "the guards returned shields to the room",
-      "yo"
-    ],
-    [
-      "Danach brachten Wachen sie zurück",
-      "afterward guards brought them back",
+      "nach jedem Besuch zurück",
+      "back after each visit",
       "de"
+    ],
+    [
+      "sí yàrá àwọn ẹ̀ṣọ́",
+      "to the guards’ room",
+      "yo"
     ]
   ],
   "29": [
     [
-      "sefer divrei hayamim lemalkhei Yehudah",
-      "the book of the chronicles of Judah’s kings",
-      "he"
-    ],
-    [
-      "Other king deeds dey written",
-      "the king’s other deeds are written",
+      "Rehoboam other deed dem",
+      "Rehoboam’s other deeds",
       "pcm"
     ],
     [
-      "Ìwé ọba Júdà kọ ìyókù",
-      "Judah’s royal book records the rest",
+      "gbogbo ohun tí ó ṣe",
+      "everything that he did",
       "yo"
     ],
     [
-      "Seine Taten stehen im Königsbuch",
-      "his deeds are in the kings’ book",
+      "sind dort genau niedergeschrieben",
+      "are recorded there",
       "de"
+    ],
+    [
+      "sefer divrei hayamim lemalkhei Yehudah",
+      "the book of the chronicles of Judah’s kings",
+      "he"
     ]
   ],
   "30": [
@@ -734,18 +734,18 @@
       "he"
     ],
     [
-      "Two kings fight all dem days",
-      "the two kings fought all their days",
+      "dem fight all di time",
+      "they fought all the time",
       "pcm"
     ],
     [
-      "Ogun wà láàárín wọn nígbà gbogbo",
-      "war remained between them throughout",
+      "ní gbogbo ọjọ́ wọn",
+      "throughout all their days",
       "yo"
     ],
     [
-      "Der Krieg dauerte lebenslang",
-      "the war lasted throughout their lives",
+      "der Krieg hörte nie auf",
+      "the war never stopped",
       "de"
     ]
   ],
@@ -756,18 +756,18 @@
       "he"
     ],
     [
-      "Rehoboam die Abijam take throne",
-      "Rehoboam died and Abijam took the throne",
+      "dem bury am for city",
+      "they buried him in the city",
       "pcm"
     ],
     [
-      "Ábíjámù ọmọ rẹ gba ìtẹ́",
-      "his son Abijam took the throne",
+      "Dáfídì baba rẹ̀ náà",
+      "of his father David",
       "yo"
     ],
     [
-      "Abijam folgte seinem Vater",
-      "Abijam succeeded his father",
+      "sein Sohn Abijam folgte ihm",
+      "his son Abijam succeeded him",
       "de"
     ]
   ]
