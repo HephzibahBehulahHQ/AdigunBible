@@ -1,24 +1,24 @@
 {
   "1": [
     [
-      "Remember God wey make you while young",
-      "remember God who made you while you are young",
-      "pcm"
-    ],
-    [
-      "Rántí Ẹlẹ́dàá rẹ ní ọjọ́ èwe",
-      "remember your Creator in the days of youth",
-      "yo"
-    ],
-    [
-      "Denk in deiner Jugend an deinen Schöpfer",
-      "remember your Creator in your youth",
-      "de"
-    ],
-    [
       "Uzkhor et boreekha bimei bechuroteikha",
       "remember your Creator in the days of your youth",
       "he"
+    ],
+    [
+      "remember God wey make you",
+      "remember God who made you",
+      "pcm"
+    ],
+    [
+      "ní ọjọ́ èwe rẹ",
+      "in the days of your youth",
+      "yo"
+    ],
+    [
+      "bevor die schweren Tage kommen",
+      "before the hard days come",
+      "de"
     ],
     [
       "souviens toi de ton Créateur jeune",
@@ -33,19 +33,19 @@
       "he"
     ],
     [
-      "Before sun moon stars go dark",
-      "before sun, moon, and stars darken",
+      "das Licht wird dunkel",
+      "the light grows dark",
+      "de"
+    ],
+    [
+      "moon and stars go dark",
+      "the moon and stars grow dark",
       "pcm"
     ],
     [
-      "Kí oòrùn òṣùpá àti ìràwọ̀ tó ṣókùnkùn",
-      "before sun, moon, and stars darken",
+      "ìkùukùu tún padà lẹ́yìn òjò",
+      "clouds return after rain",
       "yo"
-    ],
-    [
-      "Bevor Sonne Mond und Sterne dunkel werden",
-      "before sun, moon, and stars darken",
-      "de"
     ],
     [
       "Tupu anyanwụ na ọnwa agba ọchịchịrị",
@@ -55,24 +55,24 @@
   ],
   "3": [
     [
-      "House keepers shake strong men bend low",
-      "house keepers tremble and strong men stoop",
-      "pcm"
-    ],
-    [
-      "Olùṣọ́ ilé wárìrì alágbára tẹríba",
-      "house keepers tremble and strong men bow",
-      "yo"
-    ],
-    [
-      "Hüter des Hauses zittern starke Männer beugen sich",
-      "house keepers tremble and strong men bend",
-      "de"
-    ],
-    [
       "Bayom sheyazuu shomrei habayit vehitavtu anshei hechayil",
       "in the day house keepers tremble and strong men bend",
       "he"
+    ],
+    [
+      "strong men bend down low",
+      "strong men stoop low",
+      "pcm"
+    ],
+    [
+      "àwọn ọlọ dín kù",
+      "the grinders become fewer",
+      "yo"
+    ],
+    [
+      "Fensterblicke werden immer dunkler",
+      "the view through windows becomes dimmer",
+      "de"
     ],
     [
       "Masu gadin gida suna rawar jiki",
@@ -87,18 +87,18 @@
       "he"
     ],
     [
-      "Door shut grinding low birds wake am",
-      "doors close, grinding fades, birds wake the person",
+      "grinding sound dey fade low",
+      "the grinding sound fades low",
       "pcm"
     ],
     [
-      "Ìlẹ̀kùn tì ariwo ọlọ sì dákẹ́",
-      "doors close and the grinding sound fades",
+      "ohùn ẹyẹ ń jí ẹni",
+      "a bird’s voice wakes someone",
       "yo"
     ],
     [
-      "Türen schließen Mahlgeräusche werden leise",
-      "doors shut and grinding sounds become faint",
+      "alle Sängerinnen werden leise",
+      "all the women singers become quiet",
       "de"
     ],
     [
@@ -109,24 +109,24 @@
   ],
   "5": [
     [
-      "High place scare dem grasshopper heavy now",
-      "heights frighten them and even a grasshopper feels heavy",
-      "pcm"
-    ],
-    [
-      "Ibi gíga ń dẹ́rù bà wọ́n",
-      "high places frighten them",
-      "yo"
-    ],
-    [
-      "Höhen machen Angst selbst Heuschrecken belasten",
-      "heights frighten; even grasshoppers burden",
-      "de"
-    ],
-    [
       "Gam migavoah yirau vechat-chatim baderekh",
       "they fear high places and terrors on the road",
       "he"
+    ],
+    [
+      "almond tree don bloom white",
+      "the almond tree has blossomed white",
+      "pcm"
+    ],
+    [
+      "eṣú kékeré di ẹrù",
+      "the small grasshopper becomes a burden",
+      "yo"
+    ],
+    [
+      "das Verlangen lässt nach",
+      "desire fades away",
+      "de"
     ],
     [
       "les endeuillés parcourent les rues",
@@ -141,18 +141,18 @@
       "he"
     ],
     [
-      "Before silver cord cut gold bowl break",
-      "before the silver cord snaps and gold bowl breaks",
+      "gold bowl fit break apart",
+      "the gold bowl can break",
       "pcm"
     ],
     [
-      "Kí okùn fàdákà tó ya àwo wúrà tó fọ́",
-      "before the silver cord tears and gold bowl breaks",
+      "ìkòkò omi fọ́ ní orísun",
+      "the water pitcher shatters at the spring",
       "yo"
     ],
     [
-      "Bevor die Silberschnur reißt und Goldschale bricht",
-      "before the silver cord tears and gold bowl breaks",
+      "das Rad zerbricht am Brunnen",
+      "the wheel breaks at the well",
       "de"
     ],
     [
@@ -162,6 +162,11 @@
     ]
   ],
   "7": [
+    [
+      "Veyashov heafar al haaretz veharuach tashuv el haElohim",
+      "dust returns to earth and spirit returns to God",
+      "he"
+    ],
     [
       "Dust go back ground spirit go back God",
       "dust returns to earth and spirit to God",
@@ -176,11 +181,6 @@
       "Staub kehrt zur Erde Geist zu Gott zurück",
       "dust returns to earth and spirit to God",
       "de"
-    ],
-    [
-      "Veyashov heafar al haaretz veharuach tashuv el haElohim",
-      "dust returns to earth and spirit returns to God",
-      "he"
     ],
     [
       "Ƙura ta koma ƙasa ruhu ga Allah",
@@ -217,24 +217,24 @@
   ],
   "9": [
     [
-      "Teacher get wisdom teach people arrange proverbs",
-      "the wise Teacher taught people and arranged proverbs",
-      "pcm"
-    ],
-    [
-      "Oníwàásù gbọ́n ó kọ́ àwọn ènìyàn",
-      "the Teacher was wise and taught the people",
-      "yo"
-    ],
-    [
-      "Der weise Prediger lehrte das Volk Wissen",
-      "the wise Teacher taught knowledge to the people",
-      "de"
-    ],
-    [
       "Veyoter shehayah kohelet chakham od limmad daat et haam",
       "the Teacher was wise and taught knowledge to the people",
       "he"
+    ],
+    [
+      "Teacher teach people real knowledge",
+      "the Teacher taught people knowledge",
+      "pcm"
+    ],
+    [
+      "ó tẹ́tí ó sì wádìí",
+      "he listened and searched",
+      "yo"
+    ],
+    [
+      "er ordnete viele Sprüche",
+      "he arranged many proverbs",
+      "de"
     ],
     [
       "le sage enseigne le savoir au peuple",
@@ -249,18 +249,18 @@
       "he"
     ],
     [
-      "Teacher search good words write truth straight",
-      "the Teacher sought good words and wrote truth uprightly",
-      "pcm"
-    ],
-    [
-      "Oníwàásù wá ọ̀rọ̀ rere ó kọ òtítọ́",
-      "the Teacher sought good words and wrote truth",
+      "ó wá ọ̀rọ̀ tó dùn",
+      "he sought pleasing words",
       "yo"
     ],
     [
-      "Der Prediger suchte gute Worte und schrieb Wahrheit",
-      "the Teacher sought good words and wrote truth",
+      "Teacher write truth straight well",
+      "the Teacher wrote truth uprightly",
+      "pcm"
+    ],
+    [
+      "er schrieb aufrichtige Wahrheit",
+      "he wrote upright truth",
       "de"
     ],
     [
@@ -276,24 +276,24 @@
   ],
   "11": [
     [
-      "Wise words poke like stick hold like nail",
-      "wise words prod like a stick and hold like a nail",
-      "pcm"
-    ],
-    [
-      "Ọ̀rọ̀ ọlọ́gbọ́n bí ọ̀pá àti ìṣó",
-      "wise words are like a goad and a nail",
-      "yo"
-    ],
-    [
-      "Worte der Weisen stechen und sitzen wie Nägel",
-      "wise words prod and hold like nails",
-      "de"
-    ],
-    [
       "Divrei chakhamim kadarvonot ukemasmerot netuim",
       "words of the wise are like goads and driven nails",
       "he"
+    ],
+    [
+      "wise words poke like goad",
+      "wise words prod like a goad",
+      "pcm"
+    ],
+    [
+      "bí ìṣó tí a kan mọ́lẹ̀",
+      "like nails driven firmly",
+      "yo"
+    ],
+    [
+      "sie stammen von einem Hirten",
+      "they come from one Shepherd",
+      "de"
     ],
     [
       "Kalmomin masu hikima kamar ƙusoshi ne",
@@ -308,18 +308,18 @@
       "he"
     ],
     [
-      "My pikin many books no end study tire body",
-      "my child, books have no end and study exhausts the body",
+      "plenty books no get end",
+      "many books have no end",
       "pcm"
     ],
     [
-      "Ọmọ mi ìwé púpọ̀ kò ní òpin",
-      "my child, many books have no end",
+      "ìwé púpọ̀ kò ní òpin",
+      "many books have no end",
       "yo"
     ],
     [
-      "Mein Sohn viele Bücher nehmen kein Ende",
-      "my son, many books have no end",
+      "viel Lernen ermüdet den Körper",
+      "much study wearies the body",
       "de"
     ],
     [
@@ -329,6 +329,11 @@
     ]
   ],
   "13": [
+    [
+      "Sof davar hakol nishma et haElohim yera veet mitzvotav shemor",
+      "the end of the matter: fear God and keep his commandments",
+      "he"
+    ],
     [
       "Fear God obey all en commands na duty",
       "fear God and obey his commands; that is the duty",
@@ -343,11 +348,6 @@
       "Fürchte Gott und halte seine Gebote",
       "fear God and keep his commandments",
       "de"
-    ],
-    [
-      "Sof davar hakol nishma et haElohim yera veet mitzvotav shemor",
-      "the end of the matter: fear God and keep his commandments",
-      "he"
     ],
     [
       "crains Dieu et garde ses commandements",
@@ -367,18 +367,18 @@
       "he"
     ],
     [
-      "God go judge every secret good or bad",
-      "God will judge every secret, good or bad",
+      "God go judge secret deeds",
+      "God will judge hidden deeds",
       "pcm"
     ],
     [
-      "Ọlọ́run yóò dájọ́ gbogbo ohun ìkọ̀kọ̀",
-      "God will judge every hidden thing",
+      "gbogbo ohun ìkọ̀kọ̀ ni yóò hàn",
+      "every hidden thing will be revealed",
       "yo"
     ],
     [
-      "Gott richtet jede verborgene gute oder böse Tat",
-      "God judges every hidden good or evil deed",
+      "ob gut oder böse",
+      "whether good or evil",
       "de"
     ],
     [

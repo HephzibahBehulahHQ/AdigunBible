@@ -6,4 +6,6 @@ The saved `bible.zip` source was extracted to `Chapter 12.txt` (14 ordered verse
 
 Local checks passed: the existing compiler found 14 verses, word-level palette emojis, and 74 contextual glosses; the strict voice audit found zero plain-cue, parallel-layout, or sparkle-heavy verses; `node scripts/verify-local-wisdom.mjs Ecclesiastes 12` confirmed sequential source/draft verses, 4+ Nigerian Pidgin/Yoruba/German/Hebrew words per verse, 4 phrases each in French/Igbo/Hausa/Jamaican Patois across the chapter, Spanish and Swahili, and all 74 gloss phrases matching reader tokens.
 
+Retrofit: the four per-verse core switches now occur within the unfolding images and closing counsel instead of one four-language paraphrase block. This is a local draft improvement; literary voice, source fidelity, and gloss accuracy still need independent review.
+
 Reader registration, visual hover/rendering, independent language review, and final editorial sign-off are **pending**. No tracked reader file, merge, or deployment was changed in this draft.
