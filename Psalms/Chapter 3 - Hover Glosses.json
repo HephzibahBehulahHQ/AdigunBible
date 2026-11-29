@@ -1,13 +1,13 @@
 {
   "1": [
     [
-      "Adonai mah rabu tzarai rabbim kamim alai",
-      "LORD, how many are my foes; many rise against me",
+      "Adonai mah rabu tzarai",
+      "LORD, how many are my foes",
       "he"
     ],
     [
-      "My enemies don plenty for ground",
-      "my enemies have become many",
+      "dem dey rise against me",
+      "they rise against me",
       "pcm"
     ],
     [
@@ -16,13 +16,13 @@
       "fr"
     ],
     [
-      "Olúwa àwọn ọ̀tá mi pọ̀ gan",
-      "LORD, my enemies are very many",
+      "àwọn ọ̀tá mi pọ̀ gan",
+      "my enemies are very many",
       "yo"
     ],
     [
-      "Meine Feinde werden immer zahlreicher",
-      "my enemies keep growing in number",
+      "von allen Seiten kommen sie",
+      "from every side they come",
       "de"
     ],
     [
@@ -33,8 +33,8 @@
   ],
   "2": [
     [
-      "Dem say God no go save am",
-      "they say God will not save him",
+      "Dem dey say one thing",
+      "they all say one thing",
       "pcm"
     ],
     [
@@ -43,14 +43,14 @@
       "yo"
     ],
     [
+      "bei Gott gibt es keine Hilfe",
+      "with God there is no help, they claim",
+      "de"
+    ],
+    [
       "Rabbim omrim lenafshi ein yeshuatah lo bElohim",
       "many say of me that God offers him no salvation",
       "he"
-    ],
-    [
-      "Viele reden gegen meine Seele",
-      "many speak against my soul",
-      "de"
     ],
     [
       "Ha na-ekwu na Chineke agaghị azọpụta ya",
@@ -198,13 +198,13 @@
   ],
   "7": [
     [
-      "God rise save me now",
-      "God, arise and save me now",
+      "God abeg come now",
+      "God, please come now",
       "pcm"
     ],
     [
-      "Dìde Olúwa gba mi là",
-      "arise, LORD, save me",
+      "lu ọ̀tá ní ẹ̀rẹ̀kẹ́",
+      "strike the enemy on the cheek",
       "yo"
     ],
     [
@@ -235,14 +235,19 @@
       "pcm"
     ],
     [
-      "Rettung gehört dem HERRN allein",
-      "salvation belongs to the LORD alone",
-      "de"
-    ],
-    [
       "sa bénédiction",
       "his blessing",
       "fr"
+    ],
+    [
+      "ruht auf ihnen allen",
+      "rests upon them all",
+      "de"
+    ],
+    [
+      "lórí àwọn ènìyàn rẹ",
+      "upon your people",
+      "yo"
     ],
     [
       "n’elu ndị ya",
@@ -255,13 +260,8 @@
       "sw"
     ],
     [
-      "ìbùkún rẹ wà lórí àwọn ènìyàn rẹ",
-      "his blessing is on his people",
-      "yo"
-    ],
-    [
-      "LaAdonai hayeshuah al amkha birkhatekha selah",
-      "salvation belongs to the LORD; your blessing is on your people; selah",
+      "LaAdonai hayeshuah al amkha birkhatekha",
+      "salvation belongs to the LORD; your blessing is on your people",
       "he"
     ]
   ]

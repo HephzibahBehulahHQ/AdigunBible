@@ -4,20 +4,20 @@ const rows = [
   {
     text: `LORD, hold up—{{he}}. {{pcm}} while {{fr}}; {{yo}} and {{de}} as the crowd closes in. {{ha}}. For real, trouble keeps multiplying.`,
     sw: [
-      ['pcm', 'My enemies don plenty for ground', 'my enemies have become many'],
-      ['yo', 'Olúwa àwọn ọ̀tá mi pọ̀ gan', 'LORD, my enemies are very many'],
-      ['de', 'Meine Feinde werden immer zahlreicher', 'my enemies keep growing in number'],
-      ['he', 'Adonai mah rabu tzarai rabbim kamim alai', 'LORD, how many are my foes; many rise against me'],
+      ['pcm', 'dem dey rise against me', 'they rise against me'],
+      ['yo', 'àwọn ọ̀tá mi pọ̀ gan', 'my enemies are very many'],
+      ['de', 'von allen Seiten kommen sie', 'from every side they come'],
+      ['he', 'Adonai mah rabu tzarai', 'LORD, how many are my foes'],
       ['fr', 'mes ennemis se lèvent contre moi', 'my enemies rise against me'],
       ['ha', 'maƙiyana sun yi yawa sosai', 'my enemies have become very many'],
     ],
   },
   {
-    text: `So many voices hit my soul with one taunt: “{{pcm}}—{{yo}}.” {{he}}; {{de}}, {{ig}}, {{jam}}. Selah. No cap, they have declared me beyond rescue.`,
+    text: `So many voices hit my soul—{{pcm}}—with one taunt: “{{yo}}; {{de}}.” {{he}}; {{ig}}, {{jam}}. Selah. No cap, they have declared me beyond rescue.`,
     sw: [
-      ['pcm', 'Dem say God no go save am', 'they say God will not save him'],
+      ['pcm', 'Dem dey say one thing', 'they all say one thing'],
       ['yo', 'kò sí ìgbàlà fún un', 'there is no salvation for him'],
-      ['de', 'Viele reden gegen meine Seele', 'many speak against my soul'],
+      ['de', 'bei Gott gibt es keine Hilfe', 'with God there is no help, they claim'],
       ['he', 'Rabbim omrim lenafshi ein yeshuatah lo bElohim', 'many say of me that God offers him no salvation'],
       ['ig', 'Ha na-ekwu na Chineke agaghị azọpụta ya', 'they say God will not save him'],
       ['jam', 'Dem seh God nah save him', 'they say God will not save him'],
@@ -71,8 +71,8 @@ const rows = [
   {
     text: `{{pcm}}—{{yo}}. {{he}}; {{de}}. {{ha}} and {{jam}}—for real, LORD, the cry for rescue stays urgent even after the wicked teeth break.`,
     sw: [
-      ['pcm', 'God rise save me now', 'God, arise and save me now'],
-      ['yo', 'Dìde Olúwa gba mi là', 'arise, LORD, save me'],
+      ['pcm', 'God abeg come now', 'God, please come now'],
+      ['yo', 'lu ọ̀tá ní ẹ̀rẹ̀kẹ́', 'strike the enemy on the cheek'],
       ['de', 'die Zähne der Bösen zerbrichst du', 'you break the teeth of the wicked'],
       ['he', 'Kumah Adonai hoshieni Elohai ki hikita et kol oyvai lechi', 'arise LORD, save me my God, for you struck all my enemies on the cheek'],
       ['ha', 'Ubangiji ka tashi ka cece ni', 'LORD, rise and save me'],
@@ -80,12 +80,12 @@ const rows = [
     ],
   },
   {
-    text: `Salvation belongs to the LORD—{{pcm}}, {{de}}. His blessing, {{fr}}, rests {{ig}} and {{sw}}; {{yo}}. {{he}}. Selah; for real, both rescue and blessing come from him.`,
+    text: `Salvation belongs to the LORD—{{pcm}}. {{fr}} {{de}} {{yo}}—{{ig}}, {{sw}}. {{he}}. Selah; for real, both rescue and blessing come from him.`,
     sw: [
       ['pcm', 'Na God get salvation', 'salvation belongs to God'],
-      ['yo', 'ìbùkún rẹ wà lórí àwọn ènìyàn rẹ', 'his blessing is on his people'],
-      ['de', 'Rettung gehört dem HERRN allein', 'salvation belongs to the LORD alone'],
-      ['he', 'LaAdonai hayeshuah al amkha birkhatekha selah', 'salvation belongs to the LORD; your blessing is on your people; selah'],
+      ['yo', 'lórí àwọn ènìyàn rẹ', 'upon your people'],
+      ['de', 'ruht auf ihnen allen', 'rests upon them all'],
+      ['he', 'LaAdonai hayeshuah al amkha birkhatekha', 'salvation belongs to the LORD; your blessing is on your people'],
       ['fr', 'sa bénédiction', 'his blessing'],
       ['ig', 'n’elu ndị ya', 'upon his people'],
       ['sw', 'kwa watu wake', 'for his people'],
