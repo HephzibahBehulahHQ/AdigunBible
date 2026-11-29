@@ -6,4 +6,6 @@ The saved `bible.zip` source was extracted to `Chapter 1.txt` (18 ordered verses
 
 Local checks passed: the existing compiler found 18 verses, word-level palette emojis, and 90 contextual glosses; the strict voice audit found zero plain-cue, parallel-layout, or sparkle-heavy verses; `node scripts/verify-local-wisdom.mjs Ecclesiastes 1` confirmed sequential source/draft verses, 4+ Nigerian Pidgin/Yoruba/German/Hebrew words per verse, 4 phrases each in French/Igbo/Hausa/Jamaican Patois across the chapter, Spanish and Swahili, and all 90 gloss phrases matching reader tokens.
 
+Retrofit: the four core switches were moved into the verse reasoning, and repeated same-meaning glosses in verses 2, 7, 13, and 15 were split into narrower facts or rhetorical roles. The tightened strict audit also reports zero exact repeated-core-gloss flags. Semantic overlap, original voice, Scripture meaning, and language accuracy still need independent editorial review; the heuristic does not certify them.
+
 Reader registration, visual hover/rendering, independent language review, and final editorial sign-off are **pending**. No tracked reader file, merge, or deployment was changed in this draft.
