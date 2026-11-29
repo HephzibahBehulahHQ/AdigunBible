@@ -1,4 +1,5 @@
 // Original local draft from the owner's saved 2 Kings 10 source.
+import revisions from './Chapter 10 - Woven Revision.mjs';
 const core = {
   letter:[
     ['pcm','Jehu send letter go Samaria leaders','Jehu sent a letter to Samaria’s leaders'],
@@ -68,7 +69,7 @@ const extra = {
   10:['jam','God word cyaan fall down','God’s word cannot fail'],
   11:['fr','aucun survivant dans sa maison','no survivor in his house'],
   12:['ig','ọ gara n’ụzọ Sameria','he went on the road to Samaria'],
-  13:['ha','mu ’yan’uwan Ahaziya ne','we are Ahaziah’s brothers'],
+  13:['ha','mu yan\'uwan Ahaziya ne','we are Ahaziah’s brothers'],
   14:['jam','forty-two man dem dead','forty-two men died'],
   15:['fr','donne-moi donc ta main','give me your hand'],
   16:['ig','bịa hụ ịnụ ọkụ n’obi m','come see my zeal'],
@@ -113,9 +114,15 @@ const verses = [
   ['Jehu died and was buried in Samaria; his son Jehoahaz ruled after him. Seriously, the next reign began.', 'reign'],
   ['Jehu ruled Israel in Samaria twenty-eight years. No cap, that was his full term.', 'reign'],
 ];
-export default verses.map(([prose, scene], i) => {
+const sourceRows = verses.map(([prose, scene], i) => {
   const supplement = extra[i + 1];
   if (!core[scene]) throw new Error(`Verse ${i + 1}: unknown scene`);
   return [`${prose.replace(/’/gu, "'")} {{pcm}}; {{yo}}; {{de}}; {{he}}.${supplement ? ` {{${supplement[0]}}}.` : ''}`,
     ...core[scene], ...(supplement ? [[supplement[0], supplement[1], supplement[2]]] : [])];
 });
+if (revisions.length !== sourceRows.length) throw new Error('2 Kings 10 revision count mismatch');
+export default sourceRows.map((row, index) => [
+  revisions[index][0],
+  ...revisions[index].slice(1),
+  ...row.slice(5),
+]);
