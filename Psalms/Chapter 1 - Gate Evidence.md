@@ -8,11 +8,14 @@ Status: **draft; not approved for merge or deployment**. Reviewed against `Psalm
 | Word-level palette emoji | Pass: `compile-local-chapter.mjs` checks every token |
 | Core switched words | Pass: at least four Nigerian Pidgin, Yoruba, German, and Hebrew words in each verse |
 | Wider language mix | Pass: four switches each in French, Igbo, Hausa, Jamaican Patois; Spanish and Swahili also used |
-| Hover phrase matching | Pass: all 42 phrase glosses match the candidate reader's word matcher |
+| Hover phrase matching | Pass: all 42 regenerated glosses match the local reader word matcher |
 | Voice audit | Pass: no parallel verse, missing voice cue, or excessive generic emoji flagged |
-| Reader syntax and book entry | Pass: one inline script parses; Psalms position 19 and Psalm 1 glossary registered in candidate |
+| Contextual code-switch flow | Revised: core phrases now appear at counsel, path, delight, tree, judgment, and way clauses instead of one appended four-language block; final editorial review remains pending |
+| Reader syntax and book entry | Previous candidate parsed; candidate must be regenerated after this retrofit |
 | Visual reader rendering | Pending |
 | Final language and theological editorial review | Pending |
+
+This is an editorial draft, not a release-gate pass. The former `Psalms/.psa1-candidate.html` still holds the earlier verse text; its successful syntax parse does not verify the current text in a rendered reader.
 
 Meaning notes checked while drafting:
 

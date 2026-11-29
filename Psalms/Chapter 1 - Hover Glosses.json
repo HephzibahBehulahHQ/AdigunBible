@@ -6,42 +6,37 @@
       "pcm"
     ],
     [
-      "Er steht nicht auf dem Weg der Sünder",
-      "he does not stand on the path of sinners",
-      "de"
-    ],
-    [
       "Kò gba ìmọ̀ràn àwọn ènìyàn búburú",
       "does not accept the counsel of wicked people",
       "yo"
     ],
     [
-      "Lo halakh baatzat reshaim",
-      "does not walk in the counsel of the wicked",
-      "he"
+      "steht nicht auf dem Weg der Sünder",
+      "does not stand on the path of sinners",
+      "de"
     ],
     [
-      "il reste loin des moqueurs",
-      "he stays away from scoffers",
-      "fr"
-    ],
-    [
-      "Ọ naghị eso ndị mmehie",
-      "he does not follow sinners",
+      "anaghị eso ndị mmehie",
+      "does not follow sinners",
       "ig"
+    ],
+    [
+      "lo yashav bemoshav letzim",
+      "does not sit in the seat of scoffers",
+      "he"
     ],
     [
       "ba ya zauna tare da masu ba'a",
       "he does not sit with scoffers",
       "ha"
+    ],
+    [
+      "loin des moqueurs",
+      "away from scoffers",
+      "fr"
     ]
   ],
   "2": [
-    [
-      "Ki im betorat Adonai cheftzo",
-      "rather, his delight is in the LORD’s teaching",
-      "he"
-    ],
     [
       "Ó ní inú dídùn sí òfin Olúwa",
       "he delights in the LORD’s law",
@@ -53,13 +48,18 @@
       "pcm"
     ],
     [
+      "Uvtorato yehgeh yomam valaylah",
+      "and on his teaching he meditates day and night",
+      "he"
+    ],
+    [
       "Tag und Nacht denkt er darüber nach",
       "day and night he meditates on it",
       "de"
     ],
     [
-      "jour et nuit il y pense",
-      "day and night he thinks about it",
+      "jour et nuit",
+      "day and night",
       "fr"
     ],
     [
@@ -75,19 +75,9 @@
   ],
   "3": [
     [
-      "K'etz shatul al palgei mayim",
-      "like a tree planted by channels of water",
-      "he"
-    ],
-    [
       "Bí igi tí a gbìn lẹ́bàá odò",
       "like a tree planted beside a stream",
       "yo"
-    ],
-    [
-      "Wie ein Baum an Wasserbächen gepflanzt",
-      "like a tree planted by streams of water",
-      "de"
     ],
     [
       "kamar itacen da aka dasa",
@@ -95,9 +85,19 @@
       "ha"
     ],
     [
+      "asher piryo yiten beito",
+      "which gives its fruit in its season",
+      "he"
+    ],
+    [
       "son fruit vient en sa saison",
       "its fruit comes in its season",
       "fr"
+    ],
+    [
+      "seine Blätter werden nicht welk",
+      "its leaves do not wither",
+      "de"
     ],
     [
       "Di leaf nuh dry up",
@@ -105,21 +105,21 @@
       "jam"
     ],
     [
-      "E be like tree wey water dey feed",
-      "he is like a tree nourished by water",
+      "E work dey prosper well well",
+      "everything he does prospers",
       "pcm"
     ]
   ],
   "4": [
     [
-      "Kamotz asher tidfenu ruach",
-      "like chaff that the wind drives away",
-      "he"
-    ],
-    [
       "Wicked people no stand like dat",
       "the wicked are not like the rooted tree",
       "pcm"
+    ],
+    [
+      "Kamotz asher tidfenu ruach",
+      "like chaff that the wind drives away",
+      "he"
     ],
     [
       "Der Wind verweht die Spreu",
@@ -132,7 +132,7 @@
       "yo"
     ],
     [
-      "Ifufe na-eburu ha pụọ",
+      "ifufe na-eburu ha pụọ",
       "the wind carries them away",
       "ig"
     ],
@@ -142,7 +142,7 @@
       "ha"
     ],
     [
-      "Di breeze blow dem weh",
+      "di breeze blow dem weh",
       "the wind blows them away",
       "jam"
     ]
@@ -159,8 +159,8 @@
       "pcm"
     ],
     [
-      "Sünder bestehen nicht im Gericht",
-      "sinners do not stand in judgment",
+      "keinen Platz in der Gemeinde der Gerechten",
+      "no place in the assembly of the righteous",
       "de"
     ],
     [
@@ -196,18 +196,18 @@
       "he"
     ],
     [
-      "God sabi road wey righteous dey take",
-      "God knows the path the righteous take",
-      "pcm"
-    ],
-    [
       "Olúwa mọ ọ̀nà àwọn olódodo",
       "the LORD knows the way of the righteous",
       "yo"
     ],
     [
-      "Der HERR kennt den Weg der Gerechten",
-      "the LORD knows the way of the righteous",
+      "God sabi road wey righteous dey take",
+      "God knows the path the righteous take",
+      "pcm"
+    ],
+    [
+      "Der Weg der Bösen vergeht",
+      "the way of the wicked perishes",
       "de"
     ],
     [
