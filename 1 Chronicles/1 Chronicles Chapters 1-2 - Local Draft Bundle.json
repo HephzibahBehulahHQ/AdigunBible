@@ -1,0 +1,3082 @@
+{
+  "schemaVersion": 1,
+  "edition": "AdigunBible",
+  "book": "1 Chronicles",
+  "chapterRange": {
+    "first": 1,
+    "last": 2
+  },
+  "status": "local-draft",
+  "releaseGate": "pending",
+  "pendingChecks": [
+    "independent-voice",
+    "meaning",
+    "native-language",
+    "reader-navigation",
+    "visual-hover",
+    "rendering"
+  ],
+  "chapters": [
+    {
+      "chapter": 1,
+      "sourceVerseCount": 54,
+      "verses": [
+        {
+          "number": 1,
+          "text": "The✨ family🫶 line✨ opens✨, fam✨: Adam✨ first💯 Seth✨ follow✨ Enosh✨ next✨. Ádámù✨ Sẹ́tì✨ lẹ́yìn✨ náà✨ Ènọ́ṣì✨; Adam✨ dann✨ Set✨ danach✨ Enosch✨; אָדָם✨ שֵׁת✨ וְאַחֲרָיו✨ אֱנוֹשׁ✨. Adam✨, then✨ Seth✨, then✨ Enosh✨—three✨ names✨, one✨ unfolding✨ line✨. Adam✨ puis✨ Seth✨ ensuite✨ Énosh✨. Adán✨ luego✨ Set✨ y✨ Enós✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Adam first Seth follow Enosh next",
+              "meaning": "Adam first, Seth follows, Enosh next",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Ádámù Sẹ́tì lẹ́yìn náà Ènọ́ṣì",
+              "meaning": "Adam, Seth, then Enosh",
+              "language": "yo"
+            },
+            {
+              "phrase": "Adam dann Set danach Enosch",
+              "meaning": "Adam, then Seth, afterward Enosh",
+              "language": "de"
+            },
+            {
+              "phrase": "אָדָם שֵׁת וְאַחֲרָיו אֱנוֹשׁ",
+              "meaning": "Adam, Seth, and after him Enosh",
+              "language": "he"
+            },
+            {
+              "phrase": "Adam puis Seth ensuite Énosh",
+              "meaning": "Adam, then Seth, afterward Enosh",
+              "language": "fr"
+            },
+            {
+              "phrase": "Adán luego Set y Enós",
+              "meaning": "Adam, then Seth and Enosh",
+              "language": "es"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "text": "The✨ next✨ names✨ roll✨ straight✨ through✨, no✨ cap✨: Kenan✨ follow✨ Mahalalel✨ then✨ Jared✨. Kénánì✨ Máhálálẹ́lì✨ lẹ́yìn✨ náà✨ Járẹ́dí✨; Kenan✨ Mahalalel✨ und✨ danach✨ Jared✨; קֵינָן✨ מַהֲלַלְאֵל✨ וְאַחֲרָיו✨ יָרֶד✨. Kenan✨, Mahalalel✨, and✨ Jared✨ hold✨ their✨ places✨ in✨ the✨ line✨. Kenan✨ Mahalalel✨ na✨ Jered✨ sochiri✨. Kenani✨ Mahalaleli✨ na✨ Yaredi✨ wanafuata✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Kenan follow Mahalalel then Jared",
+              "meaning": "Kenan follows, Mahalalel, then Jared",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Kénánì Máhálálẹ́lì lẹ́yìn náà Járẹ́dí",
+              "meaning": "Kenan, Mahalalel, then Jared",
+              "language": "yo"
+            },
+            {
+              "phrase": "Kenan Mahalalel und danach Jared",
+              "meaning": "Kenan, Mahalalel, and then Jared",
+              "language": "de"
+            },
+            {
+              "phrase": "קֵינָן מַהֲלַלְאֵל וְאַחֲרָיו יָרֶד",
+              "meaning": "Kenan, Mahalalel, and after him Jared",
+              "language": "he"
+            },
+            {
+              "phrase": "Kenan Mahalalel na Jered sochiri",
+              "meaning": "Kenan, Mahalalel, and Jared followed",
+              "language": "ig"
+            },
+            {
+              "phrase": "Kenani Mahalaleli na Yaredi wanafuata",
+              "meaning": "Kenan, Mahalalel, and Jared follow",
+              "language": "sw"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "text": "The✨ family🫶 line✨ keeps✨ moving✨, for✨ real✨: Enoch✨ come✨ Methuselah✨ Lamech✨ follow✨. Ẹ́nọ́kì✨ Mẹtúsélà✨ lẹ́yìn✨ náà✨ Lámẹ́kì✨; Henoch✨ Methusalem✨ und✨ danach✨ Lamech✨; חֲנוֹךְ✨ מְתוּשֶׁלַח✨ וְאַחֲרָיו✨ לָמֶךְ✨. Enoch✨, Methuselah✨, and✨ Lamech✨ carry✨ it✨ forward🔥. An✨ ambaci✨ Anuhu✨ Metusela✨ Lamek✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Enoch come Methuselah Lamech follow",
+              "meaning": "Enoch comes, Methuselah and Lamech follow",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Ẹ́nọ́kì Mẹtúsélà lẹ́yìn náà Lámẹ́kì",
+              "meaning": "Enoch, Methuselah, then Lamech",
+              "language": "yo"
+            },
+            {
+              "phrase": "Henoch Methusalem und danach Lamech",
+              "meaning": "Enoch, Methuselah, and then Lamech",
+              "language": "de"
+            },
+            {
+              "phrase": "חֲנוֹךְ מְתוּשֶׁלַח וְאַחֲרָיו לָמֶךְ",
+              "meaning": "Enoch, Methuselah, and after him Lamech",
+              "language": "he"
+            },
+            {
+              "phrase": "An ambaci Anuhu Metusela Lamek",
+              "meaning": "Enoch, Methuselah, and Lamech are named",
+              "language": "ha"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "text": "Noah✨ arrives✨ in✨ the✨ line✨ with✨ his✨ three✨ sons🫶 named✨ right✨ here✨, fam✨: Noah✨ sons🫶 na✨ Shem✨ Ham✨ Japheth✨. Nóà✨ pẹ̀lú✨ Ṣẹ́mù✨ Hámù✨ Jáfétì✨; Noah✨ mit✨ Sem✨ Ham✨ und✨ Jafet✨; נֹחַ✨ שֵׁם✨ חָם✨ וָיָפֶת✨. Shem✨, Ham✨, and✨ Japheth✨ stand✨ beside✨ Noah✨ in✨ the✨ record✨. Noah✨ wid✨ Shem✨ Ham✨ an✨ Japheth✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Noah sons na Shem Ham Japheth",
+              "meaning": "Noah’s sons are Shem, Ham, and Japheth",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Nóà pẹ̀lú Ṣẹ́mù Hámù Jáfétì",
+              "meaning": "Noah with Shem, Ham, and Japheth",
+              "language": "yo"
+            },
+            {
+              "phrase": "Noah mit Sem Ham und Jafet",
+              "meaning": "Noah with Shem, Ham, and Japheth",
+              "language": "de"
+            },
+            {
+              "phrase": "נֹחַ שֵׁם חָם וָיָפֶת",
+              "meaning": "Noah, Shem, Ham, and Japheth",
+              "language": "he"
+            },
+            {
+              "phrase": "Noah wid Shem Ham an Japheth",
+              "meaning": "Noah with Shem, Ham, and Japheth",
+              "language": "jam"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "text": "Japheth's✨ family🫶 branches✨ wide✨, no✨ cap✨: Japheth✨ sons🫶 be✨ Gomer✨ Magog✨ Madai✨ Javan✨ Tubal✨ Meshech✨ Tiras✨. àwọn✨ ọmọ🫶 Jáfétì✨ ni✨ Gómérì✨ àti✨ Mágógì✨; Jafets✨ Söhne✨ heißen✨ Gomer✨ und✨ Magog✨; בְּנֵי✨ יֶפֶת✨ גֹּמֶר✨ וּמָגוֹג✨ וּמָדַי✨ וְיָוָן✨. Gomer✨, Magog✨, Madai✨, Javan✨, Tubal✨, Meshech✨, and✨ Tiras✨ all✨ come✨ from✨ him✨. les✨ fils✨ de✨ Japhet✨ sont🫶 tous✨ nommés✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Japheth sons be Gomer Magog Madai Javan Tubal Meshech Tiras",
+              "meaning": "Japheth’s sons are Gomer, Magog, Madai, Javan, Tubal, Meshech, and Tiras",
+              "language": "pcm"
+            },
+            {
+              "phrase": "àwọn ọmọ Jáfétì ni Gómérì àti Mágógì",
+              "meaning": "Japheth’s children include Gomer and Magog",
+              "language": "yo"
+            },
+            {
+              "phrase": "Jafets Söhne heißen Gomer und Magog",
+              "meaning": "Japheth’s sons are named Gomer and Magog",
+              "language": "de"
+            },
+            {
+              "phrase": "בְּנֵי יֶפֶת גֹּמֶר וּמָגוֹג וּמָדַי וְיָוָן",
+              "meaning": "the sons of Japheth: Gomer, Magog, Madai, and Javan",
+              "language": "he"
+            },
+            {
+              "phrase": "les fils de Japhet sont tous nommés",
+              "meaning": "the sons of Japheth are all named",
+              "language": "fr"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "text": "Now✨ Gomer's✨ branch✨ comes✨ into✨ focus✨, for✨ real✨: Gomer✨ sons🫶 na✨ Ashkenaz✨ Riphath✨ Togarmah✨. àwọn✨ ọmọ🫶 Gómérì✨ ni✨ Áṣíkénásì✨ àti✨ Tógármà✨; Gomers✨ Söhne✨ heißen✨ Aschkenas✨ und✨ Togarma✨; וּבְנֵי✨ גֹּמֶר✨ אַשְׁכְּנַז✨ וְתוֹגַרְמָה✨. Ashkenaz✨, Riphath✨, and✨ Togarmah✨ are✨ the✨ three✨ names✨ in✨ this✨ verse✨. Ụmụ✨ Goma✨ bụ✨ Ashkenaz✨ Riphath✨ Togarmah✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Gomer sons na Ashkenaz Riphath Togarmah",
+              "meaning": "Gomer’s sons are Ashkenaz, Riphath, and Togarmah",
+              "language": "pcm"
+            },
+            {
+              "phrase": "àwọn ọmọ Gómérì ni Áṣíkénásì àti Tógármà",
+              "meaning": "Gomer’s children include Ashkenaz and Togarmah",
+              "language": "yo"
+            },
+            {
+              "phrase": "Gomers Söhne heißen Aschkenas und Togarma",
+              "meaning": "Gomer’s sons are named Ashkenaz and Togarmah",
+              "language": "de"
+            },
+            {
+              "phrase": "וּבְנֵי גֹּמֶר אַשְׁכְּנַז וְתוֹגַרְמָה",
+              "meaning": "the sons of Gomer include Ashkenaz and Togarmah",
+              "language": "he"
+            },
+            {
+              "phrase": "Ụmụ Goma bụ Ashkenaz Riphath Togarmah",
+              "meaning": "Gomer’s children are Ashkenaz, Riphath, and Togarmah",
+              "language": "ig"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "text": "Javan's✨ family🫶 line✨ lands🌍 next✨, fam✨: Javan✨ sons🫶 na✨ Elishah🫶 Tarshish✨ Kittim✨ Dodanim✨. àwọn✨ ọmọ🫶 Jávánì✨ ni✨ Ẹlíṣà✨ àti✨ Kítímì✨; Javans✨ Söhne✨ sind🔥 Elischa✨ und✨ Kittim✨; וּבְנֵי✨ יָוָן✨ אֱלִישָׁה✨ וְתַרְשִׁישָׁה✨ כִּתִּים✨. Elishah🫶, Tarshish✨, Kittim✨, and✨ Dodanim✨ branch✨ out✨ from✨ him✨. Ƴaƴan✨ Yawan✨ su✨ ne✨ Elisha🫶 da✨ Kittim✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Javan sons na Elishah Tarshish Kittim Dodanim",
+              "meaning": "Javan’s sons are Elishah, Tarshish, Kittim, and Dodanim",
+              "language": "pcm"
+            },
+            {
+              "phrase": "àwọn ọmọ Jávánì ni Ẹlíṣà àti Kítímì",
+              "meaning": "Javan’s children include Elishah and Kittim",
+              "language": "yo"
+            },
+            {
+              "phrase": "Javans Söhne sind Elischa und Kittim",
+              "meaning": "Javan’s sons are Elishah and Kittim",
+              "language": "de"
+            },
+            {
+              "phrase": "וּבְנֵי יָוָן אֱלִישָׁה וְתַרְשִׁישָׁה כִּתִּים",
+              "meaning": "Javan’s sons include Elishah, Tarshish, and Kittim",
+              "language": "he"
+            },
+            {
+              "phrase": "Ƴaƴan Yawan su ne Elisha da Kittim",
+              "meaning": "Javan’s children include Elishah and Kittim",
+              "language": "ha"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "text": "Then✨ Ham's✨ four✨ sons🫶 step✨ into✨ the✨ record✨, no✨ cap✨: Ham✨ sons🫶 na✨ Cush✨ Mizraim✨ Put✨ Canaan✨. àwọn✨ ọmọ🫶 Hámù✨ ni✨ Kúṣì✨ àti✨ Kénáánì✨; Hams✨ Söhne✨ sind🔥 Kusch✨ und✨ Kanaan✨; בְּנֵי✨ חָם✨ כּוּשׁ✨ וּמִצְרַיִם✨ פּוּט✨ וּכְנָעַן✨. Cush✨, Mizraim✨, Put✨, and✨ Canaan✨ all✨ belong✨ here✨. Ham✨ sons🫶 dem✨ a✨ Cush✨ an✨ Canaan✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Ham sons na Cush Mizraim Put Canaan",
+              "meaning": "Ham’s sons are Cush, Mizraim, Put, and Canaan",
+              "language": "pcm"
+            },
+            {
+              "phrase": "àwọn ọmọ Hámù ni Kúṣì àti Kénáánì",
+              "meaning": "Ham’s children include Cush and Canaan",
+              "language": "yo"
+            },
+            {
+              "phrase": "Hams Söhne sind Kusch und Kanaan",
+              "meaning": "Ham’s sons include Cush and Canaan",
+              "language": "de"
+            },
+            {
+              "phrase": "בְּנֵי חָם כּוּשׁ וּמִצְרַיִם פּוּט וּכְנָעַן",
+              "meaning": "Ham’s sons: Cush, Mizraim, Put, and Canaan",
+              "language": "he"
+            },
+            {
+              "phrase": "Ham sons dem a Cush an Canaan",
+              "meaning": "Ham’s sons include Cush and Canaan",
+              "language": "jam"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "text": "Cush's✨ branch✨ spreads✨ across✨ seven💯 named✨ descendants✨, for✨ real✨: Cush✨ sons🫶 include✨ Seba✨ Havilah✨ Sabta✨ Raamah✨ Sabtecha✨ Raamah✨ sons🫶 na✨ Sheba✨ Dedan✨. àwọn✨ ọmọ🫶 Rámà✨ ni✨ Ṣébà✨ àti✨ Dédánì✨; Raamas✨ Söhne✨ heißen✨ Scheba✨ und✨ Dedan✨; וּבְנֵי✨ רַעְמָה✨ שְׁבָא✨ וּדְדָן✨. Seba✨, Havilah✨, Sabta✨, Raamah✨, Sabtecha✨; then✨ Raamah's✨ sons🫶 Sheba✨ and✨ Dedan✨. les✨ fils✨ de✨ Raama✨ sont🫶 Saba✨ et✨ Dedan✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Cush sons include Seba Havilah Sabta Raamah Sabtecha Raamah sons na Sheba Dedan",
+              "meaning": "Cush’s sons include Seba, Havilah, Sabta, Raamah, Sabtecha; Raamah’s sons are Sheba and Dedan",
+              "language": "pcm"
+            },
+            {
+              "phrase": "àwọn ọmọ Rámà ni Ṣébà àti Dédánì",
+              "meaning": "Raamah’s children are Sheba and Dedan",
+              "language": "yo"
+            },
+            {
+              "phrase": "Raamas Söhne heißen Scheba und Dedan",
+              "meaning": "Raamah’s sons are Sheba and Dedan",
+              "language": "de"
+            },
+            {
+              "phrase": "וּבְנֵי רַעְמָה שְׁבָא וּדְדָן",
+              "meaning": "Raamah’s sons are Sheba and Dedan",
+              "language": "he"
+            },
+            {
+              "phrase": "les fils de Raama sont Saba et Dedan",
+              "meaning": "Raamah’s sons are Sheba and Dedan",
+              "language": "fr"
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "text": "Cush's✨ line✨ reaches✨ Nimrod✨, and✨ his✨ strength✨ begins✨ to✨ make✨ its✨ mark✨ on✨ earth🌍, seriously✨: Cush✨ born✨ Nimrod✨ wey✨ become✨ mighty✨. Kúṣì✨ bí✨ Nímíródì✨ alágbára✨ lórí✨ ilẹ̀🌍; Kusch✨ zeugte✨ Nimrod✨ mächtig✨ auf✨ Erden✨; וְכוּשׁ✨ יָלַד✨ אֶת✨ נִמְרֹד✨ הוּא✨ הֵחֵל✨ לִהְיוֹת✨ גִּבּוֹר✨. He✨ starts✨ becoming🌍 mighty✨ on✨ the✨ land🌍. Kush✨ mụrụ✨ Nimrod✨ onye✨ ghọrọ✨ dike✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Cush born Nimrod wey become mighty",
+              "meaning": "Cush fathered Nimrod, who became mighty",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Kúṣì bí Nímíródì alágbára lórí ilẹ̀",
+              "meaning": "Cush fathered Nimrod, mighty on earth",
+              "language": "yo"
+            },
+            {
+              "phrase": "Kusch zeugte Nimrod mächtig auf Erden",
+              "meaning": "Cush fathered Nimrod, mighty on earth",
+              "language": "de"
+            },
+            {
+              "phrase": "וְכוּשׁ יָלַד אֶת נִמְרֹד הוּא הֵחֵל לִהְיוֹת גִּבּוֹר",
+              "meaning": "Cush fathered Nimrod; he began to be mighty",
+              "language": "he"
+            },
+            {
+              "phrase": "Kush mụrụ Nimrod onye ghọrọ dike",
+              "meaning": "Cush fathered Nimrod, who became mighty",
+              "language": "ig"
+            }
+          ]
+        },
+        {
+          "number": 11,
+          "text": "Mizraim's✨ family🫶 branch✨ keeps✨ expanding✨, for✨ real✨: Mizraim✨ born✨ Ludim✨ Anamim✨ Lehabim✨ Naphtuhim✨. Mísíràímù✨ bí✨ Lúdímù✨ àti✨ Ànámímù✨; Mizraim✨ zeugte✨ Ludim✨ und✨ Anamim✨; וּמִצְרַיִם✨ יָלַד✨ אֶת✨ לוּדִים✨ וְאֶת✨ עֲנָמִים✨. Ludim✨, Anamim✨, Lehabim✨, and✨ Naphtuhim✨ come✨ from✨ him✨. Mitsraïm✨ engendra✨ Ludim✨ et✨ Anamim✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Mizraim born Ludim Anamim Lehabim Naphtuhim",
+              "meaning": "Mizraim fathered Ludim, Anamim, Lehabim, and Naphtuhim",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Mísíràímù bí Lúdímù àti Ànámímù",
+              "meaning": "Mizraim fathered Ludim and Anamim",
+              "language": "yo"
+            },
+            {
+              "phrase": "Mizraim zeugte Ludim und Anamim",
+              "meaning": "Mizraim fathered Ludim and Anamim",
+              "language": "de"
+            },
+            {
+              "phrase": "וּמִצְרַיִם יָלַד אֶת לוּדִים וְאֶת עֲנָמִים",
+              "meaning": "Mizraim fathered Ludim and Anamim",
+              "language": "he"
+            },
+            {
+              "phrase": "Mitsraïm engendra Ludim et Anamim",
+              "meaning": "Mizraim fathered Ludim and Anamim",
+              "language": "fr"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "Mizraim's✨ line✨ keeps✨ rolling✨: Pathrusim✨, Casluhim✨, and✨ Caphtorim✨, no✨ cap✨: Philistines✨ come✨ from✨ Casluhim✨ people🫶. àwọn✨ Filístínì✨ wá✨ láti✨ ọdọ✨ Kásílúhímù✨; aus✨ Kasluhim✨ gingen✨ die✨ Philister✨ hervor✨; וְאֶת✨ פַּתְרֻסִים✨ וְאֶת✨ כַּסְלֻחִים✨ וְאֶת✨ כַּפְתֹּרִים✨. The✨ Philistines✨ came✨ from✨ the✨ Casluhim✨ line✨. Ndị✨ Filistia✨ si✨ n’ụmụ✨ Casluhim✨ pụta✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Philistines come from Casluhim people",
+              "meaning": "the Philistines came from the Casluhim people",
+              "language": "pcm"
+            },
+            {
+              "phrase": "àwọn Filístínì wá láti ọdọ Kásílúhímù",
+              "meaning": "the Philistines came from Casluhim",
+              "language": "yo"
+            },
+            {
+              "phrase": "aus Kasluhim gingen die Philister hervor",
+              "meaning": "the Philistines came from Casluhim",
+              "language": "de"
+            },
+            {
+              "phrase": "וְאֶת פַּתְרֻסִים וְאֶת כַּסְלֻחִים וְאֶת כַּפְתֹּרִים",
+              "meaning": "Pathrusim, Casluhim, and Caphtorim",
+              "language": "he"
+            },
+            {
+              "phrase": "Ndị Filistia si n’ụmụ Casluhim pụta",
+              "meaning": "the Philistines came from Casluhim’s descendants",
+              "language": "ig"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "Canaan's✨ firstborn💯 is✨ Zidon✨, and✨ Heth✨ follows✨ in✨ the✨ family🫶 line✨, for✨ real✨: Canaan✨ first💯 son🫶 na✨ Zidon✨ then✨ Heth✨. Sídónì✨ ni✨ àkọ́bí✨ Kénáánì✨ Hẹ́tì✨ tẹ̀lé✨; Kanaans✨ Erstgeborener✨ war🔥 Zidon✨ dann✨ Heth✨; וּכְנַעַן✨ יָלַד✨ אֶת✨ צִידוֹן✨ בְּכֹרוֹ✨ וְאֶת✨ חֵת✨. Their✨ places✨ are✨ named✨ right✨ here✨. Zidon✨ ne✨ ɗan✨ fari✨ na✨ Kan’ana✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Canaan first son na Zidon then Heth",
+              "meaning": "Canaan’s firstborn is Zidon, then Heth",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Sídónì ni àkọ́bí Kénáánì Hẹ́tì tẹ̀lé",
+              "meaning": "Zidon is Canaan’s firstborn; Heth follows",
+              "language": "yo"
+            },
+            {
+              "phrase": "Kanaans Erstgeborener war Zidon dann Heth",
+              "meaning": "Canaan’s firstborn was Zidon, then Heth",
+              "language": "de"
+            },
+            {
+              "phrase": "וּכְנַעַן יָלַד אֶת צִידוֹן בְּכֹרוֹ וְאֶת חֵת",
+              "meaning": "Canaan fathered Zidon his firstborn and Heth",
+              "language": "he"
+            },
+            {
+              "phrase": "Zidon ne ɗan fari na Kan’ana",
+              "meaning": "Zidon is Canaan’s firstborn",
+              "language": "ha"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "The✨ Canaanite✨ family🫶 lines✨ keep✨ branching✨, fam✨: Jebusite✨ Amorite✨ Girgashite✨ dey✨ among✨ dem✨. àwọn✨ Jébúsì✨ àti✨ Ámórì✨ tẹ̀lé✨; Jebusiter✨ Amoriter✨ und✨ Girgaschiter✨ folgen✨; וְאֶת✨ הַיְבוּסִי✨ וְאֶת✨ הָאֱמֹרִי✨ וְאֵת✨ הַגִּרְגָּשִׁי✨. The✨ Jebusites✨, Amorites✨, and✨ Girgashites✨ are✨ named✨ next✨. Jebusite✨ Amorite✨ an✨ Girgashite✨ come✨ next✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Jebusite Amorite Girgashite dey among dem",
+              "meaning": "the Jebusites, Amorites, and Girgashites are among them",
+              "language": "pcm"
+            },
+            {
+              "phrase": "àwọn Jébúsì àti Ámórì tẹ̀lé",
+              "meaning": "the Jebusites and Amorites follow",
+              "language": "yo"
+            },
+            {
+              "phrase": "Jebusiter Amoriter und Girgaschiter folgen",
+              "meaning": "Jebusites, Amorites, and Girgashites follow",
+              "language": "de"
+            },
+            {
+              "phrase": "וְאֶת הַיְבוּסִי וְאֶת הָאֱמֹרִי וְאֵת הַגִּרְגָּשִׁי",
+              "meaning": "the Jebusite, Amorite, and Girgashite",
+              "language": "he"
+            },
+            {
+              "phrase": "Jebusite Amorite an Girgashite come next",
+              "meaning": "the Jebusites, Amorites, and Girgashites come next",
+              "language": "jam"
+            }
+          ]
+        },
+        {
+          "number": 15,
+          "text": "The✨ same✨ family🫶 list✨ moves✨ on✨, no✨ cap✨: Hivite✨ Arkite✨ Sinite🔥 join✨ this✨ line✨. àwọn✨ Hífì✨ Ákì✨ àti✨ Sínì✨ wà✨; Hewiter✨ Arkiter✨ und✨ Siniter🔥 gehören👀 dazu✨; וְאֶת✨ הַחִוִּי✨ וְאֶת✨ הַעַרְקִי✨ וְאֶת✨ הַסִּינִי✨. Hivites✨, Arkites✨, and✨ Sinites🔥 enter✨ the✨ line✨. les✨ Hivites✨ Arkites✨ et✨ Sinites🔥 suivent✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Hivite Arkite Sinite join this line",
+              "meaning": "the Hivites, Arkites, and Sinites join this line",
+              "language": "pcm"
+            },
+            {
+              "phrase": "àwọn Hífì Ákì àti Sínì wà",
+              "meaning": "the Hivites, Arkites, and Sinites are here",
+              "language": "yo"
+            },
+            {
+              "phrase": "Hewiter Arkiter und Siniter gehören dazu",
+              "meaning": "Hivites, Arkites, and Sinites belong to it",
+              "language": "de"
+            },
+            {
+              "phrase": "וְאֶת הַחִוִּי וְאֶת הַעַרְקִי וְאֶת הַסִּינִי",
+              "meaning": "the Hivite, Arkite, and Sinite",
+              "language": "he"
+            },
+            {
+              "phrase": "les Hivites Arkites et Sinites suivent",
+              "meaning": "the Hivites, Arkites, and Sinites follow",
+              "language": "fr"
+            }
+          ]
+        },
+        {
+          "number": 16,
+          "text": "Canaan's✨ named✨ lines✨ keep✨ going✨, for✨ real✨: Arvadite✨ Zemarite✨ Hamathite✨ dey✨ this✨ branch✨. àwọn✨ Áfádì✨ àti✨ Sémárì✨ tẹ̀lé✨; Arwaditer✨ Zemariter✨ und✨ Hamatiter✨ folgen✨; וְאֶת✨ הָאַרְוָדִי✨ וְאֶת✨ הַצְּמָרִי✨ וְאֶת✨ הַחֲמָתִי✨. Arvadites✨, Zemarites✨, and✨ Hamathites✨ round✨ out✨ this✨ stretch✨. Ndị✨ Arvad✨ na✨ Zemar✨ na✨ Hamat✨ sochiri✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Arvadite Zemarite Hamathite dey this branch",
+              "meaning": "the Arvadites, Zemarites, and Hamathites are in this branch",
+              "language": "pcm"
+            },
+            {
+              "phrase": "àwọn Áfádì àti Sémárì tẹ̀lé",
+              "meaning": "the Arvadites and Zemarites follow",
+              "language": "yo"
+            },
+            {
+              "phrase": "Arwaditer Zemariter und Hamatiter folgen",
+              "meaning": "Arvadites, Zemarites, and Hamathites follow",
+              "language": "de"
+            },
+            {
+              "phrase": "וְאֶת הָאַרְוָדִי וְאֶת הַצְּמָרִי וְאֶת הַחֲמָתִי",
+              "meaning": "the Arvadite, Zemarite, and Hamathite",
+              "language": "he"
+            },
+            {
+              "phrase": "Ndị Arvad na Zemar na Hamat sochiri",
+              "meaning": "the Arvadites, Zemarites, and Hamathites followed",
+              "language": "ig"
+            }
+          ]
+        },
+        {
+          "number": 17,
+          "text": "Shem's✨ sons🫶 fill✨ a✨ long✨ roll✨ call✨, fam✨: Shem✨ sons🫶 include✨ Elam✨ Asshur✨ Arphaxad✨ Lud✨ Aram✨ Uz✨ Hul✨ Gether✨ Meshech✨. àwọn✨ ọmọ🫶 Ṣẹ́mù✨ ni✨ Élámù✨ àti✨ Áṣúrù✨; Sems✨ Söhne✨ umfassen✨ Elam✨ und✨ Assur✨; בְּנֵי✨ שֵׁם✨ עֵילָם✨ וְאַשּׁוּר✨ וְאַרְפַּכְשַׁד✨ וְלוּד✨ וַאֲרָם✨. Elam✨, Asshur✨, Arphaxad✨, Lud✨, Aram✨, Uz✨, Hul✨, Gether✨, and✨ Meshech✨ all✨ belong✨ to✨ this✨ branch✨. Ƴaƴan✨ Shem✨ sun✨ haɗa✨ da✨ Elam✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Shem sons include Elam Asshur Arphaxad Lud Aram Uz Hul Gether Meshech",
+              "meaning": "Shem’s sons include Elam, Asshur, Arphaxad, Lud, Aram, Uz, Hul, Gether, and Meshech",
+              "language": "pcm"
+            },
+            {
+              "phrase": "àwọn ọmọ Ṣẹ́mù ni Élámù àti Áṣúrù",
+              "meaning": "Shem’s children include Elam and Asshur",
+              "language": "yo"
+            },
+            {
+              "phrase": "Sems Söhne umfassen Elam und Assur",
+              "meaning": "Shem’s sons include Elam and Asshur",
+              "language": "de"
+            },
+            {
+              "phrase": "בְּנֵי שֵׁם עֵילָם וְאַשּׁוּר וְאַרְפַּכְשַׁד וְלוּד וַאֲרָם",
+              "meaning": "Shem’s sons: Elam, Asshur, Arphaxad, Lud, and Aram",
+              "language": "he"
+            },
+            {
+              "phrase": "Ƴaƴan Shem sun haɗa da Elam",
+              "meaning": "Shem’s children include Elam",
+              "language": "ha"
+            }
+          ]
+        },
+        {
+          "number": 18,
+          "text": "The✨ line✨ narrows✨ again💯, for✨ real✨: Arphaxad✨ born✨ Shelah✨ Shelah✨ born✨ Eber✨. Áfákísádì✨ bí✨ Ṣélà✨ Ṣélà✨ bí✨ Ébérì✨; Arpachschad✨ zeugte✨ Schelach✨ Schelach✨ zeugte✨ Eber✨; וְאַרְפַּכְשַׁד✨ יָלַד✨ אֶת✨ שָׁלַח✨ וְשֶׁלַח✨ יָלַד✨ אֶת✨ עֵבֶר✨. Arphaxad✨ fathers✨ Shelah✨; Shelah✨ fathers✨ Eber✨. Arphaxad✨ have✨ Shelah✨ Shelah✨ have✨ Eber✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Arphaxad born Shelah Shelah born Eber",
+              "meaning": "Arphaxad fathered Shelah, and Shelah fathered Eber",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Áfákísádì bí Ṣélà Ṣélà bí Ébérì",
+              "meaning": "Arphaxad fathered Shelah; Shelah fathered Eber",
+              "language": "yo"
+            },
+            {
+              "phrase": "Arpachschad zeugte Schelach Schelach zeugte Eber",
+              "meaning": "Arphaxad fathered Shelah; Shelah fathered Eber",
+              "language": "de"
+            },
+            {
+              "phrase": "וְאַרְפַּכְשַׁד יָלַד אֶת שָׁלַח וְשֶׁלַח יָלַד אֶת עֵבֶר",
+              "meaning": "Arphaxad fathered Shelah, and Shelah fathered Eber",
+              "language": "he"
+            },
+            {
+              "phrase": "Arphaxad have Shelah Shelah have Eber",
+              "meaning": "Arphaxad fathered Shelah; Shelah fathered Eber",
+              "language": "jam"
+            }
+          ]
+        },
+        {
+          "number": 19,
+          "text": "Eber's✨ two✨ sons🫶 get✨ named✨, and✨ one✨ name✨ carries✨ the✨ moment✨, seriously✨: Eber✨ get✨ two✨ sons🫶 Peleg✨ and✨ Joktan✨. ní✨ ọjọ́✨ Pélékì✨ ni✨ ilẹ̀🌍 pín✨; in✨ Pelegs✨ Tagen✨ wurde✨ die✨ Erde✨ geteilt✨; וּלְעֵבֶר✨ יֻלַּד✨ שְׁנֵי✨ בָנִים✨ שֵׁם✨ הָאֶחָד✨ פֶּלֶג✨. Peleg✨ was✨ born✨ when✨ the✨ earth🌍 was✨ divided✨; his✨ brother🫶 was✨ Joktan✨. son🫶 frère✨ portait✨ le✨ nom✨ Joktan✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Eber get two sons Peleg and Joktan",
+              "meaning": "Eber had two sons, Peleg and Joktan",
+              "language": "pcm"
+            },
+            {
+              "phrase": "ní ọjọ́ Pélékì ni ilẹ̀ pín",
+              "meaning": "in Peleg’s days the earth was divided",
+              "language": "yo"
+            },
+            {
+              "phrase": "in Pelegs Tagen wurde die Erde geteilt",
+              "meaning": "in Peleg’s days the earth was divided",
+              "language": "de"
+            },
+            {
+              "phrase": "וּלְעֵבֶר יֻלַּד שְׁנֵי בָנִים שֵׁם הָאֶחָד פֶּלֶג",
+              "meaning": "Eber had two sons; the name of one was Peleg",
+              "language": "he"
+            },
+            {
+              "phrase": "son frère portait le nom Joktan",
+              "meaning": "his brother was named Joktan",
+              "language": "fr"
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "text": "Joktan's✨ sons🫶 begin✨ their✨ own✨ roll✨ call✨, no✨ cap✨: Joktan✨ born✨ Almodad✨ Sheleph✨ Hazarmaveth✨ Jerah✨. Jóktánì✨ bí✨ Álmódádì✨ àti✨ Ṣéléfì✨; Joktan✨ zeugte✨ Almodad✨ und✨ Schelef✨; וְיָקְטָן✨ יָלַד✨ אֶת✨ אַלְמוֹדָד✨ וְאֶת✨ שָׁלֶף✨. Almodad✨, Sheleph✨, Hazarmaveth✨, and✨ Jerah✨ come✨ first💯 in✨ this✨ stretch✨. Joktan✨ mụrụ✨ Almodad✨ na✨ Sheleph✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Joktan born Almodad Sheleph Hazarmaveth Jerah",
+              "meaning": "Joktan fathered Almodad, Sheleph, Hazarmaveth, and Jerah",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Jóktánì bí Álmódádì àti Ṣéléfì",
+              "meaning": "Joktan fathered Almodad and Sheleph",
+              "language": "yo"
+            },
+            {
+              "phrase": "Joktan zeugte Almodad und Schelef",
+              "meaning": "Joktan fathered Almodad and Sheleph",
+              "language": "de"
+            },
+            {
+              "phrase": "וְיָקְטָן יָלַד אֶת אַלְמוֹדָד וְאֶת שָׁלֶף",
+              "meaning": "Joktan fathered Almodad and Sheleph",
+              "language": "he"
+            },
+            {
+              "phrase": "Joktan mụrụ Almodad na Sheleph",
+              "meaning": "Joktan fathered Almodad and Sheleph",
+              "language": "ig"
+            }
+          ]
+        },
+        {
+          "number": 21,
+          "text": "Joktan's✨ branch✨ keeps✨ unfolding✨, for✨ real✨: Hadoram✨ Uzal✨ Diklah✨ follow✨ for✨ Joktan✨ line✨. Hádórámù✨ Úsálì✨ àti✨ Díkílà✨ tẹ̀lé✨; Hadoram✨ Usal✨ und✨ Dikla✨ folgen✨ danach✨; וְאֶת✨ הֲדוֹרָם✨ וְאֶת✨ אוּזָל✨ וְאֶת✨ דִּקְלָה✨. Hadoram✨, Uzal✨, and✨ Diklah✨ join✨ the✨ family🫶 line✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Hadoram Uzal Diklah follow for Joktan line",
+              "meaning": "Hadoram, Uzal, and Diklah follow in Joktan’s line",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Hádórámù Úsálì àti Díkílà tẹ̀lé",
+              "meaning": "Hadoram, Uzal, and Diklah follow",
+              "language": "yo"
+            },
+            {
+              "phrase": "Hadoram Usal und Dikla folgen danach",
+              "meaning": "Hadoram, Uzal, and Diklah follow after",
+              "language": "de"
+            },
+            {
+              "phrase": "וְאֶת הֲדוֹרָם וְאֶת אוּזָל וְאֶת דִּקְלָה",
+              "meaning": "Hadoram, Uzal, and Diklah",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "text": "Next✨ in✨ that✨ same✨ branch✨, fam✨: Ebal✨ Abimael✨ Sheba✨ join✨ Joktan✨ family🫶. Ébálì✨ Ábímáélì✨ àti✨ Ṣébà✨ tẹ̀lé✨; Ebal✨ Abimael✨ und✨ Scheba✨ folgen✨ weiter✨; וְאֶת✨ עֵיבָל✨ וְאֶת✨ אֲבִימָאֵל✨ וְאֶת✨ שְׁבָא✨. Ebal✨, Abimael✨, and✨ Sheba✨ carry✨ Joktan's✨ line✨ forward🔥.",
+          "hoverGlosses": [
+            {
+              "phrase": "Ebal Abimael Sheba join Joktan family",
+              "meaning": "Ebal, Abimael, and Sheba join Joktan’s family",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Ébálì Ábímáélì àti Ṣébà tẹ̀lé",
+              "meaning": "Ebal, Abimael, and Sheba follow",
+              "language": "yo"
+            },
+            {
+              "phrase": "Ebal Abimael und Scheba folgen weiter",
+              "meaning": "Ebal, Abimael, and Sheba follow further",
+              "language": "de"
+            },
+            {
+              "phrase": "וְאֶת עֵיבָל וְאֶת אֲבִימָאֵל וְאֶת שְׁבָא",
+              "meaning": "Ebal, Abimael, and Sheba",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 23,
+          "text": "And✨ Joktan's✨ sons🫶 finish✨ this✨ stretch✨ with✨ Ophir✨, Havilah✨, and✨ Jobab✨, no✨ cap✨: Ophir✨ Havilah✨ Jobab✨ na✨ Joktan✨ sons🫶. Ófírì✨ Hávílà✨ Jóbábù✨ jẹ́✨ ọmọ🫶 Jóktánì✨; Ofir✨ Hawila✨ und✨ Jobab✨ sind🔥 Joktans✨ Söhne✨; אוֹפִיר✨ וְחֲוִילָה✨ וְיוֹבָב✨ כָּל✨ אֵלֶּה✨ בְּנֵי✨ יָקְטָן✨. All✨ these✨ names✨ belong✨ to✨ his✨ children✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Ophir Havilah Jobab na Joktan sons",
+              "meaning": "Ophir, Havilah, and Jobab are Joktan’s sons",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Ófírì Hávílà Jóbábù jẹ́ ọmọ Jóktánì",
+              "meaning": "Ophir, Havilah, and Jobab are Joktan’s children",
+              "language": "yo"
+            },
+            {
+              "phrase": "Ofir Hawila und Jobab sind Joktans Söhne",
+              "meaning": "Ophir, Havilah, and Jobab are Joktan’s sons",
+              "language": "de"
+            },
+            {
+              "phrase": "אוֹפִיר וְחֲוִילָה וְיוֹבָב כָּל אֵלֶּה בְּנֵי יָקְטָן",
+              "meaning": "Ophir, Havilah, and Jobab; all these are Joktan’s sons",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 24,
+          "text": "The✨ family🫶 line✨ traces✨ back✨ through✨ three✨ names✨, for✨ real✨: Shem✨ Arphaxad✨ Shelah✨ line✨ dey✨ continue✨. Ṣẹ́mù✨ Áfákísádì✨ àti✨ Ṣélà✨ tẹ̀lé✨; Sem✨ Arpachschad✨ und✨ Schelach✨ folgen✨; שֵׁם✨ אַרְפַּכְשַׁד✨ וְאַחֲרָיו✨ שָׁלַח✨. Shem✨, Arphaxad✨, Shelah✨—each✨ generation✨ leads✨ into✨ the✨ next✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Shem Arphaxad Shelah line dey continue",
+              "meaning": "Shem, Arphaxad, and Shelah continue the line",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Ṣẹ́mù Áfákísádì àti Ṣélà tẹ̀lé",
+              "meaning": "Shem, Arphaxad, and Shelah follow",
+              "language": "yo"
+            },
+            {
+              "phrase": "Sem Arpachschad und Schelach folgen",
+              "meaning": "Shem, Arphaxad, and Shelah follow",
+              "language": "de"
+            },
+            {
+              "phrase": "שֵׁם אַרְפַּכְשַׁד וְאַחֲרָיו שָׁלַח",
+              "meaning": "Shem, Arphaxad, and after him Shelah",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 25,
+          "text": "Then✨ Eber✨, Peleg✨, and✨ Reu✨ take✨ the✨ next✨ stretch✨, fam✨: Eber✨ Peleg✨ Reu✨ dey✨ follow✨ next✨. Ébérì✨ Pélékì✨ àti✨ Réù✨ tẹ̀lé✨; Eber✨ Peleg✨ und✨ Regu✨ folgen✨ danach✨; עֵבֶר✨ פֶּלֶג✨ וְאַחֲרָיו✨ רְעוּ✨. The✨ descent✨ keeps✨ moving✨ through✨ these✨ three✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Eber Peleg Reu dey follow next",
+              "meaning": "Eber, Peleg, and Reu follow next",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Ébérì Pélékì àti Réù tẹ̀lé",
+              "meaning": "Eber, Peleg, and Reu follow",
+              "language": "yo"
+            },
+            {
+              "phrase": "Eber Peleg und Regu folgen danach",
+              "meaning": "Eber, Peleg, and Reu follow afterward",
+              "language": "de"
+            },
+            {
+              "phrase": "עֵבֶר פֶּלֶג וְאַחֲרָיו רְעוּ",
+              "meaning": "Eber, Peleg, and after him Reu",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 26,
+          "text": "The✨ next✨ names✨ land🌍 in✨ order✨, no✨ cap✨: Serug✨ Nahor✨ Terah✨ dey✨ for✨ line✨. Sérúgù✨ Náhórì✨ àti✨ Térà✨ tẹ̀lé✨; Serug✨ Nahor✨ und✨ Terach✨ folgen✨ danach✨; שְׂרוּג✨ נָחוֹר✨ וְאַחֲרָיו✨ תָּרַח✨. Serug✨, Nahor✨, and✨ Terah✨ stand✨ in✨ the✨ line✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Serug Nahor Terah dey for line",
+              "meaning": "Serug, Nahor, and Terah are in the line",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Sérúgù Náhórì àti Térà tẹ̀lé",
+              "meaning": "Serug, Nahor, and Terah follow",
+              "language": "yo"
+            },
+            {
+              "phrase": "Serug Nahor und Terach folgen danach",
+              "meaning": "Serug, Nahor, and Terah follow afterward",
+              "language": "de"
+            },
+            {
+              "phrase": "שְׂרוּג נָחוֹר וְאַחֲרָיו תָּרַח",
+              "meaning": "Serug, Nahor, and after him Terah",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 27,
+          "text": "Then✨ Abram✨ appears✨—the✨ same✨ man✨ known✨ as✨ Abraham✨. For✨ real✨, the✨ two✨ names✨ point✨ to✨ one✨ person🫶: Abram✨ na✨ Abraham✨ same✨ man✨ be✨ that✨. Ábúrámù✨ ni✨ Ábúráhámù✨ ẹni✨ kan✨ náà✨; Abram✨ ist✨ Abraham✨ derselbe✨ Mann✨; אַבְרָם✨ הוּא✨ אַבְרָהָם✨ אוֹתוֹ✨ הָאִישׁ✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Abram na Abraham same man be that",
+              "meaning": "Abram is Abraham, the same man",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Ábúrámù ni Ábúráhámù ẹni kan náà",
+              "meaning": "Abram is Abraham, the same person",
+              "language": "yo"
+            },
+            {
+              "phrase": "Abram ist Abraham derselbe Mann",
+              "meaning": "Abram is Abraham, the same man",
+              "language": "de"
+            },
+            {
+              "phrase": "אַבְרָם הוּא אַבְרָהָם אוֹתוֹ הָאִישׁ",
+              "meaning": "Abram is Abraham, the same man",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 28,
+          "text": "Abraham's✨ sons🫶 named✨ here✨ are✨ Isaac✨ and✨ Ishmael👀, fam✨: Abraham✨ get✨ Isaac✨ and✨ Ishmael👀 as✨ sons🫶. àwọn✨ ọmọ🫶 Ábúráhámù✨ ni✨ Ísáákì✨ àti✨ Íṣímáélì✨; Abrahams✨ Söhne✨ sind🔥 Isaak✨ und✨ Ismael✨; בְּנֵי✨ אַבְרָהָם✨ יִצְחָק✨ וְיִשְׁמָעֵאל✨. Both✨ sons🫶 belong✨ in✨ this✨ family🫶 record✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Abraham get Isaac and Ishmael as sons",
+              "meaning": "Abraham had Isaac and Ishmael as sons",
+              "language": "pcm"
+            },
+            {
+              "phrase": "àwọn ọmọ Ábúráhámù ni Ísáákì àti Íṣímáélì",
+              "meaning": "Abraham’s sons are Isaac and Ishmael",
+              "language": "yo"
+            },
+            {
+              "phrase": "Abrahams Söhne sind Isaak und Ismael",
+              "meaning": "Abraham’s sons are Isaac and Ishmael",
+              "language": "de"
+            },
+            {
+              "phrase": "בְּנֵי אַבְרָהָם יִצְחָק וְיִשְׁמָעֵאל",
+              "meaning": "Abraham’s sons: Isaac and Ishmael",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "text": "Ishmael's👀 family🫶 roll✨ call✨ starts✨ with✨ his✨ firstborn💯, Nebaioth✨, then✨ Kedar✨, Adbeel✨, and✨ Mibsam✨, for✨ real✨: Ishmael👀 first💯 son🫶 na✨ Nebaioth✨ Kedar✨ follow✨. Nébáyótì✨ ni✨ àkọ́bí✨ Íṣímáélì✨ Kédárì✨ tẹ̀lé✨; Ismaels✨ Erstgeborener✨ war🔥 Nebajot✨ dann✨ Kedar✨; בְּכוֹר✨ יִשְׁמָעֵאל✨ נְבָיוֹת✨ וְקֵדָר✨ וְאַדְבְּאֵל✨ וּמִבְשָׂם✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Ishmael first son na Nebaioth Kedar follow",
+              "meaning": "Ishmael’s first son is Nebaioth; Kedar follows",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Nébáyótì ni àkọ́bí Íṣímáélì Kédárì tẹ̀lé",
+              "meaning": "Nebaioth is Ishmael’s firstborn; Kedar follows",
+              "language": "yo"
+            },
+            {
+              "phrase": "Ismaels Erstgeborener war Nebajot dann Kedar",
+              "meaning": "Ishmael’s firstborn was Nebaioth, then Kedar",
+              "language": "de"
+            },
+            {
+              "phrase": "בְּכוֹר יִשְׁמָעֵאל נְבָיוֹת וְקֵדָר וְאַדְבְּאֵל וּמִבְשָׂם",
+              "meaning": "Ishmael’s firstborn Nebaioth, then Kedar, Adbeel, and Mibsam",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "text": "The✨ Ishmael👀 line✨ keeps✨ naming✨ sons🫶, no✨ cap✨: Mishma👀 Dumah✨ Massa✨ Hadad✨ Tema✨ follow✨. Míṣímà✨ Dúmà✨ Másà✨ Hádádì✨ Témà✨ tẹ̀lé✨; Mischma✨ Duma✨ Massa✨ Hadad✨ und✨ Tema✨ folgen✨; מִשְׁמָע✨ וְדוּמָה✨ מַשָּׂא✨ חֲדַד✨ וְתֵימָא✨. Mishma👀, Dumah✨, Massa✨, Hadad✨, and✨ Tema✨ come✨ next✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Mishma Dumah Massa Hadad Tema follow",
+              "meaning": "Mishma, Dumah, Massa, Hadad, and Tema follow",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Míṣímà Dúmà Másà Hádádì Témà tẹ̀lé",
+              "meaning": "Mishma, Dumah, Massa, Hadad, and Tema follow",
+              "language": "yo"
+            },
+            {
+              "phrase": "Mischma Duma Massa Hadad und Tema folgen",
+              "meaning": "Mishma, Dumah, Massa, Hadad, and Tema follow",
+              "language": "de"
+            },
+            {
+              "phrase": "מִשְׁמָע וְדוּמָה מַשָּׂא חֲדַד וְתֵימָא",
+              "meaning": "Mishma, Dumah, Massa, Hadad, and Tema",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 31,
+          "text": "Jetur✨, Naphish✨, and✨ Kedemah✨ close✨ out✨ this✨ named✨ branch✨ of✨ Ishmael's👀 sons🫶, for✨ real✨: Jetur✨ Naphish✨ Kedemah✨ na✨ Ishmael👀 sons🫶. Jétúrù✨ Náfíṣì✨ àti✨ Kédémà✨ jẹ́✨ ọmọ🫶 Íṣímáélì✨; Jetur✨ Nafisch✨ und✨ Kedma✨ sind🔥 Ismaels✨ Söhne✨; יְטוּר✨ נָפִישׁ✨ וָקֵדְמָה✨ אֵלֶּה✨ בְנֵי✨ יִשְׁמָעֵאל✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Jetur Naphish Kedemah na Ishmael sons",
+              "meaning": "Jetur, Naphish, and Kedemah are Ishmael’s sons",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Jétúrù Náfíṣì àti Kédémà jẹ́ ọmọ Íṣímáélì",
+              "meaning": "Jetur, Naphish, and Kedemah are Ishmael’s children",
+              "language": "yo"
+            },
+            {
+              "phrase": "Jetur Nafisch und Kedma sind Ismaels Söhne",
+              "meaning": "Jetur, Naphish, and Kedemah are Ishmael’s sons",
+              "language": "de"
+            },
+            {
+              "phrase": "יְטוּר נָפִישׁ וָקֵדְמָה אֵלֶּה בְנֵי יִשְׁמָעֵאל",
+              "meaning": "Jetur, Naphish, and Kedemah; these are Ishmael’s sons",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 32,
+          "text": "Abraham's✨ concubine✨ Keturah✨ brings✨ another✨ family🫶 branch✨ into✨ view✨, no✨ cap✨: Keturah✨ born✨ Zimran✨ Jokshan✨ Medan✨ Midian✨ Ishbak✨ Shuah✨ Jokshan✨ sons🫶 na✨ Sheba✨ Dedan✨. Kétúrà✨ bí✨ Símíránì✨ àti✨ Jóṣánì✨; Ketura✨ gebar✨ Simran✨ und✨ Jokschan✨; וּבְנֵי✨ קְטוּרָה✨ פִּילֶגֶשׁ✨ אַבְרָהָם✨ יָלְדָה✨ אֶת✨ זִמְרָן✨ וְיָקְשָׁן✨. Her✨ sons🫶 are✨ Zimran✨, Jokshan✨, Medan✨, Midian✨, Ishbak✨, and✨ Shuah✨; Jokshan's✨ sons🫶 are✨ Sheba✨ and✨ Dedan✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Keturah born Zimran Jokshan Medan Midian Ishbak Shuah Jokshan sons na Sheba Dedan",
+              "meaning": "Keturah bore Zimran, Jokshan, Medan, Midian, Ishbak, and Shuah; Jokshan’s sons are Sheba and Dedan",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Kétúrà bí Símíránì àti Jóṣánì",
+              "meaning": "Keturah bore Zimran and Jokshan",
+              "language": "yo"
+            },
+            {
+              "phrase": "Ketura gebar Simran und Jokschan",
+              "meaning": "Keturah bore Zimran and Jokshan",
+              "language": "de"
+            },
+            {
+              "phrase": "וּבְנֵי קְטוּרָה פִּילֶגֶשׁ אַבְרָהָם יָלְדָה אֶת זִמְרָן וְיָקְשָׁן",
+              "meaning": "Keturah, Abraham’s concubine, bore Zimran and Jokshan",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 33,
+          "text": "Midian's✨ sons🫶 step✨ forward🔥 next✨, fam✨: Midian✨ sons🫶 na✨ Ephah✨ Epher✨ Hanoch✨ Abida✨ Eldaah✨. àwọn✨ ọmọ🫶 Mídíánì✨ ni✨ Ẹfà✨ àti✨ Éférì✨; Midians✨ Söhne✨ heißen✨ Efa✨ und✨ Efer✨; וּבְנֵי✨ מִדְיָן✨ עֵיפָה✨ וָעֵפֶר✨ וַחֲנוֹךְ✨ וַאֲבִידָע✨ וְאֶלְדָּעָה✨. Ephah✨, Epher✨, Hanoch✨, Abida✨, and✨ Eldaah✨; all✨ of✨ them✨ belong✨ to✨ Keturah's✨ descendants✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Midian sons na Ephah Epher Hanoch Abida Eldaah",
+              "meaning": "Midian’s sons are Ephah, Epher, Hanoch, Abida, and Eldaah",
+              "language": "pcm"
+            },
+            {
+              "phrase": "àwọn ọmọ Mídíánì ni Ẹfà àti Éférì",
+              "meaning": "Midian’s sons include Ephah and Epher",
+              "language": "yo"
+            },
+            {
+              "phrase": "Midians Söhne heißen Efa und Efer",
+              "meaning": "Midian’s sons are named Ephah and Epher",
+              "language": "de"
+            },
+            {
+              "phrase": "וּבְנֵי מִדְיָן עֵיפָה וָעֵפֶר וַחֲנוֹךְ וַאֲבִידָע וְאֶלְדָּעָה",
+              "meaning": "Midian’s sons: Ephah, Epher, Hanoch, Abida, Eldaah",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 34,
+          "text": "Abraham✨ fathers✨ Isaac✨; Isaac's✨ sons🫶 are✨ Esau✨ and✨ Israel🌍, for✨ real✨: Abraham✨ born✨ Isaac✨ Isaac✨ sons🫶 na✨ Esau✨ and✨ Israel🌍. Ábúráhámù✨ bí✨ Ísáákì✨ ọmọ🫶 rẹ̀✨ ni✨ Ésáù✨ àti✨ Ísírẹ́lì✨; Abraham✨ zeugte✨ Isaak✨ dessen✨ Söhne✨ Esau✨ und✨ Israel🌍; וַיּוֹלֶד✨ אַבְרָהָם✨ אֶת✨ יִצְחָק✨ בְּנֵי✨ יִצְחָק✨ עֵשָׂו✨ וְיִשְׂרָאֵל✨. The✨ family🫶 line✨ now✨ turns✨ through✨ these✨ two✨ brothers🫶.",
+          "hoverGlosses": [
+            {
+              "phrase": "Abraham born Isaac Isaac sons na Esau and Israel",
+              "meaning": "Abraham fathered Isaac; Isaac’s sons are Esau and Israel",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Ábúráhámù bí Ísáákì ọmọ rẹ̀ ni Ésáù àti Ísírẹ́lì",
+              "meaning": "Abraham fathered Isaac; his sons are Esau and Israel",
+              "language": "yo"
+            },
+            {
+              "phrase": "Abraham zeugte Isaak dessen Söhne Esau und Israel",
+              "meaning": "Abraham fathered Isaac, whose sons are Esau and Israel",
+              "language": "de"
+            },
+            {
+              "phrase": "וַיּוֹלֶד אַבְרָהָם אֶת יִצְחָק בְּנֵי יִצְחָק עֵשָׂו וְיִשְׂרָאֵל",
+              "meaning": "Abraham fathered Isaac; Isaac’s sons were Esau and Israel",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 35,
+          "text": "Esau's✨ sons🫶 get✨ their✨ turn✨, no✨ cap✨: Esau✨ sons🫶 na✨ Eliphaz✨ Reuel✨ Jeush✨ Jaalam✨ Korah✨. àwọn✨ ọmọ🫶 Ésáù✨ ni✨ Élífásì✨ àti✨ Réúélì✨; Esaus✨ Söhne✨ heißen✨ Elifas✨ und✨ Reguel✨; בְּנֵי✨ עֵשָׂו✨ אֱלִיפַז✨ רְעוּאֵל✨ וִיעוּשׁ✨ וְיַעְלָם✨ וְקֹרַח✨. Eliphaz✨, Reuel✨, Jeush✨, Jaalam✨, and✨ Korah✨ fill✨ this✨ branch✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Esau sons na Eliphaz Reuel Jeush Jaalam Korah",
+              "meaning": "Esau’s sons are Eliphaz, Reuel, Jeush, Jaalam, and Korah",
+              "language": "pcm"
+            },
+            {
+              "phrase": "àwọn ọmọ Ésáù ni Élífásì àti Réúélì",
+              "meaning": "Esau’s sons include Eliphaz and Reuel",
+              "language": "yo"
+            },
+            {
+              "phrase": "Esaus Söhne heißen Elifas und Reguel",
+              "meaning": "Esau’s sons are named Eliphaz and Reuel",
+              "language": "de"
+            },
+            {
+              "phrase": "בְּנֵי עֵשָׂו אֱלִיפַז רְעוּאֵל וִיעוּשׁ וְיַעְלָם וְקֹרַח",
+              "meaning": "Esau’s sons: Eliphaz, Reuel, Jeush, Jaalam, Korah",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 36,
+          "text": "Eliphaz's✨ line✨ branches✨ wider✨, fam✨: Eliphaz✨ sons🫶 na✨ Teman✨ Omar✨ Zephi✨ Gatam✨ Kenaz✨ Timna✨ Amalek✨. àwọn✨ ọmọ🫶 Élífásì✨ ni✨ Témánì✨ àti✨ Ómárì✨; Elifas✨ Söhne✨ umfassen✨ Teman✨ und✨ Omar✨; בְּנֵי✨ אֱלִיפָז✨ תֵּימָן✨ וְאוֹמָר✨ צְפִי✨ וְגַעְתָּם✨ קְנַז✨ וְתִמְנָע✨ וַעֲמָלֵק✨. Teman✨, Omar✨, Zephi✨, Gatam✨, Kenaz✨, Timna✨, and✨ Amalek✨ are✨ named✨ here✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Eliphaz sons na Teman Omar Zephi Gatam Kenaz Timna Amalek",
+              "meaning": "Eliphaz’s sons are Teman, Omar, Zephi, Gatam, Kenaz, Timna, and Amalek",
+              "language": "pcm"
+            },
+            {
+              "phrase": "àwọn ọmọ Élífásì ni Témánì àti Ómárì",
+              "meaning": "Eliphaz’s sons include Teman and Omar",
+              "language": "yo"
+            },
+            {
+              "phrase": "Elifas Söhne umfassen Teman und Omar",
+              "meaning": "Eliphaz’s sons include Teman and Omar",
+              "language": "de"
+            },
+            {
+              "phrase": "בְּנֵי אֱלִיפָז תֵּימָן וְאוֹמָר צְפִי וְגַעְתָּם קְנַז וְתִמְנָע וַעֲמָלֵק",
+              "meaning": "Eliphaz’s sons: Teman, Omar, Zephi, Gatam, Kenaz, Timna, Amalek",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 37,
+          "text": "Reuel's✨ sons🫶 come✨ next✨ in✨ the✨ Esau✨ line✨, for✨ real✨: Reuel✨ sons🫶 na✨ Nahath✨ Zerah✨ Shammah✨ Mizzah✨. àwọn✨ ọmọ🫶 Réúélì✨ ni✨ Náhátì✨ àti✨ Sérà✨; Reguels✨ Söhne✨ heißen✨ Nahat✨ und✨ Serach✨; בְּנֵי✨ רְעוּאֵל✨ נַחַת✨ זֶרַח✨ שַׁמָּה✨ וּמִזָּה✨. Nahath✨, Zerah✨, Shammah✨, and✨ Mizzah✨ all✨ have✨ their✨ place✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Reuel sons na Nahath Zerah Shammah Mizzah",
+              "meaning": "Reuel’s sons are Nahath, Zerah, Shammah, and Mizzah",
+              "language": "pcm"
+            },
+            {
+              "phrase": "àwọn ọmọ Réúélì ni Náhátì àti Sérà",
+              "meaning": "Reuel’s sons include Nahath and Zerah",
+              "language": "yo"
+            },
+            {
+              "phrase": "Reguels Söhne heißen Nahat und Serach",
+              "meaning": "Reuel’s sons are named Nahath and Zerah",
+              "language": "de"
+            },
+            {
+              "phrase": "בְּנֵי רְעוּאֵל נַחַת זֶרַח שַׁמָּה וּמִזָּה",
+              "meaning": "Reuel’s sons: Nahath, Zerah, Shammah, and Mizzah",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 38,
+          "text": "Seir's✨ family🫶 has✨ seven💯 sons🫶 in✨ this✨ stretch✨, no✨ cap✨: Seir✨ sons🫶 na✨ Lotan✨ Shobal✨ Zibeon✨ Anah✨ Dishon✨ Ezer✨ Dishan✨. àwọn✨ ọmọ🫶 Séírì✨ ni✨ Lótánì✨ àti✨ Ṣóbálì✨; Seirs✨ Söhne✨ umfassen✨ Lotan✨ und✨ Schobal✨; וּבְנֵי✨ שֵׂעִיר✨ לוֹטָן✨ וְשׁוֹבָל✨ וְצִבְעוֹן✨ וַעֲנָה✨ וְדִישֹׁן✨ וְאֵצֶר✨ וְדִישָׁן✨. Lotan✨, Shobal✨, Zibeon✨, Anah✨, Dishon✨, Ezer✨, and✨ Dishan✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Seir sons na Lotan Shobal Zibeon Anah Dishon Ezer Dishan",
+              "meaning": "Seir’s sons are Lotan, Shobal, Zibeon, Anah, Dishon, Ezer, and Dishan",
+              "language": "pcm"
+            },
+            {
+              "phrase": "àwọn ọmọ Séírì ni Lótánì àti Ṣóbálì",
+              "meaning": "Seir’s sons include Lotan and Shobal",
+              "language": "yo"
+            },
+            {
+              "phrase": "Seirs Söhne umfassen Lotan und Schobal",
+              "meaning": "Seir’s sons include Lotan and Shobal",
+              "language": "de"
+            },
+            {
+              "phrase": "וּבְנֵי שֵׂעִיר לוֹטָן וְשׁוֹבָל וְצִבְעוֹן וַעֲנָה וְדִישֹׁן וְאֵצֶר וְדִישָׁן",
+              "meaning": "Seir’s sons: Lotan, Shobal, Zibeon, Anah, Dishon, Ezer, Dishan",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 39,
+          "text": "Lotan's✨ sons🫶 are✨ Hori✨ and✨ Homam✨, and✨ Timna✨ is✨ Lotan's✨ sister✨, for✨ real✨: Lotan✨ sons🫶 na✨ Hori✨ Homam✨ Timna✨ na✨ him✨ sister✨. Hórì✨ àti✨ Hómámù✨ ni✨ ọmọ🫶 Lótánì✨ Tímínà✨ ni✨ arábìnrin✨ rẹ̀✨; Lotans✨ Söhne✨ sind🔥 Hori✨ und✨ Homam✨ Timna✨ ist✨ seine✨ Schwester✨; וּבְנֵי✨ לוֹטָן✨ חֹרִי✨ וְהוֹמָם✨ וַאֲחוֹת✨ לוֹטָן✨ תִּמְנָע✨. The✨ sister✨ relationship✨ stays✨ right✨ beside✨ the✨ sons🫶.",
+          "hoverGlosses": [
+            {
+              "phrase": "Lotan sons na Hori Homam Timna na him sister",
+              "meaning": "Lotan’s sons are Hori and Homam; Timna is his sister",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Hórì àti Hómámù ni ọmọ Lótánì Tímínà ni arábìnrin rẹ̀",
+              "meaning": "Hori and Homam are Lotan’s sons; Timna is his sister",
+              "language": "yo"
+            },
+            {
+              "phrase": "Lotans Söhne sind Hori und Homam Timna ist seine Schwester",
+              "meaning": "Lotan’s sons are Hori and Homam; Timna is his sister",
+              "language": "de"
+            },
+            {
+              "phrase": "וּבְנֵי לוֹטָן חֹרִי וְהוֹמָם וַאֲחוֹת לוֹטָן תִּמְנָע",
+              "meaning": "Lotan’s sons are Hori and Homam; Timna is Lotan’s sister",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 40,
+          "text": "Two✨ family🫶 branches✨ share✨ this✨ verse✨, fam✨: Shobal✨ sons🫶 na✨ Alian✨ Manahath✨ Ebal✨ Shephi✨ Onam✨ Zibeon✨ sons🫶 na✨ Aiah✨ Anah✨. àwọn✨ ọmọ🫶 Ṣóbálì✨ ni✨ Álìánì✨ àti✨ Mánáhátì✨; Schobals✨ Söhne✨ umfassen✨ Alian✨ und✨ Manahat✨; בְּנֵי✨ שׁוֹבָל✨ עַלְיָן✨ וּמָנַחַת✨ וְעֵיבָל✨ שְׁפִי✨ וְאוֹנָם✨. Shobal's✨ sons🫶: Alian✨, Manahath✨, Ebal✨, Shephi✨, Onam✨; Zibeon's✨ sons🫶: Aiah✨ and✨ Anah✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Shobal sons na Alian Manahath Ebal Shephi Onam Zibeon sons na Aiah Anah",
+              "meaning": "Shobal’s sons are Alian, Manahath, Ebal, Shephi, Onam; Zibeon’s sons are Aiah and Anah",
+              "language": "pcm"
+            },
+            {
+              "phrase": "àwọn ọmọ Ṣóbálì ni Álìánì àti Mánáhátì",
+              "meaning": "Shobal’s sons include Alian and Manahath",
+              "language": "yo"
+            },
+            {
+              "phrase": "Schobals Söhne umfassen Alian und Manahat",
+              "meaning": "Shobal’s sons include Alian and Manahath",
+              "language": "de"
+            },
+            {
+              "phrase": "בְּנֵי שׁוֹבָל עַלְיָן וּמָנַחַת וְעֵיבָל שְׁפִי וְאוֹנָם",
+              "meaning": "Shobal’s sons: Alian, Manahath, Ebal, Shephi, Onam",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 41,
+          "text": "Anah's✨ son🫶 is✨ Dishon✨; Dishon's✨ sons🫶 are✨ Amram✨, Eshban✨, Ithran✨, and✨ Cheran✨, for✨ real✨: Anah✨ born✨ Dishon✨ Dishon✨ sons🫶 na✨ Amram✨ Eshban✨ Ithran✨ Cheran✨. Ànà✨ bí✨ Díṣónì✨ àwọn✨ ọmọ🫶 Díṣónì✨ tẹ̀lé✨; Ana✨ zeugte✨ Dischon✨ dessen✨ Söhne✨ folgen✨; בְּנֵי✨ עֲנָה✨ דִּישׁוֹן✨ וּבְנֵי✨ דִישׁוֹן✨ חַמְרָן✨ וְאֶשְׁבָּן✨. The✨ two✨ generations✨ link✨ up✨ right✨ here✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Anah born Dishon Dishon sons na Amram Eshban Ithran Cheran",
+              "meaning": "Anah fathered Dishon; Dishon’s sons are Amram, Eshban, Ithran, and Cheran",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Ànà bí Díṣónì àwọn ọmọ Díṣónì tẹ̀lé",
+              "meaning": "Anah fathered Dishon; Dishon’s sons follow",
+              "language": "yo"
+            },
+            {
+              "phrase": "Ana zeugte Dischon dessen Söhne folgen",
+              "meaning": "Anah fathered Dishon, whose sons follow",
+              "language": "de"
+            },
+            {
+              "phrase": "בְּנֵי עֲנָה דִּישׁוֹן וּבְנֵי דִישׁוֹן חַמְרָן וְאֶשְׁבָּן",
+              "meaning": "Anah’s son Dishon; Dishon’s sons include Amram and Eshban",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 42,
+          "text": "Ezer✨ and✨ Dishan✨ each✨ have✨ sons🫶 named✨, no✨ cap✨: Ezer✨ sons🫶 na✨ Bilhan✨ Zavan✨ Jakan✨ Dishan✨ sons🫶 na✨ Uz✨ Aran✨. àwọn✨ ọmọ🫶 Ésérì✨ ni✨ Bílíhánì✨ àti✨ Sávánì✨; Esers✨ Söhne✨ sind🔥 Bilhan✨ Sawan✨ und✨ Jaakan✨; בְּנֵי✨ אֵצֶר✨ בִּלְהָן✨ וְזַעֲוָן✨ יַעֲקָן✨ בְּנֵי✨ דִישָׁן✨ עוּץ✨ וַאֲרָן✨. Ezer's✨: Bilhan✨, Zavan✨, Jakan✨; Dishan's✨: Uz✨ and✨ Aran✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Ezer sons na Bilhan Zavan Jakan Dishan sons na Uz Aran",
+              "meaning": "Ezer’s sons are Bilhan, Zavan, Jakan; Dishan’s sons are Uz and Aran",
+              "language": "pcm"
+            },
+            {
+              "phrase": "àwọn ọmọ Ésérì ni Bílíhánì àti Sávánì",
+              "meaning": "Ezer’s sons include Bilhan and Zavan",
+              "language": "yo"
+            },
+            {
+              "phrase": "Esers Söhne sind Bilhan Sawan und Jaakan",
+              "meaning": "Ezer’s sons are Bilhan, Zavan, and Jakan",
+              "language": "de"
+            },
+            {
+              "phrase": "בְּנֵי אֵצֶר בִּלְהָן וְזַעֲוָן יַעֲקָן בְּנֵי דִישָׁן עוּץ וַאֲרָן",
+              "meaning": "Ezer’s sons Bilhan, Zavan, Jakan; Dishan’s sons Uz and Aran",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 43,
+          "text": "Before✨ Israel🌍 had✨ a✨ king✨, Edom✨ already✨ had✨ rulers✨, for✨ real✨: Edom✨ get✨ kings✨ before✨ Israel🌍 get✨ king✨. Bélà✨ ọmọ🫶 Bẹ́órì✨ jọba✨ ní✨ Édómù✨; Bela✨ Beors✨ Sohn🫶 regierte✨ in✨ Edom✨; הַמְּלָכִים✨ אֲשֶׁר✨ מָלְכוּ✨ בְּאֶרֶץ✨ אֱדוֹם✨ לִפְנֵי✨ מְלָךְ✨ מֶלֶךְ✨ לִבְנֵי✨ יִשְׂרָאֵל✨. Bela✨ son🫶 of✨ Beor✨ ruled✨ there✨, and✨ Dinhabah✨ was✨ his✨ city🌍.",
+          "hoverGlosses": [
+            {
+              "phrase": "Edom get kings before Israel get king",
+              "meaning": "Edom had kings before Israel had a king",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Bélà ọmọ Bẹ́órì jọba ní Édómù",
+              "meaning": "Bela son of Beor ruled in Edom",
+              "language": "yo"
+            },
+            {
+              "phrase": "Bela Beors Sohn regierte in Edom",
+              "meaning": "Bela son of Beor ruled in Edom",
+              "language": "de"
+            },
+            {
+              "phrase": "הַמְּלָכִים אֲשֶׁר מָלְכוּ בְּאֶרֶץ אֱדוֹם לִפְנֵי מְלָךְ מֶלֶךְ לִבְנֵי יִשְׂרָאֵל",
+              "meaning": "the kings who ruled Edom before a king ruled Israel",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 44,
+          "text": "When✨ Bela✨ died✨, Jobab✨ son🫶 of✨ Zerah✨ from✨ Bozrah✨ took✨ the✨ throne✨ in✨ his✨ place✨, seriously✨: Bela✨ die✨ Jobab✨ take✨ throne✨ after✨ am✨. Jóbábù✨ ọmọ🫶 Sérà✨ gba✨ ìjọba✨ lẹ́yìn✨ Bélà✨; Jobab✨ Serachs✨ Sohn🫶 folgte✨ Bela✨ als✨ König✨; וַיָּמָת✨ בָּלַע✨ וַיִּמְלֹךְ✨ תַּחְתָּיו✨ יוֹבָב✨ בֶּן✨ זֶרַח✨ מִבָּצְרָה✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Bela die Jobab take throne after am",
+              "meaning": "Bela died and Jobab took the throne after him",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Jóbábù ọmọ Sérà gba ìjọba lẹ́yìn Bélà",
+              "meaning": "Jobab son of Zerah took the kingdom after Bela",
+              "language": "yo"
+            },
+            {
+              "phrase": "Jobab Serachs Sohn folgte Bela als König",
+              "meaning": "Jobab son of Zerah succeeded Bela as king",
+              "language": "de"
+            },
+            {
+              "phrase": "וַיָּמָת בָּלַע וַיִּמְלֹךְ תַּחְתָּיו יוֹבָב בֶּן זֶרַח מִבָּצְרָה",
+              "meaning": "Bela died; Jobab son of Zerah from Bozrah ruled after him",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 45,
+          "text": "When✨ Jobab✨ died✨, Husham✨ of✨ the✨ Temanite✨ country✨ stepped✨ into✨ the✨ kingship✨, for✨ real✨: Jobab✨ die✨ Husham✨ come✨ rule✨ after✨ am✨. Húṣámù✨ láti✨ ilẹ̀🌍 Témánì✨ jọba✨ lẹ́yìn✨ Jóbábù✨; Huscham✨ aus✨ dem✨ Land🌍 der✨ Temaniter✨ folgte✨ Jobab✨; וַיָּמָת✨ יוֹבָב✨ וַיִּמְלֹךְ✨ תַּחְתָּיו✨ חוּשָׁם✨ מֵאֶרֶץ✨ הַתֵּימָנִי✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Jobab die Husham come rule after am",
+              "meaning": "Jobab died; Husham ruled after him",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Húṣámù láti ilẹ̀ Témánì jọba lẹ́yìn Jóbábù",
+              "meaning": "Husham from Temanite land ruled after Jobab",
+              "language": "yo"
+            },
+            {
+              "phrase": "Huscham aus dem Land der Temaniter folgte Jobab",
+              "meaning": "Husham from Temanite land succeeded Jobab",
+              "language": "de"
+            },
+            {
+              "phrase": "וַיָּמָת יוֹבָב וַיִּמְלֹךְ תַּחְתָּיו חוּשָׁם מֵאֶרֶץ הַתֵּימָנִי",
+              "meaning": "Jobab died; Husham from Temanite land ruled after him",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 46,
+          "text": "Husham✨ died✨; Hadad✨ son🫶 of✨ Bedad✨ took✨ over✨, and✨ this✨ king✨ had✨ struck✨ Midian✨ in✨ Moab's✨ field✨, no✨ cap✨: Husham✨ die✨ Hadad✨ take✨ throne✨ e✨ beat✨ Midian✨ for✨ Moab✨. Hádádì✨ ọmọ🫶 Bédádì✨ ṣẹ́gun✨ Mídíánì✨ ní✨ Móábù✨; Hadad✨ Bedads✨ Sohn🫶 schlug✨ Midian✨ in✨ Moab✨; וַיָּמָת✨ חוּשָׁם✨ וַיִּמְלֹךְ✨ תַּחְתָּיו✨ הֲדַד✨ בֶּן✨ בְּדַד✨. His✨ city🌍 was✨ Avith✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Husham die Hadad take throne e beat Midian for Moab",
+              "meaning": "Husham died; Hadad took the throne and struck Midian in Moab",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Hádádì ọmọ Bédádì ṣẹ́gun Mídíánì ní Móábù",
+              "meaning": "Hadad son of Bedad defeated Midian in Moab",
+              "language": "yo"
+            },
+            {
+              "phrase": "Hadad Bedads Sohn schlug Midian in Moab",
+              "meaning": "Hadad son of Bedad struck Midian in Moab",
+              "language": "de"
+            },
+            {
+              "phrase": "וַיָּמָת חוּשָׁם וַיִּמְלֹךְ תַּחְתָּיו הֲדַד בֶּן בְּדַד",
+              "meaning": "Husham died; Hadad son of Bedad ruled after him",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 47,
+          "text": "Hadad✨ died✨, and✨ Samlah✨ from✨ Masrekah✨ became✨ Edom's✨ next✨ king✨, for✨ real✨: Hadad✨ die✨ Samlah✨ rule✨ after✨ am✨. Sámlà✨ láti✨ Másírẹ́kà✨ jọba✨ lẹ́yìn✨ Hádádì✨; Samlah✨ aus✨ Masreka✨ folgte✨ Hadad✨ als✨ König✨; וַיָּמָת✨ הֲדָד✨ וַיִּמְלֹךְ✨ תַּחְתָּיו✨ שַׂמְלָה✨ מִמַּשְׂרֵקָה✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Hadad die Samlah rule after am",
+              "meaning": "Hadad died; Samlah ruled after him",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Sámlà láti Másírẹ́kà jọba lẹ́yìn Hádádì",
+              "meaning": "Samlah from Masrekah ruled after Hadad",
+              "language": "yo"
+            },
+            {
+              "phrase": "Samlah aus Masreka folgte Hadad als König",
+              "meaning": "Samlah from Masrekah succeeded Hadad as king",
+              "language": "de"
+            },
+            {
+              "phrase": "וַיָּמָת הֲדָד וַיִּמְלֹךְ תַּחְתָּיו שַׂמְלָה מִמַּשְׂרֵקָה",
+              "meaning": "Hadad died; Samlah from Masrekah ruled after him",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 48,
+          "text": "Samlah✨ died✨; Shaul✨ from✨ Rehoboth✨ by✨ the✨ river🌍 took✨ his✨ place✨, seriously✨: Samlah✨ die✨ Shaul✨ rule✨ after✨ am✨. Ṣáúlù✨ láti✨ Rẹhóbótì✨ lẹ́bàá✨ odò✨ jọba✨; Schaul✨ aus✨ Rehoboth✨ am✨ Fluss✨ folgte✨ Samlah✨; וַיָּמָת✨ שַׂמְלָה✨ וַיִּמְלֹךְ✨ תַּחְתָּיו✨ שָׁאוּל✨ מֵרְחֹבוֹת✨ הַנָּהָר✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Samlah die Shaul rule after am",
+              "meaning": "Samlah died; Shaul ruled after him",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Ṣáúlù láti Rẹhóbótì lẹ́bàá odò jọba",
+              "meaning": "Shaul from Rehoboth by the river ruled",
+              "language": "yo"
+            },
+            {
+              "phrase": "Schaul aus Rehoboth am Fluss folgte Samlah",
+              "meaning": "Shaul from Rehoboth by the river succeeded Samlah",
+              "language": "de"
+            },
+            {
+              "phrase": "וַיָּמָת שַׂמְלָה וַיִּמְלֹךְ תַּחְתָּיו שָׁאוּל מֵרְחֹבוֹת הַנָּהָר",
+              "meaning": "Samlah died; Shaul from Rehoboth by the river ruled after him",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 49,
+          "text": "Shaul✨ died✨, and✨ Baal-hanan✨ son🫶 of✨ Achbor✨ became✨ the✨ next✨ king✨, for✨ real✨: Shaul✨ die✨ Baal-hanan✨ take✨ throne✨ after✨ am✨. Báálì-hánánì✨ ọmọ🫶 Ákíbórì✨ jọba✨ lẹ́yìn✨ Ṣáúlù✨; Baal-Hanan✨ Achbors✨ Sohn🫶 folgte✨ Schaul✨ als✨ König✨; וַיָּמָת✨ שָׁאוּל✨ וַיִּמְלֹךְ✨ תַּחְתָּיו✨ בַּעַל✨ חָנָן✨ בֶּן✨ עַכְבּוֹר✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Shaul die Baal-hanan take throne after am",
+              "meaning": "Shaul died; Baal-hanan took the throne after him",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Báálì-hánánì ọmọ Ákíbórì jọba lẹ́yìn Ṣáúlù",
+              "meaning": "Baal-hanan son of Achbor ruled after Shaul",
+              "language": "yo"
+            },
+            {
+              "phrase": "Baal-Hanan Achbors Sohn folgte Schaul als König",
+              "meaning": "Baal-hanan son of Achbor succeeded Shaul as king",
+              "language": "de"
+            },
+            {
+              "phrase": "וַיָּמָת שָׁאוּל וַיִּמְלֹךְ תַּחְתָּיו בַּעַל חָנָן בֶּן עַכְבּוֹר",
+              "meaning": "Shaul died; Baal-hanan son of Achbor ruled after him",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 50,
+          "text": "When✨ Baal-hanan✨ died✨, Hadad✨ ruled✨ next✨ from✨ Pai✨, for✨ real✨: Baal-hanan✨ die✨ Hadad✨ rule✨ Mehetabel✨ na✨ him✨ wife✨. Méhétábélì✨ ni✨ aya✨ Hádádì✨ ọmọ🫶 Mátírédì✨; Mehetabel✨ war🔥 Hadads✨ Frau✨ und✨ Matreds✨ Tochter✨; וַיָּמָת✨ בַּעַל✨ חָנָן✨ וַיִּמְלֹךְ✨ תַּחְתָּיו✨ הֲדַד✨ וְשֵׁם✨ עִירוֹ✨ פָּעִי✨. His✨ wife✨ Mehetabel✨ was✨ Matred's✨ daughter🫶 and✨ Mezahab's✨ granddaughter🫶.",
+          "hoverGlosses": [
+            {
+              "phrase": "Baal-hanan die Hadad rule Mehetabel na him wife",
+              "meaning": "Baal-hanan died and Hadad ruled; Mehetabel was his wife",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Méhétábélì ni aya Hádádì ọmọ Mátírédì",
+              "meaning": "Mehetabel was Hadad’s wife and Matred’s daughter",
+              "language": "yo"
+            },
+            {
+              "phrase": "Mehetabel war Hadads Frau und Matreds Tochter",
+              "meaning": "Mehetabel was Hadad’s wife and Matred’s daughter",
+              "language": "de"
+            },
+            {
+              "phrase": "וַיָּמָת בַּעַל חָנָן וַיִּמְלֹךְ תַּחְתָּיו הֲדַד וְשֵׁם עִירוֹ פָּעִי",
+              "meaning": "Baal-hanan died; Hadad ruled after him and his city was Pai",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 51,
+          "text": "Hadad✨ also✨ died✨. Then✨ Edom's✨ chiefs✨ are✨ named✨, starting✨ with✨ Timnah✨, Aliah✨, and✨ Jetheth✨, no✨ cap✨: Hadad✨ die✨ Edom✨ chiefs✨ include✨ Timnah✨ Aliah✨ Jetheth✨. àwọn✨ olórí✨ Édómù✨ ni✨ Tímínà✨ Álìá✨ Jététì✨; Edoms✨ Fürsten✨ heißen✨ Timna✨ Alia✨ und✨ Jetet✨; וַיָּמָת✨ הֲדָד✨ וַיִּהְיוּ✨ אַלּוּפֵי✨ אֱדוֹם✨ אַלּוּף✨ תִּמְנָע✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Hadad die Edom chiefs include Timnah Aliah Jetheth",
+              "meaning": "Hadad died; Edom’s chiefs include Timnah, Aliah, Jetheth",
+              "language": "pcm"
+            },
+            {
+              "phrase": "àwọn olórí Édómù ni Tímínà Álìá Jététì",
+              "meaning": "Edom’s chiefs include Timnah, Aliah, Jetheth",
+              "language": "yo"
+            },
+            {
+              "phrase": "Edoms Fürsten heißen Timna Alia und Jetet",
+              "meaning": "Edom’s chiefs are named Timnah, Aliah, Jetheth",
+              "language": "de"
+            },
+            {
+              "phrase": "וַיָּמָת הֲדָד וַיִּהְיוּ אַלּוּפֵי אֱדוֹם אַלּוּף תִּמְנָע",
+              "meaning": "Hadad died; Edom’s chiefs included Timnah",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 52,
+          "text": "The✨ chiefs✨' names✨ continue✨, fam✨: Edom✨ chiefs✨ na✨ Aholibamah✨ Elah✨ Pinon✨. àwọn✨ olórí✨ ni✨ Áhólíbámà✨ Élà✨ Pínónì✨; die✨ Fürsten✨ heißen✨ Oholibama✨ Ela✨ und✨ Pinon✨; אַלּוּף✨ אָהֳלִיבָמָה✨ אַלּוּף✨ אֵלָה✨ אַלּוּף✨ פִּינֹן✨. Aholibamah✨, Elah✨, and✨ Pinon✨ lead✨ their✨ Edomite🌍 lines✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Edom chiefs na Aholibamah Elah Pinon",
+              "meaning": "Edom’s chiefs are Aholibamah, Elah, and Pinon",
+              "language": "pcm"
+            },
+            {
+              "phrase": "àwọn olórí ni Áhólíbámà Élà Pínónì",
+              "meaning": "the chiefs are Aholibamah, Elah, and Pinon",
+              "language": "yo"
+            },
+            {
+              "phrase": "die Fürsten heißen Oholibama Ela und Pinon",
+              "meaning": "the chiefs are named Oholibamah, Elah, and Pinon",
+              "language": "de"
+            },
+            {
+              "phrase": "אַלּוּף אָהֳלִיבָמָה אַלּוּף אֵלָה אַלּוּף פִּינֹן",
+              "meaning": "chief Oholibamah, chief Elah, chief Pinon",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 53,
+          "text": "More✨ Edomite🌍 chiefs✨ come✨ into✨ view✨, for✨ real✨: Edom✨ chiefs✨ na✨ Kenaz✨ Teman✨ Mibzar✨. àwọn✨ olórí✨ ni✨ Kénásì✨ Témánì✨ Míbísárì✨; die✨ Fürsten✨ heißen✨ Kenas✨ Teman✨ und✨ Mibsar✨; אַלּוּף✨ קְנַז✨ אַלּוּף✨ תֵּימָן✨ אַלּוּף✨ מִבְצָר✨. Kenaz✨, Teman✨, and✨ Mibzar✨ hold✨ their✨ places✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Edom chiefs na Kenaz Teman Mibzar",
+              "meaning": "Edom’s chiefs are Kenaz, Teman, and Mibzar",
+              "language": "pcm"
+            },
+            {
+              "phrase": "àwọn olórí ni Kénásì Témánì Míbísárì",
+              "meaning": "the chiefs are Kenaz, Teman, and Mibzar",
+              "language": "yo"
+            },
+            {
+              "phrase": "die Fürsten heißen Kenas Teman und Mibsar",
+              "meaning": "the chiefs are named Kenaz, Teman, and Mibzar",
+              "language": "de"
+            },
+            {
+              "phrase": "אַלּוּף קְנַז אַלּוּף תֵּימָן אַלּוּף מִבְצָר",
+              "meaning": "chief Kenaz, chief Teman, chief Mibzar",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 54,
+          "text": "The✨ Edomite🌍 chief✨ list✨ closes✨ with✨ Magdiel✨ and✨ Iram✨, no✨ cap✨: Magdiel✨ and✨ Iram✨ na✨ Edom✨ chiefs✨. Mágídíélì✨ àti✨ Írámù✨ ni✨ olórí✨ Édómù✨; Magdiel✨ und✨ Iram✨ sind🔥 Fürsten✨ von✨ Edom✨; אַלּוּף✨ מַגְדִּיאֵל✨ אַלּוּף✨ עִירָם✨ אֵלֶּה✨ אַלּוּפֵי✨ אֱדוֹם✨. These✨ are✨ the✨ chiefs✨ of✨ Edom✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "Magdiel and Iram na Edom chiefs",
+              "meaning": "Magdiel and Iram are Edom’s chiefs",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Mágídíélì àti Írámù ni olórí Édómù",
+              "meaning": "Magdiel and Iram are chiefs of Edom",
+              "language": "yo"
+            },
+            {
+              "phrase": "Magdiel und Iram sind Fürsten von Edom",
+              "meaning": "Magdiel and Iram are chiefs of Edom",
+              "language": "de"
+            },
+            {
+              "phrase": "אַלּוּף מַגְדִּיאֵל אַלּוּף עִירָם אֵלֶּה אַלּוּפֵי אֱדוֹם",
+              "meaning": "chief Magdiel, chief Iram; these are Edom’s chiefs",
+              "language": "he"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "sourceVerseCount": 55,
+      "verses": [
+        {
+          "number": 1,
+          "text": "Israel's🌍 sons🫶 begin✨ with✨ these✨ names✨ with✨ Reuben✨ and✨ Simeon✨; lẹ́yìn✨ náà✨ Léfì✨ àti✨ Júdà✨ Levi✨ and✨ Judah✨; danach✨ folgen✨ Issachar✨ und✨ Sebulon✨ Issachar✨ and✨ Zebulun✨. bnei✨ Yisrael🌍 hem✨ kulam✨ keeps✨ the✨ line✨ moving✨—les✨ premiers✨ fils✨ sont🫶 nommés✨. For✨ real✨, these✨ six✨ are✨ named✨ first💯.",
+          "hoverGlosses": [
+            {
+              "phrase": "begin with these names",
+              "meaning": "begin with these names",
+              "language": "pcm"
+            },
+            {
+              "phrase": "lẹ́yìn náà Léfì àti Júdà",
+              "meaning": "then Levi and Judah",
+              "language": "yo"
+            },
+            {
+              "phrase": "danach folgen Issachar und Sebulon",
+              "meaning": "then Issachar and Zebulun follow",
+              "language": "de"
+            },
+            {
+              "phrase": "bnei Yisrael hem kulam",
+              "meaning": "they are all sons of Israel",
+              "language": "he"
+            },
+            {
+              "phrase": "les premiers fils sont nommés",
+              "meaning": "the first sons are named",
+              "language": "fr"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "text": "The✨ next✨ names✨ continue✨ for✨ this✨ family🫶: Dan✨, Joseph✨, Benjamin✨; then✨ Náfútálì✨ Gádì✨ àti✨ Áṣérì✨ Naphtali✨, Gad✨, and✨ Asher✨. vollenden✨ hier✨ die✨ Söhneliste✨ closes✨ the✨ list✨; bnei✨ Yisrael🌍 shneim✨ asar✨ includes✨ all✨ twelve✨—aha✨ ha✨ zuru✨ iri✨ na✨ abụọ✨. No✨ cap✨, nobody✨ in✨ the✨ line✨ gets✨ skipped✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "continue for this family",
+              "meaning": "continue for this family",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Náfútálì Gádì àti Áṣérì",
+              "meaning": "Naphtali, Gad, and Asher",
+              "language": "yo"
+            },
+            {
+              "phrase": "vollenden hier die Söhneliste",
+              "meaning": "complete the sons list here",
+              "language": "de"
+            },
+            {
+              "phrase": "bnei Yisrael shneim asar",
+              "meaning": "Israel’s sons are twelve",
+              "language": "he"
+            },
+            {
+              "phrase": "aha ha zuru iri na abụọ",
+              "meaning": "their names total twelve",
+              "language": "ig"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "text": "Judah✨ get✨ three✨ sons🫶 there✨ Er✨, Onan✨, and✨ Shelah✨ by✨ ọmọbìnrin🫶 ará✨ Ṣúà✨ náà✨, the✨ Canaanite✨ daughter🫶 of✨ Shua✨. Er✨ was✨ Er✨ bekhor✨ Yehudah✨ hu✨ and✨ tat✨ Böses🔥 vor✨ Gott✨ before✨ the✨ LORD🙏; God🙏 killed✨ him✨—ɗansa✨ na✨ fari✨ ya✨ yi✨ mugunta✨. Seriously✨, the✨ firstborn's💯 evil🔥 mattered✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "get three sons there",
+              "meaning": "had three sons there",
+              "language": "pcm"
+            },
+            {
+              "phrase": "ọmọbìnrin ará Ṣúà náà",
+              "meaning": "that daughter of Shua",
+              "language": "yo"
+            },
+            {
+              "phrase": "Er bekhor Yehudah hu",
+              "meaning": "Er was Judah’s firstborn",
+              "language": "he"
+            },
+            {
+              "phrase": "tat Böses vor Gott",
+              "meaning": "did evil before God",
+              "language": "de"
+            },
+            {
+              "phrase": "ɗansa na fari ya yi mugunta",
+              "meaning": "his firstborn son did evil",
+              "language": "ha"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "text": "Judah's✨ daughter-in-law🫶 Tamar✨ born✨ two✨ more✨ sons🫶 Perez✨ and✨ Zerah✨. With✨ them✨, Judah✨ ọmọkùnrin🫶 márùn-ún✨ lapapọ̀✨ ni✨ in✨ all✨; waren🔥 es✨ genau✨ fünf✨ Söhne✨ fixes✨ that✨ total✨, Tamar✨ kallato✨ yaldah✨ shnayim✨ marks✨ the✨ family🫶—Judah✨ get✨ five✨ son🫶 total✨. For✨ real✨, he✨ had✨ five✨ sons🫶.",
+          "hoverGlosses": [
+            {
+              "phrase": "born two more sons",
+              "meaning": "bore two more sons",
+              "language": "pcm"
+            },
+            {
+              "phrase": "ọmọkùnrin márùn-ún lapapọ̀ ni",
+              "meaning": "were five sons altogether",
+              "language": "yo"
+            },
+            {
+              "phrase": "waren es genau fünf Söhne",
+              "meaning": "there were exactly five sons",
+              "language": "de"
+            },
+            {
+              "phrase": "Tamar kallato yaldah shnayim",
+              "meaning": "Tamar his daughter-in-law bore two",
+              "language": "he"
+            },
+            {
+              "phrase": "Judah get five son total",
+              "meaning": "Judah had five sons in total",
+              "language": "jam"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "text": "Perez's✨ branch✨ get✨ these✨ two✨ sons🫶 with✨ Hezron✨ and✨ Hamul✨. They✨ Hésírónì✨ àti✨ Hámúlù✨ ni✨ as✨ his✨ sons🫶, stehen✨ als✨ seine✨ Nachkommen✨ in✨ the✨ record✨; bnei✨ Peretz✨ shnayim✨ hem✨ keeps✨ the✨ pair✨ together✨—dos✨ hijos✨ de✨ Fares✨. For✨ real✨, those✨ are✨ the✨ two✨ names✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "get these two sons",
+              "meaning": "had these two sons",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Hésírónì àti Hámúlù ni",
+              "meaning": "they are Hezron and Hamul",
+              "language": "yo"
+            },
+            {
+              "phrase": "stehen als seine Nachkommen",
+              "meaning": "stand as his descendants",
+              "language": "de"
+            },
+            {
+              "phrase": "bnei Peretz shnayim hem",
+              "meaning": "Perez’s sons are two",
+              "language": "he"
+            },
+            {
+              "phrase": "dos hijos de Fares",
+              "meaning": "two sons of Perez",
+              "language": "es"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "text": "Zerah's✨ sons🫶 come✨ five✨ names✨ deep✨: Zimri✨, Ethan✨, Heman✨, Calcol✨, and✨ Dara✨. ọmọ🫶 márùn-ún✨ ni✨ wọ́n✨ names✨ stand✨ in✨ the✨ branch✨; zählt✨ hier✨ fünf✨ Söhne✨ confirms✨ the✨ count✨, and✨ bnei✨ Zerach✨ chamishah✨ kulam✨—wana✨ watano✨ kwa✨ jumla✨. For✨ real✨, five✨ in✨ all✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "come five names deep",
+              "meaning": "number five names",
+              "language": "pcm"
+            },
+            {
+              "phrase": "ọmọ márùn-ún ni wọ́n",
+              "meaning": "they were five sons",
+              "language": "yo"
+            },
+            {
+              "phrase": "zählt hier fünf Söhne",
+              "meaning": "counts five sons here",
+              "language": "de"
+            },
+            {
+              "phrase": "bnei Zerach chamishah kulam",
+              "meaning": "Zerah’s sons were five in all",
+              "language": "he"
+            },
+            {
+              "phrase": "wana watano kwa jumla",
+              "meaning": "five sons in all",
+              "language": "sw"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "text": "From✨ Carmi✨ came✨ get✨ son🫶 named✨ Achar✨ Achar✨, the✨ one✨ who✨ mú✨ ìdààmú✨ bá✨ Ísírẹ́lì✨ Israel🌍. He✨ griff✨ nach✨ dem✨ Gebannten✨ with✨ what✨ was✨ under✨ the✨ ban✨; Achar✨ okher✨ Yisrael🌍 hu✨ marks✨ the✨ trouble✨—il✨ troubla✨ tout✨ Israël✨. Seriously✨, his✨ transgression✨ harmed✨ the✨ nation✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "get son named Achar",
+              "meaning": "had a son named Achar",
+              "language": "pcm"
+            },
+            {
+              "phrase": "mú ìdààmú bá Ísírẹ́lì",
+              "meaning": "brought trouble on Israel",
+              "language": "yo"
+            },
+            {
+              "phrase": "griff nach dem Gebannten",
+              "meaning": "took what was under the ban",
+              "language": "de"
+            },
+            {
+              "phrase": "Achar okher Yisrael hu",
+              "meaning": "Achar was Israel’s troubler",
+              "language": "he"
+            },
+            {
+              "phrase": "il troubla tout Israël",
+              "meaning": "he troubled all Israel",
+              "language": "fr"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "text": "Ethan's✨ branch✨ get✨ son🫶 for✨ this✨ line✨ through✨ one✨ named✨ son🫶: Azariah✨. Ásáríà✨ ni✨ ọmọ🫶 rẹ̀✨ holds✨ that✨ relationship✨; steht✨ hier✨ als✨ einziger✨ Name✨ is✨ the✨ single🔥 name✨ here✨, and✨ ben✨ Eitan✨ Azaryah✨ hu✨—nwa✨ Itan✨ bụ✨ Azaraịa✨. For✨ real✨, Azariah✨ follows✨ Ethan✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "get son for this line",
+              "meaning": "had a son in this line",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Ásáríà ni ọmọ rẹ̀",
+              "meaning": "Azariah was his son",
+              "language": "yo"
+            },
+            {
+              "phrase": "steht hier als einziger Name",
+              "meaning": "stands here as the only name",
+              "language": "de"
+            },
+            {
+              "phrase": "ben Eitan Azaryah hu",
+              "meaning": "Azariah was Ethan’s son",
+              "language": "he"
+            },
+            {
+              "phrase": "nwa Itan bụ Azaraịa",
+              "meaning": "Ethan’s son was Azariah",
+              "language": "ig"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "text": "Hezron's✨ sons🫶 come✨ as✨ one✨ trio✨ into✨ three✨ names✨: Jerahmeel✨, Ram✨, and✨ Chelubai✨. They✨ ọmọ🫶 mẹ́ta✨ ni✨ wọ́n✨ in✨ his✨ house🕊️; gehören👀 alle✨ zu✨ Hezron✨ keeps✨ the✨ trio✨ together✨, and✨ bnei✨ Chetzron✨ shloshah✨ hem✨—yayan✨ Hezron✨ uku✨ ne✨. No✨ cap✨, that's✨ the✨ listed✨ branch✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "come as one trio",
+              "meaning": "appear as one group of three",
+              "language": "pcm"
+            },
+            {
+              "phrase": "ọmọ mẹ́ta ni wọ́n",
+              "meaning": "they were three sons",
+              "language": "yo"
+            },
+            {
+              "phrase": "gehören alle zu Hezron",
+              "meaning": "all belong to Hezron",
+              "language": "de"
+            },
+            {
+              "phrase": "bnei Chetzron shloshah hem",
+              "meaning": "Hezron’s sons are three",
+              "language": "he"
+            },
+            {
+              "phrase": "yayan Hezron uku ne",
+              "meaning": "Hezron’s sons are three",
+              "language": "ha"
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "text": "Ram✨ get✨ son🫶 named✨ Amminadab✨ Amminadab✨; then✨ Amminadab✨ bí✨ Náṣónì✨ lẹ́yìn✨ náà✨ Nahshon✨. Nahshon✨ führte✨ Judas✨ Stamm✨ als✨ Fürst✨ for✨ Judah's✨ children✨; Nachshon✨ nasi✨ benei✨ Yehudah✨ marks✨ his✨ place✨—Nahshon✨ lead✨ Judah✨ people🫶. For✨ real✨, he✨ was✨ their✨ prince✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "get son named Amminadab",
+              "meaning": "fathered a son named Amminadab",
+              "language": "pcm"
+            },
+            {
+              "phrase": "bí Náṣónì lẹ́yìn náà",
+              "meaning": "then fathered Nahshon",
+              "language": "yo"
+            },
+            {
+              "phrase": "führte Judas Stamm als Fürst",
+              "meaning": "led Judah’s tribe as prince",
+              "language": "de"
+            },
+            {
+              "phrase": "Nachshon nasi benei Yehudah",
+              "meaning": "Nahshon was prince of Judah’s children",
+              "language": "he"
+            },
+            {
+              "phrase": "Nahshon lead Judah people",
+              "meaning": "Nahshon led Judah’s people",
+              "language": "jam"
+            }
+          ]
+        },
+        {
+          "number": 11,
+          "text": "Nahshon✨ get✨ Salma✨ for✨ son🫶 Salma✨; then✨ Salma✨ bí✨ Bóásì✨ lẹ́yìn✨ náà✨ Boaz✨. The✨ line✨ führt✨ weiter✨ zur✨ nächsten✨ Generation✨ through✨ those✨ two✨ births✨, and✨ Nachshon✨ Salma✨ Boaz✨ hadorot✨—la✨ lignée✨ continue✨ ainsi✨. For✨ real✨, father✨ follows✨ father✨ here✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "get Salma for son",
+              "meaning": "had Salma as a son",
+              "language": "pcm"
+            },
+            {
+              "phrase": "bí Bóásì lẹ́yìn náà",
+              "meaning": "then fathered Boaz",
+              "language": "yo"
+            },
+            {
+              "phrase": "führt weiter zur nächsten Generation",
+              "meaning": "continues to the next generation",
+              "language": "de"
+            },
+            {
+              "phrase": "Nachshon Salma Boaz hadorot",
+              "meaning": "Nahshon, Salma, Boaz are generations",
+              "language": "he"
+            },
+            {
+              "phrase": "la lignée continue ainsi",
+              "meaning": "the line continues this way",
+              "language": "fr"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "Boaz✨ get✨ Obed✨ for✨ son🫶 Obed✨; Obed✨ bí✨ Jésì✨ lẹ́yìn✨ náà✨ Jesse✨. führt✨ durch✨ zwei✨ Generationen✨ runs✨ from✨ one✨ father✨ to✨ the✨ next✨; Boaz✨ Oved✨ Yishai✨ hadorot✨ holds✨ the✨ sequence✨—ọgbọ✨ ọzọ✨ sochiri✨ ebe✨ ahụ✨. For✨ real✨, Jesse✨ enters✨ the✨ family🫶 line✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "get Obed for son",
+              "meaning": "had Obed as a son",
+              "language": "pcm"
+            },
+            {
+              "phrase": "bí Jésì lẹ́yìn náà",
+              "meaning": "then fathered Jesse",
+              "language": "yo"
+            },
+            {
+              "phrase": "führt durch zwei Generationen",
+              "meaning": "runs through two generations",
+              "language": "de"
+            },
+            {
+              "phrase": "Boaz Oved Yishai hadorot",
+              "meaning": "Boaz, Obed, Jesse are generations",
+              "language": "he"
+            },
+            {
+              "phrase": "ọgbọ ọzọ sochiri ebe ahụ",
+              "meaning": "another generation followed there",
+              "language": "ig"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "Jesse's✨ sons🫶 start✨ with✨ Eliab✨ first💯 with✨ firstborn💯 Eliab✨, Ábínádábù✨ ni✨ ọmọ🫶 ẹlẹ́ẹ̀kejì✨ Abinadab✨ second💯, and✨ Schimma✨ stand✨ an✨ dritter✨ Stelle✨ Shimma✨ third💯. Yishai✨ banav✨ rishon✨ sheni✨ shlishi✨ keeps✨ their✨ order✨ exact✨—na✨ fari✨ na✨ biyu✨ na✨ uku✨. For✨ real✨, the✨ birth✨ order✨ matters✨ here✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "start with Eliab first",
+              "meaning": "start with Eliab first",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Ábínádábù ni ọmọ ẹlẹ́ẹ̀kejì",
+              "meaning": "Abinadab was the second son",
+              "language": "yo"
+            },
+            {
+              "phrase": "Schimma stand an dritter Stelle",
+              "meaning": "Shimma stood in third place",
+              "language": "de"
+            },
+            {
+              "phrase": "Yishai banav rishon sheni shlishi",
+              "meaning": "Jesse’s sons first, second, third",
+              "language": "he"
+            },
+            {
+              "phrase": "na fari na biyu na uku",
+              "meaning": "first, second, and third",
+              "language": "ha"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "Jesse's✨ list✨ keep✨ moving✨ in✨ order✨: Nethaneel✨ ni✨ ọmọ🫶 kẹrin✨ náà✨ and✨ Raddai✨ steht✨ an✨ fünfter✨ Stelle✨. revii✨ vaChamishi✨ leYishai✨ hem✨ keeps✨ the✨ places✨ fourth✨ and✨ fifth✨—di✨ fourth✨ an✨ fifth✨ sons🫶. For✨ real✨, the✨ count✨ continues✨ without✨ a✨ jump✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "keep moving in order",
+              "meaning": "keeps moving in order",
+              "language": "pcm"
+            },
+            {
+              "phrase": "ni ọmọ kẹrin náà",
+              "meaning": "is the fourth son",
+              "language": "yo"
+            },
+            {
+              "phrase": "steht an fünfter Stelle",
+              "meaning": "stands in fifth place",
+              "language": "de"
+            },
+            {
+              "phrase": "revii vaChamishi leYishai hem",
+              "meaning": "they are Jesse’s fourth and fifth",
+              "language": "he"
+            },
+            {
+              "phrase": "di fourth an fifth sons",
+              "meaning": "the fourth and fifth sons",
+              "language": "jam"
+            }
+          ]
+        },
+        {
+          "number": 15,
+          "text": "Then✨ Ozem✨ take✨ the✨ sixth✨ place✨ and✨ David✨ ni✨ ọmọ🫶 keje✨ náà✨ in✨ Jesse's✨ line✨. schließt✨ die✨ Liste✨ als✨ Siebter✨ completes✨ the✨ count✨; David✨ hashvii✨ leYishai✨ hu✨ names✨ the✨ seventh💯—David✨ est✨ le✨ septième✨. For✨ real✨, David✨ is✨ listed✨ seventh💯.",
+          "hoverGlosses": [
+            {
+              "phrase": "take the sixth place",
+              "meaning": "takes the sixth place",
+              "language": "pcm"
+            },
+            {
+              "phrase": "ni ọmọ keje náà",
+              "meaning": "is the seventh son",
+              "language": "yo"
+            },
+            {
+              "phrase": "schließt die Liste als Siebter",
+              "meaning": "closes the list as seventh",
+              "language": "de"
+            },
+            {
+              "phrase": "David hashvii leYishai hu",
+              "meaning": "David is Jesse’s seventh",
+              "language": "he"
+            },
+            {
+              "phrase": "David est le septième",
+              "meaning": "David is the seventh",
+              "language": "fr"
+            }
+          ]
+        },
+        {
+          "number": 16,
+          "text": "Jesse's✨ daughters🫶 get✨ two✨ daughters🫶 named✨ Zeruiah✨ and✨ Abigail✨. Zeruiah✨ bí✨ àwọn✨ mẹ́tẹ̀ẹ̀ta✨ yìí✨ Abishai✨, Joab✨, and✨ Asahel✨; hatte✨ genau✨ drei✨ Söhne✨ sons🫶 in✨ all✨. Tzeruyah✨ em✨ Avishai✨ Yoav✨ Asael✨ keeps✨ their✨ mother✨ clear✨—ụmụ✨ nwoke✨ atọ✨ ka✨ ọ✨ mụrụ✨. For✨ real✨, three✨ sons🫶 came✨ from✨ Zeruiah✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "get two daughters named",
+              "meaning": "had two named daughters",
+              "language": "pcm"
+            },
+            {
+              "phrase": "bí àwọn mẹ́tẹ̀ẹ̀ta yìí",
+              "meaning": "bore these three",
+              "language": "yo"
+            },
+            {
+              "phrase": "hatte genau drei Söhne",
+              "meaning": "had exactly three sons",
+              "language": "de"
+            },
+            {
+              "phrase": "Tzeruyah em Avishai Yoav Asael",
+              "meaning": "Zeruiah was mother of Abishai, Joab, Asahel",
+              "language": "he"
+            },
+            {
+              "phrase": "ụmụ nwoke atọ ka ọ mụrụ",
+              "meaning": "she bore three sons",
+              "language": "ig"
+            }
+          ]
+        },
+        {
+          "number": 17,
+          "text": "Abigail✨ born✨ son🫶 named✨ Amasa✨ Amasa✨, and✨ his✨ father✨ Jẹ́tẹ́rì✨ ará✨ Íṣímáẹ́lì✨ ni✨: Jether✨ the✨ Ishmaelite👀. stammte✨ aus✨ dieser✨ Ehe✨ was✨ Amasa's✨ origin✨; Yeter✨ haYishmeeli✨ avi✨ Amasa✨ keeps✨ the✨ father✨ named✨—uban✨ Amasa✨ shi✨ ne✨ Jether✨. For✨ real✨, that✨ is✨ the✨ line✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "born son named Amasa",
+              "meaning": "bore a son named Amasa",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Jẹ́tẹ́rì ará Íṣímáẹ́lì ni",
+              "meaning": "was Jether the Ishmaelite",
+              "language": "yo"
+            },
+            {
+              "phrase": "stammte aus dieser Ehe",
+              "meaning": "came from this union",
+              "language": "de"
+            },
+            {
+              "phrase": "Yeter haYishmeeli avi Amasa",
+              "meaning": "Jether the Ishmaelite was Amasa’s father",
+              "language": "he"
+            },
+            {
+              "phrase": "uban Amasa shi ne Jether",
+              "meaning": "Amasa’s father was Jether",
+              "language": "ha"
+            }
+          ]
+        },
+        {
+          "number": 18,
+          "text": "Caleb✨ son🫶 of✨ Hezron✨ get✨ children✨ for✨ family🫶 children✨ through✨ his✨ wife✨ Azubah✨ and✨ Jerioth✨. The✨ sons🫶 Jẹ́ṣérì✨ Ṣóbábù✨ àti✨ Ádónì✨: Jesher✨, Shobab✨, and✨ Ardon✨. nennt✨ diese✨ drei✨ Söhne✨ records✨ all✨ three✨; Kalev✨ ben✨ Chetzron✨ hu✨ identifies✨ Caleb's✨ branch✨—three✨ son🫶 in✨ Caleb✨ line✨. For✨ real✨, keep✨ both✨ women✨ named✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "get children for family",
+              "meaning": "had children in his family",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Jẹ́ṣérì Ṣóbábù àti Ádónì",
+              "meaning": "Jesher, Shobab, and Ardon",
+              "language": "yo"
+            },
+            {
+              "phrase": "nennt diese drei Söhne",
+              "meaning": "names these three sons",
+              "language": "de"
+            },
+            {
+              "phrase": "Kalev ben Chetzron hu",
+              "meaning": "Caleb was son of Hezron",
+              "language": "he"
+            },
+            {
+              "phrase": "three son in Caleb line",
+              "meaning": "three sons in Caleb’s line",
+              "language": "jam"
+            }
+          ]
+        },
+        {
+          "number": 19,
+          "text": "After✨ Azubah✨ die✨ and✨ leave✨ him✨, Caleb✨ fẹ́✨ Ẹ́fírátì✨ lẹ́yìn✨ náà✨ Ephrath✨. She✨ gebar✨ ihm✨ den✨ Hur✨ Hur✨, and✨ Efrat✨ yaldah✨ et✨ Chur✨ keeps✨ the✨ new✨ marriage✨ in✨ order✨—elle✨ lui✨ donna✨ un✨ fils✨. For✨ real✨, Hur✨ was✨ born✨ to✨ Ephrath✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "die and leave him",
+              "meaning": "died and left him",
+              "language": "pcm"
+            },
+            {
+              "phrase": "fẹ́ Ẹ́fírátì lẹ́yìn náà",
+              "meaning": "then married Ephrath",
+              "language": "yo"
+            },
+            {
+              "phrase": "gebar ihm den Hur",
+              "meaning": "bore Hur to him",
+              "language": "de"
+            },
+            {
+              "phrase": "Efrat yaldah et Chur",
+              "meaning": "Ephrath bore Hur",
+              "language": "he"
+            },
+            {
+              "phrase": "elle lui donna un fils",
+              "meaning": "she bore him a son",
+              "language": "fr"
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "text": "Hur✨ get✨ Uri✨ for✨ son🫶 Uri✨, then✨ Uri✨ bí✨ Bẹsalẹ́lì✨ lẹ́yìn✨ náà✨ Bezalel✨. führt✨ zwei✨ Generationen✨ weiter✨ moves✨ down✨ two✨ generations✨; Chur✨ Uri✨ Betzalel✨ hadorot✨ holds✨ that✨ order✨—ọgbọ✨ atọ✨ dị✨ n✨ usoro✨ a✨. For✨ real✨, father✨ then✨ son🫶 then✨ grandson🫶.",
+          "hoverGlosses": [
+            {
+              "phrase": "get Uri for son",
+              "meaning": "had Uri as a son",
+              "language": "pcm"
+            },
+            {
+              "phrase": "bí Bẹsalẹ́lì lẹ́yìn náà",
+              "meaning": "then fathered Bezalel",
+              "language": "yo"
+            },
+            {
+              "phrase": "führt zwei Generationen weiter",
+              "meaning": "runs two generations further",
+              "language": "de"
+            },
+            {
+              "phrase": "Chur Uri Betzalel hadorot",
+              "meaning": "Hur, Uri, Bezalel are generations",
+              "language": "he"
+            },
+            {
+              "phrase": "ọgbọ atọ dị n usoro a",
+              "meaning": "three generations are in this sequence",
+              "language": "ig"
+            }
+          ]
+        },
+        {
+          "number": 21,
+          "text": "Later✨, Hezron✨ marry✨ Machir✨ daughter🫶 then✨ daughter🫶 of✨ Machir✨, Gilead's✨ father✨, at✨ ọmọ🫶 ọdún✨ ọgọ́ta✨ ni✨. She✨ gebar✨ ihm✨ den✨ Segub✨ Segub✨; Seguv✨ ben✨ Chetzron✨ hu✨ names✨ the✨ marriage's✨ son🫶. For✨ real✨, Hezron✨ was✨ sixty✨ when✨ he✨ married✨ her✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "marry Machir daughter then",
+              "meaning": "later married Machir’s daughter",
+              "language": "pcm"
+            },
+            {
+              "phrase": "ọmọ ọdún ọgọ́ta ni",
+              "meaning": "was sixty years old",
+              "language": "yo"
+            },
+            {
+              "phrase": "gebar ihm den Segub",
+              "meaning": "bore Segub to him",
+              "language": "de"
+            },
+            {
+              "phrase": "Seguv ben Chetzron hu",
+              "meaning": "Segub was Hezron’s son",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 22,
+          "text": "Segub✨ get✨ Jair✨ for✨ son🫶 Jair✨, who✨ ní✨ ìlú🌍 mẹ́tàlélógún✨ níbẹ̀✨ twenty-three✨ towns✨ in✨ Gilead✨. lagen✨ alle✨ in✨ Gilead✨ marks✨ his✨ holdings✨; Yair✨ ben✨ Seguv✨ hu✨ keeps✨ Jair✨ in✨ the✨ family🫶 line✨. No✨ cap✨, the✨ count✨ is✨ twenty-three✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "get Jair for son",
+              "meaning": "had Jair as a son",
+              "language": "pcm"
+            },
+            {
+              "phrase": "ní ìlú mẹ́tàlélógún níbẹ̀",
+              "meaning": "had twenty-three towns there",
+              "language": "yo"
+            },
+            {
+              "phrase": "lagen alle in Gilead",
+              "meaning": "all lay in Gilead",
+              "language": "de"
+            },
+            {
+              "phrase": "Yair ben Seguv hu",
+              "meaning": "Jair was Segub’s son",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 23,
+          "text": "Then✨ Geshur✨ and✨ Aram✨ take✨ those✨ settlements✨ away✨ Jair's✨ towns✨ from✨ them✨, with✨ Kenath✨ and✨ its✨ villages✨—ìlú🌍 ọgọ́ta✨ ni✨ lapapọ̀✨ cities✨ in✨ all✨. gehörten✨ Machirs✨ Söhnen✨ ursprünglich✨ belonged✨ to✨ Machir's✨ sons🫶, and✨ Machir✨ avi✨ Gilad✨ hu✨ ties✨ them✨ to✨ Gilead✨. Seriously✨, the✨ holdings✨ changed✨ hands✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "take those settlements away",
+              "meaning": "took those settlements away",
+              "language": "pcm"
+            },
+            {
+              "phrase": "ìlú ọgọ́ta ni lapapọ̀",
+              "meaning": "were sixty towns altogether",
+              "language": "yo"
+            },
+            {
+              "phrase": "gehörten Machirs Söhnen ursprünglich",
+              "meaning": "originally belonged to Machir’s sons",
+              "language": "de"
+            },
+            {
+              "phrase": "Machir avi Gilad hu",
+              "meaning": "Machir was father of Gilead",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 24,
+          "text": "After✨ Hezron✨ die✨ in✨ that✨ place✨ at✨ Caleb-Ephrathah✨, his✨ wife✨ Abiah✨ bí✨ Áṣúrì✨ lẹ́yìn✨ náà✨ Ashur✨. Ashur✨ wurde✨ Stammvater✨ von✨ Tekoa✨ of✨ Tekoa✨; Aviyah✨ eshet✨ Chetzron✨ yaldah✨ keeps✨ mother✨ and✨ son🫶 linked✨. For✨ real✨, the✨ birth✨ is✨ recorded✨ after✨ Hezron's✨ death✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "die in that place",
+              "meaning": "died in that place",
+              "language": "pcm"
+            },
+            {
+              "phrase": "bí Áṣúrì lẹ́yìn náà",
+              "meaning": "then bore Ashur",
+              "language": "yo"
+            },
+            {
+              "phrase": "wurde Stammvater von Tekoa",
+              "meaning": "became father of Tekoa",
+              "language": "de"
+            },
+            {
+              "phrase": "Aviyah eshet Chetzron yaldah",
+              "meaning": "Abiah wife of Hezron bore a child",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 25,
+          "text": "Jerahmeel✨, Hezron's✨ firstborn💯, get✨ Ram✨ for✨ firstborn💯 Ram✨ as✨ his✨ firstborn💯; then✨ Bunah✨, Oren✨, Ozem✨, and✨ Ahijah✨. àwọn✨ mẹ́rin✨ mìíràn✨ náà✨ names✨ follow✨ him✨; nennt✨ insgesamt✨ fünf✨ Söhne✨ lists✨ five✨, and✨ Yerachmeel✨ bekhor✨ Chetzron✨ hu✨ anchors✨ the✨ branch✨. For✨ real✨, this✨ is✨ Jerahmeel's✨ family🫶.",
+          "hoverGlosses": [
+            {
+              "phrase": "get Ram for firstborn",
+              "meaning": "had Ram as firstborn",
+              "language": "pcm"
+            },
+            {
+              "phrase": "àwọn mẹ́rin mìíràn náà",
+              "meaning": "the other four as well",
+              "language": "yo"
+            },
+            {
+              "phrase": "nennt insgesamt fünf Söhne",
+              "meaning": "names five sons in all",
+              "language": "de"
+            },
+            {
+              "phrase": "Yerachmeel bekhor Chetzron hu",
+              "meaning": "Jerahmeel was Hezron’s firstborn",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 26,
+          "text": "Jerahmeel✨ get✨ another✨ wife✨ named✨ another✨ wife✨, Atarah✨. She✨ bí✨ Ọ́námù✨ fún✨ un✨ Onam✨; war🔥 dessen✨ eigene✨ Mutter✨ identifies✨ her✨ as✨ his✨ mother✨, Atarah✨ em✨ Onam✨ hi✨ keeps✨ the✨ relationship✨ clear✨. For✨ real✨, Atarah✨ is✨ named✨ separately✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "get another wife named",
+              "meaning": "had another named wife",
+              "language": "pcm"
+            },
+            {
+              "phrase": "bí Ọ́námù fún un",
+              "meaning": "bore Onam for him",
+              "language": "yo"
+            },
+            {
+              "phrase": "war dessen eigene Mutter",
+              "meaning": "was his own mother",
+              "language": "de"
+            },
+            {
+              "phrase": "Atarah em Onam hi",
+              "meaning": "Atarah was Onam’s mother",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 27,
+          "text": "Ram✨, Jerahmeel's✨ firstborn💯, get✨ these✨ three✨ sons🫶 Maaz✨, Jamin✨, and✨ Eker✨. Máásì✨ Jámínì✨ àti✨ Ẹ́kérì✨ names✨ sit✨ in✨ his✨ branch✨; zählt✨ hier✨ drei✨ Nachkommen✨ counts✨ the✨ sons🫶, and✨ Ram✨ bekhor✨ Yerachmeel✨ hu✨ identifies✨ Ram✨. For✨ real✨, three✨ are✨ listed✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "get these three sons",
+              "meaning": "had these three sons",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Máásì Jámínì àti Ẹ́kérì",
+              "meaning": "Maaz, Jamin, and Eker",
+              "language": "yo"
+            },
+            {
+              "phrase": "zählt hier drei Nachkommen",
+              "meaning": "counts three descendants here",
+              "language": "de"
+            },
+            {
+              "phrase": "Ram bekhor Yerachmeel hu",
+              "meaning": "Ram was Jerahmeel’s firstborn",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 28,
+          "text": "Onam's✨ sons🫶 start✨ with✨ two✨ sons🫶 Shammai✨ and✨ Jada✨; Shammai✨ then✨ bí✨ Nádábù✨ àti✨ Ábíṣúrì✨ Nadab✨ and✨ Abishur✨. führt✨ in✨ zwei✨ Zweige✨ crosses✨ two✨ generations✨; Onam✨ holid✨ Shammai✨ veYada✨ keeps✨ both✨ father-son🫶 links✨. For✨ real✨, the✨ branches✨ split✨ here✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "start with two sons",
+              "meaning": "start with two sons",
+              "language": "pcm"
+            },
+            {
+              "phrase": "bí Nádábù àti Ábíṣúrì",
+              "meaning": "fathered Nadab and Abishur",
+              "language": "yo"
+            },
+            {
+              "phrase": "führt in zwei Zweige",
+              "meaning": "leads into two branches",
+              "language": "de"
+            },
+            {
+              "phrase": "Onam holid Shammai veYada",
+              "meaning": "Onam fathered Shammai and Jada",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 29,
+          "text": "Abishur's✨ wife✨ get✨ wife✨ named✨ Abihail✨ Abihail✨. She✨ bí✨ Ábánì✨ àti✨ Mólídì✨ Ahban✨ and✨ Molid✨; waren🔥 ihre✨ beiden✨ Söhne✨ names✨ their✨ sons🫶, and✨ Avichayil✨ em✨ Achban✨ Molid✨ keeps✨ the✨ mother✨ in✨ the✨ record✨. No✨ cap✨, both✨ children✨ are✨ named✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "get wife named Abihail",
+              "meaning": "had a wife named Abihail",
+              "language": "pcm"
+            },
+            {
+              "phrase": "bí Ábánì àti Mólídì",
+              "meaning": "bore Ahban and Molid",
+              "language": "yo"
+            },
+            {
+              "phrase": "waren ihre beiden Söhne",
+              "meaning": "were her two sons",
+              "language": "de"
+            },
+            {
+              "phrase": "Avichayil em Achban Molid",
+              "meaning": "Abihail was mother of Ahban and Molid",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 30,
+          "text": "Nadab✨ get✨ two✨ sons🫶 there✨ Seled✨ and✨ Appaim✨, but✨ Seled✨ kú✨ láì✨ bí✨ ọmọ🫶. endete✨ ohne✨ eigene✨ Kinder✨ stops✨ on✨ that✨ side✨; bnei✨ Nadav✨ Seled✨ Appayim✨ names✨ the✨ two✨ sons🫶. Seriously✨, Seled✨ died✨ without✨ children✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "get two sons there",
+              "meaning": "had two sons there",
+              "language": "pcm"
+            },
+            {
+              "phrase": "kú láì bí ọmọ",
+              "meaning": "died without having children",
+              "language": "yo"
+            },
+            {
+              "phrase": "endete ohne eigene Kinder",
+              "meaning": "ended without his own children",
+              "language": "de"
+            },
+            {
+              "phrase": "bnei Nadav Seled Appayim",
+              "meaning": "Nadab’s sons were Seled and Appaim",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 31,
+          "text": "Appaim✨ get✨ Ishi✨ for✨ son🫶 Ishi✨; Ishi✨ bí✨ Ṣéṣánì✨ lẹ́yìn✨ náà✨ Sheshan✨; Sheshan's✨ child✨ hieß✨ schließlich✨ Ahlai✨ dort✨ Ahlai✨. Appayim✨ Yishi✨ Sheshan✨ Achlai✨ keeps✨ the✨ chain✨ ordered✨. For✨ real✨, each✨ generation✨ is✨ named✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "get Ishi for son",
+              "meaning": "had Ishi as a son",
+              "language": "pcm"
+            },
+            {
+              "phrase": "bí Ṣéṣánì lẹ́yìn náà",
+              "meaning": "then fathered Sheshan",
+              "language": "yo"
+            },
+            {
+              "phrase": "hieß schließlich Ahlai dort",
+              "meaning": "was finally called Ahlai there",
+              "language": "de"
+            },
+            {
+              "phrase": "Appayim Yishi Sheshan Achlai",
+              "meaning": "Appaim, Ishi, Sheshan, Ahlai",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 32,
+          "text": "Jada✨, Shammai's✨ brother🫶, get✨ Jether✨ and✨ Jonathan✨ Jether✨ and✨ Jonathan✨. Jether✨ kú✨ láì✨ bí✨ ọmọ🫶 without✨ children✨, so✨ endet✨ dieser✨ Zweig✨ hier✨ ends✨ there✨; Yada✨ achi✨ Shammai✨ hu✨ identifies✨ the✨ two✨ brothers🫶' line✨. Seriously✨, one✨ branch✨ stops✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "get Jether and Jonathan",
+              "meaning": "had Jether and Jonathan",
+              "language": "pcm"
+            },
+            {
+              "phrase": "kú láì bí ọmọ",
+              "meaning": "died without having children",
+              "language": "yo"
+            },
+            {
+              "phrase": "endet dieser Zweig hier",
+              "meaning": "this branch ends here",
+              "language": "de"
+            },
+            {
+              "phrase": "Yada achi Shammai hu",
+              "meaning": "Jada was Shammai’s brother",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 33,
+          "text": "Jonathan✨ get✨ two✨ sons🫶 named✨ Peleth✨ and✨ Zaza✨. mọ́💯 ẹbí🫶 Jèráméélì✨ náà✨ belong✨ to✨ Jerahmeel's✨ wider✨ family🫶; sind🔥 Pelet✨ und✨ Sasa✨ confirms✨ the✨ two✨ names✨, bnei✨ Yerachmeel✨ hem✨ kulam✨ closes✨ this✨ branch✨. For✨ real✨, the✨ line✨ is✨ still✨ Jerahmeel's✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "get two sons named",
+              "meaning": "had two named sons",
+              "language": "pcm"
+            },
+            {
+              "phrase": "mọ́ ẹbí Jèráméélì náà",
+              "meaning": "belong to Jerahmeel’s family",
+              "language": "yo"
+            },
+            {
+              "phrase": "sind Pelet und Sasa",
+              "meaning": "are Peleth and Zaza",
+              "language": "de"
+            },
+            {
+              "phrase": "bnei Yerachmeel hem kulam",
+              "meaning": "all are descendants of Jerahmeel",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 34,
+          "text": "Sheshan✨ no✨ get✨ any✨ sons🫶 sons🫶, only✨ daughters🫶. He✨ also✨ ní✨ ìránṣẹ́✨ ará✨ Íjíbítì✨ from✨ Egypt✨ named✨ Jarha✨; hieß✨ mit✨ Namen✨ Jarha✨ describes✨ the✨ servant🫶, Yarcha✨ eved✨ Mitzri✨ hu✨ keeps✨ his✨ name✨. For✨ real✨, the✨ family🫶 line✨ takes✨ an✨ unusual✨ turn✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "no get any sons",
+              "meaning": "had no sons",
+              "language": "pcm"
+            },
+            {
+              "phrase": "ní ìránṣẹ́ ará Íjíbítì",
+              "meaning": "had an Egyptian servant",
+              "language": "yo"
+            },
+            {
+              "phrase": "hieß mit Namen Jarha",
+              "meaning": "was named Jarha",
+              "language": "de"
+            },
+            {
+              "phrase": "Yarcha eved Mitzri hu",
+              "meaning": "Jarha was an Egyptian servant",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 35,
+          "text": "Sheshan✨ give✨ daughter🫶 for✨ marriage✨ his✨ daughter🫶 to✨ Jarha✨, his✨ servant🫶, as✨ wife✨. She✨ bí✨ Átáyì✨ fún✨ un✨ Attai✨; verband✨ diese✨ beiden✨ Familien✨ joins✨ the✨ household🕊️, and✨ Atai✨ ben✨ Yarcha✨ hu✨ records✨ the✨ child✨. For✨ real✨, this✨ marriage✨ carried✨ the✨ line✨ forward🔥.",
+          "hoverGlosses": [
+            {
+              "phrase": "give daughter for marriage",
+              "meaning": "gave his daughter in marriage",
+              "language": "pcm"
+            },
+            {
+              "phrase": "bí Átáyì fún un",
+              "meaning": "bore Attai for him",
+              "language": "yo"
+            },
+            {
+              "phrase": "verband diese beiden Familien",
+              "meaning": "joined these two households",
+              "language": "de"
+            },
+            {
+              "phrase": "Atai ben Yarcha hu",
+              "meaning": "Attai was Jarha’s son",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 36,
+          "text": "Attai✨ get✨ Nathan✨ for✨ son🫶 Nathan✨; Nathan✨ bí✨ Sábádì✨ lẹ́yìn✨ náà✨ Zabad✨. führt✨ zwei✨ Generationen✨ weiter✨ moves✨ through✨ two✨ births✨, and✨ Atai✨ Natan✨ Zavad✨ hadorot✨ preserves✨ the✨ order✨. For✨ real✨, the✨ line✨ keeps✨ going✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "get Nathan for son",
+              "meaning": "had Nathan as a son",
+              "language": "pcm"
+            },
+            {
+              "phrase": "bí Sábádì lẹ́yìn náà",
+              "meaning": "then fathered Zabad",
+              "language": "yo"
+            },
+            {
+              "phrase": "führt zwei Generationen weiter",
+              "meaning": "runs two generations further",
+              "language": "de"
+            },
+            {
+              "phrase": "Atai Natan Zavad hadorot",
+              "meaning": "Attai, Nathan, Zabad are generations",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 37,
+          "text": "Zabad✨ get✨ Ephlal✨ for✨ son🫶 Ephlal✨; Ephlal✨ bí✨ Óbédì✨ lẹ́yìn✨ náà✨ Obed✨. zieht✨ die✨ Linie✨ bis✨ Obed✨ links✨ the✨ two✨ generations✨, and✨ Zavad✨ Eflal✨ Oved✨ hadorot✨ follows✨ the✨ sequence✨. For✨ real✨, the✨ names✨ stay✨ in✨ order✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "get Ephlal for son",
+              "meaning": "had Ephlal as a son",
+              "language": "pcm"
+            },
+            {
+              "phrase": "bí Óbédì lẹ́yìn náà",
+              "meaning": "then fathered Obed",
+              "language": "yo"
+            },
+            {
+              "phrase": "zieht die Linie bis Obed",
+              "meaning": "carries the line to Obed",
+              "language": "de"
+            },
+            {
+              "phrase": "Zavad Eflal Oved hadorot",
+              "meaning": "Zabad, Ephlal, Obed are generations",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 38,
+          "text": "Obed✨ get✨ Jehu✨ for✨ son🫶 Jehu✨; Jehu✨ bí✨ Ásáríà✨ lẹ́yìn✨ náà✨ Azariah✨. verbindet✨ hier✨ Vater✨ und✨ Sohn🫶 carries✨ the✨ branch✨ ahead✨, and✨ Oved✨ Yehu✨ Azaryah✨ hadorot✨ keeps✨ the✨ chain✨ linked✨. For✨ real✨, it✨ moves✨ father✨ to✨ son🫶.",
+          "hoverGlosses": [
+            {
+              "phrase": "get Jehu for son",
+              "meaning": "had Jehu as a son",
+              "language": "pcm"
+            },
+            {
+              "phrase": "bí Ásáríà lẹ́yìn náà",
+              "meaning": "then fathered Azariah",
+              "language": "yo"
+            },
+            {
+              "phrase": "verbindet hier Vater und Sohn",
+              "meaning": "links father and son here",
+              "language": "de"
+            },
+            {
+              "phrase": "Oved Yehu Azaryah hadorot",
+              "meaning": "Obed, Jehu, Azariah are generations",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 39,
+          "text": "Azariah✨ get✨ Helez✨ for✨ son🫶 Helez✨; Helez✨ bí✨ Élíásà✨ lẹ́yìn✨ náà✨ Eleasah✨. führt✨ zwei✨ Generationen✨ weiter✨ marks✨ another✨ pair✨ of✨ births✨, and✨ Azaryah✨ Cheletz✨ Eleasah✨ hadorot✨ keeps✨ the✨ order✨. For✨ real✨, this✨ branch✨ continues✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "get Helez for son",
+              "meaning": "had Helez as a son",
+              "language": "pcm"
+            },
+            {
+              "phrase": "bí Élíásà lẹ́yìn náà",
+              "meaning": "then fathered Eleasah",
+              "language": "yo"
+            },
+            {
+              "phrase": "führt zwei Generationen weiter",
+              "meaning": "runs two generations further",
+              "language": "de"
+            },
+            {
+              "phrase": "Azaryah Cheletz Eleasah hadorot",
+              "meaning": "Azariah, Helez, Eleasah are generations",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 40,
+          "text": "Eleasah✨ get✨ Sisamai✨ for✨ son🫶 Sisamai✨; Sisamai✨ bí✨ Ṣálúmù✨ lẹ́yìn✨ náà✨ Shallum✨. setzt✨ die✨ Vaterlinie✨ fort✨ continues✨ the✨ father-son🫶 path✨, and✨ Eleasah✨ Sisamai✨ Shallum✨ hadorot✨ keeps✨ each✨ step✨. For✨ real✨, the✨ family🫶 line✨ advances✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "get Sisamai for son",
+              "meaning": "had Sisamai as a son",
+              "language": "pcm"
+            },
+            {
+              "phrase": "bí Ṣálúmù lẹ́yìn náà",
+              "meaning": "then fathered Shallum",
+              "language": "yo"
+            },
+            {
+              "phrase": "setzt die Vaterlinie fort",
+              "meaning": "continues the father line",
+              "language": "de"
+            },
+            {
+              "phrase": "Eleasah Sisamai Shallum hadorot",
+              "meaning": "Eleasah, Sisamai, Shallum are generations",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 41,
+          "text": "Shallum✨ get✨ Jekamiah✨ for✨ son🫶 Jekamiah✨; Jekamiah✨ bí✨ Élíṣámà✨ lẹ́yìn✨ náà✨ Elishama🫶. schließt✨ diesen✨ Abschnitt✨ ab✨ closes✨ this✨ stretch✨ of✨ names✨, and✨ Shallum✨ Yekamyah✨ Elishama🫶 hadorot✨ holds✨ the✨ link✨. No✨ cap✨, the✨ line✨ reaches✨ Elishama🫶.",
+          "hoverGlosses": [
+            {
+              "phrase": "get Jekamiah for son",
+              "meaning": "had Jekamiah as a son",
+              "language": "pcm"
+            },
+            {
+              "phrase": "bí Élíṣámà lẹ́yìn náà",
+              "meaning": "then fathered Elishama",
+              "language": "yo"
+            },
+            {
+              "phrase": "schließt diesen Abschnitt ab",
+              "meaning": "closes this section",
+              "language": "de"
+            },
+            {
+              "phrase": "Shallum Yekamyah Elishama hadorot",
+              "meaning": "Shallum, Jekamiah, Elishama are generations",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 42,
+          "text": "Caleb✨, Jerahmeel's✨ brother🫶, get✨ Mesha✨ for✨ firstborn💯 Mesha✨ as✨ firstborn💯, father✨ of✨ Ziph✨. àwọn✨ ọmọ🫶 Márẹ́ṣà✨ náà✨ of✨ Mareshah✨ followed✨; wurde✨ Vater✨ von✨ Hebron✨ identifies✨ Mareshah✨ as✨ father✨ of✨ Hebron✨, and✨ Kalev✨ achi✨ Yerachmeel✨ hu✨ keeps✨ this✨ branch✨ tied✨ to✨ Caleb✨. For✨ real✨, the✨ verse✨ shifts✨ back✨ to✨ his✨ sons🫶.",
+          "hoverGlosses": [
+            {
+              "phrase": "get Mesha for firstborn",
+              "meaning": "had Mesha as firstborn",
+              "language": "pcm"
+            },
+            {
+              "phrase": "àwọn ọmọ Márẹ́ṣà náà",
+              "meaning": "the sons of Mareshah",
+              "language": "yo"
+            },
+            {
+              "phrase": "wurde Vater von Hebron",
+              "meaning": "became father of Hebron",
+              "language": "de"
+            },
+            {
+              "phrase": "Kalev achi Yerachmeel hu",
+              "meaning": "Caleb was Jerahmeel’s brother",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 43,
+          "text": "Hebron's✨ sons🫶 come✨ four✨ names✨ strong✨ Korah✨, Tappuah✨, Rekem✨, and✨ Shema✨. ọmọ🫶 mẹ́rin✨ ni✨ wọ́n✨ names✨ belong✨ to✨ him✨; gehören👀 alle✨ zu✨ Hebron✨ counts✨ four✨, and✨ bnei✨ Chevron✨ arbaah✨ hem✨ anchors✨ the✨ father✨. For✨ real✨, all✨ four✨ appear✨ together✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "come four names strong",
+              "meaning": "number four names",
+              "language": "pcm"
+            },
+            {
+              "phrase": "ọmọ mẹ́rin ni wọ́n",
+              "meaning": "they were four sons",
+              "language": "yo"
+            },
+            {
+              "phrase": "gehören alle zu Hebron",
+              "meaning": "all belong to Hebron",
+              "language": "de"
+            },
+            {
+              "phrase": "bnei Chevron arbaah hem",
+              "meaning": "Hebron’s sons are four",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 44,
+          "text": "Shema✨ get✨ Raham✨ for✨ son🫶 Raham✨, father✨ of✨ Jorkoam✨; Rekem✨ bí✨ Ṣámáyì✨ lọ́tọ̀✨ níbẹ̀✨ Shammai✨. teilt✨ sich✨ hier✨ in✨ Zweige✨ splits✨ into✨ two✨ lines✨, and✨ Racham✨ avi✨ Yorkoam✨ hu✨ keeps✨ each✨ father✨ in✨ place✨. For✨ real✨, these✨ are✨ separate✨ branches✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "get Raham for son",
+              "meaning": "had Raham as a son",
+              "language": "pcm"
+            },
+            {
+              "phrase": "bí Ṣámáyì lọ́tọ̀ níbẹ̀",
+              "meaning": "fathered Shammai separately there",
+              "language": "yo"
+            },
+            {
+              "phrase": "teilt sich hier in Zweige",
+              "meaning": "divides into branches here",
+              "language": "de"
+            },
+            {
+              "phrase": "Racham avi Yorkoam hu",
+              "meaning": "Raham was father of Jorkoam",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 45,
+          "text": "Shammai's✨ son🫶 get✨ Maon✨ for✨ son🫶 Maon✨, and✨ Maon✨ di✨ baba✨ ìlú🌍 Bẹ́tísúrì✨ Bethzur✨. führt✨ weiter✨ zu✨ Bethzur✨ carries✨ the✨ place✨ name✨ forward🔥; Maon✨ avi✨ Beit✨ Tzur✨ hu✨ keeps✨ father✨ and✨ son🫶 distinct✨. For✨ real✨, Maon✨ became✨ father✨ of✨ Bethzur✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "get Maon for son",
+              "meaning": "had Maon as a son",
+              "language": "pcm"
+            },
+            {
+              "phrase": "di baba ìlú Bẹ́tísúrì",
+              "meaning": "became father of the town Bethzur",
+              "language": "yo"
+            },
+            {
+              "phrase": "führt weiter zu Bethzur",
+              "meaning": "leads on to Bethzur",
+              "language": "de"
+            },
+            {
+              "phrase": "Maon avi Beit Tzur hu",
+              "meaning": "Maon was father of Bethzur",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 46,
+          "text": "Ephah✨, Caleb's✨ concubine✨, born✨ these✨ three✨ sons🫶 Haran✨, Moza✨, and✨ Gazez✨. Then✨ Haran✨ bí✨ Gásésì✨ mìíràn✨ lẹ́yìn✨ another✨ Gazez✨; führt✨ den✨ Namen✨ nochmals✨ marks✨ that✨ next✨ generation✨, and✨ Eifah✨ pilegesh✨ Kalev✨ hi✨ keeps✨ the✨ mother✨ named✨. For✨ real✨, Gazez✨ appears✨ twice💯 in✨ the✨ line✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "born these three sons",
+              "meaning": "bore these three sons",
+              "language": "pcm"
+            },
+            {
+              "phrase": "bí Gásésì mìíràn lẹ́yìn",
+              "meaning": "later fathered another Gazez",
+              "language": "yo"
+            },
+            {
+              "phrase": "führt den Namen nochmals",
+              "meaning": "repeats the name again",
+              "language": "de"
+            },
+            {
+              "phrase": "Eifah pilegesh Kalev hi",
+              "meaning": "Ephah was Caleb’s concubine",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 47,
+          "text": "Jahdai's✨ sons🫶 come✨ as✨ six✨ sons🫶 through✨ Regem✨, Jotham✨, Gesham✨, Pelet✨, Ephah✨, and✨ Shaaph✨. orúkọ✨ mẹ́fà✨ ni✨ wọ́n✨ names✨ all✨ appear✨; zählt✨ hier✨ sechs✨ Nachkommen✨ totals✨ six✨, and✨ bnei✨ Yahdai✨ shishah✨ hem✨ anchors✨ their✨ father✨. For✨ real✨, the✨ list✨ keeps✨ every✨ one✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "come as six sons",
+              "meaning": "appear as six sons",
+              "language": "pcm"
+            },
+            {
+              "phrase": "orúkọ mẹ́fà ni wọ́n",
+              "meaning": "they are six names",
+              "language": "yo"
+            },
+            {
+              "phrase": "zählt hier sechs Nachkommen",
+              "meaning": "counts six descendants here",
+              "language": "de"
+            },
+            {
+              "phrase": "bnei Yahdai shishah hem",
+              "meaning": "Jahdai’s sons are six",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 48,
+          "text": "Maachah✨, Caleb's✨ concubine✨, born✨ two✨ children✨ here✨ Sheber✨ and✨ Tirhanah✨. Ṣébẹ̀rì✨ àti✨ Tíránà✨ ni✨ belonged✨ to✨ her✨ branch✨; stehen✨ beide✨ bei✨ ihr✨ holds✨ both✨ names✨, and✨ Maakhah✨ pilegesh✨ Kalev✨ hi✨ keeps✨ the✨ mother✨ in✨ view✨. For✨ real✨, those✨ are✨ her✨ two✨ children✨ here✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "born two children here",
+              "meaning": "bore two children here",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Ṣébẹ̀rì àti Tíránà ni",
+              "meaning": "they are Sheber and Tirhanah",
+              "language": "yo"
+            },
+            {
+              "phrase": "stehen beide bei ihr",
+              "meaning": "both stand with her",
+              "language": "de"
+            },
+            {
+              "phrase": "Maakhah pilegesh Kalev hi",
+              "meaning": "Maachah was Caleb’s concubine",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 49,
+          "text": "She✨ also✨ born✨ two✨ more✨ descendants✨ Shaaph✨, father✨ of✨ Madmannah✨, and✨ Sheva✨, father✨ of✨ Machbenah✨ and✨ Gibea✨. Caleb✨ also✨ ní✨ ọmọbìnrin🫶 tó✨ ń✨ jẹ́✨ Ákísà✨; trennt✨ die✨ Orte✨ klar✨ keeps✨ the✨ named✨ places✨ and✨ child✨ distinct✨, and✨ Maakhah✨ yaldah✨ Shaaf✨ Sheva✨ marks✨ Maachah's✨ line✨. For✨ real✨, the✨ record✨ widens✨ here✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "born two more descendants",
+              "meaning": "bore two more descendants",
+              "language": "pcm"
+            },
+            {
+              "phrase": "ní ọmọbìnrin tó ń jẹ́ Ákísà",
+              "meaning": "had a daughter named Achsa",
+              "language": "yo"
+            },
+            {
+              "phrase": "trennt die Orte klar",
+              "meaning": "keeps the places distinct",
+              "language": "de"
+            },
+            {
+              "phrase": "Maakhah yaldah Shaaf Sheva",
+              "meaning": "Maachah bore Shaaph and Sheva",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 50,
+          "text": "These✨ were✨ Caleb's✨ descendants✨; Caleb✨ be✨ son🫶 of✨ Hur✨, and✨ Hur✨ Chur✨ bekhor✨ Efratah✨ hu✨. ẹbí🫶 náà✨ tẹ̀síwájú✨ pẹ̀lú✨ Shobal✨, father✨ of✨ Kiriath-jearim✨; führte✨ nach✨ Kirjat✨ Jearim✨ ties✨ the✨ settlement✨ to✨ him✨. For✨ real✨, the✨ family🫶 line✨ reaches✨ a✨ town✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "be son of Hur",
+              "meaning": "was son of Hur",
+              "language": "pcm"
+            },
+            {
+              "phrase": "Chur bekhor Efratah hu",
+              "meaning": "Hur was Ephrathah’s firstborn",
+              "language": "he"
+            },
+            {
+              "phrase": "ẹbí náà tẹ̀síwájú pẹ̀lú",
+              "meaning": "the family continued with",
+              "language": "yo"
+            },
+            {
+              "phrase": "führte nach Kirjat Jearim",
+              "meaning": "led to Kiriath-jearim",
+              "language": "de"
+            }
+          ]
+        },
+        {
+          "number": 51,
+          "text": "Salma✨ be✨ father✨ for✨ Bethlehem✨ Bethlehem✨; Hareph✨ ni✨ baba✨ ìlú🌍 Bẹ́tígádẹ̀rì✨ Beth-gader✨. nennt✨ beide✨ Ortsvorfahren✨ hier✨ names✨ the✨ two✨ founders✨, and✨ Salma✨ avi✨ Beit✨ Lechem✨ keeps✨ their✨ places✨ separate✨. For✨ real✨, each✨ town✨ has✨ its✨ line✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "be father for Bethlehem",
+              "meaning": "was father of Bethlehem",
+              "language": "pcm"
+            },
+            {
+              "phrase": "ni baba ìlú Bẹ́tígádẹ̀rì",
+              "meaning": "was father of the town Beth-gader",
+              "language": "yo"
+            },
+            {
+              "phrase": "nennt beide Ortsvorfahren hier",
+              "meaning": "names both town ancestors here",
+              "language": "de"
+            },
+            {
+              "phrase": "Salma avi Beit Lechem",
+              "meaning": "Salma was father of Bethlehem",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 52,
+          "text": "Shobal✨, father✨ of✨ Kiriath-jearim✨, get✨ sons🫶 for✨ town✨ Haroeh✨ and✨ half✨ the✨ Manahethites✨. àwọn✨ ìdájí✨ ọmọ🫶 Mánáhétì✨ branch✨ is✨ named✨; nennt✨ auch✨ diesen✨ Halbzweig✨ marks✨ the✨ half-clan✨, and✨ Shoval✨ avi✨ Kiryat✨ Yearim✨ keeps✨ Shobal's✨ role✨ clear✨. For✨ real✨, the✨ family🫶 extends✨ beyond✨ one✨ son🫶.",
+          "hoverGlosses": [
+            {
+              "phrase": "get sons for town",
+              "meaning": "had sons associated with the town",
+              "language": "pcm"
+            },
+            {
+              "phrase": "àwọn ìdájí ọmọ Mánáhétì",
+              "meaning": "half of the Manahethites",
+              "language": "yo"
+            },
+            {
+              "phrase": "nennt auch diesen Halbzweig",
+              "meaning": "also names this half-branch",
+              "language": "de"
+            },
+            {
+              "phrase": "Shoval avi Kiryat Yearim",
+              "meaning": "Shobal was father of Kiriath-jearim",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 53,
+          "text": "Kiriath-jearim's✨ families✨ include✨ these✨ four✨ clans✨ the✨ Ithrites✨, Puhites✨, Shumathites✨, and✨ Mishraites✨. From✨ them✨ jáde✨ àwọn✨ Sáríátì✨ Ẹ́ṣítáúlì✨ Zareathites✨ and✨ Eshtaulites✨; stammen✨ aus✨ jenen✨ Familien✨ connects✨ those✨ clans✨, and✨ mishpechot✨ Kiryat✨ Yearim✨ hem✨ keeps✨ the✨ origin✨ town✨ named✨. For✨ real✨, the✨ families✨ spread✨ outward🔥.",
+          "hoverGlosses": [
+            {
+              "phrase": "include these four clans",
+              "meaning": "include these four clans",
+              "language": "pcm"
+            },
+            {
+              "phrase": "jáde àwọn Sáríátì Ẹ́ṣítáúlì",
+              "meaning": "came the Zareathites and Eshtaulites",
+              "language": "yo"
+            },
+            {
+              "phrase": "stammen aus jenen Familien",
+              "meaning": "descend from those families",
+              "language": "de"
+            },
+            {
+              "phrase": "mishpechot Kiryat Yearim hem",
+              "meaning": "they are Kiriath-jearim’s families",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 54,
+          "text": "Salma's✨ descendants✨ include✨ all✨ these✨ branches✨ Bethlehem✨, the✨ Netophathites✨, Ataroth✨, Joab's✨ house🕊️, half✨ the✨ Manahethites✨, and✨ the✨ Zorites✨. ìdájí✨ àwọn✨ Mánáhétì✨ náà✨ names✨ remain✨ grouped✨; gehört✨ ebenfalls✨ zu✨ dieser✨ Linie✨ keeps✨ the✨ half-clan✨ visible✨, and✨ bnei✨ Salma✨ hem✨ kulam✨ anchors✨ Salma✨. For✨ real✨, the✨ list✨ spans✨ families✨ and✨ places✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "include all these branches",
+              "meaning": "include all these branches",
+              "language": "pcm"
+            },
+            {
+              "phrase": "ìdájí àwọn Mánáhétì náà",
+              "meaning": "that half of the Manahethites",
+              "language": "yo"
+            },
+            {
+              "phrase": "gehört ebenfalls zu dieser Linie",
+              "meaning": "also belongs to this line",
+              "language": "de"
+            },
+            {
+              "phrase": "bnei Salma hem kulam",
+              "meaning": "all are Salma’s descendants",
+              "language": "he"
+            }
+          ]
+        },
+        {
+          "number": 55,
+          "text": "At✨ Jabez✨, scribal✨ families✨ live✨ there✨ and✨ write✨ the✨ Tirathites✨, Shimeathites✨, and✨ Suchathites✨. They✨ jẹ́✨ àwọn✨ Kénì✨ náà✨ Kenites✨ from✨ Hemath✨, father✨ of✨ Rechab's✨ house🕊️; gehörten✨ zu✨ diesem✨ Geschlecht✨ holds✨ their✨ craft✨ and✨ kinship✨, and✨ Chemath✨ avi✨ beit✨ Rekhav✨ closes✨ the✨ chapter✨—su✨ ne✨ zuriyar✨ Hemath✨. For✨ real✨, the✨ scribes✨' family🫶 line✨ is✨ named✨.",
+          "hoverGlosses": [
+            {
+              "phrase": "live there and write",
+              "meaning": "lived there as scribes",
+              "language": "pcm"
+            },
+            {
+              "phrase": "jẹ́ àwọn Kénì náà",
+              "meaning": "were those Kenites",
+              "language": "yo"
+            },
+            {
+              "phrase": "gehörten zu diesem Geschlecht",
+              "meaning": "belonged to this family",
+              "language": "de"
+            },
+            {
+              "phrase": "Chemath avi beit Rekhav",
+              "meaning": "Hemath was father of Rechab’s house",
+              "language": "he"
+            },
+            {
+              "phrase": "su ne zuriyar Hemath",
+              "meaning": "they are descendants of Hemath",
+              "language": "ha"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
