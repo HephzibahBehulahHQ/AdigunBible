@@ -6,18 +6,18 @@
       "he"
     ],
     [
-      "Find dead person killer no known",
-      "a dead person is found and the killer is unknown",
+      "for field wey God give una",
+      "in a field God gives you",
       "pcm"
     ],
     [
-      "Wọ́n rí òkú ẹni tí a kò mọ apànìyàn",
-      "a corpse is found with an unknown killer",
+      "a kò mọ apànìyàn náà",
+      "the killer is not known",
       "yo"
     ],
     [
-      "Ein Toter liegt da der Täter unbekannt",
-      "a dead person lies there and the killer is unknown",
+      "ein Toter ohne bekannten Täter",
+      "a dead person without a known killer",
       "de"
     ],
     [
@@ -28,24 +28,24 @@
   ],
   "2": [
     [
-      "Veyatzeu zekenekha veshofetekha umadedu el hearim",
-      "your elders and judges go out and measure to the cities",
+      "Veyatzeu zekenekha veshofetekha umadedu",
+      "your elders and judges go out and measure",
       "he"
     ],
     [
-      "Elders judges measure distance to towns",
-      "elders and judges measure distance to the towns",
+      "measure road to nearby towns",
+      "measure the distance to nearby towns",
       "pcm"
     ],
     [
-      "Àwọn àgbà àti onídàájọ́ wọ́n ìjìnnà",
-      "elders and judges measure the distance",
-      "yo"
+      "den Abstand genau bestimmen",
+      "determine the distance precisely",
+      "de"
     ],
     [
-      "Älteste und Richter messen zu den Städten",
-      "elders and judges measure to the towns",
-      "de"
+      "kí wọ́n mọ ìlú tó sún mọ́",
+      "so they know which town is nearest",
+      "yo"
     ],
     [
       "Ndị okenye tụọ anya obodo nso",
@@ -60,18 +60,18 @@
       "he"
     ],
     [
-      "Nearest town take heifer never work",
-      "the nearest town takes a heifer never worked",
+      "from nearest town dem come",
+      "they come from the nearest town",
       "pcm"
     ],
     [
-      "Ìlú tó sún mọ́ mú abo màlúù tí kò ṣiṣẹ́",
-      "the nearest town takes a heifer that never worked",
+      "tí kò tíì ṣiṣẹ́ rí",
+      "which has never worked",
       "yo"
     ],
     [
-      "Die nächste Stadt nimmt eine ungejochte junge Kuh",
-      "the nearest town takes an unyoked young cow",
+      "und niemals ein Joch trug",
+      "and never bore a yoke",
       "de"
     ],
     [
@@ -87,19 +87,19 @@
       "he"
     ],
     [
-      "Carry heifer valley never farm am",
-      "take the heifer to a valley never farmed",
+      "wey dem never plow or sow",
+      "which they have never plowed or sown",
       "pcm"
     ],
     [
-      "Mú abo màlúù sí àfonífojì tí a kò tulẹ̀",
-      "bring the heifer to an unplowed valley",
-      "yo"
+      "dort im unbebauten Tal",
+      "there in the uncultivated valley",
+      "de"
     ],
     [
-      "Führe die junge Kuh ins ungepflügte Tal",
-      "lead the heifer into an unplowed valley",
-      "de"
+      "kí wọ́n fọ́ ọrùn màlúù náà",
+      "so they break the heifer’s neck",
+      "yo"
     ],
     [
       "Break di heifer neck inna valley",
@@ -114,18 +114,18 @@
       "he"
     ],
     [
-      "Levite priests come judge dispute assault",
-      "Levitical priests come to judge dispute and assault",
+      "wey God choose to serve",
+      "whom God chose to serve",
       "pcm"
     ],
     [
-      "Àwọn àlùfáà Lefi wá láti yan ìjà",
-      "Levitical priests come to settle disputes",
+      "kí wọ́n súre ní orúkọ rẹ",
+      "so they bless in his name",
       "yo"
     ],
     [
-      "Levitische Priester kommen und entscheiden Streitfälle",
-      "Levitical priests come and decide disputes",
+      "und Streit und Gewalt entscheiden",
+      "and decide disputes and assaults",
       "de"
     ],
     [
@@ -136,23 +136,23 @@
   ],
   "6": [
     [
+      "elders from di nearest town",
+      "elders from the nearest town",
+      "pcm"
+    ],
+    [
       "Verachatzu yedeihem al haeglah",
       "they wash their hands over the heifer",
       "he"
     ],
     [
-      "Town elders wash hand over heifer",
-      "town elders wash their hands over the heifer",
-      "pcm"
-    ],
-    [
-      "Àwọn àgbà ìlú wẹ ọwọ́ lórí màlúù",
-      "the town elders wash hands over the cow",
+      "ní àfonífojì tí ọrùn rẹ fọ́",
+      "in the valley where its neck was broken",
       "yo"
     ],
     [
-      "Die Stadtältesten waschen Hände über der Kuh",
-      "the town elders wash hands over the cow",
+      "nach dem Bruch des Halses",
+      "after the breaking of its neck",
       "de"
     ],
     [
@@ -168,18 +168,18 @@
       "he"
     ],
     [
-      "Our hands no spill dis blood",
-      "our hands did not shed this blood",
-      "pcm"
-    ],
-    [
-      "Ọwọ́ wa kò ta ẹ̀jẹ̀ yìí sílẹ̀",
-      "our hands did not shed this blood",
+      "a kò fi ọwọ́ wa pa á",
+      "we did not kill with our hands",
       "yo"
     ],
     [
-      "Unsere Hände vergossen dieses Blut nicht",
-      "our hands did not shed this blood",
+      "our eyes no see am happen",
+      "our eyes did not see it happen",
+      "pcm"
+    ],
+    [
+      "wir sahen die Tat nicht",
+      "we did not see the act",
       "de"
     ],
     [
@@ -195,18 +195,18 @@
       "he"
     ],
     [
-      "God forgive your people innocent blood",
-      "God, forgive your people for innocent blood",
-      "pcm"
-    ],
-    [
-      "Olúwa ṣàánú àwọn ènìyàn rẹ tí o rà padà",
-      "LORD, have mercy on your redeemed people",
+      "Olúwa ṣàánú àwọn ènìyàn rẹ",
+      "LORD, have mercy on your people",
       "yo"
     ],
     [
-      "HERR vergib deinem erlösten Volk die Blutschuld",
-      "LORD, forgive your redeemed people the blood guilt",
+      "no put innocent blood for us",
+      "do not charge us with innocent blood",
+      "pcm"
+    ],
+    [
+      "und vergib die Blutschuld",
+      "and forgive the blood guilt",
       "de"
     ],
     [
@@ -217,23 +217,23 @@
   ],
   "9": [
     [
+      "do wetin right before God",
+      "do what is right before God",
+      "pcm"
+    ],
+    [
       "Veatah tevaer hadam hanaki mikirbekha",
       "you shall purge the guilt of innocent blood from among you",
       "he"
     ],
     [
-      "Do right remove innocent blood guilt",
-      "do what is right and remove guilt for innocent blood",
-      "pcm"
-    ],
-    [
-      "Ṣe ohun tó tọ́ kí ẹ̀jẹ̀ aláìṣẹ̀ kúrò",
-      "do what is right so innocent blood guilt is removed",
+      "kí ẹ̀bi kúrò láàárín yín",
+      "so guilt is removed from among you",
       "yo"
     ],
     [
-      "Handle richtig und beseitige unschuldige Blutschuld",
-      "act rightly and remove guilt for innocent blood",
+      "durch gerechtes Handeln vor ihm",
+      "through just action before him",
       "de"
     ],
     [
@@ -249,18 +249,18 @@
       "he"
     ],
     [
-      "God give enemies una take captives",
-      "God gives enemies and you take captives",
+      "God give dem for una hand",
+      "God gives them into your hands",
       "pcm"
     ],
     [
-      "Olúwa fi ọ̀tá fún yín ẹ mú ẹlẹ́wọ̀n",
-      "the LORD gives enemies to you and you take captives",
+      "ẹ mú àwọn ẹlẹ́wọ̀n",
+      "you take captives",
       "yo"
     ],
     [
-      "Gott gibt Feinde in eure Hand Gefangene",
-      "God gives enemies into your hands and captives are taken",
+      "aus der besiegten Schar",
+      "from the defeated group",
       "de"
     ],
     [
@@ -276,18 +276,18 @@
       "he"
     ],
     [
-      "Man see captive woman want marry",
-      "a man sees a captive woman and wants to marry",
-      "pcm"
-    ],
-    [
-      "Ọkùnrin rí obìnrin ẹlẹ́wọ̀n fẹ́ fẹ́ ẹ",
-      "a man sees a captive woman and wants to marry her",
+      "ní àárín àwọn ẹlẹ́wọ̀n",
+      "among the captives",
       "yo"
     ],
     [
-      "Ein Mann sieht eine Gefangene will heiraten",
-      "a man sees a captive woman and wishes to marry",
+      "man want marry dat woman",
+      "a man wants to marry that woman",
+      "pcm"
+    ],
+    [
+      "als Ehefrau zu sich nehmen",
+      "take her as his wife",
       "de"
     ],
     [
@@ -303,18 +303,18 @@
       "he"
     ],
     [
-      "Bring her house shave head trim nails",
-      "bring her home, shave her head, and trim nails",
+      "make she shave her head",
+      "she shaves her head",
       "pcm"
     ],
     [
-      "Mú un sí ilé fá orí rẹ gé èékánná",
-      "bring her home, shave her head, and cut nails",
+      "kí ó gé èékánná rẹ",
+      "so she trims her nails",
       "yo"
     ],
     [
-      "Bring sie heim rasiere Kopf schneide Nägel",
-      "bring her home, shave her head, and cut nails",
+      "vor der folgenden Ehe",
+      "before the later marriage",
       "de"
     ],
     [
@@ -325,23 +325,23 @@
   ],
   "13": [
     [
+      "take off di captive clothes",
+      "take off the captive clothing",
+      "pcm"
+    ],
+    [
+      "ní ilé rẹ fún oṣù kan",
+      "in his house for one month",
+      "yo"
+    ],
+    [
       "Uvakhtah et aviha veet imah yerach yamim",
       "she mourns her father and mother for a full month",
       "he"
     ],
     [
-      "Give her full month mourn parents",
-      "give her a full month to mourn her parents",
-      "pcm"
-    ],
-    [
-      "Jẹ́ kí ó ṣọ̀fọ̀ baba àti ìyá oṣù kan",
-      "let her mourn father and mother for one month",
-      "yo"
-    ],
-    [
-      "Sie trauert einen ganzen Monat um Eltern",
-      "she mourns a full month for her parents",
+      "erst danach darf er sie heiraten",
+      "only after that may he marry her",
       "de"
     ],
     [
@@ -352,23 +352,23 @@
   ],
   "14": [
     [
+      "if e no want her again",
+      "if he no longer wants her",
+      "pcm"
+    ],
+    [
       "Veshilachtah lenafshah umakhor lo timkerennah bakasef",
       "send her freely and do not sell her for silver",
       "he"
     ],
     [
-      "Let her go no sell her",
-      "let her go and do not sell her",
-      "pcm"
-    ],
-    [
-      "Jẹ́ kí ó lọ má ta á ní owó",
-      "let her go, do not sell her for money",
+      "jẹ́ kí ó lọ bó ṣe fẹ́",
+      "let her go as she chooses",
       "yo"
     ],
     [
-      "Lass sie gehen verkaufe sie keinesfalls",
-      "let her go and never sell her",
+      "weil er sie erniedrigt hat",
+      "because he has humbled her",
       "de"
     ],
     [
@@ -384,19 +384,19 @@
       "he"
     ],
     [
-      "Two wives one loved one unloved",
-      "two wives, one loved and one unloved",
+      "one loved one no loved",
+      "one loved and one unloved",
       "pcm"
     ],
     [
-      "Aya méjì ọ̀kan fẹ́ràn ẹlòmíì kò fẹ́ràn",
-      "two wives, one loved and the other unloved",
-      "yo"
+      "beide bekommen Söhne von ihm",
+      "both bear sons to him",
+      "de"
     ],
     [
-      "Zwei Frauen eine geliebt eine ungeliebt",
-      "two wives, one loved and one unloved",
-      "de"
+      "ọmọ àkọ́bí jẹ́ ti aya tí kò fẹ́ràn",
+      "the firstborn son belongs to the unloved wife",
+      "yo"
     ],
     [
       "Ɗan matar da ba a so shi ne fari",
@@ -406,23 +406,23 @@
   ],
   "16": [
     [
+      "when e share property for sons",
+      "when he divides property among sons",
+      "pcm"
+    ],
+    [
       "Lo yukhal levaker et ben haahuvah",
       "he may not make the loved wife’s son firstborn",
       "he"
     ],
     [
-      "No put favorite son before firstborn",
-      "do not put the favored son before the firstborn",
-      "pcm"
-    ],
-    [
-      "Má gbé ọmọ aya ayanfẹ́ ju akọ́bí lọ",
-      "do not put the favored wife’s son above the firstborn",
+      "ju ọmọ aya àìfẹ́ lọ",
+      "above the unloved wife’s son",
       "yo"
     ],
     [
-      "Bevorzuge den Sohn der Geliebten nicht",
-      "do not favor the loved wife’s son",
+      "als Ersten im Erbrecht",
+      "as first in the inheritance",
       "de"
     ],
     [
@@ -438,18 +438,18 @@
       "he"
     ],
     [
-      "Give true firstborn double inheritance share",
-      "give the true firstborn a double inheritance share",
+      "give am double share of estate",
+      "give him a double share of the estate",
       "pcm"
     ],
     [
-      "Fún akọ́bí tòótọ́ ní ìpín méjì",
-      "give the true firstborn a double portion",
+      "nítorí òun ni àkọ́kọ́ agbára rẹ",
+      "because he is the first of his strength",
       "yo"
     ],
     [
-      "Gib dem wirklichen Erstgeborenen den doppelten Anteil",
-      "give the actual firstborn a double portion",
+      "das Erstgeburtsrecht gehört ihm",
+      "the birthright belongs to him",
       "de"
     ],
     [
@@ -465,18 +465,18 @@
       "he"
     ],
     [
-      "Son refuse both parents after correction",
-      "the son refuses both parents after correction",
+      "no hear father and mother",
+      "does not obey father and mother",
       "pcm"
     ],
     [
-      "Ọmọ ọlọ̀tẹ̀ kọ̀ láti gbọ́ baba àti ìyá",
-      "the rebellious son refuses to obey father and mother",
+      "lẹ́yìn ìbáwí wọn pẹ̀lú",
+      "even after their discipline",
       "yo"
     ],
     [
-      "Der Sohn missachtet Vater und Mutter trotz Ermahnung",
-      "the son disobeys father and mother despite correction",
+      "trotz ihrer ernsten Ermahnung",
+      "despite their serious admonition",
       "de"
     ],
     [
@@ -487,24 +487,24 @@
   ],
   "19": [
     [
-      "Vetafsu vo aviv veimo vehotziu oto el ziknei iro",
-      "his father and mother take him out to his town elders",
+      "Vetafsu vo aviv veimo",
+      "his father and mother take hold of him",
       "he"
     ],
     [
-      "Both parents carry son town gate",
-      "both parents bring their son to the town gate",
+      "carry am go town gate",
+      "take him to the town gate",
       "pcm"
     ],
     [
-      "Baba àti ìyá mú ọmọ sí ẹnubodè",
-      "father and mother bring the son to the gate",
-      "yo"
+      "am Eingang ihres Wohnortes",
+      "at the gate of their town",
+      "de"
     ],
     [
-      "Vater und Mutter bringen ihn zum Stadttor",
-      "father and mother bring him to the town gate",
-      "de"
+      "níwájú àwọn àgbà ìlú",
+      "before the town elders",
+      "yo"
     ]
   ],
   "20": [
@@ -514,18 +514,18 @@
       "he"
     ],
     [
-      "Our son stubborn drink too much",
-      "our son is stubborn and drinks too much",
+      "e no dey hear us",
+      "he does not listen to us",
       "pcm"
     ],
     [
-      "Ọmọ wa ọlọ̀tẹ̀ kò gbọ́ wa",
-      "our rebellious son does not obey us",
+      "ó ń jẹ ju ìwọ̀n lọ",
+      "he eats to excess",
       "yo"
     ],
     [
-      "Unser Sohn ist widerspenstig und hört nicht",
-      "our son is rebellious and does not listen",
+      "und trinkt zu viel",
+      "and drinks too much",
       "de"
     ]
   ],
@@ -536,18 +536,18 @@
       "he"
     ],
     [
-      "Town men stone am until death",
-      "the town’s men stone him to death",
+      "take evil comot among una",
+      "remove evil from among you",
       "pcm"
     ],
     [
-      "Àwọn ọkùnrin ìlú sọ ọ́ lókùúta pa",
-      "the town’s men stone him to death",
+      "kí gbogbo Israẹli gbọ́",
+      "so all Israel hears",
       "yo"
     ],
     [
-      "Die Männer der Stadt steinigen ihn zu Tode",
-      "the town’s men stone him to death",
+      "und sich davor fürchten",
+      "and fears it",
       "de"
     ]
   ],
@@ -558,40 +558,40 @@
       "he"
     ],
     [
-      "Execute person hang body for tree",
-      "execute a person and hang the body on a tree",
+      "dem execute am for dat",
+      "they execute him for that",
       "pcm"
     ],
     [
-      "Pa ẹni ẹlẹ́ṣẹ̀ mọ́ ọn sórí igi",
-      "execute the offender and hang him on a tree",
+      "sọ ọ́ sórí igi",
+      "hang him on a tree",
       "yo"
     ],
     [
-      "Hänge den Hingerichteten an einen Baum",
-      "hang the executed person on a tree",
+      "nach dem vollstreckten Urteil",
+      "after the sentence is carried out",
       "de"
     ]
   ],
   "23": [
     [
-      "Lo talin nivlato al haetz kavor tikberenu bayom hahu",
-      "do not leave his body overnight on the tree; bury him that day",
+      "Lo talin nivlato al haetz",
+      "do not leave his body overnight on the tree",
       "he"
     ],
     [
-      "Bury body same day no overnight",
-      "bury the body the same day, not overnight",
+      "bury am dat same day",
+      "bury him that same day",
       "pcm"
     ],
     [
-      "Sin òkú ní ọjọ́ náà má fi sílẹ̀",
-      "bury the body that same day, do not leave it",
+      "nítorí ẹni yí wà lábẹ́ èpè Ọlọ́run",
+      "because this person is under God’s curse",
       "yo"
     ],
     [
-      "Begrabe den Leichnam noch am selben Tag",
-      "bury the body the very same day",
+      "damit ihr das Land nicht entweiht",
+      "so that you do not defile the land",
       "de"
     ]
   ]

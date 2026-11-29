@@ -2,96 +2,96 @@ import { saveDeuteronomyDraft } from './draft-local-deuteronomy-common.mjs';
 
 const rows = [
   {
-    text: `If a slain person is found in an open field in the land the LORD gives you, and nobody knows who did it, do not leave the death unanswered. {{he}}; {{pcm}}; {{yo}}; {{de}}. For real, the unknown killer still leaves blood to account for. {{fr}}.`,
-    sw: [['pcm','Find dead person killer no known','a dead person is found and the killer is unknown'],['yo','Wọ́n rí òkú ẹni tí a kò mọ apànìyàn','a corpse is found with an unknown killer'],['de','Ein Toter liegt da der Täter unbekannt','a dead person lies there and the killer is unknown'],['he','Ki yimatze chalal baadamah','if a slain person is found in the land'],['fr','le meurtrier reste inconnu dans le champ','the killer remains unknown in the field']],
+    text: `Hold up: {{he}}—a body found out in the land, {{pcm}}, with {{yo}}. {{de}}; nobody can shrug off that blood, for real. {{fr}}.`,
+    sw: [['pcm','for field wey God give una','in a field God gives you'],['yo','a kò mọ apànìyàn náà','the killer is not known'],['de','ein Toter ohne bekannten Täter','a dead person without a known killer'],['he','Ki yimatze chalal baadamah','if a slain person is found in the land'],['fr','le meurtrier reste inconnu dans le champ','the killer remains unknown in the field']],
   },
   {
-    text: `The elders and judges go out and measure the distance to the surrounding towns. {{he}}; {{pcm}}; {{yo}}; {{de}}. No cap, find which town is nearest. {{ig}}.`,
-    sw: [['pcm','Elders judges measure distance to towns','elders and judges measure distance to the towns'],['yo','Àwọn àgbà àti onídàájọ́ wọ́n ìjìnnà','elders and judges measure the distance'],['de','Älteste und Richter messen zu den Städten','elders and judges measure to the towns'],['he','Veyatzeu zekenekha veshofetekha umadedu el hearim','your elders and judges go out and measure to the cities'],['ig','Ndị okenye tụọ anya obodo nso','the elders measure the nearest town']],
+    text: `Then {{he}}; elders and judges {{pcm}}, {{de}} so {{yo}}. No guesswork, fam: measure it. {{ig}}.`,
+    sw: [['pcm','measure road to nearby towns','measure the distance to nearby towns'],['yo','kí wọ́n mọ ìlú tó sún mọ́','so they know which town is nearest'],['de','den Abstand genau bestimmen','determine the distance precisely'],['he','Veyatzeu zekenekha veshofetekha umadedu','your elders and judges go out and measure'],['ig','Ndị okenye tụọ anya obodo nso','the elders measure the nearest town']],
   },
   {
-    text: `The elders of the nearest town take a young cow that has never worked or pulled a yoke. {{he}}; {{pcm}}; {{yo}}; {{de}}. For real, this animal is set apart for the rite. {{ha}}.`,
-    sw: [['pcm','Nearest town take heifer never work','the nearest town takes a heifer never worked'],['yo','Ìlú tó sún mọ́ mú abo màlúù tí kò ṣiṣẹ́','the nearest town takes a heifer that never worked'],['de','Die nächste Stadt nimmt eine ungejochte junge Kuh','the nearest town takes an unyoked young cow'],['he','Velakechu ziknei hair hahi eglat bakar','the elders of that town take a heifer'],['ha','A ɗauki maraƙiya da ba ta yi aiki ba','take a heifer that has not worked']],
+    text: `The elders—{{he}}—{{pcm}} with a heifer {{yo}} and {{de}}. Brand-new to the yoke, no cap. {{ha}}.`,
+    sw: [['pcm','from nearest town dem come','they come from the nearest town'],['yo','tí kò tíì ṣiṣẹ́ rí','which has never worked'],['de','und niemals ein Joch trug','and never bore a yoke'],['he','Velakechu ziknei hair hahi eglat bakar','the elders of that town take a heifer'],['ha','A ɗauki maraƙiya da ba ta yi aiki ba','take a heifer that has not worked']],
   },
   {
-    text: `They lead the heifer into a wild valley never plowed or planted, and break its neck there. {{he}}; {{pcm}}; {{yo}}; {{de}}. No cap, the rite is carried out in that untouched place. {{jam}}.`,
-    sw: [['pcm','Carry heifer valley never farm am','take the heifer to a valley never farmed'],['yo','Mú abo màlúù sí àfonífojì tí a kò tulẹ̀','bring the heifer to an unplowed valley'],['de','Führe die junge Kuh ins ungepflügte Tal','lead the heifer into an unplowed valley'],['he','Veheoridu ziknei hair et haeglah el nachal eitan','the town elders lead the heifer into a rugged valley'],['jam','Break di heifer neck inna valley','break the heifer’s neck in the valley']],
+    text: `They lead her, {{he}}, into land {{pcm}}; {{de}} they {{yo}}. The heifer dies there, seriously. {{jam}}.`,
+    sw: [['pcm','wey dem never plow or sow','which they have never plowed or sown'],['yo','kí wọ́n fọ́ ọrùn màlúù náà','so they break the heifer’s neck'],['de','dort im unbebauten Tal','there in the uncultivated valley'],['he','Veheoridu ziknei hair et haeglah el nachal eitan','the town elders lead the heifer into a rugged valley'],['jam','Break di heifer neck inna valley','break the heifer’s neck in the valley']],
   },
   {
-    text: `The Levitical priests come near. The LORD your God chose them to serve and bless in his name; their word settles disputes and assaults. {{he}}; {{pcm}}; {{yo}}; {{de}}. For real, they stand in this judgment. {{fr}}.`,
-    sw: [['pcm','Levite priests come judge dispute assault','Levitical priests come to judge dispute and assault'],['yo','Àwọn àlùfáà Lefi wá láti yan ìjà','Levitical priests come to settle disputes'],['de','Levitische Priester kommen und entscheiden Streitfälle','Levitical priests come and decide disputes'],['he','Venigeshu hakohanim benei Levi','the priests, sons of Levi, shall approach'],['fr','ils bénissent au nom du Seigneur','they bless in the LORD’s name']],
+    text: `Now {{he}}: these priests are the Levites {{pcm}}, {{yo}}, and {{de}}. The LORD gave them that authority, for real. {{fr}}.`,
+    sw: [['pcm','wey God choose to serve','whom God chose to serve'],['yo','kí wọ́n súre ní orúkọ rẹ','so they bless in his name'],['de','und Streit und Gewalt entscheiden','and decide disputes and assaults'],['he','Venigeshu hakohanim benei Levi','the priests, sons of Levi, shall approach'],['fr','ils bénissent au nom du Seigneur','they bless in the LORD’s name']],
   },
   {
-    text: `The elders from that nearest town wash their hands over the heifer whose neck was broken in the valley. {{he}}; {{pcm}}; {{yo}}; {{de}}. No cap, the gesture is public. {{ig}}.`,
-    sw: [['pcm','Town elders wash hand over heifer','town elders wash their hands over the heifer'],['yo','Àwọn àgbà ìlú wẹ ọwọ́ lórí màlúù','the town elders wash hands over the cow'],['de','Die Stadtältesten waschen Hände über der Kuh','the town elders wash hands over the cow'],['he','Verachatzu yedeihem al haeglah','they wash their hands over the heifer'],['ig','Ndị okenye sachaa aka n’elu nwa ehi','the elders wash hands over the heifer']],
+    text: `The {{pcm}} step up; {{he}} {{yo}} {{de}}. Seriously, they wash their hands over that broken-neck heifer, right there. {{ig}}.`,
+    sw: [['pcm','elders from di nearest town','elders from the nearest town'],['yo','ní àfonífojì tí ọrùn rẹ fọ́','in the valley where its neck was broken'],['de','nach dem Bruch des Halses','after the breaking of its neck'],['he','Verachatzu yedeihem al haeglah','they wash their hands over the heifer'],['ig','Ndị okenye sachaa aka n’elu nwa ehi','the elders wash hands over the heifer']],
   },
   {
-    text: `They declare, “Our hands did not spill this blood, and our eyes did not see it happen.” {{he}}; {{pcm}}; {{yo}}; {{de}}. For real, they say what they know before God. {{ha}}.`,
-    sw: [['pcm','Our hands no spill dis blood','our hands did not shed this blood'],['yo','Ọwọ́ wa kò ta ẹ̀jẹ̀ yìí sílẹ̀','our hands did not shed this blood'],['de','Unsere Hände vergossen dieses Blut nicht','our hands did not shed this blood'],['he','Yadeinu lo shafkhu et hadam hazeh','our hands did not shed this blood'],['ha','Idanunmu ba su ga abin ba','our eyes did not see it']],
+    text: `They speak up: “{{he}}—{{yo}}; {{pcm}}, {{de}}.” No cap, they did not kill this person or see who did. {{ha}}.`,
+    sw: [['pcm','our eyes no see am happen','our eyes did not see it happen'],['yo','a kò fi ọwọ́ wa pa á','we did not kill with our hands'],['de','wir sahen die Tat nicht','we did not see the act'],['he','Yadeinu lo shafkhu et hadam hazeh','our hands did not shed this blood'],['ha','Idanunmu ba su ga abin ba','our eyes did not see it']],
   },
   {
-    text: `They plead, “LORD, show mercy to Israel, the people you redeemed. Do not charge us with innocent blood.” The blood guilt is forgiven them. {{he}}; {{pcm}}; {{yo}}; {{de}}. For real, they seek mercy, not excuses. {{jam}}.`,
-    sw: [['pcm','God forgive your people innocent blood','God, forgive your people for innocent blood'],['yo','Olúwa ṣàánú àwọn ènìyàn rẹ tí o rà padà','LORD, have mercy on your redeemed people'],['de','HERR vergib deinem erlösten Volk die Blutschuld','LORD, forgive your redeemed people the blood guilt'],['he','Kaper leamkha Yisrael asher padita Adonai','atone for your people Israel, whom you redeemed, LORD'],['jam','Ask God fi mercy not excuse','ask God for mercy, not an excuse']],
+    text: `Their prayer goes straight to the LORD: “{{he}}; {{yo}}. {{pcm}}, {{de}}.” He atones for Israel's innocent blood, for real. {{jam}}.`,
+    sw: [['pcm','no put innocent blood for us','do not charge us with innocent blood'],['yo','Olúwa ṣàánú àwọn ènìyàn rẹ','LORD, have mercy on your people'],['de','und vergib die Blutschuld','and forgive the blood guilt'],['he','Kaper leamkha Yisrael asher padita Adonai','atone for your people Israel, whom you redeemed, LORD'],['jam','Ask God fi mercy not excuse','ask God for mercy, not an excuse']],
   },
   {
-    text: `Doing what is right before the LORD removes the guilt of innocent blood from among you. {{he}}; {{pcm}}; {{yo}}; {{de}}. No cap, justice here calls for action. {{fr}}.`,
-    sw: [['pcm','Do right remove innocent blood guilt','do what is right and remove guilt for innocent blood'],['yo','Ṣe ohun tó tọ́ kí ẹ̀jẹ̀ aláìṣẹ̀ kúrò','do what is right so innocent blood guilt is removed'],['de','Handle richtig und beseitige unschuldige Blutschuld','act rightly and remove guilt for innocent blood'],['he','Veatah tevaer hadam hanaki mikirbekha','you shall purge the guilt of innocent blood from among you'],['fr','agis justement devant le Seigneur','act justly before the LORD']],
+    text: `So {{pcm}}: {{he}} by doing what the LORD calls right, {{yo}} {{de}}. Take the bloodguilt seriously, no cap. {{fr}}.`,
+    sw: [['pcm','do wetin right before God','do what is right before God'],['yo','kí ẹ̀bi kúrò láàárín yín','so guilt is removed from among you'],['de','durch gerechtes Handeln vor ihm','through just action before him'],['he','Veatah tevaer hadam hanaki mikirbekha','you shall purge the guilt of innocent blood from among you'],['fr','agis justement devant le Seigneur','act justly before the LORD']],
   },
   {
-    text: `When you go to war and the LORD your God gives your enemies into your hands, you may take captives. {{he}}; {{pcm}}; {{yo}}; {{de}}. For real, the next law speaks into that hard setting. {{ig}}.`,
-    sw: [['pcm','God give enemies una take captives','God gives enemies and you take captives'],['yo','Olúwa fi ọ̀tá fún yín ẹ mú ẹlẹ́wọ̀n','the LORD gives enemies to you and you take captives'],['de','Gott gibt Feinde in eure Hand Gefangene','God gives enemies into your hands and captives are taken'],['he','Ki tetze lamilchamah al oyvekha','when you go out to war against your enemies'],['ig','E jidere ndị a dọtara n’agha','you take captives of war']],
+    text: `When {{he}}, and the LORD {{pcm}}, {{yo}} {{de}}. War has prisoners now; hold up and hear this law. {{ig}}.`,
+    sw: [['pcm','God give dem for una hand','God gives them into your hands'],['yo','ẹ mú àwọn ẹlẹ́wọ̀n','you take captives'],['de','aus der besiegten Schar','from the defeated group'],['he','Ki tetze lamilchamah al oyvekha','when you go out to war against your enemies'],['ig','E jidere ndị a dọtara n’agha','you take captives of war']],
   },
   {
-    text: `If a man sees a beautiful woman among those captives and wants to marry her, the law addresses that desire. {{he}}; {{pcm}}; {{yo}}; {{de}}. No cap, she is a person living through captivity. {{ha}}.`,
-    sw: [['pcm','Man see captive woman want marry','a man sees a captive woman and wants to marry'],['yo','Ọkùnrin rí obìnrin ẹlẹ́wọ̀n fẹ́ fẹ́ ẹ','a man sees a captive woman and wants to marry her'],['de','Ein Mann sieht eine Gefangene will heiraten','a man sees a captive woman and wishes to marry'],['he','Veraíta bashivyah eshet yefat toar','you see among the captives a woman of beautiful appearance'],['ha','Mace tana cikin waɗanda aka kama','the woman is among the captives']],
+    text: `If {{he}} {{yo}} and {{pcm}}, the law lets him {{de}}. Seriously, this is a captive woman, so the next steps matter. {{ha}}.`,
+    sw: [['pcm','man want marry dat woman','a man wants to marry that woman'],['yo','ní àárín àwọn ẹlẹ́wọ̀n','among the captives'],['de','als Ehefrau zu sich nehmen','take her as his wife'],['he','Veraíta bashivyah eshet yefat toar','you see among the captives a woman of beautiful appearance'],['ha','Mace tana cikin waɗanda aka kama','the woman is among the captives']],
   },
   {
-    text: `He brings her into his house; she shaves her head and trims her nails. {{he}}; {{pcm}}; {{yo}}; {{de}}. For real, the steps are named before marriage. {{jam}}.`,
-    sw: [['pcm','Bring her house shave head trim nails','bring her home, shave her head, and trim nails'],['yo','Mú un sí ilé fá orí rẹ gé èékánná','bring her home, shave her head, and cut nails'],['de','Bring sie heim rasiere Kopf schneide Nägel','bring her home, shave her head, and cut nails'],['he','Vehavetah el tokh beitekha vegilchah et roshah','bring her into your house and she shaves her head'],['jam','She trim nail inside di house','she trims her nails inside the house']],
+    text: `He {{he}}; there she {{pcm}} and {{yo}} {{de}}. House first, these steps next—no rushing past her, for real. {{jam}}.`,
+    sw: [['pcm','make she shave her head','she shaves her head'],['yo','kí ó gé èékánná rẹ','so she trims her nails'],['de','vor der folgenden Ehe','before the later marriage'],['he','Vehavetah el tokh beitekha vegilchah et roshah','bring her into your house and she shaves her head'],['jam','She trim nail inside di house','she trims her nails inside the house']],
   },
   {
-    text: `She takes off her captive clothes and stays in his house, mourning her father and mother for a full month. Only after that may he join her as husband and wife. {{he}}; {{pcm}}; {{yo}}; {{de}}. No cap, her mourning time is part of the command. {{fr}}.`,
-    sw: [['pcm','Give her full month mourn parents','give her a full month to mourn her parents'],['yo','Jẹ́ kí ó ṣọ̀fọ̀ baba àti ìyá oṣù kan','let her mourn father and mother for one month'],['de','Sie trauert einen ganzen Monat um Eltern','she mourns a full month for her parents'],['he','Uvakhtah et aviha veet imah yerach yamim','she mourns her father and mother for a full month'],['fr','elle pleure ses parents un mois','she mourns her parents for one month']],
+    text: `She {{pcm}}, then stays {{yo}} while {{he}}. {{de}}—only after that month may he marry her. Let her grieve, seriously. {{fr}}.`,
+    sw: [['pcm','take off di captive clothes','take off the captive clothing'],['yo','ní ilé rẹ fún oṣù kan','in his house for one month'],['de','erst danach darf er sie heiraten','only after that may he marry her'],['he','Uvakhtah et aviha veet imah yerach yamim','she mourns her father and mother for a full month'],['fr','elle pleure ses parents un mois','she mourns her parents for one month']],
   },
   {
-    text: `If he later rejects her, he must let her go wherever she chooses. He may not sell her or treat her as merchandise, because he has humbled her. {{he}}; {{pcm}}; {{yo}}; {{de}}. For real, her freedom is required. {{ig}}.`,
-    sw: [['pcm','Let her go no sell her','let her go and do not sell her'],['yo','Jẹ́ kí ó lọ má ta á ní owó','let her go, do not sell her for money'],['de','Lass sie gehen verkaufe sie keinesfalls','let her go and never sell her'],['he','Veshilachtah lenafshah umakhor lo timkerennah bakasef','send her freely and do not sell her for silver'],['ig','Hapụ ya ka ọ laa n’efu','let her go freely']],
+    text: `If {{pcm}}, then {{he}}: {{yo}}. He cannot sell her, {{de}}; her freedom is the rule, no cap. {{ig}}.`,
+    sw: [['pcm','if e no want her again','if he no longer wants her'],['yo','jẹ́ kí ó lọ bó ṣe fẹ́','let her go as she chooses'],['de','weil er sie erniedrigt hat','because he has humbled her'],['he','Veshilachtah lenafshah umakhor lo timkerennah bakasef','send her freely and do not sell her for silver'],['ig','Hapụ ya ka ọ laa n’efu','let her go freely']],
   },
   {
-    text: `Suppose a man has two wives, one loved more and the other unloved, and both have sons. If the unloved wife's son is truly firstborn, that fact stands. {{he}}; {{pcm}}; {{yo}}; {{de}}. No cap, preference cannot rewrite birth order. {{ha}}.`,
-    sw: [['pcm','Two wives one loved one unloved','two wives, one loved and one unloved'],['yo','Aya méjì ọ̀kan fẹ́ràn ẹlòmíì kò fẹ́ràn','two wives, one loved and the other unloved'],['de','Zwei Frauen eine geliebt eine ungeliebt','two wives, one loved and one unloved'],['he','Ki tihyeyna leish shtei nashim','if a man has two wives'],['ha','Ɗan matar da ba a so shi ne fari','the unloved wife’s son is firstborn']],
+    text: `If {{he}}—{{pcm}}—and {{de}}, yet {{yo}}, that birth order stands. Preference cannot rewrite who came first, fam. {{ha}}.`,
+    sw: [['pcm','one loved one no loved','one loved and one unloved'],['yo','ọmọ àkọ́bí jẹ́ ti aya tí kò fẹ́ràn','the firstborn son belongs to the unloved wife'],['de','beide bekommen Söhne von ihm','both bear sons to him'],['he','Ki tihyeyna leish shtei nashim','if a man has two wives'],['ha','Ɗan matar da ba a so shi ne fari','the unloved wife’s son is firstborn']],
   },
   {
-    text: `When he divides his property among his sons, he cannot promote the favored wife's son above the actual firstborn from the unloved wife. {{he}}; {{pcm}}; {{yo}}; {{de}}. For real, the inheritance order holds. {{jam}}.`,
-    sw: [['pcm','No put favorite son before firstborn','do not put the favored son before the firstborn'],['yo','Má gbé ọmọ aya ayanfẹ́ ju akọ́bí lọ','do not put the favored wife’s son above the firstborn'],['de','Bevorzuge den Sohn der Geliebten nicht','do not favor the loved wife’s son'],['he','Lo yukhal levaker et ben haahuvah','he may not make the loved wife’s son firstborn'],['jam','Nuh swap di true firstborn place','do not switch the true firstborn’s place']],
+    text: `When {{pcm}}, {{he}}—the favored son cannot be placed {{yo}} {{de}}. No cap, the actual firstborn keeps his place. {{jam}}.`,
+    sw: [['pcm','when e share property for sons','when he divides property among sons'],['yo','ju ọmọ aya àìfẹ́ lọ','above the unloved wife’s son'],['de','als Ersten im Erbrecht','as first in the inheritance'],['he','Lo yukhal levaker et ben haahuvah','he may not make the loved wife’s son firstborn'],['jam','Nuh swap di true firstborn place','do not switch the true firstborn’s place']],
   },
   {
-    text: `He must recognize the unloved wife's son as firstborn and give him two shares of the estate. This son is his first strength; the firstborn right belongs to him. {{he}}; {{pcm}}; {{yo}}; {{de}}. No cap, honor that right. {{es}}.`,
-    sw: [['pcm','Give true firstborn double inheritance share','give the true firstborn a double inheritance share'],['yo','Fún akọ́bí tòótọ́ ní ìpín méjì','give the true firstborn a double portion'],['de','Gib dem wirklichen Erstgeborenen den doppelten Anteil','give the actual firstborn a double portion'],['he','Ki et habekhor ben hasenuah yakir','recognize the unloved wife’s son as firstborn'],['es','reconoce al primogénito y dale doble','recognize the firstborn and give him double']],
+    text: `Instead, {{he}}; {{pcm}} because {{yo}}. {{de}}—that birthright belongs to him, no cap. {{es}}.`,
+    sw: [['pcm','give am double share of estate','give him a double share of the estate'],['yo','nítorí òun ni àkọ́kọ́ agbára rẹ','because he is the first of his strength'],['de','das Erstgeburtsrecht gehört ihm','the birthright belongs to him'],['he','Ki et habekhor ben hasenuah yakir','recognize the unloved wife’s son as firstborn'],['es','reconoce al primogénito y dale doble','recognize the firstborn and give him double']],
   },
   {
-    text: `If a son is stubborn and rebellious, refuses to obey both father and mother, and still will not listen after discipline, the case moves beyond the house. {{he}}; {{pcm}}; {{yo}}; {{de}}. For real, both parents have spoken. {{sw}}.`,
-    sw: [['pcm','Son refuse both parents after correction','the son refuses both parents after correction'],['yo','Ọmọ ọlọ̀tẹ̀ kọ̀ láti gbọ́ baba àti ìyá','the rebellious son refuses to obey father and mother'],['de','Der Sohn missachtet Vater und Mutter trotz Ermahnung','the son disobeys father and mother despite correction'],['he','Ki yihyeh leish ben sorer umoreh','if a man has a stubborn and rebellious son'],['sw','hakusikiliza baba wala mama','he did not listen to father or mother']],
+    text: `If {{he}} who {{pcm}} {{yo}} {{de}}, his parents have already corrected him and he still will not listen. This is serious, fam. {{sw}}.`,
+    sw: [['pcm','no hear father and mother','does not obey father and mother'],['yo','lẹ́yìn ìbáwí wọn pẹ̀lú','even after their discipline'],['de','trotz ihrer ernsten Ermahnung','despite their serious admonition'],['he','Ki yihyeh leish ben sorer umoreh','if a man has a stubborn and rebellious son'],['sw','hakusikiliza baba wala mama','he did not listen to father or mother']],
   },
   {
-    text: `His father and mother take him to the elders at the gate of their town. {{he}}; {{pcm}}; {{yo}}; {{de}}. No cap, both parents bring the case into public judgment.`,
-    sw: [['pcm','Both parents carry son town gate','both parents bring their son to the town gate'],['yo','Baba àti ìyá mú ọmọ sí ẹnubodè','father and mother bring the son to the gate'],['de','Vater und Mutter bringen ihn zum Stadttor','father and mother bring him to the town gate'],['he','Vetafsu vo aviv veimo vehotziu oto el ziknei iro','his father and mother take him out to his town elders']],
+    text: `Then {{he}}; both parents {{pcm}} {{de}} and bring him {{yo}}. The case goes before the elders, for real.`,
+    sw: [['pcm','carry am go town gate','take him to the town gate'],['yo','níwájú àwọn àgbà ìlú','before the town elders'],['de','am Eingang ihres Wohnortes','at the gate of their town'],['he','Vetafsu vo aviv veimo','his father and mother take hold of him']],
   },
   {
-    text: `They tell the elders, “This son of ours is stubborn and rebellious. He will not listen to us; he is a glutton and a drunkard.” {{he}}; {{pcm}}; {{yo}}; {{de}}. For real, their accusation is specific.`,
-    sw: [['pcm','Our son stubborn drink too much','our son is stubborn and drinks too much'],['yo','Ọmọ wa ọlọ̀tẹ̀ kò gbọ́ wa','our rebellious son does not obey us'],['de','Unser Sohn ist widerspenstig und hört nicht','our son is rebellious and does not listen'],['he','Beneinu zeh sorer umoreh einenu shomea','this son of ours is stubborn and rebellious and does not listen']],
+    text: `At the gate they say, “{{he}}; {{pcm}}, {{yo}} {{de}}.” Their son defies them, overeats, and drinks too much—seriously.`,
+    sw: [['pcm','e no dey hear us','he does not listen to us'],['yo','ó ń jẹ ju ìwọ̀n lọ','he eats to excess'],['de','und trinkt zu viel','and drinks too much'],['he','Beneinu zeh sorer umoreh einenu shomea','this son of ours is stubborn and rebellious and does not listen']],
   },
   {
-    text: `The men of that town stone him to death. That removes evil from among you, and all Israel hears and fears. {{he}}; {{pcm}}; {{yo}}; {{de}}. This sentence is grave, for real.`,
-    sw: [['pcm','Town men stone am until death','the town’s men stone him to death'],['yo','Àwọn ọkùnrin ìlú sọ ọ́ lókùúta pa','the town’s men stone him to death'],['de','Die Männer der Stadt steinigen ihn zu Tode','the town’s men stone him to death'],['he','Urejamuhu kol anshei iro vaavanim vamet','all the men of his town stone him and he dies']],
+    text: `Then {{he}}. Seriously, the town's men stone him to death; {{pcm}}, {{yo}} {{de}}. All Israel hears and fears.`,
+    sw: [['pcm','take evil comot among una','remove evil from among you'],['yo','kí gbogbo Israẹli gbọ́','so all Israel hears'],['de','und sich davor fürchten','and fears it'],['he','Urejamuhu kol anshei iro vaavanim vamet','all the men of his town stone him and he dies']],
   },
   {
-    text: `If someone commits a crime deserving death, is executed, and is hung on a tree, the body cannot be left there indefinitely. {{he}}; {{pcm}}; {{yo}}; {{de}}. For real, even the display has a limit.`,
-    sw: [['pcm','Execute person hang body for tree','execute a person and hang the body on a tree'],['yo','Pa ẹni ẹlẹ́ṣẹ̀ mọ́ ọn sórí igi','execute the offender and hang him on a tree'],['de','Hänge den Hingerichteten an einen Baum','hang the executed person on a tree'],['he','Vekhi yihyeh veish chet mishpat mavet','if a person has a sin deserving a death sentence']],
+    text: `If {{he}}, {{pcm}} and {{yo}} {{de}}, the sentence is carried out and the body hung on a tree. Hold up: the burial rule still applies.`,
+    sw: [['pcm','dem execute am for dat','they execute him for that'],['yo','sọ ọ́ sórí igi','hang him on a tree'],['de','nach dem vollstreckten Urteil','after the sentence is carried out'],['he','Vekhi yihyeh veish chet mishpat mavet','if a person has a sin deserving a death sentence']],
   },
   {
-    text: `Bury the body that very day; do not leave it on the tree overnight. The hanged one is under God's curse, and the land the LORD gives you must not be defiled—{{he}}. {{pcm}}; {{yo}}; {{de}}. No cap, burial cannot wait.`,
-    sw: [['pcm','Bury body same day no overnight','bury the body the same day, not overnight'],['yo','Sin òkú ní ọjọ́ náà má fi sílẹ̀','bury the body that same day, do not leave it'],['de','Begrabe den Leichnam noch am selben Tag','bury the body the very same day'],['he','Lo talin nivlato al haetz kavor tikberenu bayom hahu','do not leave his body overnight on the tree; bury him that day']],
+    text: `{{he}}—{{pcm}}. Bury him that same day, {{yo}}, {{de}}. The hanged one is under God's curse; do not defile the LORD's land, seriously.`,
+    sw: [['pcm','bury am dat same day','bury him that same day'],['yo','nítorí ẹni yí wà lábẹ́ èpè Ọlọ́run','because this person is under God’s curse'],['de','damit ihr das Land nicht entweiht','so that you do not defile the land'],['he','Lo talin nivlato al haetz','do not leave his body overnight on the tree']],
   },
 ];
 
