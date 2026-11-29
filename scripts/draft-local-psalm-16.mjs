@@ -1,0 +1,90 @@
+import { writePsalmsDraft } from './draft-local-psalms-common.mjs';
+
+const rows = [
+  { text: `Keep me safe, God; you are where I run for shelter and the one I trust. {{he}}. {{pcm}}; {{yo}}; {{de}}. For real, {{fr}}.`, sw: [
+    ['pcm', 'God keep me safe I trust you', 'God, keep me safe; I trust you'],
+    ['yo', 'Ọlọ́run dáàbò bò mí mo gbẹ́kẹ̀lé ọ', 'God, protect me; I trust you'],
+    ['de', 'Gott bewahre mich ich vertraue dir', 'God, preserve me; I trust you'],
+    ['he', 'Shamreni El ki chasiti vakh', 'keep me, God, for I take refuge in you'],
+    ['fr', 'garde-moi car je me réfugie en toi', 'keep me, for I take refuge in you'],
+  ] },
+  { text: `My soul says to the LORD, “You are my Lord.” The good in my life comes from you; I cannot make you richer with it. {{he}}. {{pcm}}; {{yo}}; {{de}}. No cap, {{ig}}; {{jam}}.`, sw: [
+    ['pcm', 'You be my Lord good come from you', 'you are my Lord and my good comes from you'],
+    ['yo', 'Ìwọ ni Olúwa mi ire mi wá láti ọ̀dọ̀ rẹ', 'you are my Lord and my good comes from you'],
+    ['de', 'Du bist mein Herr mein Gutes kommt von dir', 'you are my Lord; my good comes from you'],
+    ['he', 'Amart laAdonai Adonai atah tovati bal alekha', 'I said to the LORD, you are my Lord; my good is not beyond you'],
+    ['ig', 'Ị bụ Onyenwe m ihe ọma m sitere n’aka gị', 'you are my Lord and my good comes from you'],
+    ['jam', 'Yuh a mi Lord all good come from yuh', 'you are my Lord; all good comes from you'],
+  ] },
+  { text: `The holy people here on earth—the excellent ones—are where my delight lands. {{he}}. {{pcm}}; {{yo}}; {{de}}. For real, {{ha}}.`, sw: [
+    ['pcm', 'I love God people wey dey earth', 'I delight in God’s people on earth'],
+    ['yo', 'Mo ní inú dídùn sí àwọn ènìyàn mímọ́ ní ayé', 'I delight in the holy people on earth'],
+    ['de', 'An den Heiligen im Land habe ich Freude', 'I delight in the holy people of the land'],
+    ['he', 'Likdoshim asher baaretz hemah vaadirei kol cheftzi vam', 'the holy ones on earth are the excellent in whom is all my delight'],
+    ['ha', 'ina jin daɗin masu tsarki a ƙasa', 'I delight in the holy people on earth'],
+  ] },
+  { text: `Those racing after another god pile up sorrow. I will not pour their blood offerings or speak their gods' names on my lips—{{he}}. {{pcm}}; {{yo}}; {{de}}. That path is not it, for real—{{fr}}; {{jam}}.`, sw: [
+    ['pcm', 'People chase other gods collect sorrow', 'people pursuing other gods gather sorrow'],
+    ['yo', 'Àwọn tó ń lé ọlọ́run mìíràn ní ìbànújẹ́ púpọ̀', 'those chasing another god have many sorrows'],
+    ['de', 'Wer anderen Göttern nachläuft vermehrt sein Leid', 'those following other gods multiply sorrow'],
+    ['he', 'Yirbu atzvotam acher maharu bal asikh niskeihem midam', 'their sorrows multiply who rush after another; I will not pour their blood offerings'],
+    ['fr', 'je ne prononcerai pas leurs noms', 'I will not speak their names'],
+    ['jam', 'Mi nuh pour dem blood offering', 'I will not pour their blood offering'],
+  ] },
+  { text: `LORD, you yourself are my inheritance portion and my cup. You hold my lot steady—{{he}}. {{pcm}}; {{yo}}; {{de}}. No cap, {{ig}}.`, sw: [
+    ['pcm', 'God na my portion hold my lot', 'God is my portion and holds my lot'],
+    ['yo', 'Olúwa ni ìpín ogún mi ó sì di ìpín mi mú', 'the LORD is my inheritance portion and holds my lot'],
+    ['de', 'Der HERR ist mein Anteil und hält mein Los', 'the LORD is my portion and maintains my lot'],
+    ['he', 'Adonai menat chelki vekosi atah tomikh gorali', 'the LORD is my portion and cup; you maintain my lot'],
+    ['ig', 'Onyenweanyị bụ oke nketa m', 'the LORD is my inheritance portion'],
+  ] },
+  { text: `The boundary lines have fallen in beautiful places for me; this inheritance is genuinely good. {{he}}. {{pcm}}; {{yo}}; {{de}}. For real, {{ha}}; {{jam}}.`, sw: [
+    ['pcm', 'My share land for pleasant place', 'my inheritance lies in a pleasant place'],
+    ['yo', 'Ìpín mi wà ní ibi dídùn', 'my portion lies in a pleasant place'],
+    ['de', 'Mein Erbteil liegt an schönen Orten', 'my inheritance lies in beautiful places'],
+    ['he', 'Chavalim naflu li banemim af nachalat shafrah alai', 'the boundary lines fell in pleasant places; my inheritance is beautiful'],
+    ['ha', 'rabona ya faɗo a wuri mai daɗi', 'my portion fell in a pleasant place'],
+    ['jam', 'Mi portion land inna good place', 'my portion lies in a good place'],
+  ] },
+  { text: `I will bless the LORD for giving me counsel. Even through the night, my deepest thoughts keep teaching me—{{he}}. {{pcm}}; {{yo}}; {{de}}. No cap, {{fr}}; {{es}}.`, sw: [
+    ['pcm', 'God give me counsel for night', 'God gives me counsel in the night'],
+    ['yo', 'Olúwa fún mi ní ìmọ̀ràn ní alẹ́', 'the LORD gives me counsel at night'],
+    ['de', 'Der HERR berät mich auch nachts', 'the LORD counsels me even at night'],
+    ['he', 'Avarekh et Adonai asher yeatzani af leilot yisruni khilyotai', 'I bless the LORD who counsels me; at night my inward parts instruct me'],
+    ['fr', 'mon cœur m’instruit pendant la nuit', 'my heart instructs me during the night'],
+    ['es', 'mi interior me instruye de noche', 'my inward self instructs me at night'],
+  ] },
+  { text: `I keep the LORD in front of me, always. With him at my right hand, I will not be shaken—{{he}}. {{pcm}}; {{yo}}; {{de}}. For real, {{ig}}.`, sw: [
+    ['pcm', 'God dey my right hand I stand', 'God is at my right hand; I stand firm'],
+    ['yo', 'Olúwa wà ní ọwọ́ ọ̀tún mi mi ò ní mì', 'the LORD is at my right hand; I will not be shaken'],
+    ['de', 'Der HERR steht rechts von mir ich wanke nicht', 'the LORD stands at my right; I do not waver'],
+    ['he', 'Shiviti Adonai lenegdi tamid ki mimini bal emot', 'I set the LORD before me always; at my right hand I will not be moved'],
+    ['ig', 'Onyenweanyị nọ n’aka nri m', 'the LORD is at my right hand'],
+  ] },
+  { text: `So my heart is glad, my whole being rejoices, and even my body rests in hope. {{he}}. {{pcm}}; {{yo}}; {{de}}. No cap, {{ha}}; {{jam}}.`, sw: [
+    ['pcm', 'My heart glad body rest for hope', 'my heart is glad and my body rests in hope'],
+    ['yo', 'Ọkàn mi yọ̀ ara mi sì sinmi ní ìrètí', 'my heart rejoices and my body rests in hope'],
+    ['de', 'Mein Herz freut sich mein Leib ruht in Hoffnung', 'my heart rejoices and my body rests in hope'],
+    ['he', 'Laken samach libi vayagel kevodi af besari yishkon lavetach', 'therefore my heart is glad and my glory rejoices; my flesh dwells secure'],
+    ['ha', 'zuciyata tana murna jikina yana hutawa', 'my heart rejoices and my body rests'],
+    ['jam', 'Mi heart glad mi body rest safe', 'my heart is glad and my body rests safe'],
+  ] },
+  { text: `You will not leave my soul in Sheol, and you will not let your Holy One see corruption. {{he}}. {{pcm}}; {{yo}}; {{de}}. This promise holds, for real—{{fr}}.`, sw: [
+    ['pcm', 'God no leave my soul for grave', 'God will not leave my soul in the grave'],
+    ['yo', 'Ìwọ kò ní fi ẹ̀mí mi sílẹ̀ nínú ibojì', 'you will not leave my soul in the grave'],
+    ['de', 'Du lässt meinen Heiligen Verwesung nicht sehen', 'you do not let your Holy One see corruption'],
+    ['he', 'Ki lo taazov nafshi lishol lo titen chasidekha lirot shachat', 'you do not abandon my soul to Sheol or let your faithful one see decay'],
+    ['fr', 'tu ne laisseras pas ton saint voir la corruption', 'you will not let your Holy One see corruption'],
+  ] },
+  { text: `You show me the path of life; in your presence joy hits its full measure, and at your right hand delight runs on forever—{{he}}. {{pcm}}; {{yo}}; {{de}}. For real, {{ig}}; {{ha}}; {{sw}}.`, sw: [
+    ['pcm', 'God show life road full joy forever', 'God shows the path of life and lasting joy'],
+    ['yo', 'O fi ọ̀nà ìyè hàn mí àti ayọ̀ pípé', 'you show me the path of life and full joy'],
+    ['de', 'Du zeigst mir den Weg des Lebens voller Freude', 'you show me the way of life full of joy'],
+    ['he', "Todi'eni orach chayim sova semachot et panekha neemot biminhekha netzach", 'you show me life’s path; fullness of joy is before you, pleasures forever at your right hand'],
+    ['ig', 'Ọṅụ zuru ezu dị n’ihu gị', 'fullness of joy is in your presence'],
+    ['ha', 'cikakken farin ciki yana gabanka', 'full joy is before you'],
+    ['sw', 'furaha tele iko mbele zako', 'fullness of joy is before you'],
+  ] },
+];
+
+writePsalmsDraft(16, rows, 'saved bible.zip Psalm 16 (eleven verses)');
