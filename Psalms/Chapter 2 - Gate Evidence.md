@@ -5,8 +5,8 @@ Status: **draft; no merge or deployment**. Meaning source: `Psalms/Chapter 2.txt
 - Verse order and count: 1–12 match the saved source.
 - Word emojis and four switched words per verse in Nigerian Pidgin, Yoruba, German, and Hebrew: compiler passed; 66 contextual hover glosses generated.
 - Chapter switches: French, Igbo, Hausa, and Jamaican Patois appear four times each; Spanish and Swahili also appear.
-- Voice audit: no flagged parallel verses, missing voice cues, or excessive generic emoji.
-- Contextual switch retrofit: core phrases now occupy the distinct narrative or speech beats of rage and vain planning; royal conspiracy and rejected bonds; the LORD's laughter, wrath, and Zion decree; the king's sonship, inheritance, and iron-rod judgment; and the final commands to rulers. The 66 regenerated gloss phrases match the local compiled text. Final editorial review of natural flow is still pending.
+- Voice audit: zero parallel, repeated-core-gloss, missing-cue, or excessive-generic-emoji flags.
+- Same-meaning audit retrofit: revised verses 1, 3–5, and 10–12 so the core phrases distribute different subjects, actions, consequences, and quoted commands instead of four equivalent restatements. The 66 regenerated gloss phrases match the compiled text exactly. Human natural-flow review is still pending; the heuristic is not editorial approval.
 - Meaning review: 1–3 preserve the nations' revolt, kings' conspiracy, and their quoted rejection; 4–6 preserve the LORD's response and Zion's king; 7–9 preserve the decree and the LORD's quoted promise and judgment; 10–12 preserve the call to kings, fearful service, homage to the Son, warning, and refuge blessing.
 - Reader integration, rendered hover behavior, visual review, and final language/theology review: **pending**. This is a revised local draft, not a release-gate pass.
 

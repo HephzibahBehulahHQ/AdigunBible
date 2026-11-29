@@ -4,10 +4,10 @@ const rows = [
   {
     text: `Hold up—{{pcm}}? {{yo}} while {{fr}}; {{de}}. {{he}}—for real, all that fury has nothing to show.`,
     sw: [
-      ['pcm', 'Nations dey vex for nothing', 'nations rage for nothing'],
+      ['pcm', 'dem dey make noise big time', 'the nations make a great uproar'],
       ['yo', 'àwọn ènìyàn ń pète asán', 'the peoples plot emptiness'],
       ['de', 'Ihre Pläne führen ins Leere', 'their plans lead nowhere'],
-      ['he', 'Lamah rageshu goyim uleumim yehgu rik', 'why do nations rage and peoples plot emptiness'],
+      ['he', 'Lamah rageshu goyim uleumim', 'why do the nations and peoples rage'],
       ['fr', 'les peuples complotent en vain', 'the peoples plot in vain'],
     ],
   },
@@ -22,30 +22,30 @@ const rows = [
     ],
   },
   {
-    text: `The rulers voice one defiant plan: “{{pcm}}; {{yo}}, {{de}}—{{he}}.” {{ha}}; for real, they want every bond gone.`,
+    text: `The rulers voice one defiant plan: “{{pcm}}; {{yo}}. {{he}}—{{de}}.” {{ha}}; for real, they want every bond gone.`,
     sw: [
-      ['pcm', 'Make we break their rope', 'let us break their cords'],
-      ['yo', 'Ẹ jẹ́ kí a já ìdè wọn', 'let us break their bonds'],
-      ['de', 'ihre Stricke von uns werfen', 'throw their cords off us'],
-      ['he', 'Nenatkah et mosroteimo venashlikha mimenu avoteimo', 'let us break their restraints and cast away their cords'],
+      ['pcm', 'Make we snap every rope', 'let us snap every cord'],
+      ['yo', 'ìdè wọn kò ní dì wá', 'their bonds will not bind us'],
+      ['de', 'ohne ihre Fesseln leben wir', 'we live without their restraints'],
+      ['he', 'et mosroteimo venashlikha mimenu', 'their bonds, let us cast them away from us'],
       ['ha', 'mu yanke igiyoyin su', 'let us cut their cords'],
     ],
   },
   {
-    text: `The one seated in heaven, {{yo}}, answers with a laugh—{{pcm}}. {{he}}; {{de}} while {{jam}}. No cap, their challenge does not move his throne.`,
+    text: `Up there, {{yo}}—{{he}}. {{pcm}}; {{de}} while {{jam}}. No cap, their challenge does not move his throne.`,
     sw: [
-      ['pcm', 'God wey dey heaven dey laugh', 'God enthroned in heaven laughs'],
-      ['yo', 'Ẹni tí ó jókòó ní ọ̀run rẹ́rìn', 'the one seated in heaven laughs'],
+      ['pcm', 'dem plot no move God', 'their plot does not move God'],
+      ['yo', 'Ẹni tí ó jókòó ní ọ̀run', 'the one seated in heaven'],
       ['de', 'Er verspottet ihren großen Aufstand', 'he mocks their great uprising'],
-      ['he', 'Yoshev bashamayim yischak Adonai yilag lamo', 'the one seated in heaven laughs; the Lord mocks them'],
+      ['he', 'Yoshev bashamayim yischak Adonai', 'the one seated in heaven laughs, the LORD'],
       ['jam', 'Di Lord laugh at dem', 'the Lord laughs at them'],
     ],
   },
   {
     text: `Then {{he}}: {{pcm}} and {{yo}}. {{de}}. He speaks {{fr}}, leaving them {{es}}. For real, his fierce warning shakes them.`,
     sw: [
-      ['pcm', 'E go talk to dem with vex', 'he will speak to them in anger'],
-      ['yo', 'Olúwa bá wọn sọ̀rọ̀ nínú ìbínú', 'the LORD speaks to them in anger'],
+      ['pcm', 'dem go hear God voice', 'they will hear God’s voice'],
+      ['yo', 'ìbínú Olúwa ń jó', 'the LORD’s anger burns'],
       ['de', 'sein Zorn erschreckt die Herrscher', 'his anger terrifies the rulers'],
       ['he', 'Az yedaber eleimo veapo uvacharono yevahalemo', 'then he speaks in anger and terrifies them in fury'],
       ['fr', 'avec colère', 'with anger'],
@@ -97,7 +97,7 @@ const rows = [
   {
     text: `{{pcm}}. Judges of the earth, {{yo}}; {{de}}. {{he}}—{{ha}}, {{sw}}. For real, heed the warning now.`,
     sw: [
-      ['pcm', 'Kings make una wise up now', 'kings, be wise now'],
+      ['pcm', 'Kings drop that stubbornness now', 'kings, abandon stubbornness now'],
       ['yo', 'ẹ̀yin adájọ́ ilẹ̀ gba ìkìlọ̀', 'you judges of earth, receive warning'],
       ['de', 'jetzt lasst euch unterweisen', 'now let yourselves be instructed'],
       ['he', 'Veata melakhim haskilu hivasru shoftei aretz', 'now kings be wise; be warned, judges of the earth'],
@@ -108,8 +108,8 @@ const rows = [
   {
     text: `{{yo}} and {{de}}—{{pcm}}. {{he}}; {{ig}}, {{jam}}. For real, joy and reverence belong together before the LORD.`,
     sw: [
-      ['pcm', 'Joy dey inside holy fear too', 'joy belongs even within holy fear'],
-      ['yo', 'Ẹ sin Olúwa pẹ̀lú ìbẹ̀rù', 'serve the LORD with fear'],
+      ['pcm', 'Joy still dey here too', 'joy is still present too'],
+      ['yo', 'ọkàn yín gbọ̀n rìrì', 'your hearts tremble'],
       ['de', 'jubelt mit ehrfürchtigem Zittern', 'rejoice with reverent trembling'],
       ['he', 'Ivdu et Adonai beyirah vegilu bireadah', 'serve the LORD with fear and rejoice with trembling'],
       ['ig', 'Jirinụ egwu jeere Onyenwe anyị ozi', 'serve the LORD with fear'],
@@ -117,12 +117,12 @@ const rows = [
     ],
   },
   {
-    text: `Honor the Son: {{pcm}}, {{yo}}—{{de}}; {{he}}. Yet {{fr}} and {{ha}}. For real, blessed is everyone who takes refuge in him.`,
+    text: `{{pcm}}—{{yo}}—{{de}}; {{he}}. Yet {{fr}} and {{ha}}. For real, blessed is everyone who takes refuge in him.`,
     sw: [
-      ['pcm', 'Kiss di Son honor am', 'kiss the Son and honor him'],
+      ['pcm', 'Show di Son proper honor', 'give the Son due honor'],
       ['yo', 'ẹ fi ẹnu kò Ọmọ', 'kiss the Son'],
       ['de', 'bevor sein Zorn entbrennt', 'before his anger flares'],
-      ['he', 'Nashku var pen yeenaf vetovedu derekh', 'kiss the son lest he be angry and you perish from the way'],
+      ['he', 'pen yeenaf vetovedu derekh', 'lest he be angry and you perish from the way'],
       ['fr', 'heureux ceux qui se réfugient en lui', 'blessed are those who take refuge in him'],
       ['ha', 'masu dogara gare shi masu albarka ne', 'those who trust in him are blessed'],
     ],
