@@ -1,14 +1,14 @@
 {
   "1": [
     [
-      "Amarai haazinah Adonai binah hagigi",
-      "give ear to my words, LORD; consider my meditation",
-      "he"
-    ],
-    [
       "God hear my words an thoughts",
       "God, hear my words and thoughts",
       "pcm"
+    ],
+    [
+      "Amarai haazinah Adonai binah hagigi",
+      "give ear to my words, LORD; consider my meditation",
+      "he"
     ],
     [
       "Olúwa gbọ́ ọ̀rọ̀ mi àti èrò mi",
@@ -28,24 +28,24 @@
   ],
   "2": [
     [
-      "Hakshivah lekol shavi malki veElohai",
-      "listen to the voice of my cry, my King and my God",
-      "he"
-    ],
-    [
-      "My King my God hear my cry",
-      "my King and my God, hear my cry",
-      "pcm"
-    ],
-    [
-      "Ọba mi Ọlọ́run mi gbọ́ igbe mi",
-      "my King, my God, hear my cry",
+      "Ọba mi Ọlọ́run mi",
+      "my King, my God",
       "yo"
     ],
     [
-      "Mein König und mein Gott hör mein Rufen",
-      "my King and my God, hear my call",
+      "hör die Stimme meines Schreis",
+      "hear the voice of my cry",
       "de"
+    ],
+    [
+      "Na you I dey pray to",
+      "it is to you I pray",
+      "pcm"
+    ],
+    [
+      "Hakshivah lekol shavi malki veElohai",
+      "listen to the voice of my cry, my King and my God",
+      "he"
     ],
     [
       "Eze m Chineke m nụrụ mkpu m",
@@ -55,23 +55,23 @@
   ],
   "3": [
     [
+      "Morning time I pray",
+      "I pray in the morning",
+      "pcm"
+    ],
+    [
       "Adonai boker tishma koli boker e'erokh lekha vaatzapeh",
       "LORD, in the morning you hear my voice; I set my prayer before you and watch",
       "he"
     ],
     [
-      "Morning time I pray an watch God",
-      "in the morning I pray and watch for God",
-      "pcm"
-    ],
-    [
-      "Ní òwúrọ̀ mo gbàdúrà mo sì retí",
-      "in the morning I pray and wait expectantly",
+      "mo sì ń retí",
+      "and I wait expectantly",
       "yo"
     ],
     [
-      "Am Morgen bete ich und schaue auf",
-      "in the morning I pray and look up",
+      "Am Morgen schaue ich auf",
+      "in the morning I look up",
       "de"
     ],
     [
@@ -82,29 +82,29 @@
   ],
   "4": [
     [
-      "Ki lo El chafetz resha atah",
-      "for you are not a God who delights in wickedness",
-      "he"
-    ],
-    [
       "God no dey like wicked thing",
       "God takes no pleasure in wickedness",
       "pcm"
     ],
     [
-      "Ọlọ́run kò ní inú dídùn sí ìwà búburú",
-      "God does not delight in wickedness",
-      "yo"
+      "Ki lo El chafetz resha atah",
+      "for you are not a God who delights in wickedness",
+      "he"
     ],
     [
-      "Du hast keine Freude am Bösen",
-      "you take no pleasure in evil",
+      "Böses wohnt nicht bei dir",
+      "evil does not dwell with you",
       "de"
     ],
     [
       "Evil cyan live wid yuh",
       "evil cannot live with you",
       "jam"
+    ],
+    [
+      "Ọlọ́run kò ní inú dídùn sí ìwà búburú",
+      "God does not delight in wickedness",
+      "yo"
     ]
   ],
   "5": [
@@ -124,31 +124,31 @@
       "yo"
     ],
     [
-      "Die Hochmütigen bestehen nicht vor dir",
-      "the arrogant do not stand before you",
+      "los arrogantes no estarán ante ti",
+      "the arrogant will not stand before you",
+      "es"
+    ],
+    [
+      "Du hasst alle Übeltäter",
+      "you hate all evildoers",
       "de"
     ],
     [
       "tu hais ceux qui font le mal",
       "you hate those who do evil",
       "fr"
-    ],
-    [
-      "los arrogantes no estarán ante ti",
-      "the arrogant will not stand before you",
-      "es"
     ]
   ],
   "6": [
     [
-      "Teabed dovrei khazav ish damim umirmah",
-      "you destroy speakers of falsehood; a person of bloodshed and deceit",
-      "he"
-    ],
-    [
       "God go destroy people wey dey lie",
       "God will destroy people who lie",
       "pcm"
+    ],
+    [
+      "Teabed dovrei khazav ish damim umirmah",
+      "you destroy speakers of falsehood; a person of bloodshed and deceit",
+      "he"
     ],
     [
       "Olúwa kórìíra ẹlẹ́jẹ̀ àti ẹlẹ́tàn",
@@ -168,11 +168,6 @@
   ],
   "7": [
     [
-      "Vaani berov chasdekha avo veitekha",
-      "but I enter your house in the abundance of your mercy",
-      "he"
-    ],
-    [
       "Your mercy carry me enter your house",
       "your mercy lets me enter your house",
       "pcm"
@@ -183,9 +178,14 @@
       "yo"
     ],
     [
-      "Durch deine Gnade komme ich in dein Haus",
-      "through your mercy I enter your house",
+      "In Ehrfurcht verneige ich mich vor deinem Tempel",
+      "in reverence I bow before your temple",
       "de"
+    ],
+    [
+      "Vaani berov chasdekha avo veitekha",
+      "but I enter your house in the abundance of your mercy",
+      "he"
     ],
     [
       "cikin jinƙanka zan shiga gidanka",
@@ -195,18 +195,13 @@
   ],
   "8": [
     [
-      "Adonai nekheni vetzidkatekha lema'an shorerai",
-      "LORD, lead me in your righteousness because of my foes",
-      "he"
-    ],
-    [
       "God lead me for your right way",
       "God, lead me in your righteous way",
       "pcm"
     ],
     [
-      "Olúwa darí mi ní ọ̀nà òdodo rẹ",
-      "LORD, lead me in your righteous way",
+      "nítorí àwọn ọ̀tá mi",
+      "because of my enemies",
       "yo"
     ],
     [
@@ -218,22 +213,22 @@
       "Lead mi pon yuh straight road",
       "lead me on your straight road",
       "jam"
+    ],
+    [
+      "Adonai nekheni vetzidkatekha lema'an shorerai",
+      "LORD, lead me in your righteousness because of my foes",
+      "he"
     ]
   ],
   "9": [
-    [
-      "Ki ein befihu nekhonah kirbam havot",
-      "there is no truth in their mouth; their inward part is ruin",
-      "he"
-    ],
     [
       "Their mouth no get true word",
       "their mouths have no truthful word",
       "pcm"
     ],
     [
-      "Kò sí òtítọ́ nínú ẹnu wọn",
-      "there is no truth in their mouths",
+      "Ìnú wọn kún fún ìparun",
+      "their inward parts are full of ruin",
       "yo"
     ],
     [
@@ -245,6 +240,11 @@
       "leur langue répand la flatterie",
       "their tongue spreads flattery",
       "fr"
+    ],
+    [
+      "Ki ein befihu nekhonah kirbam havot",
+      "there is no truth in their mouth; their inward part is ruin",
+      "he"
     ]
   ],
   "10": [
@@ -259,41 +259,41 @@
       "pcm"
     ],
     [
-      "Jẹ́ kí ìmọ̀ràn wọn mú wọn ṣubú",
-      "let their own plans make them fall",
-      "yo"
-    ],
-    [
-      "Lass sie durch ihre eigenen Pläne fallen",
-      "let them fall by their own plans",
-      "de"
-    ],
-    [
       "Ka atụmatụ ha mee ka ha daa",
       "let their plans cause them to fall",
       "ig"
+    ],
+    [
+      "wọ́n ṣọ̀tẹ̀ sí ọ",
+      "they rebelled against you",
+      "yo"
+    ],
+    [
+      "Verstoße sie wegen ihrer vielen Vergehen",
+      "cast them out for their many transgressions",
+      "de"
     ]
   ],
   "11": [
-    [
-      "Veyismekhu khol chosei vakh leolam yeranenu",
-      "let all who take refuge in you rejoice and sing forever",
-      "he"
-    ],
     [
       "People wey trust God go rejoice",
       "people who trust God will rejoice",
       "pcm"
     ],
     [
-      "Àwọn tó gbẹ́kẹ̀lé ọ yóò yọ̀",
-      "those who trust you will rejoice",
-      "yo"
+      "Veyismekhu khol chosei vakh leolam yeranenu",
+      "let all who take refuge in you rejoice and sing forever",
+      "he"
     ],
     [
-      "Alle die dir vertrauen sollen jubeln",
-      "all who trust you should rejoice",
+      "Sie singen ewig vor Freude",
+      "they sing forever with joy",
       "de"
+    ],
+    [
+      "àwọn tó nífẹ̀ẹ́ orúkọ rẹ",
+      "those who love your name",
+      "yo"
     ],
     [
       "masu dogara gare ka su yi farin ciki",
@@ -313,13 +313,8 @@
   ],
   "12": [
     [
-      "Ki atah tevarekh tzadik Adonai katzinah ratzon teatrenu",
-      "for you, LORD, bless the righteous and surround them with favor like a shield",
-      "he"
-    ],
-    [
-      "God bless righteous person cover am",
-      "God blesses and covers the righteous person",
+      "God go bless righteous people",
+      "God will bless righteous people",
       "pcm"
     ],
     [
@@ -328,29 +323,34 @@
       "yo"
     ],
     [
-      "Du segnest Gerechte und schützt sie wie ein Schild",
-      "you bless the righteous and shield them",
+      "wie ein Schild ringsum",
+      "all around like a shield",
       "de"
     ],
     [
-      "ta faveur l’entoure comme un bouclier",
-      "your favor surrounds him like a shield",
+      "comme un bouclier",
+      "like a shield",
       "fr"
     ],
     [
-      "Amara gị gbara onye ezi omume gburugburu",
-      "your favor surrounds the righteous person",
+      "dịka ọta",
+      "like a shield",
       "ig"
     ],
     [
-      "albarkarka tana kewaye masu adalci",
-      "your blessing surrounds the righteous",
+      "kamar garkuwa",
+      "like a shield",
       "ha"
     ],
     [
-      "Yuh favor wrap dem like shield",
-      "your favor wraps them like a shield",
+      "like shield round dem",
+      "like a shield around them",
       "jam"
+    ],
+    [
+      "Ki atah tevarekh tzadik Adonai katzinah ratzon teatrenu",
+      "for you, LORD, bless the righteous and surround them with favor like a shield",
+      "he"
     ]
   ]
 }
