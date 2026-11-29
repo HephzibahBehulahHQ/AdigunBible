@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "provisional_owner_authorized",
-  "authorization": "Owner directed one aggregate live release in the 2026-11-29 Codex chat, explicitly allowing pending editorial and visual reviews. Owner separately directed a Psalms 50–150 aggregate release on 2026-11-29.",
+  "authorization": "Owner directed one aggregate live release in the 2026-11-29 Codex chat, explicitly allowing pending editorial and visual reviews. Owner separately directed a Psalms 50–150 aggregate release on 2026-11-29. Owner directed immediate single-batch deployment of local revisions on 2026-11-29.",
   "pending": [
     "independent verse voice",
     "Scripture meaning",
@@ -1113,14 +1113,14 @@
       "chapter": 50,
       "verses": 23,
       "glosses": 115,
-      "sha256": "e617469f34ed8efef5cc5cb5df757c3aa4cd9259ed7eeae5c027e1013a231d81"
+      "sha256": "00c2aec90d3498574afdce397da127427eb0ac5cb3ee03e2c31567450c8977a9"
     },
     {
       "book": "PSA",
       "chapter": 51,
       "verses": 19,
       "glosses": 94,
-      "sha256": "3111c6bd2ddba7c943fcd389a823f9a3a4d2102091c6be564eeec0d4299ed2fc"
+      "sha256": "2bb7d942382d9902cc44f01d300b7d1a5c26089cd492500ccad133a0b89ae51e"
     },
     {
       "book": "PSA",
@@ -1814,6 +1814,20 @@
       "verses": 6,
       "glosses": 50,
       "sha256": "f5f496efd689a659caeed8a7b58acd3366090c34059cbd58b1110174c4d17614"
+    },
+    {
+      "book": "1CH",
+      "chapter": 3,
+      "verses": 24,
+      "glosses": 115,
+      "sha256": "2ca9b098b2d9ca33df0bacb798efeb40e10a3972584ad1098aa575258d8e91ff"
+    },
+    {
+      "book": "1CH",
+      "chapter": 4,
+      "verses": 43,
+      "glosses": 190,
+      "sha256": "576e9e9f84848bbeb483898a307525dc4246e63dbea9a912e1fc99a3b83511fe"
     }
   ]
 }

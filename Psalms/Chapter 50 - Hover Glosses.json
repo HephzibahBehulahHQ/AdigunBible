@@ -11,7 +11,7 @@
       "pcm"
     ],
     [
-      "láti ìlà oòrùn títí wọ̀ oòrùn",
+      "láti ìlà oòrùn títí dé ìwọ̀ oòrùn",
       "from sunrise to sunset",
       "yo"
     ],
@@ -146,14 +146,14 @@
       "pcm"
     ],
     [
-      "ki Elohim shofet hu",
-      "for God himself is judge",
-      "he"
-    ],
-    [
       "der Himmel verkündet seine Gerechtigkeit",
       "the heavens proclaim his righteousness",
       "de"
+    ],
+    [
+      "ki Elohim shofet hu",
+      "for God himself is judge",
+      "he"
     ],
     [
       "Chineke bụ onye ikpe",
@@ -200,18 +200,18 @@
       "yo"
     ],
     [
-      "lo al zevacheikha ochichekha",
-      "I do not rebuke you for your sacrifices",
-      "he"
-    ],
-    [
       "deine Opfer stehen stets vor mir",
       "your offerings are continually before me",
       "de"
     ],
     [
-      "Mi nuh blame yuh sacrifice",
-      "I do not blame your sacrifice",
+      "lo al zevacheikha ochichekha",
+      "I do not rebuke you for your sacrifices",
+      "he"
+    ],
+    [
+      "Mi nah call yuh out fi yuh sacrifice dem",
+      "I am not rebuking you for your sacrifices",
       "jam"
     ]
   ],
@@ -222,7 +222,7 @@
       "he"
     ],
     [
-      "I no go collect bull for house",
+      "I no go carry your bull comot your house",
       "I will not take a bull from your house",
       "pcm"
     ],
@@ -313,7 +313,7 @@
       "yo"
     ],
     [
-      "die Welt und ihre Fülle gehört mir",
+      "die Welt und ihre Fülle gehören mir",
       "the world and its fullness belong to me",
       "de"
     ],
@@ -460,8 +460,8 @@
   ],
   "18": [
     [
-      "you see thief you join am",
-      "you see a thief and join him",
+      "you bin see thief you side with am",
+      "you saw a thief and sided with him",
       "pcm"
     ],
     [
@@ -480,8 +480,8 @@
       "de"
     ],
     [
-      "Yuh link up wid thief",
-      "you join a thief",
+      "Yuh side wid di thief",
+      "you side with the thief",
       "jam"
     ]
   ],
@@ -541,7 +541,7 @@
   ],
   "21": [
     [
-      "I keep quiet you think we same",
+      "I bin keep quiet you bin think say we be same",
       "I was silent and you thought we were alike",
       "pcm"
     ],
@@ -573,8 +573,8 @@
       "he"
     ],
     [
-      "ẹ rántí Ọlọ́run kí ẹ tó pẹ́",
-      "remember God before it is too late",
+      "ẹ ronú sí èyí ẹ̀yin tí ẹ ń gbàgbé Ọlọ́run",
+      "consider this, you who forget God",
       "yo"
     ],
     [
@@ -588,8 +588,8 @@
       "de"
     ],
     [
-      "chee echiche ndị chefuru Chineke",
-      "consider this, you who forgot God",
+      "Tụgharịanụ uche na nke a unu ndị na-echefu Chineke",
+      "consider this, you who forget God",
       "ig"
     ]
   ],
@@ -605,8 +605,8 @@
       "pcm"
     ],
     [
-      "ẹni tí ń fi ọpẹ́ bọ́ mi",
-      "the one who honors me with thanksgiving",
+      "ẹni tí ń fi ọpẹ́ bọ mi",
+      "the one who offers me thanksgiving",
       "yo"
     ],
     [
@@ -615,8 +615,8 @@
       "de"
     ],
     [
-      "mai godiya yana ɗaukaka ni",
-      "the thankful one glorifies me",
+      "mai miƙa godiya yana ɗaukaka ni",
+      "one who offers thanks glorifies me",
       "ha"
     ]
   ]
