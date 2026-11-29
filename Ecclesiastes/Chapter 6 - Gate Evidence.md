@@ -8,4 +8,6 @@ Local checks passed: the existing compiler found 12 verses, word-level palette e
 
 Retrofit: shorter core switches now sit within the unfolding image or question rather than a four-language tail block. The severe comparison in verses 3–6 and all gloss accuracy remain subject to independent editorial and language review.
 
+Second pass: revised verses 4–10 and 12 so the core switches carry separate images, questions, or consequences instead of repeating a full paraphrase. The tightened strict audit reported `repeated-core-gloss=0`; compiler and hover verifier pass for 12 verses and 66 phrases. The checks are mechanical and do not resolve the contextual review.
+
 Reader registration, visual hover/rendering, independent language review, and final editorial sign-off are **pending**. No tracked reader file, merge, or deployment was changed in this draft.
