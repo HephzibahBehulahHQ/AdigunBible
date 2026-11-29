@@ -22,6 +22,32 @@ const data = [
   [`He will raise you above the nations he made in praise, name, and honor, so that you are a holy people for the LORD your God, as he promised—{{he}}. {{pcm}}; {{yo}}; {{de}}. For real, holiness is the calling.`, 'God lift una among nations holy','Olúwa gbé yín ga láàárín orílẹ̀ èdè','Gott erhebt euch zu einem heiligen Volk','Uletitkha elyon al kol hagoyim asher asah'],
 ];
 
+// Weave the switches through the act of offering and the declaration.
+// Phrase-level hover meanings still require independent translation review.
+const woven = [
+  `When {{he}}—{{pcm}}, {{yo}}, {{de}}—the firstfruits command begins in the land the LORD gives you. For real, settle there and live it. {{fr}}.`,
+  `From that land, {{he}}: {{pcm}}, {{yo}}, {{de}}. Take the first produce in a basket to the place the LORD chooses for his name, no cap. {{ig}}.`,
+  `To the serving priest, say, “{{he}}; {{pcm}}, {{yo}}, {{de}}.” Today you declare arrival in the land sworn to your ancestors, for real. {{ha}}.`,
+  `Then {{he}}: {{pcm}}, {{yo}}, {{de}}. The priest sets your basket before the LORD's altar, no cap. {{jam}}.`,
+  `Say before the LORD, “{{he}}—{{pcm}}, {{yo}}, {{de}}. My ancestor wandered from Aram into Egypt with a few; there we became a great, strong, crowded nation.” Remember that small start, for real. {{fr}}.`,
+  `Continue, “{{he}}: {{pcm}}, {{yo}}, {{de}}. The Egyptians crushed us with hardship and harsh labor.” That pain was real, seriously. {{ig}}.`,
+  `“But {{he}}—{{pcm}}, {{yo}}, {{de}}. We cried to the God of our ancestors; he heard and saw our suffering, labor, and oppression.” For real, he heard. {{ha}}.`,
+  `“Then {{he}}: {{pcm}}, {{yo}}, {{de}}. The LORD brought us out with a strong hand, outstretched arm, fearsome power, signs, and wonders.” No cap, rescue was his. {{jam}}.`,
+  `“He {{he}}—{{pcm}}, {{yo}}, {{de}}. This land rich as milk and honey came from him.” For real, the gift is here. {{fr}}.`,
+  `“And now {{he}}: {{pcm}}, {{yo}}, {{de}}. LORD, here are the firstfruits from your land.” Set the basket before him and worship, no cap. {{ig}}.`,
+  `Over everything the LORD gave your household, {{he}}: {{pcm}}, {{yo}}, {{de}}. Rejoice with the Levite and the foreigner living among you, for real. {{ha}}.`,
+  `In the third year, {{he}}: {{pcm}}, {{yo}}, {{de}}. Finish setting aside the tithe and feed Levites, foreigners, orphans, and widows in your towns, no cap. {{jam}}.`,
+  `Then tell the LORD, “{{he}}—{{pcm}}, {{yo}}, {{de}}. I gave the holy portion to Levite, foreigner, orphan, and widow; I neither broke nor forgot your command.” For real, obedience is the claim. {{fr}}.`,
+  `“{{he}}—{{pcm}}, {{yo}}, {{de}}. I did not eat it while mourning, use it for uncleanness, or give any to the dead. I obeyed your commands.” Seriously, name each boundary. {{ig}}.`,
+  `Pray, “{{he}}: {{pcm}}, {{yo}}, {{de}}. From heaven bless Israel and the milk-and-honey land you swore to our ancestors.” For real, ask the LORD himself. {{ha}}.`,
+  `Today {{he}}; {{pcm}}, {{yo}}, {{de}}. Keep and do the LORD's laws with all heart and soul, no cap. {{jam}}.`,
+  `Today you declared the LORD your God: {{he}}; {{pcm}}, {{yo}}, {{de}}. Walk his ways, keep his commands, and heed his voice, for real. {{es}}.`,
+  `Today the LORD declared you his own treasured people: {{he}}; {{pcm}}, {{yo}}, {{de}}. He promised this; keep his commands, no cap. {{sw}}.`,
+  `And {{he}}: {{pcm}}, {{yo}}, {{de}}. He lifts you among the nations he made in praise, name, and honor, to be holy to him as promised, for real.`,
+];
+if (woven.length !== data.length) throw new Error('One woven template is required per verse');
+data.forEach((row, index) => { row[0] = woven[index]; });
+
 const extras = {fr:new Set([1,5,9,13]),ig:new Set([2,6,10,14]),ha:new Set([3,7,11,15]),jam:new Set([4,8,12,16]),es:new Set([17]),sw:new Set([18])};
 const meanings = [
   'settle in the land the LORD gives',
