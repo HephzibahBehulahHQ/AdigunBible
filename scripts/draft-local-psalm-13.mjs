@@ -1,9 +1,9 @@
 import { writePsalmsDraft } from './draft-local-psalms-common.mjs';
 
 const rows = [
-  { text: `{{he}}? {{pcm}}? {{yo}}—{{de}}? For real, {{fr}}; {{ig}}; {{ha}}. This silence hurts.`, sw: [
-    ['pcm', 'God you forget me forever', 'God, will you forget me forever'],
-    ['yo', 'títí di ìgbà wo', 'until what time'],
+  { text: `{{he}}? {{pcm}}? {{de}}—{{yo}}? For real, {{fr}}; {{ig}}; {{ha}}. This silence hurts.`, sw: [
+    ['pcm', 'e go reach forever so', 'will it really last forever'],
+    ['yo', 'kúrò lọ́dọ̀ mi pátápátá', 'completely away from me'],
     ['de', 'du verbirgst dein Gesicht', 'you hide your face'],
     ['he', 'Ad anah Adonai tishkacheni', 'how long, LORD, will you forget me'],
     ['fr', 'jusqu’à quand me cacheras-tu ton visage', 'how long will you hide your face from me'],
@@ -20,7 +20,7 @@ const rows = [
     ['ig', 'Mwute dị n’obi m kwa ụbọchị', 'sorrow is in my heart every day'],
   ] },
   { text: `{{he}}—{{pcm}}. {{yo}}, {{de}}. Please hear this, for real—{{ha}}; {{jam}}; {{fr}}.`, sw: [
-    ['pcm', 'God answer me abeg', 'God, please answer me'],
+    ['pcm', 'God hear my voice abeg', 'God, please hear my voice'],
     ['yo', 'tan ìmọ́lẹ̀ sí ojú mi', 'bring light to my eyes'],
     ['de', 'sonst schlafe ich den Todesschlaf', 'otherwise I sleep the sleep of death'],
     ['he', 'Habbitah aneni Adonai Elohai', 'look and answer, LORD my God'],
@@ -29,7 +29,7 @@ const rows = [
     ['fr', 'éclaire mes yeux avant la mort', 'light my eyes before death'],
   ] },
   { text: `{{he}}—{{pcm}}. {{yo}}, {{de}}. That boast would sting, for real—{{ig}}; {{ha}}; {{jam}}.`, sw: [
-    ['pcm', 'enemy no fit boast say e win', 'the enemy must not boast that he won'],
+    ['pcm', 'no let dem carry victory', 'do not let them take the victory'],
     ['yo', 'kí wọn má ṣe yọ̀', 'let them not rejoice'],
     ['de', 'wenn ich ins Wanken gerate', 'if I begin to slip'],
     ['he', 'Pen yomar oyvi yekhaltiv', 'lest my enemy say he has prevailed over me'],
@@ -38,9 +38,9 @@ const rows = [
     ['jam', 'Nuh let enemy brag seh him win', 'do not let the enemy boast that he won'],
   ] },
   { text: `{{he}}—{{pcm}}. {{yo}}; {{de}}. No cap, {{fr}}; {{ig}}; {{ha}}; {{es}}—your salvation has my heart singing.`, sw: [
-    ['pcm', 'I dey trust your mercy', 'I trust your mercy'],
+    ['pcm', 'sorrow still dey but I lean on you', 'sorrow remains, yet I lean on you'],
     ['yo', 'ọkàn mi yóò yọ̀', 'my heart will rejoice'],
-    ['de', 'über deine Rettung jubelt es', 'over your salvation it rejoices'],
+    ['de', 'wegen deiner rettenden Hilfe', 'because of your saving help'],
     ['he', 'Vaani bechasdekha batachti Adonai', 'but I trust your mercy, LORD'],
     ['fr', 'mon cœur se réjouit de ton salut', 'my heart rejoices in your salvation'],
     ['ig', 'Obi m ga-aṅụrị ọṅụ na nzọpụta gị', 'my heart will rejoice in your salvation'],
