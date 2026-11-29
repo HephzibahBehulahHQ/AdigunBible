@@ -1,24 +1,24 @@
 {
   "1": [
     [
-      "Your eyes like doves hair like goats",
-      "your eyes are like doves and hair like goats",
-      "pcm"
-    ],
-    [
-      "Ojú rẹ bí àdàbà irun rẹ bí ewúrẹ́",
-      "your eyes are like doves and hair like goats",
-      "yo"
-    ],
-    [
-      "Deine Augen gleichen Tauben dein Haar Ziegen",
-      "your eyes resemble doves, your hair goats",
-      "de"
-    ],
-    [
       "Hinakh yafah rayati einayikh yonim",
       "you are beautiful, my love, with dove-like eyes",
       "he"
+    ],
+    [
+      "ojú rẹ bí àdàbà",
+      "your eyes are like doves",
+      "yo"
+    ],
+    [
+      "your hair like goat flock",
+      "your hair is like a flock of goats",
+      "pcm"
+    ],
+    [
+      "vom Berg Gilead herabziehend",
+      "descending from Mount Gilead",
+      "de"
     ],
     [
       "tes yeux ressemblent à des colombes",
@@ -33,18 +33,18 @@
       "he"
     ],
     [
-      "Your teeth like sheep wey wash clean",
-      "your teeth are like freshly washed sheep",
+      "shorn sheep just wash clean",
+      "freshly shorn sheep have just been washed",
       "pcm"
     ],
     [
-      "Eyín rẹ bí àgùntàn tí a wẹ̀",
-      "your teeth are like washed sheep",
+      "ọ̀kọ̀ọ̀kan wọn bí ìbejì",
+      "each of them bears twins",
       "yo"
     ],
     [
-      "Deine Zähne gleichen frisch gewaschenen Schafen",
-      "your teeth resemble freshly washed sheep",
+      "keines bleibt ohne Junges",
+      "none remains without offspring",
       "de"
     ],
     [
@@ -55,24 +55,24 @@
   ],
   "3": [
     [
-      "Your lips red your talk sweet well well",
-      "your lips are red and your speech lovely",
-      "pcm"
-    ],
-    [
-      "Ètè rẹ pupa ọ̀rọ̀ rẹ sì lẹ́wà",
-      "your lips are red and your speech is lovely",
-      "yo"
-    ],
-    [
-      "Deine Lippen sind scharlachrot deine Rede schön",
-      "your lips are scarlet and speech beautiful",
-      "de"
-    ],
-    [
       "Kechut hashani siftotayikh umidbarekh naveh",
       "your lips are like scarlet thread and your speech lovely",
       "he"
+    ],
+    [
+      "your lips red like thread",
+      "your lips are red like thread",
+      "pcm"
+    ],
+    [
+      "ọ̀rọ̀ rẹ dùn ní etí",
+      "your speech is lovely to hear",
+      "yo"
+    ],
+    [
+      "deine Schläfen wie Granatapfelscheiben",
+      "your temples are like pomegranate slices",
+      "de"
     ],
     [
       "Leɓunanki ja ne maganarki tana da daɗi",
@@ -87,18 +87,18 @@
       "he"
     ],
     [
-      "Your neck like David tower full of shields",
-      "your neck is like David’s tower hung with shields",
+      "tower strong like armory",
+      "the tower is strong like an armory",
       "pcm"
     ],
     [
-      "Ọrùn rẹ bí ilé ìṣọ́ Dafidi pẹ̀lú asà",
-      "your neck is like David’s tower with shields",
+      "asà ẹgbẹ̀rún kan wà lórí rẹ",
+      "a thousand shields hang on it",
       "yo"
     ],
     [
-      "Dein Hals gleicht Davids Turm voller Schilde",
-      "your neck resembles David’s tower full of shields",
+      "Schilde mächtiger Krieger hängen dort",
+      "shields of mighty warriors hang there",
       "de"
     ],
     [
@@ -108,6 +108,11 @@
     ]
   ],
   "5": [
+    [
+      "Shnei shadayikh kishnei ofarim teomei tzeviyah",
+      "your two breasts are like twin young gazelles",
+      "he"
+    ],
     [
       "Your two breast like twin deer by lilies",
       "your two breasts are like twin deer among lilies",
@@ -124,11 +129,6 @@
       "de"
     ],
     [
-      "Shnei shadayikh kishnei ofarim teomei tzeviyah",
-      "your two breasts are like twin young gazelles",
-      "he"
-    ],
-    [
       "deux jeunes gazelles parmi les lys",
       "two young gazelles among the lilies",
       "fr"
@@ -141,18 +141,18 @@
       "he"
     ],
     [
-      "Till day break I go myrrh mountain",
-      "until daybreak I go to the mountain of myrrh",
+      "I go climb myrrh mountain",
+      "I go to the mountain of myrrh",
       "pcm"
     ],
     [
-      "Títí di òwúrọ̀ mo lọ sí òkè òjíá",
-      "until morning I go to the mountain of myrrh",
+      "òkè òjíá ni màá lọ",
+      "I will go to the myrrh mountain",
       "yo"
     ],
     [
-      "Bis zum Morgen gehe ich zum Myrrhenberg",
-      "until morning I go to the mountain of myrrh",
+      "zum Hügel des Weihrauchs",
+      "to the hill of frankincense",
       "de"
     ],
     [
@@ -162,6 +162,11 @@
     ]
   ],
   "7": [
+    [
+      "Kullekh yafah rayati umum ein bakh",
+      "you are altogether beautiful, my love; no flaw is in you",
+      "he"
+    ],
     [
       "You fine complete no spot for you",
       "you are wholly beautiful without a blemish",
@@ -178,11 +183,6 @@
       "de"
     ],
     [
-      "Kullekh yafah rayati umum ein bakh",
-      "you are altogether beautiful, my love; no flaw is in you",
-      "he"
-    ],
-    [
       "Kin yi kyau babu aibi gare ki",
       "you are beautiful without any fault",
       "ha"
@@ -195,18 +195,18 @@
       "he"
     ],
     [
-      "Come with me from Lebanon look down mountain",
-      "come with me from Lebanon and look from the mountains",
+      "look down from mountain top",
+      "look down from the mountain top",
       "pcm"
     ],
     [
-      "Wá pẹ̀lú mi láti Lebanoni olólùfẹ́",
-      "come with me from Lebanon, beloved",
+      "láti Ṣenir àti Hẹ́rímónì",
+      "from Shenir and Hermon",
       "yo"
     ],
     [
-      "Komm mit mir vom Libanon meine Braut",
-      "come with me from Lebanon, my bride",
+      "von Löwenhöhlen und Leopardenbergen",
+      "from lion dens and leopard mountains",
       "de"
     ],
     [
@@ -217,24 +217,24 @@
   ],
   "9": [
     [
-      "One look from you don take my heart",
-      "one glance from you captured my heart",
-      "pcm"
-    ],
-    [
-      "Ojú rẹ kan gba ọkàn mi",
-      "one glance from you captured my heart",
-      "yo"
-    ],
-    [
-      "Ein Blick von dir gewann mein Herz",
-      "one glance from you won my heart",
-      "de"
-    ],
-    [
       "Libavtini achoti kallah beachad meeinayikh",
       "you captured my heart, my sister and bride, with one eye",
       "he"
+    ],
+    [
+      "one look don take my heart",
+      "one glance captured my heart",
+      "pcm"
+    ],
+    [
+      "ẹ̀wọ̀n kan lórùn rẹ",
+      "one chain at your neck",
+      "yo"
+    ],
+    [
+      "dein Blick hat mich gewonnen",
+      "your glance has won me",
+      "de"
     ],
     [
       "un seul regard a pris mon cœur",
@@ -249,18 +249,18 @@
       "he"
     ],
     [
-      "Your love better pass wine your scent pass spice",
-      "your love is better than wine and scent better than spices",
+      "your love sweet pass wine",
+      "your love is sweeter than wine",
       "pcm"
     ],
     [
-      "Ìfẹ́ rẹ dára ju wáìnì lọ",
-      "your love is better than wine",
+      "òórùn rẹ ju turari lọ",
+      "your scent surpasses spices",
       "yo"
     ],
     [
-      "Deine Liebe ist besser als Wein",
-      "your love is better than wine",
+      "dein Duft übertrifft alle Gewürze",
+      "your fragrance surpasses every spice",
       "de"
     ],
     [
@@ -276,24 +276,24 @@
   ],
   "11": [
     [
-      "Honey and milk dey under your tongue",
-      "honey and milk are beneath your tongue",
-      "pcm"
-    ],
-    [
-      "Oyin àti wàrà wà lábẹ́ ahọ́n rẹ",
-      "honey and milk are under your tongue",
-      "yo"
-    ],
-    [
-      "Honig und Milch liegen unter deiner Zunge",
-      "honey and milk lie under your tongue",
-      "de"
-    ],
-    [
       "Nofet titofnah siftotayikh kallah devash vechalav",
       "your lips drip nectar, bride, with honey and milk",
       "he"
+    ],
+    [
+      "honey and milk dey there",
+      "honey and milk are there",
+      "pcm"
+    ],
+    [
+      "oyin àti wàrà wà níbẹ̀",
+      "honey and milk are there",
+      "yo"
+    ],
+    [
+      "deine Kleider duften nach Libanon",
+      "your clothes smell like Lebanon",
+      "de"
     ],
     [
       "Zuma da madara suna ƙarƙashin harshenki",
@@ -308,18 +308,18 @@
       "he"
     ],
     [
-      "My bride like garden wey fence round",
-      "my bride is like an enclosed garden",
+      "my bride be fenced garden",
+      "my bride is an enclosed garden",
       "pcm"
     ],
     [
-      "Ọgbà tí a ti sé ni olólùfẹ́ mi",
-      "my beloved is an enclosed garden",
+      "orísun omi tí a ti sé",
+      "a spring that has been closed",
       "yo"
     ],
     [
-      "Meine Braut ist ein verschlossener Garten",
-      "my bride is an enclosed garden",
+      "eine versiegelte Quelle bleibt verborgen",
+      "a sealed fountain remains hidden",
       "de"
     ],
     [
@@ -330,24 +330,24 @@
   ],
   "13": [
     [
-      "Your garden get pomegranate and sweet fruit",
-      "your garden has pomegranates and pleasant fruit",
-      "pcm"
-    ],
-    [
-      "Ọgbà rẹ ní pomegiranate àti èso dídùn",
-      "your garden has pomegranates and pleasant fruits",
-      "yo"
-    ],
-    [
-      "Dein Garten trägt Granatäpfel und gute Früchte",
-      "your garden bears pomegranates and good fruit",
-      "de"
-    ],
-    [
       "Shlachayikh pardes rimonim im peri megadim",
       "your shoots are an orchard of pomegranates with choice fruit",
       "he"
+    ],
+    [
+      "pomegranate and sweet fruit grow",
+      "pomegranates and pleasant fruit grow",
+      "pcm"
+    ],
+    [
+      "èso dídùn ń yọ níbẹ̀",
+      "pleasant fruit grows there",
+      "yo"
+    ],
+    [
+      "Henna und Narde wachsen dort",
+      "henna and spikenard grow there",
+      "de"
     ],
     [
       "ton verger porte des grenades parfumées",
@@ -362,18 +362,18 @@
       "he"
     ],
     [
-      "Spice full ground cinnamon myrrh and aloe",
-      "the place is full of spices, cinnamon, myrrh, and aloe",
+      "spice full everywhere for garden",
+      "spices fill the garden everywhere",
       "pcm"
     ],
     [
-      "Turari àti eso igi olóòórùn kún ibi",
-      "incense and fragrant trees fill the place",
+      "turari igi olóòórùn kún ibi",
+      "fragrant tree incense fills the place",
       "yo"
     ],
     [
-      "Zimt Myrrhe Aloe und Weihrauch duften hier",
-      "cinnamon, myrrh, aloes, and frankincense smell here",
+      "Weihrauch Myrrhe und Aloe duften",
+      "frankincense, myrrh, and aloe are fragrant",
       "de"
     ],
     [
@@ -389,24 +389,24 @@
   ],
   "15": [
     [
-      "You be fountain of living water from Lebanon",
-      "you are a fountain of living water from Lebanon",
-      "pcm"
-    ],
-    [
-      "Orísun omi ìyè ń ṣàn láti Lebanoni",
-      "a spring of living water flows from Lebanon",
-      "yo"
-    ],
-    [
-      "Lebendiges Wasser fließt aus dem Libanon",
-      "living water flows from Lebanon",
-      "de"
-    ],
-    [
       "Mayan gannim beer mayim chayim",
       "a garden fountain, a well of living waters",
       "he"
+    ],
+    [
+      "you be living water well",
+      "you are a well of living water",
+      "pcm"
+    ],
+    [
+      "omi ìyè ń ṣàn lọ",
+      "living water flows onward",
+      "yo"
+    ],
+    [
+      "Ströme kommen vom Libanon her",
+      "streams come from Lebanon",
+      "de"
     ],
     [
       "Ruwan rai na gudana daga Lebanon",
@@ -426,18 +426,18 @@
       "he"
     ],
     [
-      "North wind wake south wind come blow garden",
-      "north wind wake and south wind come blow the garden",
+      "make breeze blow my garden",
+      "let the wind blow through my garden",
       "pcm"
     ],
     [
-      "Afẹ́fẹ́ àríwá jí gúúsù sì wá",
-      "north wind wake and south wind come",
+      "kí turari rẹ tàn ká",
+      "let its spices spread their scent",
       "yo"
     ],
     [
-      "Nordwind erwache Südwind komm und wehe",
-      "north wind awake, south wind come and blow",
+      "mein Geliebter soll Früchte essen",
+      "my beloved should eat the fruit",
       "de"
     ],
     [
