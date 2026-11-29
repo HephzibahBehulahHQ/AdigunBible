@@ -9,3 +9,5 @@ Local checks passed: the existing compiler found 17 verses, word-level palette e
 Reader registration, visual hover/rendering, independent language review, and final editorial sign-off are **pending**. No tracked reader file, merge, or deployment was changed in this draft.
 
 Retrofit note: the earlier four-language tail lists were shortened and placed among the rose, garden, season, fox, and reunion images. The 17-verse compiler, strict cue audit, and 86-gloss hover verifier were rerun successfully. Naturalness and translation precision still require independent literary and language review.
+
+Second pass: overlap in verses 4, 6, 11, 13, 16, and 17 was split into feast/banner, left/right hand, winter/rain, fig/vine, belonging/grazing, and return/shadow/Bether roles. The tightened strict audit reports zero identical core-gloss flags, while independent semantic and language review remains pending.
