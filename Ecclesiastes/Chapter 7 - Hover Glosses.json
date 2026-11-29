@@ -1,24 +1,24 @@
 {
   "1": [
     [
-      "Good name better pass costly perfume",
-      "a good name is better than fine perfume",
-      "pcm"
-    ],
-    [
-      "Orúkọ rere sàn ju òróró olóòórùn",
-      "a good name is better than fine perfume",
-      "yo"
-    ],
-    [
-      "Ein guter Name ist besser als kostbares Öl",
-      "a good name is better than fine perfume",
-      "de"
-    ],
-    [
       "Tov shem mishemen tov veyom hamavet miyom hivaldo",
       "a good name is better than fine oil, and death day than birth day",
       "he"
+    ],
+    [
+      "good name better pass perfume",
+      "a good name is better than perfume",
+      "pcm"
+    ],
+    [
+      "orúkọ rere sàn ju òróró",
+      "a good name is better than oil",
+      "yo"
+    ],
+    [
+      "der Todestag übertrifft den Geburtstag",
+      "the day of death surpasses the day of birth",
+      "de"
     ],
     [
       "un bon nom vaut mieux que le parfum",
@@ -33,18 +33,18 @@
       "he"
     ],
     [
-      "Mourning house better pass feast house",
-      "a mourning house is better than a feast house",
+      "mourning house better pass party",
+      "a mourning house is better than a party",
       "pcm"
     ],
     [
-      "Ilé ọ̀fọ̀ sàn ju ilé àsè lọ",
-      "a mourning house is better than a feast house",
+      "ilé ọ̀fọ̀ sàn ju àsè",
+      "a mourning house is better than a feast",
       "yo"
     ],
     [
-      "Ein Trauerhaus ist besser als ein Festhaus",
-      "a mourning house is better than a feast house",
+      "der Tod trifft alle Menschen",
+      "death meets all people",
       "de"
     ],
     [
@@ -55,24 +55,24 @@
   ],
   "3": [
     [
-      "Sorrow fit make heart better pass laughter",
-      "sorrow may improve the heart more than laughter",
-      "pcm"
-    ],
-    [
-      "Ìbànújẹ lè mú ọkàn dára ju ẹ̀rín",
-      "sorrow may improve the heart more than laughter",
-      "yo"
-    ],
-    [
-      "Kummer kann das Herz mehr bessern als Lachen",
-      "sorrow may improve the heart more than laughter",
-      "de"
-    ],
-    [
       "Tov kaas mischok ki beroa panim yitav lev",
       "sorrow may improve the heart more than laughter",
       "he"
+    ],
+    [
+      "sorrow fit make heart better",
+      "sorrow can make the heart better",
+      "pcm"
+    ],
+    [
+      "ìbànújẹ mú ọkàn dára",
+      "sorrow improves the heart",
+      "yo"
+    ],
+    [
+      "Trauer ist besser als Lachen",
+      "sorrow is better than laughter",
+      "de"
     ],
     [
       "Baƙin ciki yana iya kyautata zuciya",
@@ -87,18 +87,18 @@
       "he"
     ],
     [
-      "Wise heart stay mourning fool heart party",
-      "wise hearts dwell with mourners while fools favor feasting",
+      "wise heart stay with mourners",
+      "the wise heart stays with mourners",
       "pcm"
     ],
     [
-      "Ọkàn ọlọ́gbọ́n wà ní ilé ọ̀fọ̀",
-      "wise hearts dwell with mourners while fools favor feasting",
+      "ọkàn ọlọ́gbọ́n wà ní ọ̀fọ̀",
+      "a wise heart is at mourning",
       "yo"
     ],
     [
-      "Das Herz der Weisen bleibt im Trauerhaus",
-      "wise hearts dwell with mourners while fools favor feasting",
+      "Narrenherzen bleiben im Festhaus",
+      "fools’ hearts remain in the feast house",
       "de"
     ],
     [
@@ -109,24 +109,24 @@
   ],
   "5": [
     [
-      "Wise correction better pass fool song",
-      "wise rebuke is better than a fool’s song",
-      "pcm"
-    ],
-    [
-      "Ìbáwí ọlọ́gbọ́n sàn ju orin aṣiwèrè",
-      "wise rebuke is better than a fool’s song",
-      "yo"
-    ],
-    [
-      "Tadel der Weisen ist besser als Torenlied",
-      "wise rebuke is better than a fool’s song",
-      "de"
-    ],
-    [
       "Tov lishmoa gaarat chakham mishomea ish shir kesilim",
       "wise rebuke is better than a fool’s song",
       "he"
+    ],
+    [
+      "wise correction better pass music",
+      "wise correction is better than music",
+      "pcm"
+    ],
+    [
+      "ìbáwí ọlọ́gbọ́n sàn ju orin",
+      "wise rebuke is better than song",
+      "yo"
+    ],
+    [
+      "das Lied eines Narren",
+      "the song of a fool",
+      "de"
     ],
     [
       "le reproche sage vaut mieux que la chanson folle",
@@ -141,18 +141,18 @@
       "he"
     ],
     [
-      "Fool laugh like thorn wey burn under pot",
-      "a fool’s laughter crackles like thorns under a pot",
+      "fool laugh like burning thorn",
+      "a fool laughs like a burning thorn",
       "pcm"
     ],
     [
-      "Ẹ̀rín aṣiwèrè bí ẹ̀gún tí ń jó lábẹ́ ìkòkò",
-      "a fool’s laughter crackles like thorns under a pot",
+      "ẹ̀gún ń jó lábẹ́ ìkòkò",
+      "thorns burn beneath a pot",
       "yo"
     ],
     [
-      "Torenlachen knistert wie Dornen unter dem Topf",
-      "a fool’s laughter crackles like thorns under a pot",
+      "einem Topf auf dem Feuer",
+      "a pot on the fire",
       "de"
     ],
     [
@@ -163,24 +163,24 @@
   ],
   "7": [
     [
-      "Oppression bend wise person bribe spoil heart",
-      "oppression distorts wisdom and a bribe damages the heart",
-      "pcm"
-    ],
-    [
-      "Ìnilára ń ba ọlọ́gbọ́n jẹ́ àbẹ̀tẹ́lẹ̀ ba ọkàn jẹ́",
-      "oppression distorts wisdom and a bribe damages the heart",
-      "yo"
-    ],
-    [
-      "Unterdrückung verdirbt Weise Bestechung zerstört Herzen",
-      "oppression distorts wisdom and a bribe damages the heart",
-      "de"
-    ],
-    [
       "Ki haoshek yeholel chakham veyabed et lev matanah",
       "oppression distorts wisdom and a bribe damages the heart",
       "he"
+    ],
+    [
+      "oppression fit bend wise person",
+      "oppression can distort a wise person",
+      "pcm"
+    ],
+    [
+      "àbẹ̀tẹ́lẹ̀ ba ọkàn jẹ́",
+      "a bribe damages the heart",
+      "yo"
+    ],
+    [
+      "Bestechung zerstört das Herz",
+      "bribery destroys the heart",
+      "de"
     ],
     [
       "Cin hanci yana lalata zuciya",
@@ -195,18 +195,18 @@
       "he"
     ],
     [
-      "End of matter better start patience beat pride",
-      "a good ending and patience outrank beginnings and pride",
+      "ending better pass the beginning",
+      "the ending is better than the beginning",
       "pcm"
     ],
     [
-      "Òpin ọ̀rọ̀ sàn ju ìbẹ̀rẹ̀ sùúrù sàn ju ìgbéraga",
-      "a good ending and patience outrank beginnings and pride",
+      "sùúrù sàn ju ìgbéraga",
+      "patience is better than pride",
       "yo"
     ],
     [
-      "Das Ende ist besser als Anfang Geduld besser als Stolz",
-      "a good ending and patience outrank beginnings and pride",
+      "Geduld ist besser als Stolz",
+      "patience is better than pride",
       "de"
     ],
     [
@@ -217,24 +217,24 @@
   ],
   "9": [
     [
-      "No quick vex anger dey sit with fools",
-      "do not rush into anger because it rests with fools",
-      "pcm"
-    ],
-    [
-      "Má yara bínú ìbínú ń gbé lọ́dọ̀ aṣiwèrè",
-      "do not rush into anger because it rests with fools",
-      "yo"
-    ],
-    [
-      "Werde nicht schnell zornig Zorn wohnt bei Toren",
-      "do not rush into anger because it rests with fools",
-      "de"
-    ],
-    [
       "Al tevahel beruchakha likos ki kaas becheik kesilim yanuach",
       "do not rush into anger because it rests with fools",
       "he"
+    ],
+    [
+      "no quick vex for mind",
+      "do not get angry quickly inside",
+      "pcm"
+    ],
+    [
+      "má yara bínú lára rẹ",
+      "do not rush to anger within yourself",
+      "yo"
+    ],
+    [
+      "Zorn wohnt bei Toren",
+      "anger dwells with fools",
+      "de"
     ],
     [
       "la colère demeure chez les insensés",
@@ -249,18 +249,18 @@
       "he"
     ],
     [
-      "No ask why old days better with no sense",
-      "asking why past days were better is not wise",
+      "no dey ask old days better",
+      "do not keep asking if old days were better",
       "pcm"
     ],
     [
-      "Má béèrè idi tí ọjọ́ àtijọ́ fi dára ju",
-      "asking why past days were better is not wise",
+      "kí ló dé ọjọ́ àtijọ́",
+      "why the old days",
       "yo"
     ],
     [
-      "Frag nicht warum früher alles besser war",
-      "asking why past days were better is not wise",
+      "das ist keine weise Frage",
+      "that is not a wise question",
       "de"
     ],
     [
@@ -271,24 +271,24 @@
   ],
   "11": [
     [
-      "Wisdom plus inheritance na good thing",
-      "wisdom is good alongside an inheritance",
-      "pcm"
-    ],
-    [
-      "Ọgbọ́n pẹ̀lú ogún jẹ́ ohun rere",
-      "wisdom is good alongside an inheritance",
-      "yo"
-    ],
-    [
-      "Weisheit mit Erbe ist eine gute Sache",
-      "wisdom is good alongside an inheritance",
-      "de"
-    ],
-    [
       "Tovah chokhmah im nachalah veyoter leroei hashemesh",
       "wisdom is good alongside an inheritance",
       "he"
+    ],
+    [
+      "wisdom plus inheritance na good",
+      "wisdom with an inheritance is good",
+      "pcm"
+    ],
+    [
+      "ọgbọ́n pẹ̀lú ogún dára",
+      "wisdom with inheritance is good",
+      "yo"
+    ],
+    [
+      "es nützt den Lebenden",
+      "it benefits the living",
+      "de"
     ],
     [
       "Hikima tare da gādo abu ne mai kyau",
@@ -303,18 +303,18 @@
       "he"
     ],
     [
-      "Wisdom cover money cover wisdom give life",
-      "wisdom and money shelter, but wisdom gives life",
+      "wisdom cover person well well",
+      "wisdom gives a person real shelter",
       "pcm"
     ],
     [
-      "Ọgbọ́n ń dáàbò bò owó ń dáàbò bò",
-      "wisdom and money shelter, but wisdom gives life",
+      "owó náà ń dáàbò bò",
+      "money too offers protection",
       "yo"
     ],
     [
-      "Weisheit schützt Geld schützt Weisheit gibt Leben",
-      "wisdom and money shelter, but wisdom gives life",
+      "Weisheit gibt ihrem Besitzer Leben",
+      "wisdom gives life to its owner",
       "de"
     ],
     [
@@ -325,24 +325,24 @@
   ],
   "13": [
     [
-      "Wetin God bend nobody fit straighten",
-      "no person can straighten what God made crooked",
-      "pcm"
-    ],
-    [
-      "Ohun tí Ọlọ́run tẹ̀ kò sí ẹni tó lè tọ́",
-      "no person can straighten what God made crooked",
-      "yo"
-    ],
-    [
-      "Was Gott krumm machte kann niemand begradigen",
-      "no person can straighten what God made crooked",
-      "de"
-    ],
-    [
       "Reeh et maaseh haElohim ki mi yukhal letaken",
       "no person can straighten what God made crooked",
       "he"
+    ],
+    [
+      "wetin God bend who fit straighten",
+      "who can straighten what God bent",
+      "pcm"
+    ],
+    [
+      "ohun tí Ọlọ́run tẹ̀",
+      "what God has bent",
+      "yo"
+    ],
+    [
+      "niemand kann es begradigen",
+      "nobody can straighten it",
+      "de"
     ],
     [
       "personne ne redresse ce que Dieu a courbé",
@@ -357,18 +357,18 @@
       "he"
     ],
     [
-      "Good day enjoy bad day think well",
-      "rejoice in good days and reflect in bad days",
+      "good day enjoy am well",
+      "rejoice fully on a good day",
       "pcm"
     ],
     [
-      "Ní ọjọ́ rere yọ̀ ní ọjọ́ ibi ronú",
-      "rejoice in good days and reflect in bad days",
+      "ní ọjọ́ ibi ronú",
+      "on a bad day reflect",
       "yo"
     ],
     [
-      "An guten Tagen freue dich an schweren denke nach",
-      "rejoice in good days and reflect in bad days",
+      "Gott machte auch diesen Tag",
+      "God made this day too",
       "de"
     ],
     [
@@ -379,24 +379,24 @@
   ],
   "15": [
     [
-      "Righteous person die wicked person live long",
-      "a righteous person may die while a wicked person lives long",
-      "pcm"
-    ],
-    [
-      "Olódodo lè kú ẹni búburú sì lè pẹ́",
-      "a righteous person may die while a wicked person lives long",
-      "yo"
-    ],
-    [
-      "Gerechte sterben Böse leben lange",
-      "a righteous person may die while a wicked person lives long",
-      "de"
-    ],
-    [
       "Yesh tzadik oved betzidko veyesh rasha maarikh beraato",
       "a righteous person may die while a wicked person lives long",
       "he"
+    ],
+    [
+      "righteous person fit die early",
+      "a righteous person may die early",
+      "pcm"
+    ],
+    [
+      "ẹni búburú sì lè pẹ́",
+      "a wicked person may live long",
+      "yo"
+    ],
+    [
+      "Böse leben lange weiter",
+      "wicked people keep living long",
+      "de"
     ],
     [
       "Adali yana mutuwa mugun yana daɗe",
@@ -411,18 +411,18 @@
       "he"
     ],
     [
-      "No overdo righteousness or claim too much wisdom",
-      "do not become excessively righteous or wise",
+      "no overdo your righteousness abeg",
+      "do not overdo righteousness",
       "pcm"
     ],
     [
-      "Má ṣe olódodo ju tàbí gbọ́n ju",
-      "do not become excessively righteous or wise",
+      "má ṣe olódodo ju bó ṣe yẹ",
+      "do not be righteous beyond what is fitting",
       "yo"
     ],
     [
-      "Sei nicht übermäßig gerecht oder überklug",
-      "do not become excessively righteous or wise",
+      "sei nicht übermäßig weise",
+      "do not be excessively wise",
       "de"
     ],
     [
@@ -438,18 +438,18 @@
       "he"
     ],
     [
-      "No overdo wickedness no be fool",
-      "do not be excessively wicked or foolish",
+      "no overdo wickedness for life",
+      "do not go too far into wickedness",
       "pcm"
     ],
     [
-      "Má ṣe ibi ju má sì ṣe aṣiwèrè",
-      "do not be excessively wicked or foolish",
+      "má ṣe aṣiwèrè rárá",
+      "do not act foolishly",
       "yo"
     ],
     [
-      "Sei nicht übermäßig böse oder töricht",
-      "do not be excessively wicked or foolish",
+      "stirb nicht vorzeitig daran",
+      "do not die prematurely from it",
       "de"
     ],
     [
@@ -460,24 +460,24 @@
   ],
   "18": [
     [
-      "Hold this one no drop other fear God",
-      "hold both warnings and fear God",
-      "pcm"
-    ],
-    [
-      "Di èyí mú má sì fi èkejì sílẹ̀",
-      "hold both warnings and fear God",
-      "yo"
-    ],
-    [
-      "Halte dieses fest lass jenes nicht los",
-      "hold both warnings and fear God",
-      "de"
-    ],
-    [
       "Tov asher teechoz bazeh vegam mizeh al tanach et yadekha",
       "hold this and do not let go of the other",
       "he"
+    ],
+    [
+      "hold this one no drop other",
+      "hold this and do not drop the other",
+      "pcm"
+    ],
+    [
+      "di èyí mú ṣọ́ èkejì",
+      "hold this and keep the other",
+      "yo"
+    ],
+    [
+      "Gottesfürchtige beachten beide Warnungen",
+      "God-fearing people heed both warnings",
+      "de"
     ],
     [
       "Mche Mungu shika maonyo yote mawili",
@@ -492,41 +492,41 @@
       "he"
     ],
     [
-      "Wisdom strong pass ten city big men",
-      "wisdom strengthens more than ten powerful city rulers",
+      "wisdom give wise person strength",
+      "wisdom gives a wise person strength",
       "pcm"
     ],
     [
-      "Ọgbọ́n lágbára ju olórí mẹ́wàá ní ìlú",
-      "wisdom strengthens more than ten powerful city rulers",
+      "ọgbọ́n lágbára ju olórí mẹ́wàá",
+      "wisdom is stronger than ten rulers",
       "yo"
     ],
     [
-      "Weisheit stärkt mehr als zehn Stadtherrscher",
-      "wisdom strengthens more than ten powerful city rulers",
+      "zehn mächtige Herrscher der Stadt",
+      "ten powerful rulers of the city",
       "de"
     ]
   ],
   "20": [
     [
-      "Nobody for earth do good never sin",
-      "no righteous person on earth does good without sin",
-      "pcm"
-    ],
-    [
-      "Kò sí olódodo lórí ilẹ̀ tí kì í dẹ́ṣẹ̀",
-      "no righteous person on earth does good without sin",
-      "yo"
-    ],
-    [
-      "Kein Gerechter auf Erden bleibt ohne Sünde",
-      "no righteous person on earth does good without sin",
-      "de"
-    ],
-    [
       "Ki adam ein tzadik baaretz asher yaaseh tov velo yecheta",
       "no righteous person on earth does good without sin",
       "he"
+    ],
+    [
+      "nobody for earth always good",
+      "nobody on earth is always good",
+      "pcm"
+    ],
+    [
+      "kò sí olódodo lórí ilẹ̀",
+      "there is no righteous one on earth",
+      "yo"
+    ],
+    [
+      "keiner bleibt ohne Sünde",
+      "nobody remains without sin",
+      "de"
     ]
   ],
   "21": [
@@ -536,41 +536,41 @@
       "he"
     ],
     [
-      "No listen every talk servant fit curse you",
-      "do not attend to every word lest a servant’s curse reach you",
+      "no listen every single talk",
+      "do not listen to every word",
       "pcm"
     ],
     [
-      "Má tẹ́tí sí gbogbo ọ̀rọ̀ ìránṣẹ́ lè bú ọ",
-      "do not attend to every word lest a servant’s curse reach you",
+      "má tẹ́tí sí gbogbo ọ̀rọ̀",
+      "do not listen to every word",
       "yo"
     ],
     [
-      "Achte nicht auf jedes Wort eines Dieners",
-      "do not attend to every word lest a servant’s curse reach you",
+      "dein Diener könnte dich verfluchen",
+      "your servant could curse you",
       "de"
     ]
   ],
   "22": [
     [
-      "Your heart know you don curse others too",
-      "you too have cursed others many times",
-      "pcm"
-    ],
-    [
-      "Ọkàn rẹ mọ pé ìwọ náà ti bú ẹlòmíràn",
-      "you too have cursed others many times",
-      "yo"
-    ],
-    [
-      "Dein Herz weiß du hast andere verflucht",
-      "you too have cursed others many times",
-      "de"
-    ],
-    [
       "Ki gam peamim rabot yada libekha asher gam atah kilalta",
       "you too have cursed others many times",
       "he"
+    ],
+    [
+      "your heart sabi your own talk",
+      "your heart knows your own speech",
+      "pcm"
+    ],
+    [
+      "ìwọ náà ti bú ẹlòmíràn",
+      "you too have cursed another person",
+      "yo"
+    ],
+    [
+      "du hast andere oft verflucht",
+      "you have often cursed others",
+      "de"
     ]
   ],
   "23": [
@@ -580,41 +580,41 @@
       "he"
     ],
     [
-      "I search wisdom but e far from me",
-      "the Teacher sought wisdom but it stayed far away",
+      "I chase wisdom e far",
+      "I pursue wisdom but it is far away",
       "pcm"
     ],
     [
-      "Mo wá ọgbọ́n ṣùgbọ́n ó jìnnà sí mi",
-      "the Teacher sought wisdom but it stayed far away",
+      "ó jìnnà sí mi",
+      "it is far from me",
       "yo"
     ],
     [
-      "Ich suchte Weisheit doch sie blieb fern",
-      "the Teacher sought wisdom but it stayed far away",
+      "sie blieb mir fern",
+      "it stayed far from me",
       "de"
     ]
   ],
   "24": [
     [
-      "Deep thing far who fit find am",
-      "the deep and distant matter cannot be found easily",
-      "pcm"
-    ],
-    [
-      "Ohun jìnnà jinlẹ̀ ta ló lè rí i",
-      "the deep and distant matter cannot be found easily",
-      "yo"
-    ],
-    [
-      "Tief und fern wer kann es ergründen",
-      "the deep and distant matter cannot be found easily",
-      "de"
-    ],
-    [
       "Rachok mah shehayah veamok amok mi yimtzaenu",
       "the deep and distant matter cannot be found easily",
       "he"
+    ],
+    [
+      "deep thing far from us",
+      "the deep matter is far from us",
+      "pcm"
+    ],
+    [
+      "ta ló lè rí i",
+      "who can find it",
+      "yo"
+    ],
+    [
+      "wer kann es ergründen",
+      "who can fathom it",
+      "de"
     ]
   ],
   "25": [
@@ -624,41 +624,41 @@
       "he"
     ],
     [
-      "I search wisdom reason and foolish madness",
-      "the Teacher searched wisdom and the reason beneath folly",
+      "I search wisdom for reason",
+      "I search wisdom for explanation",
       "pcm"
     ],
     [
-      "Mo wá ọgbọ́n àti ìdí òmùgọ̀",
-      "the Teacher searched wisdom and the reason beneath folly",
+      "mo wá ọgbọ́n àti ìdí",
+      "I seek wisdom and a reason",
       "yo"
     ],
     [
-      "Ich suchte Weisheit und den Grund der Torheit",
-      "the Teacher searched wisdom and the reason beneath folly",
+      "auch die Torheit des Bösen",
+      "also the folly of evil",
       "de"
     ]
   ],
   "26": [
     [
-      "That woman heart trap hand chain God person escape",
-      "the woman described is a snare from which one pleasing God escapes",
-      "pcm"
-    ],
-    [
-      "Obìnrin yẹn ní ọkàn ìdẹ ọwọ́ rẹ bí ẹ̀wọ̀n",
-      "the woman described is a snare from which one pleasing God escapes",
-      "yo"
-    ],
-    [
-      "Diese Frau ist eine Falle ihre Hände Fesseln",
-      "the woman described is a snare from which one pleasing God escapes",
-      "de"
-    ],
-    [
       "Umatza ani mar mimavet et haishah asher hi metzodim",
       "I found a woman more bitter than death, whose heart is snares",
       "he"
+    ],
+    [
+      "that woman heart na trap",
+      "that woman’s heart is a trap",
+      "pcm"
+    ],
+    [
+      "ọwọ́ rẹ dà bí ẹ̀wọ̀n",
+      "her hands are like chains",
+      "yo"
+    ],
+    [
+      "wer Gott gefällt entkommt ihr",
+      "whoever pleases God escapes her",
+      "de"
     ]
   ],
   "27": [
@@ -668,41 +668,41 @@
       "he"
     ],
     [
-      "Teacher count one by one find answer",
-      "the Teacher counted one by one to find an answer",
+      "teacher count one by one",
+      "the Teacher counts one by one",
       "pcm"
     ],
     [
-      "Oníwàásù ka ọ̀kan sí ọ̀kan láti rí ìdáhùn",
-      "the Teacher counted one by one to find an answer",
+      "láti rí ìdáhùn náà",
+      "to find that answer",
       "yo"
     ],
     [
-      "Der Prediger zählte eins zum anderen für Antwort",
-      "the Teacher counted one by one to find an answer",
+      "eins zum anderen zählen",
+      "count one thing beside another",
       "de"
     ]
   ],
   "28": [
     [
-      "I find one man for thousand no woman there",
-      "the Teacher found one man among a thousand but no woman in his search",
-      "pcm"
-    ],
-    [
-      "Mo rí ọkùnrin kan nínú ẹgbẹ̀rún kò sí obìnrin",
-      "the Teacher found one man among a thousand but no woman in his search",
-      "yo"
-    ],
-    [
-      "Einen Mann unter tausend fand ich keine Frau",
-      "the Teacher found one man among a thousand but no woman in his search",
-      "de"
-    ],
-    [
       "Adam echad meelef matzati veishah bekhol eleh lo matzati",
       "the Teacher found one man among a thousand but no woman in his search",
       "he"
+    ],
+    [
+      "I find one man from thousand",
+      "I found one man among a thousand",
+      "pcm"
+    ],
+    [
+      "kò sí obìnrin nínú wọn",
+      "no woman among them",
+      "yo"
+    ],
+    [
+      "keine Frau fand ich",
+      "I found no woman",
+      "de"
     ]
   ],
   "29": [
@@ -712,18 +712,18 @@
       "he"
     ],
     [
-      "God make people upright dem seek many tricks",
-      "God made humanity upright but people pursued many schemes",
+      "God make people upright first",
+      "God first made people upright",
       "pcm"
     ],
     [
-      "Ọlọ́run dá ènìyàn ní títọ́ wọ́n wá ọgbọ́n ẹ̀tàn",
-      "God made humanity upright but people pursued many schemes",
+      "wọ́n wá ọgbọ́n ẹ̀tàn púpọ̀",
+      "they sought many deceptive schemes",
       "yo"
     ],
     [
-      "Gott schuf Menschen aufrecht sie suchten viele Pläne",
-      "God made humanity upright but people pursued many schemes",
+      "Menschen suchten viele Pläne",
+      "people pursued many schemes",
       "de"
     ]
   ]
