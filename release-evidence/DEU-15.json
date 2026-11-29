@@ -1,0 +1,9 @@
+{
+  "book": "DEU",
+  "chapter": 15,
+  "versesVar": "deuteronomyFifteenth",
+  "glossesVar": "deuteronomyFifteenthGlosses",
+  "expectedVerseCount": 23,
+  "sourceFile": "Deuteronomy/Chapter 15.txt",
+  "status": "in_review"
+}
