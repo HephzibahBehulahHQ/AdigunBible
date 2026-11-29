@@ -6,4 +6,6 @@ The saved `bible.zip` source was extracted to `Chapter 6.txt` (12 ordered verses
 
 Local checks passed: the existing compiler found 12 verses, word-level palette emojis, and 66 contextual glosses; the strict voice audit found zero plain-cue, parallel-layout, or sparkle-heavy verses; `node scripts/verify-local-wisdom.mjs Ecclesiastes 6` confirmed sequential source/draft verses, 4+ Nigerian Pidgin/Yoruba/German/Hebrew words per verse, 4 phrases each in French/Igbo/Hausa/Jamaican Patois across the chapter, Spanish and Swahili, and all 66 gloss phrases matching reader tokens.
 
+Retrofit: shorter core switches now sit within the unfolding image or question rather than a four-language tail block. The severe comparison in verses 3–6 and all gloss accuracy remain subject to independent editorial and language review.
+
 Reader registration, visual hover/rendering, independent language review, and final editorial sign-off are **pending**. No tracked reader file, merge, or deployment was changed in this draft.

@@ -1,24 +1,24 @@
 {
   "1": [
     [
-      "I see bad thing under sun plenty people face am",
-      "I saw a widespread evil under the sun",
-      "pcm"
-    ],
-    [
-      "Mo rí ohun búburú lábẹ́ oòrùn lórí ọ̀pọ̀ ènìyàn",
-      "I saw a widespread evil under the sun",
-      "yo"
-    ],
-    [
-      "Ich sah ein verbreitetes Übel unter der Sonne",
-      "I saw a widespread evil under the sun",
-      "de"
-    ],
-    [
       "Yesh raah asher raiti tachat hashemesh verabah hi al haadam",
       "I saw a widespread evil under the sun",
       "he"
+    ],
+    [
+      "I see bad thing for earth",
+      "I saw an evil thing on earth",
+      "pcm"
+    ],
+    [
+      "ó kan ọ̀pọ̀ ènìyàn",
+      "it affects many people",
+      "yo"
+    ],
+    [
+      "ein weit verbreitetes Übel",
+      "a widespread evil",
+      "de"
     ],
     [
       "j’ai vu un mal répandu sous le soleil",
@@ -33,18 +33,18 @@
       "he"
     ],
     [
-      "God give person money honor but no enjoyment",
-      "God gives a person wealth and honor but no enjoyment",
+      "God give riches and honour",
+      "God gives riches and honor",
       "pcm"
     ],
     [
-      "Ọlọ́run fún ènìyàn ní ọrọ̀ àti ọlá láìjẹ́ kó gbádùn",
-      "God gives a person wealth and honor but no enjoyment",
+      "kò jẹ́ kó gbádùn wọn",
+      "he is not allowed to enjoy them",
       "yo"
     ],
     [
-      "Gott gibt Reichtum und Ehre ohne Genuss",
-      "God gives a person wealth and honor but no enjoyment",
+      "ein Fremder verzehrt alles",
+      "a stranger consumes it all",
       "de"
     ],
     [
@@ -60,24 +60,24 @@
   ],
   "3": [
     [
-      "Hundred children long life still no satisfaction",
-      "a hundred children and long life cannot help a person without satisfaction",
-      "pcm"
-    ],
-    [
-      "Ọmọ ọgọ́rùn-ún àti ọjọ́ pípẹ́ kò mú ìtẹ́lọ́run",
-      "a hundred children and long life cannot help a person without satisfaction",
-      "yo"
-    ],
-    [
-      "Hundert Kinder und langes Leben ohne Erfüllung",
-      "a hundred children and long life cannot help a person without satisfaction",
-      "de"
-    ],
-    [
       "Im yolid ish meah veshanim rabot yichyeh",
       "a person has a hundred children and lives many years",
       "he"
+    ],
+    [
+      "hundred children long life still empty",
+      "a hundred children and long life still leave emptiness",
+      "pcm"
+    ],
+    [
+      "ọmọ ọgọ́rùn-ún kò mú ìtẹ́lọ́run",
+      "a hundred children do not bring satisfaction",
+      "yo"
+    ],
+    [
+      "überhaupt kein Begräbnis findet",
+      "receives no burial at all",
+      "de"
     ],
     [
       "Yara ɗari da tsawon rai ba su isa ba",
@@ -119,6 +119,11 @@
   ],
   "5": [
     [
+      "Gam shemesh lo raah velo yada nachat lazeh mizeh",
+      "the untimely birth never saw the sun and has more rest",
+      "he"
+    ],
+    [
       "E never see sun e get more rest",
       "the untimely birth never saw the sun and has more rest",
       "pcm"
@@ -132,11 +137,6 @@
       "Es sah keine Sonne und hat mehr Ruhe",
       "the untimely birth never saw the sun and has more rest",
       "de"
-    ],
-    [
-      "Gam shemesh lo raah velo yada nachat lazeh mizeh",
-      "the untimely birth never saw the sun and has more rest",
-      "he"
     ],
     [
       "Ọ hụghị anyanwụ ma zuru ike",
@@ -178,24 +178,24 @@
   ],
   "7": [
     [
-      "People work for food but hunger no finish",
-      "people labor for food yet appetite stays unsatisfied",
-      "pcm"
-    ],
-    [
-      "Enìyàn ń ṣiṣẹ́ fún oúnjẹ ìfẹ́ inú kò tán",
-      "people labor for food yet appetite stays unsatisfied",
-      "yo"
-    ],
-    [
-      "Menschen arbeiten fürs Essen doch Hunger bleibt",
-      "people labor for food yet appetite stays unsatisfied",
-      "de"
-    ],
-    [
       "Kol amal haadam lefihu vegam hanefesh lo timale",
       "people labor for food yet appetite stays unsatisfied",
       "he"
+    ],
+    [
+      "people work make mouth chop",
+      "people labor to feed their mouths",
+      "pcm"
+    ],
+    [
+      "ìfẹ́ inú kò tán",
+      "the appetite is not filled",
+      "yo"
+    ],
+    [
+      "Hunger bleibt dennoch bestehen",
+      "hunger nevertheless remains",
+      "de"
     ],
     [
       "on travaille pour manger sans être rassasié",
@@ -210,18 +210,18 @@
       "he"
     ],
     [
-      "Wetin wise person gain pass fool",
-      "what advantage does wisdom give over folly",
+      "wetin wise person gain pass fool",
+      "what does a wise person gain beyond a fool",
       "pcm"
     ],
     [
-      "Kí ni ọlọ́gbọ́n ní ju aṣiwèrè lọ",
-      "what advantage does wisdom give over folly",
+      "kí ni ọlọ́gbọ́n ní sí i",
+      "what more does the wise person have",
       "yo"
     ],
     [
-      "Was hat ein Weiser mehr als ein Narr",
-      "what advantage does wisdom give over folly",
+      "welchen Vorteil hat ein Armer",
+      "what advantage has a poor person",
       "de"
     ],
     [
@@ -237,24 +237,24 @@
   ],
   "9": [
     [
-      "Wetin eye see better pass desire wey waka",
-      "what the eyes see is better than wandering desire",
-      "pcm"
-    ],
-    [
-      "Ohun tí ojú rí sàn ju ìfẹ́ tí ń rìn",
-      "what the eyes see is better than wandering desire",
-      "yo"
-    ],
-    [
-      "Was Augen sehen ist besser als wanderndes Verlangen",
-      "what the eyes see is better than wandering desire",
-      "de"
-    ],
-    [
       "Tov mareh einayim mehaloch nafesh gam zeh hevel",
       "what the eyes see is better than wandering desire",
       "he"
+    ],
+    [
+      "wetin eye see better pass",
+      "what the eyes see is better",
+      "pcm"
+    ],
+    [
+      "ohun tí ojú rí",
+      "what the eyes see",
+      "yo"
+    ],
+    [
+      "wanderndes Verlangen ohne Ziel",
+      "wandering desire without destination",
+      "de"
     ],
     [
       "Abin da ido ya gani ya fi buri yawo",
@@ -274,18 +274,18 @@
       "he"
     ],
     [
-      "Wetin happen already known human no fight stronger",
-      "what has happened is known and humans cannot contest the stronger",
+      "wetin happen already get name",
+      "what happened already has a name",
       "pcm"
     ],
     [
-      "Ohun tó ti ṣẹlẹ̀ ti hàn ènìyàn kò lè bá alágbára jà",
-      "what has happened is known and humans cannot contest the stronger",
+      "ènìyàn kò lè bá alágbára jà",
+      "a human cannot contend with one stronger",
       "yo"
     ],
     [
-      "Geschehenes ist bekannt Menschen streiten nicht mit Stärkeren",
-      "what has happened is known and humans cannot contest the stronger",
+      "Menschen streiten nicht mit Stärkeren",
+      "humans do not contend with stronger ones",
       "de"
     ],
     [
@@ -296,24 +296,24 @@
   ],
   "11": [
     [
-      "Plenty things add emptiness no gain",
-      "many things increase emptiness without human gain",
-      "pcm"
-    ],
-    [
-      "Nǹkan púpọ̀ ń pọ̀ sí òfo láìsí èrè",
-      "many things increase emptiness without human gain",
-      "yo"
-    ],
-    [
-      "Viele Dinge vermehren Leere ohne Gewinn",
-      "many things increase emptiness without human gain",
-      "de"
-    ],
-    [
       "Ki yesh devarim harbeh marbim havel mah yoter laadam",
       "many things increase emptiness without human gain",
       "he"
+    ],
+    [
+      "plenty things add empty noise",
+      "many things add emptiness",
+      "pcm"
+    ],
+    [
+      "nǹkan púpọ̀ ń pọ̀ sí òfo",
+      "many things multiply emptiness",
+      "yo"
+    ],
+    [
+      "ohne Nutzen für Menschen",
+      "without benefit for people",
+      "de"
     ],
     [
       "Ọtụtụ ihe na-abawanye ihe efu",
@@ -328,18 +328,18 @@
       "he"
     ],
     [
-      "Nobody know wetin good for brief life",
-      "no person knows what is good through brief life or what follows",
+      "who sabi wetin good for life",
+      "who knows what is good in life",
       "pcm"
     ],
     [
-      "Kò sí ẹni tó mọ ohun rere fún ìgbésí ayé kúkúrú",
-      "no person knows what is good through brief life or what follows",
+      "kò sí ẹni tó mọ̀",
+      "nobody knows",
       "yo"
     ],
     [
-      "Niemand weiß was im kurzen Leben gut ist",
-      "no person knows what is good through brief life or what follows",
+      "wer kennt das Danach",
+      "who knows what comes afterward",
       "de"
     ],
     [
