@@ -8,4 +8,6 @@ Local checks passed: the existing compiler found 20 verses, word-level palette e
 
 Retrofit: the four core switches in each verse have shorter, contextual glosses and now appear among the verse images and counsel instead of as a separate translation block. Mechanical passing results do not establish literary naturalness or source fidelity; those remain for independent review.
 
+Second pass: verses 1, 2, 5, and 10 still bundled overlapping core meanings. The fly/oil/folly, right/left heart, ruler's error, and dull axe/wisdom images now use narrower phrase roles. The tightened strict audit reports zero identical core-gloss flags; semantic overlap and source fidelity still require independent review.
+
 Reader registration, visual hover/rendering, independent language review, and final editorial sign-off are **pending**. No tracked reader file, merge, or deployment was changed in this draft.
