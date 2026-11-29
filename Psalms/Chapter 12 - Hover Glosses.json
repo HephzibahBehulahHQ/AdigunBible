@@ -1,23 +1,23 @@
 {
   "1": [
     [
-      "Hoshiah Adonai ki gamar chasid ki passu emunim mibnei adam",
-      "save, LORD, for the godly are gone and the faithful vanish from people",
+      "Hoshiah Adonai ki gamar chasid",
+      "save, LORD, for the godly one is gone",
       "he"
     ],
     [
-      "God help faithful people don scarce",
-      "God, help; faithful people have become scarce",
+      "faithful people don scarce",
+      "faithful people have become scarce",
       "pcm"
     ],
     [
-      "Olúwa ràn wá lọ́wọ́ àwọn olóòótọ́ ń dín kù",
-      "LORD, help; faithful people are dwindling",
+      "àwọn olóòótọ́ ń dín kù",
+      "faithful people are dwindling",
       "yo"
     ],
     [
-      "HERR hilf die Treuen verschwinden unter Menschen",
-      "LORD, help; the faithful disappear among people",
+      "unter Menschen bleibt kaum Treue",
+      "among humans little faithfulness remains",
       "de"
     ],
     [
@@ -33,23 +33,23 @@
   ],
   "2": [
     [
-      "Shav yedabru ish et reehu sefat chalakot belev valev",
-      "each speaks falsehood to a neighbor with flattering lips and a double heart",
-      "he"
-    ],
-    [
-      "Dem mouth sweet but heart double",
-      "their words flatter but their heart is double",
+      "dem dey lie to neighbor",
+      "they lie to their neighbor",
       "pcm"
     ],
     [
-      "Wọ́n ń sọ irọ́ pẹ̀lú ọkàn méjì",
-      "they speak lies with a double heart",
+      "shav yedabru ish et reehu",
+      "each speaks falsehood to a neighbor",
+      "he"
+    ],
+    [
+      "ètè oníyìn pẹ̀lú ọkàn méjì",
+      "flattering lips with a double heart",
       "yo"
     ],
     [
-      "Sie reden schmeichelnd mit doppeltem Herzen",
-      "they speak with flattery and a double heart",
+      "ihre Herzen sind zweigeteilt",
+      "their hearts are divided",
       "de"
     ],
     [
@@ -65,23 +65,23 @@
   ],
   "3": [
     [
-      "Yakhret Adonai kol siftei chalakot lashon medaberet gedolot",
-      "may the LORD cut off flattering lips and the tongue speaking proud things",
+      "yakhret Adonai kol siftei chalakot",
+      "may the LORD cut off all flattering lips",
       "he"
     ],
     [
-      "God cut off smooth lips proud tongue",
-      "God, cut off flattering lips and the proud tongue",
+      "God cut dem smooth lips",
+      "God, cut off their flattering lips",
       "pcm"
     ],
     [
-      "Olúwa gé ètè oníyìn àti ahọ́n ìgbéraga",
-      "the LORD cuts off flattering lips and the proud tongue",
+      "ahọ́n ń sọ ohun ńlá",
+      "the tongue speaks great things",
       "yo"
     ],
     [
-      "Der HERR schneide schmeichelnde Lippen ab",
-      "may the LORD cut off flattering lips",
+      "ihre Zungen prahlen maßlos",
+      "their tongues boast without restraint",
       "de"
     ],
     [
@@ -97,24 +97,24 @@
   ],
   "4": [
     [
-      "Asher amru lilshonenu nagbir sefatenu itanu mi adon lanu",
-      "they said our tongue will prevail, our lips are ours; who is lord over us",
-      "he"
-    ],
-    [
-      "Our mouth na ours who rule us",
-      "our mouths are ours; who rules us",
+      "Our tongue go win for us",
+      "our tongue will prevail for us",
       "pcm"
     ],
     [
-      "Ahọ́n wa yóò borí ta ni olúwa wa",
-      "our tongue will win; who is our lord",
-      "yo"
+      "lilshonenu nagbir sefatenu itanu",
+      "with our tongue we will prevail; our lips are ours",
+      "he"
     ],
     [
-      "Unsere Lippen gehören uns wer beherrscht uns",
-      "our lips are ours; who rules us",
+      "Unsere Lippen gehören nur uns",
+      "our lips belong only to us",
       "de"
+    ],
+    [
+      "ta ni olúwa wa",
+      "who is our lord",
+      "yo"
     ],
     [
       "Egbugbere ọnụ anyị bụ nke anyị",
@@ -129,23 +129,23 @@
   ],
   "5": [
     [
-      "Mishod aniyim meanqat evyonim atah akum yomar Adonai",
-      "for the oppression of the poor and sighing of the needy, now I rise, says the LORD",
+      "mishod aniyim meanqat evyonim",
+      "because the poor are oppressed and the needy groan",
       "he"
     ],
     [
-      "God say I go rise save poor",
-      "God says he will rise to save the poor",
+      "poor dey cry out now",
+      "the poor are crying out now",
       "pcm"
     ],
     [
-      "Olúwa wí pé èmi yóò dìde fún aláìní",
-      "the LORD says I will rise for the needy",
+      "èmi yóò dìde fún aláìní",
+      "I will rise for the needy",
       "yo"
     ],
     [
-      "Jetzt stehe ich auf und schütze Arme",
-      "now I rise and protect the poor",
+      "ich bringe sie in Sicherheit",
+      "I will bring them into safety",
       "de"
     ],
     [
@@ -161,23 +161,23 @@
   ],
   "6": [
     [
-      "Imrot Adonai amarot tehorot kesef tzaruf mezukak shivataim",
-      "the LORD’s words are pure words like silver refined seven times",
+      "imrot Adonai amarot tehorot",
+      "the LORD’s words are pure words",
       "he"
     ],
     [
-      "God words pure like silver seven times",
-      "God’s words are pure like silver refined seven times",
+      "God words pure well well",
+      "God’s words are very pure",
       "pcm"
     ],
     [
-      "Ọ̀rọ̀ Olúwa mọ́ bí fàdákà tí a yọ́",
-      "the LORD’s words are pure like refined silver",
+      "bí fàdákà tí a yọ́",
+      "like refined silver",
       "yo"
     ],
     [
-      "Die Worte des HERRN sind rein wie Silber",
-      "the LORD’s words are pure like silver",
+      "siebenmal im Ofen geläutert",
+      "refined seven times in the furnace",
       "de"
     ],
     [
@@ -193,23 +193,23 @@
   ],
   "7": [
     [
-      "Atah Adonai tishmerem titzrenu min hador zu leolam",
-      "you, LORD, keep them and preserve them from this generation forever",
+      "atah Adonai tishmerem titzrenu",
+      "you, LORD, keep and preserve them",
       "he"
     ],
     [
-      "God go keep dem safe forever",
-      "God will keep them safe forever",
+      "God go keep dem safe",
+      "God will keep them safe",
       "pcm"
     ],
     [
-      "Olúwa yóò dáàbò bò wọ́n títí láé",
-      "the LORD will protect them forever",
+      "kúrò lọ́wọ́ ìran yìí",
+      "away from this generation",
       "yo"
     ],
     [
-      "Du bewahrst sie vor dieser Generation ewig",
-      "you preserve them from this generation forever",
+      "du beschützt sie für immer",
+      "you protect them forever",
       "de"
     ],
     [
@@ -230,23 +230,23 @@
   ],
   "8": [
     [
-      "Saviv reshaim yithalakhun kerum zulut livnei adam",
-      "the wicked walk all around when vileness is exalted among people",
-      "he"
-    ],
-    [
-      "Wicked dey waka round when bad rise",
-      "the wicked roam when evil rises",
+      "wicked dey waka everywhere",
+      "the wicked roam everywhere",
       "pcm"
     ],
     [
-      "Ẹlẹ́ṣẹ̀ ń rìn káàkiri nígbà tí ẹni búburú ga",
-      "the wicked wander when vile people are exalted",
+      "saviv reshaim yithalakhun kerum",
+      "the wicked walk around while vileness rises",
+      "he"
+    ],
+    [
+      "ẹni búburú ń ga lárin ènìyàn",
+      "the vile are exalted among people",
       "yo"
     ],
     [
-      "Böse streifen umher wenn gemeine Menschen geehrt werden",
-      "the wicked roam when vile people are honored",
+      "das Niedrige wird geehrt",
+      "vileness is honored",
       "de"
     ],
     [
