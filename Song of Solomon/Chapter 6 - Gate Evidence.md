@@ -9,3 +9,5 @@ Local checks passed: the existing compiler found 13 verses, word-level palette e
 Verse 12's compressed image of Amminadib's chariots needs independent meaning review. Reader registration, visual hover/rendering, independent language review, and final editorial sign-off are **pending**. No tracked reader file, merge, or deployment was changed in this draft.
 
 Retrofit note: the earlier core language tail lists were shortened and placed among the poem's images and dialogue. The 13-verse compiler, strict cue audit, and 70-gloss hover verifier were rerun successfully. The Amminadib image and naturalness of the switches still need independent review.
+
+Second pass: overlapping core paraphrases in verses 2, 3, 7, 12, and 13 were split into distinct garden, belonging, temple, chariot, and call details with narrower glosses. The tightened strict audit reports zero identical core-gloss flags; independent semantic and language review remains pending.

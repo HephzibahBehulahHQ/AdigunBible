@@ -33,6 +33,11 @@
       "he"
     ],
     [
+      "my beloved don go down",
+      "my beloved has gone down",
+      "pcm"
+    ],
+    [
       "ó ń jẹ ní ọgbà",
       "he grazes in the garden",
       "yo"
@@ -43,11 +48,6 @@
       "de"
     ],
     [
-      "e dey gather lily flowers",
-      "he gathers lily flowers",
-      "pcm"
-    ],
-    [
       "Onye m hụrụ n’anya gara n’ubi",
       "my beloved went into the garden",
       "ig"
@@ -55,24 +55,24 @@
   ],
   "3": [
     [
-      "I be en own e be my own",
-      "I am his and he is mine",
-      "pcm"
-    ],
-    [
-      "Èmi jẹ́ tirẹ̀ òun sì jẹ́ tèmi",
-      "I am his and he is mine",
-      "yo"
-    ],
-    [
-      "Ich gehöre ihm und er gehört mir",
-      "I belong to him and he belongs to me",
-      "de"
-    ],
-    [
       "Ani ledodi vedodi li haroeh bashoshanim",
       "I am my beloved’s and he is mine, grazing among lilies",
       "he"
+    ],
+    [
+      "I be en own",
+      "I am his",
+      "pcm"
+    ],
+    [
+      "òun sì jẹ́ tèmi",
+      "and he is mine",
+      "yo"
+    ],
+    [
+      "er weidet unter den Lilien",
+      "he grazes among the lilies",
+      "de"
     ],
     [
       "Ni tasa ne shi kuma nawa ne",
@@ -168,18 +168,18 @@
       "he"
     ],
     [
-      "Your temple like pomegranate behind hair",
-      "your temple is like pomegranate behind the hair",
+      "your temple dey show small",
+      "your temple appears in a glimpse",
       "pcm"
     ],
     [
-      "Ẹ̀rẹ̀kẹ́ rẹ bí èso pomegiranate lẹ́yìn irun",
-      "your temple is like pomegranate behind the hair",
+      "bí èso pomegiranate tí a gé",
+      "like a cut slice of pomegranate",
       "yo"
     ],
     [
-      "Deine Schläfe gleicht einem Stück Granatapfel",
-      "your temple resembles a piece of pomegranate",
+      "hinter deinen geflochtenen Haaren",
+      "behind your braided hair",
       "de"
     ],
     [
@@ -303,24 +303,24 @@
   ],
   "12": [
     [
-      "Before I know my soul carry me like chariot",
-      "before I knew, my soul carried me like a chariot",
-      "pcm"
-    ],
-    [
-      "Kí n tó mọ̀ ẹ̀mí mi gbé mi",
-      "before I knew, my soul carried me",
-      "yo"
-    ],
-    [
-      "Ehe ich es merkte trug mich meine Seele",
-      "before I knew it, my soul carried me",
-      "de"
-    ],
-    [
       "Lo yadati nafshi samatni markevot ammi nadiv",
       "before I knew, my soul placed me among Amminadib’s chariots",
       "he"
+    ],
+    [
+      "before I sabi wetin happen",
+      "before I knew what happened",
+      "pcm"
+    ],
+    [
+      "ẹ̀mí mi gbé mi",
+      "my soul carried me",
+      "yo"
+    ],
+    [
+      "wie die Wagen Amminadibs",
+      "like the chariots of Amminadib",
+      "de"
     ],
     [
       "Before mi know mi soul carry mi",
@@ -340,13 +340,13 @@
       "he"
     ],
     [
-      "Come back Shulamite make we see you",
-      "return Shulamite so we can see you",
+      "come back Shulamite now",
+      "come back now, Shulamite",
       "pcm"
     ],
     [
-      "Padà wá Ṣulamaiti ká lè rí ọ",
-      "come back Shulamite so we can see you",
+      "ká lè rí ọ dáadáa",
+      "so we may see you clearly",
       "yo"
     ],
     [
