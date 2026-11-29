@@ -28,6 +28,38 @@ const data = [
   [`Walk through your neighbor's standing grain? Pluck ears by hand, but do not swing a sickle over that crop. {{he}}; {{pcm}}; {{yo}}; {{de}}. For real, the hand is allowed; the sickle is not.`, 'Pluck grain hand no use sickle','Fi ọwọ́ já ọkà má lo dòjé','Pflücke Ähren mit Hand nicht Sichel','Ki tavo bekamat reekha vekatafta melilot'],
 ];
 
+// Make the switches participate in each sentence, leaving this chapter a
+// draft until each hover meaning receives phrase-level language review.
+const woven = [
+  `This assembly boundary is severe: {{he}}. {{pcm}}; {{yo}} and {{de}}. That is the exclusion stated here, seriously. {{fr}}.`,
+  `For a child from the named forbidden union, {{he}}; {{pcm}}, {{yo}}, {{de}}. Even the tenth generation is covered, for real. {{ig}}.`,
+  `For Ammonites and Moabites, {{he}}: {{pcm}}, {{yo}}, {{de}}. The ban extends past the tenth generation, seriously. {{ha}}.`,
+  `Why? {{he}}—{{pcm}} and {{yo}}; {{de}}. They withheld food and water on the Egypt road and hired Balaam son of Beor from Pethor in Mesopotamia to curse you, no cap. {{jam}}.`,
+  `But the LORD would not listen to Balaam: {{he}}, {{pcm}}; {{yo}} and {{de}}. He loved you and turned that curse into blessing, for real. {{fr}}.`,
+  `So {{he}}—{{pcm}}, {{yo}}, {{de}}. Do not seek their peace or prosperity through your days, seriously. {{ig}}.`,
+  `Yet {{he}}: {{pcm}}; {{yo}} and {{de}}. Edom is your kin, and Egypt housed you as a foreigner; remember both, for real. {{ha}}.`,
+  `Their children, {{he}}, {{pcm}}: {{yo}}, {{de}}. The third generation may enter the LORD's assembly, no cap. {{jam}}.`,
+  `When {{he}}, {{pcm}}—{{yo}}, {{de}}. A war camp must stay clear of evil, for real. {{fr}}.`,
+  `If someone becomes unclean at night, {{he}}. {{pcm}}; {{yo}} and {{de}}. He stays outside the camp until the appointed return, seriously. {{ig}}.`,
+  `At evening, {{he}}; {{pcm}}, {{yo}}, {{de}}. Water first, sunset next, then reentry, for real. {{ha}}.`,
+  `Make a place {{he}}; {{pcm}}, {{yo}}, {{de}}. Relieve yourself outside the tents, no cap. {{jam}}.`,
+  `Carry a tool: {{he}}; {{pcm}}, {{yo}}, {{de}}. Dig outside the camp and cover what you leave, for real. {{fr}}.`,
+  `The LORD {{he}} to rescue you and give enemies over. {{pcm}}; {{yo}}, {{de}}. Keep the camp holy so he does not turn away, seriously. {{ig}}.`,
+  `If a servant escapes to you, {{he}}. {{pcm}}; {{yo}} and {{de}}. Do not send that person back to the master they fled, for real. {{ha}}.`,
+  `Instead, {{he}}: {{pcm}}, {{yo}}, {{de}}. Let the person choose a town among you, and do not oppress them, no cap. {{jam}}.`,
+  `For Israelite women and men, {{he}}: {{pcm}}, {{yo}}, {{de}}. Neither may serve as a cult prostitute, seriously. {{es}}.`,
+  `Do not fund a vow at the LORD's house with {{he}}; {{pcm}}, {{yo}}, {{de}}. A prostitute's fee or a dog's price is detestable to him, for real. {{sw}}.`,
+  `With a fellow Israelite, {{he}}: {{pcm}}, {{yo}}, {{de}}. No interest on money, food, or anything else lent, no cap.`,
+  `The distinction is {{he}}: {{pcm}}, {{yo}}, {{de}}. Interest may come from a foreigner, not your own kin; the LORD blesses your work in the land, for real.`,
+  `If you vow to the LORD, {{he}}; {{pcm}}, {{yo}}, {{de}}. Pay promptly—he will require it, and delay becomes sin, seriously.`,
+  `But {{he}}: {{pcm}}, {{yo}}, {{de}}. Choosing no vow brings no sin, no cap.`,
+  `Once your mouth makes a freewill vow, {{he}}. {{pcm}}; {{yo}}, {{de}}. Do what you promised the LORD, for real.`,
+  `In your neighbor's vineyard, {{he}}: {{pcm}}, {{yo}}, {{de}}. Eat grapes until satisfied, but pack none to take away, no cap.`,
+  `In your neighbor's standing grain, {{he}}: {{pcm}}, {{yo}}, {{de}}. Pluck by hand; do not swing a sickle over their crop, for real.`,
+];
+if (woven.length !== data.length) throw new Error('One woven template is required per verse');
+data.forEach((row, index) => { row[0] = woven[index]; });
+
 const extras = {fr:new Set([1,5,9,13]),ig:new Set([2,6,10,14]),ha:new Set([3,7,11,15]),jam:new Set([4,8,12,16]),es:new Set([17]),sw:new Set([18])};
 const meanings = [
   'a man with the named genital injury may not enter the assembly',
