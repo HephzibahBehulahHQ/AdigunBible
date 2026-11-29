@@ -8,4 +8,6 @@ Local checks passed: the existing compiler found 16 verses, word-level palette e
 
 Retrofit: shorter core phrases now interrupt and carry the verse's own reasoning rather than forming an appended multilingual paraphrase. The oppression and death comparison in verses 1–3 needs particularly careful source and tone review. Independent voice, language, and reader visual checks remain pending.
 
+Second pass: revised verses 2–11, 15, and 16 so the core switches carry more distinct parts of each scene or comparison. The tightened strict audit reported `repeated-core-gloss=0`; compiler and hover verifier pass for 16 verses and 82 phrases. The oppression and death comparison still requires independent contextual review.
+
 Reader registration, visual hover/rendering, independent language review, and final editorial sign-off are **pending**. No tracked reader file, merge, or deployment was changed in this draft.
