@@ -38,3 +38,5 @@ Source: `bible.zip` → `bible/Song Of Solomon/Chapter 8.txt`, saved locally as 
 Local checks: `node scripts/draft-local-song-8.mjs`, `node scripts/compile-local-chapter.mjs "Song of Solomon/Chapter 8 - Working Draft.md"`, `node scripts/audit-local-voice.mjs --strict --details "Song of Solomon/Chapter 8 - Working Draft.md"`, `node scripts/verify-local-song.mjs 8`.
 
 Retrofit note: the earlier four-language tail lists were rewritten into shorter contextual switches within the verse flow. The 14-verse compiler, strict cue audit, and hover verifier were rerun successfully after that change. The text is still an in-review draft; naturalness, theological/language accuracy, and reader visual rendering require independent sign-off.
+
+Second pass: verses 3, 4, 6, and 13 had core switches that still restated the same image or command. Their Pidgin, Yoruba, and German phrases now carry separate clauses or grammatical roles, with narrower hover glosses. The tightened strict audit reports zero identical core-gloss flags, but semantic overlap and literary naturalness still need independent review.
