@@ -662,7 +662,7 @@ Test the generation pipeline with interrupted batches and retries.
 
 ## Current phase — Build the Bible
 
-Use the Bible source files already saved in the local project folder and the owner's supplied drafts where available. Work through all 66 books in canonical order, starting with Genesis. Write, validate, merge, and verify the Pages deployment of each chapter under the chapter release gate before starting the next. Use the existing reader for chapter validation and make only the reader and deployment changes needed to publish and verify Scripture. Finish this phase after recording whole-corpus validation.
+Use the Bible source files already saved in the local project folder and the owner's supplied drafts where available. Work through all 66 books in canonical order, starting with Genesis. Final chapter releases require the complete editorial and rendering gate. The owner may direct an aggregate provisional release of local drafts: run structural verse, emoji, language-count, hover-gloss, source-syntax, navigation, and build checks; record unfinished editorial, language-accuracy, meaning, and visual checks as pending; label those chapters provisional in the reader; and do not claim that they or the 66-book edition are complete. Merge an authorized batch through one pull request and verify its deployment in the active Cloudflare Worker reader. Finish this phase after recording whole-corpus validation.
 
 ## Next phase — Build the rest of the product
 

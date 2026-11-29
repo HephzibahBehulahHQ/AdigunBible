@@ -41,7 +41,13 @@ jobs:
               esac
             done < "$RUNNER_TEMP/adigunbible-pr-files"
           fi
+          if [[ "$GITHUB_EVENT_NAME" == pull_request ]] && grep -zFqx 'release-evidence/owner-provisional-batch.json' "$RUNNER_TEMP/adigunbible-pr-files"; then
+            mode=--main
+          fi
           node scripts/release-gate.mjs "$mode"
+          if [[ -f release-evidence/owner-provisional-batch.json ]]; then
+            node scripts/audit-provisional-batch.mjs
+          fi
   product-access:
     name: Validate AdigunBible product access
     runs-on: ubuntu-latest
@@ -90,9 +96,10 @@ jobs:
         uses: actions/deploy-pages@v4
   deploy-worker:
     name: Deploy active Cloudflare Worker
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.ADIGUNBIBLE_WORKER_DEPLOY_ENABLED == 'true'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: [editorial-status, product-access]
     runs-on: ubuntu-latest
+    environment: cloudflare-production
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -104,5 +111,5 @@ jobs:
         uses: cloudflare/wrangler-action@v4
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          accountId: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
           command: deploy

@@ -1,0 +1,3866 @@
+{
+  "schemaVersion": 1,
+  "edition": "AdigunBible",
+  "book": "Song of Solomon",
+  "contentStatus": "local_draft_in_review",
+  "chapterRange": {
+    "first": 1,
+    "last": 8
+  },
+  "chapterCount": 8,
+  "verseCount": 117,
+  "hoverGlossCount": 613,
+  "checks": {
+    "sourceVerseOrder": "passed",
+    "coreLanguageQuota": "passed",
+    "chapterLanguageQuota": "passed",
+    "hoverPhraseMatch": "passed",
+    "strictVoiceHeuristic": "passed",
+    "independentEditorial": "pending",
+    "independentLanguageAccuracy": "pending",
+    "scriptureMeaning": "pending",
+    "readerIntegration": "pending",
+    "visualHoverRendering": "pending"
+  },
+  "chapters": [
+    {
+      "number": 1,
+      "verseCount": 17,
+      "source": "Song of Solomon/Chapter 1.txt",
+      "draft": "Song of Solomon/Chapter 1 - Working Draft.md",
+      "evidence": "Song of Solomon/Chapter 1 - Gate Evidence.md",
+      "verses": [
+        {
+          "number": 1,
+          "text": "Shir✨ hashirim✨ asher✨ liShlomo✨—dis✨ song✨ pass✨ all✨ songs✨. orin✨ àwọn✨ orin✨ ni✨; das✨ Lied✨ gehört✨ Salomo✨. For✨ real✨, the✨ opening✨ names✨ Solomon's✨ song✨ above✨ all✨ songs✨. le✨ chant✨ des✨ chants✨ de✨ Salomon✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Shir hashirim asher liShlomo",
+              "meaning": "the Song of Songs which is Solomon’s"
+            },
+            {
+              "language": "pcm",
+              "phrase": "dis song pass all songs",
+              "meaning": "this song surpasses other songs"
+            },
+            {
+              "language": "yo",
+              "phrase": "orin àwọn orin ni",
+              "meaning": "it is the song of songs"
+            },
+            {
+              "language": "de",
+              "phrase": "das Lied gehört Salomo",
+              "meaning": "the song belongs to Solomon"
+            },
+            {
+              "language": "fr",
+              "phrase": "le chant des chants de Salomon",
+              "meaning": "the Song of Songs of Solomon"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "text": "Yishakeni✨ mineshikot✨ pihu✨ ki✨ tovim✨ dodekha✨ miyayin💯—make✨ en✨ kiss❤️ me✨ well✨ with✨ kisses❤️ from✨ his✨ mouth✨. ìfẹ́❤️ rẹ✨ dára✨ ju✨ wáìnì✨ lọ✨; die✨ Küsse✨ seines✨ Mundes✨. No✨ cap✨, I✨ would✨ choose✨ your✨ love❤️ over✨ wine💯. Ịhụnanya✨ gị✨ ka✨ mmanya✨ mma✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Yishakeni mineshikot pihu ki tovim dodekha miyayin",
+              "meaning": "let him kiss me, for your love is better than wine"
+            },
+            {
+              "language": "pcm",
+              "phrase": "make en kiss me well",
+              "meaning": "let him kiss me"
+            },
+            {
+              "language": "yo",
+              "phrase": "ìfẹ́ rẹ dára ju wáìnì lọ",
+              "meaning": "your love is better than wine"
+            },
+            {
+              "language": "de",
+              "phrase": "die Küsse seines Mundes",
+              "meaning": "the kisses of his mouth"
+            },
+            {
+              "language": "ig",
+              "phrase": "Ịhụnanya gị ka mmanya mma",
+              "meaning": "your love is better than wine"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "text": "Lereach✨ shemanekha✨ tovim✨ shemen✨ turak✨ shemekha✨—your✨ perfumes✨ smell✨ so✨ good✨. your✨ name✨ smell✨ like✨ sweet✨ oil✨; òróró✨ olóòórùn✨ tí✨ a✨ tú✨, die✨ jungen✨ Frauen✨ lieben❤️ dich✨. That✨ is✨ why✨ the✨ young✨ women✨ love❤️ you✨; for✨ real✨, your✨ name✨ reaches✨ them✨ first✨. Sunanka✨ kamar✨ mai✨ mai✨ ƙamshi✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Lereach shemanekha tovim shemen turak shemekha",
+              "meaning": "your oils smell good and your name is oil poured out"
+            },
+            {
+              "language": "pcm",
+              "phrase": "your name smell like sweet oil",
+              "meaning": "your name is fragrant like sweet oil"
+            },
+            {
+              "language": "yo",
+              "phrase": "òróró olóòórùn tí a tú",
+              "meaning": "fragrant oil poured out"
+            },
+            {
+              "language": "de",
+              "phrase": "die jungen Frauen lieben dich",
+              "meaning": "the young women love you"
+            },
+            {
+              "language": "ha",
+              "phrase": "Sunanka kamar mai mai ƙamshi",
+              "meaning": "your name is like fragrant oil"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "text": "Mashkheni✨ acharekha✨ narutzah✨ heviani✨ hamelekh✨ chadarav✨—draw✨ me✨ close✨! make✨ we✨ run✨ follow✨ you✨, ọba✨ mú✨ mi✨ wọ✨ yàrá✨ rẹ✨. The✨ king✨ brought✨ me✨ into✨ his✨ chambers✨; wir✨ freuen✨ uns✨ an✨ dir✨, remember✨ your✨ love❤️ above✨ wine💯, and✨ the✨ upright✨ love❤️ you✨. No✨ cap✨, joy✨ runs✨ through✨ the✨ room✨. Pull✨ mi✨ close✨ mek✨ wi✨ run✨ afta✨ yuh✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Mashkheni acharekha narutzah heviani hamelekh chadarav",
+              "meaning": "draw me, we will run after you; the king brought me to his chambers"
+            },
+            {
+              "language": "pcm",
+              "phrase": "make we run follow you",
+              "meaning": "let us run after you"
+            },
+            {
+              "language": "yo",
+              "phrase": "ọba mú mi wọ yàrá rẹ",
+              "meaning": "the king brought me into his chamber"
+            },
+            {
+              "language": "de",
+              "phrase": "wir freuen uns an dir",
+              "meaning": "we rejoice in you"
+            },
+            {
+              "language": "jam",
+              "phrase": "Pull mi close mek wi run afta yuh",
+              "meaning": "draw me close so we run after you"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "text": "Daughters✨ of✨ Jerusalem✨, Shechorah✨ ani✨ venavah✨ benot✨ Yerushalayim✨—I✨ dark✨ and✨ fine✨ together✨. bí✨ àgọ́✨ Kedari✨ ni✨ mí✨ like✨ Kedar's✨ tents✨, wie✨ Salomos✨ prächtige✨ Vorhänge✨ like✨ Solomon's✨ curtains✨. For✨ real✨, my✨ color✨ and✨ beauty✨ belong✨ in✨ one✨ breath✨. je✨ suis✨ sombre✨ et✨ belle✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Shechorah ani venavah benot Yerushalayim",
+              "meaning": "I am dark and beautiful, daughters of Jerusalem"
+            },
+            {
+              "language": "pcm",
+              "phrase": "I dark and fine together",
+              "meaning": "I am dark and beautiful together"
+            },
+            {
+              "language": "yo",
+              "phrase": "bí àgọ́ Kedari ni mí",
+              "meaning": "I am like Kedar’s tents"
+            },
+            {
+              "language": "de",
+              "phrase": "wie Salomos prächtige Vorhänge",
+              "meaning": "like Solomon’s splendid curtains"
+            },
+            {
+              "language": "fr",
+              "phrase": "je suis sombre et belle",
+              "meaning": "I am dark and beautiful"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "text": "Al✨ tiruni✨ sheani✨ shecharchoret✨ sheshezafatni✨ hashemesh✨—do✨ not✨ stare✨ at✨ my✨ sun-darkened✨ skin✨. sun✨ don✨ darken✨ my✨ skin✨; àwọn✨ arákùnrin✨ mi✨ bínú✨ sí✨ mi✨. My✨ mother's🫶 sons✨ sent✨ me✨ to✨ guard✨ their✨ vineyards🌍; meinen✨ eigenen✨ Weinberg🌍 pflegte✨ ich✨ nicht✨. Seriously✨, my✨ own✨ vineyard🌍 went✨ untended✨. Anyanwụ✨ mere✨ akpụkpọ✨ m✨ ọchịchịrị✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Al tiruni sheani shecharchoret sheshezafatni hashemesh",
+              "meaning": "do not stare because I am darkened by the sun"
+            },
+            {
+              "language": "pcm",
+              "phrase": "sun don darken my skin",
+              "meaning": "the sun darkened my skin"
+            },
+            {
+              "language": "yo",
+              "phrase": "àwọn arákùnrin mi bínú sí mi",
+              "meaning": "my brothers were angry with me"
+            },
+            {
+              "language": "de",
+              "phrase": "meinen eigenen Weinberg pflegte ich nicht",
+              "meaning": "I did not tend my own vineyard"
+            },
+            {
+              "language": "ig",
+              "phrase": "Anyanwụ mere akpụkpọ m ọchịchịrị",
+              "meaning": "the sun darkened my skin"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "text": "Hagidah✨ li✨ sheahavah❤️ nafshi✨ eikhah✨ tireh✨—love❤️ of✨ my✨ soul✨, where✨ your✨ sheep✨ dey✨ graze✨? níbo✨ ni✨ agbo✨ rẹ✨ ń✨ sinmi✨ at✨ noon✨? warum✨ soll✨ ich✨ umherirren✨ near✨ your✨ companions✨' flocks✨? For✨ real✨, why✨ should✨ I✨ wander✨ looking👀 for✨ you✨? Faɗa✨ mini✨ inda✨ garkenka✨ yake✨ hutawa✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Hagidah li sheahavah nafshi eikhah tireh",
+              "meaning": "tell me, one my soul loves, where you graze"
+            },
+            {
+              "language": "pcm",
+              "phrase": "where your sheep dey graze",
+              "meaning": "where do your sheep graze"
+            },
+            {
+              "language": "yo",
+              "phrase": "níbo ni agbo rẹ ń sinmi",
+              "meaning": "where does your flock rest"
+            },
+            {
+              "language": "de",
+              "phrase": "warum soll ich umherirren",
+              "meaning": "why should I wander"
+            },
+            {
+              "language": "ha",
+              "phrase": "Faɗa mini inda garkenka yake hutawa",
+              "meaning": "tell me where your flock rests"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "text": "Fairest✨ of✨ women✨, Im✨ lo✨ tedi✨ lakh✨ hayafah✨ banashim✨—if✨ you✨ do✨ not✨ know✨, follow✨ sheep✨ track✨ go✨. bọ́✨ àwọn✨ ewúrẹ́✨ kékeré✨; neben✨ den✨ Zelten✨ der✨ Hirten✨ beside✨ the✨ shepherds✨' tents✨. No✨ cap✨, the✨ trail✨ is✨ right✨ there✨. Follow✨ di✨ flock✨ track✨ by✨ shepherd✨ tent✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Im lo tedi lakh hayafah banashim",
+              "meaning": "if you do not know, fairest among women"
+            },
+            {
+              "language": "pcm",
+              "phrase": "follow sheep track go",
+              "meaning": "follow the flock’s tracks"
+            },
+            {
+              "language": "yo",
+              "phrase": "bọ́ àwọn ewúrẹ́ kékeré",
+              "meaning": "graze the young goats"
+            },
+            {
+              "language": "de",
+              "phrase": "neben den Zelten der Hirten",
+              "meaning": "beside the shepherds’ tents"
+            },
+            {
+              "language": "jam",
+              "phrase": "Follow di flock track by shepherd tent",
+              "meaning": "follow flock tracks beside shepherd tents"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "text": "My✨ love❤️, Lesusati✨ berekhvei✨ Paroh✨ dimitikh🫶 rayati✨—you✨ like✨ fine✨ royal✨ mare✨ among✨ Pharaoh's✨ chariot✨ horses✨. ní✨ kẹ̀kẹ́✨ Fáráò✨ ni✨, wie✨ eine✨ Stute✨ des✨ Pharao✨. For✨ real✨, the✨ image✨ carries✨ royal✨ power✨ and✨ grace✨. tu✨ ressembles✨ au✨ cheval✨ du✨ pharaon✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Lesusati berekhvei Paroh dimitikh rayati",
+              "meaning": "my love, I compare you to my mare among Pharaoh’s chariots"
+            },
+            {
+              "language": "pcm",
+              "phrase": "you like fine royal mare",
+              "meaning": "you are like a fine royal mare"
+            },
+            {
+              "language": "yo",
+              "phrase": "ní kẹ̀kẹ́ Fáráò ni",
+              "meaning": "among Pharaoh’s chariots"
+            },
+            {
+              "language": "de",
+              "phrase": "wie eine Stute des Pharao",
+              "meaning": "like a mare of Pharaoh"
+            },
+            {
+              "language": "fr",
+              "phrase": "tu ressembles au cheval du pharaon",
+              "meaning": "you resemble Pharaoh’s horse"
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "text": "Navu✨ lechayayikh✨ batorim✨ tzavarekh✨ bacharuzim✨—jewels✨ fine✨ along✨ your✨ cheeks✨ along✨ your✨ cheeks✨, ẹ̀wọ̀n✨ wúrà✨ yí✨ ọrùn✨ rẹ✨ ká✨ at✨ your✨ neck✨. Schmuck✨ rahmt✨ dein✨ Gesicht✨. No✨ cap✨, every✨ ornament✨ frames✨ your✨ face✨. Ihe✨ ịchọ✨ mma✨ dị✨ na✨ ntì✨ gị✨, joyas✨ adornan✨ tus✨ mejillas✨ y✨ cuello✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Navu lechayayikh batorim tzavarekh bacharuzim",
+              "meaning": "your cheeks are lovely with ornaments and neck with strings"
+            },
+            {
+              "language": "pcm",
+              "phrase": "jewels fine along your cheeks",
+              "meaning": "jewels adorn your cheeks"
+            },
+            {
+              "language": "yo",
+              "phrase": "ẹ̀wọ̀n wúrà yí ọrùn rẹ ká",
+              "meaning": "gold chains circle your neck"
+            },
+            {
+              "language": "de",
+              "phrase": "Schmuck rahmt dein Gesicht",
+              "meaning": "jewelry frames your face"
+            },
+            {
+              "language": "ig",
+              "phrase": "Ihe ịchọ mma dị na ntì gị",
+              "meaning": "ornaments are on your cheeks"
+            },
+            {
+              "language": "es",
+              "phrase": "joyas adornan tus mejillas y cuello",
+              "meaning": "jewels adorn your cheeks and neck"
+            }
+          ]
+        },
+        {
+          "number": 11,
+          "text": "Torei✨ zahav✨ naaseh✨ lakh✨ im✨ nekudot✨ hakasef✨—we✨ go✨ make✨ gold✨ ornaments✨, pẹ̀lú✨ àwọn✨ àmì✨ fàdákà💯, für✨ dich✨ werden✨ sie✨ gefertigt✨. For✨ real✨, gold✨ ornaments✨ dotted✨ with✨ silver💯 are✨ being✨ made✨ for✨ you✨. Za✨ mu✨ yi✨ adon✨ zinariya✨ da✨ azurfa✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Torei zahav naaseh lakh im nekudot hakasef",
+              "meaning": "we will make gold ornaments for you with silver points"
+            },
+            {
+              "language": "pcm",
+              "phrase": "we go make gold ornaments",
+              "meaning": "we will make gold ornaments"
+            },
+            {
+              "language": "yo",
+              "phrase": "pẹ̀lú àwọn àmì fàdákà",
+              "meaning": "with silver dots"
+            },
+            {
+              "language": "de",
+              "phrase": "für dich werden sie gefertigt",
+              "meaning": "they will be made for you"
+            },
+            {
+              "language": "ha",
+              "phrase": "Za mu yi adon zinariya da azurfa",
+              "meaning": "we will make gold ornaments with silver"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "Ad✨ shehamelekh✨ bimsibo✨ nirdi✨ natan✨ reicho✨—the✨ king✨ sits✨ at✨ his✨ table✨. king✨ dey✨ sit✨ for✨ table✨; òórùn✨ òjíá✨ mi✨ ń✨ tàn✨, mein✨ Nardenöl✨ duftet✨ zu✨ ihm✨. Highkey✨, my✨ spikenard✨ sends✨ its✨ fragrance✨ into✨ his✨ room✨. King✨ sit✨ at✨ table✨ mi✨ perfume✨ smell✨ sweet✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Ad shehamelekh bimsibo nirdi natan reicho",
+              "meaning": "while the king sat at table my spikenard gave fragrance"
+            },
+            {
+              "language": "pcm",
+              "phrase": "king dey sit for table",
+              "meaning": "the king sits at the table"
+            },
+            {
+              "language": "yo",
+              "phrase": "òórùn òjíá mi ń tàn",
+              "meaning": "my spikenard fragrance spreads"
+            },
+            {
+              "language": "de",
+              "phrase": "mein Nardenöl duftet zu ihm",
+              "meaning": "my spikenard fragrance reaches him"
+            },
+            {
+              "language": "jam",
+              "phrase": "King sit at table mi perfume smell sweet",
+              "meaning": "the king sits at table and my perfume smells sweet"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "Tzror✨ hamor✨ dodi❤️ li✨ bein✨ shadai✨ yalin✨—my✨ love❤️ be✨ myrrh✨ bundle✨ to✨ me✨, láàárín✨ ọmú✨ mi✨ ni✨ ó✨ wà✨ through✨ the✨ night✨. er✨ bleibt✨ die✨ ganze✨ Nacht✨. For✨ real✨, I✨ keep✨ that✨ myrrh✨ fragrance✨ close✨. mon✨ bien-aimé✨ est✨ un✨ bouquet✨ de✨ myrrhe✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Tzror hamor dodi li bein shadai yalin",
+              "meaning": "my beloved is a bundle of myrrh between my breasts at night"
+            },
+            {
+              "language": "pcm",
+              "phrase": "my love be myrrh bundle",
+              "meaning": "my beloved is a bundle of myrrh"
+            },
+            {
+              "language": "yo",
+              "phrase": "láàárín ọmú mi ni ó wà",
+              "meaning": "he rests between my breasts"
+            },
+            {
+              "language": "de",
+              "phrase": "er bleibt die ganze Nacht",
+              "meaning": "he stays through the whole night"
+            },
+            {
+              "language": "fr",
+              "phrase": "mon bien-aimé est un bouquet de myrrhe",
+              "meaning": "my beloved is a bundle of myrrh"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "Eshkol✨ hakofer✨ dodi❤️ li✨ bekharmei✨ Ein✨ Gedi✨—my✨ love❤️ like✨ sweet✨ flowers✨ in✨ the✨ vineyards🌍 of✨ Engedi✨. ní✨ ọgbà🌍 àjàrà✨ Ẹ̀ngẹ́dí✨, Hennablüten✨ duften✨ in✨ den✨ Weinbergen🌍. No✨ cap✨, I✨ know✨ that✨ fragrant✨ henna✨ scent✨. Onye✨ m✨ hụrụ❤️ n’anya✨ dịka✨ okooko✨, mpendwa✨ wangu✨ ni✨ kama✨ maua✨ yenye✨ harufu✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Eshkol hakofer dodi li bekharmei Ein Gedi",
+              "meaning": "my beloved is a cluster of henna in Engedi vineyards"
+            },
+            {
+              "language": "pcm",
+              "phrase": "my love like sweet flowers",
+              "meaning": "my beloved is like fragrant flowers"
+            },
+            {
+              "language": "yo",
+              "phrase": "ní ọgbà àjàrà Ẹ̀ngẹ́dí",
+              "meaning": "in the vineyards of Engedi"
+            },
+            {
+              "language": "de",
+              "phrase": "Hennablüten duften in den Weinbergen",
+              "meaning": "henna flowers scent the vineyards"
+            },
+            {
+              "language": "ig",
+              "phrase": "Onye m hụrụ n’anya dịka okooko",
+              "meaning": "my beloved is like a flower"
+            },
+            {
+              "language": "sw",
+              "phrase": "mpendwa wangu ni kama maua yenye harufu",
+              "meaning": "my beloved is like fragrant flowers"
+            }
+          ]
+        },
+        {
+          "number": 15,
+          "text": "Hinakh✨ yafah✨ rayati✨ hinakh✨ yafah✨ einayikh✨ yonim✨—look👀, my✨ love❤️, you✨ fine✨ my✨ love❤️ twice✨! ojú👀 rẹ✨ dà✨ bí✨ àdàbà✨, du✨ bist✨ meine✨ Geliebte❤️. For✨ real✨, he✨ says✨ beautiful✨ twice✨, with✨ eyes👀 like✨ doves✨. Kin✨ yi✨ kyau✨ idanunki✨ kamar✨ kurciyoyi✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Hinakh yafah rayati hinakh yafah einayikh yonim",
+              "meaning": "you are beautiful my love, with dove-like eyes"
+            },
+            {
+              "language": "pcm",
+              "phrase": "you fine my love twice",
+              "meaning": "you are beautiful, my love, twice said"
+            },
+            {
+              "language": "yo",
+              "phrase": "ojú rẹ dà bí àdàbà",
+              "meaning": "your eyes are like doves"
+            },
+            {
+              "language": "de",
+              "phrase": "du bist meine Geliebte",
+              "meaning": "you are my beloved"
+            },
+            {
+              "language": "ha",
+              "phrase": "Kin yi kyau idanunki kamar kurciyoyi",
+              "meaning": "you are beautiful, your eyes like doves"
+            }
+          ]
+        },
+        {
+          "number": 16,
+          "text": "Hinekha✨ yafeh✨ dodi❤️ af✨ naim✨ af✨ arseinu✨ raanan✨—and✨ you✨, my✨ beloved❤️, you✨ fine✨ my✨ love❤️ well✨. ìwọ✨ dùn✨ láti✨ fẹ́✨, unser✨ Lager✨ ist✨ grün✨; even✨ our✨ bed✨ is✨ green✨ with✨ life✨. No✨ cap✨, the✨ place✨ around✨ us✨ feels✨ fresh✨. Yuh✨ fine✨ mi✨ love❤️ an✨ wi✨ bed✨ green✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Hinekha yafeh dodi af naim af arseinu raanan",
+              "meaning": "you are beautiful and pleasant beloved, our bed is green"
+            },
+            {
+              "language": "pcm",
+              "phrase": "you fine my love well",
+              "meaning": "you are very beautiful, my beloved"
+            },
+            {
+              "language": "yo",
+              "phrase": "ìwọ dùn láti fẹ́",
+              "meaning": "you are delightful to love"
+            },
+            {
+              "language": "de",
+              "phrase": "unser Lager ist grün",
+              "meaning": "our bed is green"
+            },
+            {
+              "language": "jam",
+              "phrase": "Yuh fine mi love an wi bed green",
+              "meaning": "you are beautiful, my beloved, and our bed is green"
+            }
+          ]
+        },
+        {
+          "number": 17,
+          "text": "Korot✨ bateinu✨ arazim✨ rachiteinu✨ berotim✨—our✨ house✨ beams✨ na✨ cedar✨ above✨ us✨, lókè✨ wa✨ ni✨ wọ́n✨ wà✨; die✨ Sparren✨ sind✨ aus✨ Tannenholz🫶. For✨ real✨, cedar✨ beams✨ and✨ fir✨ rafters✨ give✨ even✨ the✨ roof✨ a✨ fragrant✨ frame✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Korot bateinu arazim rachiteinu berotim",
+              "meaning": "our house beams are cedars and rafters fir"
+            },
+            {
+              "language": "pcm",
+              "phrase": "our house beams na cedar",
+              "meaning": "our house beams are cedar"
+            },
+            {
+              "language": "yo",
+              "phrase": "lókè wa ni wọ́n wà",
+              "meaning": "they are above us"
+            },
+            {
+              "language": "de",
+              "phrase": "die Sparren sind aus Tannenholz",
+              "meaning": "the rafters are made of fir"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "verseCount": 17,
+      "source": "Song of Solomon/Chapter 2.txt",
+      "draft": "Song of Solomon/Chapter 2 - Working Draft.md",
+      "evidence": "Song of Solomon/Chapter 2 - Gate Evidence.md",
+      "verses": [
+        {
+          "number": 1,
+          "text": "Ani✨ chavatzelet✨ hasharon✨ shoshanat✨ haamakim✨—I✨ be✨ rose✨ for✨ Sharon✨ in✨ Sharon✨, lílì✨ ni✨ mí✨ ní✨ afonifoji✨ in✨ the✨ valleys✨. eine✨ Blume✨ in✨ den✨ Tälern✨. For✨ real✨, rose✨ and✨ lily✨ are✨ how✨ I✨ name✨ myself✨. je✨ suis✨ le✨ lys✨ des✨ vallées✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Ani chavatzelet hasharon shoshanat haamakim",
+              "meaning": "I am the Sharon flower and lily of valleys"
+            },
+            {
+              "language": "pcm",
+              "phrase": "I be rose for Sharon",
+              "meaning": "I am a rose of Sharon"
+            },
+            {
+              "language": "yo",
+              "phrase": "lílì ni mí ní afonifoji",
+              "meaning": "I am a lily in the valley"
+            },
+            {
+              "language": "de",
+              "phrase": "eine Blume in den Tälern",
+              "meaning": "a flower in the valleys"
+            },
+            {
+              "language": "fr",
+              "phrase": "je suis le lys des vallées",
+              "meaning": "I am the lily of the valleys"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "text": "Keshoshanah✨ bein✨ hachochim✨ ken✨ rayati✨ bein✨ habanot✨—my✨ love❤️ shine✨ like✨ lily✨ among✨ the✨ thorns✨. láàárín✨ àwọn✨ ẹ̀gún✨ púpọ̀✨, unter✨ den✨ anderen✨ Töchtern✨ among✨ the✨ daughters✨. No✨ cap✨, she✨ is✨ the✨ flower✨ I✨ notice✨. Onye✨ m✨ hụrụ❤️ n’anya✨ dịka✨ okooko✨ n’ogwu✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Keshoshanah bein hachochim ken rayati bein habanot",
+              "meaning": "as a lily among thorns, so my love among daughters"
+            },
+            {
+              "language": "pcm",
+              "phrase": "my love shine like lily",
+              "meaning": "my beloved shines like a lily"
+            },
+            {
+              "language": "yo",
+              "phrase": "láàárín àwọn ẹ̀gún púpọ̀",
+              "meaning": "among the many thorns"
+            },
+            {
+              "language": "de",
+              "phrase": "unter den anderen Töchtern",
+              "meaning": "among the other daughters"
+            },
+            {
+              "language": "ig",
+              "phrase": "Onye m hụrụ n’anya dịka okooko n’ogwu",
+              "meaning": "my beloved is like a flower among thorns"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "text": "Ketapuach✨ baatzei✨ hayaar✨ ken✨ dodi❤️ bein✨ habanim✨—my✨ beloved❤️ among✨ the✨ sons✨, like✨ apple✨ tree✨ for✨ forest✨ among✨ forest✨ trees✨. mo✨ jókòó✨ lábẹ́✨ òjìji✨ rẹ✨ in✨ his✨ shade✨; seine✨ Frucht✨ schmeckt✨ mir✨ süß✨ on✨ my✨ tongue✨. For✨ real✨, his✨ fruit💯 tasted✨ sweet✨ and✨ his✨ shelter✨ felt✨ good✨. Masoyina✨ kamar✨ itacen✨ tuffa✨ ne✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Ketapuach baatzei hayaar ken dodi bein habanim",
+              "meaning": "like an apple tree among forest trees is my beloved among sons"
+            },
+            {
+              "language": "pcm",
+              "phrase": "like apple tree for forest",
+              "meaning": "like an apple tree in a forest"
+            },
+            {
+              "language": "yo",
+              "phrase": "mo jókòó lábẹ́ òjìji rẹ",
+              "meaning": "I sat in his shade"
+            },
+            {
+              "language": "de",
+              "phrase": "seine Frucht schmeckt mir süß",
+              "meaning": "his fruit tastes sweet to me"
+            },
+            {
+              "language": "ha",
+              "phrase": "Masoyina kamar itacen tuffa ne",
+              "meaning": "my beloved is like an apple tree"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "text": "Heviani✨ el✨ beit✨ hayayin💯 vediglo✨ alai✨ ahavah❤️—e✨ carry✨ me✨ enter✨ feast✨ house✨ into✨ the✨ banquet✨ house✨. àsíá✨ rẹ✨ lórí✨ mi✨ ni✨ ìfẹ́❤️; seine✨ Fahne✨ schwebt✨ über✨ mir✨. No✨ cap✨, love❤️ flew✨ openly✨ above✨ that✨ table✨. Him✨ bring✨ mi✨ to✨ feast✨ house✨ wid✨ love❤️ banner🫶.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Heviani el beit hayayin vediglo alai ahavah",
+              "meaning": "he brought me to the wine house and his banner over me was love"
+            },
+            {
+              "language": "pcm",
+              "phrase": "e carry me enter feast house",
+              "meaning": "he brought me into the feast house"
+            },
+            {
+              "language": "yo",
+              "phrase": "àsíá rẹ lórí mi ni ìfẹ́",
+              "meaning": "his banner over me is love"
+            },
+            {
+              "language": "de",
+              "phrase": "seine Fahne schwebt über mir",
+              "meaning": "his banner waves above me"
+            },
+            {
+              "language": "jam",
+              "phrase": "Him bring mi to feast house wid love banner",
+              "meaning": "he brought me to the feast house with a love banner"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "text": "Samkhuni✨ baashishot✨ rapduni✨ batapuchim✨ ki✨ cholat✨ ahavah❤️ ani✨—give✨ me✨ sweet✨ raisin✨ cakes✨ to✨ steady✨ me✨, fún✨ mi✨ ní✨ àwọn✨ ápù✨ to✨ refresh✨ me✨. ich✨ bin✨ krank✨ vor✨ Liebe❤️; for✨ real✨, I✨ am✨ lovesick❤️ and✨ longing✨ has✨ taken✨ my✨ strength✨. soutenez✨ moi✨ avec✨ des✨ pommes✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Samkhuni baashishot rapduni batapuchim ki cholat ahavah ani",
+              "meaning": "support me with cakes and apples, for I am sick with love"
+            },
+            {
+              "language": "pcm",
+              "phrase": "give me sweet raisin cakes",
+              "meaning": "give me sweet raisin cakes"
+            },
+            {
+              "language": "yo",
+              "phrase": "fún mi ní àwọn ápù",
+              "meaning": "give me apples"
+            },
+            {
+              "language": "de",
+              "phrase": "ich bin krank vor Liebe",
+              "meaning": "I am sick with love"
+            },
+            {
+              "language": "fr",
+              "phrase": "soutenez moi avec des pommes",
+              "meaning": "refresh me with apples"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "text": "Semolo✨ tachat✨ leroshi✨ vimino🫶 techabkeni✨—en✨ left✨ hand✨ support✨ me✨ beneath✨ my✨ head✨, ọwọ́✨ ọ̀tún✨ rẹ✨ gbá✨ mi✨ mọ́ra✨ around✨ me✨. mein✨ Kopf✨ ruht✨ auf✨ ihr✨. For✨ real✨, this✨ embrace❤️ is✨ exactly✨ where✨ I✨ want✨ to✨ stay✨. Aka✨ ekpe✨ ya✨ nọ✨ n’okpuru✨ isi✨ m✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Semolo tachat leroshi vimino techabkeni",
+              "meaning": "his left hand under my head and right hand embraces me"
+            },
+            {
+              "language": "pcm",
+              "phrase": "en left hand support me",
+              "meaning": "his left hand supports me"
+            },
+            {
+              "language": "yo",
+              "phrase": "ọwọ́ ọ̀tún rẹ gbá mi mọ́ra",
+              "meaning": "his right arm embraces me"
+            },
+            {
+              "language": "de",
+              "phrase": "mein Kopf ruht auf ihr",
+              "meaning": "my head rests upon it"
+            },
+            {
+              "language": "ig",
+              "phrase": "Aka ekpe ya nọ n’okpuru isi m",
+              "meaning": "his left hand is beneath my head"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "text": "Daughters✨ of✨ Jerusalem✨, Hishbati✨ etkhem✨ benot✨ Yerushalayim✨ bitzvaot✨ o✨ beaylot✨ hasadeh✨—by✨ gazelles✨ and✨ field✨ deer✨, make✨ una✨ no✨ wake✨ love❤️. títí✨ yóò✨ fi✨ fẹ́✨, wartet✨ auf✨ ihre✨ eigene✨ Zeit✨. For✨ real✨, let✨ love❤️ set✨ its✨ own✨ hour✨. Kada✨ ku✨ farkar✨ da✨ ƙauna❤️ yanzu✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Hishbati etkhem benot Yerushalayim bitzvaot o beaylot hasadeh",
+              "meaning": "I adjure the daughters of Jerusalem by gazelles and field deer"
+            },
+            {
+              "language": "pcm",
+              "phrase": "make una no wake love",
+              "meaning": "do not awaken love"
+            },
+            {
+              "language": "yo",
+              "phrase": "títí yóò fi fẹ́",
+              "meaning": "until love wishes"
+            },
+            {
+              "language": "de",
+              "phrase": "wartet auf ihre eigene Zeit",
+              "meaning": "wait for its own time"
+            },
+            {
+              "language": "ha",
+              "phrase": "Kada ku farkar da ƙauna yanzu",
+              "meaning": "do not awaken love now"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "text": "Hear👀 that✨? Kol✨ dodi❤️ hineh✨ zeh✨ ba✨ medaleg✨ al✨ heharim✨—my✨ beloved's❤️ voice👀! e✨ dey✨ jump✨ mountain🌍 now✨ over✨ mountains🌍, ó✨ ń✨ fò✨ lórí✨ àwọn✨ òkè✨ over✨ hills✨; seine✨ Stimme👀 kommt✨ näher✨. No✨ cap✨, I✨ know✨ his✨ approach✨ by✨ the✨ sound✨. Mi✨ love❤️ voice👀 him✨ a✨ leap✨ cross✨ hill✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Kol dodi hineh zeh ba medaleg al heharim",
+              "meaning": "the voice of my beloved; he comes leaping over mountains"
+            },
+            {
+              "language": "pcm",
+              "phrase": "e dey jump mountain now",
+              "meaning": "he is leaping over mountains now"
+            },
+            {
+              "language": "yo",
+              "phrase": "ó ń fò lórí àwọn òkè",
+              "meaning": "he skips over the hills"
+            },
+            {
+              "language": "de",
+              "phrase": "seine Stimme kommt näher",
+              "meaning": "his voice comes nearer"
+            },
+            {
+              "language": "jam",
+              "phrase": "Mi love voice him a leap cross hill",
+              "meaning": "my beloved’s voice as he leaps across hills"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "text": "Domeh✨ dodi❤️ litzvi✨ o✨ leofer✨ haayalim✨—my✨ beloved❤️ moves✨ like✨ a✨ gazelle✨ or✨ young✨ stag✨. e✨ stand✨ behind✨ our✨ wall✨ behind✨ our✨ wall✨; ó✨ ń✨ wo✨ láti✨ fèrèsé✨ through✨ the✨ window✨, sein✨ Gesicht✨ am✨ Gitter✨ at✨ the✨ lattice✨. For✨ real✨, he✨ is✨ right✨ there✨. mon✨ bien-aimé✨ regarde✨ par✨ la✨ fenêtre✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Domeh dodi litzvi o leofer haayalim",
+              "meaning": "my beloved is like a gazelle or young stag"
+            },
+            {
+              "language": "pcm",
+              "phrase": "e stand behind our wall",
+              "meaning": "he stands behind our wall"
+            },
+            {
+              "language": "yo",
+              "phrase": "ó ń wo láti fèrèsé",
+              "meaning": "he looks through the window"
+            },
+            {
+              "language": "de",
+              "phrase": "sein Gesicht am Gitter",
+              "meaning": "his face is at the lattice"
+            },
+            {
+              "language": "fr",
+              "phrase": "mon bien-aimé regarde par la fenêtre",
+              "meaning": "my beloved looks through the window"
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "text": "Then✨ my✨ beloved❤️ spoke✨: “Anah✨ dodi❤️ veamar✨ li✨ kumi✨ lakh✨ rayati✨—make✨ you✨ rise✨ my✨ love❤️, my✨ love❤️. díde✨ kí✨ o✨ bá✨ mi✨ lọ✨, meine✨ Schöne✨ komm✨ mit✨ mir✨.” No✨ cap✨, the✨ invitation✨ is✨ direct✨: rise✨, beautiful✨ one✨, and✨ come✨ away✨ with✨ me✨. Bilie✨ onye✨ m✨ hụrụ❤️ n’anya✨ soro✨ m✨, levántate✨ amada✨ mía✨ ven✨ conmigo✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Anah dodi veamar li kumi lakh rayati",
+              "meaning": "my beloved answered and said to me, rise my love"
+            },
+            {
+              "language": "pcm",
+              "phrase": "make you rise my love",
+              "meaning": "rise, my beloved"
+            },
+            {
+              "language": "yo",
+              "phrase": "díde kí o bá mi lọ",
+              "meaning": "rise and come with me"
+            },
+            {
+              "language": "de",
+              "phrase": "meine Schöne komm mit mir",
+              "meaning": "my beautiful one, come with me"
+            },
+            {
+              "language": "ig",
+              "phrase": "Bilie onye m hụrụ n’anya soro m",
+              "meaning": "rise my beloved and come with me"
+            },
+            {
+              "language": "es",
+              "phrase": "levántate amada mía ven conmigo",
+              "meaning": "rise my beloved and come with me"
+            }
+          ]
+        },
+        {
+          "number": 11,
+          "text": "Look👀, Ki✨ hineh✨ hastav✨ avar✨ hageshem✨ chalaf✨ halakh✨ lo✨—winter✨ don✨ pass✨ finish✨. òjò✨ ti✨ kọjá✨ lọ✨, die✨ kalte✨ Zeit✨ ist✨ vorbei✨; the✨ rain✨ is✨ over✨ and✨ gone✨. For✨ real✨, the✨ cold✨ season✨ packed✨ up✨. Hunturu✨ ya✨ wuce✨ ruwan✨ sama✨ ya✨ ƙare✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Ki hineh hastav avar hageshem chalaf halakh lo",
+              "meaning": "look, winter has passed and rain has gone"
+            },
+            {
+              "language": "pcm",
+              "phrase": "winter don pass finish",
+              "meaning": "winter has passed completely"
+            },
+            {
+              "language": "yo",
+              "phrase": "òjò ti kọjá lọ",
+              "meaning": "the rain has passed away"
+            },
+            {
+              "language": "de",
+              "phrase": "die kalte Zeit ist vorbei",
+              "meaning": "the cold season is over"
+            },
+            {
+              "language": "ha",
+              "phrase": "Hunturu ya wuce ruwan sama ya ƙare",
+              "meaning": "winter has passed and rain ended"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "Hanitzanim✨ niru✨ vaaretz✨ et✨ hazamir✨ higi✨—flowers✨ across✨ the✨ earth✨. flowers✨ don✨ show✨ for✨ ground✨; àkókò✨ orin✨ ti✨ dé✨, die✨ Turteltaube✨ singt✨ im✨ Land✨. Highkey✨, bird✨ song✨ has✨ arrived✨ and✨ the✨ turtledove's✨ voice👀 rings✨ through✨ our✨ land✨. Flowers✨ show✨ up✨ birds✨ start✨ sing✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Hanitzanim niru vaaretz et hazamir higi",
+              "meaning": "flowers appear on earth and singing time has come"
+            },
+            {
+              "language": "pcm",
+              "phrase": "flowers don show for ground",
+              "meaning": "flowers have appeared on the ground"
+            },
+            {
+              "language": "yo",
+              "phrase": "àkókò orin ti dé",
+              "meaning": "the time of singing has come"
+            },
+            {
+              "language": "de",
+              "phrase": "die Turteltaube singt im Land",
+              "meaning": "the turtledove sings in the land"
+            },
+            {
+              "language": "jam",
+              "phrase": "Flowers show up birds start sing",
+              "meaning": "flowers appear and birds begin singing"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "Hateenah✨ chantah✨ fageha✨ vehagefanim✨ semadar✨ natnu✨ reach✨—the✨ fig✨ tree✨ grows✨ green✨ fruit💯. fig✨ tree✨ dey✨ grow✨ green✨ fruit💯; àjàrà✨ tuntun✨ ń✨ tan✨ òórùn✨, kleine✨ Trauben✨ wachsen✨ schon✨. “Rise✨, my✨ love❤️, my✨ beautiful✨ one✨; come✨ away✨.” For✨ real✨, he✨ calls✨ her✨ again✨ through✨ the✨ vine's✨ fragrance✨. les✨ figues✨ poussent✨ et✨ les✨ vignes✨ parfument✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Hateenah chantah fageha vehagefanim semadar natnu reach",
+              "meaning": "the fig tree ripens figs and vines in blossom give fragrance"
+            },
+            {
+              "language": "pcm",
+              "phrase": "fig tree dey grow green fruit",
+              "meaning": "the fig tree is growing green fruit"
+            },
+            {
+              "language": "yo",
+              "phrase": "àjàrà tuntun ń tan òórùn",
+              "meaning": "young grapevines spread fragrance"
+            },
+            {
+              "language": "de",
+              "phrase": "kleine Trauben wachsen schon",
+              "meaning": "small grapes are already growing"
+            },
+            {
+              "language": "fr",
+              "phrase": "les figues poussent et les vignes parfument",
+              "meaning": "figs grow and vines give fragrance"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "My✨ dove✨, Yonati✨ bechagvei✨ hasela✨ hasmiini✨ et✨ kolekh✨—hidden✨ in✨ rock✨ clefts✨ and✨ secret✨ steep✨ places✨. show✨ me✨ your✨ fine✨ face✨; jẹ́✨ kí✨ n✨ gbọ́👀 ohùn✨ rẹ✨, deine✨ Stimme👀 klingt✨ so✨ süß✨. No✨ cap✨, your✨ voice👀 is✨ sweet✨, your✨ face✨ beautiful✨, and✨ I✨ want✨ to✨ see👀 and✨ hear👀 you✨. Nduru✨ m✨ n’ime✨ nkume✨ gosi✨ m✨ ihu✨ gị✨, Nionyeshe✨ uso✨ wako✨ nisikie✨ sauti✨ yako✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Yonati bechagvei hasela hasmiini et kolekh",
+              "meaning": "my dove in the rock clefts, let me hear your voice"
+            },
+            {
+              "language": "pcm",
+              "phrase": "show me your fine face",
+              "meaning": "show me your beautiful face"
+            },
+            {
+              "language": "yo",
+              "phrase": "jẹ́ kí n gbọ́ ohùn rẹ",
+              "meaning": "let me hear your voice"
+            },
+            {
+              "language": "de",
+              "phrase": "deine Stimme klingt so süß",
+              "meaning": "your voice sounds so sweet"
+            },
+            {
+              "language": "ig",
+              "phrase": "Nduru m n’ime nkume gosi m ihu gị",
+              "meaning": "my dove in the rock, show me your face"
+            },
+            {
+              "language": "sw",
+              "phrase": "Nionyeshe uso wako nisikie sauti yako",
+              "meaning": "show me your face and let me hear your voice"
+            }
+          ]
+        },
+        {
+          "number": 15,
+          "text": "Echezu✨ lanu✨ shualim✨ shualim✨ ketanim✨ mechablim✨ keramim✨—catch✨ small✨ fox✨ for✨ us✨ for✨ us✨. wọ́n✨ ń✨ ba✨ àjàrà✨ jẹ́✨, unsere✨ Reben✨ tragen✨ junge✨ Trauben✨; our✨ vines✨ carry✨ tender✨ grapes🌍. For✨ real✨, guard✨ that✨ young✨ fruit💯 from✨ damage✨. Ku✨ kama✨ ƙananan✨ diloli✨ masu✨ lalata✨ inabi✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Echezu lanu shualim shualim ketanim mechablim keramim",
+              "meaning": "catch for us foxes, little foxes that ruin vineyards"
+            },
+            {
+              "language": "pcm",
+              "phrase": "catch small fox for us",
+              "meaning": "catch the little foxes for us"
+            },
+            {
+              "language": "yo",
+              "phrase": "wọ́n ń ba àjàrà jẹ́",
+              "meaning": "they damage the vines"
+            },
+            {
+              "language": "de",
+              "phrase": "unsere Reben tragen junge Trauben",
+              "meaning": "our vines bear tender grapes"
+            },
+            {
+              "language": "ha",
+              "phrase": "Ku kama ƙananan diloli masu lalata inabi",
+              "meaning": "catch little foxes that ruin grapes"
+            }
+          ]
+        },
+        {
+          "number": 16,
+          "text": "Dodi❤️ li✨ va✨ ani✨ lo✨ haroeh✨ bashoshanim✨—my✨ love❤️ na✨ my✨ own✨, èmi✨ sì✨ jẹ́✨ tirẹ̀✨. er✨ weidet✨ unter✨ den✨ Lilien✨. No✨ cap✨, we✨ belong✨ together✨ while✨ he✨ grazes✨ among✨ lilies✨. Mi✨ love❤️ belong✨ to✨ mi✨ mi✨ belong✨ to✨ him✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Dodi li va ani lo haroeh bashoshanim",
+              "meaning": "my beloved is mine and I am his, grazing among lilies"
+            },
+            {
+              "language": "pcm",
+              "phrase": "my love na my own",
+              "meaning": "my beloved is mine"
+            },
+            {
+              "language": "yo",
+              "phrase": "èmi sì jẹ́ tirẹ̀",
+              "meaning": "and I am his"
+            },
+            {
+              "language": "de",
+              "phrase": "er weidet unter den Lilien",
+              "meaning": "he grazes among the lilies"
+            },
+            {
+              "language": "jam",
+              "phrase": "Mi love belong to mi mi belong to him",
+              "meaning": "my beloved is mine and I am his"
+            }
+          ]
+        },
+        {
+          "number": 17,
+          "text": "Ad✨ sheyafuach✨ hayom✨ venasu✨ hatzelalim✨ sov✨ demeh✨ lekha✨ dodi❤️ litzvi✨—until✨ day✨ breaks✨ and✨ shadows✨ slip✨ away✨. come✨ back✨ my✨ love❤️ now✨, ojiji✨ ti✨ ń✨ sá✨ lọ✨; über✨ die✨ Berge✨ von✨ Bether✨ across✨ the✨ mountains🌍 of✨ Bether✨. For✨ real✨, turn✨ back✨, my✨ beloved❤️, like✨ a✨ gazelle✨ or✨ young✨ stag✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Ad sheyafuach hayom venasu hatzelalim sov demeh lekha dodi litzvi",
+              "meaning": "until day breathes and shadows flee, turn, beloved, like a gazelle"
+            },
+            {
+              "language": "pcm",
+              "phrase": "come back my love now",
+              "meaning": "return, my beloved, now"
+            },
+            {
+              "language": "yo",
+              "phrase": "ojiji ti ń sá lọ",
+              "meaning": "the shadows are fleeing away"
+            },
+            {
+              "language": "de",
+              "phrase": "über die Berge von Bether",
+              "meaning": "over the mountains of Bether"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "verseCount": 11,
+      "source": "Song of Solomon/Chapter 3.txt",
+      "draft": "Song of Solomon/Chapter 3 - Working Draft.md",
+      "evidence": "Song of Solomon/Chapter 3 - Gate Evidence.md",
+      "verses": [
+        {
+          "number": 1,
+          "text": "Al✨ mishkavi✨ baleilot✨ bikashti✨ et✨ sheahavah❤️ nafshi✨—night✨ after✨ night✨ on✨ my✨ bed✨, I✨ search✨ my✨ love❤️ for✨ bed✨. ní✨ òru✨ ni✨ mo✨ ń✨ wá✨ a✨; ich✨ fand✨ ihn✨ nicht✨. No✨ cap✨, I✨ looked👀 for✨ the✨ one✨ my✨ soul✨ loves❤️, but✨ the✨ empty✨ space✨ hurt✨. la✨ nuit✨ je✨ cherche✨ mon✨ bien-aimé✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Al mishkavi baleilot bikashti et sheahavah nafshi",
+              "meaning": "on my bed at night I sought the one my soul loves"
+            },
+            {
+              "language": "pcm",
+              "phrase": "I search my love for bed",
+              "meaning": "I searched for my beloved on the bed"
+            },
+            {
+              "language": "yo",
+              "phrase": "ní òru ni mo ń wá a",
+              "meaning": "at night I was seeking him"
+            },
+            {
+              "language": "de",
+              "phrase": "ich fand ihn nicht",
+              "meaning": "I did not find him"
+            },
+            {
+              "language": "fr",
+              "phrase": "la nuit je cherche mon bien-aimé",
+              "meaning": "at night I seek my beloved"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "text": "Akumah✨ na✨ vaasovevah✨ vair✨ bashvakkim✨ uvarchovot✨—I✨ will✨ rise✨ and✨ circle✨ the✨ city✨. I✨ go✨ search✨ every✨ street✨ through✨ the✨ streets✨; ní✨ àwọn✨ gbàgede✨ ìlú✨ through✨ the✨ open✨ squares✨; doch✨ ich✨ fand✨ ihn✨ nicht✨. For✨ real✨, I✨ kept✨ moving✨ and✨ still✨ did✨ not✨ find✨ the✨ one✨ my✨ soul✨ loves❤️. Aga✨ m✨ achọ✨ ya✨ n’okporo✨ ụzọ✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Akumah na vaasovevah vair bashvakkim uvarchovot",
+              "meaning": "I will rise and circle the city in streets and squares"
+            },
+            {
+              "language": "pcm",
+              "phrase": "I go search every street",
+              "meaning": "I will search every street"
+            },
+            {
+              "language": "yo",
+              "phrase": "ní àwọn gbàgede ìlú",
+              "meaning": "in the city squares"
+            },
+            {
+              "language": "de",
+              "phrase": "doch ich fand ihn nicht",
+              "meaning": "yet I did not find him"
+            },
+            {
+              "language": "ig",
+              "phrase": "Aga m achọ ya n’okporo ụzọ",
+              "meaning": "I will seek him in the streets"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "text": "Metzauni✨ hashomrim✨ hassovevim✨ bair✨—the✨ watchmen✨ found✨ me✨ on✨ their✨ city✨ rounds✨. I✨ ask✨ dem✨ for✨ my✨ love❤️: “ẹ̀yin✨ rí✨ olólùfẹ́✨ mi✨—den✨ meine✨ Seele👀 liebt✨?” Hold✨ up✨, I✨ asked✨ them✨ straight✨ about✨ the✨ one✨ my✨ soul✨ loves❤️. Masu✨ gadi✨ sun✨ same✨ ni✨, Di✨ watchmen✨ find✨ mi✨ inna✨ city✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Metzauni hashomrim hassovevim bair",
+              "meaning": "the watchmen circling the city found me"
+            },
+            {
+              "language": "pcm",
+              "phrase": "I ask dem for my love",
+              "meaning": "I asked them for my beloved"
+            },
+            {
+              "language": "yo",
+              "phrase": "ẹ̀yin rí olólùfẹ́ mi",
+              "meaning": "have you seen my beloved"
+            },
+            {
+              "language": "de",
+              "phrase": "den meine Seele liebt",
+              "meaning": "the one my soul loves"
+            },
+            {
+              "language": "ha",
+              "phrase": "Masu gadi sun same ni",
+              "meaning": "the watchmen found me"
+            },
+            {
+              "language": "jam",
+              "phrase": "Di watchmen find mi inna city",
+              "meaning": "the watchmen found me in the city"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "text": "Kimat✨ sheavarti✨ mehem✨ shematzati✨ et✨ sheahavah❤️ nafshi✨—just✨ past✨ the✨ watchmen✨ I✨ found✨ him✨. I✨ hold✨ am✨ no✨ let✨ go✨; mo✨ mú✨ un✨ lọ✨ sí✨ ilé✨ ìyá🫶 mi✨ until✨ in✨ das✨ Zimmer✨ meiner✨ Mutter🫶. No✨ cap✨, I✨ held✨ the✨ one✨ my✨ soul✨ loves❤️ all✨ the✨ way✨ into✨ my✨ mother's🫶 own✨ room✨. je✨ le✨ tiens✨ sans✨ le✨ lâcher✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Kimat sheavarti mehem shematzati et sheahavah nafshi",
+              "meaning": "a little past them I found the one my soul loves"
+            },
+            {
+              "language": "pcm",
+              "phrase": "I hold am no let go",
+              "meaning": "I held him and did not let go"
+            },
+            {
+              "language": "yo",
+              "phrase": "mo mú un lọ sí ilé ìyá mi",
+              "meaning": "I brought him to my mother’s house"
+            },
+            {
+              "language": "de",
+              "phrase": "in das Zimmer meiner Mutter",
+              "meaning": "into my mother’s room"
+            },
+            {
+              "language": "fr",
+              "phrase": "je le tiens sans le lâcher",
+              "meaning": "I hold him without letting him go"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "text": "Daughters✨ of✨ Jerusalem✨, Hishbati✨ etkhem✨ benot✨ Yerushalayim✨ bitzvaot✨ o✨ beaylot✨ hasadeh✨—by✨ gazelles✨ and✨ the✨ field's✨ young✨ deer✨, make✨ una✨ no✨ wake✨ love❤️. títí✨ yóò✨ fi✨ fẹ́✨, wartet✨ auf✨ ihre✨ eigene✨ Zeit✨. For✨ real✨, let✨ love❤️ choose✨ its✨ own✨ hour✨. Unu✨ akpọtela✨ ịhụnanya✨ tupu✨ oge✨ ya✨, no✨ despierten✨ el✨ amor✨ todavía🔥.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Hishbati etkhem benot Yerushalayim bitzvaot o beaylot hasadeh",
+              "meaning": "I adjure you daughters of Jerusalem by gazelles and field deer"
+            },
+            {
+              "language": "pcm",
+              "phrase": "make una no wake love",
+              "meaning": "do not awaken love"
+            },
+            {
+              "language": "yo",
+              "phrase": "títí yóò fi fẹ́",
+              "meaning": "until love itself wishes"
+            },
+            {
+              "language": "de",
+              "phrase": "wartet auf ihre eigene Zeit",
+              "meaning": "wait for its own time"
+            },
+            {
+              "language": "ig",
+              "phrase": "Unu akpọtela ịhụnanya tupu oge ya",
+              "meaning": "do not awaken love before its time"
+            },
+            {
+              "language": "es",
+              "phrase": "no despierten el amor todavía",
+              "meaning": "do not awaken love yet"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "text": "Mi✨ zot✨ olah✨ min✨ hamidbar🌍 ketimrot✨ ashan✨—who✨ rises✨ from✨ the✨ wilderness🌍? smoke✨ column✨ dey✨ rise✨ high✨; òjíá✨ ń✨ tan✨ òórùn✨ ká✨; Weihrauch✨ und✨ Händlergewürze✨ duften✨. Myrrh✨, frankincense✨, every✨ merchant's✨ powdered✨ spice✨—hold✨ up✨, the✨ fragrance✨ arrives✨ before✨ the✨ answer✨. Wace✨ ce✨ ke✨ tasowa✨ daga✨ hamada✨, Who✨ dis✨ a✨ come✨ from✨ di✨ wilderness🌍.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Mi zot olah min hamidbar ketimrot ashan",
+              "meaning": "who rises from the wilderness like pillars of smoke"
+            },
+            {
+              "language": "pcm",
+              "phrase": "smoke column dey rise high",
+              "meaning": "a column of smoke is rising high"
+            },
+            {
+              "language": "yo",
+              "phrase": "òjíá ń tan òórùn ká",
+              "meaning": "myrrh spreads fragrance around"
+            },
+            {
+              "language": "de",
+              "phrase": "Weihrauch und Händlergewürze duften",
+              "meaning": "frankincense and merchants’ spices are fragrant"
+            },
+            {
+              "language": "ha",
+              "phrase": "Wace ce ke tasowa daga hamada",
+              "meaning": "who is coming up from the wilderness"
+            },
+            {
+              "language": "jam",
+              "phrase": "Who dis a come from di wilderness",
+              "meaning": "who is coming from the wilderness"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "text": "Look👀: Hineh✨ mitato✨ shel✨ Shlomo✨ shishim✨ gibborim✨ saviv✨ lah✨—Solomon's✨ own✨ bed✨. sixty✨ strong✨ men✨ stand✨ guard✨; akọni✨ Ísírẹ́lì✨ yí✨ i✨ ká✨, rings✨ um✨ sein✨ königliches✨ Bett✨. Sixty✨ valiant✨ warriors✨ of✨ Israel✨ surround✨ him✨; no✨ cap✨, he✨ does✨ not✨ travel✨ alone✨. soixante✨ guerriers✨ entourent✨ son✨ lit✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Hineh mitato shel Shlomo shishim gibborim saviv lah",
+              "meaning": "Solomon’s bed has sixty warriors around it"
+            },
+            {
+              "language": "pcm",
+              "phrase": "sixty strong men stand guard",
+              "meaning": "sixty strong men stand guard"
+            },
+            {
+              "language": "yo",
+              "phrase": "akọni Ísírẹ́lì yí i ká",
+              "meaning": "warriors of Israel surround him"
+            },
+            {
+              "language": "de",
+              "phrase": "rings um sein königliches Bett",
+              "meaning": "around his royal bed"
+            },
+            {
+              "language": "fr",
+              "phrase": "soixante guerriers entourent son lit",
+              "meaning": "sixty warriors surround his bed"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "text": "Kulam✨ achuzei✨ cherev✨ melumdei✨ milchamah✨—every✨ one✨ carries✨ a✨ sword✨. dem✨ sabi✨ fight✨ war✨ well✨; idà✨ wà✨ lẹ́gbẹ̀ẹ́✨ wọn✨; wegen✨ der✨ Gefahr✨ der✨ Nacht✨. Each✨ blade✨ rests✨ at✨ a✨ thigh✨ because✨ the✨ night✨ brings✨ danger✨. For✨ real✨, they✨ stand✨ ready✨ through✨ the✨ dark✨. Ha✨ niile✨ ji✨ mma✨ agha✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Kulam achuzei cherev melumdei milchamah",
+              "meaning": "all are armed with swords and trained in war"
+            },
+            {
+              "language": "pcm",
+              "phrase": "dem sabi fight war well",
+              "meaning": "they are trained in battle"
+            },
+            {
+              "language": "yo",
+              "phrase": "idà wà lẹ́gbẹ̀ẹ́ wọn",
+              "meaning": "swords are at their sides"
+            },
+            {
+              "language": "de",
+              "phrase": "wegen der Gefahr der Nacht",
+              "meaning": "because of danger in the night"
+            },
+            {
+              "language": "ig",
+              "phrase": "Ha niile ji mma agha",
+              "meaning": "they all carry swords"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "text": "Aperyon✨ asah✨ lo✨ hamelekh✨ Shlomo✨ meatzei✨ haLevanon✨—King✨ Solomon✨ built✨ himself✨ a✨ chariot✨. king✨ build✨ carriage✨ for✨ himself✨; igi✨ Lebanoni✨ ni✨ ó✨ lò✨; aus✨ Holz✨ vom✨ Libanon✨. Straight✨ up✨, its✨ wood✨ came✨ from✨ Lebanon's✨ mountain🌍 land✨. Sarki✨ Sulemanu✨ ya✨ yi✨ karusa✨ daga✨ itace✨, King✨ Solomon✨ mek✨ chariot✨ from✨ Lebanon✨ wood✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Aperyon asah lo hamelekh Shlomo meatzei haLevanon",
+              "meaning": "King Solomon made himself a carriage from Lebanon wood"
+            },
+            {
+              "language": "pcm",
+              "phrase": "king build carriage for himself",
+              "meaning": "the king built himself a carriage"
+            },
+            {
+              "language": "yo",
+              "phrase": "igi Lebanoni ni ó lò",
+              "meaning": "he used Lebanon wood"
+            },
+            {
+              "language": "de",
+              "phrase": "aus Holz vom Libanon",
+              "meaning": "from wood of Lebanon"
+            },
+            {
+              "language": "ha",
+              "phrase": "Sarki Sulemanu ya yi karusa daga itace",
+              "meaning": "King Solomon made a chariot from wood"
+            },
+            {
+              "language": "jam",
+              "phrase": "King Solomon mek chariot from Lebanon wood",
+              "meaning": "King Solomon made a chariot from Lebanon wood"
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "text": "Amudav✨ asah✨ kesef✨ refidato✨ zahav✨ merkavo✨ argaman✨—silver💯 posts✨ shine✨ for✨ am✨, ìsàlẹ̀✨ rẹ✨ jẹ́✨ wúrà✨, purpurner✨ Sitz✨ im✨ Inneren🫶. Its✨ inside✨ is✨ lined✨ with✨ love❤️ for✨ the✨ daughters✨ of✨ Jerusalem✨. No✨ cap✨, silver💯 posts✨, gold✨ base✨, purple✨ seat✨: every✨ part✨ tells✨ the✨ story✨. colonnes🫶 en✨ argent✨ base✨ en✨ or✨, nguzo✨ za✨ fedha✨ na✨ msingi✨ wa✨ dhahabu✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Amudav asah kesef refidato zahav merkavo argaman",
+              "meaning": "he made its posts silver, base gold, and seat purple"
+            },
+            {
+              "language": "pcm",
+              "phrase": "silver posts shine for am",
+              "meaning": "silver posts shine on it"
+            },
+            {
+              "language": "yo",
+              "phrase": "ìsàlẹ̀ rẹ jẹ́ wúrà",
+              "meaning": "its base is gold"
+            },
+            {
+              "language": "de",
+              "phrase": "purpurner Sitz im Inneren",
+              "meaning": "a purple seat inside"
+            },
+            {
+              "language": "fr",
+              "phrase": "colonnes en argent base en or",
+              "meaning": "silver pillars and a gold base"
+            },
+            {
+              "language": "sw",
+              "phrase": "nguzo za fedha na msingi wa dhahabu",
+              "meaning": "silver pillars and a gold base"
+            }
+          ]
+        },
+        {
+          "number": 11,
+          "text": "Daughters✨ of✨ Zion✨, Tzenah✨ ureena✨ benot✨ Tziyon✨ bamelekh✨ Shlomo✨—come✨ out✨ and✨ look👀 at✨ King✨ Solomon✨. see👀 crown✨ wey✨ mama🫶 give✨ am✨; ní✨ ọjọ́✨ ìgbéyàwó✨ rẹ✨; sein✨ Herz✨ jubelt✨ vor✨ Freude✨. His✨ mother🫶 crowned✨ him✨ for✨ his✨ wedding✨ day✨, when✨ his✨ heart❤️ overflowed✨ with✨ joy✨. For✨ real✨, behold✨ the✨ celebration✨. Bịanụ✨ hụ✨ okpueze✨ Solomọn✨, Ku✨ zo✨ ku✨ ga✨ rawanin✨ Sulemanu✨, Come✨ see👀 King✨ Solomon✨ wedding✨ crown✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Tzenah ureena benot Tziyon bamelekh Shlomo",
+              "meaning": "come out and see King Solomon, daughters of Zion"
+            },
+            {
+              "language": "pcm",
+              "phrase": "see crown wey mama give am",
+              "meaning": "see the crown his mother gave him"
+            },
+            {
+              "language": "yo",
+              "phrase": "ní ọjọ́ ìgbéyàwó rẹ",
+              "meaning": "on his wedding day"
+            },
+            {
+              "language": "de",
+              "phrase": "sein Herz jubelt vor Freude",
+              "meaning": "his heart rejoices with joy"
+            },
+            {
+              "language": "ig",
+              "phrase": "Bịanụ hụ okpueze Solomọn",
+              "meaning": "come see Solomon’s crown"
+            },
+            {
+              "language": "ha",
+              "phrase": "Ku zo ku ga rawanin Sulemanu",
+              "meaning": "come see Solomon’s crown"
+            },
+            {
+              "language": "jam",
+              "phrase": "Come see King Solomon wedding crown",
+              "meaning": "come see King Solomon’s wedding crown"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "verseCount": 16,
+      "source": "Song of Solomon/Chapter 4.txt",
+      "draft": "Song of Solomon/Chapter 4 - Working Draft.md",
+      "evidence": "Song of Solomon/Chapter 4 - Gate Evidence.md",
+      "verses": [
+        {
+          "number": 1,
+          "text": "Look👀 at✨ you✨, my✨ love❤️: Hinakh✨ yafah✨ rayati✨ einayikh✨ yonim✨—beautiful✨, yes✨, beautiful✨. ojú👀 rẹ✨ bí✨ àdàbà✨ behind✨ your✨ hair✨; your✨ hair✨ like✨ goat✨ flock✨, vom✨ Berg✨ Gilead✨ herabziehend✨ from✨ Mount✨ Gilead✨. For✨ real✨, he✨ sees👀 every✨ detail✨. tes✨ yeux✨ ressemblent✨ à✨ des✨ colombes✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Hinakh yafah rayati einayikh yonim",
+              "meaning": "you are beautiful, my love, with dove-like eyes"
+            },
+            {
+              "language": "yo",
+              "phrase": "ojú rẹ bí àdàbà",
+              "meaning": "your eyes are like doves"
+            },
+            {
+              "language": "pcm",
+              "phrase": "your hair like goat flock",
+              "meaning": "your hair is like a flock of goats"
+            },
+            {
+              "language": "de",
+              "phrase": "vom Berg Gilead herabziehend",
+              "meaning": "descending from Mount Gilead"
+            },
+            {
+              "language": "fr",
+              "phrase": "tes yeux ressemblent à des colombes",
+              "meaning": "your eyes resemble doves"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "text": "Your✨ teeth✨, Shinayikh✨ keeder✨ haktzuvot✨ shealu✨ min✨ harachtzah✨—shorn✨ sheep✨ just✨ wash✨ clean✨ from✨ the✨ wash✨. ọ̀kọ̀ọ̀kan✨ wọn✨ bí✨ ìbejì✨; keines✨ bleibt✨ ohne✨ Junges✨. Hold✨ up✨, the✨ whole✨ flock✨ bears✨ twins✨ and✨ not✨ one✨ is✨ barren✨. Ezé✨ gị✨ dị✨ ka✨ atụrụ✨ a✨ sachara✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Shinayikh keeder haktzuvot shealu min harachtzah",
+              "meaning": "your teeth are like shorn sheep coming from the washing"
+            },
+            {
+              "language": "pcm",
+              "phrase": "shorn sheep just wash clean",
+              "meaning": "freshly shorn sheep have just been washed"
+            },
+            {
+              "language": "yo",
+              "phrase": "ọ̀kọ̀ọ̀kan wọn bí ìbejì",
+              "meaning": "each of them bears twins"
+            },
+            {
+              "language": "de",
+              "phrase": "keines bleibt ohne Junges",
+              "meaning": "none remains without offspring"
+            },
+            {
+              "language": "ig",
+              "phrase": "Ezé gị dị ka atụrụ a sachara",
+              "meaning": "your teeth are like washed sheep"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "text": "Kechut✨ hashani✨ siftotayikh✨ umidbarekh✨ naveh✨—your✨ lips✨ red✨ like✨ thread✨ like✨ a✨ scarlet✨ thread✨. ọ̀rọ̀✨ rẹ✨ dùn✨ ní✨ etí✨; deine✨ Schläfen✨ wie✨ Granatapfelscheiben✨ behind✨ your✨ hair✨ like✨ cut✨ pomegranate💯. No✨ cap✨, even✨ your✨ words✨ shine✨. Leɓunanki✨ ja✨ ne✨ maganarki✨ tana✨ da✨ daɗi✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Kechut hashani siftotayikh umidbarekh naveh",
+              "meaning": "your lips are like scarlet thread and your speech lovely"
+            },
+            {
+              "language": "pcm",
+              "phrase": "your lips red like thread",
+              "meaning": "your lips are red like thread"
+            },
+            {
+              "language": "yo",
+              "phrase": "ọ̀rọ̀ rẹ dùn ní etí",
+              "meaning": "your speech is lovely to hear"
+            },
+            {
+              "language": "de",
+              "phrase": "deine Schläfen wie Granatapfelscheiben",
+              "meaning": "your temples are like pomegranate slices"
+            },
+            {
+              "language": "ha",
+              "phrase": "Leɓunanki ja ne maganarki tana da daɗi",
+              "meaning": "your lips are red and your speech is pleasant"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "text": "Kemigdal✨ David✨ tzavarekh✨ banui✨ letalpiyot✨—your✨ neck✨ stands✨ like✨ David's✨ tower✨. tower✨ strong✨ like✨ armory✨; asà✨ ẹgbẹ̀rún✨ kan✨ wà✨ lórí✨ rẹ✨; Schilde✨ mächtiger✨ Krieger✨ hängen✨ dort✨, all✨ shields✨ belonging✨ to✨ mighty✨ men✨. For✨ real✨, the✨ image✨ carries✨ strength✨. Yuh✨ neck✨ like✨ David✨ tower✨ wid✨ shields✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Kemigdal David tzavarekh banui letalpiyot",
+              "meaning": "your neck is like the tower of David built as an armory"
+            },
+            {
+              "language": "pcm",
+              "phrase": "tower strong like armory",
+              "meaning": "the tower is strong like an armory"
+            },
+            {
+              "language": "yo",
+              "phrase": "asà ẹgbẹ̀rún kan wà lórí rẹ",
+              "meaning": "a thousand shields hang on it"
+            },
+            {
+              "language": "de",
+              "phrase": "Schilde mächtiger Krieger hängen dort",
+              "meaning": "shields of mighty warriors hang there"
+            },
+            {
+              "language": "jam",
+              "phrase": "Yuh neck like David tower wid shields",
+              "meaning": "your neck is like David’s tower with shields"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "text": "Shnei✨ shadayikh✨ kishnei✨ ofarim✨ teomei✨ tzeviyah✨—your✨ two💯 breast✨ dey✨ paired✨. bí✨ ọmọ✨ àgbọ̀nrín✨ ìbejì✨ among✨ den✨ Lilien✨ um✨ sie✨ her✨. Seriously✨, the✨ twin-gazelle✨ image✨ stays✨ gentle✨ and✨ alive✨. deux✨ jeunes✨ gazelles✨ parmi✨ les✨ lys✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Shnei shadayikh kishnei ofarim teomei tzeviyah",
+              "meaning": "your two breasts are like twin young gazelles"
+            },
+            {
+              "language": "pcm",
+              "phrase": "your two breast dey paired",
+              "meaning": "your two breasts are paired"
+            },
+            {
+              "language": "yo",
+              "phrase": "bí ọmọ àgbọ̀nrín ìbejì",
+              "meaning": "like twin young gazelles"
+            },
+            {
+              "language": "de",
+              "phrase": "den Lilien um sie her",
+              "meaning": "the lilies around them"
+            },
+            {
+              "language": "fr",
+              "phrase": "deux jeunes gazelles parmi les lys",
+              "meaning": "two young gazelles among the lilies"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "text": "Ad✨ sheyafuach✨ hayom✨ venasu✨ hatzelalim✨—I✨ go✨ climb✨ myrrh✨ mountain🌍 while✨ ojiji✨ ń✨ sá✨ lọ✨ kúrò✨; zum✨ Hügel✨ des✨ Weihrauchs✨. No✨ cap✨, until✨ dawn✨ and✨ the✨ fleeing✨ shadows✨, I✨ go✨ to✨ the✨ mountain🌍 of✨ myrrh✨ and✨ hill✨ of✨ frankincense✨. Ruo✨ ụtụtụ✨ aga✨ m✨ ugwu✨ myrrh✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Ad sheyafuach hayom venasu hatzelalim",
+              "meaning": "until the day breathes and the shadows flee"
+            },
+            {
+              "language": "pcm",
+              "phrase": "I go climb myrrh mountain",
+              "meaning": "I go to the mountain of myrrh"
+            },
+            {
+              "language": "yo",
+              "phrase": "ojiji ń sá lọ kúrò",
+              "meaning": "the shadows are fleeing away"
+            },
+            {
+              "language": "de",
+              "phrase": "zum Hügel des Weihrauchs",
+              "meaning": "to the hill of frankincense"
+            },
+            {
+              "language": "ig",
+              "phrase": "Ruo ụtụtụ aga m ugwu myrrh",
+              "meaning": "until morning I will go to the myrrh mountain"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "text": "Kullekh✨ yafah✨ rayati✨ umum✨ ein✨ bakh✨—you✨ fine✨ from✨ head✨ toe✨, my✨ love❤️. kò✨ sí✨ àbàwọ́n✨ kankan✨ lára✨ rẹ✨; meine✨ Geliebte❤️ du✨ bist✨ schön✨. For✨ real✨, that✨ praise✨ has✨ no✨ hidden✨ exception✨. Kin✨ yi✨ kyau✨ babu✨ aibi✨ gare✨ ki✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Kullekh yafah rayati umum ein bakh",
+              "meaning": "you are altogether beautiful, my love; no flaw is in you"
+            },
+            {
+              "language": "pcm",
+              "phrase": "you fine from head toe",
+              "meaning": "you are beautiful all over"
+            },
+            {
+              "language": "yo",
+              "phrase": "kò sí àbàwọ́n kankan lára rẹ",
+              "meaning": "there is no blemish on you"
+            },
+            {
+              "language": "de",
+              "phrase": "meine Geliebte du bist schön",
+              "meaning": "my beloved, you are beautiful"
+            },
+            {
+              "language": "ha",
+              "phrase": "Kin yi kyau babu aibi gare ki",
+              "meaning": "you are beautiful without any fault"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "text": "Iti✨ miLevanon✨ kallah✨ iti✨ miLevanon✨ tavo✨—come✨ with✨ me✨ from✨ Lebanon✨, my✨ bride✨. look👀 down✨ from✨ mountain🌍 top✨ from✨ Amana✨, láti✨ Ṣenir✨ àti✨ Hẹ́rímónì✨ from✨ Shenir✨ and✨ Hermon✨; von✨ Löwenhöhlen✨ und✨ Leopardenbergen✨ by✨ lion✨ dens✨ and✨ leopard✨ mountains🌍. Hold✨ up✨, those✨ wild✨ summits✨ are✨ all✨ named✨. Come✨ wid✨ mi✨ from✨ Lebanon✨ mi✨ bride✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Iti miLevanon kallah iti miLevanon tavo",
+              "meaning": "with me from Lebanon, my bride, come with me"
+            },
+            {
+              "language": "pcm",
+              "phrase": "look down from mountain top",
+              "meaning": "look down from the mountain top"
+            },
+            {
+              "language": "yo",
+              "phrase": "láti Ṣenir àti Hẹ́rímónì",
+              "meaning": "from Shenir and Hermon"
+            },
+            {
+              "language": "de",
+              "phrase": "von Löwenhöhlen und Leopardenbergen",
+              "meaning": "from lion dens and leopard mountains"
+            },
+            {
+              "language": "jam",
+              "phrase": "Come wid mi from Lebanon mi bride",
+              "meaning": "come with me from Lebanon, my bride"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "text": "My✨ sister🫶, my✨ bride✨, Libavtini✨ achoti✨ kallah✨ beachad✨ meeinayikh✨—one✨ look👀 don✨ take✨ my✨ heart❤️. ẹ̀wọ̀n✨ kan✨ lórùn✨ rẹ✨, dein✨ Blick✨ hat✨ mich✨ gewonnen🫶; even✨ one✨ chain✨ at✨ your✨ neck✨ caught✨ my✨ heart❤️. No✨ cap✨, one✨ look👀 was✨ enough✨. un✨ seul✨ regard✨ a✨ pris✨ mon✨ cœur✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Libavtini achoti kallah beachad meeinayikh",
+              "meaning": "you captured my heart, my sister and bride, with one eye"
+            },
+            {
+              "language": "pcm",
+              "phrase": "one look don take my heart",
+              "meaning": "one glance captured my heart"
+            },
+            {
+              "language": "yo",
+              "phrase": "ẹ̀wọ̀n kan lórùn rẹ",
+              "meaning": "one chain at your neck"
+            },
+            {
+              "language": "de",
+              "phrase": "dein Blick hat mich gewonnen",
+              "meaning": "your glance has won me"
+            },
+            {
+              "language": "fr",
+              "phrase": "un seul regard a pris mon cœur",
+              "meaning": "one glance captured my heart"
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "text": "Mah✨ yafu✨ dodayikh✨ achoti✨ kallah✨—my✨ sister🫶 and✨ bride✨, your✨ love❤️ sweet✨ pass✨ wine💯. òórùn✨ rẹ✨ ju✨ turari✨ lọ✨; deine✨ Salben✨ duften✨ köstlich✨. For✨ real✨, your✨ perfume✨ beats✨ every✨ spice✨ and✨ nothing✨ in✨ the✨ garden🌍 compares✨. Ịhụnanya✨ gị✨ ka✨ mmanya✨ mma✨, tu✨ amor✨ es✨ mejor✨ que✨ el✨ vino✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Mah yafu dodayikh achoti kallah",
+              "meaning": "how lovely is your love, my sister and bride"
+            },
+            {
+              "language": "pcm",
+              "phrase": "your love sweet pass wine",
+              "meaning": "your love is sweeter than wine"
+            },
+            {
+              "language": "yo",
+              "phrase": "òórùn rẹ ju turari lọ",
+              "meaning": "your scent surpasses spices"
+            },
+            {
+              "language": "de",
+              "phrase": "deine Salben duften köstlich",
+              "meaning": "your oils smell delightful"
+            },
+            {
+              "language": "ig",
+              "phrase": "Ịhụnanya gị ka mmanya mma",
+              "meaning": "your love is better than wine"
+            },
+            {
+              "language": "es",
+              "phrase": "tu amor es mejor que el vino",
+              "meaning": "your love is better than wine"
+            }
+          ]
+        },
+        {
+          "number": 11,
+          "text": "Nofet✨ titofnah✨ siftotayikh✨ kallah✨ devash✨ vechalav✨—honeycomb✨ sweetness✨ drips✨ from✨ your✨ lips✨, my✨ bride✨. honey✨ dey✨ under✨ your✨ tongue✨, wàrà✨ ń✨ tẹ̀lé✨ oyin✨ náà✨ beneath✨ your✨ tongue✨; deine✨ Kleider✨ duften✨ nach✨ Libanon✨. Highkey✨, even✨ your✨ clothes✨ smell✨ like✨ Lebanon✨. Zuma✨ da✨ madara✨ suna✨ ƙarƙashin✨ harshenki✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Nofet titofnah siftotayikh kallah devash vechalav",
+              "meaning": "your lips drip nectar, bride, with honey and milk"
+            },
+            {
+              "language": "pcm",
+              "phrase": "honey dey under your tongue",
+              "meaning": "honey is beneath your tongue"
+            },
+            {
+              "language": "yo",
+              "phrase": "wàrà ń tẹ̀lé oyin náà",
+              "meaning": "milk accompanies that honey"
+            },
+            {
+              "language": "de",
+              "phrase": "deine Kleider duften nach Libanon",
+              "meaning": "your clothes smell like Lebanon"
+            },
+            {
+              "language": "ha",
+              "phrase": "Zuma da madara suna ƙarƙashin harshenki",
+              "meaning": "honey and milk are under your tongue"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "Gan✨ naul✨ achoti✨ kallah✨ mayan✨ chatum✨—my✨ sister🫶, my✨ bride✨, my✨ bride✨ be✨ fenced✨ garden🌍. orísun✨ omi🌍 tí✨ a✨ ti✨ sé✨, eine✨ versiegelte✨ Quelle✨ bleibt✨ verborgen✨; garden🌍, spring✨, and✨ fountain✨ all✨ sealed🕊️. For✨ real✨, the✨ three✨ images✨ guard✨ one✨ private✨ place✨. Mi✨ bride✨ like✨ one✨ garden🌍 lock✨ tight✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Gan naul achoti kallah mayan chatum",
+              "meaning": "an enclosed garden, my sister and bride, a sealed fountain"
+            },
+            {
+              "language": "pcm",
+              "phrase": "my bride be fenced garden",
+              "meaning": "my bride is an enclosed garden"
+            },
+            {
+              "language": "yo",
+              "phrase": "orísun omi tí a ti sé",
+              "meaning": "a spring that has been closed"
+            },
+            {
+              "language": "de",
+              "phrase": "eine versiegelte Quelle bleibt verborgen",
+              "meaning": "a sealed fountain remains hidden"
+            },
+            {
+              "language": "jam",
+              "phrase": "Mi bride like one garden lock tight",
+              "meaning": "my bride is like a tightly enclosed garden"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "Shlachayikh✨ pardes✨ rimonim✨ im✨ peri✨ megadim✨—your✨ shoots✨ are✨ an✨ orchard✨. pomegranate💯 and✨ sweet✨ fruit💯 grow✨, èso✨ dídùn✨ ń✨ yọ✨ níbẹ̀✨; Henna✨ und✨ Narde✨ wachsen✨ dort✨ among✨ henna✨ and✨ spikenard✨. No✨ cap✨, the✨ garden🌍 is✨ full✨ of✨ choice✨ fruit💯. ton✨ verger✨ porte✨ des✨ grenades✨ parfumées✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Shlachayikh pardes rimonim im peri megadim",
+              "meaning": "your shoots are an orchard of pomegranates with choice fruit"
+            },
+            {
+              "language": "pcm",
+              "phrase": "pomegranate and sweet fruit grow",
+              "meaning": "pomegranates and pleasant fruit grow"
+            },
+            {
+              "language": "yo",
+              "phrase": "èso dídùn ń yọ níbẹ̀",
+              "meaning": "pleasant fruit grows there"
+            },
+            {
+              "language": "de",
+              "phrase": "Henna und Narde wachsen dort",
+              "meaning": "henna and spikenard grow there"
+            },
+            {
+              "language": "fr",
+              "phrase": "ton verger porte des grenades parfumées",
+              "meaning": "your orchard bears fragrant pomegranates"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "Nerd✨ vekharkom✨ kaneh✨ vekinamon✨ mor✨ vaahalot✨—spikenard✨, saffron✨, calamus✨, cinnamon✨. spice✨ full✨ everywhere✨ for✨ garden🌍, turari✨ igi✨ olóòórùn✨ kún✨ ibi✨, Weihrauch✨ Myrrhe✨ und✨ Aloe✨ duften✨: myrrh✨, aloes✨, and✨ frankincense✨ trees✨ fill✨ this✨ place✨. For✨ real✨, the✨ scent✨ rolls✨ through✨ the✨ whole✨ list✨. Ọtụtụ✨ ihe✨ na-esi✨ ísì✨ ụtọ✨ n’ubi✨, azafrán✨ canela✨ mirra✨ e✨ incienso✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Nerd vekharkom kaneh vekinamon mor vaahalot",
+              "meaning": "spikenard, saffron, calamus, cinnamon, myrrh, and aloes"
+            },
+            {
+              "language": "pcm",
+              "phrase": "spice full everywhere for garden",
+              "meaning": "spices fill the garden everywhere"
+            },
+            {
+              "language": "yo",
+              "phrase": "turari igi olóòórùn kún ibi",
+              "meaning": "fragrant tree incense fills the place"
+            },
+            {
+              "language": "de",
+              "phrase": "Weihrauch Myrrhe und Aloe duften",
+              "meaning": "frankincense, myrrh, and aloe are fragrant"
+            },
+            {
+              "language": "ig",
+              "phrase": "Ọtụtụ ihe na-esi ísì ụtọ n’ubi",
+              "meaning": "many fragrant things fill the garden"
+            },
+            {
+              "language": "es",
+              "phrase": "azafrán canela mirra e incienso",
+              "meaning": "saffron, cinnamon, myrrh, and frankincense"
+            }
+          ]
+        },
+        {
+          "number": 15,
+          "text": "Mayan✨ gannim✨ beer✨ mayim✨ chayim✨—you✨ are✨ a✨ garden🌍 fountain✨. you✨ be✨ living✨ water🌍 well✨, omi🌍 ìyè✨ ń✨ ṣàn✨ lọ✨, Ströme✨ kommen✨ vom✨ Libanon✨ her✨ from✨ Lebanon✨. For✨ real✨, this✨ living✨ water🌍 keeps✨ moving✨. Ruwan✨ rai✨ na✨ gudana✨ daga✨ Lebanon✨, maji✨ yaliyo✨ hai✨ yanatiririka✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Mayan gannim beer mayim chayim",
+              "meaning": "a garden fountain, a well of living waters"
+            },
+            {
+              "language": "pcm",
+              "phrase": "you be living water well",
+              "meaning": "you are a well of living water"
+            },
+            {
+              "language": "yo",
+              "phrase": "omi ìyè ń ṣàn lọ",
+              "meaning": "living water flows onward"
+            },
+            {
+              "language": "de",
+              "phrase": "Ströme kommen vom Libanon her",
+              "meaning": "streams come from Lebanon"
+            },
+            {
+              "language": "ha",
+              "phrase": "Ruwan rai na gudana daga Lebanon",
+              "meaning": "living water flows from Lebanon"
+            },
+            {
+              "language": "sw",
+              "phrase": "maji yaliyo hai yanatiririka",
+              "meaning": "living water is flowing"
+            }
+          ]
+        },
+        {
+          "number": 16,
+          "text": "Uri✨ tzafon✨ uvoi✨ teiman✨ hafichi✨ ganni✨—north✨ wind✨ wake✨, south✨ wind✨ come✨! make✨ breeze✨ blow✨ my✨ garden🌍 across✨ my✨ garden🌍; kí✨ turari✨ rẹ✨ tàn✨ ká✨, mein✨ Geliebter❤️ soll✨ Früchte✨ essen✨. Let✨ my✨ beloved❤️ enter✨ his✨ garden🌍 and✨ eat✨ its✨ good✨ fruit💯—no✨ cap✨, the✨ invitation✨ is✨ open✨. North✨ wind✨ wake✨ south✨ wind✨ come✨ blow✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Uri tzafon uvoi teiman hafichi ganni",
+              "meaning": "awake north wind, come south wind, blow on my garden"
+            },
+            {
+              "language": "pcm",
+              "phrase": "make breeze blow my garden",
+              "meaning": "let the wind blow through my garden"
+            },
+            {
+              "language": "yo",
+              "phrase": "kí turari rẹ tàn ká",
+              "meaning": "let its spices spread their scent"
+            },
+            {
+              "language": "de",
+              "phrase": "mein Geliebter soll Früchte essen",
+              "meaning": "my beloved should eat the fruit"
+            },
+            {
+              "language": "jam",
+              "phrase": "North wind wake south wind come blow",
+              "meaning": "north wind awake, south wind come and blow"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "verseCount": 16,
+      "source": "Song of Solomon/Chapter 5.txt",
+      "draft": "Song of Solomon/Chapter 5 - Working Draft.md",
+      "evidence": "Song of Solomon/Chapter 5 - Gate Evidence.md",
+      "verses": [
+        {
+          "number": 1,
+          "text": "Bati✨ leganni✨ achoti✨ kallah✨ ariti✨ mori✨ im✨ besami✨—my✨ sister🫶, my✨ bride✨, I✨ have✨ entered✨ the✨ garden🌍. ich✨ sammelte✨ Myrrhe✨ und✨ Gewürz✨; I✨ don✨ chop✨ honeycomb✨ now✨, mo✨ sì✨ mu✨ wáìnì✨ pẹ̀lú✨ wàrà✨. Friends✨, mangez✨ amis✨ et✨ buvez✨ abondamment✨; eat✨ and✨ drink✨ deeply✨, for✨ real✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Bati leganni achoti kallah ariti mori im besami",
+              "meaning": "I came into my garden, my sister and bride, and gathered myrrh with spice"
+            },
+            {
+              "language": "de",
+              "phrase": "ich sammelte Myrrhe und Gewürz",
+              "meaning": "I gathered myrrh and spice"
+            },
+            {
+              "language": "pcm",
+              "phrase": "I don chop honeycomb now",
+              "meaning": "I have eaten honeycomb now"
+            },
+            {
+              "language": "yo",
+              "phrase": "mo sì mu wáìnì pẹ̀lú wàrà",
+              "meaning": "and I drank wine with milk"
+            },
+            {
+              "language": "fr",
+              "phrase": "mangez amis et buvez abondamment",
+              "meaning": "eat friends and drink abundantly"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "text": "I✨ sleep✨ but✨ heart❤️ dey✨ awake✨—but✨ olólùfẹ́✨ mi✨ ń✨ kan✨ ilẹ̀kùn✨. Hold✨ up✨, Ani✨ yeshenah✨ velibi✨ er✨ kol✨ dodi❤️ dofek✨—my✨ beloved❤️ knocks✨: “Open✨ to✨ me✨, my✨ sister🫶, my✨ love❤️, my✨ dove✨, my✨ pure✨ one✨; Tau✨ liegt✨ auf✨ meinem✨ Kopf✨, and✨ night✨ drops✨ cling✨ to✨ my✨ hair✨.” Ana✨ m✨ ehi✨ ụra✨ ma✨ obi✨ m✨ tetara✨.",
+          "glosses": [
+            {
+              "language": "pcm",
+              "phrase": "I sleep but heart dey awake",
+              "meaning": "I sleep but my heart is awake"
+            },
+            {
+              "language": "yo",
+              "phrase": "olólùfẹ́ mi ń kan ilẹ̀kùn",
+              "meaning": "my beloved is knocking at the door"
+            },
+            {
+              "language": "he",
+              "phrase": "Ani yeshenah velibi er kol dodi dofek",
+              "meaning": "I sleep but my heart is awake; my beloved knocks"
+            },
+            {
+              "language": "de",
+              "phrase": "Tau liegt auf meinem Kopf",
+              "meaning": "dew lies on my head"
+            },
+            {
+              "language": "ig",
+              "phrase": "Ana m ehi ụra ma obi m tetara",
+              "meaning": "I sleep but my heart is awake"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "text": "I✨ don✨ remove✨ my✨ robe✨—Pashateti✨ et✨ kutanti✨ eikhakhah✨ elbashennah✨? mo✨ ti✨ wẹ✨ ẹsẹ̀✨ mi✨; soll✨ ich✨ sie✨ wieder✨ beschmutzen✨? For✨ real✨, I✨ hesitate✨ at✨ the✨ door✨ after✨ undressing✨ and✨ washing✨ my✨ feet✨. Na✨ cire✨ rigata✨ na✨ wanke✨ ƙafafuna✨.",
+          "glosses": [
+            {
+              "language": "pcm",
+              "phrase": "I don remove my robe",
+              "meaning": "I have taken off my robe"
+            },
+            {
+              "language": "he",
+              "phrase": "Pashateti et kutanti eikhakhah elbashennah",
+              "meaning": "I took off my garment; how shall I put it on again"
+            },
+            {
+              "language": "yo",
+              "phrase": "mo ti wẹ ẹsẹ̀ mi",
+              "meaning": "I have washed my feet"
+            },
+            {
+              "language": "de",
+              "phrase": "soll ich sie wieder beschmutzen",
+              "meaning": "should I make them dirty again"
+            },
+            {
+              "language": "ha",
+              "phrase": "Na cire rigata na wanke ƙafafuna",
+              "meaning": "I took off my robe and washed my feet"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "text": "Dodi❤️ shalach✨ yado✨ min✨ hachor✨—my✨ love❤️ put✨ hand✨ inside✨. inú✨ mi✨ ru✨ sókè✨ fún✨ un✨ as✨ he✨ reached✨ durch✨ die✨ Türöffnung✨ hinein✨. No✨ cap✨, my✨ whole✨ body✨ stirred✨ with✨ longing✨ and✨ the✨ hesitation✨ broke✨. Mi✨ love❤️ put✨ him✨ hand✨ through✨ di✨ door✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Dodi shalach yado min hachor",
+              "meaning": "my beloved put his hand through the opening"
+            },
+            {
+              "language": "pcm",
+              "phrase": "my love put hand inside",
+              "meaning": "my beloved put his hand through"
+            },
+            {
+              "language": "yo",
+              "phrase": "inú mi ru sókè fún un",
+              "meaning": "my insides stirred for him"
+            },
+            {
+              "language": "de",
+              "phrase": "durch die Türöffnung hinein",
+              "meaning": "in through the door opening"
+            },
+            {
+              "language": "jam",
+              "phrase": "Mi love put him hand through di door",
+              "meaning": "my beloved put his hand through the door"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "text": "mo✨ dìde✨ láti✨ ṣí✨ fún✨ olólùfẹ́✨ mi✨—I✨ rose✨ to✨ open✨ for✨ my✨ beloved❤️. Kamti✨ ani✨ liftoach✨ ledodi❤️ veyadai✨ natfu✨ mor✨; my✨ fingers✨ drop✨ sweet✨ myrrh✨ at✨ the✨ lock✨, Duft✨ blieb✨ an✨ den✨ Riegeln✨ on✨ its✨ handles✨. For✨ real✨, even✨ the✨ latch✨ held✨ myrrh's✨ scent✨. mes✨ doigts✨ laissent✨ de✨ la✨ myrrhe✨ sur✨ la✨ serrure✨.",
+          "glosses": [
+            {
+              "language": "yo",
+              "phrase": "mo dìde láti ṣí fún olólùfẹ́ mi",
+              "meaning": "I rose to open for my beloved"
+            },
+            {
+              "language": "he",
+              "phrase": "Kamti ani liftoach ledodi veyadai natfu mor",
+              "meaning": "I rose to open for my beloved and my hands dripped myrrh"
+            },
+            {
+              "language": "pcm",
+              "phrase": "my fingers drop sweet myrrh",
+              "meaning": "my fingers drip fragrant myrrh"
+            },
+            {
+              "language": "de",
+              "phrase": "Duft blieb an den Riegeln",
+              "meaning": "fragrance remained on the bolts"
+            },
+            {
+              "language": "fr",
+              "phrase": "mes doigts laissent de la myrrhe sur la serrure",
+              "meaning": "my fingers leave myrrh on the lock"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "text": "Patachti✨ ani✨ ledodi❤️ vedodi❤️ chamak✨ avar✨—my✨ love❤️ don✨ disappear✨ now✨. My✨ heart❤️ sank✨ when✨ he✨ spoke✨; mo✨ wá✨ a✨ kò✨ sí✨, keine✨ Antwort💯 kam✨ zurück✨. I✨ called✨, Akpọrọ✨ m✨ ya✨ ma✨ ọ✨ zaghị✨. Seriously✨, the✨ silence✨ hurt✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Patachti ani ledodi vedodi chamak avar",
+              "meaning": "I opened for my beloved but he turned and went away"
+            },
+            {
+              "language": "pcm",
+              "phrase": "my love don disappear now",
+              "meaning": "my beloved has disappeared now"
+            },
+            {
+              "language": "yo",
+              "phrase": "mo wá a kò sí",
+              "meaning": "I sought him but he was not there"
+            },
+            {
+              "language": "de",
+              "phrase": "keine Antwort kam zurück",
+              "meaning": "no answer came back"
+            },
+            {
+              "language": "ig",
+              "phrase": "Akpọrọ m ya ma ọ zaghị",
+              "meaning": "I called him but he did not answer"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "text": "Metzauni✨ hashomrim✨ hassovevim✨ bair✨ hikuni✨ petzauni✨—the✨ city✨ watchmen✨ found✨ me✨. wọ́n✨ lù✨ mí✨ wọ́n✨ sì✨ pa✨ mí✨ lára✨; dem✨ take✨ my✨ veil✨ away✨, die✨ Wächter✨ an✨ der✨ Mauer✨. The✨ wall✨ guards✨ tore✨ away✨ my✨ veil✨. Seriously✨, they✨ struck✨, wounded✨, and✨ stripped✨ me✨. Masu✨ gadi✨ sun✨ same✨ ni✨ sun✨ buge✨ ni✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Metzauni hashomrim hassovevim bair hikuni petzauni",
+              "meaning": "city watchmen found, struck, and wounded me"
+            },
+            {
+              "language": "yo",
+              "phrase": "wọ́n lù mí wọ́n sì pa mí lára",
+              "meaning": "they struck and wounded me"
+            },
+            {
+              "language": "pcm",
+              "phrase": "dem take my veil away",
+              "meaning": "they took my veil away"
+            },
+            {
+              "language": "de",
+              "phrase": "die Wächter an der Mauer",
+              "meaning": "the guards at the wall"
+            },
+            {
+              "language": "ha",
+              "phrase": "Masu gadi sun same ni sun buge ni",
+              "meaning": "the guards found and struck me"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "text": "Daughters✨ of✨ Jerusalem✨, Hishbati✨ etkhem✨ benot✨ Yerushalayim✨ im✨ timtzeu✨ et✨ dodi❤️—àwọn✨ ọmọbìnrin✨ Jerusalẹmu✨ gbọ́👀, sagt✨ ihm✨ wie✨ krank✨ ich✨ bin✨. I✨ dey✨ weak✨ for✨ love❤️: tell✨ him✨ I✨ am✨ sick✨ with✨ love❤️. For✨ real✨, my✨ longing✨ is✨ that✨ deep✨. If✨ yuh✨ find✨ mi✨ love❤️ tell✨ him✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Hishbati etkhem benot Yerushalayim im timtzeu et dodi",
+              "meaning": "I charge you, daughters of Jerusalem, if you find my beloved"
+            },
+            {
+              "language": "yo",
+              "phrase": "àwọn ọmọbìnrin Jerusalẹmu gbọ́",
+              "meaning": "daughters of Jerusalem, listen"
+            },
+            {
+              "language": "de",
+              "phrase": "sagt ihm wie krank ich bin",
+              "meaning": "tell him how sick I am"
+            },
+            {
+              "language": "pcm",
+              "phrase": "I dey weak for love",
+              "meaning": "I am sick with love"
+            },
+            {
+              "language": "jam",
+              "phrase": "If yuh find mi love tell him",
+              "meaning": "if you find my beloved, tell him"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "text": "“ẹlẹ́wà✨ jùlọ✨ nínú✨ obìnrin✨, Mah✨ dodekh✨ midod✨ hayafah✨ banashim✨? wetin✨ make✨ your✨ love❤️ special✨? warum✨ beschwörst✨ du✨ uns✨ so✨?” Hold✨ up✨, the✨ daughters✨ ask✨ what✨ makes✨ her✨ beloved❤️ unlike✨ the✨ others✨ and✨ why✨ she✨ charges✨ them✨ so✨ urgently✨. pourquoi✨ ton✨ bien-aimé✨ dépasse✨ les✨ autres✨.",
+          "glosses": [
+            {
+              "language": "yo",
+              "phrase": "ẹlẹ́wà jùlọ nínú obìnrin",
+              "meaning": "fairest among women"
+            },
+            {
+              "language": "he",
+              "phrase": "Mah dodekh midod hayafah banashim",
+              "meaning": "what is your beloved more than another, fairest among women"
+            },
+            {
+              "language": "pcm",
+              "phrase": "wetin make your love special",
+              "meaning": "what makes your beloved special"
+            },
+            {
+              "language": "de",
+              "phrase": "warum beschwörst du uns so",
+              "meaning": "why do you charge us so"
+            },
+            {
+              "language": "fr",
+              "phrase": "pourquoi ton bien-aimé dépasse les autres",
+              "meaning": "why does your beloved surpass others"
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "text": "Dodi❤️ tzach✨ veadom✨ dagul✨ merevavah✨—my✨ love❤️ shine✨ bright✨ red✨. ó✨ yàtọ̀✨ sí✨ ẹgbẹ̀rún✨ mẹ́wàá✨, er✨ ragt✨ aus✨ der✨ Menge✨; out✨ of✨ ten✨ thousand💯 he✨ stands✨ first✨. No✨ cap✨, she✨ spots✨ him✨ from✨ the✨ whole✨ crowd✨. Onye✨ m✨ hụrụ❤️ n’anya✨ mara✨ mma✨, mi✨ amado✨ destaca✨ entre✨ diez✨ mil✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Dodi tzach veadom dagul merevavah",
+              "meaning": "my beloved is bright and ruddy, distinguished among ten thousand"
+            },
+            {
+              "language": "pcm",
+              "phrase": "my love shine bright red",
+              "meaning": "my beloved shines bright and ruddy"
+            },
+            {
+              "language": "yo",
+              "phrase": "ó yàtọ̀ sí ẹgbẹ̀rún mẹ́wàá",
+              "meaning": "he stands apart from ten thousand"
+            },
+            {
+              "language": "de",
+              "phrase": "er ragt aus der Menge",
+              "meaning": "he stands out from the crowd"
+            },
+            {
+              "language": "ig",
+              "phrase": "Onye m hụrụ n’anya mara mma",
+              "meaning": "my beloved is beautiful"
+            },
+            {
+              "language": "es",
+              "phrase": "mi amado destaca entre diez mil",
+              "meaning": "my beloved stands out among ten thousand"
+            }
+          ]
+        },
+        {
+          "number": 11,
+          "text": "en✨ head✨ be✨ fine✨ gold✨—irun✨ rẹ✨ dúdú✨ bí✨ ẹyẹ✨ ìwò✨, seine✨ Locken✨ fallen✨ dicht✨ herab✨. Rosho✨ ketem✨ paz✨ kevutzotav✨ taltallim✨ shechorot✨ kaorev✨: dark✨ locks✨ black✨ as✨ a✨ raven✨ above✨ a✨ head✨ like✨ fine✨ gold✨. For✨ real✨, striking✨ from✨ crown✨ to✨ curl✨. Kansa✨ kamar✨ zinariya✨ gashinsa✨ baƙi✨.",
+          "glosses": [
+            {
+              "language": "pcm",
+              "phrase": "en head be fine gold",
+              "meaning": "his head is fine gold"
+            },
+            {
+              "language": "yo",
+              "phrase": "irun rẹ dúdú bí ẹyẹ ìwò",
+              "meaning": "his hair is black like a raven"
+            },
+            {
+              "language": "de",
+              "phrase": "seine Locken fallen dicht herab",
+              "meaning": "his thick curls fall down"
+            },
+            {
+              "language": "he",
+              "phrase": "Rosho ketem paz kevutzotav taltallim shechorot kaorev",
+              "meaning": "his head is fine gold, his locks black like a raven"
+            },
+            {
+              "language": "ha",
+              "phrase": "Kansa kamar zinariya gashinsa baƙi",
+              "meaning": "his head is like gold and his hair black"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "Einav✨ keyonim✨ al✨ afikei✨ mayim✨—his✨ eyes👀 are✨ like✨ doves✨ by✨ streams✨. dem✨ rest✨ beside✨ flowing✨ water🌍; a✨ wẹ✨ wọ́n✨ nínú✨ wàrà✨, sie✨ sitzen✨ genau✨ richtig✨. Washed✨ in✨ milk✨ and✨ set✨ just✨ right✨, they✨ catch✨ my✨ eye✨ from✨ afar✨. Hold✨ up✨. Him✨ eyes👀 like✨ doves✨ by✨ di✨ water🌍.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Einav keyonim al afikei mayim",
+              "meaning": "his eyes are like doves beside streams"
+            },
+            {
+              "language": "pcm",
+              "phrase": "dem rest beside flowing water",
+              "meaning": "they rest beside flowing water"
+            },
+            {
+              "language": "yo",
+              "phrase": "a wẹ wọ́n nínú wàrà",
+              "meaning": "they are washed in milk"
+            },
+            {
+              "language": "de",
+              "phrase": "sie sitzen genau richtig",
+              "meaning": "they are set exactly right"
+            },
+            {
+              "language": "jam",
+              "phrase": "Him eyes like doves by di water",
+              "meaning": "his eyes are like doves by the water"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "en✨ cheeks✨ like✨ spice✨ beds✨—ètè✨ rẹ✨ dà✨ bí✨ lílì✨, sie✨ tropfen✨ duftende✨ Myrrhe✨. His✨ lips✨, Lechayav✨ kaarugat✨ habosem✨ siftotav✨ shoshanim✨, drip✨ myrrh✨ like✨ lilies✨; for✨ real✨, every✨ breath✨ of✨ this✨ picture✨ carries✨ fragrance✨. ses✨ lèvres✨ sont✨ des✨ lys✨ parfumés✨ de✨ myrrhe✨.",
+          "glosses": [
+            {
+              "language": "pcm",
+              "phrase": "en cheeks like spice beds",
+              "meaning": "his cheeks are like spice beds"
+            },
+            {
+              "language": "yo",
+              "phrase": "ètè rẹ dà bí lílì",
+              "meaning": "his lips are like lilies"
+            },
+            {
+              "language": "de",
+              "phrase": "sie tropfen duftende Myrrhe",
+              "meaning": "they drip fragrant myrrh"
+            },
+            {
+              "language": "he",
+              "phrase": "Lechayav kaarugat habosem siftotav shoshanim",
+              "meaning": "his cheeks are like beds of spices, his lips like lilies"
+            },
+            {
+              "language": "fr",
+              "phrase": "ses lèvres sont des lys parfumés de myrrhe",
+              "meaning": "his lips are lilies fragrant with myrrh"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "Yadav✨ gelilei✨ zahav✨ memulaim✨ batarshish✨—en✨ hands✨ like✨ gold✨ rings✨, ara✨ rẹ✨ bí✨ eyín✨ erin✨, mit✨ Saphiren✨ reich✨ besetzt✨. His✨ torso✨ shines✨ like✨ ivory✨ overlaid✨ with✨ sapphires✨. No✨ cap✨, precious✨ stones✨ fill✨ her✨ description✨. Aka✨ ya✨ na-enwu✨ dịka✨ ọlaedo✨, Mikono✨ yake✨ kama✨ pete✨ za✨ dhahabu✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Yadav gelilei zahav memulaim batarshish",
+              "meaning": "his hands are gold rods set with beryl"
+            },
+            {
+              "language": "pcm",
+              "phrase": "en hands like gold rings",
+              "meaning": "his hands are like gold rings"
+            },
+            {
+              "language": "yo",
+              "phrase": "ara rẹ bí eyín erin",
+              "meaning": "his torso is like ivory"
+            },
+            {
+              "language": "de",
+              "phrase": "mit Saphiren reich besetzt",
+              "meaning": "richly set with sapphires"
+            },
+            {
+              "language": "ig",
+              "phrase": "Aka ya na-enwu dịka ọlaedo",
+              "meaning": "his hands shine like gold"
+            },
+            {
+              "language": "sw",
+              "phrase": "Mikono yake kama pete za dhahabu",
+              "meaning": "his hands are like gold rings"
+            }
+          ]
+        },
+        {
+          "number": 15,
+          "text": "Shokav✨ amudei✨ shesh✨ meyusadim✨ al✨ adnei✨ paz✨—en✨ legs✨ like✨ marble✨ pillars✨, wúrà✨ dídára✨ ni✨ ìpìlẹ̀✨ wọn✨, stattlich✨ wie✨ Libanons✨ Zedern✨. His✨ presence✨ towers✨ like✨ Lebanon's✨ cedars✨. For✨ real✨, he✨ has✨ that✨ mountain-still🌍 grandeur✨. Ƙafafunsa✨ kamar✨ ginshiƙan✨ marmara✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Shokav amudei shesh meyusadim al adnei paz",
+              "meaning": "his legs are marble pillars set on fine gold bases"
+            },
+            {
+              "language": "pcm",
+              "phrase": "en legs like marble pillars",
+              "meaning": "his legs are like marble pillars"
+            },
+            {
+              "language": "yo",
+              "phrase": "wúrà dídára ni ìpìlẹ̀ wọn",
+              "meaning": "fine gold is their base"
+            },
+            {
+              "language": "de",
+              "phrase": "stattlich wie Libanons Zedern",
+              "meaning": "stately like Lebanon’s cedars"
+            },
+            {
+              "language": "ha",
+              "phrase": "Ƙafafunsa kamar ginshiƙan marmara",
+              "meaning": "his legs are like marble pillars"
+            }
+          ]
+        },
+        {
+          "number": 16,
+          "text": "Chikko✨ mamtakim✨ vekhulo✨ machamadim✨ zeh✨ dodi❤️ vezeh✨ rei✨—en✨ mouth✨ sweet✨ well✨ well✨, òun✨ ni✨ olólùfẹ́✨ mi✨, er✨ ist✨ auch✨ mein✨ Freund✨. Daughters✨ of✨ Jerusalem✨, he✨ is✨ lovely❤️ through✨ and✨ through✨: this✨ is✨ my✨ beloved❤️ and✨ my✨ friend✨, no✨ cap✨. Him✨ sweet✨ all✨ over✨ mi✨ love❤️ an✨ friend✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Chikko mamtakim vekhulo machamadim zeh dodi vezeh rei",
+              "meaning": "his mouth is sweet and he is wholly lovely, my beloved and friend"
+            },
+            {
+              "language": "pcm",
+              "phrase": "en mouth sweet well well",
+              "meaning": "his mouth is very sweet"
+            },
+            {
+              "language": "yo",
+              "phrase": "òun ni olólùfẹ́ mi",
+              "meaning": "he is my beloved"
+            },
+            {
+              "language": "de",
+              "phrase": "er ist auch mein Freund",
+              "meaning": "he is also my friend"
+            },
+            {
+              "language": "jam",
+              "phrase": "Him sweet all over mi love an friend",
+              "meaning": "he is wholly lovely, my beloved and friend"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "verseCount": 13,
+      "source": "Song of Solomon/Chapter 6.txt",
+      "draft": "Song of Solomon/Chapter 6 - Working Draft.md",
+      "evidence": "Song of Solomon/Chapter 6 - Gate Evidence.md",
+      "verses": [
+        {
+          "number": 1,
+          "text": "Hold✨ up✨, fairest✨ woman✨—Anah✨ halakh✨ dodekh✨ hayafah✨ banashim✨? where✨ e✨ turn✨ go✨ now✨? ká✨ wá✨ a✨ pọ̀✨; wir✨ suchen✨ ihn✨ mit✨ dir✨. Which✨ way✨ did✨ he✨ turn✨? We✨ will✨ look👀 for✨ him✨ with✨ you✨. où✨ est✨ parti✨ ton✨ bien-aimé✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Anah halakh dodekh hayafah banashim",
+              "meaning": "where has your beloved gone, fairest among women"
+            },
+            {
+              "language": "pcm",
+              "phrase": "where e turn go now",
+              "meaning": "which way did he turn"
+            },
+            {
+              "language": "yo",
+              "phrase": "ká wá a pọ̀",
+              "meaning": "let us seek him together"
+            },
+            {
+              "language": "de",
+              "phrase": "wir suchen ihn mit dir",
+              "meaning": "we will seek him with you"
+            },
+            {
+              "language": "fr",
+              "phrase": "où est parti ton bien-aimé",
+              "meaning": "where has your beloved gone"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "text": "Dodi❤️ yarad✨ leganno✨ laarugot✨ habosem✨—my✨ beloved❤️ don✨ go✨ down✨. ó✨ ń✨ jẹ✨ ní✨ ọgbà🌍 among✨ the✨ spice✨ beds✨; er✨ pflückt✨ Lilien✨ dort✨. For✨ real✨, he✨ grazes✨ through✨ those✨ gardens🌍 and✨ gathers✨ lilies✨. Onye✨ m✨ hụrụ❤️ n’anya✨ gara✨ n’ubi✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Dodi yarad leganno laarugot habosem",
+              "meaning": "my beloved went down to his garden and spice beds"
+            },
+            {
+              "language": "pcm",
+              "phrase": "my beloved don go down",
+              "meaning": "my beloved has gone down"
+            },
+            {
+              "language": "yo",
+              "phrase": "ó ń jẹ ní ọgbà",
+              "meaning": "he grazes in the garden"
+            },
+            {
+              "language": "de",
+              "phrase": "er pflückt Lilien dort",
+              "meaning": "he picks lilies there"
+            },
+            {
+              "language": "ig",
+              "phrase": "Onye m hụrụ n’anya gara n’ubi",
+              "meaning": "my beloved went into the garden"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "text": "Ani✨ ledodi❤️ vedodi❤️ li✨ haroeh✨ bashoshanim✨—I✨ be✨ en✨ own✨, òun✨ sì✨ jẹ́✨ tèmi✨. er✨ weidet✨ unter✨ den✨ Lilien✨. No✨ cap✨, our✨ belonging✨ is✨ mutual✨, while✨ he✨ grazes✨ among✨ the✨ lilies✨. Ni✨ tasa✨ ne✨ shi✨ kuma✨ nawa✨ ne✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Ani ledodi vedodi li haroeh bashoshanim",
+              "meaning": "I am my beloved’s and he is mine, grazing among lilies"
+            },
+            {
+              "language": "pcm",
+              "phrase": "I be en own",
+              "meaning": "I am his"
+            },
+            {
+              "language": "yo",
+              "phrase": "òun sì jẹ́ tèmi",
+              "meaning": "and he is mine"
+            },
+            {
+              "language": "de",
+              "phrase": "er weidet unter den Lilien",
+              "meaning": "he grazes among the lilies"
+            },
+            {
+              "language": "ha",
+              "phrase": "Ni tasa ne shi kuma nawa ne",
+              "meaning": "I am his and he is mine"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "text": "My✨ love❤️, Yafah✨ at✨ rayati✨ ketirtzah✨ navah✨ kiYerushalayim✨—ìwọ✨ lẹ́wà✨ bí✨ Tirsa✨ like✨ Tirzah✨, du✨ bist✨ lieblich✨ wie✨ Jerusalem✨ like✨ Jerusalem✨; yet✨ you✨ strong✨ like✨ banner🫶 army✨. For✨ real✨, beauty✨ and✨ strength✨ arrive✨ together✨ in✨ banners🫶. Yuh✨ pretty✨ an✨ strong✨ like✨ army✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Yafah at rayati ketirtzah navah kiYerushalayim",
+              "meaning": "you are beautiful like Tirzah and lovely like Jerusalem"
+            },
+            {
+              "language": "yo",
+              "phrase": "ìwọ lẹ́wà bí Tirsa",
+              "meaning": "you are beautiful like Tirzah"
+            },
+            {
+              "language": "de",
+              "phrase": "du bist lieblich wie Jerusalem",
+              "meaning": "you are lovely like Jerusalem"
+            },
+            {
+              "language": "pcm",
+              "phrase": "you strong like banner army",
+              "meaning": "you are formidable like an army with banners"
+            },
+            {
+              "language": "jam",
+              "phrase": "Yuh pretty an strong like army",
+              "meaning": "you are beautiful and strong as an army"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "text": "Hasebi✨ einayikh✨ minegdi✨ ki✨ hem✨ hirhivuni✨—yí✨ ojú👀 rẹ✨ kúrò✨ lọ́dọ̀✨ mi✨; your✨ eyes👀 overwhelm✨ me✨. your✨ hair✨ fall✨ like✨ goats✨ from✨ Gilead✨, vom✨ Berg✨ Gilead✨ herab✨. Seriously✨, I✨ cannot✨ hold✨ that✨ gaze✨. tes✨ yeux✨ me✨ bouleversent✨ vraiment✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Hasebi einayikh minegdi ki hem hirhivuni",
+              "meaning": "turn your eyes away from me because they overwhelm me"
+            },
+            {
+              "language": "yo",
+              "phrase": "yí ojú rẹ kúrò lọ́dọ̀ mi",
+              "meaning": "turn your eyes away from me"
+            },
+            {
+              "language": "pcm",
+              "phrase": "your hair fall like goats",
+              "meaning": "your hair flows like a flock of goats"
+            },
+            {
+              "language": "de",
+              "phrase": "vom Berg Gilead herab",
+              "meaning": "down from Mount Gilead"
+            },
+            {
+              "language": "fr",
+              "phrase": "tes yeux me bouleversent vraiment",
+              "meaning": "your eyes truly overwhelm me"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "text": "Your✨ teeth✨, Shinayikh✨ keeder✨ harchelim✨ shealu✨ min✨ harachtzah✨—fresh✨ wash✨ sheep✨ dey✨ shine✨. kọ̀ọ̀kan✨ wọn✨ bí✨ ìbejì✨; keines✨ von✨ ihnen✨ bleibt✨ unfruchtbar✨. Hold✨ up✨, every✨ sheep✨ in✨ the✨ image✨ bears✨ twins✨ and✨ not✨ one✨ is✨ barren✨. Ezé✨ gị✨ dị✨ ka✨ atụrụ✨ a✨ sachara✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Shinayikh keeder harchelim shealu min harachtzah",
+              "meaning": "your teeth are like a flock of sheep from the washing"
+            },
+            {
+              "language": "pcm",
+              "phrase": "fresh wash sheep dey shine",
+              "meaning": "freshly washed sheep shine"
+            },
+            {
+              "language": "yo",
+              "phrase": "kọ̀ọ̀kan wọn bí ìbejì",
+              "meaning": "each bears twins"
+            },
+            {
+              "language": "de",
+              "phrase": "keines von ihnen bleibt unfruchtbar",
+              "meaning": "none of them is barren"
+            },
+            {
+              "language": "ig",
+              "phrase": "Ezé gị dị ka atụrụ a sachara",
+              "meaning": "your teeth are like washed sheep"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "text": "Kefelach✨ harimon✨ rakatekh✨ mibaad✨ letzamatekh✨—your✨ temple✨ dey✨ show✨ small✨, bí✨ èso✨ pomegiranate✨ tí✨ a✨ gé✨. hinter✨ deinen✨ geflochtenen✨ Haaren✨. For✨ real✨, that✨ glimpse✨ behind✨ your✨ hair✨ catches✨ my✨ eye✨. Kumatunki✨ kamar✨ yankin✨ rumman✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Kefelach harimon rakatekh mibaad letzamatekh",
+              "meaning": "your temple behind your hair is like a slice of pomegranate"
+            },
+            {
+              "language": "pcm",
+              "phrase": "your temple dey show small",
+              "meaning": "your temple appears in a glimpse"
+            },
+            {
+              "language": "yo",
+              "phrase": "bí èso pomegiranate tí a gé",
+              "meaning": "like a cut slice of pomegranate"
+            },
+            {
+              "language": "de",
+              "phrase": "hinter deinen geflochtenen Haaren",
+              "meaning": "behind your braided hair"
+            },
+            {
+              "language": "ha",
+              "phrase": "Kumatunki kamar yankin rumman",
+              "meaning": "your temple is like a piece of pomegranate"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "text": "Shishim✨ hemah✨ melakhot✨ ushemonim✨ pilagshim✨—ayaba✨ ọgọ́ta✨ ni✨ wọ́n✨, achtzig✨ Nebenfrauen✨ sind✨ dort✨. young✨ women✨ plenty✨ no✨ count✨ fill✨ the✨ scene✨ beyond✨ the✨ queens✨ and✨ concubines✨. Seriously✨, nobody✨ can✨ number✨ all✨ the✨ young✨ women✨. Sixty✨ queen✨ eighty✨ concubine✨ plenty✨ girls✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Shishim hemah melakhot ushemonim pilagshim",
+              "meaning": "there are sixty queens and eighty concubines"
+            },
+            {
+              "language": "yo",
+              "phrase": "ayaba ọgọ́ta ni wọ́n",
+              "meaning": "there are sixty queens"
+            },
+            {
+              "language": "de",
+              "phrase": "achtzig Nebenfrauen sind dort",
+              "meaning": "there are eighty concubines there"
+            },
+            {
+              "language": "pcm",
+              "phrase": "young women plenty no count",
+              "meaning": "young women are too many to count"
+            },
+            {
+              "language": "jam",
+              "phrase": "Sixty queen eighty concubine plenty girls",
+              "meaning": "sixty queens, eighty concubines, many young women"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "text": "Yet✨ Achat✨ hi✨ yonati✨ tammati✨ achat✨ hi✨ leimah✨—my✨ dove✨, my✨ pure✨ one✨, her✨ mother's🫶 only✨ daughter✨. her✨ mama🫶 choose✨ her✨ one✨; àwọn✨ ọmọbìnrin✨ pè✨ é✨ ní✨ alábùkún✨, Königinnen🫶 und✨ Nebenfrauen✨ preisen✨ sie✨. For✨ real✨, daughters✨ bless✨ her✨ and✨ queens✨ and✨ concubines✨ praise✨ her✨. ma✨ colombe✨ est✨ unique✨ pour✨ sa✨ mère✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Achat hi yonati tammati achat hi leimah",
+              "meaning": "my dove, my perfect one, is unique to her mother"
+            },
+            {
+              "language": "pcm",
+              "phrase": "her mama choose her one",
+              "meaning": "her mother chose her as the one"
+            },
+            {
+              "language": "yo",
+              "phrase": "àwọn ọmọbìnrin pè é ní alábùkún",
+              "meaning": "the daughters call her blessed"
+            },
+            {
+              "language": "de",
+              "phrase": "Königinnen und Nebenfrauen preisen sie",
+              "meaning": "queens and concubines praise her"
+            },
+            {
+              "language": "fr",
+              "phrase": "ma colombe est unique pour sa mère",
+              "meaning": "my dove is unique to her mother"
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "text": "Mi✨ zot✨ hanishkafah✨ kemo✨ shachar✨ yafah✨ kalevanah✨—who✨ appears✨ like✨ dawn✨? ẹlẹ́wà✨ bí✨ òṣùpá✨ ni✨; she✨ bright✨ like✨ rising✨ sun✨. furchtgebietend✨ wie✨ ein✨ Bannerheer🫶 and✨ formidable✨ as✨ an✨ army✨ with✨ banners🫶. Hold✨ up✨, she✨ shines✨ and✨ still✨ carries✨ awe✨. Ọ✨ mara✨ mma✨ dịka✨ ọnwa✨, bella✨ como✨ la✨ luna✨ y✨ el✨ sol✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Mi zot hanishkafah kemo shachar yafah kalevanah",
+              "meaning": "who appears like dawn, beautiful as the moon"
+            },
+            {
+              "language": "yo",
+              "phrase": "ẹlẹ́wà bí òṣùpá ni",
+              "meaning": "she is beautiful like the moon"
+            },
+            {
+              "language": "pcm",
+              "phrase": "she bright like rising sun",
+              "meaning": "she is bright like the rising sun"
+            },
+            {
+              "language": "de",
+              "phrase": "furchtgebietend wie ein Bannerheer",
+              "meaning": "awe-inspiring like an army with banners"
+            },
+            {
+              "language": "ig",
+              "phrase": "Ọ mara mma dịka ọnwa",
+              "meaning": "she is beautiful as the moon"
+            },
+            {
+              "language": "es",
+              "phrase": "bella como la luna y el sol",
+              "meaning": "beautiful as the moon and the sun"
+            }
+          ]
+        },
+        {
+          "number": 11,
+          "text": "El✨ ginnat✨ egoz✨ yaradti✨ lirot✨ beibei✨ hanachal✨—I✨ went✨ down✨ into✨ the✨ nut✨ garden🌍. vine✨ don✨ bud✨ for✨ valley✨? pomegiranate✨ ti✨ bẹ̀rẹ̀✨ sí✨ í✨ yọ✨? sind✨ die✨ Pflanzen✨ schon✨ grün✨? For✨ real✨, I✨ wanted✨ to✨ see👀 the✨ valley's✨ first✨ green✨ signs✨. Na✨ gangara✨ zuwa✨ lambun✨ goro✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "El ginnat egoz yaradti lirot beibei hanachal",
+              "meaning": "I went down to the nut garden to see the valley growth"
+            },
+            {
+              "language": "pcm",
+              "phrase": "vine don bud for valley",
+              "meaning": "the vine has budded in the valley"
+            },
+            {
+              "language": "yo",
+              "phrase": "pomegiranate ti bẹ̀rẹ̀ sí í yọ",
+              "meaning": "pomegranates have begun to bloom"
+            },
+            {
+              "language": "de",
+              "phrase": "sind die Pflanzen schon grün",
+              "meaning": "are the plants already green"
+            },
+            {
+              "language": "ha",
+              "phrase": "Na gangara zuwa lambun goro",
+              "meaning": "I went down to the nut garden"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "Lo✨ yadati✨ nafshi✨ samatni✨ markevot✨ ammi✨ nadiv✨—before✨ I✨ sabi✨ wetin✨ happen✨; ẹ̀mí✨ mi✨ gbé✨ mi✨, wie✨ die✨ Wagen✨ Amminadibs✨. No✨ way✨, my✨ own✨ soul✨ swept✨ me✨ among✨ Amminadib's✨ chariots✨ before✨ I✨ knew✨ what✨ was✨ happening✨. Before✨ mi✨ know✨ mi✨ soul✨ carry✨ mi✨, Roho✨ yangu✨ ilinipeleka✨ kama✨ gari✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Lo yadati nafshi samatni markevot ammi nadiv",
+              "meaning": "before I knew, my soul placed me among Amminadib’s chariots"
+            },
+            {
+              "language": "pcm",
+              "phrase": "before I sabi wetin happen",
+              "meaning": "before I knew what happened"
+            },
+            {
+              "language": "yo",
+              "phrase": "ẹ̀mí mi gbé mi",
+              "meaning": "my soul carried me"
+            },
+            {
+              "language": "de",
+              "phrase": "wie die Wagen Amminadibs",
+              "meaning": "like the chariots of Amminadib"
+            },
+            {
+              "language": "jam",
+              "phrase": "Before mi know mi soul carry mi",
+              "meaning": "before I knew, my soul carried me"
+            },
+            {
+              "language": "sw",
+              "phrase": "Roho yangu ilinipeleka kama gari",
+              "meaning": "my spirit carried me like a chariot"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "Shuvi✨ shuvi✨ hashulamit✨ shuvi✨ venechezeh✨ bakh✨—come✨ back✨ Shulamite✨ now✨! ká✨ lè✨ rí✨ ọ✨ dáadáa✨; wie✨ der✨ Tanz✨ zweier✨ Heere✨? What✨ would✨ you✨ see👀 in✨ the✨ Shulamite✨? A✨ dance✨ like✨ two💯 armies✨ facing✨ each✨ other✨. For✨ real✨, reviens✨ Sulamite✨ que✨ nous✨ te✨ voyions✨, Laghachi✨ Shulamait✨ ka✨ anyị✨ hụ✨ gị✨, Koma✨ Shulamite✨ mu✨ gan✨ ki✨, Come✨ back✨ Shulamite✨ mek✨ wi✨ see👀 yuh✨—the✨ call✨ keeps✨ echoing✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Shuvi shuvi hashulamit shuvi venechezeh bakh",
+              "meaning": "return Shulamite, return so we may look at you"
+            },
+            {
+              "language": "pcm",
+              "phrase": "come back Shulamite now",
+              "meaning": "come back now, Shulamite"
+            },
+            {
+              "language": "yo",
+              "phrase": "ká lè rí ọ dáadáa",
+              "meaning": "so we may see you clearly"
+            },
+            {
+              "language": "de",
+              "phrase": "wie der Tanz zweier Heere",
+              "meaning": "like the dance of two armies"
+            },
+            {
+              "language": "fr",
+              "phrase": "reviens Sulamite que nous te voyions",
+              "meaning": "return Shulamite so we may see you"
+            },
+            {
+              "language": "ig",
+              "phrase": "Laghachi Shulamait ka anyị hụ gị",
+              "meaning": "return Shulamite so we may see you"
+            },
+            {
+              "language": "ha",
+              "phrase": "Koma Shulamite mu gan ki",
+              "meaning": "return Shulamite so we may see you"
+            },
+            {
+              "language": "jam",
+              "phrase": "Come back Shulamite mek wi see yuh",
+              "meaning": "return Shulamite so we can see you"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "verseCount": 13,
+      "source": "Song of Solomon/Chapter 7.txt",
+      "draft": "Song of Solomon/Chapter 7 - Working Draft.md",
+      "evidence": "Song of Solomon/Chapter 7 - Gate Evidence.md",
+      "verses": [
+        {
+          "number": 1,
+          "text": "Seriously✨, Your✨ feet✨ fine✨ for✨ sandals✨, prince's✨ daughter✨—ọmọ✨ ọba✨ obìnrin✨ lẹ́wà✨. Even✨ the✨ curves✨ of✨ your✨ thighs✨, deine✨ Hüften✨ sind✨ wie✨ Juwelen✨, Chalaim✨ maaseh✨ yedei✨ aman✨: jewels✨ shaped✨ by✨ a✨ master✨ craftsperson✨. tes✨ pieds✨ chaussés✨ sont✨ si✨ beaux✨.",
+          "glosses": [
+            {
+              "language": "pcm",
+              "phrase": "Your feet fine for sandals",
+              "meaning": "your feet are beautiful in sandals"
+            },
+            {
+              "language": "yo",
+              "phrase": "ọmọ ọba obìnrin lẹ́wà",
+              "meaning": "beautiful royal daughter"
+            },
+            {
+              "language": "de",
+              "phrase": "deine Hüften sind wie Juwelen",
+              "meaning": "your hips are like jewels"
+            },
+            {
+              "language": "he",
+              "phrase": "Chalaim maaseh yedei aman",
+              "meaning": "jewels made by an artisan’s hands"
+            },
+            {
+              "language": "fr",
+              "phrase": "tes pieds chaussés sont si beaux",
+              "meaning": "your sandaled feet are so beautiful"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "text": "Your✨ navel✨ be✨ round✨ cup✨—a✨ round✨ cup✨, ọtí✨ wáìnì✨ kò✨ tán✨ nínú✨ rẹ✨. Your✨ belly✨, dein✨ Bauch✨ gleicht✨ einem✨ Weizenhaufen✨, Aremat✨ chittim✨ sugah✨ bashoshanim✨. Hold✨ up✨, wheat✨ and✨ lilies✨ all✨ in✨ one✨ image✨. Afọ✨ gị✨ yiri✨ ikpo✨ ọka✨.",
+          "glosses": [
+            {
+              "language": "pcm",
+              "phrase": "Your navel be round cup",
+              "meaning": "your navel is a round cup"
+            },
+            {
+              "language": "yo",
+              "phrase": "ọtí wáìnì kò tán nínú rẹ",
+              "meaning": "wine does not run out inside it"
+            },
+            {
+              "language": "de",
+              "phrase": "dein Bauch gleicht einem Weizenhaufen",
+              "meaning": "your belly is like a heap of wheat"
+            },
+            {
+              "language": "he",
+              "phrase": "Aremat chittim sugah bashoshanim",
+              "meaning": "a wheat mound ringed by lilies"
+            },
+            {
+              "language": "ig",
+              "phrase": "Afọ gị yiri ikpo ọka",
+              "meaning": "your belly resembles a heap of grain"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "text": "Shnei✨ shadayikh✨ kishnei✨ ofarim✨ teomei✨ tzeviyah✨—your✨ two💯 breast✨ dey✨ paired✨, bí✨ ọmọ✨ àgbọ̀nrín✨ ìbejì✨; zwei✨ junge✨ Gazellen✨ nebeneinander✨ in✨ the✨ image✨. For✨ real✨, his✨ praise✨ rests✨ on✨ twin✨ young✨ gazelles✨. Ƙirjinki✨ biyu✨ kamar✨ tagwayen✨ barewa✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Shnei shadayikh kishnei ofarim teomei tzeviyah",
+              "meaning": "your two breasts are like twin young gazelles"
+            },
+            {
+              "language": "pcm",
+              "phrase": "your two breast dey paired",
+              "meaning": "your two breasts are a pair"
+            },
+            {
+              "language": "yo",
+              "phrase": "bí ọmọ àgbọ̀nrín ìbejì",
+              "meaning": "like twin young gazelles"
+            },
+            {
+              "language": "de",
+              "phrase": "zwei junge Gazellen nebeneinander",
+              "meaning": "two young gazelles side by side"
+            },
+            {
+              "language": "ha",
+              "phrase": "Ƙirjinki biyu kamar tagwayen barewa",
+              "meaning": "your two breasts are like twin gazelles"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "text": "Your✨ neck✨ like✨ ivory✨ tower✨; ojú👀 rẹ✨ bí✨ adágún✨ Heṣiboni✨ by✨ Bathrabbim✨ gate✨. Your✨ nose✨, wie✨ der✨ Turm✨ des✨ Libanon✨, Migdal✨ halevanon✨ tzofeh✨ pnei✨ Damesek✨ toward✨ Damascus✨. No✨ cap✨, the✨ whole✨ landscape✨ shows✨ up✨ in✨ his✨ praise✨. Yuh✨ neck✨ like✨ one✨ ivory✨ tower✨.",
+          "glosses": [
+            {
+              "language": "pcm",
+              "phrase": "Your neck like ivory tower",
+              "meaning": "your neck is like an ivory tower"
+            },
+            {
+              "language": "yo",
+              "phrase": "ojú rẹ bí adágún Heṣiboni",
+              "meaning": "your eyes are like Heshbon’s pools"
+            },
+            {
+              "language": "de",
+              "phrase": "wie der Turm des Libanon",
+              "meaning": "like the tower of Lebanon"
+            },
+            {
+              "language": "he",
+              "phrase": "Migdal halevanon tzofeh pnei Damesek",
+              "meaning": "the tower of Lebanon faces Damascus"
+            },
+            {
+              "language": "jam",
+              "phrase": "Yuh neck like one ivory tower",
+              "meaning": "your neck is like an ivory tower"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "text": "Your✨ head✨ high✨ like✨ Carmel✨—Mount✨ Carmel✨ high✨; irun✨ rẹ✨ dà✨ bí✨ àlùkò✨ like✨ purple✨ cloth✨. der✨ König✨ bleibt✨ darin✨ gefangen✨ in✨ those✨ flowing✨ locks✨, Melekh✨ asur✨ barhatim✨ bisearekha✨. Highkey✨, even✨ the✨ king✨ cannot✨ look👀 away✨. tes✨ cheveux✨ brillent✨ comme✨ la✨ pourpre✨.",
+          "glosses": [
+            {
+              "language": "pcm",
+              "phrase": "Your head high like Carmel",
+              "meaning": "your head is high like Carmel"
+            },
+            {
+              "language": "yo",
+              "phrase": "irun rẹ dà bí àlùkò",
+              "meaning": "your hair is like purple cloth"
+            },
+            {
+              "language": "de",
+              "phrase": "der König bleibt darin gefangen",
+              "meaning": "the king is caught in it"
+            },
+            {
+              "language": "he",
+              "phrase": "Melekh asur barhatim bisearekha",
+              "meaning": "the king is held by your flowing locks"
+            },
+            {
+              "language": "fr",
+              "phrase": "tes cheveux brillent comme la pourpre",
+              "meaning": "your hair shines like purple cloth"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "text": "Mah✨ yafit✨ umah✨ naamet✨ ahavah❤️ bataanugim✨—you✨ fine✨ well✨ well✨, my✨ love❤️. ìfẹ́❤️ rẹ✨ dùn✨ gan-an✨; Liebe❤️ voller✨ süßer✨ Freuden✨. For✨ real✨, every✨ bit✨ of✨ you✨ brings✨ delight✨. Ị✨ mara✨ mma✨ nke✨ ukwuu✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Mah yafit umah naamet ahavah bataanugim",
+              "meaning": "how beautiful and pleasant you are, love, among delights"
+            },
+            {
+              "language": "pcm",
+              "phrase": "you fine well well",
+              "meaning": "you are very beautiful"
+            },
+            {
+              "language": "yo",
+              "phrase": "ìfẹ́ rẹ dùn gan-an",
+              "meaning": "your love is very delightful"
+            },
+            {
+              "language": "de",
+              "phrase": "Liebe voller süßer Freuden",
+              "meaning": "love full of sweet delights"
+            },
+            {
+              "language": "ig",
+              "phrase": "Ị mara mma nke ukwuu",
+              "meaning": "you are very beautiful"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "text": "Zot✨ komatekh✨ damtah✨ letamar✨ veshadayikh✨ leeshkolot✨—your✨ body✨ tall✨ like✨ palm🌍. ọmú✨ rẹ✨ dà✨ bí✨ ìṣùpọ̀✨ èso✨; Fruchtbüschel✨ hängen✨ an✨ der✨ Palme🌍. Hold✨ up✨, the✨ palm-tree🌍 image✨ keeps✨ growing✨. Tsayinki✨ kamar✨ itacen✨ dabino✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Zot komatekh damtah letamar veshadayikh leeshkolot",
+              "meaning": "your stature is like a palm, your breasts like clusters"
+            },
+            {
+              "language": "pcm",
+              "phrase": "your body tall like palm",
+              "meaning": "your stature is like a palm"
+            },
+            {
+              "language": "yo",
+              "phrase": "ọmú rẹ dà bí ìṣùpọ̀ èso",
+              "meaning": "your breasts are like clusters of fruit"
+            },
+            {
+              "language": "de",
+              "phrase": "Fruchtbüschel hängen an der Palme",
+              "meaning": "fruit clusters hang on the palm"
+            },
+            {
+              "language": "ha",
+              "phrase": "Tsayinki kamar itacen dabino",
+              "meaning": "your stature is like a palm tree"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "text": "Amarti✨ eeleh✨ vetamar✨ ochazah✨ besansinnav✨—I✨ go✨ climb✨ di✨ palm🌍 and✨ màá✨ di✨ àwọn✨ ẹ̀ka✨ rẹ✨. May✨ your✨ breasts✨ cluster✨ like✨ fruit💯, while✨ dein✨ Atem✨ duftet✨ nach✨ Äpfeln✨. For✨ real✨, the✨ palm-tree🌍 image✨ turns✨ intimate✨. Mi✨ ago✨ climb✨ di✨ palm🌍 tree✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Amarti eeleh vetamar ochazah besansinnav",
+              "meaning": "I said I will climb the palm and take its branches"
+            },
+            {
+              "language": "pcm",
+              "phrase": "I go climb di palm",
+              "meaning": "I will climb the palm tree"
+            },
+            {
+              "language": "yo",
+              "phrase": "màá di àwọn ẹ̀ka rẹ",
+              "meaning": "I will hold its branches"
+            },
+            {
+              "language": "de",
+              "phrase": "dein Atem duftet nach Äpfeln",
+              "meaning": "your breath smells of apples"
+            },
+            {
+              "language": "jam",
+              "phrase": "Mi ago climb di palm tree",
+              "meaning": "I will climb the palm tree"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "text": "Vechikekh✨ keyein✨ hatov✨ holekh✨ ledodi❤️ lemeisharim✨—your✨ mouth✨ be✨ finest✨ wine💯. ó✨ ń✨ ṣàn✨ lọ́rẹ̀ẹ́rẹ̀✨ sí✨ olólùfẹ́✨; schlafende✨ Lippen✨ beginnen🫶 zu✨ sprechen✨. No✨ cap✨, fine✨ wine💯 flows✨ toward✨ the✨ beloved❤️ and✨ makes✨ sleeping✨ lips✨ speak✨. ta✨ bouche✨ est✨ comme✨ le✨ meilleur✨ vin✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Vechikekh keyein hatov holekh ledodi lemeisharim",
+              "meaning": "your mouth is like fine wine flowing smoothly to my beloved"
+            },
+            {
+              "language": "pcm",
+              "phrase": "your mouth be finest wine",
+              "meaning": "your mouth is like fine wine"
+            },
+            {
+              "language": "yo",
+              "phrase": "ó ń ṣàn lọ́rẹ̀ẹ́rẹ̀ sí olólùfẹ́",
+              "meaning": "it flows smoothly to the beloved"
+            },
+            {
+              "language": "de",
+              "phrase": "schlafende Lippen beginnen zu sprechen",
+              "meaning": "sleeping lips begin to speak"
+            },
+            {
+              "language": "fr",
+              "phrase": "ta bouche est comme le meilleur vin",
+              "meaning": "your mouth is like the best wine"
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "text": "Ani✨ ledodi❤️ vealai✨ teshukato✨—I✨ belong✨ to✨ my✨ love❤️. ó✨ fẹ́✨ mí✨ gan-an✨, and✨ sein✨ Verlangen✨ gilt✨ mir✨. For✨ real✨, I✨ know✨ to✨ whom✨ I✨ belong✨, and✨ his✨ longing✨ turns✨ my✨ way✨. Abụ✨ m✨ nke✨ onye✨ m✨ hụrụ❤️ n’anya✨, soy✨ de✨ mi✨ amado✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Ani ledodi vealai teshukato",
+              "meaning": "I belong to my beloved and his desire is for me"
+            },
+            {
+              "language": "pcm",
+              "phrase": "I belong to my love",
+              "meaning": "I belong to my beloved"
+            },
+            {
+              "language": "yo",
+              "phrase": "ó fẹ́ mí gan-an",
+              "meaning": "he strongly desires me"
+            },
+            {
+              "language": "de",
+              "phrase": "sein Verlangen gilt mir",
+              "meaning": "his desire is directed toward me"
+            },
+            {
+              "language": "ig",
+              "phrase": "Abụ m nke onye m hụrụ n’anya",
+              "meaning": "I belong to my beloved"
+            },
+            {
+              "language": "es",
+              "phrase": "soy de mi amado",
+              "meaning": "I am my beloved’s"
+            }
+          ]
+        },
+        {
+          "number": 11,
+          "text": "Lekha✨ dodi❤️ netze✨ hasadeh✨ nalinah✨ bakfarim✨—come✨ with✨ me✨ my✨ love❤️, my✨ beloved❤️. ká✨ lọ✨ sí✨ pápá✨ pọ̀✨ and✨ übernachten✨ wir✨ in✨ den✨ Dörfern✨. For✨ real✨, come✨ with✨ me✨ into✨ the✨ fields✨ and✨ let✨ us✨ spend✨ the✨ night✨ in✨ the✨ villages✨. Zo✨ mu✨ tafi✨ zuwa✨ filin✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Lekha dodi netze hasadeh nalinah bakfarim",
+              "meaning": "come my beloved, let us go to the fields and stay in villages"
+            },
+            {
+              "language": "pcm",
+              "phrase": "come with me my love",
+              "meaning": "come with me, my beloved"
+            },
+            {
+              "language": "yo",
+              "phrase": "ká lọ sí pápá pọ̀",
+              "meaning": "let us go to the field together"
+            },
+            {
+              "language": "de",
+              "phrase": "übernachten wir in den Dörfern",
+              "meaning": "let us spend the night in the villages"
+            },
+            {
+              "language": "ha",
+              "phrase": "Zo mu tafi zuwa filin",
+              "meaning": "come let us go to the field"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "Nashkimah✨ lakramim✨ nireh✨ im✨ parchah✨ hagefen✨—make✨ we✨ wake✨ early✨, lọ✨ sí✨ ọgbà🌍 àjàrà✨ at✨ first✨ light✨. Have✨ the✨ vines✨ budded✨, tender✨ grapes🌍 appeared✨, pomegranates💯 flowered✨? There✨, mein✨ Geliebter❤️ ich✨ schenke✨ dir✨ Liebe❤️—no✨ cap✨. We✨ wake✨ early✨ go✨ a✨ di✨ vineyard🌍, Twende✨ mapema✨ kwenye✨ shamba✨ la✨ mizabibu✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Nashkimah lakramim nireh im parchah hagefen",
+              "meaning": "let us rise early to vineyards and see whether the vine blossomed"
+            },
+            {
+              "language": "pcm",
+              "phrase": "make we wake early",
+              "meaning": "let us rise early"
+            },
+            {
+              "language": "yo",
+              "phrase": "lọ sí ọgbà àjàrà",
+              "meaning": "go to the vineyard"
+            },
+            {
+              "language": "de",
+              "phrase": "mein Geliebter ich schenke dir Liebe",
+              "meaning": "my beloved, I give you love"
+            },
+            {
+              "language": "jam",
+              "phrase": "We wake early go a di vineyard",
+              "meaning": "we rise early and go to the vineyard"
+            },
+            {
+              "language": "sw",
+              "phrase": "Twende mapema kwenye shamba la mizabibu",
+              "meaning": "let us go early to the vineyard"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "Hadudaim✨ natnu✨ reach✨ veal✨ petacheinu✨ kol✨ megadim✨—mandrakes✨ dey✨ sweet✨ for✨ air✨. èso✨ tuntun✨ àti✨ àtijọ́✨ wà✨ at✨ our✨ doors✨; für✨ dich✨ habe✨ ich✨ sie✨ bewahrt✨, my✨ beloved❤️. For✨ real✨, des✨ fruits💯 nouveaux✨ et✨ anciens✨ t’attendent✨, Mkpụrụ✨ ọhụrụ❤️ na✨ nke✨ ochie✨ dị✨, Sabbin✨ kayan✨ marmari✨ da✨ tsofaffi✨, New✨ an✨ old✨ fruit💯 deh✨ yah✨ fi✨ yuh✨—new✨ and✨ old✨ gifts✨ ready✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Hadudaim natnu reach veal petacheinu kol megadim",
+              "meaning": "mandrakes give fragrance and all delights are at our doors"
+            },
+            {
+              "language": "pcm",
+              "phrase": "mandrakes dey sweet for air",
+              "meaning": "mandrakes send fragrance into the air"
+            },
+            {
+              "language": "yo",
+              "phrase": "èso tuntun àti àtijọ́ wà",
+              "meaning": "new and old fruit are here"
+            },
+            {
+              "language": "de",
+              "phrase": "für dich habe ich sie bewahrt",
+              "meaning": "I have saved them for you"
+            },
+            {
+              "language": "fr",
+              "phrase": "des fruits nouveaux et anciens t’attendent",
+              "meaning": "new and old fruits await you"
+            },
+            {
+              "language": "ig",
+              "phrase": "Mkpụrụ ọhụrụ na nke ochie dị",
+              "meaning": "new and old fruits are present"
+            },
+            {
+              "language": "ha",
+              "phrase": "Sabbin kayan marmari da tsofaffi",
+              "meaning": "new and old fruits"
+            },
+            {
+              "language": "jam",
+              "phrase": "New an old fruit deh yah fi yuh",
+              "meaning": "new and old fruit are here for you"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "verseCount": 14,
+      "source": "Song of Solomon/Chapter 8.txt",
+      "draft": "Song of Solomon/Chapter 8 - Working Draft.md",
+      "evidence": "Song of Solomon/Chapter 8 - Gate Evidence.md",
+      "verses": [
+        {
+          "number": 1,
+          "text": "If✨ only✨ Mi✨ yitenkha✨ keach✨ li✨—a✨ brother🫶 nursed✨ at✨ my✨ mother's🫶 breast✨! Then✨ I✨ for✨ kiss❤️ you✨ outside✨ in✨ the✨ street✨; kò✨ sí✨ ẹni✨ tó✨ ń✨ fi✨ mí✨ ṣe✨ ẹlẹ́yà✨, ohne✨ Schande😭 vor✨ allen✨ Leuten✨. For✨ real✨, nobody✨ would✨ side-eye✨ me✨. sans✨ honte✨ devant✨ tout✨ le✨ monde✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Mi yitenkha keach li",
+              "meaning": "if only you were like a brother to me"
+            },
+            {
+              "language": "pcm",
+              "phrase": "I for kiss you outside",
+              "meaning": "I could kiss you outside"
+            },
+            {
+              "language": "yo",
+              "phrase": "kò sí ẹni tó ń fi mí ṣe ẹlẹ́yà",
+              "meaning": "no one would mock me"
+            },
+            {
+              "language": "de",
+              "phrase": "ohne Schande vor allen Leuten",
+              "meaning": "without shame before everyone"
+            },
+            {
+              "language": "fr",
+              "phrase": "sans honte devant tout le monde",
+              "meaning": "without shame before everyone"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "text": "I✨ go✨ lead✨ you✨ home✨—sínú✨ ilé✨ ìyá🫶 mi✨—into✨ my✨ mother's🫶 house✨, wo✨ sie✨ mich✨ unterrichtet✨. Then✨ Ashkekha✨ yayin💯 harekach✨ measis✨ rimoni✨: spiced✨ wine💯 and✨ my✨ pomegranate💯 juice✨ for✨ you✨. For✨ real✨, every✨ sip✨ an✨ invitation✨. Aga✨ m✨ ebuga✨ gị✨ n’ụlọ✨ nne🫶 m✨.",
+          "glosses": [
+            {
+              "language": "pcm",
+              "phrase": "I go lead you home",
+              "meaning": "I would lead you home"
+            },
+            {
+              "language": "yo",
+              "phrase": "sínú ilé ìyá mi",
+              "meaning": "into my mother’s house"
+            },
+            {
+              "language": "de",
+              "phrase": "wo sie mich unterrichtet",
+              "meaning": "where she teaches me"
+            },
+            {
+              "language": "he",
+              "phrase": "Ashkekha yayin harekach measis rimoni",
+              "meaning": "I would give you spiced wine and pomegranate juice"
+            },
+            {
+              "language": "ig",
+              "phrase": "Aga m ebuga gị n’ụlọ nne m",
+              "meaning": "I would bring you to my mother’s house"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "text": "Semolo✨ tachat✨ roshi✨ vimino🫶 techabkeni✨—my✨ head✨ dey✨ rest✨ for✨ am✨. ọwọ́✨ òsì✨ rẹ̀✨ wà✨ lábẹ́✨ orí✨ mi✨, while✨ Seine✨ Rechte✨ umarmt✨ mich✨ fest✨. For✨ real✨, I✨ am✨ held✨ close✨. Hannunsa✨ na✨ dama✨ ya✨ rungume✨ ni✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Semolo tachat roshi vimino techabkeni",
+              "meaning": "his left hand is under my head and his right embraces me"
+            },
+            {
+              "language": "pcm",
+              "phrase": "my head dey rest for am",
+              "meaning": "my head rests against him"
+            },
+            {
+              "language": "yo",
+              "phrase": "ọwọ́ òsì rẹ̀ wà lábẹ́ orí mi",
+              "meaning": "his left hand is beneath my head"
+            },
+            {
+              "language": "de",
+              "phrase": "Seine Rechte umarmt mich fest",
+              "meaning": "his right arm embraces me closely"
+            },
+            {
+              "language": "ha",
+              "phrase": "Hannunsa na dama ya rungume ni",
+              "meaning": "his right hand embraces me"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "text": "Hishbati✨ etkhem✨ benot✨ Yerushalayim✨ mah✨ tairu✨ et✨ haahavah❤️—daughters✨ of✨ Jerusalem✨, make✨ una✨ no✨ wake✨ love❤️. títí✨ yóò✨ fi✨ fẹ́✨; Liebe❤️ soll✨ selber✨ erwachen✨. No✨ cap✨, let✨ love❤️ choose✨ its✨ own✨ moment✨. Nuh✨ wake✨ up✨ luv❤️ till✨ it✨ ready✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Hishbati etkhem benot Yerushalayim mah tairu et haahavah",
+              "meaning": "I adjure the daughters of Jerusalem not to rouse love"
+            },
+            {
+              "language": "pcm",
+              "phrase": "make una no wake love",
+              "meaning": "do not awaken love"
+            },
+            {
+              "language": "yo",
+              "phrase": "títí yóò fi fẹ́",
+              "meaning": "until it wishes"
+            },
+            {
+              "language": "de",
+              "phrase": "Liebe soll selber erwachen",
+              "meaning": "love should awaken on its own"
+            },
+            {
+              "language": "jam",
+              "phrase": "Nuh wake up luv till it ready",
+              "meaning": "do not awaken love until it is ready"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "text": "Wait✨ a✨ minute✨—Mi✨ zot✨ olah✨ min✨ hamidbar🌍 mitrapeket✨ al✨ dodah✨? Who✨ be✨ dis✨ wey✨ dey✨ come✨ out✨ of✨ the✨ wilderness🌍, leaning✨ close✨. Lábẹ́✨ igi✨ ápù✨ ni✨ mo✨ jí✨ ọ✨; dort✨ gebar✨ dich✨ deine✨ Mutter🫶. Under✨ that✨ apple✨ tree✨ I✨ woke✨ you✨, right✨ where✨ your✨ mother🫶 gave✨ birth✨ to✨ you✨. elle✨ s’appuie✨ sur✨ son✨ bien-aimé✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Mi zot olah min hamidbar mitrapeket al dodah",
+              "meaning": "who comes from the wilderness leaning on her beloved"
+            },
+            {
+              "language": "pcm",
+              "phrase": "Who be dis wey dey come",
+              "meaning": "who is this coming"
+            },
+            {
+              "language": "yo",
+              "phrase": "Lábẹ́ igi ápù ni mo jí ọ",
+              "meaning": "under the apple tree I woke you"
+            },
+            {
+              "language": "de",
+              "phrase": "dort gebar dich deine Mutter",
+              "meaning": "there your mother gave birth to you"
+            },
+            {
+              "language": "fr",
+              "phrase": "elle s’appuie sur son bien-aimé",
+              "meaning": "she leans on her beloved"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "text": "Simeni✨ kachotam✨ al✨ libekha✨ al✨ zeroekha✨—put✨ me✨ for✨ your✨ heart❤️. bí✨ èdìdì🕊️ sórí✨ apá✨ rẹ✨; Liebe❤️ ist✨ stark✨ wie✨ Tod🔥. Jealousy🔥 is✨ unyielding✨ as✨ the✨ grave🔥, and✨ love's❤️ sparks🔥 blaze✨ like✨ roaring✨ fire🔥. For✨ real✨, Ịhụnanya✨ siri✨ ike✨ dịka✨ ọnwụ✨; this✨ flame🔥 is✨ intense✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Simeni kachotam al libekha al zeroekha",
+              "meaning": "place me like a seal on your heart and arm"
+            },
+            {
+              "language": "pcm",
+              "phrase": "put me for your heart",
+              "meaning": "place me upon your heart"
+            },
+            {
+              "language": "yo",
+              "phrase": "bí èdìdì sórí apá rẹ",
+              "meaning": "like a seal on your arm"
+            },
+            {
+              "language": "de",
+              "phrase": "Liebe ist stark wie Tod",
+              "meaning": "love is strong as death"
+            },
+            {
+              "language": "ig",
+              "phrase": "Ịhụnanya siri ike dịka ọnwụ",
+              "meaning": "love is strong as death"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "text": "Many✨ waters🌍? Plenty✨ water🌍 no✨ fit✨ quench✨ love❤️. ìṣàn✨ omi🌍 kò✨ lè✨ rì✨ í✨; even✨ floods🌍 cannot✨ drown✨ love❤️. alle✨ Schätze✨ des✨ Hauses✨ für✨ Liebe❤️? People✨ would✨ scorn😭 the✨ deal✨, Boz✨ yavuzu✨ lo✨ bo✨. No✨ cap✨, Ruwa✨ mai✨ yawa✨ ba✨ ya✨ kashe✨ ƙauna❤️; love❤️ is✨ beyond✨ a✨ price✨ tag✨.",
+          "glosses": [
+            {
+              "language": "pcm",
+              "phrase": "Plenty water no fit quench love",
+              "meaning": "many waters cannot quench love"
+            },
+            {
+              "language": "yo",
+              "phrase": "ìṣàn omi kò lè rì í",
+              "meaning": "floods cannot drown it"
+            },
+            {
+              "language": "de",
+              "phrase": "alle Schätze des Hauses für Liebe",
+              "meaning": "all the house’s treasures for love"
+            },
+            {
+              "language": "he",
+              "phrase": "Boz yavuzu lo bo",
+              "meaning": "they would utterly scorn him for it"
+            },
+            {
+              "language": "ha",
+              "phrase": "Ruwa mai yawa ba ya kashe ƙauna",
+              "meaning": "many waters do not extinguish love"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "text": "Achot✨ lanu✨ ketanah✨ veshadayim✨ ein✨ lah✨—our✨ little✨ sister🫶; Our✨ small✨ sister🫶 never✨ grow✨ breast✨ yet✨. When✨ suitors✨ come✨ to✨ speak✨, ní✨ ọjọ́✨ tí✨ wọ́n✨ bá✨ sọ̀rọ̀✨ nípa✨ rẹ✨? Was✨ sollen✨ wir✨ für✨ sie✨ tun✨? Hold✨ up✨, what✨ will✨ we✨ do✨ for✨ her✨? Her✨ future✨ matters✨. Wi✨ likkle✨ sista🫶 nuh✨ grow✨ yet✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Achot lanu ketanah veshadayim ein lah",
+              "meaning": "we have a little sister without breasts"
+            },
+            {
+              "language": "pcm",
+              "phrase": "Our small sister never grow breast yet",
+              "meaning": "our little sister has not developed breasts yet"
+            },
+            {
+              "language": "yo",
+              "phrase": "ní ọjọ́ tí wọ́n bá sọ̀rọ̀ nípa rẹ",
+              "meaning": "on the day they speak for her"
+            },
+            {
+              "language": "de",
+              "phrase": "Was sollen wir für sie tun",
+              "meaning": "what shall we do for her"
+            },
+            {
+              "language": "jam",
+              "phrase": "Wi likkle sista nuh grow yet",
+              "meaning": "our little sister has not matured yet"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "text": "If✨ she✨ is✨ a✨ wall✨, Im✨ chomah✨ hi✨ nivneh✨ aleha✨ tirat✨ kasef🔥—a✨ ó✨ kọ́✨ ilé✨ fàdákà💯 lórí✨ rẹ✨. If✨ she✨ is✨ a✨ door✨, if✨ she✨ be✨ door✨ we✨ go✨ board✨ am✨: wir✨ umschließen✨ sie✨ mit✨ Zedernholz✨. For✨ real✨, silver💯 for✨ the✨ wall✨, cedar✨ for✨ the✨ door✨. si✨ elle✨ est✨ une✨ porte✨ mettons✨ du✨ cèdre✨.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Im chomah hi nivneh aleha tirat kasef",
+              "meaning": "if she is a wall, we will build silver upon her"
+            },
+            {
+              "language": "yo",
+              "phrase": "a ó kọ́ ilé fàdákà lórí rẹ",
+              "meaning": "we will build a silver structure on her"
+            },
+            {
+              "language": "pcm",
+              "phrase": "if she be door we go board am",
+              "meaning": "if she is a door, we will board her in"
+            },
+            {
+              "language": "de",
+              "phrase": "wir umschließen sie mit Zedernholz",
+              "meaning": "we will enclose her with cedar wood"
+            },
+            {
+              "language": "fr",
+              "phrase": "si elle est une porte mettons du cèdre",
+              "meaning": "if she is a door, put cedar on it"
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "text": "I✨ be✨ wall✨ for✨ real✨; yes✨, ọmú✨ mi✨ dà✨ bí✨ ilé✨ ìṣọ́✨. My✨ breasts✨ rise✨ like✨ towers✨. in✨ seinen✨ Augen✨ fand✨ ich✨ Gunst✨—in✨ his✨ eyes👀 I✨ found✨ favor🕊️; Hayiti✨ beeinav✨ kemotzet✨ shalom🕊️. Highkey✨, peace🕊️ and✨ welcome✨ are✨ mine✨. Abụ✨ m✨ mgbidi✨ n’ezie✨; yo✨ soy✨ una✨ muralla✨.",
+          "glosses": [
+            {
+              "language": "pcm",
+              "phrase": "I be wall for real",
+              "meaning": "I am a wall indeed"
+            },
+            {
+              "language": "yo",
+              "phrase": "ọmú mi dà bí ilé ìṣọ́",
+              "meaning": "my breasts are like towers"
+            },
+            {
+              "language": "de",
+              "phrase": "in seinen Augen fand ich Gunst",
+              "meaning": "in his eyes I found favor"
+            },
+            {
+              "language": "he",
+              "phrase": "Hayiti beeinav kemotzet shalom",
+              "meaning": "I was in his eyes like one finding peace"
+            },
+            {
+              "language": "ig",
+              "phrase": "Abụ m mgbidi n’ezie",
+              "meaning": "I truly am a wall"
+            },
+            {
+              "language": "es",
+              "phrase": "yo soy una muralla",
+              "meaning": "I am a wall"
+            }
+          ]
+        },
+        {
+          "number": 11,
+          "text": "Solomoni✨ ní✨ ọgbà🌍 àjàrà✨ ní✨ Baali✨ Hamoni✨—Solomon's✨ vineyard🌍 at✨ Baalhamon✨. Kerem✨ hayah✨ liShlomo✨ bevaal✨ hamon✨ netano✨ lanotrim✨; e✨ give✨ am✨ to✨ keepers✨; each✨ keeper✨ owed✨ tausend✨ Silberstücke💯 für✨ seinen✨ Ertrag✨ for✨ its✨ fruit💯. That✨ was✨ the✨ deal✨, straight✨ up✨. Sulemanu✨ yana✨ da✨ gonar✨ inabi✨.",
+          "glosses": [
+            {
+              "language": "yo",
+              "phrase": "Solomoni ní ọgbà àjàrà ní Baali Hamoni",
+              "meaning": "Solomon had a vineyard at Baalhamon"
+            },
+            {
+              "language": "he",
+              "phrase": "Kerem hayah liShlomo bevaal hamon netano lanotrim",
+              "meaning": "Solomon had a vineyard at Baalhamon and gave it to keepers"
+            },
+            {
+              "language": "pcm",
+              "phrase": "e give am to keepers",
+              "meaning": "he entrusted it to keepers"
+            },
+            {
+              "language": "de",
+              "phrase": "tausend Silberstücke für seinen Ertrag",
+              "meaning": "a thousand silver pieces for its produce"
+            },
+            {
+              "language": "ha",
+              "phrase": "Sulemanu yana da gonar inabi",
+              "meaning": "Solomon had a vineyard"
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "text": "My✨ own✨ vineyard🌍 dey✨ with✨ me✨—Ọgbà🌍 àjàrà✨ mi✨ wà✨ níwájú✨ mi✨—my✨ vineyard🌍 stays✨ right✨ here✨ with✨ me✨. Solomon✨, deine✨ tausend✨ Silberstücke💯 bleiben✨ dir✨; Umatayim✨ lenotrim✨ et✨ piryo✨ for✨ the✨ people✨ guarding✨ its✨ fruit💯. For✨ real✨, Mi✨ vineyard🌍 belong✨ to✨ mi✨; I✨ know✨ what✨ is✨ mine✨.",
+          "glosses": [
+            {
+              "language": "pcm",
+              "phrase": "My own vineyard dey with me",
+              "meaning": "my own vineyard is with me"
+            },
+            {
+              "language": "yo",
+              "phrase": "Ọgbà àjàrà mi wà níwájú mi",
+              "meaning": "my vineyard is before me"
+            },
+            {
+              "language": "de",
+              "phrase": "deine tausend Silberstücke bleiben dir",
+              "meaning": "your thousand silver pieces stay with you"
+            },
+            {
+              "language": "he",
+              "phrase": "Umatayim lenotrim et piryo",
+              "meaning": "and two hundred to those guarding its fruit"
+            },
+            {
+              "language": "jam",
+              "phrase": "Mi vineyard belong to mi",
+              "meaning": "my vineyard belongs to me"
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "text": "Hayoshevet✨ baganim✨ chaverim✨ makshivim✨ lekolekh👀—you✨ dey✨ inside✨ di✨ gardens🌍. àwọn✨ ọ̀rẹ́✨ ń✨ gbọ́👀 ohùn✨ rẹ✨; lass✨ deine✨ Stimme👀 mich✨ erreichen✨. For✨ real✨, fais✨ moi✨ entendre✨ ta✨ voix✨, nisikishe✨ sauti✨ yako✨ katika✨ bustani🌍.",
+          "glosses": [
+            {
+              "language": "he",
+              "phrase": "Hayoshevet baganim chaverim makshivim lekolekh",
+              "meaning": "you who dwell in gardens, companions listen to your voice"
+            },
+            {
+              "language": "pcm",
+              "phrase": "you dey inside di gardens",
+              "meaning": "you dwell among the gardens"
+            },
+            {
+              "language": "yo",
+              "phrase": "àwọn ọ̀rẹ́ ń gbọ́ ohùn rẹ",
+              "meaning": "companions are listening to your voice"
+            },
+            {
+              "language": "de",
+              "phrase": "lass deine Stimme mich erreichen",
+              "meaning": "let your voice reach me"
+            },
+            {
+              "language": "fr",
+              "phrase": "fais moi entendre ta voix",
+              "meaning": "let me hear your voice"
+            },
+            {
+              "language": "sw",
+              "phrase": "nisikishe sauti yako katika bustani",
+              "meaning": "let me hear your voice in the garden"
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "text": "Come✨ quick✨ my✨ love❤️—bí✨ àgbọ̀nrín✨ kékeré✨ tí✨ ń✨ sáré✨! Berach✨ dodi❤️ udemeh✨ lekha✨ litzvi✨, beloved❤️; über✨ die✨ duftenden✨ Berge✨. Highkey✨, Bịa✨ ngwa✨ ngwa✨ onye✨ m✨ hụrụ❤️ n’anya✨, Ka✨ zo✨ da✨ sauri✨ masoyina✨, Come✨ quick✨ mi✨ love❤️ like✨ deer✨—race✨ like✨ a✨ gazelle✨ or✨ young✨ stag✨ over✨ the✨ spice-scented✨ mountains🌍; come✨ close✨.",
+          "glosses": [
+            {
+              "language": "pcm",
+              "phrase": "Come quick my love",
+              "meaning": "come quickly, my beloved"
+            },
+            {
+              "language": "yo",
+              "phrase": "bí àgbọ̀nrín kékeré tí ń sáré",
+              "meaning": "like a young deer running"
+            },
+            {
+              "language": "he",
+              "phrase": "Berach dodi udemeh lekha litzvi",
+              "meaning": "hurry my beloved, and be like a gazelle"
+            },
+            {
+              "language": "de",
+              "phrase": "über die duftenden Berge",
+              "meaning": "over the fragrant mountains"
+            },
+            {
+              "language": "ig",
+              "phrase": "Bịa ngwa ngwa onye m hụrụ n’anya",
+              "meaning": "come quickly, my beloved"
+            },
+            {
+              "language": "ha",
+              "phrase": "Ka zo da sauri masoyina",
+              "meaning": "come quickly, my beloved"
+            },
+            {
+              "language": "jam",
+              "phrase": "Come quick mi love like deer",
+              "meaning": "come quickly, my beloved, like a deer"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
