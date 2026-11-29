@@ -8,4 +8,6 @@ Local checks passed: the existing compiler found 17 verses, word-level palette e
 
 Retrofit: shorter core language clauses now appear inside the sentence flow with contextual hover meanings instead of an appended four-language translation block. Independent source, voice, and language review remains required; the automated checks are limited evidence.
 
+Second pass: revised verses 1, 2, 5–9, 14, 15, and 17 to assign the core switches different source details or grammatical roles. The tightened strict audit reported `repeated-core-gloss=0`; compiler and hover verifier still pass for 17 verses and 86 phrases. This does not replace independent semantic or language review.
+
 Reader registration, visual hover/rendering, independent language review, and final editorial sign-off are **pending**. No tracked reader file, merge, or deployment was changed in this draft.
