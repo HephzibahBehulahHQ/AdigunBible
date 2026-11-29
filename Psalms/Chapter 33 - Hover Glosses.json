@@ -1,24 +1,24 @@
 {
   "1": [
     [
-      "Ranenu tzadikim bAdonai layesharim navah tehilah",
-      "rejoice in the LORD, righteous ones; praise suits the upright",
-      "he"
-    ],
-    [
-      "Righteous people rejoice and praise God",
-      "righteous people rejoice and praise God",
+      "righteous people rejoice now",
+      "righteous people rejoice now",
       "pcm"
     ],
     [
-      "Ẹ̀yin olódodo yọ̀ kí ẹ yin Olúwa",
-      "you righteous, rejoice and praise the LORD",
+      "ní Olúwa ẹ yọ̀",
+      "rejoice in the LORD",
       "yo"
     ],
     [
-      "Ihr Gerechten jubelt und lobt den HERRN",
-      "you righteous, rejoice and praise the LORD",
+      "den Aufrichtigen steht Lob gut",
+      "praise suits the upright",
       "de"
+    ],
+    [
+      "ranenu tzadikim bAdonai navah tehilah",
+      "rejoice in the LORD, righteous ones; praise is fitting",
+      "he"
     ],
     [
       "la louange convient aux cœurs droits",
@@ -28,23 +28,23 @@
   ],
   "2": [
     [
-      "Play harp and ten strings thank God",
-      "play harp and ten strings to thank God",
+      "bring harp make we praise",
+      "bring a harp so we can praise",
       "pcm"
     ],
     [
-      "Fi dùùrù àti ohun èlò okun mẹ́wàá yin Olúwa",
-      "praise the LORD with harp and ten-string instrument",
+      "ẹ lu dùùrù fún Olúwa",
+      "play the harp for the LORD",
       "yo"
     ],
     [
-      "Danket dem HERRN mit Harfe und zehn Saiten",
-      "thank the LORD with harp and ten strings",
+      "mit der zehnsaitigen Leier",
+      "with the ten-stringed lyre",
       "de"
     ],
     [
-      "Hodu lAdonai bechinor benevel asor zameru lo",
-      "thank the LORD with harp; sing to him on a ten-string lyre",
+      "hodu lAdonai bechinor zameru lo",
+      "thank the LORD with harp; sing to him",
       "he"
     ],
     [
@@ -55,23 +55,23 @@
   ],
   "3": [
     [
-      "Shiru lo shir chadash heitivu nagen bitruah",
-      "sing him a new song; play well with a shout",
-      "he"
-    ],
-    [
-      "Sing new song play am well loud",
-      "sing a new song and play it well loudly",
+      "sing new song well well",
+      "sing a fresh song skillfully",
       "pcm"
     ],
     [
-      "Kọ orin tuntun ṣeré dáadáa kí ẹ ké",
-      "sing a new song, play well, and shout",
+      "shiru lo shir chadash",
+      "sing to him a new song",
+      "he"
+    ],
+    [
+      "ẹ ṣeré pẹ̀lú ọgbọ́n",
+      "play with skill",
       "yo"
     ],
     [
-      "Singt ein neues Lied spielt gekonnt laut",
-      "sing a new song; play skillfully and loudly",
+      "mit lautem Jubel spielen",
+      "play with loud jubilation",
       "de"
     ],
     [
@@ -82,24 +82,24 @@
   ],
   "4": [
     [
-      "God word straight all work faithful",
-      "God’s word is upright and all his work faithful",
+      "God word dey correct",
+      "God’s word is right",
       "pcm"
     ],
     [
-      "Ọ̀rọ̀ Olúwa títọ́ gbogbo iṣẹ́ rẹ olóòótọ́",
-      "the LORD’s word is right and all his work faithful",
+      "ki yashar devar Adonai",
+      "for the LORD’s word is upright",
+      "he"
+    ],
+    [
+      "iṣẹ́ rẹ kún fún òtítọ́",
+      "his work is full of truth",
       "yo"
     ],
     [
-      "Gottes Wort ist richtig sein Werk treu",
-      "God’s word is right and his work faithful",
+      "sein Tun bleibt treu",
+      "his doing stays faithful",
       "de"
-    ],
-    [
-      "Ki yashar devar Adonai vechol maasehu beemunah",
-      "the LORD’s word is right and all his work faithful",
-      "he"
     ],
     [
       "God word straight Him work faithful",
@@ -109,24 +109,24 @@
   ],
   "5": [
     [
-      "Ohev tzedakah umishpat chesed Adonai maleah haaretz",
-      "he loves righteousness and justice; the earth is full of the LORD’s mercy",
-      "he"
-    ],
-    [
-      "God love justice earth full mercy",
-      "God loves justice; earth is full of mercy",
+      "God love justice well",
+      "God loves justice deeply",
       "pcm"
     ],
     [
-      "Olúwa fẹ́ òdodo ayé kún fún àánú rẹ",
-      "the LORD loves justice; earth is full of his mercy",
+      "er liebt Recht und Gerechtigkeit",
+      "he loves right and justice",
+      "de"
+    ],
+    [
+      "ayé kún fún ìfẹ́ Olúwa",
+      "the earth is full of the LORD’s love",
       "yo"
     ],
     [
-      "Er liebt Gerechtigkeit die Erde ist voller Güte",
-      "he loves justice; earth is full of goodness",
-      "de"
+      "chesed Adonai maleah haaretz",
+      "the LORD’s mercy fills the earth",
+      "he"
     ],
     [
       "la terre est pleine de sa bonté",
@@ -136,24 +136,24 @@
   ],
   "6": [
     [
-      "God word make heavens and stars",
-      "God’s word made the heavens and stars",
+      "God word make sky",
+      "God’s word made the heavens",
       "pcm"
     ],
     [
-      "Ọ̀rọ̀ Olúwa dá ọ̀run àti àwọn ìràwọ̀",
-      "the LORD’s word made heaven and stars",
+      "bidvar Adonai shamayim naasu",
+      "by the LORD’s word the heavens were made",
+      "he"
+    ],
+    [
+      "ẹ̀mí ẹnu rẹ dá wọn",
+      "the breath of his mouth made them",
       "yo"
     ],
     [
-      "Gottes Wort schuf Himmel und Sternenheer",
-      "God’s word made the heavens and starry host",
+      "das ganze Heer der Sterne",
+      "the whole host of stars",
       "de"
-    ],
-    [
-      "Bidvar Adonai shamayim naasu uveruach piv kol tzevaam",
-      "by the LORD’s word the heavens were made, and their host by his breath",
-      "he"
     ],
     [
       "okwu Onyenweanyị kere eluigwe na kpakpando",
@@ -163,23 +163,23 @@
   ],
   "7": [
     [
-      "Kones kaned mei hayam noten beotzarot tehomot",
-      "he gathers sea waters like a heap and stores depths in treasuries",
-      "he"
-    ],
-    [
-      "God gather sea water store deep",
-      "God gathers sea water and stores the deep",
+      "God gather sea water",
+      "God gathers the sea waters",
       "pcm"
     ],
     [
-      "Ọlọ́run kó omi òkun jọ ó pa ibú mọ́",
-      "God gathered sea waters and stored the deep",
+      "kones kaned mei hayam",
+      "he gathers sea waters like a heap",
+      "he"
+    ],
+    [
+      "ó kó omi pọ̀",
+      "he gathers waters together",
       "yo"
     ],
     [
-      "Gott sammelt Meerwasser und verwahrt die Tiefen",
-      "God gathers sea water and stores the depths",
+      "Tiefen lagert er in Kammern",
+      "he stores depths in chambers",
       "de"
     ],
     [
@@ -190,23 +190,23 @@
   ],
   "8": [
     [
-      "Whole earth respect God stand in awe",
-      "whole earth, revere God and stand in awe",
+      "whole earth fear God well",
+      "whole earth, revere God deeply",
       "pcm"
     ],
     [
-      "Gbogbo ayé bẹ̀rù Olúwa kí wọ́n wárìrì",
-      "let all earth fear the LORD and tremble",
+      "gbogbo ayé bẹ̀rù Olúwa",
+      "let all the earth fear the LORD",
       "yo"
     ],
     [
-      "Die ganze Erde soll den HERRN fürchten",
-      "let the whole earth fear the LORD",
+      "alle Bewohner stehen in Ehrfurcht",
+      "all inhabitants stand in awe",
       "de"
     ],
     [
-      "Yireu meAdonai kol haaretz mimenu yaguru kol yoshvei tevel",
-      "let all earth fear the LORD; let all inhabitants stand in awe",
+      "mimenu yaguru kol yoshvei tevel",
+      "let all inhabitants of the world revere him",
       "he"
     ],
     [
@@ -217,23 +217,23 @@
   ],
   "9": [
     [
-      "Ki hu amar vayehi hu tzivah vayaamod",
-      "for he spoke and it was; he commanded and it stood",
-      "he"
-    ],
-    [
-      "God talk thing happen and stand",
-      "God speaks; a thing happens and stands",
+      "God talk e happen",
+      "God spoke and it happened",
       "pcm"
     ],
     [
-      "Ó sọ̀rọ̀ ohun náà ṣẹ ó dúró",
-      "he spoke; it happened and stood",
+      "ki hu amar vayehi",
+      "for he spoke and it was",
+      "he"
+    ],
+    [
+      "ó pàṣẹ ó sì dúró",
+      "he commanded and it stood",
       "yo"
     ],
     [
-      "Er sprach es geschah und blieb stehen",
-      "he spoke; it happened and stood",
+      "sein Wort stand sofort fest",
+      "his word stood firm at once",
       "de"
     ],
     [
@@ -244,24 +244,24 @@
   ],
   "10": [
     [
-      "God scatter nations plans make dem fail",
-      "God scatters nations’ plans and makes them fail",
+      "God scatter nations plan",
+      "God scatters the nations’ plans",
       "pcm"
     ],
     [
-      "Olúwa tú èrò orílẹ̀ ká ó sọ di òfo",
-      "the LORD scatters nations’ plans and voids them",
+      "Adonai hefir atzat goyim",
+      "the LORD frustrates the nations’ counsel",
+      "he"
+    ],
+    [
+      "èrò àwọn ènìyàn di asán",
+      "the people’s designs become futile",
       "yo"
     ],
     [
-      "Der HERR vereitelt Pläne der Völker",
-      "the LORD frustrates the nations’ plans",
+      "er vereitelt Völkerpläne völlig",
+      "he completely frustrates nations’ plans",
       "de"
-    ],
-    [
-      "Adonai hefir atzat goyim heni machshevot amim",
-      "the LORD frustrates nations’ counsel and peoples’ plans",
-      "he"
     ],
     [
       "Onyenweanyị na emebi atụmatụ mba dị iche",
@@ -271,23 +271,23 @@
   ],
   "11": [
     [
-      "Atzat Adonai leolam taamod machshevot libo ledor vador",
-      "the LORD’s counsel stands forever; his heart’s plans through generations",
-      "he"
-    ],
-    [
-      "God plan stand forever through generations",
-      "God’s plan stands forever through generations",
+      "God plan stand forever",
+      "God’s plan stands forever",
       "pcm"
     ],
     [
-      "Èrò Olúwa dúró títí láti ìran dé ìran",
-      "the LORD’s plan stands from generation to generation",
+      "atzat Adonai leolam taamod",
+      "the LORD’s counsel stands forever",
+      "he"
+    ],
+    [
+      "ìrònú ọkàn rẹ kò tán",
+      "his heart’s thoughts do not end",
       "yo"
     ],
     [
-      "Gottes Plan bleibt für alle Generationen",
-      "God’s plan remains for every generation",
+      "für jede kommende Generation",
+      "for every coming generation",
       "de"
     ],
     [
@@ -298,24 +298,24 @@
   ],
   "12": [
     [
-      "God choose people for him own inheritance",
-      "God chose a people for his own inheritance",
+      "nation wey God choose blessed",
+      "the nation God chose is blessed",
       "pcm"
     ],
     [
-      "Olúwa yan àwọn ènìyàn fún ogún tirẹ",
-      "the LORD chose a people for his inheritance",
+      "ashrei hagoy asher Adonai elohav",
+      "blessed is the nation whose God is the LORD",
+      "he"
+    ],
+    [
+      "Olúwa ni Ọlọ́run wọn",
+      "the LORD is their God",
       "yo"
     ],
     [
-      "Gott erwählte ein Volk zu seinem Erbe",
-      "God chose a people as his inheritance",
+      "sein eigenes erwähltes Erbe",
+      "his own chosen inheritance",
       "de"
-    ],
-    [
-      "Ashrei hagoy asher Adonai elohav haam bachar lenachalah lo",
-      "blessed is the nation whose God is the LORD, his chosen people",
-      "he"
     ],
     [
       "Bless di nation weh God choose",
@@ -325,23 +325,23 @@
   ],
   "13": [
     [
-      "Mishamayim hibit Adonai raah et kol benei haadam",
-      "from heaven the LORD looked and saw all humankind",
-      "he"
-    ],
-    [
-      "God look from heaven see everybody",
-      "God looks from heaven and sees everyone",
+      "God look down from heaven",
+      "God looks down from heaven",
       "pcm"
     ],
     [
-      "Olúwa wo láti ọ̀run rí gbogbo ènìyàn",
-      "the LORD looks from heaven and sees everyone",
+      "mishamayim hibit Adonai raah",
+      "from heaven the LORD looked and saw",
+      "he"
+    ],
+    [
+      "ó rí gbogbo ọmọ ènìyàn",
+      "he sees all humankind",
       "yo"
     ],
     [
-      "Der HERR schaut vom Himmel auf alle Menschen",
-      "the LORD looks from heaven upon all people",
+      "vom Himmel sieht er alle",
+      "from heaven he sees everyone",
       "de"
     ],
     [
@@ -352,24 +352,24 @@
   ],
   "14": [
     [
-      "God house see all earth people",
-      "from God’s dwelling he sees all earth’s people",
-      "pcm"
-    ],
-    [
-      "Láti ibùgbé rẹ ó wo gbogbo ayé",
-      "from his dwelling he watches all earth",
+      "láti ibùgbé rẹ ló ti ń wo",
+      "from his dwelling he watches",
       "yo"
     ],
     [
-      "Von seinem Wohnort sieht er alle Erdbewohner",
-      "from his dwelling he sees all earth’s inhabitants",
-      "de"
+      "mimkhon shivto hishgiach Adonai",
+      "from his dwelling the LORD looked",
+      "he"
     ],
     [
-      "Mimkhon shivto hishgiach el kol yoshvei haaretz",
-      "from his dwelling he looks on all inhabitants of earth",
-      "he"
+      "God dey see everybody for earth",
+      "God sees everyone on earth",
+      "pcm"
+    ],
+    [
+      "alle Bewohner der Erde",
+      "all inhabitants of earth",
+      "de"
     ],
     [
       "site n’ebe obibi ya ọ na ahụ mmadụ niile",
@@ -379,24 +379,24 @@
   ],
   "15": [
     [
-      "Hayotzer yachad libam hamevin el kol maaseihem",
-      "he forms all their hearts and understands all their deeds",
-      "he"
-    ],
-    [
-      "God shape all hearts know all works",
-      "God shapes all hearts and knows all deeds",
+      "God shape all dem hearts",
+      "God shaped all their hearts",
       "pcm"
     ],
     [
-      "Ó dá gbogbo ọkàn ó mọ gbogbo iṣẹ́",
-      "he made all hearts and knows all deeds",
-      "yo"
+      "hayotzer yachad libam hamevin",
+      "he forms their hearts together and understands",
+      "he"
     ],
     [
-      "Er formt alle Herzen und erkennt alle Taten",
-      "he forms all hearts and knows all deeds",
+      "er formt ihre Herzen gemeinsam",
+      "he forms their hearts together",
       "de"
+    ],
+    [
+      "ó ń ṣàyẹ̀wò gbogbo iṣẹ́",
+      "he examines every deed",
+      "yo"
     ],
     [
       "ya halicci zukatansu ya san ayyukansu",
@@ -406,24 +406,24 @@
   ],
   "16": [
     [
-      "Big army no fit save king",
-      "a huge army cannot save a king",
+      "big army no save king",
+      "a large army cannot save a king",
       "pcm"
     ],
     [
-      "Ọ̀pọ̀ ọmọ-ogun kò lè gba ọba là",
-      "many soldiers cannot save a king",
+      "ein hamelekh nosha berov chayil",
+      "a king is not saved by many troops",
+      "he"
+    ],
+    [
+      "alágbára kò rí ìgbàlà",
+      "the mighty one is not delivered",
       "yo"
     ],
     [
-      "Ein großes Heer rettet keinen König",
-      "a large army does not save a king",
+      "viel Kraft rettet ihn nicht",
+      "great strength does not rescue him",
       "de"
-    ],
-    [
-      "Ein hamelekh nosha berov chayil gibor lo yinatzel",
-      "a king is not saved by many troops; a warrior not by strength",
-      "he"
     ],
     [
       "Big army cyaan save di king",
@@ -433,24 +433,24 @@
   ],
   "17": [
     [
-      "Sheker hasus litshuah uverov cheilo lo yemalet",
-      "a horse is false hope for salvation; great strength cannot rescue",
-      "he"
-    ],
-    [
-      "Horse strong but e no save",
-      "a horse is strong but cannot save",
+      "horse no fit save person",
+      "a horse cannot save anyone",
       "pcm"
     ],
     [
-      "Ẹṣin lágbára ṣùgbọ́n kò lè gbà là",
-      "a horse is strong but cannot save",
-      "yo"
+      "sheker hasus litshuah Adonai",
+      "a horse is false hope for salvation, LORD",
+      "he"
     ],
     [
-      "Ein starkes Pferd kann nicht retten",
-      "a strong horse cannot save",
+      "falsche Hoffnung auf Rettung",
+      "false hope for rescue",
       "de"
+    ],
+    [
+      "agbára rẹ kò lè gbà là",
+      "its strength cannot save",
+      "yo"
     ],
     [
       "el caballo no puede salvar",
@@ -460,112 +460,112 @@
   ],
   "18": [
     [
-      "God eye dey on people wey hope",
-      "God’s eye is on people who hope",
+      "God eye dey on reverent ones",
+      "God’s eye rests on those who revere him",
       "pcm"
     ],
     [
-      "Ojú Olúwa wà lórí àwọn tó ní ìrètí",
-      "the LORD’s eye is on those who hope",
-      "yo"
+      "hinei ein Adonai el yereav",
+      "behold the LORD’s eye is on those who fear him",
+      "he"
     ],
     [
-      "Gottes Auge ruht auf denen die hoffen",
-      "God’s eye rests on those who hope",
+      "er sieht die Gottesfürchtigen",
+      "he sees those who fear God",
       "de"
     ],
     [
-      "Hineh ein Adonai el yereav lameyachalim lechasdo",
-      "the LORD’s eye is on those who fear him and hope in his mercy",
-      "he"
+      "ẹni tó ń retí àánú rẹ",
+      "those hoping in his mercy",
+      "yo"
     ]
   ],
   "19": [
     [
-      "Lehatzil mimavet nafsham ulechayotam baraav",
-      "to rescue their souls from death and keep them alive in famine",
-      "he"
-    ],
-    [
-      "God save dem from death and famine",
-      "God saves them from death and famine",
+      "God save dem from death",
+      "God saves them from death",
       "pcm"
     ],
     [
-      "Ó gba ẹ̀mí wọn kúrò ní ikú àti ebi",
-      "he saves their lives from death and famine",
+      "lehatzil mimavet nafsham ulechayotam",
+      "to rescue their souls from death and keep them alive",
+      "he"
+    ],
+    [
+      "ní ìyàn ó pa wọ́n mọ́ láàyè",
+      "in famine he keeps them alive",
       "yo"
     ],
     [
-      "Er rettet ihr Leben vor Tod und Hunger",
-      "he saves their life from death and hunger",
+      "auch bei großem Hunger",
+      "even amid great hunger",
       "de"
     ]
   ],
   "20": [
     [
-      "We wait for God help shield us",
-      "we wait for God; he helps and shields us",
+      "we dey wait for God",
+      "we wait for God",
       "pcm"
     ],
     [
-      "A ń dúró de Olúwa ààbò àti ìrànlọ́wọ́ wa",
-      "we wait for the LORD, our shield and help",
+      "nafshenu chikta lAdonai ezrenu",
+      "our soul waits for the LORD, our help",
+      "he"
+    ],
+    [
+      "ó jẹ́ ìrànlọ́wọ́ wa",
+      "he is our help",
       "yo"
     ],
     [
-      "Wir warten auf den HERRN Hilfe und Schild",
-      "we wait for the LORD, our help and shield",
+      "er ist unser Schild",
+      "he is our shield",
       "de"
-    ],
-    [
-      "Nafshenu chikta lAdonai ezrenu umaginenhu hu",
-      "our soul waits for the LORD; he is our help and shield",
-      "he"
     ]
   ],
   "21": [
     [
-      "Ki vo yismach libenu ki veshem kodsho batachnu",
-      "our heart rejoices in him because we trusted his holy name",
-      "he"
-    ],
-    [
-      "Our heart glad we trust God name",
-      "our hearts are glad because we trust God’s name",
+      "our heart glad for God",
+      "our heart rejoices in God",
       "pcm"
     ],
     [
-      "Ọkàn wa yọ̀ nítorí a gbẹ́kẹ̀lé orúkọ rẹ",
-      "our hearts rejoice because we trust his name",
-      "yo"
+      "ki vo yismach libenu",
+      "for in him our heart rejoices",
+      "he"
     ],
     [
-      "Unsere Herzen jubeln weil wir seinem Namen vertrauen",
-      "our hearts rejoice because we trust his name",
+      "in ihm jubeln wir",
+      "in him we rejoice",
       "de"
+    ],
+    [
+      "a gbẹ́kẹ̀lé orúkọ mímọ́ rẹ",
+      "we trust his holy name",
+      "yo"
     ]
   ],
   "22": [
     [
-      "God mercy cover us as we hope",
-      "God’s mercy covers us as we hope",
+      "God make your mercy cover us",
+      "God, let your mercy cover us",
       "pcm"
     ],
     [
-      "Kí àánú Olúwa wà lórí wa bí a ṣe ń retí",
-      "may the LORD’s mercy be on us as we hope",
+      "yehi chasdekha Adonai aleinu",
+      "let your mercy, LORD, be on us",
+      "he"
+    ],
+    [
+      "gẹ́gẹ́ bí a ṣe ń retí",
+      "according as we hope",
       "yo"
     ],
     [
-      "HERR lass deine Güte auf uns ruhen",
-      "LORD, let your kindness rest on us",
+      "wir hoffen auf dich",
+      "we hope in you",
       "de"
-    ],
-    [
-      "Yehi chasdekha Adonai aleinu kaasher yichalnu lakh",
-      "let your mercy, LORD, be on us as we hope in you",
-      "he"
     ],
     [
       "Bwana rehema zako ziwe juu yetu",
