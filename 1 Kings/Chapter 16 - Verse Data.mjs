@@ -1,5 +1,6 @@
-// Original AdigunBible wording from the owner's saved 1 Kings 16 chapter.
-export default [
+// Source scaffold retained for comparison; the revised, woven draft is exported below.
+import revisions from './Chapter 16 - Woven Revision.mjs';
+const sourceRows = [
   [
     `The LORD's word came to Jehu son of Hanani with a message against Baasha—{{he}}. {{pcm}}; {{yo}}; {{de}}. Hold up, the prophet now speaks into the throne room. {{fr}}.`,
     ['pcm', 'God word reach Jehu now', 'God’s word reached Jehu now'],
@@ -257,3 +258,9 @@ export default [
     ['he', 'Abiram bekhoro uSeguv tzeiro', 'Abiram his firstborn and Segub his youngest'],
   ],
 ];
+
+export default sourceRows.map((row, index) => [
+  revisions[index][0],
+  ...revisions[index].slice(1),
+  ...row.slice(5),
+]);
