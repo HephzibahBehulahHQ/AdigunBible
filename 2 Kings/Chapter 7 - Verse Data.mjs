@@ -1,4 +1,5 @@
 // Original local draft from the owner's saved 2 Kings 7 source.
+import revisions from './Chapter 7 - Woven Revision.mjs';
 const core = {
   promise:[
     ['pcm','God promise food go cheap tomorrow','God promised food would be cheap tomorrow'],
@@ -79,9 +80,15 @@ const verses = [
   ['It recalls the officer’s answer too: even heaven’s windows could not make it happen. Elisha said he would see it but not eat. For real, the warning had also been exact.', 'promise'],
   ['That is what happened: the crowd trampled him at the gate, and he died. Seriously, the chapter closes on the fulfilled word.', 'fulfilled'],
 ];
-export default verses.map(([prose, scene], i) => {
+const sourceRows = verses.map(([prose, scene], i) => {
   const supplement = extra[i + 1];
   if (!core[scene]) throw new Error(`Verse ${i + 1}: unknown scene`);
   return [`${prose.replace(/’/gu, "'")} {{pcm}}; {{yo}}; {{de}}; {{he}}.${supplement ? ` {{${supplement[0]}}}.` : ''}`,
     ...core[scene], ...(supplement ? [[supplement[0], supplement[1], supplement[2]]] : [])];
 });
+if (revisions.length !== sourceRows.length) throw new Error('2 Kings 7 revision count mismatch');
+export default sourceRows.map((row, index) => [
+  revisions[index][0],
+  ...revisions[index].slice(1),
+  ...row.slice(5),
+]);
