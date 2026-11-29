@@ -16,9 +16,21 @@ const rows = [
   row(`Woe is me, {{pcm}}. I sojourn in {{yo}}; {{de}}—Kedar's tents are where I dwell. {{he}}; {{ha}}, {{jam}}.`,
     ['woe be to me', 'woe to me'], ['ilẹ̀ Meṣeki tí mo dé', 'the land of Meshech where I arrived'], ['in Kedars Zelten wohnen', 'live in Kedar’s tents'], ['oyah li ki garti Meshekh shakhanti im oholei Kedar', 'woe to me, for I sojourn in Meshech and dwell in Kedar’s tents'], [['ha', 'ina zaune cikin tantunan Kedar', 'I dwell in Kedar’s tents'], ['jam', 'mi stay far in Meshech', 'I stay far away in Meshech']]),
   row(`My soul has spent too long beside a peace-hater, {{he}}. {{pcm}}; {{yo}}. {{de}}—{{ha}}, {{jam}}. I am worn thin.`,
-    ['my soul live long', 'my soul has lived long'], ['pẹ̀lú ẹni tó kórìíra àlàáfíà', 'with one who hates peace'], ['mit Friedenshassern zusammen wohnen', 'dwell with peace-haters'], ['rabat shakhnah lah nafshi im sone shalom', 'my soul has long dwelt with one who hates peace'], [['ha', 'mai ƙin salama yana kusa', 'one hating peace is near'], ['jam', 'peace haters deh round mi', 'peace-haters are around me']]),
+    ['my soul live long', 'my soul has lived long'], ['pẹ̀lú ẹni tó kórìíra àlàáfíà', 'with one who hates peace'], ['mit einem Friedenshasser zusammen wohnen', 'dwell with one who hates peace'], ['rabat shakhnah lah nafshi im sone shalom', 'my soul has long dwelt with one who hates peace'], [['ha', 'mai ƙin salama yana kusa', 'one hating peace is near'], ['jam', 'peace hater deh round mi', 'a peace-hater is around me']]),
   row(`I am for peace, {{pcm}}. {{he}}—when I speak, {{yo}}, they choose war, {{de}}. {{ha}}; {{jam}}. For real, that is their answer.`,
     ['I dey for peace', 'I am for peace'], ['mo bá wọn sọ̀rọ̀', 'I speak to them'], ['sie wollen nur Krieg', 'they want only war'], ['ani shalom vechi adaber hemmah lamilchamah', 'I am for peace, but when I speak they are for war'], [['ha', 'ni mai son zaman lafiya', 'I love peace'], ['jam', 'dem ready fi war', 'they are ready for war']]),
 ];
+
+const voice = [
+  `When distress boxed me in—{{yo}}—{{pcm}}. The LORD answered, {{he}}, {{de}}, {{ig}}; my {{es}} was {{fr}}.`,
+  `LORD, snatch me out of {{yo}} and {{de}}—{{pcm}}, {{he}}. {{fr}} and {{ig}} keep speaking lies; {{sw}}. Save me.`,
+  `“{{pcm}},” I ask that deceitful tongue, {{fr}}, {{ig}}. “{{he}}?” What judgment is coming—{{yo}}, {{de}}?`,
+  `Here comes the answer: {{pcm}}—{{yo}}, {{fr}}, {{ig}}, {{ha}}—and {{de}}, {{jam}}. {{he}}.`,
+  `I am far from home—{{jam}}—and sorrow weighs on me: {{pcm}}. I stay in {{yo}} and {{de}}, {{ha}}. {{he}}.`,
+  `My soul has stayed far too long {{yo}}—{{he}}. {{pcm}}; {{de}}, {{ha}}, {{jam}}. I am worn thin.`,
+  `{{pcm}}—{{ha}}—but the moment {{yo}}, {{he}}, and {{de}}. {{jam}}; peace is still what I seek.`,
+];
+if (voice.length !== rows.length) throw new Error('Psalm 120 voice length mismatch');
+for (let index = 0; index < rows.length; index++) rows[index].text = voice[index];
 
 writePsalmsDraft(120, rows, 'saved local Chapter 120.txt');

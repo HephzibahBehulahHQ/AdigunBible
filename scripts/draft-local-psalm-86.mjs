@@ -17,7 +17,7 @@ const rows = [
   row(`On my trouble day, {{pcm}}; {{yo}}. {{de}}; {{he}}—I know you answer.`,
     ['I go call you','I will call you'], ['ìwọ yóò dá mi lóhùn','you will answer me'], ['du antwortest mir sicher','you surely answer me'], ['beyom tzarati ekraeka ki taaneni','on my day of trouble I call you because you answer me']),
   row(`Lord, among the gods {{pcm}}; no works {{yo}}. {{de}}; {{he}}—none compares.`,
-    ['nobody be like you','no one is like you'], ['dà bí iṣẹ́ rẹ','are like your works'], ['keine Werke gleichen deinen','no works equal yours'], ['ein kamokha vaElohim Adonai ve-ein kemaaseikha','none among the gods is like you Lord and no works compare with yours']),
+    ['nobody be like you','no one is like you'], ['dà bí iṣẹ́ rẹ','resemble your works'], ['keine Werke gleichen deinen','no works equal yours'], ['ein kamokha vaElohim Adonai ve-ein kemaaseikha','none among the gods is like you Lord and no works compare with yours']),
   row(`All nations you made {{pcm}}; {{yo}}. {{de}}—{{he}}. Your name gets glory from them.`,
     ['go come worship you','will come worship you'], ['yóò yin orúkọ rẹ','will glorify your name'], ['alle Völker beten dich an','all nations worship you'], ['kol goyim asher asita yavo-u veyishtachavu lefaneikha Adonai','all nations you made will come worship before you Lord']),
   row(`You {{pcm}} and do wonders; {{yo}}. {{de}}; {{he}}—God alone.`,
@@ -39,14 +39,14 @@ const rows = [
 ];
 
 const voice = [
-  `LORD, {{pcm}}; {{yo}}—{{de}}. {{he}}, {{fr}}, {{ig}}, {{ha}}, {{jam}}.`,
-  `{{pcm}}—I'm devoted to you; my God, {{yo}} as I trust you. {{de}}—{{he}}, {{fr}}, {{ig}}, {{ha}}, {{jam}}.`,
-  `LORD, {{pcm}}; my cry keeps coming, {{yo}}, {{de}}—{{he}}, {{fr}}, {{ig}}, {{ha}}, {{jam}}.`,
-  `LORD, {{pcm}}; {{yo}}. {{de}}—{{he}}, {{fr}}, {{ig}}, {{ha}}, {{jam}}.`,
+  `LORD, hear the need in this prayer—{{pcm}}. I'm {{yo}}, {{de}}; {{he}}, {{fr}}, {{ig}}, {{ha}}, {{jam}}.`,
+  `Keep this devoted servant safe—{{pcm}}. My God, {{yo}}; my trust stays with you, {{de}}. {{he}}, {{fr}}, {{ig}}, {{ha}}, {{jam}}.`,
+  `LORD, mercy is what I'm asking—{{pcm}}. My cry keeps reaching you, {{yo}}; {{de}}, {{he}}, {{fr}}, {{ig}}, {{ha}}, {{jam}}.`,
+  `LORD, lift this soul into joy—{{pcm}}. I raise it to you, {{yo}}; {{de}}, {{he}}, {{fr}}, {{ig}}, {{ha}}, {{jam}}.`,
   `LORD, you {{pcm}}, ready to forgive and {{yo}} who call on you. {{de}}—{{he}}, {{es}}.`,
   `LORD, {{pcm}}; {{yo}}. {{de}}—{{he}}, {{sw}}.`,
   `When trouble hits, {{pcm}}; {{yo}}, {{de}}—{{he}}.`,
-  `Lord, among the gods {{pcm}}; no work can {{yo}}, {{de}}—{{he}}.`,
+  `Lord, among the gods {{pcm}}; no works {{yo}}. {{de}}—{{he}}.`,
   `Every nation you made {{pcm}} and {{yo}}; {{de}}—{{he}}.`,
   `You {{pcm}} and work wonders; {{yo}}. {{de}}—{{he}}.`,
   `LORD, {{pcm}}; {{yo}}. Draw my heart together to fear your name—{{de}}, {{he}}.`,
@@ -55,7 +55,7 @@ const voice = [
   `God, the proud {{pcm}}; violent people {{yo}}. They never set you before them—{{de}}, {{he}}.`,
   `But you, LORD, {{pcm}} and gracious; {{yo}}, {{de}}—{{he}}.`,
   `Turn toward me and {{pcm}}; {{yo}}. Save your handmaid's son—{{de}}, {{he}}.`,
-  `Show me {{pcm}}; let my haters {{yo}}. You have helped and comforted me—{{de}}, {{he}}.`,
+  `Show me {{pcm}}; let those who hate me {{yo}}. You have helped and comforted me—{{de}}, {{he}}.`,
 ];
 for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
 

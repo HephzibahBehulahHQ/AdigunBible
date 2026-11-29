@@ -27,3 +27,8 @@ This evidence does not mark Psalm 50 editorially complete.
 
 - Reread all 23 saved source verses against emoji-stripped prose and gloss strings. Removed verse 3's unsupported claim that the fire devours “everything in its path”; kept the devouring fire before God and tempest around him. Verse 6 no longer invents a seated posture for God as judge.
 - Regenerated 23/23 ordered verses, 115/115 reader-matched hover phrases; strict audit has zero hard failures and 21 advisory main-prose cue flags. Many short verses still repeat a source clause across several languages and need a natural weaving/native-language pass. Final meaning, voice, live hover/navigation, and rendering gates remain open.
+
+## Independent final-quality follow-up, 29 November 2026
+
+- Read all 23 saved source verses against the emoji-stripped draft. Revised the chapter-local script's narration and divine speech, removing unsupported witness language in verse 4, a flippant opener and closing aside, and several repetitive English tails. The devouring fire, covenant sacrifice, God's direct rebuke, and final salvation promise remain in place.
+- Recompiled 23 ordered verses and 115 hover glosses. Reader-candidate verifier passed all verse/gloss matches and language counts; strict voice audit has zero hard flags and 23 main-prose cue advisories. The spoken joins remain dense and often repeat the same claim across languages, so full natural voice approval is **pending**. Independent native-language/contextual gloss, theological, and live reader rendering checks are **pending**. This is a provisional editorial follow-up, not final approval.

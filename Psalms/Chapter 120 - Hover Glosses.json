@@ -1,14 +1,14 @@
 {
   "1": [
     [
-      "I cry to God",
-      "I cried to God",
-      "pcm"
-    ],
-    [
       "ìpọ́njú tó dì mí mú",
       "distress that trapped me",
       "yo"
+    ],
+    [
+      "I cry to God",
+      "I cried to God",
+      "pcm"
     ],
     [
       "el Adonai batzaratah li karati vayaaneni",
@@ -21,11 +21,6 @@
       "de"
     ],
     [
-      "entendu",
-      "heard",
-      "fr"
-    ],
-    [
       "ọ nụrụ",
       "he heard",
       "ig"
@@ -34,19 +29,14 @@
       "mi clamor",
       "my cry",
       "es"
+    ],
+    [
+      "entendu",
+      "heard",
+      "fr"
     ]
   ],
   "2": [
-    [
-      "save my soul from lies",
-      "save my soul from lies",
-      "pcm"
-    ],
-    [
-      "Adonai hatzilah nafshi misefat sheker milashon remiyah",
-      "LORD, rescue my soul from lying lips and a deceitful tongue",
-      "he"
-    ],
     [
       "ètè tí ń parọ́",
       "lips that lie",
@@ -56,6 +46,16 @@
       "eine trügerische falsche Zunge",
       "a deceitful, lying tongue",
       "de"
+    ],
+    [
+      "save my soul from lies",
+      "save my soul from lies",
+      "pcm"
+    ],
+    [
+      "Adonai hatzilah nafshi misefat sheker milashon remiyah",
+      "LORD, rescue my soul from lying lips and a deceitful tongue",
+      "he"
     ],
     [
       "des lèvres qui mentent",
@@ -80,6 +80,16 @@
       "pcm"
     ],
     [
+      "langue trompeuse",
+      "deceitful tongue",
+      "fr"
+    ],
+    [
+      "ire aghụghọ",
+      "deceitful tongue",
+      "ig"
+    ],
+    [
       "mah yiten lekha umah yosif lakh lashon remiyah",
       "what will be given or added to you, deceitful tongue",
       "he"
@@ -93,38 +103,18 @@
       "was soll dir geschehen",
       "what shall happen to you",
       "de"
-    ],
-    [
-      "langue trompeuse",
-      "deceitful tongue",
-      "fr"
-    ],
-    [
-      "ire aghụghọ",
-      "deceitful tongue",
-      "ig"
     ]
   ],
   "4": [
     [
-      "chitzei gibor shenunim im gachalei retamim",
-      "sharp arrows of a warrior with burning coals of juniper",
-      "he"
+      "sharp arrows dey come",
+      "sharp arrows are coming",
+      "pcm"
     ],
     [
       "ọfà akíkanjú tó mú",
       "the mighty warrior’s arrows",
       "yo"
-    ],
-    [
-      "glühende Kohlen vom Ginster",
-      "glowing coals from juniper",
-      "de"
-    ],
-    [
-      "sharp arrows dey come",
-      "sharp arrows are coming",
-      "pcm"
     ],
     [
       "flèches aiguës",
@@ -142,12 +132,27 @@
       "ha"
     ],
     [
+      "glühende Kohlen vom Ginster",
+      "glowing coals from juniper",
+      "de"
+    ],
+    [
       "hot coal from juniper bush",
       "hot coals from juniper",
       "jam"
+    ],
+    [
+      "chitzei gibor shenunim im gachalei retamim",
+      "sharp arrows of a warrior with burning coals of juniper",
+      "he"
     ]
   ],
   "5": [
+    [
+      "mi stay far in Meshech",
+      "I stay far away in Meshech",
+      "jam"
+    ],
     [
       "woe be to me",
       "woe to me",
@@ -164,22 +169,22 @@
       "de"
     ],
     [
-      "oyah li ki garti Meshekh shakhanti im oholei Kedar",
-      "woe to me, for I sojourn in Meshech and dwell in Kedar’s tents",
-      "he"
-    ],
-    [
       "ina zaune cikin tantunan Kedar",
       "I dwell in Kedar’s tents",
       "ha"
     ],
     [
-      "mi stay far in Meshech",
-      "I stay far away in Meshech",
-      "jam"
+      "oyah li ki garti Meshekh shakhanti im oholei Kedar",
+      "woe to me, for I sojourn in Meshech and dwell in Kedar’s tents",
+      "he"
     ]
   ],
   "6": [
+    [
+      "pẹ̀lú ẹni tó kórìíra àlàáfíà",
+      "with one who hates peace",
+      "yo"
+    ],
     [
       "rabat shakhnah lah nafshi im sone shalom",
       "my soul has long dwelt with one who hates peace",
@@ -191,13 +196,8 @@
       "pcm"
     ],
     [
-      "pẹ̀lú ẹni tó kórìíra àlàáfíà",
-      "with one who hates peace",
-      "yo"
-    ],
-    [
-      "mit Friedenshassern zusammen wohnen",
-      "dwell with peace-haters",
+      "mit einem Friedenshasser zusammen wohnen",
+      "dwell with one who hates peace",
       "de"
     ],
     [
@@ -206,8 +206,8 @@
       "ha"
     ],
     [
-      "peace haters deh round mi",
-      "peace-haters are around me",
+      "peace hater deh round mi",
+      "a peace-hater is around me",
       "jam"
     ]
   ],
@@ -218,9 +218,9 @@
       "pcm"
     ],
     [
-      "ani shalom vechi adaber hemmah lamilchamah",
-      "I am for peace, but when I speak they are for war",
-      "he"
+      "ni mai son zaman lafiya",
+      "I love peace",
+      "ha"
     ],
     [
       "mo bá wọn sọ̀rọ̀",
@@ -228,14 +228,14 @@
       "yo"
     ],
     [
+      "ani shalom vechi adaber hemmah lamilchamah",
+      "I am for peace, but when I speak they are for war",
+      "he"
+    ],
+    [
       "sie wollen nur Krieg",
       "they want only war",
       "de"
-    ],
-    [
-      "ni mai son zaman lafiya",
-      "I love peace",
-      "ha"
     ],
     [
       "dem ready fi war",
