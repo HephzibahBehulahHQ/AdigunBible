@@ -3,8 +3,8 @@ import { writePsalmsDraft } from './draft-local-psalms-common.mjs';
 const rows = [
   { text: `{{he}}—{{pcm}}. {{yo}}, {{de}}. No cap, this is a real cry—{{fr}}; {{ha}}.`, sw: [
     ['pcm', 'faithful people don scarce', 'faithful people have become scarce'],
-    ['yo', 'àwọn olóòótọ́ ń dín kù', 'faithful people are dwindling'],
-    ['de', 'unter Menschen bleibt kaum Treue', 'among humans little faithfulness remains'],
+    ['yo', 'láàárín àwọn ọmọ ènìyàn', 'among the children of humanity'],
+    ['de', 'die Gottesfürchtigen fehlen überall', 'the godly are missing everywhere'],
     ['he', 'Hoshiah Adonai ki gamar chasid', 'save, LORD, for the godly one is gone'],
     ['fr', 'les fidèles disparaissent parmi les hommes', 'the faithful disappear among people'],
     ['ha', 'masu aminci sun ragu cikin mutane', 'faithful people have dwindled among people'],
@@ -18,7 +18,7 @@ const rows = [
     ['jam', 'Dem lips sweet but heart split', 'their lips flatter but their heart is divided'],
   ] },
   { text: `{{he}}—{{pcm}}. {{yo}}; {{de}}. No cap, {{fr}}; {{jam}}—pride gets no free pass.`, sw: [
-    ['pcm', 'God cut dem smooth lips', 'God, cut off their flattering lips'],
+    ['pcm', 'smooth mouth no go dodge judgment', 'flattering mouths will not escape judgment'],
     ['yo', 'ahọ́n ń sọ ohun ńlá', 'the tongue speaks great things'],
     ['de', 'ihre Zungen prahlen maßlos', 'their tongues boast without restraint'],
     ['he', 'yakhret Adonai kol siftei chalakot', 'may the LORD cut off all flattering lips'],
@@ -33,8 +33,8 @@ const rows = [
     ['ig', 'Egbugbere ọnụ anyị bụ nke anyị', 'our lips belong to us'],
     ['ha', 'wa zai zama ubangiji a kanmu', 'who will be lord over us'],
   ] },
-  { text: `The LORD says, “{{he}}—{{pcm}}. Now {{yo}}; {{de}}.” Hear his promise, for real—{{fr}}; {{jam}}.`, sw: [
-    ['pcm', 'poor dey cry out now', 'the poor are crying out now'],
+  { text: `{{he}}—{{pcm}}. Then the LORD says, “Now {{yo}}; {{de}}.” Hear his promise, for real—{{fr}}; {{jam}}.`, sw: [
+    ['pcm', 'oppressor dey sneer at dem', 'the oppressor sneers at them'],
     ['yo', 'èmi yóò dìde fún aláìní', 'I will rise for the needy'],
     ['de', 'ich bringe sie in Sicherheit', 'I will bring them into safety'],
     ['he', 'mishod aniyim meanqat evyonim', 'because the poor are oppressed and the needy groan'],
@@ -50,19 +50,19 @@ const rows = [
     ['ha', 'kalmomin Ubangiji tsarkakakku ne kamar azurfa', 'the LORD’s words are pure like silver'],
   ] },
   { text: `{{he}}—{{pcm}}. {{yo}}, {{de}}. For real, your protection stays: {{fr}}; {{ha}}; {{es}}.`, sw: [
-    ['pcm', 'God go keep dem safe', 'God will keep them safe'],
+    ['pcm', 'your protection dey surround dem', 'your protection surrounds them'],
     ['yo', 'kúrò lọ́wọ́ ìran yìí', 'away from this generation'],
-    ['de', 'du beschützt sie für immer', 'you protect them forever'],
+    ['de', 'für immer und ewig', 'for ever and ever'],
     ['he', 'atah Adonai tishmerem titzrenu', 'you, LORD, keep and preserve them'],
     ['fr', 'tu les garderas pour toujours', 'you will guard them forever'],
     ['ha', 'za ka kiyaye su har abada', 'you will protect them forever'],
     ['es', 'los guardarás para siempre', 'you will keep them forever'],
   ] },
-  { text: `{{pcm}}—{{he}}. {{yo}}; {{de}}. That upside-down scene is not it, for real—{{ig}}; {{jam}}; {{sw}}.`, sw: [
-    ['pcm', 'wicked dey waka everywhere', 'the wicked roam everywhere'],
-    ['yo', 'ẹni búburú ń ga lárin ènìyàn', 'the vile are exalted among people'],
-    ['de', 'das Niedrige wird geehrt', 'vileness is honored'],
-    ['he', 'saviv reshaim yithalakhun kerum', 'the wicked walk around while vileness rises'],
+  { text: `{{he}}—{{pcm}}. {{yo}} {{de}}. That upside-down scene is not it, for real—{{ig}}; {{jam}}; {{sw}}.`, sw: [
+    ['pcm', 'all sides don fill with dem', 'every side is filled with them'],
+    ['yo', 'àwọn ènìyàn búburú jù lọ', 'the vilest people'],
+    ['de', 'werden unter Menschen hoch erhoben', 'are raised high among people'],
+    ['he', 'saviv reshaim yithalakhun Adonai', 'wicked people walk all around, LORD'],
     ['ig', 'Ndị ajọ omume na-agagharị ebe niile', 'the wicked move around everywhere'],
     ['jam', 'Wicked people roam all bout', 'wicked people roam all around'],
     ['sw', 'waovu wanazunguka kila upande', 'the wicked walk around every side'],
