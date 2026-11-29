@@ -1,0 +1,8 @@
+# 2 Chronicles 13 — provisional local chapter evidence
+
+- Saved source: `Chapter 13.txt`, 22 verses. Draft covers verses 1–22 in order.
+- Local artifacts: `Chapter 13 - Verse Data.mjs`, `Chapter 13 - Working Draft.md`, `Chapter 13 - AdigunBible local draft.txt`, and `Chapter 13 - Hover Glosses.json`.
+- `node --check` passed. Local draft and compiler produced 22 verses and 111 hover glosses. Strict voice heuristic reported no parallel wording, repeated core glosses, overused core phrases, or excess sparkle. It flagged verse 17's sober prose for manual review; its tone remains deliberate because the verse reports 500,000 deaths.
+- Reader candidate check passed: 22 verses, all 111 hover glosses matched, zero inline script parse failures. Per-language glosses: pcm 22, yo 22, de 22, he 22, fr 6, ig 5, ha 5, jam 5, es 1, sw 1.
+- Every undecorated verse was read against the saved source. Abijah's claims in verses 4–12 remain attributed to his speech; the ambush and Judah's cry retain sequence; verse 17 states the 500,000 deaths without a joke. Corrections before final compile: v3 Pidgin number completed, v7 removed metatext, v9 clarified priestly appointment, v13 removed an unsupported timing claim, v16 removed unsupported pursuit, v17 removed metatext and uncertain Yoruba numeric claim.
+- Pending before final approval: independent native-language and theological/editorial review, full voice judgment, visual hover/rendering and navigation verification in the reader, branch/PR review, and live deployment verification. This is a provisional local draft, not a complete or released chapter.

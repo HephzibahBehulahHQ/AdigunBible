@@ -1,0 +1,916 @@
+{
+  "1": [
+    [
+      "Moab Ammon come fight Judah",
+      "Moab and Ammon came to fight Judah",
+      "pcm"
+    ],
+    [
+      "Móábù àti Ámónì wá jà",
+      "Moab and Ammon came to fight",
+      "yo"
+    ],
+    [
+      "Moab und Ammon zogen heran",
+      "Moab and Ammon approached",
+      "de"
+    ],
+    [
+      "Moav veAmon bau lamilchama",
+      "Moab and Ammon came to war",
+      "he"
+    ],
+    [
+      "Moab et Ammon avancèrent",
+      "Moab and Ammon advanced",
+      "fr"
+    ]
+  ],
+  "2": [
+    [
+      "big army dey for Engedi",
+      "a large army was at En-gedi",
+      "pcm"
+    ],
+    [
+      "ogun ńlá wà ní Ẹngédì",
+      "a large army was at En-gedi",
+      "yo"
+    ],
+    [
+      "ein großes Heer stand bei En Gedi",
+      "a large army was at En-gedi",
+      "de"
+    ],
+    [
+      "hamon rav ba el Ein Gedi",
+      "a great multitude came to En-gedi",
+      "he"
+    ],
+    [
+      "une grande armée approche",
+      "a great army approaches",
+      "fr"
+    ]
+  ],
+  "3": [
+    [
+      "king fear call Judah fast",
+      "the king feared and called Judah to fast",
+      "pcm"
+    ],
+    [
+      "ọba bẹ̀rù ó pe Júdà sí àwẹ̀",
+      "the king feared and called Judah to fasting",
+      "yo"
+    ],
+    [
+      "Joschafat rief ganz Juda zum Fasten",
+      "Jehoshaphat called all Judah to fast",
+      "de"
+    ],
+    [
+      "Yehoshafat kara tzom al Yehuda",
+      "Jehoshaphat proclaimed a fast over Judah",
+      "he"
+    ],
+    [
+      "il proclama un jeûne",
+      "he proclaimed a fast",
+      "fr"
+    ]
+  ],
+  "4": [
+    [
+      "all Judah towns seek God",
+      "all Judah’s towns sought God",
+      "pcm"
+    ],
+    [
+      "gbogbo ìlú Júdà wá Ọlọ́run",
+      "all Judah’s towns sought God",
+      "yo"
+    ],
+    [
+      "Menschen kamen aus allen Städten",
+      "people came from all the towns",
+      "de"
+    ],
+    [
+      "mi kol arei Yehuda bau lidrosh",
+      "from all Judah’s towns they came to seek",
+      "he"
+    ],
+    [
+      "toutes les villes vinrent prier",
+      "all the towns came to pray",
+      "fr"
+    ]
+  ],
+  "5": [
+    [
+      "king stand before God house",
+      "the king stood before God’s house",
+      "pcm"
+    ],
+    [
+      "ọba dúró ní ilé Ọlọ́run",
+      "the king stood in God’s house",
+      "yo"
+    ],
+    [
+      "er stand vor dem neuen Vorhof",
+      "he stood before the new court",
+      "de"
+    ],
+    [
+      "Yehoshafat amad lifnei hachatzer hachadasha",
+      "Jehoshaphat stood before the new court",
+      "he"
+    ],
+    [
+      "eze guzoro n’ụlọ Chineke",
+      "the king stood in God’s house",
+      "ig"
+    ]
+  ],
+  "6": [
+    [
+      "God rule every kingdom now",
+      "God rules every kingdom now",
+      "pcm"
+    ],
+    [
+      "Ọlọ́run ń ṣàkóso gbogbo ìjọba",
+      "God rules every kingdom",
+      "yo"
+    ],
+    [
+      "niemand kann dir widerstehen",
+      "no one can withstand you",
+      "de"
+    ],
+    [
+      "ata moshel bechol mamlechot hagoyim",
+      "you rule over all nations’ kingdoms",
+      "he"
+    ],
+    [
+      "ike niile dị n’aka gị",
+      "all power is in your hand",
+      "ig"
+    ]
+  ],
+  "7": [
+    [
+      "you give Abraham children land",
+      "you gave Abraham’s descendants the land",
+      "pcm"
+    ],
+    [
+      "o fún ọmọ Ábúráhámù ní ilẹ̀",
+      "you gave Abraham’s descendants the land",
+      "yo"
+    ],
+    [
+      "du gabst Abrahams Nachkommen das Land",
+      "you gave Abraham’s descendants the land",
+      "de"
+    ],
+    [
+      "natata lezera Avraham ohavcha",
+      "you gave it to the offspring of Abraham your friend",
+      "he"
+    ],
+    [
+      "i nyere ụmụ Abraham ala",
+      "you gave Abraham’s children the land",
+      "ig"
+    ]
+  ],
+  "8": [
+    [
+      "dem build God house here",
+      "they built God’s house here",
+      "pcm"
+    ],
+    [
+      "wọ́n kọ́ ilé Ọlọ́run níbí",
+      "they built God’s house here",
+      "yo"
+    ],
+    [
+      "sie bauten hier dein Heiligtum",
+      "they built your sanctuary here",
+      "de"
+    ],
+    [
+      "banu lekha mikdash leshimcha",
+      "they built you a sanctuary for your name",
+      "he"
+    ],
+    [
+      "ha wuru ebe nsọ ebe a",
+      "they built a sanctuary here",
+      "ig"
+    ]
+  ],
+  "9": [
+    [
+      "we cry God go hear us",
+      "we cry and God will hear us",
+      "pcm"
+    ],
+    [
+      "a ké Ọlọ́run yóò gbọ́ wa",
+      "we cry and God will hear us",
+      "yo"
+    ],
+    [
+      "du wirst hören und helfen",
+      "you will hear and help",
+      "de"
+    ],
+    [
+      "ata tishma vetoshia betzarateinu",
+      "you will hear and save in our distress",
+      "he"
+    ],
+    [
+      "za ka ji ka taimaka",
+      "you will hear and help",
+      "ha"
+    ]
+  ],
+  "10": [
+    [
+      "God stop Israel attack dem",
+      "God stopped Israel from attacking them",
+      "pcm"
+    ],
+    [
+      "Ọlọ́run kò jẹ́ ká kọlu wọn",
+      "God did not let us attack them",
+      "yo"
+    ],
+    [
+      "Israel griff sie damals nicht an",
+      "Israel did not attack them then",
+      "de"
+    ],
+    [
+      "lo netata leYisrael lehashmidam",
+      "you did not allow Israel to destroy them",
+      "he"
+    ],
+    [
+      "Israila ba ta kai musu hari",
+      "Israel did not attack them",
+      "ha"
+    ]
+  ],
+  "11": [
+    [
+      "dem wan drive us from land",
+      "they want to drive us from the land",
+      "pcm"
+    ],
+    [
+      "wọ́n fẹ́ lé wa kúrò ní ilẹ̀",
+      "they want to drive us from the land",
+      "yo"
+    ],
+    [
+      "sie wollen uns aus deinem Land vertreiben",
+      "they want to drive us from your land",
+      "de"
+    ],
+    [
+      "legarsheinu meyirushatecha asher natata",
+      "to expel us from your inheritance which you gave",
+      "he"
+    ],
+    [
+      "suna so su kore mu",
+      "they want to drive us away",
+      "ha"
+    ]
+  ],
+  "12": [
+    [
+      "we no know wetin do",
+      "we do not know what to do",
+      "pcm"
+    ],
+    [
+      "a kò mọ ohun tá a ṣe",
+      "we do not know what to do",
+      "yo"
+    ],
+    [
+      "unsere Augen richten sich auf dich",
+      "our eyes are fixed on you",
+      "de"
+    ],
+    [
+      "eineinu alecha velo neda mah naaseh",
+      "our eyes are on you and we do not know what to do",
+      "he"
+    ],
+    [
+      "idanunmu suna gare ka",
+      "our eyes are on you",
+      "ha"
+    ]
+  ],
+  "13": [
+    [
+      "families stand before God together",
+      "families stood before God together",
+      "pcm"
+    ],
+    [
+      "ìdílé dúró níwájú Ọlọ́run",
+      "families stood before God",
+      "yo"
+    ],
+    [
+      "Familien standen vor dem HERRN",
+      "families stood before the LORD",
+      "de"
+    ],
+    [
+      "kol Yehuda amdu lifnei Adonai",
+      "all Judah stood before the LORD",
+      "he"
+    ],
+    [
+      "pickney an family stand deh",
+      "children and family stood there",
+      "jam"
+    ]
+  ],
+  "14": [
+    [
+      "God Spirit come upon Jahaziel",
+      "God’s Spirit came upon Jahaziel",
+      "pcm"
+    ],
+    [
+      "Ẹ̀mí Ọlọ́run wá sórí Jahásíẹ́lì",
+      "God’s Spirit came upon Jahaziel",
+      "yo"
+    ],
+    [
+      "Gottes Geist kam auf Jahasiel",
+      "God’s Spirit came upon Jahaziel",
+      "de"
+    ],
+    [
+      "ruach Adonai hayta al Yachaziel",
+      "the LORD’s Spirit came upon Jahaziel",
+      "he"
+    ],
+    [
+      "God Spirit reach Jahaziel deh",
+      "God’s Spirit reached Jahaziel there",
+      "jam"
+    ]
+  ],
+  "15": [
+    [
+      "battle na God own now",
+      "the battle belongs to God now",
+      "pcm"
+    ],
+    [
+      "ogun náà jẹ́ ti Ọlọ́run",
+      "the battle belongs to God",
+      "yo"
+    ],
+    [
+      "der Kampf gehört eurem Gott",
+      "the battle belongs to your God",
+      "de"
+    ],
+    [
+      "hamilchama leElohim velo lachem",
+      "the battle is God’s and not yours",
+      "he"
+    ],
+    [
+      "di battle belong to God",
+      "the battle belongs to God",
+      "jam"
+    ]
+  ],
+  "16": [
+    [
+      "tomorrow go down meet dem",
+      "tomorrow go down to meet them",
+      "pcm"
+    ],
+    [
+      "lọ̀la ẹ sọ̀kalẹ̀ lọ bá wọn",
+      "tomorrow go down to meet them",
+      "yo"
+    ],
+    [
+      "morgen findet ihr sie beim Bach",
+      "tomorrow you will find them by the brook",
+      "de"
+    ],
+    [
+      "machar redu aleihem bemaleh Tzitz",
+      "tomorrow go down against them by the ascent of Ziz",
+      "he"
+    ],
+    [
+      "tomorrow unnu go down deh",
+      "tomorrow you all go down there",
+      "jam"
+    ]
+  ],
+  "17": [
+    [
+      "stand firm God go save",
+      "stand firm and God will save",
+      "pcm"
+    ],
+    [
+      "ẹ dúró ṣinṣin Ọlọ́run yóò gbà",
+      "stand firm and God will save",
+      "yo"
+    ],
+    [
+      "steht fest und seht Gottes Rettung",
+      "stand firm and see God’s salvation",
+      "de"
+    ],
+    [
+      "hityatzvu reu et yeshuat Adonai",
+      "take your stand and see the LORD’s salvation",
+      "he"
+    ],
+    [
+      "el Señor estará con ustedes",
+      "the Lord will be with you",
+      "es"
+    ],
+    [
+      "Bwana atakuwa pamoja nanyi",
+      "the Lord will be with you",
+      "sw"
+    ]
+  ],
+  "18": [
+    [
+      "king bow face touch ground",
+      "the king bowed with his face to the ground",
+      "pcm"
+    ],
+    [
+      "ọba tẹrí ba dé ilẹ̀",
+      "the king bowed to the ground",
+      "yo"
+    ],
+    [
+      "alle warfen sich vor Gott nieder",
+      "all fell down before God",
+      "de"
+    ],
+    [
+      "Yehoshafat kad leapo artza",
+      "Jehoshaphat bowed with his face to the ground",
+      "he"
+    ]
+  ],
+  "19": [
+    [
+      "Levites praise God loud loud",
+      "Levites praised God very loudly",
+      "pcm"
+    ],
+    [
+      "àwọn Léfì yin Ọlọ́run sókè",
+      "the Levites praised God loudly",
+      "yo"
+    ],
+    [
+      "Leviten lobten Gott mit lauter Stimme",
+      "Levites praised God with a loud voice",
+      "de"
+    ],
+    [
+      "haleviyim hillelu et Adonai bekol gadol",
+      "the Levites praised the LORD with a loud voice",
+      "he"
+    ]
+  ],
+  "20": [
+    [
+      "trust God you go stand",
+      "trust God and you will stand",
+      "pcm"
+    ],
+    [
+      "ẹ gbẹ́kẹ̀lé Ọlọ́run ẹ ó dúró",
+      "trust God and you will stand",
+      "yo"
+    ],
+    [
+      "glaubt Gott und ihr steht fest",
+      "trust God and you will stand firm",
+      "de"
+    ],
+    [
+      "haaminu baAdonai Eloheichem vetamenu",
+      "trust the LORD your God and be established",
+      "he"
+    ]
+  ],
+  "21": [
+    [
+      "singers go before army praising",
+      "singers went before the army praising",
+      "pcm"
+    ],
+    [
+      "àwọn akọrin lọ ṣáájú ogun",
+      "the singers went before the army",
+      "yo"
+    ],
+    [
+      "Sänger gingen vor dem Heer",
+      "singers went before the army",
+      "de"
+    ],
+    [
+      "hamehallelim holchim lifnei hachalutz",
+      "those praising walked before the army",
+      "he"
+    ]
+  ],
+  "22": [
+    [
+      "God set ambush while dem sing",
+      "God set ambushes while they sang",
+      "pcm"
+    ],
+    [
+      "Ọlọ́run ṣe ìbúba nígbà orin",
+      "God set an ambush during the singing",
+      "yo"
+    ],
+    [
+      "der HERR legte Hinterhalte während Gesang",
+      "the LORD set ambushes during song",
+      "de"
+    ],
+    [
+      "Adonai natan mearevim al Amon Moav",
+      "the LORD set ambushes against Ammon and Moab",
+      "he"
+    ]
+  ],
+  "23": [
+    [
+      "Ammon Moab turn on Seir",
+      "Ammon and Moab turned on Seir",
+      "pcm"
+    ],
+    [
+      "Ámónì àti Móábù kọlu Sẹ́írì",
+      "Ammon and Moab attacked Seir",
+      "yo"
+    ],
+    [
+      "Ammon und Moab griffen Seir an",
+      "Ammon and Moab attacked Seir",
+      "de"
+    ],
+    [
+      "Amon uMoav hishchitu et Seir",
+      "Ammon and Moab destroyed Seir",
+      "he"
+    ]
+  ],
+  "24": [
+    [
+      "dem see bodies all over ground",
+      "they saw bodies all over the ground",
+      "pcm"
+    ],
+    [
+      "wọ́n rí òkú ká ilẹ̀",
+      "they saw bodies across the ground",
+      "yo"
+    ],
+    [
+      "niemand war dem Tod entkommen",
+      "no one had escaped death",
+      "de"
+    ],
+    [
+      "pagreihem noflim artza ein peleta",
+      "their bodies had fallen to the ground with no escape",
+      "he"
+    ]
+  ],
+  "25": [
+    [
+      "dem gather spoil three days",
+      "they gathered spoil for three days",
+      "pcm"
+    ],
+    [
+      "wọ́n kó ẹrù fún ọjọ́ mẹ́ta",
+      "they gathered goods for three days",
+      "yo"
+    ],
+    [
+      "drei Tage sammelten sie Beute",
+      "they gathered spoil for three days",
+      "de"
+    ],
+    [
+      "shlosha yamim bozzu et hashalal",
+      "they gathered the spoil for three days",
+      "he"
+    ]
+  ],
+  "26": [
+    [
+      "day four dem bless God",
+      "on day four they blessed God",
+      "pcm"
+    ],
+    [
+      "ọjọ́ kẹrin wọ́n yin Ọlọ́run",
+      "on the fourth day they praised God",
+      "yo"
+    ],
+    [
+      "am vierten Tag priesen sie Gott",
+      "on the fourth day they praised God",
+      "de"
+    ],
+    [
+      "bayom harevii berchu et Adonai",
+      "on the fourth day they blessed the LORD",
+      "he"
+    ]
+  ],
+  "27": [
+    [
+      "dem return Jerusalem with joy",
+      "they returned to Jerusalem with joy",
+      "pcm"
+    ],
+    [
+      "wọ́n padà sí Jerúsálẹ́mù pẹ̀lú ayọ̀",
+      "they returned to Jerusalem with joy",
+      "yo"
+    ],
+    [
+      "Joschafat führte sie fröhlich zurück",
+      "Jehoshaphat led them back joyfully",
+      "de"
+    ],
+    [
+      "Yehoshafat rosham shavu besimcha",
+      "Jehoshaphat at their head they returned with joy",
+      "he"
+    ]
+  ],
+  "28": [
+    [
+      "dem reach God house with music",
+      "they reached God’s house with music",
+      "pcm"
+    ],
+    [
+      "wọ́n dé ilé Ọlọ́run pẹ̀lú orin",
+      "they came to God’s house with music",
+      "yo"
+    ],
+    [
+      "Harfen und Trompeten begleiteten sie",
+      "harps and trumpets accompanied them",
+      "de"
+    ],
+    [
+      "bau lebeit Adonai bachatzotzrot",
+      "they came to the LORD’s house with trumpets",
+      "he"
+    ]
+  ],
+  "29": [
+    [
+      "neighbor kings fear God now",
+      "neighboring kings feared God now",
+      "pcm"
+    ],
+    [
+      "àwọn ọba aládùúgbò bẹ̀rù Ọlọ́run",
+      "neighboring kings feared God",
+      "yo"
+    ],
+    [
+      "Nachbarreiche fürchteten Israels Gott",
+      "neighboring kingdoms feared Israel’s God",
+      "de"
+    ],
+    [
+      "pachad Elohim al kol hamamlachot",
+      "fear of God fell on all the kingdoms",
+      "he"
+    ]
+  ],
+  "30": [
+    [
+      "God give king rest all round",
+      "God gave the king rest all around",
+      "pcm"
+    ],
+    [
+      "Ọlọ́run fún ọba ní ìsinmi",
+      "God gave the king rest",
+      "yo"
+    ],
+    [
+      "Gott gab ihm ringsum Ruhe",
+      "God gave him rest all around",
+      "de"
+    ],
+    [
+      "Elohav heniach lo misaviv",
+      "his God gave him rest all around",
+      "he"
+    ]
+  ],
+  "31": [
+    [
+      "king reign twenty five years",
+      "the king reigned twenty-five years",
+      "pcm"
+    ],
+    [
+      "ọba jọba fún ọdún mẹ́ẹ̀dọ́gbọ̀n",
+      "the king reigned twenty-five years",
+      "yo"
+    ],
+    [
+      "seine Mutter hieß Asuba",
+      "his mother was named Azubah",
+      "de"
+    ],
+    [
+      "Azuvah bat Shilchi imo",
+      "his mother was Azubah daughter of Shilhi",
+      "he"
+    ]
+  ],
+  "32": [
+    [
+      "him follow Asa good path",
+      "he followed Asa’s good path",
+      "pcm"
+    ],
+    [
+      "ó tẹ̀lé ọ̀nà rere Ásà",
+      "he followed Asa’s good path",
+      "yo"
+    ],
+    [
+      "er folgte dem Weg seines Vaters",
+      "he followed his father’s way",
+      "de"
+    ],
+    [
+      "halach bederekh Asa aviv",
+      "he walked in his father Asa’s way",
+      "he"
+    ]
+  ],
+  "33": [
+    [
+      "high places still dey there",
+      "the high places still remained there",
+      "pcm"
+    ],
+    [
+      "àwọn ibi gíga ṣì wà",
+      "the high places still remained",
+      "yo"
+    ],
+    [
+      "die Höhen blieben noch bestehen",
+      "the high places still remained",
+      "de"
+    ],
+    [
+      "habamot lo saru mehaaretz",
+      "the high places were not removed from the land",
+      "he"
+    ]
+  ],
+  "34": [
+    [
+      "Jehu write king other deeds",
+      "Jehu wrote the king’s other deeds",
+      "pcm"
+    ],
+    [
+      "Jéhù kọ ìṣe ọba sílẹ̀",
+      "Jehu recorded the king’s acts",
+      "yo"
+    ],
+    [
+      "Jehus Bericht nennt weitere Taten",
+      "Jehu’s account names further deeds",
+      "de"
+    ],
+    [
+      "divrei Yehoshafat ketuvim bedivrei Yehu",
+      "Jehoshaphat’s acts are written in Jehu’s account",
+      "he"
+    ]
+  ],
+  "35": [
+    [
+      "Jehoshaphat join wicked Ahaziah",
+      "Jehoshaphat joined wicked Ahaziah",
+      "pcm"
+    ],
+    [
+      "Jẹhóṣáfátì dara pọ̀ mọ́ Áhásáyà",
+      "Jehoshaphat joined Ahaziah",
+      "yo"
+    ],
+    [
+      "Ahasja handelte sehr böse",
+      "Ahaziah acted very wickedly",
+      "de"
+    ],
+    [
+      "Yehoshafat hitchaber im Achazyahu",
+      "Jehoshaphat allied with Ahaziah",
+      "he"
+    ]
+  ],
+  "36": [
+    [
+      "dem build ships for Tarshish",
+      "they built ships for Tarshish",
+      "pcm"
+    ],
+    [
+      "wọ́n kọ́ ọkọ̀ ojú omi",
+      "they built ships",
+      "yo"
+    ],
+    [
+      "Schiffe entstanden in Ezjon Geber",
+      "ships were built in Ezion-geber",
+      "de"
+    ],
+    [
+      "asu oniyot baEtzion Gever",
+      "they made ships at Ezion-geber",
+      "he"
+    ]
+  ],
+  "37": [
+    [
+      "God break ships dem no sail",
+      "God broke the ships so they could not sail",
+      "pcm"
+    ],
+    [
+      "Ọlọ́run fọ ọkọ̀ wọn lulẹ̀",
+      "God broke their ships apart",
+      "yo"
+    ],
+    [
+      "die Schiffe konnten nicht fahren",
+      "the ships could not sail",
+      "de"
+    ],
+    [
+      "nishberu haoniyot velo yachlu lalechet",
+      "the ships broke and could not go",
+      "he"
+    ],
+    [
+      "los barcos quedaron destrozados",
+      "the ships were wrecked",
+      "es"
+    ],
+    [
+      "meli zilivunjika kabla ya safari",
+      "the ships broke before the voyage",
+      "sw"
+    ]
+  ]
+}

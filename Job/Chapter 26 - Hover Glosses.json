@@ -1,0 +1,400 @@
+{
+  "1": [
+    [
+      "Job answer am like this",
+      "Nigerian Pidgin: Job replied.",
+      "pcm"
+    ],
+    [
+      "Jóòbù dá a lóhùn báyìí",
+      "Yoruba: Job replied.",
+      "yo"
+    ],
+    [
+      "Hiob antwortete ihm darauf",
+      "German: Job replied.",
+      "de"
+    ],
+    [
+      "Iyov anah vayomar lo",
+      "Hebrew: Job replied.",
+      "he"
+    ],
+    [
+      "Job lui répondit ainsi",
+      "French: Job replied.",
+      "fr"
+    ]
+  ],
+  "2": [
+    [
+      "you no help weak person",
+      "Nigerian Pidgin: Job sarcastically says his friend failed to help the weak.",
+      "pcm"
+    ],
+    [
+      "ẹ kò ran aláìlera lọ́wọ́",
+      "Yoruba: Job sarcastically says his friend failed to help the weak.",
+      "yo"
+    ],
+    [
+      "Du hilfst den Schwachen nicht",
+      "German: Job sarcastically says his friend failed to help the weak.",
+      "de"
+    ],
+    [
+      "lo azarta et chasar koach",
+      "Hebrew: Job sarcastically says his friend failed to help the weak.",
+      "he"
+    ],
+    [
+      "tu aides peu le faible",
+      "French: Job sarcastically says his friend failed to help the weak.",
+      "fr"
+    ]
+  ],
+  "3": [
+    [
+      "your advice no help me",
+      "Nigerian Pidgin: Job sarcastically criticizes his friend’s counsel.",
+      "pcm"
+    ],
+    [
+      "ìmọ̀ràn rẹ kò ràn mí lọ́wọ́",
+      "Yoruba: Job sarcastically criticizes his friend’s counsel.",
+      "yo"
+    ],
+    [
+      "Dein Rat hilft mir nicht",
+      "German: Job sarcastically criticizes his friend’s counsel.",
+      "de"
+    ],
+    [
+      "etzatcha lo hoilah li",
+      "Hebrew: Job sarcastically criticizes his friend’s counsel.",
+      "he"
+    ],
+    [
+      "ton conseil ne sert guère",
+      "French: Job sarcastically criticizes his friend’s counsel.",
+      "fr"
+    ]
+  ],
+  "4": [
+    [
+      "whose spirit give you words",
+      "Nigerian Pidgin: Job asks whose spirit was behind his friend’s words.",
+      "pcm"
+    ],
+    [
+      "ẹ̀mí ta ló fún ọ ní ọ̀rọ̀",
+      "Yoruba: Job asks whose spirit was behind his friend’s words.",
+      "yo"
+    ],
+    [
+      "Wessen Geist gab dir Worte",
+      "German: Job asks whose spirit was behind his friend’s words.",
+      "de"
+    ],
+    [
+      "ruach mi yatzah mimecha",
+      "Hebrew: Job asks whose spirit was behind his friend’s words.",
+      "he"
+    ],
+    [
+      "quel esprit parle par toi",
+      "French: Job asks whose spirit was behind his friend’s words.",
+      "fr"
+    ]
+  ],
+  "5": [
+    [
+      "dead beneath water dey shake",
+      "Nigerian Pidgin: The dead and dwellers beneath the waters tremble.",
+      "pcm"
+    ],
+    [
+      "àwọn òkú lábẹ́ omi mì",
+      "Yoruba: The dead and dwellers beneath the waters tremble.",
+      "yo"
+    ],
+    [
+      "Die Toten unter Wasser beben",
+      "German: The dead and dwellers beneath the waters tremble.",
+      "de"
+    ],
+    [
+      "refaim mitachat mayim yachilu",
+      "Hebrew: The dead and dwellers beneath the waters tremble.",
+      "he"
+    ],
+    [
+      "ndị nwụrụ n’okpuru mmiri maa jijiji",
+      "Igbo: The dead and dwellers beneath the waters tremble.",
+      "ig"
+    ]
+  ],
+  "6": [
+    [
+      "grave no hide from God",
+      "Nigerian Pidgin: Sheol and destruction are uncovered before God.",
+      "pcm"
+    ],
+    [
+      "ibojì kò fara pamọ́ fún Ọlọ́run",
+      "Yoruba: Sheol and destruction are uncovered before God.",
+      "yo"
+    ],
+    [
+      "Das Totenreich liegt offen vor Gott",
+      "German: Sheol and destruction are uncovered before God.",
+      "de"
+    ],
+    [
+      "Sheol arum negdo avadon",
+      "Hebrew: Sheol and destruction are uncovered before God.",
+      "he"
+    ],
+    [
+      "ala ndị nwụrụ anwụ gheere Chineke",
+      "Igbo: Sheol and destruction are uncovered before God.",
+      "ig"
+    ]
+  ],
+  "7": [
+    [
+      "God hang earth for nothing",
+      "Nigerian Pidgin: God spreads the north and suspends the earth.",
+      "pcm"
+    ],
+    [
+      "Ọlọ́run so ilẹ̀ ayé lórí òfo",
+      "Yoruba: God spreads the north and suspends the earth.",
+      "yo"
+    ],
+    [
+      "Gott hängt die Erde ins Nichts",
+      "German: God spreads the north and suspends the earth.",
+      "de"
+    ],
+    [
+      "toleh eretz al belimah",
+      "Hebrew: God spreads the north and suspends the earth.",
+      "he"
+    ],
+    [
+      "Chineke kwụgidere ụwa n’efu",
+      "Igbo: God spreads the north and suspends the earth.",
+      "ig"
+    ]
+  ],
+  "8": [
+    [
+      "God hold water for cloud",
+      "Nigerian Pidgin: God holds water in clouds without their tearing.",
+      "pcm"
+    ],
+    [
+      "Ọlọ́run di omi mọ́ àwọsánmọ̀",
+      "Yoruba: God holds water in clouds without their tearing.",
+      "yo"
+    ],
+    [
+      "Gott hält Wasser in Wolken",
+      "German: God holds water in clouds without their tearing.",
+      "de"
+    ],
+    [
+      "tzorer mayim beavav sham",
+      "Hebrew: God holds water in clouds without their tearing.",
+      "he"
+    ],
+    [
+      "Chineke jidere mmiri n’igwe ojii",
+      "Igbo: God holds water in clouds without their tearing.",
+      "ig"
+    ]
+  ],
+  "9": [
+    [
+      "God cover throne with cloud",
+      "Nigerian Pidgin: God hides his throne behind cloud.",
+      "pcm"
+    ],
+    [
+      "Ọlọ́run bo ìtẹ́ rẹ̀ ní àwọsánmọ̀",
+      "Yoruba: God hides his throne behind cloud.",
+      "yo"
+    ],
+    [
+      "Gott verhüllt seinen Thron",
+      "German: God hides his throne behind cloud.",
+      "de"
+    ],
+    [
+      "achaz pnei kisseh beanan",
+      "Hebrew: God hides his throne behind cloud.",
+      "he"
+    ],
+    [
+      "Allah ya rufe kursiyinsa da gajimare",
+      "Hausa: God hides his throne behind cloud.",
+      "ha"
+    ]
+  ],
+  "10": [
+    [
+      "God mark water boundary there",
+      "Nigerian Pidgin: God sets the waters’ boundary at light and darkness.",
+      "pcm"
+    ],
+    [
+      "Ọlọ́run fi ààlà fún omi",
+      "Yoruba: God sets the waters’ boundary at light and darkness.",
+      "yo"
+    ],
+    [
+      "Gott setzt dem Wasser Grenzen",
+      "German: God sets the waters’ boundary at light and darkness.",
+      "de"
+    ],
+    [
+      "chok al pnei mayim sam",
+      "Hebrew: God sets the waters’ boundary at light and darkness.",
+      "he"
+    ],
+    [
+      "Allah ya sa iyaka ga ruwa",
+      "Hausa: God sets the waters’ boundary at light and darkness.",
+      "ha"
+    ]
+  ],
+  "11": [
+    [
+      "heaven pillars shake for God",
+      "Nigerian Pidgin: Heaven’s pillars tremble at God’s rebuke.",
+      "pcm"
+    ],
+    [
+      "ọ̀wọ̀n ọ̀run mì níwájú Ọlọ́run",
+      "Yoruba: Heaven’s pillars tremble at God’s rebuke.",
+      "yo"
+    ],
+    [
+      "Himmelspfeiler zittern vor Gott",
+      "German: Heaven’s pillars tremble at God’s rebuke.",
+      "de"
+    ],
+    [
+      "amudei shamayim yitrofefoo migaarato",
+      "Hebrew: Heaven’s pillars tremble at God’s rebuke.",
+      "he"
+    ],
+    [
+      "ginshikan sama suna rawar jiki",
+      "Hausa: Heaven’s pillars tremble at God’s rebuke.",
+      "ha"
+    ],
+    [
+      "heaven pillars shake before God",
+      "Jamaican Patois: Heaven’s pillars tremble at God’s rebuke.",
+      "jam"
+    ]
+  ],
+  "12": [
+    [
+      "God shake sea strike proud",
+      "Nigerian Pidgin: God controls the sea and strikes the proud.",
+      "pcm"
+    ],
+    [
+      "Ọlọ́run ru òkun lu agbéraga",
+      "Yoruba: God controls the sea and strikes the proud.",
+      "yo"
+    ],
+    [
+      "Gott bewegt Meer und Stolze",
+      "German: God controls the sea and strikes the proud.",
+      "de"
+    ],
+    [
+      "rogea hayam umachatz rahav",
+      "Hebrew: God controls the sea and strikes the proud.",
+      "he"
+    ],
+    [
+      "Allah ya motsa teku ya bugi mai girman kai",
+      "Hausa: God controls the sea and strikes the proud.",
+      "ha"
+    ],
+    [
+      "God stir sea beat pride",
+      "Jamaican Patois: God controls the sea and strikes the proud.",
+      "jam"
+    ]
+  ],
+  "13": [
+    [
+      "God make sky and serpent",
+      "Nigerian Pidgin: God adorns heaven and forms the crooked serpent.",
+      "pcm"
+    ],
+    [
+      "Ọlọ́run ṣe ọ̀run àti ejò",
+      "Yoruba: God adorns heaven and forms the crooked serpent.",
+      "yo"
+    ],
+    [
+      "Gott schuf Himmel und Schlange",
+      "German: God adorns heaven and forms the crooked serpent.",
+      "de"
+    ],
+    [
+      "berucho shamayim shiprah yado nachash",
+      "Hebrew: God adorns heaven and forms the crooked serpent.",
+      "he"
+    ],
+    [
+      "God mek sky an serpent",
+      "Jamaican Patois: God adorns heaven and forms the crooked serpent.",
+      "jam"
+    ]
+  ],
+  "14": [
+    [
+      "we hear only small part",
+      "Nigerian Pidgin: God’s known works are only a small part of his power.",
+      "pcm"
+    ],
+    [
+      "a gbọ́ díẹ̀ nínú agbára rẹ̀",
+      "Yoruba: God’s known works are only a small part of his power.",
+      "yo"
+    ],
+    [
+      "Wir hören nur einen kleinen Teil",
+      "German: God’s known works are only a small part of his power.",
+      "de"
+    ],
+    [
+      "shamanu rak ketzeh darkav",
+      "Hebrew: God’s known works are only a small part of his power.",
+      "he"
+    ],
+    [
+      "we hear jus one likkle part",
+      "Jamaican Patois: God’s known works are only a small part of his power.",
+      "jam"
+    ],
+    [
+      "solo oímos una pequeña parte",
+      "Spanish: God’s known works are only a small part of his power.",
+      "es"
+    ],
+    [
+      "tunasikia sehemu ndogo tu",
+      "Swahili: God’s known works are only a small part of his power.",
+      "sw"
+    ]
+  ]
+}

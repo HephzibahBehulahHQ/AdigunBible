@@ -1,0 +1,11 @@
+# 2 Chronicles 8 — local provisional draft evidence
+
+Status: **local draft; not a final chapter release**. Independent voice, native-language, meaning, reader navigation, hover interaction, and visual rendering review remain pending.
+
+- Source: `bible.zip` → `bible/2 Chronicles/Chapter 8.txt`, saved locally as `Chapter 8.txt`; 18 numbered verses.
+- Draft: `Chapter 8 - Verse Data.mjs` produced the 18-verse `Working Draft.md` in source order. All verses were read without emojis against the saved source. The twenty-year frame, Huram's returned cities, Hamath-zobah, fortified and store cities, non-Israelite tribute and Israelite military service, 250 officers, Pharaoh's daughter, prescribed offerings and service rotations, completion, and Ophir shipment remain in sequence.
+- Source syntax and compiler: `node --check '2 Chronicles/Chapter 8 - Verse Data.mjs'`; `node scripts/draft-local-historical-chapter.mjs '2 Chronicles' 8`; `node scripts/compile-local-chapter.mjs '2 Chronicles/Chapter 8 - Working Draft.md'`. Compilation yielded 18 ordered verses and 90 contextual hover glosses with a palette emoji after every word and at least four switched words from each core language in each verse.
+- Strict voice heuristic: `node scripts/audit-local-voice.mjs --strict --details '2 Chronicles/Chapter 8 - Working Draft.md'` passed with zero parallel patterns, repeated core glosses, overused core phrases, verses lacking a voice cue, or sparkle-heavy verses. This is a structural signal, not independent editorial approval.
+- Local reader-data check: `node scripts/verify-local-reader-candidate.mjs '2 Chronicles' 8` passed all 90 phrase-to-token matches and verse counts. Switch groups: Nigerian Pidgin 18, Yoruba 18, German 18, Hebrew 18, French 4, Igbo 4, Hausa 4, Jamaican Patois 4, Spanish 1, Swahili 1. No HTML candidate was supplied; navigation and actual hover rendering remain pending.
+- The source's distinction between non-Israelite tribute (verses 7–8) and Israelite military/officer service (verse 9) is retained. Independent historical and language review is still required, especially the nature of `tribute` in verse 8 and the KJV syntax of verse 16.
+- No branch switch, staging, push, merge, or deployment was performed.

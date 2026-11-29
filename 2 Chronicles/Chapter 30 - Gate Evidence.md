@@ -1,0 +1,8 @@
+# 2 Chronicles 30 — provisional local chapter evidence
+
+- Saved source: `Chapter 30.txt`, 27 verses. Draft covers verses 1–27 in order.
+- Local artifacts: `Chapter 30 - Verse Data.mjs`, `Chapter 30 - Working Draft.md`, `Chapter 30 - AdigunBible local draft.txt`, and `Chapter 30 - Hover Glosses.json`.
+- `node --check` passed. Local draft and compiler produced 27 verses and 126 hover glosses. Initial compile found a three-word Hebrew switch in v15; it was expanded. Strict voice heuristic then reported no parallel wording, repeated core glosses, overused core phrases, or excess sparkle. It flags 26 verses for lacking a fixed cue; the undecorated lines were manually read for conversational rhythm and solemn prayer, with final editorial judgment pending.
+- Reader candidate check passed: 27 verses, all 126 hover glosses matched, zero inline script parse failures. Per-language glosses: pcm 27, yo 27, de 27, he 27, fr 4, ig 4, ha 4, jam 4, es 1, sw 1.
+- Every undecorated verse was read against the saved source. The second-month decision and reason, invitation to Assyrian survivors, mocked couriers and responding tribes, fourteenth-day Passover, Levite slaughter for ritually unclean worshipers, and Hezekiah's prayer continuing from v18 into v19 retain sequence. The LORD hears and heals in v20. The feast runs seven days plus another seven; Hezekiah gives 1,000 bulls/7,000 sheep, leaders 1,000 bulls/10,000 sheep. The priestly blessing reaches heaven in v27.
+- Pending before final approval: independent native-language and theological/editorial review, full voice judgment, visual hover/rendering and navigation verification in the reader, branch/PR review, and live deployment verification. This is a provisional local draft, not a complete or released chapter.

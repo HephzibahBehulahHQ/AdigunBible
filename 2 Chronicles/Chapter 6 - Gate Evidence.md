@@ -1,0 +1,11 @@
+# 2 Chronicles 6 — local provisional draft evidence
+
+Status: **local draft; not a final chapter release**. Independent voice, native-language, theological meaning, reader navigation, hover interaction, and visual rendering review remain pending.
+
+- Source: `bible.zip` → `bible/2 Chronicles/Chapter 6.txt`, saved locally as `Chapter 6.txt`; 42 numbered verses.
+- Draft: `Chapter 6 - Verse Data.mjs` produced the 42-verse `Working Draft.md` in source order. All verses were read without emojis against the saved source, in two sections (1–21 and 22–42). Solomon's blessing, God's words to David, the king's posture, and the prayer's cases—oath, defeat, drought, afflictions, foreigner, war, and exile—remain in order with their requested divine answers.
+- Source syntax and compiler: `node --check '2 Chronicles/Chapter 6 - Verse Data.mjs'`; `node scripts/draft-local-historical-chapter.mjs '2 Chronicles' 6`; `node scripts/compile-local-chapter.mjs '2 Chronicles/Chapter 6 - Working Draft.md'`. Compilation yielded 42 ordered verses and 186 contextual hover glosses with a palette emoji after every word and at least four switched words from each core language in each verse.
+- Strict voice heuristic: `node scripts/audit-local-voice.mjs --strict --details '2 Chronicles/Chapter 6 - Working Draft.md'` passed with zero parallel patterns, repeated core glosses, overused core phrases, verses lacking a voice cue, or sparkle-heavy verses. This is a structural signal, not independent editorial approval.
+- Local reader-data check: `node scripts/verify-local-reader-candidate.mjs '2 Chronicles' 6` passed all 186 phrase-to-token matches and verse counts. Switch groups: Nigerian Pidgin 42, Yoruba 42, German 42, Hebrew 42, French 4, Igbo 4, Hausa 4, Jamaican Patois 4, Spanish 1, Swahili 1. No HTML candidate was supplied; navigation and actual hover rendering remain pending.
+- Source-meaning corrections during review: verse 13 now places the bronze platform in the **middle** of the court; verse 16's English and Hebrew keep God's law as God's law while Solomon quotes the promise to David. The prayer's extended direct speech and the conditional wording of verses 22–39 require independent theological and editorial review.
+- No branch switch, staging, push, merge, or deployment was performed.

@@ -1,0 +1,11 @@
+# 2 Chronicles 9 — local provisional draft evidence
+
+Status: **local draft; not a final chapter release**. Independent voice, native-language, meaning, reader navigation, hover interaction, and visual rendering review remain pending.
+
+- Source: `bible.zip` → `bible/2 Chronicles/Chapter 9.txt`, saved locally as `Chapter 9.txt`; 31 numbered verses.
+- Draft: `Chapter 9 - Verse Data.mjs` produced the 31-verse `Working Draft.md` in source order. All verses were read without emojis against the saved source, in two sections (1–16 and 17–31). The queen of Sheba's visit and speech, gifts and Ophir goods, gold totals, shield and throne measures, Tarshish cargo, royal reach, sources of record, forty-year reign, burial, and Rehoboam's succession remain in order.
+- Source syntax and compiler: `node --check '2 Chronicles/Chapter 9 - Verse Data.mjs'`; `node scripts/draft-local-historical-chapter.mjs '2 Chronicles' 9`; `node scripts/compile-local-chapter.mjs '2 Chronicles/Chapter 9 - Working Draft.md'`. Compilation yielded 31 ordered verses and 156 contextual hover glosses with a palette emoji after every word and at least four switched words from each core language in each verse.
+- Strict voice heuristic: `node scripts/audit-local-voice.mjs --strict --details '2 Chronicles/Chapter 9 - Working Draft.md'` passed with zero parallel patterns, repeated core glosses, overused core phrases, verses lacking a voice cue, or sparkle-heavy verses. This is a structural signal, not independent editorial approval.
+- Local reader-data check: `node scripts/verify-local-reader-candidate.mjs '2 Chronicles' 9` passed all 156 phrase-to-token matches and verse counts. Switch groups: Nigerian Pidgin 31, Yoruba 31, German 31, Hebrew 31, French 8, Igbo 8, Hausa 7, Jamaican Patois 7, Spanish 1, Swahili 1. No HTML candidate was supplied; navigation and actual hover rendering remain pending.
+- During review, verse 9's spice claim was kept unrestricted, verse 15 Hausa was corrected to gold (not silver), verse 29 retained Iddo's visions **against** Jeroboam, and verse 20 Yoruba was corrected to describe gold drinking cups. The KJV phrase about the queen's gifts in verse 12 and the `terraces` in verse 11 merit independent historical-language review.
+- No branch switch, staging, push, merge, or deployment was performed.

@@ -1,0 +1,11 @@
+# 2 Chronicles 11 — local provisional draft evidence
+
+Status: **local draft; not a final chapter release**. Independent voice, native-language, meaning, reader navigation, hover interaction, and visual rendering review remain pending.
+
+- Source: `bible.zip` → `bible/2 Chronicles/Chapter 11.txt`, saved locally as `Chapter 11.txt`; 23 numbered verses.
+- Draft: `Chapter 11 - Verse Data.mjs` produced the 23-verse `Working Draft.md` in source order. All verses were read without emojis against the saved source. Shemaiah's intervention, the aborted war, Rehoboam's fortified towns and supplies, Levite migration after Jeroboam's exclusion, three years of strength, and the royal family and succession plan remain in order.
+- Source syntax and compiler: `node --check '2 Chronicles/Chapter 11 - Verse Data.mjs'`; `node scripts/draft-local-historical-chapter.mjs '2 Chronicles' 11`; `node scripts/compile-local-chapter.mjs '2 Chronicles/Chapter 11 - Working Draft.md'`. Compilation yielded 23 ordered verses and 116 contextual hover glosses with a palette emoji after every word and at least four switched words from each core language in each verse.
+- Strict voice heuristic: `node scripts/audit-local-voice.mjs --strict --details '2 Chronicles/Chapter 11 - Working Draft.md'` passed with zero parallel patterns, repeated core glosses, overused core phrases, verses lacking a voice cue, or sparkle-heavy verses. This is a structural signal, not independent editorial approval.
+- Local reader-data check: `node scripts/verify-local-reader-candidate.mjs '2 Chronicles' 11` passed all 116 phrase-to-token matches and verse counts. Switch groups: Nigerian Pidgin 23, Yoruba 23, German 23, Hebrew 23, French 6, Igbo 6, Hausa 5, Jamaican Patois 5, Spanish 1, Swahili 1. No HTML candidate was supplied; navigation and actual hover rendering remain pending.
+- The saved KJV syntax in verses 18–19 leaves Abihail's relationship to Mahalath and the children's mother ambiguous. The draft keeps both names and parentage without assigning Abihail a disputed role. This must be resolved against Hebrew and reliable translations before any final approval. Verse 23's `desired many wives` also remains pending for its subject and referent.
+- No branch switch, staging, push, merge, or deployment was performed.

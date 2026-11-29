@@ -1,11 +1,6 @@
 {
   "1": [
     [
-      "Tavin et asher lefaneikha",
-      "discern well what is before you at a ruler’s table",
-      "he"
-    ],
-    [
       "you sit with ruler",
       "you sit with a ruler",
       "pcm"
@@ -14,6 +9,11 @@
       "ṣàyẹ̀wò ohun tó wà níwájú rẹ",
       "examine what is before you",
       "yo"
+    ],
+    [
+      "Tavin et asher lefaneikha",
+      "discern well what is before you at a ruler’s table",
+      "he"
     ],
     [
       "achte genau auf das Essen",
@@ -28,14 +28,14 @@
   ],
   "2": [
     [
-      "Vesamta sakin beloecha im baal nefesh atah",
-      "put a knife to your throat if appetite rules you",
-      "he"
-    ],
-    [
       "food desire dey control you",
       "food desire controls you",
       "pcm"
+    ],
+    [
+      "Vesamta sakin beloecha im baal nefesh atah",
+      "put a knife to your throat if appetite rules you",
+      "he"
     ],
     [
       "fi ọ̀bẹ sí ọ̀fun rẹ",
@@ -55,6 +55,11 @@
   ],
   "3": [
     [
+      "oúnjẹ ọba tó dùn",
+      "the ruler’s tasty food",
+      "yo"
+    ],
+    [
       "Ki hu lechem kezavim",
       "do not desire a ruler’s delicacies because the food is deceptive",
       "he"
@@ -63,11 +68,6 @@
       "no chase fine food",
       "do not chase delicacies",
       "pcm"
-    ],
-    [
-      "oúnjẹ ọba tó dùn",
-      "the ruler’s tasty food",
-      "yo"
     ],
     [
       "es kann dich täuschen",
@@ -82,14 +82,14 @@
   ],
   "4": [
     [
-      "Al tiga lehashir mibinatkha chadal",
-      "do not labor to become rich",
-      "he"
-    ],
-    [
       "no tire chase money",
       "do not exhaust yourself chasing money",
       "pcm"
+    ],
+    [
+      "Al tiga lehashir mibinatkha chadal",
+      "do not labor to become rich",
+      "he"
     ],
     [
       "dá ìṣọdẹ ọrọ̀ náà dúró",
@@ -109,11 +109,6 @@
   ],
   "5": [
     [
-      "Kanesher ya uf hashamayim",
-      "wealth grows wings and flies like an eagle toward heaven",
-      "he"
-    ],
-    [
       "you stare at money",
       "you gaze at wealth",
       "pcm"
@@ -129,17 +124,17 @@
       "de"
     ],
     [
+      "Kanesher ya uf hashamayim",
+      "wealth grows wings and flies like an eagle toward heaven",
+      "he"
+    ],
+    [
       "la richesse s’envole comme un aigle",
       "wealth flies away like an eagle",
       "fr"
     ]
   ],
   "6": [
-    [
-      "Al tilcham et lechem ra ayin",
-      "do not eat bread of a stingy person",
-      "he"
-    ],
     [
       "no chop greedy person food",
       "do not eat a stingy person’s food",
@@ -156,17 +151,17 @@
       "de"
     ],
     [
+      "Al tilcham et lechem ra ayin",
+      "do not eat bread of a stingy person",
+      "he"
+    ],
+    [
       "erila nri onye aka ike",
       "do not eat the stingy person’s food",
       "ig"
     ]
   ],
   "7": [
-    [
-      "Ki imro lekha echol veshetei velibo bal imakh",
-      "the stingy host invites eating but their heart is not with the guest",
-      "he"
-    ],
     [
       "come chop and drink",
       "come eat and drink",
@@ -183,6 +178,11 @@
       "de"
     ],
     [
+      "Ki imro lekha echol veshetei velibo bal imakh",
+      "the stingy host invites eating but their heart is not with the guest",
+      "he"
+    ],
+    [
       "yana cewa ci ka sha amma zuciyarsa ba tare da kai ba",
       "he says eat and drink but his heart is not with you",
       "ha"
@@ -190,24 +190,24 @@
   ],
   "8": [
     [
-      "Pitecha achalta te kiena",
-      "you will vomit the morsel and waste gracious words",
-      "he"
-    ],
-    [
       "food go come back out",
       "the food will come back up",
       "pcm"
     ],
     [
-      "ọ̀rọ̀ dídùn rẹ yóò sọnù",
-      "your pleasant words will be lost",
-      "yo"
-    ],
-    [
       "du erbrichst den Bissen",
       "you vomit the morsel",
       "de"
+    ],
+    [
+      "Pitecha achalta te kiena",
+      "you will vomit the morsel and waste gracious words",
+      "he"
+    ],
+    [
+      "ọ̀rọ̀ dídùn rẹ yóò sọnù",
+      "your pleasant words will be lost",
+      "yo"
     ],
     [
       "di bite come back up an sweet words waste",
@@ -217,9 +217,9 @@
   ],
   "9": [
     [
-      "Ki yavuz lesechel milekha",
-      "a fool despises wise speech, so do not speak it into their ear",
-      "he"
+      "etí aṣiwèrè tó wà níbẹ̀",
+      "the fool’s ear there",
+      "yo"
     ],
     [
       "no pour wisdom talk",
@@ -227,14 +227,14 @@
       "pcm"
     ],
     [
-      "etí aṣiwèrè tó wà níbẹ̀",
-      "the fool’s ear there",
-      "yo"
-    ],
-    [
       "er verachtet deine klugen Worte",
       "he despises your wise words",
       "de"
+    ],
+    [
+      "Ki yavuz lesechel milekha",
+      "a fool despises wise speech, so do not speak it into their ear",
+      "he"
     ],
     [
       "le fou méprisera tes paroles sages",
@@ -244,14 +244,14 @@
   ],
   "10": [
     [
-      "Al tasig gevul olam",
-      "do not move the ancient boundary or enter the orphan’s fields",
-      "he"
-    ],
-    [
       "no shift old landmark",
       "do not move the ancient boundary",
       "pcm"
+    ],
+    [
+      "Al tasig gevul olam",
+      "do not move the ancient boundary or enter the orphan’s fields",
+      "he"
     ],
     [
       "má wọ oko aláìníbàbá",
@@ -271,14 +271,14 @@
   ],
   "11": [
     [
-      "Hu yariv et rivam itakh",
-      "the orphans’ strong Redeemer will plead their cause against you",
-      "he"
-    ],
-    [
       "their defender get real power",
       "their defender has great strength",
       "pcm"
+    ],
+    [
+      "gegen dich tritt er an",
+      "he stands against you",
+      "de"
     ],
     [
       "ó máa gbèjà ẹjọ́ wọn",
@@ -286,9 +286,9 @@
       "yo"
     ],
     [
-      "gegen dich tritt er an",
-      "he stands against you",
-      "de"
+      "Hu yariv et rivam itakh",
+      "the orphans’ strong Redeemer will plead their cause against you",
+      "he"
     ],
     [
       "mai fansarsu mai ƙarfi ne zai kare shari’arsu",
@@ -298,9 +298,9 @@
   ],
   "12": [
     [
-      "Haviah lamusar libekha veoznekha leimrei daat",
-      "bring your heart to instruction and ears to words of knowledge",
-      "he"
+      "ìtọ́nisọ́nà tó ń tọ́ ọ",
+      "instruction that guides you",
+      "yo"
     ],
     [
       "put your heart for learning",
@@ -308,14 +308,14 @@
       "pcm"
     ],
     [
-      "ìtọ́nisọ́nà tó ń tọ́ ọ",
-      "instruction that guides you",
-      "yo"
-    ],
-    [
       "richte Ohren auf Erkenntnis",
       "direct your ears toward knowledge",
       "de"
+    ],
+    [
+      "Haviah lamusar libekha veoznekha leimrei daat",
+      "bring your heart to instruction and ears to words of knowledge",
+      "he"
     ],
     [
       "put heart pon teaching an ears pon knowledge",
@@ -324,11 +324,6 @@
     ]
   ],
   "13": [
-    [
-      "Ki takenu vashevet lo yamut",
-      "the proverb speaks of striking a child with a rod and says the child will not die",
-      "he"
-    ],
     [
       "no withhold child correction",
       "do not withhold correction from a child",
@@ -345,20 +340,20 @@
       "de"
     ],
     [
-      "le proverbe parle de corriger l’enfant avec une verge",
-      "the proverb speaks of correcting a child with a rod",
+      "Ki takenu vashevet lo yamut",
+      "the proverb speaks of striking a child with a rod and says the child will not die",
+      "he"
+    ],
+    [
+      "la verge corrige l’enfant",
+      "the rod corrects the child",
       "fr"
     ]
   ],
   "14": [
     [
-      "Atah vashevet takenu venafsho misheol tatzil",
-      "the proverb says the rod delivers a child’s soul from Sheol",
-      "he"
-    ],
-    [
-      "rod correction dey named",
-      "rod correction is named",
+      "rod correction fit save life",
+      "rod correction can save a life",
       "pcm"
     ],
     [
@@ -372,12 +367,22 @@
       "de"
     ],
     [
+      "Atah vashevet takenu venafsho misheol tatzil",
+      "the proverb says the rod delivers a child’s soul from Sheol",
+      "he"
+    ],
+    [
       "mkpanaka ahụ ga-anapụta mkpụrụ obi nwa ahụ n’ili",
       "the rod is said to deliver the child’s soul from the grave",
       "ig"
     ]
   ],
   "15": [
+    [
+      "ọkàn tó gbọ́n gan",
+      "a truly wise heart",
+      "yo"
+    ],
     [
       "Yismach libi gam ani",
       "a child’s wise heart makes the parent’s heart glad",
@@ -387,11 +392,6 @@
       "my pikin choose wisdom",
       "my child chooses wisdom",
       "pcm"
-    ],
-    [
-      "ọkàn tó gbọ́n gan",
-      "a truly wise heart",
-      "yo"
     ],
     [
       "auch mein Herz freut sich",
@@ -406,11 +406,6 @@
   ],
   "16": [
     [
-      "Vetaaloznah khilyotai bedaber sefatekha meisharim",
-      "right speech from a child brings the parent deep joy",
-      "he"
-    ],
-    [
       "your lips talk true",
       "your lips speak what is right",
       "pcm"
@@ -419,6 +414,11 @@
       "ọ̀rọ̀ òtítọ́ tó yẹ",
       "fitting words of truth",
       "yo"
+    ],
+    [
+      "Vetaaloznah khilyotai bedaber sefatekha meisharim",
+      "right speech from a child brings the parent deep joy",
+      "he"
     ],
     [
       "mein Innerstes jubelt mit",
@@ -432,11 +432,6 @@
     ]
   ],
   "17": [
-    [
-      "Ki im beyirat Adonai kol hayom",
-      "do not envy sinners; fear the LORD throughout the day",
-      "he"
-    ],
     [
       "no envy sinner crew",
       "do not envy sinners",
@@ -453,17 +448,17 @@
       "de"
     ],
     [
+      "Ki im beyirat Adonai kol hayom",
+      "do not envy sinners; fear the LORD throughout the day",
+      "he"
+    ],
+    [
       "n’envie pas les pécheurs crains le Seigneur toute la journée",
       "do not envy sinners; fear the LORD all day",
       "fr"
     ]
   ],
   "18": [
-    [
-      "Ki im yesh acharit vetikvatkha lo tikaret",
-      "there is a future and hope will not be cut off",
-      "he"
-    ],
     [
       "future dey for you",
       "there is a future for you",
@@ -480,17 +475,17 @@
       "de"
     ],
     [
+      "Ki im yesh acharit vetikvatkha lo tikaret",
+      "there is a future and hope will not be cut off",
+      "he"
+    ],
+    [
       "ọdịnihu dị olileanya gị agaghị akwụsị",
       "a future exists and your hope will not end",
       "ig"
     ]
   ],
   "19": [
-    [
-      "Shema atah beni vachakham veasher baderekh libekha",
-      "guide your heart in the path",
-      "he"
-    ],
     [
       "hear me my pikin",
       "listen to me, my child",
@@ -507,6 +502,11 @@
       "de"
     ],
     [
+      "Shema atah beni vachakham veasher baderekh libekha",
+      "guide your heart in the path",
+      "he"
+    ],
+    [
       "ɗana ka ji ka zama mai hikima ka shiryar da zuciyarka",
       "my child, listen, be wise, and guide your heart",
       "ha"
@@ -514,9 +514,9 @@
   ],
   "20": [
     [
-      "Al tehi vesovei yayin",
-      "avoid drunkards and excessive meat eaters",
-      "he"
+      "àwọn ọ̀mùtí tí ń mu",
+      "drunkards who drink",
+      "yo"
     ],
     [
       "no join wine drinkers",
@@ -524,14 +524,14 @@
       "pcm"
     ],
     [
-      "àwọn ọ̀mùtí tí ń mu",
-      "drunkards who drink",
-      "yo"
-    ],
-    [
       "maßlose Fleischesser am Tisch",
       "excessive meat-eaters at the table",
       "de"
+    ],
+    [
+      "Al tehi vesovei yayin",
+      "avoid drunkards and excessive meat eaters",
+      "he"
     ],
     [
       "nuh join heavy drinkers an overeaters",
@@ -540,11 +540,6 @@
     ]
   ],
   "21": [
-    [
-      "Ki sove vezolel yivaresh",
-      "drunkards and gluttons grow poor",
-      "he"
-    ],
     [
       "heavy drinking bring trouble",
       "heavy drinking brings trouble",
@@ -561,6 +556,11 @@
       "de"
     ],
     [
+      "Ki sove vezolel yivaresh",
+      "drunkards and gluttons grow poor",
+      "he"
+    ],
+    [
       "l’ivrogne et le glouton s’appauvrissent",
       "the drunkard and glutton become poor",
       "fr"
@@ -568,14 +568,14 @@
   ],
   "22": [
     [
-      "Al tavuz ki zakenah imekha",
-      "listen to your father and do not despise your aging mother",
-      "he"
-    ],
-    [
       "hear your own papa",
       "listen to your own father",
       "pcm"
+    ],
+    [
+      "Al tavuz ki zakenah imekha",
+      "listen to your father and do not despise your aging mother",
+      "he"
     ],
     [
       "má kẹ́gàn ìyá rẹ",
@@ -595,11 +595,6 @@
   ],
   "23": [
     [
-      "Emet kene veal timkor",
-      "buy truth and do not sell it",
-      "he"
-    ],
-    [
       "buy truth for yourself",
       "buy truth for yourself",
       "pcm"
@@ -615,17 +610,17 @@
       "de"
     ],
     [
+      "Emet kene veal timkor",
+      "buy truth and do not sell it",
+      "he"
+    ],
+    [
       "ka sayi gaskiya kada ka sayar da ita",
       "buy truth and do not sell it",
       "ha"
     ]
   ],
   "24": [
-    [
-      "Gil yagil avi tzadik",
-      "a righteous, wise child makes a father rejoice",
-      "he"
-    ],
     [
       "wise child dey bring joy",
       "a wise child brings joy",
@@ -642,6 +637,11 @@
       "de"
     ],
     [
+      "Gil yagil avi tzadik",
+      "a righteous, wise child makes a father rejoice",
+      "he"
+    ],
+    [
       "wise righteous child mek father rejoice",
       "a wise righteous child makes the father rejoice",
       "jam"
@@ -649,14 +649,14 @@
   ],
   "25": [
     [
-      "Yismach avikha veimekha vesamach yoladtekha",
-      "father, mother, and birth mother rejoice",
-      "he"
-    ],
-    [
       "make papa and mama glad",
       "make father and mother glad",
       "pcm"
+    ],
+    [
+      "beide Eltern freuen sich",
+      "both parents rejoice",
+      "de"
     ],
     [
       "ìyá tó bí ọ yóò yọ̀",
@@ -664,9 +664,9 @@
       "yo"
     ],
     [
-      "beide Eltern freuen sich",
-      "both parents rejoice",
-      "de"
+      "Yismach avikha veimekha vesamach yoladtekha",
+      "father, mother, and birth mother rejoice",
+      "he"
     ],
     [
       "que ton père et ta mère se réjouissent",
@@ -675,11 +675,6 @@
     ]
   ],
   "26": [
-    [
-      "Tenah veni libekha li",
-      "my child, give me your heart",
-      "he"
-    ],
     [
       "give me your heart",
       "give me your heart",
@@ -696,17 +691,17 @@
       "de"
     ],
     [
+      "Tenah veni libekha li",
+      "my child, give me your heart",
+      "he"
+    ],
+    [
       "nwa m nye m obi gị lezie ụzọ m anya",
       "my child, give me your heart and watch my ways",
       "ig"
     ]
   ],
   "27": [
-    [
-      "Ki shuchah amukah zonah",
-      "the prostitute is described as a deep pit",
-      "he"
-    ],
     [
       "prostitute be deep ditch",
       "the prostitute is likened to a deep ditch",
@@ -723,17 +718,17 @@
       "de"
     ],
     [
-      "karuwar kamar rami mai zurfi a wannan magana",
-      "the proverb likens a prostitute to a deep pit",
+      "Ki shuchah amukah zonah",
+      "the prostitute is described as a deep pit",
+      "he"
+    ],
+    [
+      "karuwa kamar rami mai zurfi",
+      "a prostitute is like a deep pit",
       "ha"
     ]
   ],
   "28": [
-    [
-      "Af hi kechatef teerov",
-      "she waits like a hunter",
-      "he"
-    ],
     [
       "she dey wait like hunter",
       "she lies in wait like a hunter",
@@ -750,17 +745,17 @@
       "de"
     ],
     [
+      "Af hi kechatef teerov",
+      "she waits like a hunter",
+      "he"
+    ],
+    [
       "she wait like hunter an pull more men into wrong",
       "she waits like a hunter and draws more men into wrongdoing",
       "jam"
     ]
   ],
   "29": [
-    [
-      "Lemi oy lemi avo y",
-      "who has woe and sorrow",
-      "he"
-    ],
     [
       "who carry plenty sorrow",
       "who carries much sorrow",
@@ -777,17 +772,17 @@
       "de"
     ],
     [
+      "Lemi oy lemi avo y",
+      "who has woe and sorrow",
+      "he"
+    ],
+    [
       "qui a douleur querelles blessures et yeux rouges",
       "who has sorrow, quarrels, wounds, and red eyes",
       "fr"
     ]
   ],
   "30": [
-    [
-      "Lameacharim al hayayin labaim lachkor mimsakh",
-      "those lingering over wine",
-      "he"
-    ],
     [
       "people stay long time",
       "people linger a long time",
@@ -804,17 +799,17 @@
       "de"
     ],
     [
+      "Lameacharim al hayayin labaim lachkor mimsakh",
+      "those lingering over wine",
+      "he"
+    ],
+    [
       "ndị na-anọ ogologo oge n’elu mmanya ma na-achọ mmanya agwakọta",
       "those who linger over wine and seek mixed wine",
       "ig"
     ]
   ],
   "31": [
-    [
-      "Al tere yayin ki yit adam",
-      "do not look at wine when it is red",
-      "he"
-    ],
     [
       "no stare that red wine",
       "do not stare at that red wine",
@@ -831,17 +826,17 @@
       "de"
     ],
     [
+      "Al tere yayin ki yit adam",
+      "do not look at wine when it is red",
+      "he"
+    ],
+    [
       "kada ka kalli giya mai ja tana walƙiya a kofi",
       "do not stare at red wine sparkling in the cup",
       "ha"
     ]
   ],
   "32": [
-    [
-      "Ach arito kenachash yishakh",
-      "at the end it bites like a snake",
-      "he"
-    ],
     [
       "wine last last turn",
       "wine changes in the end",
@@ -858,6 +853,11 @@
       "de"
     ],
     [
+      "Ach arito kenachash yishakh",
+      "at the end it bites like a snake",
+      "he"
+    ],
+    [
       "wine bite like snake an sting like viper inna di end",
       "wine bites like a snake and stings like a viper at the end",
       "jam"
@@ -865,18 +865,13 @@
   ],
   "33": [
     [
-      "Eineikha yiru zarot velibekha yedaber tahpuchot",
-      "intoxication causes strange sights and perverse speech",
-      "he"
-    ],
-    [
-      "your eyes go begin",
-      "your eyes begin",
+      "your eyes go see strange women",
+      "your eyes will see strange women",
       "pcm"
     ],
     [
-      "ohun àjèjì tó yàtọ̀",
-      "strange and different things",
+      "àwọn obìnrin àjèjì ní ojú",
+      "strange women before the eyes",
       "yo"
     ],
     [
@@ -885,17 +880,17 @@
       "de"
     ],
     [
-      "tes yeux voient l’étrange et ton cœur parle de travers",
-      "your eyes see strange things and your heart speaks crookedly",
+      "Eineikha yiru zarot velibekha yedaber tahpuchot",
+      "the eyes see strange women or things; the heart speaks crookedly",
+      "he"
+    ],
+    [
+      "tes yeux voient des femmes étrangères",
+      "your eyes see strange women",
       "fr"
     ]
   ],
   "34": [
-    [
-      "Keshochev belev yam ucheshochev berosh chivel",
-      "like one lying in the middle of the sea",
-      "he"
-    ],
     [
       "you lie like person",
       "you lie like a person",
@@ -912,17 +907,17 @@
       "de"
     ],
     [
+      "Keshochev belev yam ucheshochev berosh chivel",
+      "like one lying in the middle of the sea",
+      "he"
+    ],
+    [
       "ị dị ka onye dina n’etiti oke osimiri ma ọ bụ n’elu mkpisi ụgbọ",
       "you are like one lying in the sea or atop a mast",
       "ig"
     ]
   ],
   "35": [
-    [
-      "Matai akitz osif avakshenu od",
-      "when will I wake; I will seek it again",
-      "he"
-    ],
     [
       "dem beat me I no feel",
       "they beat me and I did not feel it",
@@ -937,6 +932,11 @@
       "ich suche es wieder",
       "I seek it again",
       "de"
+    ],
+    [
+      "Matai akitz osif avakshenu od",
+      "when will I wake; I will seek it again",
+      "he"
     ],
     [
       "an buge ni ban ji ba idan na farka zan sake nema",

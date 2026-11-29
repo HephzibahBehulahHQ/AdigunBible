@@ -1,0 +1,8 @@
+# 2 Chronicles 23 — provisional local chapter evidence
+
+- Saved source: `Chapter 23.txt`, 21 verses. Draft covers verses 1–21 in order.
+- Local artifacts: `Chapter 23 - Verse Data.mjs`, `Chapter 23 - Working Draft.md`, `Chapter 23 - AdigunBible local draft.txt`, and `Chapter 23 - Hover Glosses.json`.
+- `node --check` passed. Local draft and compiler produced 21 verses and 102 hover glosses. Initial compile found a three-word Hebrew switch in v5; it was expanded. Strict voice heuristic then reported no parallel wording, repeated core glosses, overused core phrases, or excess sparkle. It flags 21 verses for lacking a fixed cue; the undecorated lines were manually read for conversational rhythm and solemn dialogue, with final editorial judgment pending.
+- Reader candidate check passed: 21 verses, all 102 hover glosses matched, zero inline script parse failures. Per-language glosses: pcm 21, yo 21, de 21, he 21, fr 4, ig 4, ha 4, jam 4, es 1, sw 1.
+- Every undecorated verse was read against the saved source. All five named commanders and both Azariahs remain in v1. Jehoiada's Sabbath shifts, placement of guards, lethal temple boundary, and command to remove Athaliah before killing her retain their sequence. Jehoiada and his sons proclaim the crowned king; Athaliah's death occurs by the Horse Gate, outside the LORD's house. The covenant, destruction of Baal's house, and restoration of temple duties follow.
+- Pending before final approval: independent native-language and theological/editorial review, full voice judgment, visual hover/rendering and navigation verification in the reader, branch/PR review, and live deployment verification. This is a provisional local draft, not a complete or released chapter.

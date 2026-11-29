@@ -1,0 +1,8 @@
+# 2 Chronicles 29 — provisional local chapter evidence
+
+- Saved source: `Chapter 29.txt`, 36 verses. Draft covers verses 1–36 in order.
+- Local artifacts: `Chapter 29 - Verse Data.mjs`, `Chapter 29 - Working Draft.md`, `Chapter 29 - AdigunBible local draft.txt`, and `Chapter 29 - Hover Glosses.json`.
+- `node --check` passed. Local draft and compiler produced 36 verses and 162 hover glosses. After v1 repeated-gloss correction, strict voice heuristic reported no parallel wording, repeated core glosses, overused core phrases, or excess sparkle. It flags 35 verses for lacking a fixed cue; the undecorated lines were manually read for conversational rhythm and solemn worship, with final editorial judgment pending.
+- Reader candidate check passed: 36 verses, all 162 hover glosses matched, zero inline script parse failures. Per-language glosses: pcm 36, yo 36, de 36, he 36, fr 4, ig 4, ha 4, jam 4, es 1, sw 1.
+- Every undecorated verse was read against the saved source. Hezekiah's speech, fourteen named Levites across vv12–14, priests' inner-room work versus Levites' Kidron transport, day-one/day-eight/day-sixteen purification, recovered Ahaz vessels, offerings of seven each for sin, atonement for all Israel, and music during offerings retain order. Counts are 70 bulls/100 rams/200 lambs as burnt offerings and 600 oxen/3,000 sheep as consecrated gifts. The priest shortage and Levite help with skinning are retained.
+- Pending before final approval: independent native-language and theological/editorial review, full voice judgment, visual hover/rendering and navigation verification in the reader, branch/PR review, and live deployment verification. This is a provisional local draft, not a complete or released chapter.

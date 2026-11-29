@@ -1,0 +1,11 @@
+# 2 Chronicles 3 — local provisional draft evidence
+
+Status: **local draft; not a final chapter release**. Independent voice, native-language, meaning, reader navigation, hover interaction, and visual rendering review remain pending.
+
+- Source: `bible.zip` → `bible/2 Chronicles/Chapter 3.txt`, saved locally as `Chapter 3.txt`; 17 numbered verses.
+- Draft: `Chapter 3 - Verse Data.mjs` produced the 17-verse `Working Draft.md` in source order. All verses were read without emojis against the saved source. Mount Moriah and Ornan's threshing floor, the start date, house and porch dimensions, interior materials, the Most Holy Place, cherubim and wing spans, veil, pillars, pomegranates, and Jachin and Boaz remain in order.
+- Source syntax and compiler: `node --check '2 Chronicles/Chapter 3 - Verse Data.mjs'`; `node scripts/draft-local-historical-chapter.mjs '2 Chronicles' 3`; `node scripts/compile-local-chapter.mjs '2 Chronicles/Chapter 3 - Working Draft.md'`. Compilation yielded 17 ordered verses and 86 contextual hover glosses with a palette emoji after every word and at least four switched words from each core language in each verse.
+- Strict voice heuristic: `node scripts/audit-local-voice.mjs --strict --details '2 Chronicles/Chapter 3 - Working Draft.md'` passed with zero parallel patterns, repeated core glosses, overused core phrases, verses lacking a voice cue, or sparkle-heavy verses. This is a structural signal, not independent editorial approval.
+- Local reader-data check: `node scripts/verify-local-reader-candidate.mjs '2 Chronicles' 3` passed all 86 phrase-to-token matches and verse counts. Switch groups: Nigerian Pidgin 17, Yoruba 17, German 17, Hebrew 17, French 4, Igbo 4, Hausa 4, Jamaican Patois 4, Spanish 1, Swahili 1. No HTML candidate was supplied; navigation and actual hover rendering remain pending.
+- Source-meaning corrections made during review: verse 5 now says the larger room was lined, without narrowing the action to only its ceiling; verse 9 says the nails had a measured weight, not a cost. The meaning of the KJV phrase `chains, as in the oracle` in verse 16 remains for independent review.
+- No branch switch, staging, push, merge, or deployment was performed.

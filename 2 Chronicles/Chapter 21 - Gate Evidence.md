@@ -1,0 +1,8 @@
+# 2 Chronicles 21 — provisional local chapter evidence
+
+- Saved source: `Chapter 21.txt`, 20 verses. Draft covers verses 1–20 in order.
+- Local artifacts: `Chapter 21 - Verse Data.mjs`, `Chapter 21 - Working Draft.md`, `Chapter 21 - AdigunBible local draft.txt`, and `Chapter 21 - Hover Glosses.json`.
+- `node --check` passed. Local draft and compiler produced 20 verses and 98 hover glosses. After v4 repeated-gloss correction, strict voice heuristic reported no parallel wording, repeated core glosses, overused core phrases, or excess sparkle. It flags 20 verses for lacking a fixed cue; the undecorated lines were manually read for conversational rhythm and sober events, with final editorial judgment pending.
+- Reader candidate check passed: 20 verses, all 98 hover glosses matched, zero inline script parse failures. Per-language glosses: pcm 20, yo 20, de 20, he 20, fr 4, ig 4, ha 4, jam 4, es 1, sw 1.
+- Every undecorated verse was read against the saved source. Both Azariahs and all Jehoshaphat sons in v2 are retained. Jehoram's murder of his brothers, Davidic covenant, Edom/Libnah revolts, forced idolatry, Elijah's letter, invasion, incurable illness, death without a royal burning, and burial outside the kings' tombs remain in order and solemn. Source v2's title “king of Israel” for Jehoshaphat is not repeated in the prose; independent source-text review should resolve that anomaly before final approval.
+- Pending before final approval: independent native-language and theological/editorial review, full voice judgment, visual hover/rendering and navigation verification in the reader, branch/PR review, and live deployment verification. This is a provisional local draft, not a complete or released chapter.

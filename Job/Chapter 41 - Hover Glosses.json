@@ -1,0 +1,840 @@
+{
+  "1": [
+    [
+      "you fit catch Leviathan with hook",
+      "Nigerian Pidgin: Could you catch Leviathan with a hook?",
+      "pcm"
+    ],
+    [
+      "ṣé o lè fi ìkọ mú Léfíátánì",
+      "Yoruba: Could you catch Leviathan with a hook?",
+      "yo"
+    ],
+    [
+      "Kannst du Leviathan am Haken fangen",
+      "German: Could you catch Leviathan with a hook?",
+      "de"
+    ],
+    [
+      "hatach limshoch Livyatan bechakkah",
+      "Hebrew: Could you catch Leviathan with a hook?",
+      "he"
+    ],
+    [
+      "peux-tu capturer Léviathan avec un hameçon",
+      "French: Could you catch Leviathan with a hook?",
+      "fr"
+    ]
+  ],
+  "2": [
+    [
+      "you fit pierce im nose jaw",
+      "Nigerian Pidgin: Could you pierce Leviathan’s nose or jaw?",
+      "pcm"
+    ],
+    [
+      "ṣé o lè gún imú rẹ̀",
+      "Yoruba: Could you pierce Leviathan’s nose or jaw?",
+      "yo"
+    ],
+    [
+      "Kannst du seine Nase durchbohren",
+      "German: Could you pierce Leviathan’s nose or jaw?",
+      "de"
+    ],
+    [
+      "hatach tanim chatzav beapav",
+      "Hebrew: Could you pierce Leviathan’s nose or jaw?",
+      "he"
+    ],
+    [
+      "peux-tu percer son nez",
+      "French: Could you pierce Leviathan’s nose or jaw?",
+      "fr"
+    ]
+  ],
+  "3": [
+    [
+      "e go beg you softly so",
+      "Nigerian Pidgin: Would Leviathan plead softly with you?",
+      "pcm"
+    ],
+    [
+      "ṣé yóò bẹ ọ pẹ̀lú ìrẹ̀lẹ̀",
+      "Yoruba: Would Leviathan plead softly with you?",
+      "yo"
+    ],
+    [
+      "Wird er dich sanft anflehen",
+      "German: Would Leviathan plead softly with you?",
+      "de"
+    ],
+    [
+      "hayarbeh elecha tachanunim hu",
+      "Hebrew: Would Leviathan plead softly with you?",
+      "he"
+    ],
+    [
+      "te suppliera-t-il avec douceur",
+      "French: Would Leviathan plead softly with you?",
+      "fr"
+    ]
+  ],
+  "4": [
+    [
+      "e go agree serve you forever",
+      "Nigerian Pidgin: Would Leviathan agree to be your servant?",
+      "pcm"
+    ],
+    [
+      "ṣé yóò di ìránṣẹ́ rẹ títí",
+      "Yoruba: Would Leviathan agree to be your servant?",
+      "yo"
+    ],
+    [
+      "Wird er dir ewig dienen",
+      "German: Would Leviathan agree to be your servant?",
+      "de"
+    ],
+    [
+      "hayichrot imcha brit leolam",
+      "Hebrew: Would Leviathan agree to be your servant?",
+      "he"
+    ],
+    [
+      "sera-t-il ton serviteur pour toujours",
+      "French: Would Leviathan agree to be your servant?",
+      "fr"
+    ]
+  ],
+  "5": [
+    [
+      "you fit play with am bird",
+      "Nigerian Pidgin: Could you keep Leviathan as a pet?",
+      "pcm"
+    ],
+    [
+      "ṣé o lè ṣeré pẹ̀lú rẹ̀",
+      "Yoruba: Could you keep Leviathan as a pet?",
+      "yo"
+    ],
+    [
+      "Kannst du mit ihm spielen",
+      "German: Could you keep Leviathan as a pet?",
+      "de"
+    ],
+    [
+      "hatesachek bo katzippor katan",
+      "Hebrew: Could you keep Leviathan as a pet?",
+      "he"
+    ],
+    [
+      "ị ga-eji ya egwu egwu",
+      "Igbo: Could you keep Leviathan as a pet?",
+      "ig"
+    ]
+  ],
+  "6": [
+    [
+      "traders fit share am for market",
+      "Nigerian Pidgin: Could traders divide Leviathan for sale?",
+      "pcm"
+    ],
+    [
+      "àwọn oníṣòwò lè pín un",
+      "Yoruba: Could traders divide Leviathan for sale?",
+      "yo"
+    ],
+    [
+      "Händler könnten ihn unter sich teilen",
+      "German: Could traders divide Leviathan for sale?",
+      "de"
+    ],
+    [
+      "socharim yechalkuhu beineihem yachad",
+      "Hebrew: Could traders divide Leviathan for sale?",
+      "he"
+    ],
+    [
+      "ndị ahịa ga-ekewa ya",
+      "Igbo: Could traders divide Leviathan for sale?",
+      "ig"
+    ]
+  ],
+  "7": [
+    [
+      "spear fit enter im strong skin",
+      "Nigerian Pidgin: Could you pierce Leviathan with spears?",
+      "pcm"
+    ],
+    [
+      "ọ̀kọ̀ lè wọ awọ ara rẹ̀",
+      "Yoruba: Could you pierce Leviathan with spears?",
+      "yo"
+    ],
+    [
+      "Speere könnten seine Haut durchdringen",
+      "German: Could you pierce Leviathan with spears?",
+      "de"
+    ],
+    [
+      "harbot yitkeu beoro hayam",
+      "Hebrew: Could you pierce Leviathan with spears?",
+      "he"
+    ],
+    [
+      "ube ga-adụpụ akpụkpọ ya",
+      "Igbo: Could you pierce Leviathan with spears?",
+      "ig"
+    ]
+  ],
+  "8": [
+    [
+      "touch am once you go remember",
+      "Nigerian Pidgin: One struggle with Leviathan would be enough.",
+      "pcm"
+    ],
+    [
+      "fọwọ́ kàn án kí o rántí",
+      "Yoruba: One struggle with Leviathan would be enough.",
+      "yo"
+    ],
+    [
+      "Berühre ihn und denke daran",
+      "German: One struggle with Leviathan would be enough.",
+      "de"
+    ],
+    [
+      "sim yadcha alav zechor milchamah",
+      "Hebrew: One struggle with Leviathan would be enough.",
+      "he"
+    ],
+    [
+      "metụ ya aka cheta ọgụ",
+      "Igbo: One struggle with Leviathan would be enough.",
+      "ig"
+    ]
+  ],
+  "9": [
+    [
+      "see am and hope don finish",
+      "Nigerian Pidgin: The sight of Leviathan crushes hope.",
+      "pcm"
+    ],
+    [
+      "rí i kí ìrètí parí",
+      "Yoruba: The sight of Leviathan crushes hope.",
+      "yo"
+    ],
+    [
+      "Sein Anblick zerstört jede Hoffnung",
+      "German: The sight of Leviathan crushes hope.",
+      "de"
+    ],
+    [
+      "maraehu yapil et tikvatcha",
+      "Hebrew: The sight of Leviathan crushes hope.",
+      "he"
+    ],
+    [
+      "ganinsa kaɗai yana karya bege",
+      "Hausa: The sight of Leviathan crushes hope.",
+      "ha"
+    ]
+  ],
+  "10": [
+    [
+      "who fit stand before me",
+      "Nigerian Pidgin: Who could stand before the LORD?",
+      "pcm"
+    ],
+    [
+      "ta ni lè dúró níwájú mi",
+      "Yoruba: Who could stand before the LORD?",
+      "yo"
+    ],
+    [
+      "Wer kann vor mir bestehen",
+      "German: Who could stand before the LORD?",
+      "de"
+    ],
+    [
+      "mi yitayatzev lefanai hazeh",
+      "Hebrew: Who could stand before the LORD?",
+      "he"
+    ],
+    [
+      "wa zai tsaya a gabana",
+      "Hausa: Who could stand before the LORD?",
+      "ha"
+    ]
+  ],
+  "11": [
+    [
+      "everything under heaven na my own",
+      "Nigerian Pidgin: Everything beneath heaven belongs to God.",
+      "pcm"
+    ],
+    [
+      "gbogbo ohun lábẹ́ ọ̀run jẹ́ tèmi",
+      "Yoruba: Everything beneath heaven belongs to God.",
+      "yo"
+    ],
+    [
+      "Alles unter dem Himmel gehört mir",
+      "German: Everything beneath heaven belongs to God.",
+      "de"
+    ],
+    [
+      "kol tachat hashamayim li hu",
+      "Hebrew: Everything beneath heaven belongs to God.",
+      "he"
+    ],
+    [
+      "duk abin ƙarƙashin sama nawa ne",
+      "Hausa: Everything beneath heaven belongs to God.",
+      "ha"
+    ]
+  ],
+  "12": [
+    [
+      "I go tell una im strength",
+      "Nigerian Pidgin: God describes Leviathan’s strength and form.",
+      "pcm"
+    ],
+    [
+      "èmi yóò sọ agbára rẹ̀",
+      "Yoruba: God describes Leviathan’s strength and form.",
+      "yo"
+    ],
+    [
+      "Ich erzähle von seiner Kraft",
+      "German: God describes Leviathan’s strength and form.",
+      "de"
+    ],
+    [
+      "asaper al gevurato vetavnit gufo",
+      "Hebrew: God describes Leviathan’s strength and form.",
+      "he"
+    ],
+    [
+      "zan faɗi ƙarfinsa da siffarsa",
+      "Hausa: God describes Leviathan’s strength and form.",
+      "ha"
+    ]
+  ],
+  "13": [
+    [
+      "who fit remove im strong covering",
+      "Nigerian Pidgin: Who could strip Leviathan’s armor?",
+      "pcm"
+    ],
+    [
+      "ta ni lè yọ ìbora rẹ̀",
+      "Yoruba: Who could strip Leviathan’s armor?",
+      "yo"
+    ],
+    [
+      "Wer kann seinen Panzer abziehen",
+      "German: Who could strip Leviathan’s armor?",
+      "de"
+    ],
+    [
+      "mi yigaleh et malbusho hachitzon",
+      "Hebrew: Who could strip Leviathan’s armor?",
+      "he"
+    ],
+    [
+      "who can strip him armor",
+      "Jamaican Patois: Who could strip Leviathan’s armor?",
+      "jam"
+    ]
+  ],
+  "14": [
+    [
+      "im teeth make people fear",
+      "Nigerian Pidgin: Leviathan’s teeth are terrifying.",
+      "pcm"
+    ],
+    [
+      "eyín rẹ̀ kún fún ẹ̀rù",
+      "Yoruba: Leviathan’s teeth are terrifying.",
+      "yo"
+    ],
+    [
+      "Seine Zähne verbreiten Schrecken",
+      "German: Leviathan’s teeth are terrifying.",
+      "de"
+    ],
+    [
+      "shinav saviv eimah rabbah",
+      "Hebrew: Leviathan’s teeth are terrifying.",
+      "he"
+    ],
+    [
+      "him teeth dem bring fear",
+      "Jamaican Patois: Leviathan’s teeth are terrifying.",
+      "jam"
+    ]
+  ],
+  "15": [
+    [
+      "im scales lock tight together",
+      "Nigerian Pidgin: Leviathan’s scales are tightly sealed.",
+      "pcm"
+    ],
+    [
+      "ìpẹ́ rẹ̀ dì mọ́ ara wọn",
+      "Yoruba: Leviathan’s scales are tightly sealed.",
+      "yo"
+    ],
+    [
+      "Seine Schuppen schließen fest zusammen",
+      "German: Leviathan’s scales are tightly sealed.",
+      "de"
+    ],
+    [
+      "kaskasim segurot chatom tzar",
+      "Hebrew: Leviathan’s scales are tightly sealed.",
+      "he"
+    ],
+    [
+      "him scales lock up tight",
+      "Jamaican Patois: Leviathan’s scales are tightly sealed.",
+      "jam"
+    ]
+  ],
+  "16": [
+    [
+      "air no fit pass between scales",
+      "Nigerian Pidgin: Even air cannot pass between Leviathan’s scales.",
+      "pcm"
+    ],
+    [
+      "afẹ́fẹ́ kò lè kọjá àárín wọn",
+      "Yoruba: Even air cannot pass between Leviathan’s scales.",
+      "yo"
+    ],
+    [
+      "Luft dringt nicht dazwischen hindurch",
+      "German: Even air cannot pass between Leviathan’s scales.",
+      "de"
+    ],
+    [
+      "ruach lo tavo beineihem klal",
+      "Hebrew: Even air cannot pass between Leviathan’s scales.",
+      "he"
+    ],
+    [
+      "air cyan pass between dem",
+      "Jamaican Patois: Even air cannot pass between Leviathan’s scales.",
+      "jam"
+    ]
+  ],
+  "17": [
+    [
+      "im scales no fit separate",
+      "Nigerian Pidgin: Leviathan’s scales cannot be separated.",
+      "pcm"
+    ],
+    [
+      "ìpẹ́ rẹ̀ kò lè yà",
+      "Yoruba: Leviathan’s scales cannot be separated.",
+      "yo"
+    ],
+    [
+      "Seine Schuppen lassen sich nicht trennen",
+      "German: Leviathan’s scales cannot be separated.",
+      "de"
+    ],
+    [
+      "devukim zeh el zeh chazak",
+      "Hebrew: Leviathan’s scales cannot be separated.",
+      "he"
+    ]
+  ],
+  "18": [
+    [
+      "im eyes shine like morning",
+      "Nigerian Pidgin: Leviathan’s eyes shine like dawn.",
+      "pcm"
+    ],
+    [
+      "ojú rẹ̀ ń tàn bí àárọ̀",
+      "Yoruba: Leviathan’s eyes shine like dawn.",
+      "yo"
+    ],
+    [
+      "Seine Augen leuchten wie Morgenlicht",
+      "German: Leviathan’s eyes shine like dawn.",
+      "de"
+    ],
+    [
+      "einav keafapei shachar meirot",
+      "Hebrew: Leviathan’s eyes shine like dawn.",
+      "he"
+    ]
+  ],
+  "19": [
+    [
+      "fire sparks jump from im mouth",
+      "Nigerian Pidgin: Flames and sparks leap from Leviathan’s mouth.",
+      "pcm"
+    ],
+    [
+      "iná ń jáde láti ẹnu rẹ̀",
+      "Yoruba: Flames and sparks leap from Leviathan’s mouth.",
+      "yo"
+    ],
+    [
+      "Funken springen aus seinem Mund",
+      "German: Flames and sparks leap from Leviathan’s mouth.",
+      "de"
+    ],
+    [
+      "lapidim yotzim mipi Livyatan",
+      "Hebrew: Flames and sparks leap from Leviathan’s mouth.",
+      "he"
+    ]
+  ],
+  "20": [
+    [
+      "smoke come from im nose",
+      "Nigerian Pidgin: Smoke rises from Leviathan’s nostrils.",
+      "pcm"
+    ],
+    [
+      "èéfín ń jáde láti imú rẹ̀",
+      "Yoruba: Smoke rises from Leviathan’s nostrils.",
+      "yo"
+    ],
+    [
+      "Rauch steigt aus seinen Nüstern",
+      "German: Smoke rises from Leviathan’s nostrils.",
+      "de"
+    ],
+    [
+      "ashan yotzeh min apav kaan",
+      "Hebrew: Smoke rises from Leviathan’s nostrils.",
+      "he"
+    ]
+  ],
+  "21": [
+    [
+      "im breath set coal on fire",
+      "Nigerian Pidgin: Leviathan’s breath ignites coals.",
+      "pcm"
+    ],
+    [
+      "èémí rẹ̀ ń jó ẹyín",
+      "Yoruba: Leviathan’s breath ignites coals.",
+      "yo"
+    ],
+    [
+      "Sein Atem entzündet die Kohlen",
+      "German: Leviathan’s breath ignites coals.",
+      "de"
+    ],
+    [
+      "ruacho madlik gechalim boarim",
+      "Hebrew: Leviathan’s breath ignites coals.",
+      "he"
+    ]
+  ],
+  "22": [
+    [
+      "strength dey inside im neck",
+      "Nigerian Pidgin: Leviathan’s neck is strong and inspires dread.",
+      "pcm"
+    ],
+    [
+      "agbára wà nínú ọrùn rẹ̀",
+      "Yoruba: Leviathan’s neck is strong and inspires dread.",
+      "yo"
+    ],
+    [
+      "Stärke sitzt in seinem Nacken",
+      "German: Leviathan’s neck is strong and inspires dread.",
+      "de"
+    ],
+    [
+      "oz shochein betzavaro tamid",
+      "Hebrew: Leviathan’s neck is strong and inspires dread.",
+      "he"
+    ]
+  ],
+  "23": [
+    [
+      "im flesh hold strong together",
+      "Nigerian Pidgin: Leviathan’s flesh is firm and immovable.",
+      "pcm"
+    ],
+    [
+      "ara rẹ̀ dì mọ́ ara rẹ̀",
+      "Yoruba: Leviathan’s flesh is firm and immovable.",
+      "yo"
+    ],
+    [
+      "Sein Fleisch sitzt unbeweglich fest",
+      "German: Leviathan’s flesh is firm and immovable.",
+      "de"
+    ],
+    [
+      "besar gufo davuk vechazak",
+      "Hebrew: Leviathan’s flesh is firm and immovable.",
+      "he"
+    ]
+  ],
+  "24": [
+    [
+      "im heart hard like stone",
+      "Nigerian Pidgin: Leviathan’s heart is hard as stone.",
+      "pcm"
+    ],
+    [
+      "ọkàn rẹ̀ le bí òkúta",
+      "Yoruba: Leviathan’s heart is hard as stone.",
+      "yo"
+    ],
+    [
+      "Sein Herz ist hart wie Stein",
+      "German: Leviathan’s heart is hard as stone.",
+      "de"
+    ],
+    [
+      "libo chazak keeven tarechet",
+      "Hebrew: Leviathan’s heart is hard as stone.",
+      "he"
+    ]
+  ],
+  "25": [
+    [
+      "strong people fear when e rise",
+      "Nigerian Pidgin: Even mighty people fear Leviathan.",
+      "pcm"
+    ],
+    [
+      "àwọn alágbára bẹ̀rù nígbà tó dìde",
+      "Yoruba: Even mighty people fear Leviathan.",
+      "yo"
+    ],
+    [
+      "Selbst Mächtige fürchten sein Aufsteigen",
+      "German: Even mighty people fear Leviathan.",
+      "de"
+    ],
+    [
+      "gibborim yiru bekumo meod",
+      "Hebrew: Even mighty people fear Leviathan.",
+      "he"
+    ]
+  ],
+  "26": [
+    [
+      "sword spear no fit wound am",
+      "Nigerian Pidgin: Weapons cannot pierce Leviathan.",
+      "pcm"
+    ],
+    [
+      "idà àti ọ̀kọ̀ kò lè gún un",
+      "Yoruba: Weapons cannot pierce Leviathan.",
+      "yo"
+    ],
+    [
+      "Schwert und Speer verletzen ihn nicht",
+      "German: Weapons cannot pierce Leviathan.",
+      "de"
+    ],
+    [
+      "cherev vechanit lo yachziku bo",
+      "Hebrew: Weapons cannot pierce Leviathan.",
+      "he"
+    ]
+  ],
+  "27": [
+    [
+      "iron be straw for im",
+      "Nigerian Pidgin: Leviathan treats iron and bronze as weak.",
+      "pcm"
+    ],
+    [
+      "irin dà bí koríko lójú rẹ̀",
+      "Yoruba: Leviathan treats iron and bronze as weak.",
+      "yo"
+    ],
+    [
+      "Eisen gilt ihm wie Stroh",
+      "German: Leviathan treats iron and bronze as weak.",
+      "de"
+    ],
+    [
+      "barzel kehashav lo kash",
+      "Hebrew: Leviathan treats iron and bronze as weak.",
+      "he"
+    ]
+  ],
+  "28": [
+    [
+      "arrow stone no make am run",
+      "Nigerian Pidgin: Arrows and stones do not drive Leviathan off.",
+      "pcm"
+    ],
+    [
+      "ọfà àti òkúta kò lé e",
+      "Yoruba: Arrows and stones do not drive Leviathan off.",
+      "yo"
+    ],
+    [
+      "Pfeile und Steine vertreiben ihn nicht",
+      "German: Arrows and stones do not drive Leviathan off.",
+      "de"
+    ],
+    [
+      "chitzim vaavanim lo yanisuhu",
+      "Hebrew: Arrows and stones do not drive Leviathan off.",
+      "he"
+    ]
+  ],
+  "29": [
+    [
+      "e laugh at dart and spear",
+      "Nigerian Pidgin: Leviathan laughs at darts and spears.",
+      "pcm"
+    ],
+    [
+      "ó rẹ́rìn-ín sí ọ̀fà àti ọ̀kọ̀",
+      "Yoruba: Leviathan laughs at darts and spears.",
+      "yo"
+    ],
+    [
+      "Er lacht über Wurfspeere und Lanzen",
+      "German: Leviathan laughs at darts and spears.",
+      "de"
+    ],
+    [
+      "yischak lechanit ulechitzim rabbim",
+      "Hebrew: Leviathan laughs at darts and spears.",
+      "he"
+    ]
+  ],
+  "30": [
+    [
+      "im belly scratch muddy ground",
+      "Nigerian Pidgin: Leviathan’s underside scores the mud.",
+      "pcm"
+    ],
+    [
+      "abẹ́ rẹ̀ ń gé ẹrẹ̀",
+      "Yoruba: Leviathan’s underside scores the mud.",
+      "yo"
+    ],
+    [
+      "Sein Bauch ritzt den Schlamm",
+      "German: Leviathan’s underside scores the mud.",
+      "de"
+    ],
+    [
+      "tachtav charitzei chereś baṭit",
+      "Hebrew: Leviathan’s underside scores the mud.",
+      "he"
+    ]
+  ],
+  "31": [
+    [
+      "e make sea boil like pot",
+      "Nigerian Pidgin: Leviathan churns the sea like a pot.",
+      "pcm"
+    ],
+    [
+      "ó mú òkun hó bí ìkòkò",
+      "Yoruba: Leviathan churns the sea like a pot.",
+      "yo"
+    ],
+    [
+      "Er lässt das Meer kochen",
+      "German: Leviathan churns the sea like a pot.",
+      "de"
+    ],
+    [
+      "yartiach et hayam kassir",
+      "Hebrew: Leviathan churns the sea like a pot.",
+      "he"
+    ]
+  ],
+  "32": [
+    [
+      "im wake shine for deep",
+      "Nigerian Pidgin: Leviathan leaves a shining wake.",
+      "pcm"
+    ],
+    [
+      "ipa rẹ̀ ń tàn nínú òkun",
+      "Yoruba: Leviathan leaves a shining wake.",
+      "yo"
+    ],
+    [
+      "Seine Spur leuchtet im Meer",
+      "German: Leviathan leaves a shining wake.",
+      "de"
+    ],
+    [
+      "netiv meirim acharav bayam",
+      "Hebrew: Leviathan leaves a shining wake.",
+      "he"
+    ]
+  ],
+  "33": [
+    [
+      "nobody like am for earth",
+      "Nigerian Pidgin: Leviathan has no equal on earth.",
+      "pcm"
+    ],
+    [
+      "kò sí ẹni bí i lórí ayé",
+      "Yoruba: Leviathan has no equal on earth.",
+      "yo"
+    ],
+    [
+      "Keiner auf Erden gleicht ihm",
+      "German: Leviathan has no equal on earth.",
+      "de"
+    ],
+    [
+      "ein kamohu al haaretz klal",
+      "Hebrew: Leviathan has no equal on earth.",
+      "he"
+    ]
+  ],
+  "34": [
+    [
+      "e be king over proud ones",
+      "Nigerian Pidgin: Leviathan rules over the proud.",
+      "pcm"
+    ],
+    [
+      "ó jẹ́ ọba àwọn agbéraga",
+      "Yoruba: Leviathan rules over the proud.",
+      "yo"
+    ],
+    [
+      "Er ist König über Stolze",
+      "German: Leviathan rules over the proud.",
+      "de"
+    ],
+    [
+      "hu melech al kol benei shachatz",
+      "Hebrew: Leviathan rules over the proud.",
+      "he"
+    ],
+    [
+      "es rey sobre los orgullosos",
+      "Spanish: Leviathan rules over the proud.",
+      "es"
+    ],
+    [
+      "ni mfalme juu ya wenye kiburi",
+      "Swahili: Leviathan rules over the proud.",
+      "sw"
+    ]
+  ]
+}

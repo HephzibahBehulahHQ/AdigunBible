@@ -1,0 +1,10 @@
+# 1 Chronicles 10 — local draft evidence
+
+Status: **provisional local draft; not release ready**. No Git, reader, merge, or deployment edits were made.
+
+- Source: saved `bible.zip` entry `bible/1 Chronicles/Chapter 10.txt`, extracted to this folder; 14 numbered verses.
+- Draft: `Chapter 10 - Verse Data.mjs` generated 14 ordered verses. The Philistine battle, Saul's three sons, his wound and death, the armor-bearer's death, the Philistine desecration, Jabesh-gilead's burial and seven-day fast, and the stated reasons for the LORD's judgment are represented. A follow-up source spot check corrected verse 4 so its Hebrew clause says Saul fell on his sword without moving his confirmed death ahead of verse 5, and verse 8 so its Yoruba clause identifies Saul and his sons as the bodies found. Full independent source and theological review remains pending.
+- `node --check '1 Chronicles/Chapter 10 - Verse Data.mjs'`, `node scripts/draft-local-historical-chapter.mjs '1 Chronicles' 10`, and `node scripts/compile-local-chapter.mjs '1 Chronicles/Chapter 10 - Working Draft.md'` passed. Compilation produced 14 verses and 74 hover glosses with palette emoji decoration.
+- `node scripts/audit-local-voice.mjs --strict --details '1 Chronicles/Chapter 10 - Working Draft.md'` returned zero hard failures but **14 plain-cue advisory flags (verses 1–14)**. I did not add a repeated slang tag merely to suppress the flags in a death scene. The whole-verse Gen Z voice gate remains pending, and switched clauses still need natural-join review.
+- `node scripts/verify-local-reader-candidate.mjs '1 Chronicles' 10` passed: 14 verses and 74 reader-matched glosses; pcm/yo/de/he each 14, fr/ig/ha/jam each 4, es/sw each 1. No actual rendered reader candidate was checked.
+- Native-language accuracy, contextual gloss precision, natural code-switch flow, full source meaning, solemn whole-verse voice, and actual hover/navigation/visual rendering remain **pending**. Do not mark the chapter complete or merge-ready.
