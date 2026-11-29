@@ -25,6 +25,35 @@ const data = [
   [`Remember again that you were enslaved in Egypt. That memory is why this command lands here—{{he}}. {{pcm}}; {{yo}}; {{de}}. For real, do not forget the people who need the leftovers.`, 'Remember una slavery for Egypt','Rántí pé ẹrú ni yín ní Ejibiti','Denkt an eure Knechtschaft in Ägypten','Vezakharta ki eved hayita beeretz mitzrayim'],
 ];
 
+// Place the switches in the verse's sequence of actions, not as an appended
+// block of parallel paraphrases. Hover meanings still need language review.
+const woven = [
+  `If a husband finds the stated indecency and dismisses his wife, {{he}}: {{pcm}}, {{yo}}, {{de}}. The certificate goes into her hand, for real. {{fr}}.`,
+  `After that, {{he}}; {{pcm}}, {{yo}}, {{de}}. She may leave and marry another man, no cap. {{ig}}.`,
+  `Then if {{he}}—{{pcm}}, {{yo}}, {{de}}—or the second husband dies, the case moves to its next rule, seriously. {{ha}}.`,
+  `The first husband {{he}}: {{pcm}}, {{yo}}, {{de}}. The LORD calls taking her back after that second marriage detestable; do not load sin onto his land, for real. {{jam}}.`,
+  `For a new husband, {{he}}: {{pcm}}, {{yo}}, {{de}}. No war or public duty for one year; let him bring joy to his wife, no cap. {{fr}}.`,
+  `A family's millstones keep food coming, so {{he}}: {{pcm}}, {{yo}}, {{de}}. Taking either as a pledge is taking a life in pledge, seriously. {{ig}}.`,
+  `If someone kidnaps a fellow Israelite and enslaves or sells them, {{he}}. {{pcm}}; {{yo}}, {{de}}. The kidnapper dies; remove that evil, seriously. {{ha}}.`,
+  `With serious skin disease, {{he}}: {{pcm}}, {{yo}}, {{de}}. Follow all the Levitical priests teach, exactly as commanded, for real. {{jam}}.`,
+  `On the Egypt road, {{he}}. {{pcm}}; {{yo}}, {{de}}. Remember what the LORD did to Miriam, no cap. {{fr}}.`,
+  `When you make a loan, {{he}}: {{pcm}}, {{yo}}, {{de}}. Do not enter the borrower's house for collateral, for real. {{ig}}.`,
+  `Instead, {{he}}; {{pcm}}, {{yo}}, {{de}}. The borrower brings the pledge out while you wait outside, no cap. {{ha}}.`,
+  `If that borrower is poor, {{he}}: {{pcm}}, {{yo}}, {{de}}. They need their garment at night, seriously. {{jam}}.`,
+  `So {{he}}—{{pcm}}, {{yo}}, {{de}}. Return the cloak by sunset so they can sleep and bless you; the LORD counts it right, for real. {{fr}}.`,
+  `For a poor hired worker, {{he}}: {{pcm}}, {{yo}}, {{de}}. Whether local or foreign in your town, do not exploit them, seriously. {{ig}}.`,
+  `Pay on time: {{he}}; {{pcm}}, {{yo}}, {{de}}. They need that wage today; if they cry to the LORD over your delay, the sin is yours, for real. {{ha}}.`,
+  `The rule for guilt is {{he}}: {{pcm}}, {{yo}}, {{de}}. Parents and children answer for their own offenses, not one another's, no cap. {{jam}}.`,
+  `For a foreigner, orphan, or widow, {{he}}: {{pcm}}, {{yo}}, {{de}}. Do not bend justice or seize a widow's garment as collateral, seriously. {{es}}.`,
+  `Remember {{he}}—{{pcm}}, {{yo}}, {{de}}. The LORD redeemed you from Egypt's slavery; that memory must shape this care, for real. {{sw}}.`,
+  `At harvest, if you forget a sheaf, {{he}}: {{pcm}}, {{yo}}, {{de}}. Leave it for the foreigner, orphan, and widow; the LORD can bless your work, no cap.`,
+  `When you beat olives, {{he}}: {{pcm}}, {{yo}}, {{de}}. Do not go back over the branches; leave the rest for the foreigner, orphan, and widow, for real.`,
+  `When you gather grapes, {{he}}: {{pcm}}, {{yo}}, {{de}}. Do not strip the vineyard again; the rest belongs to the foreigner, orphan, and widow, no cap.`,
+  `One more time, {{he}}: {{pcm}}, {{yo}}, {{de}}. You were enslaved in Egypt; that is why this command stands, for real.`,
+];
+if (woven.length !== data.length) throw new Error('One woven template is required per verse');
+data.forEach((row, index) => { row[0] = woven[index]; });
+
 const extras = {fr:new Set([1,5,9,13]),ig:new Set([2,6,10,14]),ha:new Set([3,7,11,15]),jam:new Set([4,8,12,16]),es:new Set([17]),sw:new Set([18])};
 const meanings = [
   'the husband gives his wife a written divorce certificate',
