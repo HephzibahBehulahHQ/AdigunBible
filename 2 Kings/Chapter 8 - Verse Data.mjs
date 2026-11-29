@@ -1,4 +1,5 @@
 // Original local draft from the owner's saved 2 Kings 8 source.
+import revisions from './Chapter 8 - Woven Revision.mjs';
 const core = {
   woman:[
     ['pcm','Woman wey Elisha son revive','the woman whose son Elisha revived'],
@@ -94,9 +95,15 @@ const verses = [
   ['Ahaziah joined Joram son of Ahab in war against Hazael king of Syria at Ramoth-gilead. Syrians wounded Joram. For real, the campaign left Israel’s king hurt.', 'ahaziah'],
   ['Joram returned to Jezreel to heal from those Syrian wounds. Ahaziah king of Judah went there to see him because he was sick. No cap, their paths met again at the sickbed.', 'ahaziah'],
 ];
-export default verses.map(([prose, scene], i) => {
+const sourceRows = verses.map(([prose, scene], i) => {
   const supplement = extra[i + 1];
   if (!core[scene]) throw new Error(`Verse ${i + 1}: unknown scene`);
   return [`${prose.replace(/’/gu, "'")} {{pcm}}; {{yo}}; {{de}}; {{he}}.${supplement ? ` {{${supplement[0]}}}.` : ''}`,
     ...core[scene], ...(supplement ? [[supplement[0], supplement[1], supplement[2]]] : [])];
 });
+if (revisions.length !== sourceRows.length) throw new Error('2 Kings 8 revision count mismatch');
+export default sourceRows.map((row, index) => [
+  revisions[index][0],
+  ...revisions[index].slice(1),
+  ...row.slice(5),
+]);
