@@ -9,3 +9,5 @@ Local checks passed: the existing compiler found 11 verses, word-level palette e
 Reader registration, visual hover/rendering, independent language review, and final editorial sign-off are **pending**. No tracked reader file, merge, or deployment was changed in this draft.
 
 Retrofit note: the earlier core language tail lists were shortened and redistributed through the search, reunion, procession, and wedding images. The 11-verse compiler, strict cue audit, and 62-gloss hover verifier were rerun successfully. Naturalness and translation precision still need independent literary and language review.
+
+Second pass: verse 3 now distinguishes the watchmen, the question, and the one her soul loves; verse 7 distinguishes the sixty guards, their Israelite identity, and Solomon's bed. Their contextual glosses were narrowed. The tightened strict audit reports zero identical core-gloss flags, with semantic and literary review still pending.
