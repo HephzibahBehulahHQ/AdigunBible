@@ -1,4 +1,5 @@
 // Original local draft from the owner's saved 2 Kings 9 source.
+import revisions from './Chapter 9 - Woven Revision.mjs';
 const core = {
   anoint:[
     ['pcm','God choose Jehu rule Israel','God chose Jehu to rule Israel'],
@@ -96,9 +97,15 @@ const verses = [
   ['They reported back. Jehu said this fulfilled the LORD’s word spoken through Elijah: dogs would eat Jezebel at Jezreel. No cap, the warning was remembered.', 'jezebel'],
   ['The prophecy said her remains would be like refuse spread across Jezreel’s field, so no one could point and say, “This is Jezebel.” Seriously, the judgment ended in erasure.', 'jezebel'],
 ];
-export default verses.map(([prose, scene], i) => {
+const sourceRows = verses.map(([prose, scene], i) => {
   const supplement = extra[i + 1];
   if (!core[scene]) throw new Error(`Verse ${i + 1}: unknown scene`);
   return [`${prose.replace(/’/gu, "'")} {{pcm}}; {{yo}}; {{de}}; {{he}}.${supplement ? ` {{${supplement[0]}}}.` : ''}`,
     ...core[scene], ...(supplement ? [[supplement[0], supplement[1], supplement[2]]] : [])];
 });
+if (revisions.length !== sourceRows.length) throw new Error('2 Kings 9 revision count mismatch');
+export default sourceRows.map((row, index) => [
+  revisions[index][0],
+  ...revisions[index].slice(1),
+  ...row.slice(5),
+]);
