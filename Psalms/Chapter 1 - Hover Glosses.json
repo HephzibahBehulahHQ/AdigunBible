@@ -1,19 +1,19 @@
 {
   "1": [
     [
+      "Ashrei haish asher lo halakh",
+      "blessed is the person who did not walk",
+      "he"
+    ],
+    [
       "E no dey follow wicked advice",
       "this person does not follow wicked advice",
       "pcm"
     ],
     [
-      "Kò gba ìmọ̀ràn àwọn ènìyàn búburú",
-      "does not accept the counsel of wicked people",
+      "kò dúró ní ọ̀nà ẹlẹ́ṣẹ̀",
+      "does not stand in the way of sinners",
       "yo"
-    ],
-    [
-      "steht nicht auf dem Weg der Sünder",
-      "does not stand on the path of sinners",
-      "de"
     ],
     [
       "anaghị eso ndị mmehie",
@@ -21,46 +21,46 @@
       "ig"
     ],
     [
-      "lo yashav bemoshav letzim",
-      "does not sit in the seat of scoffers",
-      "he"
-    ],
-    [
-      "ba ya zauna tare da masu ba'a",
-      "he does not sit with scoffers",
-      "ha"
+      "nicht bei Spöttern sitzen bleibt",
+      "does not remain seated with scoffers",
+      "de"
     ],
     [
       "loin des moqueurs",
       "away from scoffers",
       "fr"
+    ],
+    [
+      "ba ya zauna tare da masu ba'a",
+      "he does not sit with scoffers",
+      "ha"
     ]
   ],
   "2": [
+    [
+      "Ki im betorat Adonai cheftzo",
+      "rather, his delight is in the LORD’s teaching",
+      "he"
+    ],
     [
       "Ó ní inú dídùn sí òfin Olúwa",
       "he delights in the LORD’s law",
       "yo"
     ],
     [
-      "E dey enjoy di LORD law",
-      "he delights in the LORD’s law",
-      "pcm"
+      "jour et nuit",
+      "day and night",
+      "fr"
     ],
     [
-      "Uvtorato yehgeh yomam valaylah",
-      "and on his teaching he meditates day and night",
-      "he"
+      "E dey think God word day night",
+      "he meditates on God’s word day and night",
+      "pcm"
     ],
     [
       "Tag und Nacht denkt er darüber nach",
       "day and night he meditates on it",
       "de"
-    ],
-    [
-      "jour et nuit",
-      "day and night",
-      "fr"
     ],
     [
       "Ọ na-atụgharị uche ehihie na abalị",
@@ -112,9 +112,14 @@
   ],
   "4": [
     [
-      "Wicked people no stand like dat",
-      "the wicked are not like the rooted tree",
+      "Wicked people no be rooted tree",
+      "wicked people are not like the rooted tree",
       "pcm"
+    ],
+    [
+      "wọ́n dà bí ìyàngbò afẹ́fẹ́ ń gbá",
+      "they are like chaff the wind blows",
+      "yo"
     ],
     [
       "Kamotz asher tidfenu ruach",
@@ -122,32 +127,37 @@
       "he"
     ],
     [
-      "Der Wind verweht die Spreu",
-      "the wind scatters the chaff",
+      "ohne Wurzeln vom Wind verweht",
+      "without roots, blown away by wind",
       "de"
     ],
     [
-      "Afẹ́fẹ́ ń gbá wọn lọ",
-      "the wind blows them away",
-      "yo"
-    ],
-    [
-      "ifufe na-eburu ha pụọ",
-      "the wind carries them away",
+      "ifufe",
+      "wind",
       "ig"
     ],
     [
-      "iska tana kwashe su",
-      "the wind carries them away",
+      "iska",
+      "wind",
       "ha"
     ],
     [
-      "di breeze blow dem weh",
-      "the wind blows them away",
+      "di breeze",
+      "the breeze",
       "jam"
     ]
   ],
   "5": [
+    [
+      "le jour du jugement",
+      "the day of judgment",
+      "fr"
+    ],
+    [
+      "ranar shari'a",
+      "day of judgment",
+      "ha"
+    ],
     [
       "Lo yakumu reshaim bamishpat",
       "the wicked will not stand in judgment",
@@ -159,46 +169,36 @@
       "pcm"
     ],
     [
+      "ọgbakọ ndị ezi omume",
+      "assembly of the righteous",
+      "ig"
+    ],
+    [
       "keinen Platz in der Gemeinde der Gerechten",
       "no place in the assembly of the righteous",
       "de"
     ],
     [
-      "Àwọn ẹlẹ́ṣẹ̀ kò ní dúró ní ìdájọ́",
-      "sinners will not stand in judgment",
+      "ẹlẹ́ṣẹ̀ kò sí nínú ìjọ olódodo",
+      "sinners are not in the righteous assembly",
       "yo"
     ],
     [
-      "les pécheurs ne tiendront pas",
-      "sinners will not stand",
-      "fr"
-    ],
-    [
-      "Ndị mmehie agaghị eguzo n’ikpe",
-      "sinners will not stand in judgment",
-      "ig"
-    ],
-    [
-      "masu zunubi ba za su tsaya a shari'a",
-      "sinners will not stand in judgment",
-      "ha"
-    ],
-    [
-      "no estarán entre los justos",
-      "they will not be among the righteous",
+      "entre los justos",
+      "among the righteous",
       "es"
     ]
   ],
   "6": [
     [
-      "Ki yodea Adonai derekh tzadikim",
-      "for the LORD knows the way of the righteous",
-      "he"
-    ],
-    [
       "Olúwa mọ ọ̀nà àwọn olódodo",
       "the LORD knows the way of the righteous",
       "yo"
+    ],
+    [
+      "Ki yodea Adonai derekh tzadikim",
+      "for the LORD knows the way of the righteous",
+      "he"
     ],
     [
       "God sabi road wey righteous dey take",
