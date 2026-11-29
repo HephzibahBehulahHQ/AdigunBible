@@ -70,6 +70,128 @@ const woven = [
 if (woven.length !== data.length) throw new Error('One woven template is required per verse');
 data.forEach((row, index) => { row[0] = woven[index]; });
 
+const refined = new Map([
+  [1, {
+    text: `Spot {{he}}—an ox out there, or sheep {{pcm}}? {{yo}}; {{de}}. Your neighbor gets the animal back, for real. {{fr}}.`,
+    sw: [['he','et shor achikha nidachim','your neighbor’s ox wandering'],['pcm','wey don waka loss','that has wandered away'],['yo','má ṣe fojú kọ́ wọn','do not ignore them'],['de','bring sie ihm zurück','bring them back to him']],
+  }],
+  [2, {
+    text: `If {{pcm}}, or you do not know who owns it, {{he}}. {{yo}}, then {{de}} when they come looking. No cap, keep it safe meanwhile. {{ig}}.`,
+    sw: [['pcm','owner dey far from you','the owner is far away'],['he','Vaasafto el tokh beitekha','take it into your house'],['yo','tọ́jú rẹ títí olúwa yóò fi wá','care for it until the owner comes'],['de','gib es ihm zurück','give it back to the owner']],
+  }],
+  [3, {
+    text: `Same energy for a {{pcm}}: {{he}}. {{yo}}; {{de}}. Whatever your neighbor lost, return it, for real. {{ha}}.`,
+    sw: [['pcm','donkey coat or anytin wey loss','a lost donkey, coat, or anything else'],['he','Ken taaseh lekhol avedat achikha','do the same for every lost thing of your neighbor'],['yo','má ṣe fojú kọ́ ọ','do not ignore it'],['de','gib es ihm zurück','give it back to the owner']],
+  }],
+  [4, {
+    text: `See a neighbor's animal down on the road {{pcm}}? {{yo}}; {{he}}—{{de}}. Give them a hand, no cap. {{jam}}.`,
+    sw: [['pcm','wey don fall for road','that has fallen on the road'],['yo','má ṣe fojú kọ́ ọ','do not ignore it'],['he','Hakem takim imo et behamato','help him lift his animal'],['de','hilf ihm beim Aufrichten','help him lift it']],
+  }],
+  [5, {
+    text: `On clothing, {{he}}; {{pcm}}. And {{yo}}—{{de}}. This is the LORD's serious boundary, for real. {{fr}}.`,
+    sw: [['he','khli gever al ishah','a man’s apparel on a woman'],['pcm','man no wear woman cloth','a man must not wear a woman’s garment'],['yo','ẹnikẹ́ni tí ó bá ṣe bẹ́ẹ̀','anyone who does so'],['de','ist dem HERRN ein Gräuel','is detestable to the LORD']],
+  }],
+  [6, {
+    text: `If {{he}} with {{pcm}} and {{yo}}, {{de}}. Leave the mother, seriously. {{ig}}.`,
+    sw: [['he','Ki yikare kan tzipor lefanekha','if you come across a bird’s nest'],['pcm','eggs or small chicks dey','there are eggs or small chicks'],['yo','ìyá ẹyẹ jókòó lórí wọn','the mother bird sits over them'],['de','nimm sie nicht mit den Jungen','do not take her with the young']],
+  }],
+  [7, {
+    text: `Instead, {{he}}; {{pcm}}. {{yo}} and {{de}}—that's the promise tied to this command, no cap. {{ha}}.`,
+    sw: [['he','Shaleach teshalach et haem','you must release the mother'],['pcm','young ones fit be your own','you may take the young'],['yo','kí ó lè dára fún ọ','so it may go well with you'],['de','damit du lange lebst','so that you live long']],
+  }],
+  [8, {
+    text: `When {{he}}, {{pcm}}, {{yo}}; {{de}}. Build that protection, fam—one fall can bring blood guilt home. {{jam}}.`,
+    sw: [['he','Ki tivneh bayit chadash','when you build a new house'],['pcm','put rail round the roof','put a railing around the roof'],['yo','kí ẹnikẹ́ni má bàa ṣubú','so nobody falls'],['de','sonst kommt Blutschuld über dein Haus','otherwise blood guilt comes on your house']],
+  }],
+  [9, {
+    text: `In your vineyard, {{he}}. If {{pcm}}, {{yo}} and {{de}}—the harvest is compromised, for real. {{fr}}.`,
+    sw: [['he','Lo tizra karmecha kilayim','do not sow mixed kinds in your vineyard'],['pcm','different seed don mix inside','different kinds of seed have been mixed there'],['yo','irúgbìn tí o gbìn','the seed you sow'],['de','und der Ertrag wird unrein','and the yield becomes defiled']],
+  }],
+  [10, {
+    text: `For plowing, {{he}}: {{pcm}} {{yo}} {{de}}. Keep the animals apart in that furrow, no cap. {{ig}}.`,
+    sw: [['he','Lo tacharosh beshor uvachamor yachdav','do not plow with ox and donkey together'],['pcm','cow and donkey dey there','an ox and donkey are there'],['yo','ní ìjàgà kan náà','in the same yoke'],['de','nicht zusammen pflügen lassen','do not make them plow together']],
+  }],
+  [11, {
+    text: `For this cloth, {{he}}. {{pcm}} with {{yo}}? {{de}}. This fabric pairing is barred here, for real. {{ha}}.`,
+    sw: [['he','Lo tilbash shaatnez tzemer ufishtim yachdav','do not wear wool and linen mixed together'],['pcm','wool cloth dey with linen','wool cloth is paired with linen'],['yo','ninu aṣọ kan náà','in the same garment'],['de','trag diese Mischung nicht','do not wear that mixture']],
+  }],
+  [12, {
+    text: `On your garment, {{he}}: {{pcm}} {{yo}} {{de}}. Four corners, tassels on each, no cap. {{jam}}.`,
+    sw: [['he','Gedilim taaseh lakh al arba kanfot kesutekha','make tassels for the four corners of your garment'],['pcm','put tassel for all corners','put tassels on all corners'],['yo','mẹ́rin igun aṣọ rẹ','the four corners of your garment'],['de','an deinem Überwurf befestigen','attach them to your wrap']],
+  }],
+  [13, {
+    text: `If {{he}}, {{pcm}}, and {{yo}}—{{de}}. Hold up: his hostility after the marriage opens this case. {{fr}}.`,
+    sw: [['he','Ki yikach ish ishah','if a man takes a wife'],['pcm','e sleep with her','he sleeps with her'],['yo','ó sì kórìíra rẹ̀','and he hates her'],['de','danach wendet er sich ab','then he turns away']],
+  }],
+  [14, {
+    text: `He {{he}}, {{pcm}}, and claims {{yo}} {{de}}. That accusation puts her name at risk, seriously. {{ig}}.`,
+    sw: [['he','Vesam lah alilot devarim','he brings charges against her'],['pcm','e spoil her name','he damages her reputation'],['yo','kò rí ẹ̀rí ìwàbímọ rẹ̀','he found no sign of her virginity'],['de','als er zu ihr kam','when he came to her']],
+  }],
+  [15, {
+    text: `Her parents {{he}} and {{pcm}} with {{de}} {{yo}}. Evidence before the elders, for real. {{ha}}.`,
+    sw: [['he','Velakach avi hanaarah veimah','the young woman’s father and mother take it'],['pcm','carry evidence go town gate','carry the evidence to the town gate'],['de','die Zeichen ihrer Jungfräulichkeit','the signs of her virginity'],['yo','níwájú àwọn àgbà ìlú','before the town elders']],
+  }],
+  [16, {
+    text: `Her father {{he}}: “{{pcm}} {{yo}}; {{de}}.” The elders hear the family's claim, for real. {{jam}}.`,
+    sw: [['he','Veamar avi hanaarah el hazekenim','the young woman’s father says to the elders'],['pcm','I give am my daughter','I gave him my daughter'],['yo','kí ó jẹ́ aya rẹ̀','to become his wife'],['de','nun hasst er sie','now he hates her']],
+  }],
+  [17, {
+    text: `He answers, “{{pcm}}; {{yo}}.” Then {{he}} {{de}}. That cloth is shown in public, no cap. {{es}}.`,
+    sw: [['pcm','e talk say she no virgin','he says she was not a virgin'],['yo','ẹ̀rí ọmọbìnrin mi wà níhìn-ín','here is my daughter’s evidence'],['he','Ufarshu hasimlah lifnei ziknei hair','they spread the cloth before the town elders'],['de','vor den Ältesten der Stadt','before the town elders']],
+  }],
+  [18, {
+    text: `The elders {{he}}: {{pcm}} and {{yo}} {{de}}. The husband faces discipline, seriously. {{sw}}.`,
+    sw: [['he','Velakechu ziknei hair hahi et haish veyisseru oto','the town elders take the man and discipline him'],['pcm','dem hold dat husband','they take hold of that husband'],['yo','wọ́n bá a wí','they discipline him'],['de','wegen der falschen Anklage','because of the false accusation']],
+  }],
+  [19, {
+    text: `The sentence: {{he}}, {{pcm}}, because {{yo}}; {{de}}. One hundred silver shekels, and he can never divorce her, for real.`,
+    sw: [['he','Veanshu oto meah kesef','they fine him one hundred silver'],['pcm','pay her father dat money','pay that money to her father'],['yo','orúkọ rẹ̀ tí ó bà jẹ́','her reputation that he ruined'],['de','sie bleibt seine Frau ohne Scheidung','she remains his wife without divorce']],
+  }],
+  [20, {
+    text: `But if {{he}}, and {{pcm}}, {{yo}}—{{de}}. Hold up: the evidence changes the case.`,
+    sw: [['he','Veim emet hayah hadavar hazeh','if this matter was true'],['pcm','no sign dey for her','there is no sign of her virginity'],['yo','ẹ̀sùn náà jẹ́ òtítọ́','the accusation is true'],['de','der Fall geht anders weiter','the case proceeds differently']],
+  }],
+  [21, {
+    text: `She is brought to {{pcm}}; then {{he}}. The law calls it {{yo}} and says {{de}}. This death sentence is grave, seriously.`,
+    sw: [['pcm','her father door for town','her father’s doorway in town'],['he','Vesakaluha anshei irah baavanim vametah','the men of her town stone her to death'],['yo','ìtìjú kan ní Israẹli','a disgrace in Israel'],['de','tilgt das Böse aus eurer Mitte','remove evil from among you']],
+  }],
+  [22, {
+    text: `If a man lies with {{pcm}}, {{he}}—{{yo}}; {{de}}. Both are subject to death under this law, seriously.`,
+    sw: [['pcm','woman wey don marry another man','a woman married to another man'],['he','Umetu gam shneihem haish hashokhev im haishah','both die, the man who lay with the woman too'],['yo','àwọn méjèèjì ni yóò kú','both of them shall die'],['de','entfernt das Böse aus Israel','remove evil from Israel']],
+  }],
+  [23, {
+    text: `If {{he}} and {{pcm}}, {{yo}}—{{de}}. The setting is a town, and the next judgment turns on it, hold up.`,
+    sw: [['he','Ki yihyeh naarah vetulah meorasah leish','if a virgin is betrothed to a man'],['pcm','another man meet am for town','another man meets her in town'],['yo','ó sì bá a sùn','and he lies with her'],['de','in der Stadt geschieht es','it happens in the town']],
+  }],
+  [24, {
+    text: `At the gate, {{he}}: {{pcm}} and {{yo}}; {{de}}. The law sentences both to stoning, seriously.`,
+    sw: [['he','Vesakaltam otam baavanim vametu','stone both of them and they die'],['pcm','she no cry out for town','she did not cry out in town'],['yo','ó ba aya aládùúgbò jẹ́','he violated his neighbor’s wife'],['de','entfernt das Böse aus eurer Mitte','remove evil from among you']],
+  }],
+  [25, {
+    text: `But if {{de}} and {{pcm}}, {{he}}. {{yo}}—only the attacker dies, for real.`,
+    sw: [['de','sie war schon verlobt','she was already betrothed'],['pcm','for field e force her','in the field he forces her'],['he','Uhechezik bah haish veshakhav imah','the man overpowers and lies with her'],['yo','ọkùnrin náà nìkan ni yóò kú','only the man shall die']],
+  }],
+  [26, {
+    text: `For the woman, {{he}}: {{pcm}}; {{yo}}. The assault is {{de}}, seriously.`,
+    sw: [['he','Velanaarah lo taaseh davar','do nothing to the young woman'],['pcm','attack na im crime alone','the attack is his crime alone'],['yo','ẹ̀ṣẹ̀ ikú kò sí lára rẹ̀','she bears no death-worthy offense'],['de','wie ein Mord am Nächsten','like murder of a neighbor']],
+  }],
+  [27, {
+    text: `Out there, {{he}}; {{pcm}}, but {{yo}}—{{de}}. No one came to rescue her, for real.`,
+    sw: [['he','Ki vasadeh metzaah tzaakah hanaarah','he found her in the field and the young woman cried'],['pcm','she cry for help','she cried for help'],['yo','kò sí ẹni tó gbà á','there was no one to rescue her'],['de','niemand war dort bei ihr','no one was there with her']],
+  }],
+  [28, {
+    text: `If {{he}} and {{pcm}}, {{yo}}, {{de}}. Do not erase that he seized her, seriously.`,
+    sw: [['he','Ki yimtza ish naarah vetulah asher lo orasah','if a man finds an unbetrothed virgin'],['pcm','e grab am by force','he seizes her by force'],['yo','ó sì bá a sùn','and he lies with her'],['de','und beide werden entdeckt','and the two are discovered']],
+  }],
+  [29, {
+    text: `The man {{he}}; {{pcm}} {{yo}}, and {{de}}. Fifty silver shekels go to her father, seriously.`,
+    sw: [['he','Venatan haish hashokhev imah laavi hanaarah chamishim kesef','the man who lay with her pays her father fifty silver'],['pcm','e must marry dat girl','he must marry the young woman'],['yo','nítorí ó ti bà á jẹ́','because he violated her'],['de','darf sie niemals scheiden','he may never divorce her']],
+  }],
+  [30, {
+    text: `Finally, {{he}}. {{pcm}}; {{yo}}, {{de}}. A father's marriage bed has this boundary, no cap.`,
+    sw: [['he','Lo yikach ish et eshet aviv','a man must not take his father’s wife'],['pcm','no touch your father wife','do not take your father’s wife'],['yo','má ṣí ìbòrí bàbá rẹ̀','do not uncover your father’s covering'],['de','verletze nicht sein Ehebett','do not violate his marital bed']],
+  }],
+]);
 const extras = {fr:new Set([1,5,9,13]),ig:new Set([2,6,10,14]),ha:new Set([3,7,11,15]),jam:new Set([4,8,12,16]),es:new Set([17]),sw:new Set([18])};
 const meanings = [
   'return your neighbor’s stray ox or sheep',
@@ -108,6 +230,8 @@ const rows = data.map(([text, pcm, yo, de, he, extra], index) => {
   const verse = index + 1;
   const meaning = meanings[index];
   const language = Object.entries(extras).find(([, verses]) => verses.has(verse))?.[0];
+  const custom = refined.get(verse);
+  if (custom) return {text: custom.text, sw: [...custom.sw, ...(language ? [[language, extra, meaning]] : [])]};
   return {
     text,
     sw: [

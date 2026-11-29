@@ -1,23 +1,23 @@
 {
   "1": [
     [
-      "Lo tireh et shor achikha nidachim",
-      "return your neighbor’s stray ox or sheep",
+      "et shor achikha nidachim",
+      "your neighbor’s ox wandering",
       "he"
     ],
     [
-      "No hide from lost cow or sheep",
-      "return your neighbor’s stray ox or sheep",
+      "wey don waka loss",
+      "that has wandered away",
       "pcm"
     ],
     [
-      "Má kọjú sílẹ̀ fún màlúù tí ó sọnù",
-      "return your neighbor’s stray ox or sheep",
+      "má ṣe fojú kọ́ wọn",
+      "do not ignore them",
       "yo"
     ],
     [
-      "Bring das verirrte Rind oder Schaf zurück",
-      "return your neighbor’s stray ox or sheep",
+      "bring sie ihm zurück",
+      "bring them back to him",
       "de"
     ],
     [
@@ -28,23 +28,23 @@
   ],
   "2": [
     [
-      "Vaasafto el tokh beitekha",
-      "keep the found animal safe until its owner claims it",
-      "he"
-    ],
-    [
-      "Keep lost animal until owner come",
-      "keep the found animal safe until its owner claims it",
+      "owner dey far from you",
+      "the owner is far away",
       "pcm"
     ],
     [
-      "Tọ́jú ẹranko náà títí olúwa yóò fi wá",
-      "keep the found animal safe until its owner claims it",
+      "Vaasafto el tokh beitekha",
+      "take it into your house",
+      "he"
+    ],
+    [
+      "tọ́jú rẹ títí olúwa yóò fi wá",
+      "care for it until the owner comes",
       "yo"
     ],
     [
-      "Bewahre das Tier bis zur Rückgabe auf",
-      "keep the found animal safe until its owner claims it",
+      "gib es ihm zurück",
+      "give it back to the owner",
       "de"
     ],
     [
@@ -55,23 +55,23 @@
   ],
   "3": [
     [
-      "Ken taaseh lekhol avedat achikha",
-      "return any lost property belonging to your neighbor",
-      "he"
-    ],
-    [
-      "Return donkey coat any lost thing",
-      "return any lost property belonging to your neighbor",
+      "donkey coat or anytin wey loss",
+      "a lost donkey, coat, or anything else",
       "pcm"
     ],
     [
-      "Dá kẹ́tẹ́kẹ́tẹ́ aṣọ àti ohun tó sọnù padà",
-      "return any lost property belonging to your neighbor",
+      "Ken taaseh lekhol avedat achikha",
+      "do the same for every lost thing of your neighbor",
+      "he"
+    ],
+    [
+      "má ṣe fojú kọ́ ọ",
+      "do not ignore it",
       "yo"
     ],
     [
-      "Gib Esel Kleidung und Verlorenes zurück",
-      "return any lost property belonging to your neighbor",
+      "gib es ihm zurück",
+      "give it back to the owner",
       "de"
     ],
     [
@@ -82,23 +82,23 @@
   ],
   "4": [
     [
-      "Hakem takim imo et behamato",
-      "help your neighbor lift a fallen animal",
-      "he"
-    ],
-    [
-      "Help neighbor raise fallen donkey ox",
-      "help your neighbor lift a fallen animal",
+      "wey don fall for road",
+      "that has fallen on the road",
       "pcm"
     ],
     [
-      "Ran aládùúgbò lọ́wọ́ gbé ẹranko dìde",
-      "help your neighbor lift a fallen animal",
+      "má ṣe fojú kọ́ ọ",
+      "do not ignore it",
       "yo"
     ],
     [
-      "Hilf dem Nachbarn sein Tier aufzurichten",
-      "help your neighbor lift a fallen animal",
+      "Hakem takim imo et behamato",
+      "help him lift his animal",
+      "he"
+    ],
+    [
+      "hilf ihm beim Aufrichten",
+      "help him lift it",
       "de"
     ],
     [
@@ -109,23 +109,23 @@
   ],
   "5": [
     [
-      "Lo yihyeh khli gever al ishah",
-      "do not wear the clothing assigned here to the other sex",
+      "khli gever al ishah",
+      "a man’s apparel on a woman",
       "he"
     ],
     [
-      "Woman no wear man clothes reverse too",
-      "do not wear the clothing assigned here to the other sex",
+      "man no wear woman cloth",
+      "a man must not wear a woman’s garment",
       "pcm"
     ],
     [
-      "Obìnrin má wọ aṣọ ọkùnrin ọkùnrin náà má wọ tirẹ̀",
-      "do not wear the clothing assigned here to the other sex",
+      "ẹnikẹ́ni tí ó bá ṣe bẹ́ẹ̀",
+      "anyone who does so",
       "yo"
     ],
     [
-      "Frau trägt keine Männerkleidung Mann keine Frauenkleidung",
-      "do not wear the clothing assigned here to the other sex",
+      "ist dem HERRN ein Gräuel",
+      "is detestable to the LORD",
       "de"
     ],
     [
@@ -137,22 +137,22 @@
   "6": [
     [
       "Ki yikare kan tzipor lefanekha",
-      "do not take a mother bird together with her young",
+      "if you come across a bird’s nest",
       "he"
     ],
     [
-      "No take mother bird with young",
-      "do not take a mother bird together with her young",
+      "eggs or small chicks dey",
+      "there are eggs or small chicks",
       "pcm"
     ],
     [
-      "Má mú ìyá ẹyẹ pọ̀ mọ́ ọmọ rẹ̀",
-      "do not take a mother bird together with her young",
+      "ìyá ẹyẹ jókòó lórí wọn",
+      "the mother bird sits over them",
       "yo"
     ],
     [
-      "Nimm Muttervogel und Junge nicht zusammen",
-      "do not take a mother bird together with her young",
+      "nimm sie nicht mit den Jungen",
+      "do not take her with the young",
       "de"
     ],
     [
@@ -164,22 +164,22 @@
   "7": [
     [
       "Shaleach teshalach et haem",
-      "release the mother bird while taking the young",
+      "you must release the mother",
       "he"
     ],
     [
-      "Free mother bird take young only",
-      "release the mother bird while taking the young",
+      "young ones fit be your own",
+      "you may take the young",
       "pcm"
     ],
     [
-      "Jẹ́ kí ìyá ẹyẹ lọ mú ọmọ nìkan",
-      "release the mother bird while taking the young",
+      "kí ó lè dára fún ọ",
+      "so it may go well with you",
       "yo"
     ],
     [
-      "Lass den Muttervogel frei nimm die Jungen",
-      "release the mother bird while taking the young",
+      "damit du lange lebst",
+      "so that you live long",
       "de"
     ],
     [
@@ -190,23 +190,23 @@
   ],
   "8": [
     [
-      "Ki tivneh bayit chadash veasita maakeh legagekha",
-      "put a protective railing on the new roof",
+      "Ki tivneh bayit chadash",
+      "when you build a new house",
       "he"
     ],
     [
-      "Build roof rail so nobody fall",
-      "put a protective railing on the new roof",
+      "put rail round the roof",
+      "put a railing around the roof",
       "pcm"
     ],
     [
-      "Ṣe odi ààbò lórí òrùlé tuntun",
-      "put a protective railing on the new roof",
+      "kí ẹnikẹ́ni má bàa ṣubú",
+      "so nobody falls",
       "yo"
     ],
     [
-      "Baue eine Brüstung auf dem neuen Dach",
-      "put a protective railing on the new roof",
+      "sonst kommt Blutschuld über dein Haus",
+      "otherwise blood guilt comes on your house",
       "de"
     ],
     [
@@ -218,22 +218,22 @@
   "9": [
     [
       "Lo tizra karmecha kilayim",
-      "do not mix different kinds of seed in the vineyard",
+      "do not sow mixed kinds in your vineyard",
       "he"
     ],
     [
-      "No mix different seed for vineyard",
-      "do not mix different kinds of seed in the vineyard",
+      "different seed don mix inside",
+      "different kinds of seed have been mixed there",
       "pcm"
     ],
     [
-      "Má gbin irúgbìn onírúurú sínú ọgbà àjàrà",
-      "do not mix different kinds of seed in the vineyard",
+      "irúgbìn tí o gbìn",
+      "the seed you sow",
       "yo"
     ],
     [
-      "Säe keine verschiedenen Samen im Weinberg",
-      "do not mix different kinds of seed in the vineyard",
+      "und der Ertrag wird unrein",
+      "and the yield becomes defiled",
       "de"
     ],
     [
@@ -245,22 +245,22 @@
   "10": [
     [
       "Lo tacharosh beshor uvachamor yachdav",
-      "do not plow with an ox and donkey together",
+      "do not plow with ox and donkey together",
       "he"
     ],
     [
-      "No plow with cow donkey together",
-      "do not plow with an ox and donkey together",
+      "cow and donkey dey there",
+      "an ox and donkey are there",
       "pcm"
     ],
     [
-      "Má fi màlúù àti kẹ́tẹ́kẹ́tẹ́ tulẹ̀ pọ̀",
-      "do not plow with an ox and donkey together",
+      "ní ìjàgà kan náà",
+      "in the same yoke",
       "yo"
     ],
     [
-      "Pflüge nicht mit Ochse und Esel zusammen",
-      "do not plow with an ox and donkey together",
+      "nicht zusammen pflügen lassen",
+      "do not make them plow together",
       "de"
     ],
     [
@@ -272,22 +272,22 @@
   "11": [
     [
       "Lo tilbash shaatnez tzemer ufishtim yachdav",
-      "do not wear wool and linen woven together",
+      "do not wear wool and linen mixed together",
       "he"
     ],
     [
-      "No wear wool linen cloth together",
-      "do not wear wool and linen woven together",
+      "wool cloth dey with linen",
+      "wool cloth is paired with linen",
       "pcm"
     ],
     [
-      "Má wọ aṣọ irun àti ọ̀gbọ̀ pọ̀",
-      "do not wear wool and linen woven together",
+      "ninu aṣọ kan náà",
+      "in the same garment",
       "yo"
     ],
     [
-      "Trage Wolle und Leinen nicht zusammen",
-      "do not wear wool and linen woven together",
+      "trag diese Mischung nicht",
+      "do not wear that mixture",
       "de"
     ],
     [
@@ -299,22 +299,22 @@
   "12": [
     [
       "Gedilim taaseh lakh al arba kanfot kesutekha",
-      "place tassels on the four corners of the garment",
+      "make tassels for the four corners of your garment",
       "he"
     ],
     [
-      "Put tassels for four cloth corners",
-      "place tassels on the four corners of the garment",
+      "put tassel for all corners",
+      "put tassels on all corners",
       "pcm"
     ],
     [
-      "Ṣe aṣọ ìsàlẹ̀ ní igun mẹ́rin aṣọ",
-      "place tassels on the four corners of the garment",
+      "mẹ́rin igun aṣọ rẹ",
+      "the four corners of your garment",
       "yo"
     ],
     [
-      "Mach Quasten an die vier Gewandecken",
-      "place tassels on the four corners of the garment",
+      "an deinem Überwurf befestigen",
+      "attach them to your wrap",
       "de"
     ],
     [
@@ -325,23 +325,23 @@
   ],
   "13": [
     [
-      "Ki yikach ish ishah uva eleha",
-      "a husband marries then turns against his wife",
+      "Ki yikach ish ishah",
+      "if a man takes a wife",
       "he"
     ],
     [
-      "Man marry wife then hate her",
-      "a husband marries then turns against his wife",
+      "e sleep with her",
+      "he sleeps with her",
       "pcm"
     ],
     [
-      "Ọkùnrin fẹ́ aya lẹ́yìn náà kórìíra rẹ̀",
-      "a husband marries then turns against his wife",
+      "ó sì kórìíra rẹ̀",
+      "and he hates her",
       "yo"
     ],
     [
-      "Ein Mann heiratet und verachtet seine Frau",
-      "a husband marries then turns against his wife",
+      "danach wendet er sich ab",
+      "then he turns away",
       "de"
     ],
     [
@@ -352,23 +352,23 @@
   ],
   "14": [
     [
-      "Vesam lah alilot devarim vehotzi aleha shem ra",
-      "he accuses his wife and damages her reputation",
+      "Vesam lah alilot devarim",
+      "he brings charges against her",
       "he"
     ],
     [
-      "He accuse wife spoil her name",
-      "he accuses his wife and damages her reputation",
+      "e spoil her name",
+      "he damages her reputation",
       "pcm"
     ],
     [
-      "Ó fi ẹ̀sùn kan aya rẹ ba orúkọ jẹ́",
-      "he accuses his wife and damages her reputation",
+      "kò rí ẹ̀rí ìwàbímọ rẹ̀",
+      "he found no sign of her virginity",
       "yo"
     ],
     [
-      "Er beschuldigt seine Frau und schadet ihrem Ruf",
-      "he accuses his wife and damages her reputation",
+      "als er zu ihr kam",
+      "when he came to her",
       "de"
     ],
     [
@@ -379,24 +379,24 @@
   ],
   "15": [
     [
-      "Velakach avi hanaarah veimah vehotziu et betulei hanaarah",
-      "her parents bring evidence to the town elders",
+      "Velakach avi hanaarah veimah",
+      "the young woman’s father and mother take it",
       "he"
     ],
     [
-      "Parents bring evidence before town elders",
-      "her parents bring evidence to the town elders",
+      "carry evidence go town gate",
+      "carry the evidence to the town gate",
       "pcm"
     ],
     [
-      "Baba àti ìyá mú ẹ̀rí wá sí àgbà ìlú",
-      "her parents bring evidence to the town elders",
-      "yo"
+      "die Zeichen ihrer Jungfräulichkeit",
+      "the signs of her virginity",
+      "de"
     ],
     [
-      "Vater und Mutter bringen Beweise zu den Ältesten",
-      "her parents bring evidence to the town elders",
-      "de"
+      "níwájú àwọn àgbà ìlú",
+      "before the town elders",
+      "yo"
     ],
     [
       "Iyaye sun kawo shaida gaban dattawa",
@@ -407,22 +407,22 @@
   "16": [
     [
       "Veamar avi hanaarah el hazekenim",
-      "her father tells the elders he gave his daughter in marriage",
+      "the young woman’s father says to the elders",
       "he"
     ],
     [
-      "Father say I give daughter wife",
-      "her father tells the elders he gave his daughter in marriage",
+      "I give am my daughter",
+      "I gave him my daughter",
       "pcm"
     ],
     [
-      "Baba ní mo fi ọmọbìnrin mi fún un",
-      "her father tells the elders he gave his daughter in marriage",
+      "kí ó jẹ́ aya rẹ̀",
+      "to become his wife",
       "yo"
     ],
     [
-      "Der Vater sagt ich gab ihm meine Tochter",
-      "her father tells the elders he gave his daughter in marriage",
+      "nun hasst er sie",
+      "now he hates her",
       "de"
     ],
     [
@@ -433,23 +433,23 @@
   ],
   "17": [
     [
-      "Ufarshu hasimlah lifnei ziknei hair",
-      "the parents display the cloth before the elders",
-      "he"
-    ],
-    [
-      "Parents show cloth to town elders",
-      "the parents display the cloth before the elders",
+      "e talk say she no virgin",
+      "he says she was not a virgin",
       "pcm"
     ],
     [
-      "Wọ́n tẹ́ aṣọ náà níwájú àgbà ìlú",
-      "the parents display the cloth before the elders",
+      "ẹ̀rí ọmọbìnrin mi wà níhìn-ín",
+      "here is my daughter’s evidence",
       "yo"
     ],
     [
-      "Sie breiten das Tuch vor den Ältesten aus",
-      "the parents display the cloth before the elders",
+      "Ufarshu hasimlah lifnei ziknei hair",
+      "they spread the cloth before the town elders",
+      "he"
+    ],
+    [
+      "vor den Ältesten der Stadt",
+      "before the town elders",
       "de"
     ],
     [
@@ -461,22 +461,22 @@
   "18": [
     [
       "Velakechu ziknei hair hahi et haish veyisseru oto",
-      "the town elders discipline the accusing husband",
+      "the town elders take the man and discipline him",
       "he"
     ],
     [
-      "Elders take man discipline am",
-      "the town elders discipline the accusing husband",
+      "dem hold dat husband",
+      "they take hold of that husband",
       "pcm"
     ],
     [
-      "Àwọn àgbà mú ọkùnrin náà bá a wí",
-      "the town elders discipline the accusing husband",
+      "wọ́n bá a wí",
+      "they discipline him",
       "yo"
     ],
     [
-      "Die Ältesten nehmen den Mann und bestrafen ihn",
-      "the town elders discipline the accusing husband",
+      "wegen der falschen Anklage",
+      "because of the false accusation",
       "de"
     ],
     [
@@ -487,265 +487,265 @@
   ],
   "19": [
     [
-      "Veanshu oto meah kesef venatnu laavi hanaarah",
-      "he pays one hundred silver shekels and may not divorce her",
+      "Veanshu oto meah kesef",
+      "they fine him one hundred silver",
       "he"
     ],
     [
-      "Fine hundred silver no divorce wife",
-      "he pays one hundred silver shekels and may not divorce her",
+      "pay her father dat money",
+      "pay that money to her father",
       "pcm"
     ],
     [
-      "San owó fàdákà ọgọ́rùn-ún má kọ aya",
-      "he pays one hundred silver shekels and may not divorce her",
+      "orúkọ rẹ̀ tí ó bà jẹ́",
+      "her reputation that he ruined",
       "yo"
     ],
     [
-      "Hundert Silberschekel zahlen Frau nicht entlassen",
-      "he pays one hundred silver shekels and may not divorce her",
+      "sie bleibt seine Frau ohne Scheidung",
+      "she remains his wife without divorce",
       "de"
     ]
   ],
   "20": [
     [
       "Veim emet hayah hadavar hazeh",
-      "the accusation is true and the evidence is absent",
+      "if this matter was true",
       "he"
     ],
     [
-      "If accusation true evidence no dey",
-      "the accusation is true and the evidence is absent",
+      "no sign dey for her",
+      "there is no sign of her virginity",
       "pcm"
     ],
     [
-      "Bí ẹ̀sùn bá jẹ́ òtítọ́ ẹ̀rí kò sí",
-      "the accusation is true and the evidence is absent",
+      "ẹ̀sùn náà jẹ́ òtítọ́",
+      "the accusation is true",
       "yo"
     ],
     [
-      "Wenn die Anklage wahr ist fehlt der Beweis",
-      "the accusation is true and the evidence is absent",
+      "der Fall geht anders weiter",
+      "the case proceeds differently",
       "de"
     ]
   ],
   "21": [
     [
-      "Vesakaluha anshei irah baavanim vametah",
-      "the town’s men stone the young woman to death",
-      "he"
-    ],
-    [
-      "Town men stone her until death",
-      "the town’s men stone the young woman to death",
+      "her father door for town",
+      "her father’s doorway in town",
       "pcm"
     ],
     [
-      "Àwọn ọkùnrin ìlú sọ ọ́ lókùúta pa",
-      "the town’s men stone the young woman to death",
+      "Vesakaluha anshei irah baavanim vametah",
+      "the men of her town stone her to death",
+      "he"
+    ],
+    [
+      "ìtìjú kan ní Israẹli",
+      "a disgrace in Israel",
       "yo"
     ],
     [
-      "Die Männer der Stadt steinigen sie zu Tode",
-      "the town’s men stone the young woman to death",
+      "tilgt das Böse aus eurer Mitte",
+      "remove evil from among you",
       "de"
     ]
   ],
   "22": [
     [
-      "Umetu gam shneihem haish hashokhev im haishah",
-      "both the married woman and the man die for adultery",
-      "he"
-    ],
-    [
-      "Both man woman die for adultery",
-      "both the married woman and the man die for adultery",
+      "woman wey don marry another man",
+      "a woman married to another man",
       "pcm"
     ],
     [
-      "Ọkùnrin àti obìnrin méjèèjì ni yóò kú",
-      "both the married woman and the man die for adultery",
+      "Umetu gam shneihem haish hashokhev im haishah",
+      "both die, the man who lay with the woman too",
+      "he"
+    ],
+    [
+      "àwọn méjèèjì ni yóò kú",
+      "both of them shall die",
       "yo"
     ],
     [
-      "Mann und Frau sterben beide bei Ehebruch",
-      "both the married woman and the man die for adultery",
+      "entfernt das Böse aus Israel",
+      "remove evil from Israel",
       "de"
     ]
   ],
   "23": [
     [
       "Ki yihyeh naarah vetulah meorasah leish",
-      "a man meets a betrothed virgin in the town",
+      "if a virgin is betrothed to a man",
       "he"
     ],
     [
-      "Betrothed girl man meet for town",
-      "a man meets a betrothed virgin in the town",
+      "another man meet am for town",
+      "another man meets her in town",
       "pcm"
     ],
     [
-      "Ọkùnrin pàdé ọmọbìnrin tí a ti fẹ́ sílẹ̀",
-      "a man meets a betrothed virgin in the town",
+      "ó sì bá a sùn",
+      "and he lies with her",
       "yo"
     ],
     [
-      "Ein Mann trifft eine Verlobte in der Stadt",
-      "a man meets a betrothed virgin in the town",
+      "in der Stadt geschieht es",
+      "it happens in the town",
       "de"
     ]
   ],
   "24": [
     [
       "Vesakaltam otam baavanim vametu",
-      "both are stoned at the town gate under this law",
+      "stone both of them and they die",
       "he"
     ],
     [
-      "Both face stoning at town gate",
-      "both are stoned at the town gate under this law",
+      "she no cry out for town",
+      "she did not cry out in town",
       "pcm"
     ],
     [
-      "Wọ́n mú àwọn méjèèjì sí ẹnubodè ìlú",
-      "both are stoned at the town gate under this law",
+      "ó ba aya aládùúgbò jẹ́",
+      "he violated his neighbor’s wife",
       "yo"
     ],
     [
-      "Beide werden am Stadttor gesteinigt",
-      "both are stoned at the town gate under this law",
+      "entfernt das Böse aus eurer Mitte",
+      "remove evil from among you",
       "de"
     ]
   ],
   "25": [
     [
-      "Uhechezik bah haish veshakhav imah",
-      "a man forces himself on a betrothed woman in the field",
-      "he"
+      "sie war schon verlobt",
+      "she was already betrothed",
+      "de"
     ],
     [
-      "Man force betrothed girl for field",
-      "a man forces himself on a betrothed woman in the field",
+      "for field e force her",
+      "in the field he forces her",
       "pcm"
     ],
     [
-      "Ọkùnrin fipá bá ọmọbìnrin ní pápá",
-      "a man forces himself on a betrothed woman in the field",
-      "yo"
+      "Uhechezik bah haish veshakhav imah",
+      "the man overpowers and lies with her",
+      "he"
     ],
     [
-      "Der Mann überwältigt die Verlobte auf dem Feld",
-      "a man forces himself on a betrothed woman in the field",
-      "de"
+      "ọkùnrin náà nìkan ni yóò kú",
+      "only the man shall die",
+      "yo"
     ]
   ],
   "26": [
     [
       "Velanaarah lo taaseh davar",
-      "the young woman has no crime deserving death",
+      "do nothing to the young woman",
       "he"
     ],
     [
-      "Girl get no death guilt here",
-      "the young woman has no crime deserving death",
+      "attack na im crime alone",
+      "the attack is his crime alone",
       "pcm"
     ],
     [
-      "Ọmọbìnrin náà kò ní ẹ̀ṣẹ̀ ikú",
-      "the young woman has no crime deserving death",
+      "ẹ̀ṣẹ̀ ikú kò sí lára rẹ̀",
+      "she bears no death-worthy offense",
       "yo"
     ],
     [
-      "Das Mädchen trägt keine Schuld am Tod",
-      "the young woman has no crime deserving death",
+      "wie ein Mord am Nächsten",
+      "like murder of a neighbor",
       "de"
     ]
   ],
   "27": [
     [
-      "Ki vasadeh metzaah tzaakah hanaarah hameorasah",
-      "she cried in the field but no one rescued her",
+      "Ki vasadeh metzaah tzaakah hanaarah",
+      "he found her in the field and the young woman cried",
       "he"
     ],
     [
-      "She cry nobody come save her",
-      "she cried in the field but no one rescued her",
+      "she cry for help",
+      "she cried for help",
       "pcm"
     ],
     [
-      "Ó ké ṣùgbọ́n kò sí olùgbàlà",
-      "she cried in the field but no one rescued her",
+      "kò sí ẹni tó gbà á",
+      "there was no one to rescue her",
       "yo"
     ],
     [
-      "Sie schrie doch niemand rettete sie",
-      "she cried in the field but no one rescued her",
+      "niemand war dort bei ihr",
+      "no one was there with her",
       "de"
     ]
   ],
   "28": [
     [
-      "Ki yimtza ish naarah vetulah asher lo orasah utefasah",
-      "a man seizes an unbetrothed virgin and lies with her",
+      "Ki yimtza ish naarah vetulah asher lo orasah",
+      "if a man finds an unbetrothed virgin",
       "he"
     ],
     [
-      "Man seize unbetrothed girl lie with",
-      "a man seizes an unbetrothed virgin and lies with her",
+      "e grab am by force",
+      "he seizes her by force",
       "pcm"
     ],
     [
-      "Ọkùnrin fipá mú ọmọbìnrin tí a kò fẹ́",
-      "a man seizes an unbetrothed virgin and lies with her",
+      "ó sì bá a sùn",
+      "and he lies with her",
       "yo"
     ],
     [
-      "Ein Mann ergreift eine unverlobte Jungfrau",
-      "a man seizes an unbetrothed virgin and lies with her",
+      "und beide werden entdeckt",
+      "and the two are discovered",
       "de"
     ]
   ],
   "29": [
     [
       "Venatan haish hashokhev imah laavi hanaarah chamishim kesef",
-      "he pays fifty silver shekels and may not divorce her",
+      "the man who lay with her pays her father fifty silver",
       "he"
     ],
     [
-      "Pay father fifty silver marry her",
-      "he pays fifty silver shekels and may not divorce her",
+      "e must marry dat girl",
+      "he must marry the young woman",
       "pcm"
     ],
     [
-      "San owó fàdákà àádọ́ta fún baba rẹ",
-      "he pays fifty silver shekels and may not divorce her",
+      "nítorí ó ti bà á jẹ́",
+      "because he violated her",
       "yo"
     ],
     [
-      "Zahle ihrem Vater fünfzig Silberschekel",
-      "he pays fifty silver shekels and may not divorce her",
+      "darf sie niemals scheiden",
+      "he may never divorce her",
       "de"
     ]
   ],
   "30": [
     [
       "Lo yikach ish et eshet aviv",
-      "a man must not marry his father’s wife",
+      "a man must not take his father’s wife",
       "he"
     ],
     [
-      "No man take him father wife",
-      "a man must not marry his father’s wife",
+      "no touch your father wife",
+      "do not take your father’s wife",
       "pcm"
     ],
     [
-      "Ọkùnrin má fẹ́ aya baba rẹ",
-      "a man must not marry his father’s wife",
+      "má ṣí ìbòrí bàbá rẹ̀",
+      "do not uncover your father’s covering",
       "yo"
     ],
     [
-      "Ein Mann nimmt die Frau seines Vaters nicht",
-      "a man must not marry his father’s wife",
+      "verletze nicht sein Ehebett",
+      "do not violate his marital bed",
       "de"
     ]
   ]
