@@ -1,24 +1,24 @@
 {
   "1": [
     [
-      "I be rose for Sharon lily for valley",
-      "I am a rose in Sharon and lily in the valley",
-      "pcm"
-    ],
-    [
-      "Èmi ni òdòdó Ṣaroni àti lílì afonifoji",
-      "I am a Sharon flower and valley lily",
-      "yo"
-    ],
-    [
-      "Ich bin eine Blume Scharons und Tallilie",
-      "I am a flower of Sharon and valley lily",
-      "de"
-    ],
-    [
       "Ani chavatzelet hasharon shoshanat haamakim",
       "I am the Sharon flower and lily of valleys",
       "he"
+    ],
+    [
+      "I be rose for Sharon",
+      "I am a rose of Sharon",
+      "pcm"
+    ],
+    [
+      "lílì ni mí ní afonifoji",
+      "I am a lily in the valley",
+      "yo"
+    ],
+    [
+      "eine Blume in den Tälern",
+      "a flower in the valleys",
+      "de"
     ],
     [
       "je suis le lys des vallées",
@@ -33,18 +33,18 @@
       "he"
     ],
     [
-      "My love like lily among thorn",
-      "my beloved is like a lily among thorns",
+      "my love shine like lily",
+      "my beloved shines like a lily",
       "pcm"
     ],
     [
-      "Olólùfẹ́ mi bí lílì láàárín ẹ̀gún",
-      "my beloved is like a lily among thorns",
+      "láàárín àwọn ẹ̀gún púpọ̀",
+      "among the many thorns",
       "yo"
     ],
     [
-      "Meine Geliebte gleicht einer Lilie unter Dornen",
-      "my beloved is like a lily among thorns",
+      "unter den anderen Töchtern",
+      "among the other daughters",
       "de"
     ],
     [
@@ -55,24 +55,24 @@
   ],
   "3": [
     [
-      "My love like apple tree I sit for shade",
-      "my beloved is like an apple tree and I sit in its shade",
-      "pcm"
-    ],
-    [
-      "Olólùfẹ́ mi bí igi ápù mo jókòó lábẹ́ rẹ",
-      "my beloved is like an apple tree; I sat beneath it",
-      "yo"
-    ],
-    [
-      "Mein Geliebter gleicht einem Apfelbaum im Wald",
-      "my beloved resembles an apple tree in the forest",
-      "de"
-    ],
-    [
       "Ketapuach baatzei hayaar ken dodi bein habanim",
       "like an apple tree among forest trees is my beloved among sons",
       "he"
+    ],
+    [
+      "like apple tree for forest",
+      "like an apple tree in a forest",
+      "pcm"
+    ],
+    [
+      "mo jókòó lábẹ́ òjìji rẹ",
+      "I sat in his shade",
+      "yo"
+    ],
+    [
+      "seine Frucht schmeckt mir süß",
+      "his fruit tastes sweet to me",
+      "de"
     ],
     [
       "Masoyina kamar itacen tuffa ne",
@@ -87,18 +87,18 @@
       "he"
     ],
     [
-      "He carry me enter feast house banner na love",
-      "he brought me into the banquet house with love as banner",
+      "e carry me enter feast house",
+      "he brought me into the feast house",
       "pcm"
     ],
     [
-      "Ó mú mi wọ ilé àsè àmì rẹ ni ìfẹ́",
-      "he brought me into the banquet house, his banner was love",
+      "àsíá rẹ lórí mi ni ìfẹ́",
+      "his banner over me is love",
       "yo"
     ],
     [
-      "Er führte mich ins Festhaus sein Banner war Liebe",
-      "he led me into the banquet house; his banner was love",
+      "seine Fahne über mir ist Liebe",
+      "his banner over me is love",
       "de"
     ],
     [
@@ -109,24 +109,24 @@
   ],
   "5": [
     [
-      "Give me sweet cake and apples I love sick",
-      "give me cakes and apples because I am lovesick",
-      "pcm"
-    ],
-    [
-      "Fún mi ní àkàrà èso àti ápù",
-      "give me fruit cakes and apples",
-      "yo"
-    ],
-    [
-      "Stärkt mich mit Rosinenkuchen und Äpfeln",
-      "strengthen me with raisin cakes and apples",
-      "de"
-    ],
-    [
       "Samkhuni baashishot rapduni batapuchim ki cholat ahavah ani",
       "support me with cakes and apples, for I am sick with love",
       "he"
+    ],
+    [
+      "give me sweet raisin cakes",
+      "give me sweet raisin cakes",
+      "pcm"
+    ],
+    [
+      "fún mi ní àwọn ápù",
+      "give me apples",
+      "yo"
+    ],
+    [
+      "ich bin krank vor Liebe",
+      "I am sick with love",
+      "de"
     ],
     [
       "soutenez moi avec des pommes",
@@ -163,24 +163,24 @@
   ],
   "7": [
     [
-      "Make una no wake love till e ready",
-      "do not awaken love until it is ready",
-      "pcm"
-    ],
-    [
-      "Ẹ má jí ìfẹ́ títí yóò fi fẹ́",
-      "do not awaken love until it wishes",
-      "yo"
-    ],
-    [
-      "Weckt die Liebe erst wenn sie will",
-      "awaken love only when it wishes",
-      "de"
-    ],
-    [
       "Hishbati etkhem benot Yerushalayim bitzvaot o beaylot hasadeh",
       "I adjure the daughters of Jerusalem by gazelles and field deer",
       "he"
+    ],
+    [
+      "make una no wake love",
+      "do not awaken love",
+      "pcm"
+    ],
+    [
+      "títí yóò fi fẹ́",
+      "until love wishes",
+      "yo"
+    ],
+    [
+      "wartet auf ihre eigene Zeit",
+      "wait for its own time",
+      "de"
     ],
     [
       "Kada ku farkar da ƙauna yanzu",
@@ -195,18 +195,18 @@
       "he"
     ],
     [
-      "Na my love voice e dey jump mountains",
-      "it is my beloved’s voice as he leaps over mountains",
+      "e dey jump mountain now",
+      "he is leaping over mountains now",
       "pcm"
     ],
     [
-      "Ohùn olólùfẹ́ mi ń dún lórí òkè",
-      "my beloved’s voice sounds over the hills",
+      "ó ń fò lórí àwọn òkè",
+      "he skips over the hills",
       "yo"
     ],
     [
-      "Die Stimme meines Geliebten kommt über Berge",
-      "my beloved’s voice comes across mountains",
+      "seine Stimme kommt näher",
+      "his voice comes nearer",
       "de"
     ],
     [
@@ -217,24 +217,24 @@
   ],
   "9": [
     [
-      "My love like young deer behind our wall",
-      "my beloved is like a young deer behind our wall",
-      "pcm"
-    ],
-    [
-      "Olólùfẹ́ mi bí àgbọ̀nrín lẹ́yìn odi wa",
-      "my beloved is like a deer behind our wall",
-      "yo"
-    ],
-    [
-      "Mein Geliebter steht hinter unserer Mauer",
-      "my beloved stands behind our wall",
-      "de"
-    ],
-    [
       "Domeh dodi litzvi o leofer haayalim",
       "my beloved is like a gazelle or young stag",
       "he"
+    ],
+    [
+      "e stand behind our wall",
+      "he stands behind our wall",
+      "pcm"
+    ],
+    [
+      "ó ń wo láti fèrèsé",
+      "he looks through the window",
+      "yo"
+    ],
+    [
+      "sein Gesicht am Gitter",
+      "his face is at the lattice",
+      "de"
     ],
     [
       "mon bien-aimé regarde par la fenêtre",
@@ -249,18 +249,18 @@
       "he"
     ],
     [
-      "Rise my love fine one come with me",
-      "rise my beautiful beloved and come with me",
+      "make you rise my love",
+      "rise, my beloved",
       "pcm"
     ],
     [
-      "Dìde olólùfẹ́ mi wá pẹ̀lú mi",
-      "rise my beloved and come with me",
+      "díde kí o bá mi lọ",
+      "rise and come with me",
       "yo"
     ],
     [
-      "Steh auf meine Schöne komm mit mir",
-      "rise my beautiful one and come with me",
+      "meine Schöne komm mit mir",
+      "my beautiful one, come with me",
       "de"
     ],
     [
@@ -276,24 +276,24 @@
   ],
   "11": [
     [
-      "Winter don pass rain don finish",
-      "winter has passed and the rain is over",
-      "pcm"
-    ],
-    [
-      "Ìgbà òtútù ti kọjá òjò sì parí",
-      "winter has passed and the rain ended",
-      "yo"
-    ],
-    [
-      "Der Winter ist vorbei der Regen fort",
-      "winter is over and the rain gone",
-      "de"
-    ],
-    [
       "Ki hineh hastav avar hageshem chalaf halakh lo",
       "look, winter has passed and rain has gone",
       "he"
+    ],
+    [
+      "winter don pass finish",
+      "winter has passed completely",
+      "pcm"
+    ],
+    [
+      "òjò ti kọjá lọ",
+      "the rain has passed away",
+      "yo"
+    ],
+    [
+      "der Regen ist fort",
+      "the rain is gone",
+      "de"
     ],
     [
       "Hunturu ya wuce ruwan sama ya ƙare",
@@ -308,18 +308,18 @@
       "he"
     ],
     [
-      "Flowers don show birds dey sing for land",
-      "flowers appear and birds sing in the land",
+      "flowers don show for ground",
+      "flowers have appeared on the ground",
       "pcm"
     ],
     [
-      "Òdòdó hàn ẹyẹ sì ń kọrin ní ilẹ̀",
-      "flowers appear and birds sing in the land",
+      "àkókò orin ti dé",
+      "the time of singing has come",
       "yo"
     ],
     [
-      "Blumen erscheinen und Vögel singen im Land",
-      "flowers appear and birds sing in the land",
+      "die Turteltaube singt im Land",
+      "the turtledove sings in the land",
       "de"
     ],
     [
@@ -330,24 +330,24 @@
   ],
   "13": [
     [
-      "Fig tree grow grape vine smell sweet",
-      "fig tree grows and grapevine smells sweet",
-      "pcm"
-    ],
-    [
-      "Igi ọ̀pọ̀tọ́ ń so èso àjàrà ń dùn",
-      "fig tree bears fruit and vine smells sweet",
-      "yo"
-    ],
-    [
-      "Feigen wachsen und junge Reben duften",
-      "figs grow and young vines smell fragrant",
-      "de"
-    ],
-    [
       "Hateenah chantah fageha vehagefanim semadar natnu reach",
       "the fig tree ripens figs and vines in blossom give fragrance",
       "he"
+    ],
+    [
+      "fig tree dey grow green fruit",
+      "the fig tree is growing green fruit",
+      "pcm"
+    ],
+    [
+      "àjàrà tuntun ń tan òórùn",
+      "young grapevines spread fragrance",
+      "yo"
+    ],
+    [
+      "junge Reben duften herrlich",
+      "young vines smell wonderfully fragrant",
+      "de"
     ],
     [
       "les figues poussent et les vignes parfument",
@@ -362,18 +362,18 @@
       "he"
     ],
     [
-      "My dove for rock show face make I hear voice",
-      "my dove in the rock, show your face and let me hear your voice",
+      "show me your fine face",
+      "show me your beautiful face",
       "pcm"
     ],
     [
-      "Àdàbà mi nínú àpáta jẹ́ kí n rí ojú rẹ",
-      "my dove in the rock, let me see your face",
+      "jẹ́ kí n gbọ́ ohùn rẹ",
+      "let me hear your voice",
       "yo"
     ],
     [
-      "Meine Taube im Felsen zeig dein Gesicht",
-      "my dove in the rock, show your face",
+      "deine Stimme klingt so süß",
+      "your voice sounds so sweet",
       "de"
     ],
     [
@@ -389,24 +389,24 @@
   ],
   "15": [
     [
-      "Catch small fox wey spoil our grape vines",
-      "catch little foxes that ruin our grapevines",
-      "pcm"
-    ],
-    [
-      "Ẹ mú kọ̀lọ̀kọ̀lọ̀ kékeré tó ń ba àjàrà jẹ́",
-      "catch small foxes that spoil vines",
-      "yo"
-    ],
-    [
-      "Fangt kleine Füchse die Reben verderben",
-      "catch little foxes that spoil the vines",
-      "de"
-    ],
-    [
       "Echezu lanu shualim shualim ketanim mechablim keramim",
       "catch for us foxes, little foxes that ruin vineyards",
       "he"
+    ],
+    [
+      "catch small fox for us",
+      "catch the little foxes for us",
+      "pcm"
+    ],
+    [
+      "wọ́n ń ba àjàrà jẹ́",
+      "they damage the vines",
+      "yo"
+    ],
+    [
+      "unsere Reben tragen junge Trauben",
+      "our vines bear tender grapes",
+      "de"
     ],
     [
       "Ku kama ƙananan diloli masu lalata inabi",
@@ -443,24 +443,24 @@
   ],
   "17": [
     [
-      "Till day break come my love like young deer",
-      "until daybreak come, my beloved, like a young deer",
-      "pcm"
-    ],
-    [
-      "Títí di òwúrọ̀ padà wá olólùfẹ́ mi",
-      "until morning return, my beloved",
-      "yo"
-    ],
-    [
-      "Bis zum Morgen komm zurück mein Geliebter",
-      "until morning return, my beloved",
-      "de"
-    ],
-    [
       "Ad sheyafuach hayom venasu hatzelalim sov demeh lekha dodi litzvi",
       "until day breathes and shadows flee, turn, beloved, like a gazelle",
       "he"
+    ],
+    [
+      "come back my love now",
+      "return, my beloved, now",
+      "pcm"
+    ],
+    [
+      "padà wá olólùfẹ́ mi",
+      "return, my beloved",
+      "yo"
+    ],
+    [
+      "über die Berge von Bether",
+      "over the mountains of Bether",
+      "de"
     ]
   ]
 }
