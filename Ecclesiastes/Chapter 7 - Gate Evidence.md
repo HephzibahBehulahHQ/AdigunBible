@@ -10,4 +10,6 @@ Local checks passed: the existing compiler found 29 verses, word-level palette e
 
 Retrofit: the four core switches per verse now carry shorter parts of the counsel and imagery inside the sentence flow, with narrower hover meanings. The chapter's difficult claims, especially verses 16–18 and 26–29, need careful independent source and editorial review before any release; automated checks cannot provide that judgment.
 
+Second pass: revised verses 1–3, 8, 11, 15, 16, 18, 19, 21, and 23 to reduce same-meaning core paraphrases and separate verse details. The tightened strict audit reported `repeated-core-gloss=0`; compiler and hover verifier pass for all 29 verses and 134 phrases. This is mechanical evidence only; the difficult claims remain pending independent review.
+
 Reader registration, visual hover/rendering, independent language review, and final editorial sign-off are **pending**. No tracked reader file, merge, or deployment was changed in this draft.
