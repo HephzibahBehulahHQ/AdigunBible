@@ -1,4 +1,5 @@
 // Original local draft from the owner's saved 2 Kings 5 source.
+import revisions from './Chapter 5 - Woven Revision.mjs';
 const core = {
   commander:[
     ['pcm','Naaman lead Syria army well','Naaman led Syria’s army well'],
@@ -104,9 +105,15 @@ const verses = [
   ['Elisha said his heart had gone with Gehazi when Naaman stepped down to meet him. Was this the time to take silver, clothes, olive groves, vineyards, sheep, oxen, and servants? Seriously, he named the greed beneath the grab.', 'judgment'],
   ['Elisha said Naaman’s disease would cling to Gehazi and his descendants. Gehazi left with skin white as snow from the disease. Seriously, the deception ended in judgment.', 'judgment'],
 ];
-export default verses.map(([prose, scene], i) => {
+const sourceRows = verses.map(([prose, scene], i) => {
   const supplement = extra[i + 1];
   if (!core[scene]) throw new Error(`Verse ${i + 1}: unknown scene`);
   return [`${prose.replace(/’/gu, "'")} {{pcm}}; {{yo}}; {{de}}; {{he}}.${supplement ? ` {{${supplement[0]}}}.` : ''}`,
     ...core[scene], ...(supplement ? [[supplement[0], supplement[1], supplement[2]]] : [])];
 });
+if (revisions.length !== sourceRows.length) throw new Error('2 Kings 5 revision count mismatch');
+export default sourceRows.map((row, index) => [
+  revisions[index][0],
+  ...revisions[index].slice(1),
+  ...row.slice(5),
+]);
