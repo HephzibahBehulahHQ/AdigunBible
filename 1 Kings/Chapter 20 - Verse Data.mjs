@@ -1,6 +1,7 @@
-// Original AdigunBible local draft from the owner's saved 1 Kings 20 source.
+// Source scaffold retained for comparison; the revised, woven draft is exported below.
+import revisions from './Chapter 20 - Woven Revision.mjs';
 // Each line keeps its source event; the four recurring switches are chosen by scene.
-const core = {
+export const core = {
   siege: [
     ['pcm','Dem come fight for Samaria','they came to fight for Samaria'],
     ['yo','Wọ́n wá bá Samáríà jà','they came to fight Samaria'],
@@ -145,7 +146,7 @@ const verses = [
   ['The prophet said, “The LORD says: You let go a man I had devoted to destruction. Your life will answer for his life, and your people for his people.” No cap, this was God’s judgment on Ahab’s release.', 'judgment'],
   ['Israel’s king went home to Samaria weighed down and angry. Seriously, he heard the verdict and carried it home.', 'judgment'],
 ];
-export default verses.map(([prose, scene], i) => {
+const sourceRows = verses.map(([prose, scene], i) => {
   const extra = extras[i + 1];
   const entries = [...core[scene], ...(extra ? [extra] : [])];
   const markers = '{{pcm}}; {{yo}}; {{de}}; {{he}}.';
@@ -153,3 +154,9 @@ export default verses.map(([prose, scene], i) => {
   if (!core[scene]) throw new Error(`Verse ${i + 1}: unknown scene ${scene}`);
   return [text, ...entries];
 });
+
+export default sourceRows.map((row, index) => [
+  revisions[index][0],
+  ...revisions[index].slice(1),
+  ...row.slice(5),
+]);
