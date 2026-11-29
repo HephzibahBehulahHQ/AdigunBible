@@ -1,24 +1,24 @@
 {
   "1": [
     [
-      "Ashrei nesui fesha kesui chataah",
-      "blessed is the one whose transgression is forgiven and sin covered",
-      "he"
+      "glücklich ist der Vergebene",
+      "blessed is the forgiven one",
+      "de"
     ],
     [
-      "God forgive wrong cover sin bless person",
-      "God forgives wrongdoing and covers sin; the person is blessed",
+      "God forgive person wrong now",
+      "God forgives a person’s wrongdoing",
       "pcm"
     ],
     [
-      "Alábùkún ni ẹni tí a dárí ẹ̀ṣẹ̀ jì",
-      "blessed is the one whose sin is forgiven",
+      "ẹ̀ṣẹ̀ rẹ ti bo",
+      "his sin is covered",
       "yo"
     ],
     [
-      "Glücklich wer Vergebung für seine Sünde findet",
-      "happy is one who finds forgiveness for sin",
-      "de"
+      "ashrei nesui fesha kesui chataah",
+      "blessed is one whose transgression is forgiven and sin covered",
+      "he"
     ],
     [
       "heureux celui dont le péché est pardonné",
@@ -28,23 +28,23 @@
   ],
   "2": [
     [
-      "God no count guilt for honest person",
-      "God does not count guilt against an honest person",
+      "God no count guilt for am",
+      "God does not count guilt against him",
       "pcm"
     ],
     [
-      "Olúwa kò ka ẹ̀ṣẹ̀ sí ẹni olóòótọ́",
-      "the LORD does not count sin against an honest person",
-      "yo"
-    ],
-    [
-      "Der HERR rechnet dem Ehrlichen keine Schuld an",
-      "the LORD does not count guilt against the honest",
+      "der HERR rechnet keine Schuld an",
+      "the LORD counts no guilt",
       "de"
     ],
     [
-      "Ashrei adam lo yachshov Adonai lo avon veein berucho remiyah",
-      "blessed is one to whom the LORD counts no guilt and in whose spirit is no deceit",
+      "ọkàn rẹ kò ní ẹ̀tàn",
+      "his spirit has no deceit",
+      "yo"
+    ],
+    [
+      "veein berucho remiyah Adonai",
+      "in his spirit there is no deceit, LORD",
       "he"
     ],
     [
@@ -60,23 +60,23 @@
   ],
   "3": [
     [
-      "Ki hecherashti balu atzamai beshaagati kol hayom",
-      "when I kept silent my bones wore away as I groaned all day",
-      "he"
-    ],
-    [
-      "I hide sin bones grow tired",
-      "I hid sin; my bones grew weary",
+      "I keep quiet about sin",
+      "I kept silent about sin",
       "pcm"
     ],
     [
-      "Mo dákẹ́ egungun mi sì rẹ̀",
-      "I stayed silent and my bones grew weary",
+      "ki hecherashti balu atzamai",
+      "when I kept silent my bones wore away",
+      "he"
+    ],
+    [
+      "egungun mi ń rẹ̀",
+      "my bones wear away",
       "yo"
     ],
     [
-      "Ich schwieg und meine Knochen wurden müde",
-      "I was silent and my bones grew weary",
+      "mein Stöhnen dauerte den ganzen Tag",
+      "my groaning lasted all day",
       "de"
     ],
     [
@@ -87,24 +87,24 @@
   ],
   "4": [
     [
-      "God hand heavy day and night",
-      "God’s hand was heavy day and night",
+      "God hand heavy day night",
+      "God’s hand weighed on me day and night",
       "pcm"
     ],
     [
-      "Ọwọ́ rẹ wúwo lórí mi ọ̀sán àti alẹ́",
-      "your hand weighed on me by day and night",
+      "yomam valaylah tikhbad yadekha",
+      "day and night your hand weighed heavily",
+      "he"
+    ],
+    [
+      "agbára mi gbẹ bí ooru",
+      "my strength dried like heat",
       "yo"
     ],
     [
-      "Deine Hand lag schwer Tag und Nacht",
-      "your hand lay heavy by day and night",
+      "wie in sommerlicher Dürre",
+      "as in a summer drought",
       "de"
-    ],
-    [
-      "Ki yomam valaylah tikhbad alai yadekha",
-      "for day and night your hand weighed heavily on me",
-      "he"
     ],
     [
       "ma force séchait comme en été",
@@ -119,23 +119,23 @@
   ],
   "5": [
     [
-      "Chatati odiekha vaavoni lo khisiti vatah nasata",
-      "I acknowledged my sin, did not hide guilt, and you forgave",
-      "he"
-    ],
-    [
-      "I confess my sin God forgive me",
-      "I confessed my sin; God forgave me",
+      "I confess sin no hide am",
+      "I confess my sin and do not hide it",
       "pcm"
     ],
     [
-      "Mo jẹ́wọ́ ẹ̀ṣẹ̀ mi Olúwa dárí jì",
-      "I confessed my sin; the LORD forgave",
+      "chatati odiekha vaavoni lo khisiti",
+      "I acknowledged my sin and did not hide my guilt",
+      "he"
+    ],
+    [
+      "mo jẹ́wọ́ ẹ̀ṣẹ̀ mi",
+      "I acknowledge my sin",
       "yo"
     ],
     [
-      "Ich bekannte meine Sünde du vergabst mir",
-      "I confessed my sin; you forgave me",
+      "du vergabst meine Schuld",
+      "you forgave my guilt",
       "de"
     ],
     [
@@ -151,24 +151,24 @@
   ],
   "6": [
     [
-      "Faithful people pray flood no reach dem",
-      "faithful people pray; the flood will not reach them",
+      "faithful people pray God while found",
+      "faithful people pray to God while he may be found",
       "pcm"
     ],
     [
-      "Ẹni olóòótọ́ gbàdúrà omi púpọ̀ kò dé",
-      "the faithful pray; many waters do not reach",
-      "yo"
-    ],
-    [
-      "Treue beten große Wasser erreichen sie nicht",
-      "the faithful pray; great waters do not reach them",
+      "solange du zu finden bist",
+      "while you may be found",
       "de"
     ],
     [
-      "Al zot yitpalel kol chasid elekha leet metzo",
-      "for this every faithful one prays to you while you may be found",
+      "yitpalel kol chasid elekha",
+      "every faithful one prays to you",
       "he"
+    ],
+    [
+      "omi púpọ̀ kò dé wọn",
+      "great waters do not reach them",
+      "yo"
     ],
     [
       "masu aminci su yi addu’a ruwa ba zai kai su ba",
@@ -178,23 +178,23 @@
   ],
   "7": [
     [
-      "Atah seter li mitzar titzreni ronei falet tesoveveni",
-      "you are my hiding place, guarding from trouble and surrounding with rescue songs",
-      "he"
-    ],
-    [
-      "God my hiding place save me from trouble",
-      "God is my hiding place and saves me from trouble",
+      "God na my hiding place",
+      "God is my hiding place",
       "pcm"
     ],
     [
-      "Ìwọ ni ibi ìpamọ́ mi o gbà mí",
-      "you are my hiding place; you save me",
+      "atah seter li titzreni",
+      "you are my hiding place; you preserve me",
+      "he"
+    ],
+    [
+      "o pa mí mọ́ lọ́wọ́ ìpọ́njú",
+      "you preserve me from trouble",
       "yo"
     ],
     [
-      "Du bist mein Versteck schützt mich vor Not",
-      "you are my refuge and protect me from trouble",
+      "Lieder der Rettung umgeben mich",
+      "songs of deliverance surround me",
       "de"
     ],
     [
@@ -210,24 +210,24 @@
   ],
   "8": [
     [
-      "I go teach you road guide you",
-      "I will teach and guide you on the road",
+      "I go teach you road",
+      "I will teach you the road",
       "pcm"
     ],
     [
-      "Èmi yóò kọ́ ọ ní ọ̀nà tí o lọ",
-      "I will teach you the way to go",
+      "askilekha veorekha bederekh zu telekh",
+      "I will instruct and teach you the way to go",
+      "he"
+    ],
+    [
+      "mo ń tọ́ ọ lọ",
+      "I guide you along",
       "yo"
     ],
     [
-      "Ich lehre dich den Weg und leite dich",
-      "I teach you the way and guide you",
+      "mein Auge bleibt auf dir",
+      "my eye stays on you",
       "de"
-    ],
-    [
-      "Askilekha veorekha bederekh zu telekh iatzah alekha eini",
-      "I will instruct and teach your way, with my eye on you",
-      "he"
     ],
     [
       "aga m akụziri gị ụzọ ị ga eso",
@@ -237,23 +237,23 @@
   ],
   "9": [
     [
-      "Al tihyu kesus kefered ein havin bemeteg varesen",
-      "do not be like horse or mule lacking understanding, needing bit and bridle",
-      "he"
-    ],
-    [
-      "No be mule wey need bridle",
-      "do not be a mule needing a bridle",
+      "no be stubborn like mule",
+      "do not be stubborn like a mule",
       "pcm"
     ],
     [
-      "Má ṣe bí ìbaaka tí a fi ìjá kó",
-      "do not be like a mule controlled by a bridle",
+      "al tihyu kesus kefered",
+      "do not be like horse or mule",
+      "he"
+    ],
+    [
+      "ẹṣin kò ní òye",
+      "the horse has no understanding",
       "yo"
     ],
     [
-      "Seid nicht wie Maultiere mit Zaumzeug",
-      "do not be like mules needing bridles",
+      "Zaum und Zügel halten sie",
+      "bit and bridle restrain them",
       "de"
     ],
     [
@@ -264,24 +264,24 @@
   ],
   "10": [
     [
-      "Bad people get sorrow God mercy surround trust",
-      "wicked people have sorrow; God’s mercy surrounds trust",
+      "bad people get plenty sorrow",
+      "the wicked receive many sorrows",
       "pcm"
     ],
     [
-      "Ìbànújẹ́ pọ̀ fún búburú àánú yí olùgbàgbọ́ ká",
-      "the wicked suffer much; mercy surrounds the trusting",
-      "yo"
+      "rabim makhovim larasha chesed yesovevenu",
+      "many sorrows belong to the wicked; mercy surrounds him",
+      "he"
     ],
     [
-      "Böse leiden viel Vertrauen umgibt Gottes Gnade",
-      "the wicked suffer greatly; God’s mercy surrounds trust",
+      "wer dem HERRN vertraut",
+      "whoever trusts the LORD",
       "de"
     ],
     [
-      "Rabim makhovim larasha vehaboteach bAdonai chesed yesovevenu",
-      "many sorrows belong to the wicked; mercy surrounds one trusting the LORD",
-      "he"
+      "àánú yí olùgbàgbọ́ ká",
+      "mercy surrounds the one who trusts",
+      "yo"
     ],
     [
       "la bonté entoure celui qui espère",
@@ -296,23 +296,23 @@
   ],
   "11": [
     [
-      "Simchu vAdonai vegilu tzadikim veharninu kol yishrei lev",
-      "be glad in the LORD, righteous ones; shout, all upright hearts",
-      "he"
-    ],
-    [
-      "Righteous people shout joy for God",
-      "righteous people shout joy to God",
+      "righteous people shout joy loud",
+      "righteous people shout joy aloud",
       "pcm"
     ],
     [
-      "Ẹ̀yin olódodo yọ̀ nínú Olúwa ké ayọ̀",
-      "righteous ones, rejoice in the LORD and shout joy",
+      "simchu vAdonai vegilu tzadikim",
+      "be glad in the LORD, righteous ones",
+      "he"
+    ],
+    [
+      "ẹ yọ̀ nínú Olúwa",
+      "rejoice in the LORD",
       "yo"
     ],
     [
-      "Ihr Gerechten jubelt im HERRN laut",
-      "you righteous, rejoice loudly in the LORD",
+      "ihr Aufrichtigen jubelt laut",
+      "you upright ones, shout aloud",
       "de"
     ],
     [
