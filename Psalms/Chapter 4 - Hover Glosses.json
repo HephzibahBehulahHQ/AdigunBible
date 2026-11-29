@@ -1,23 +1,23 @@
 {
   "1": [
     [
-      "Dá mi lóhùn nígbà tí mo bá ké",
-      "answer me when I call",
-      "yo"
-    ],
-    [
-      "Elohei tzidki batzar hirchavta li chaneni",
-      "God of my righteousness, you gave me room in distress; have mercy",
+      "Elohei tzidki batzar hirchavta li",
+      "God of my righteousness, you gave me room in distress",
       "he"
     ],
     [
-      "God hear me when I call",
-      "God, hear me when I call",
+      "God I dey call you",
+      "God, I am calling you",
       "pcm"
     ],
     [
-      "Gott höre mein Gebet und erbarme dich",
-      "God, hear my prayer and have mercy",
+      "dá mi lóhùn jọ̀wọ́",
+      "answer me, please",
+      "yo"
+    ],
+    [
+      "Erbarme dich meiner jetzt",
+      "have mercy on me now",
       "de"
     ],
     [
@@ -70,14 +70,14 @@
       "he"
     ],
     [
-      "God set im faithful one apart",
-      "God sets his faithful one apart",
-      "pcm"
+      "ẹni olóòótọ́ jẹ́ tirẹ",
+      "the faithful one belongs to him",
+      "yo"
     ],
     [
-      "Ó ya ẹni olóòótọ́ sọ́tọ̀",
-      "he sets the faithful one apart",
-      "yo"
+      "I dey call God now",
+      "I call God now",
+      "pcm"
     ],
     [
       "Der HERR hört mich wenn ich rufe",
@@ -129,18 +129,18 @@
   ],
   "5": [
     [
+      "Make una offer to God",
+      "offer to God",
+      "pcm"
+    ],
+    [
       "des sacrifices justes",
       "righteous sacrifices",
       "fr"
     ],
     [
-      "God deserve right sacrifice today",
-      "God deserves righteous sacrifice",
-      "pcm"
-    ],
-    [
-      "Bringt gerechte Opfer und vertraut dem HERRN",
-      "bring righteous sacrifices and trust the LORD",
+      "mit aufrichtigem Herzen dabei",
+      "with an upright heart in doing so",
       "de"
     ],
     [
@@ -161,8 +161,8 @@
   ],
   "6": [
     [
-      "Who go show us good thing",
-      "who will show us good",
+      "People dey ask everywhere",
+      "people are asking everywhere",
       "pcm"
     ],
     [
@@ -176,8 +176,8 @@
       "yo"
     ],
     [
-      "Lass dein Angesicht über uns leuchten",
-      "let your face shine on us",
+      "über uns soll es leuchten",
+      "let it shine over us",
       "de"
     ],
     [
@@ -235,24 +235,24 @@
   ],
   "8": [
     [
-      "Nínú àlàáfíà èmi yóò sùn ní ààbò",
-      "in peace I will sleep in safety",
-      "yo"
+      "Beshalom yachdav eshkev vaishan",
+      "in peace I lie down and sleep",
+      "he"
     ],
     [
-      "God keep me safe for night",
-      "God keeps me safe through the night",
+      "My mind settle for peace",
+      "my mind is settled in peace",
       "pcm"
     ],
     [
-      "In Frieden schlafe ich denn du gibst Sicherheit",
-      "I sleep in peace because you give safety",
-      "de"
+      "ìwọ nikan ń dáàbò bò mí",
+      "you alone protect me",
+      "yo"
     ],
     [
-      "Beshalom yachdav eshkev vaishan ki atah Adonai levadad lavetach toshiveni",
-      "in peace I lie down and sleep, for you alone, LORD, let me dwell securely",
-      "he"
+      "du gibst mir sicheren Wohnort",
+      "you grant me a safe dwelling",
+      "de"
     ],
     [
       "Mi sleep in peace God keep mi safe",
