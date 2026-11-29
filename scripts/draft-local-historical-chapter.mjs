@@ -12,6 +12,10 @@ const { default: rows } = await import(pathToFileURL(resolve(book, `Chapter ${ch
 const word = /[\p{L}\p{N}][\p{L}\p{M}\p{N}]*(?:['’\-][\p{L}\p{N}][\p{L}\p{M}\p{N}]*)*/gu;
 function emoji(token) {
   if (/^(?:God|LORD|Adonai|Olúwa|HERR|Chineke)$/iu.test(token)) return '🙏';
+  if (/(?:Naaman|Elisha|Elijah|messenger|servant|prophet|Naamani|Èlíṣà|Èlíjà)/iu.test(token)) return '🫶';
+  if (/(?:wash|dip|clean|heal|flesh|skin|restor|refua|nitaher)/iu.test(token)) return '🕊️';
+  if (/(?:seven|twice|again|first|second|third|seventh)/iu.test(token)) return '💯';
+  if (/(?:Jordan|Yarden|water|river|omi)/iu.test(token)) return '🌍';
   if (/(?:love|heart|ọkàn|Herz|levav)/iu.test(token)) return '❤️';
   if (/(?:prayer|pray|hear|gbọ́|gbọ́|Höre|shma|eye|look)/iu.test(token)) return '👀';
   if (/(?:temple|house|bayit|ilé|Haus|altar|pẹpẹ|mizbach|holy|kodesh)/iu.test(token)) return '🕊️';
