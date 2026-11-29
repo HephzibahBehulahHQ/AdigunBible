@@ -2,11 +2,11 @@ import { writePsalmsDraft } from './draft-local-psalms-common.mjs';
 
 const rows = [
   {
-    text: `{{pcm}}. I have spoken, but even the quiet thought matters: {{he}}. {{yo}}. I ask for mercy—{{de}}—and {{fr}}. For real, LORD, hear all of this prayer.`,
+    text: `{{pcm}}. Even quiet thoughts matter: {{yo}}; {{he}}. {{de}}; {{fr}}. For real, LORD, hear all of this prayer.`,
     sw: [
-      ['pcm', 'God hear my words an thoughts', 'God, hear my words and thoughts'],
-      ['yo', 'Olúwa gbọ́ ọ̀rọ̀ mi àti èrò mi', 'LORD, hear my words and thoughts'],
-      ['de', 'HERR höre meine Worte und Gedanken', 'LORD, hear my words and thoughts'],
+      ['pcm', 'I dey bring words to you', 'I bring my words to you'],
+      ['yo', 'èrò inú mi ń yí kiri', 'my inward thoughts are turning'],
+      ['de', 'Höre auch mein leises Sinnen', 'hear my quiet meditation too'],
       ['he', 'Amarai haazinah Adonai binah hagigi', 'give ear to my words, LORD; consider my meditation'],
       ['fr', 'écoute mes paroles et mes pensées', 'hear my words and thoughts'],
     ],
@@ -32,20 +32,20 @@ const rows = [
     ],
   },
   {
-    text: `{{pcm}}—{{he}}. Evil cannot move in beside you: {{de}}, {{jam}}. {{yo}}. For real, God, darkness has no room in your house.`,
+    text: `{{he}}. {{pcm}} {{yo}}—{{de}}. {{jam}}. For real, God, darkness has no room in your house.`,
     sw: [
-      ['pcm', 'God no dey like wicked thing', 'God takes no pleasure in wickedness'],
-      ['yo', 'Ọlọ́run kò ní inú dídùn sí ìwà búburú', 'God does not delight in wickedness'],
-      ['de', 'Böses wohnt nicht bei dir', 'evil does not dwell with you'],
+      ['pcm', 'Evil no fit settle', 'evil cannot settle'],
+      ['yo', 'ní ọ̀dọ̀ rẹ rara', 'with you, not at all'],
+      ['de', 'kein Platz bleibt dafür', 'no place remains for it'],
       ['he', 'Ki lo El chafetz resha atah', 'for you are not a God who delights in wickedness'],
       ['jam', 'Evil cyan live wid yuh', 'evil cannot live with you'],
     ],
   },
   {
-    text: `The arrogant pull up before you, but {{he}}—{{pcm}}. {{yo}}; {{es}}. And people doing evil? {{de}}, {{fr}}. No cap, their swagger cannot stand before your eyes.`,
+    text: `{{pcm}}; yet {{he}}. {{yo}}; {{es}}. And people doing evil? {{de}}, {{fr}}. No cap, their swagger cannot stand before your eyes.`,
     sw: [
-      ['pcm', 'Proud wicked people no fit stand before God', 'arrogant evildoers cannot stand before God'],
-      ['yo', 'Àwọn agbéraga kò lè dúró níwájú rẹ', 'the arrogant cannot stand before you'],
+      ['pcm', 'Dem dey boast plenty', 'they boast a lot'],
+      ['yo', 'ojú rẹ ń wo wọn', 'your eyes are upon them'],
       ['de', 'Du hasst alle Übeltäter', 'you hate all evildoers'],
       ['he', 'Lo yityatzevu holelim leneged einekha', 'the boastful do not stand before your eyes'],
       ['fr', 'tu hais ceux qui font le mal', 'you hate those who do evil'],
@@ -63,21 +63,21 @@ const rows = [
     ],
   },
   {
-    text: `{{pcm}}—{{yo}}. In reverence I bow toward your holy temple: {{de}}. {{he}}; {{ha}}. No cap, your deep mercy opened the door.`,
+    text: `{{he}}—{{yo}}—{{pcm}}. {{de}}; {{ha}}. No cap, your deep mercy opened the door.`,
     sw: [
-      ['pcm', 'Your mercy carry me enter your house', 'your mercy lets me enter your house'],
-      ['yo', 'Nítorí àánú rẹ mo wọ ilé rẹ', 'because of your mercy I enter your house'],
+      ['pcm', 'I dey enter your house', 'I enter your house'],
+      ['yo', 'nítorí àánú rẹ púpọ̀', 'because your mercy is abundant'],
       ['de', 'In Ehrfurcht verneige ich mich vor deinem Tempel', 'in reverence I bow before your temple'],
-      ['he', 'Vaani berov chasdekha avo veitekha', 'but I enter your house in the abundance of your mercy'],
+      ['he', 'Vaani berov chasdekha avo', 'but through your abundant mercy I enter'],
       ['ha', 'cikin jinƙanka zan shiga gidanka', 'by your mercy I will enter your house'],
     ],
   },
   {
     text: `{{pcm}}—{{yo}}. Set your path right in front of me, LORD: {{de}}, {{jam}}. {{he}}. For real, enemies are watching, so keep my steps on your straight road.`,
     sw: [
-      ['pcm', 'God lead me for your right way', 'God, lead me in your righteous way'],
+      ['pcm', 'God show me your way', 'God, show me your way'],
       ['yo', 'nítorí àwọn ọ̀tá mi', 'because of my enemies'],
-      ['de', 'HERR führe mich auf deinem geraden Weg', 'LORD, lead me on your straight path'],
+      ['de', 'mache deinen Weg gerade', 'make your way straight'],
       ['he', "Adonai nekheni vetzidkatekha lema'an shorerai", 'LORD, lead me in your righteousness because of my foes'],
       ['jam', 'Lead mi pon yuh straight road', 'lead me on your straight road'],
     ],
@@ -115,12 +115,12 @@ const rows = [
     ],
   },
   {
-    text: `LORD, {{pcm}}. {{yo}}. Your favor surrounds them {{de}}—{{fr}}, {{ig}}, {{ha}}, {{jam}}. {{he}}. No cap, your blessing wraps all around them.`,
+    text: `LORD, {{he}}—{{pcm}}. {{yo}} {{de}}—{{fr}}, {{ig}}, {{ha}}, {{jam}}. No cap, your blessing wraps all around them.`,
     sw: [
-      ['pcm', 'God go bless righteous people', 'God will bless righteous people'],
-      ['yo', 'O fi ojúrere yí olódodo ká bí apata', 'you surround the righteous with favor like a shield'],
+      ['pcm', 'God favour no dey small', 'God’s favor is abundant'],
+      ['yo', 'ojúrere rẹ yí wọn ká', 'your favor surrounds them'],
       ['de', 'wie ein Schild ringsum', 'all around like a shield'],
-      ['he', 'Ki atah tevarekh tzadik Adonai katzinah ratzon teatrenu', 'for you, LORD, bless the righteous and surround them with favor like a shield'],
+      ['he', 'Ki atah tevarekh tzadik Adonai', 'for you, LORD, bless the righteous'],
       ['fr', 'comme un bouclier', 'like a shield'],
       ['ig', 'dịka ọta', 'like a shield'],
       ['ha', 'kamar garkuwa', 'like a shield'],
