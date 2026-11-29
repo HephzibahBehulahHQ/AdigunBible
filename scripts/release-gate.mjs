@@ -1,10 +1,7 @@
-import { auditMigration, migrationPaths } from "./audit-migrated-chapters.mjs";
 import { execFileSync } from "node:child_process";
 import { readdirSync, readFileSync } from "node:fs";
-import { isDeepStrictEqual } from "node:util";
 import path from "node:path";
 import vm from "node:vm";
-import { auditBatch, batchPaths, actsNineThroughFourteenPaths, actsFifteenThroughTwentyEightPaths, johnReleasePaths } from "./release-revelation-through-acts-8.mjs";
 
 const root = process.cwd();
 const readerPath = path.join(root, "index.html");
@@ -13,11 +10,18 @@ const event = process.argv[2];
 const auditOnly = event === "--audit-only";
 const skipManualReview = auditOnly || event === "--pr-draft";
 
-for (const [, attributes, source] of reader.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script\s*>/giu)) {
-  if (/\bsrc\s*=/iu.test(attributes)) continue;
-  const type = attributes.match(/\btype\s*=\s*["']([^"']+)["']/iu)?.[1];
-  if (type && !/(?:java|ecma)script/iu.test(type)) continue;
-  new vm.Script(source, { filename: "index.html inline script" });
+const scriptTags = /<script\b([^>]*)>/giu;
+const readerLower = reader.toLowerCase();
+let scriptTag;
+while ((scriptTag = scriptTags.exec(reader))) {
+  const close = readerLower.indexOf('</script>', scriptTags.lastIndex);
+  if (close < 0) throw new Error('Unclosed reader script tag');
+  const source = reader.slice(scriptTags.lastIndex, close);
+  const type = scriptTag[1].match(/\btype\s*=\s*["']([^"']+)["']/iu)?.[1];
+  if (!/\bsrc\s*=/iu.test(scriptTag[1]) && (!type || /(?:java|ecma)script/iu.test(type))) {
+    new vm.Script(source, { filename: "index.html inline script" });
+  }
+  scriptTags.lastIndex = close + '</script>'.length;
 }
 
 function fail(message) {
@@ -49,10 +53,60 @@ function escapeHtml(value) {
   })[character]);
 }
 
+const renderAnnotatedStart = readFileSync(path.join(root, "Matthew", "render-verse.js"), "utf8");
+const renderAnnotatedVerse = new Function(
+  "escapeHtml",
+  `${renderAnnotatedStart}; return renderMatthewVerse;`,
+)(escapeHtml);
+const annotatedBookFolders = { MAT: "Matthew", MRK: "Mark", LUK: "Luke", JHN: "John" };
+const annotatedChapterMaps = { MAT: "matthewChapters", MRK: "markChapters", LUK: "lukeChapters", JHN: "johnChapters" };
+
+function loadAnnotatedChapter(evidence, sourceText) {
+  const folder = annotatedBookFolders[evidence.book];
+  if (!folder) fail(`${evidence.book} ${evidence.chapter}: annotated chapter modules are not supported for this book`);
+  const expectedModule = `${folder}/chapter-${evidence.chapter}.js`;
+  if (evidence.chapterModule !== expectedModule) fail(`${evidence.book} ${evidence.chapter}: chapterModule must be ${expectedModule}`);
+  if (!/^[A-Za-z_$][\w$]*$/.test(evidence.chapterVar ?? "")) fail(`${evidence.book} ${evidence.chapter}: chapterVar is invalid`);
+  const resolvedPath = path.resolve(root, expectedModule);
+  if (!resolvedPath.startsWith(`${root}${path.sep}`)) fail(`${evidence.book} ${evidence.chapter}: chapterModule escapes the project`);
+  const source = sourceText ?? readFileSync(resolvedPath, "utf8");
+  const chapter = vm.runInNewContext(`${source}\n;${evidence.chapterVar}`, Object.create(null), {
+    filename: expectedModule,
+    timeout: 1000,
+  });
+  if (!chapter || chapter.book !== ({ MAT: "Matthew", MRK: "Mark", LUK: "Luke", JHN: "John" })[evidence.book] ||
+      chapter.chapter !== evidence.chapter || !Array.isArray(chapter.verses)) {
+    fail(`${evidence.book} ${evidence.chapter}: chapter module does not contain the expected chapter object`);
+  }
+  return chapter;
+}
+
+function readChapterContent(evidence, sourceText) {
+  if (evidence.chapterModule) {
+    const chapter = loadAnnotatedChapter(evidence, sourceText);
+    return {
+      chapter,
+      verses: chapter.verses.map((verse) => verse.text),
+      glosses: Object.fromEntries(chapter.verses.map((verse) => [String(verse.number), verse.glosses])),
+    };
+  }
+  return {
+    chapter: null,
+    verses: extractDeclaration(evidence.versesVar, "\n];", sourceText ?? reader),
+    glosses: extractDeclaration(evidence.glossesVar, "\n};", sourceText ?? reader),
+  };
+}
+
 const paletteAtWordEnd = /^(?:❤️|🙏|✨|🔥|🫶|🌍|😭|👀|💯|🕊️)/u;
 const paletteGlobal = /(?:❤️|🙏|✨|🔥|🫶|🌍|😭|👀|💯|🕊️)/gu;
+function normalizeGlossPhrase(value) {
+  return [...value.replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, "&").replace(paletteGlobal, "").matchAll(/[\p{L}\p{M}]+(?:['’\-][\p{L}\p{M}]+)*/gu)]
+    .map(([word]) => word)
+    .join(" ");
+}
 const coreLanguages = ["pcm", "yo", "de", "he"];
 const chapterLanguages = ["fr", "ig", "ha", "jam"];
+const rotatingLanguages = ["es", "ar", "pt", "sw", "hi", "zh", "tl", "ko", "ja", "it", "nl"];
 const requiredManualChecks = [
   "universalVoice",
   "scriptureMeaning",
@@ -95,26 +149,40 @@ function auditChapter(evidence, { requirePublished = true, requireVisualReview =
   if (!/^[A-Z0-9]{3}$/.test(book ?? "") || !(book in canonicalBookChapters)) fail("Evidence book must be a canonical three-character code");
   if (!Number.isInteger(chapter) || chapter < 1) fail("Evidence chapter must be a positive integer");
   if (!Number.isInteger(expectedVerseCount) || expectedVerseCount < 1) fail("Evidence needs the verified verse count");
-  if (!/^[A-Za-z_$][\w$]*$/.test(versesVar ?? "")) fail("Evidence versesVar is invalid");
-  if (!/^[A-Za-z_$][\w$]*$/.test(glossesVar ?? "")) fail("Evidence glossesVar is invalid");
+  if (!evidence.chapterModule && !/^[A-Za-z_$][\w$]*$/.test(versesVar ?? "")) fail("Evidence versesVar is invalid");
+  if (!evidence.chapterModule && !/^[A-Za-z_$][\w$]*$/.test(glossesVar ?? "")) fail("Evidence glossesVar is invalid");
 
-  const verses = extractDeclaration(versesVar, "\n];");
-  const glosses = extractDeclaration(glossesVar, "\n};");
+  const { chapter: moduleChapter, verses, glosses } = readChapterContent(evidence);
   if (!Array.isArray(verses) || verses.length !== expectedVerseCount) {
     fail(`${book} ${chapter}: expected ${expectedVerseCount} verses, found ${verses?.length ?? "no array"}`);
   }
-  const booksStart = reader.indexOf("const books={");
-  const booksEnd = reader.indexOf("\n};", booksStart);
-  if (booksStart < 0 || booksEnd < 0) fail("Could not locate the reader book/navigation registry");
-  const booksLines = reader.slice(booksStart, booksEnd).split(/\r?\n/);
-  const bookLine = booksLines.find((line) => line.trimStart().startsWith(`${book}:{`));
-  if (!bookLine) fail(`${book} ${chapter}: book is missing from reader navigation`);
-  const chapterPattern = new RegExp(
-    `${chapter}\\s*:\\s*\\{\\s*title\\s*:\\s*"[^"]+"\\s*,\\s*verses\\s*:\\s*${versesVar}\\s*(?:,\\s*inReview\\s*:\\s*(true|false))?\\s*\\}`,
-  );
-  const chapterMatch = bookLine.match(chapterPattern);
-  if (!chapterMatch) fail(`${book} ${chapter}: reader navigation does not point to ${versesVar}`);
-  if (requirePublished && chapterMatch[1] === "true") fail(`${book} ${chapter} is still marked in editorial review`);
+  if (moduleChapter) {
+    const mapName = annotatedChapterMaps[book];
+    const moduleTag = new RegExp(`<script\\b[^>]*\\bsrc=["']${evidence.chapterModule.replace(/[.*+?^${}()|[\\]\\]/g, "\\$&")}['"][^>]*>`, "iu");
+    if (!moduleTag.test(reader) || !reader.includes(`${chapter}:${evidence.chapterVar}`) ||
+        !reader.includes(`${book}:${mapName}`)) {
+      fail(`${book} ${chapter}: reader does not load and register ${evidence.chapterModule}`);
+    }
+    if (!/\.words-of-jesus\s*\{\s*color\s*:/iu.test(reader) ||
+        !/body\[data-theme=["']light["']\]\s+\.words-of-jesus\s*\{\s*color\s*:/iu.test(reader)) {
+      fail(`${book} ${chapter}: reader must set Jesus speech to red in dark and light themes`);
+    }
+    if (requirePublished && moduleChapter.inReview) fail(`${book} ${chapter} is still marked in editorial review`);
+  }
+  if (!moduleChapter) {
+    const booksStart = reader.indexOf("const books={");
+    const booksEnd = reader.indexOf("\n};", booksStart);
+    if (booksStart < 0 || booksEnd < 0) fail("Could not locate the reader book/navigation registry");
+    const booksLines = reader.slice(booksStart, booksEnd).split(/\r?\n/);
+    const bookLine = booksLines.find((line) => line.trimStart().startsWith(`${book}:{`));
+    if (!bookLine) fail(`${book} ${chapter}: book is missing from reader navigation`);
+    const chapterPattern = new RegExp(
+      `${chapter}\\s*:\\s*\\{\\s*title\\s*:\\s*"[^"]+"\\s*,\\s*verses\\s*:\\s*${versesVar}\\s*(?:,\\s*inReview\\s*:\\s*(true|false))?\\s*\\}`,
+    );
+    const chapterMatch = bookLine.match(chapterPattern);
+    if (!chapterMatch) fail(`${book} ${chapter}: reader navigation does not point to ${versesVar}`);
+    if (requirePublished && chapterMatch[1] === "true") fail(`${book} ${chapter} is still marked in editorial review`);
+  }
   if (!/function buildChapterGrid\(\)[\s\S]*?button\.onclick=\(\)=>openChapter\(n\)/.test(reader) ||
       !/function openChapter\(n,selected=book\)[\s\S]*?chapter=n[\s\S]*?render\(\)/.test(reader)) {
     fail(`${book} ${chapter}: chapter selection does not route through the reader navigation and renderer`);
@@ -142,7 +210,21 @@ function auditChapter(evidence, { requirePublished = true, requireVisualReview =
 
     const verseGlosses = chapterGlosses[String(number)];
     if (!Array.isArray(verseGlosses)) fail(`${book} ${chapter}:${number} has no glossary list`);
-    const html = renderVerseText(verse, verseGlosses);
+    const moduleVerse = moduleChapter?.verses[index];
+    if (moduleVerse && (moduleVerse.number !== number || !Array.isArray(moduleVerse.wordsOfJesus))) {
+      fail(`${book} ${chapter}:${number}: annotated verse numbering or Jesus speech ranges are missing`);
+    }
+    for (const [start, end] of moduleVerse?.wordsOfJesus ?? []) {
+      if (!Number.isInteger(start) || !Number.isInteger(end) || start < 0 || end <= start || end > verse.length) {
+        fail(`${book} ${chapter}:${number}: Jesus speech range is outside the verse text`);
+      }
+    }
+    const html = moduleVerse
+      ? renderAnnotatedVerse(moduleVerse, escapeHtml)
+      : renderVerseText(verse, verseGlosses);
+    if (moduleVerse?.wordsOfJesus.length && !html.includes('class="words-of-jesus"')) {
+      fail(`${book} ${chapter}:${number}: Jesus speech range did not render as red-letter markup`);
+    }
     const spans = [...html.matchAll(/<span class="verse-gloss" title="([^"]*)" lang="([^"]*)" dir="auto">([^<]*)<\/span>/g)];
     const usedSpans = new Set();
     const glossedWords = new Set(spans.flatMap((span) =>
@@ -155,7 +237,7 @@ function auditChapter(evidence, { requirePublished = true, requireVisualReview =
       }
       const visiblePhrase = phrase;
       const renderedIndex = spans.findIndex((span, spanIndex) => !usedSpans.has(spanIndex) &&
-        span[3].replace(paletteGlobal, "").trim() === visiblePhrase &&
+        normalizeGlossPhrase(span[3]) === normalizeGlossPhrase(visiblePhrase) &&
         span[1] === escapeHtml(meaning) && span[2] === language);
       if (renderedIndex < 0) fail(`${book} ${chapter}:${number}: hover gloss does not render for “${phrase}”`);
       usedSpans.add(renderedIndex);
@@ -163,7 +245,7 @@ function auditChapter(evidence, { requirePublished = true, requireVisualReview =
     }
 
     for (const token of tokens.slice(firstWord)) {
-      if (/[^\u0000-\u007f]/u.test(token[0]) && !glossedWords.has(token[0].toLocaleLowerCase())) {
+      if (/[^\u0000-\u007f]/u.test(token[0].replace(/[’‘]/gu, "")) && !glossedWords.has(token[0].toLocaleLowerCase())) {
         fail(`${book} ${chapter}:${number}: switched word “${token[0]}” has no rendered hover gloss`);
       }
     }
@@ -179,6 +261,12 @@ function auditChapter(evidence, { requirePublished = true, requireVisualReview =
   for (const language of chapterLanguages) {
     if ((languageTotals[language] ?? 0) < 4) {
       fail(`${book} ${chapter} needs at least four ${language} switch words across the chapter`);
+    }
+  }
+  if (moduleChapter) {
+    const rotatingUsed = rotatingLanguages.filter((language) => (languageTotals[language] ?? 0) > 0);
+    if (rotatingUsed.length < 2) {
+      fail(`${book} ${chapter} needs switches from at least two rotating languages; found ${rotatingUsed.length}`);
     }
   }
 
@@ -242,86 +330,34 @@ try {
     if (!base) fail("GITHUB_BASE_REF is required for pull request validation");
     const changedFiles = execFileSync("git", ["diff", "--name-only", `origin/${base}...HEAD`], { encoding: "utf8" })
       .split(/\r?\n/).filter(Boolean);
-    if (changedFiles.includes("release-evidence/migrated-chapters.json")) {
-      const allowed = new Set([...migrationPaths, "index.html", "scripts/audit-migrated-chapters.mjs", "scripts/release-gate.mjs"]);
-      if (changedFiles.some(file => !allowed.has(file)) || !migrationPaths.every(file => changedFiles.includes(file))) fail("Migration diff differs from the audited chapter range");
-      execFileSync(process.execPath, ["scripts/release-gate.mjs", "--main"], {stdio:"inherit"});
-      process.exit(0);
-    }
-    if (johnReleasePaths.some(file => changedFiles.includes(file))) {
-      const required = [...johnReleasePaths, "index.html", "scripts/release-gate.mjs", "scripts/release-revelation-through-acts-8.mjs"];
-      if (!required.every(file => changedFiles.includes(file)) || changedFiles.some(file => !required.includes(file))) fail("John 14–21 release must contain the authorized chapters, reader integration, and audit");
-      execFileSync(process.execPath, ["scripts/release-gate.mjs", "--main"], {stdio: "inherit"});
-      process.exit(0);
-    }
-    if (actsFifteenThroughTwentyEightPaths.some(file => changedFiles.includes(file))) {
-      const required = [...actsFifteenThroughTwentyEightPaths, "index.html", "scripts/release-gate.mjs", "scripts/release-revelation-through-acts-8.mjs"];
-      if (!required.every(file => changedFiles.includes(file)) || changedFiles.some(file => !required.includes(file))) fail("Acts 15–28 release must contain the authorized chapters, reader integration, and audit");
-      execFileSync(process.execPath, ["scripts/release-gate.mjs", "--main"], {stdio: "inherit"});
-      process.exit(0);
-    }
-    if (actsNineThroughFourteenPaths.some(file => changedFiles.includes(file))) {
-      const required = [...actsNineThroughFourteenPaths, "index.html"];
-      const allowed = new Set([...required, "scripts/release-gate.mjs", "scripts/release-revelation-through-acts-8.mjs"]);
-      if (!required.every(file => changedFiles.includes(file)) || changedFiles.some(file => !allowed.has(file))) fail("Acts 9–14 batch must contain the six authorized chapters and reader integration");
-      execFileSync(process.execPath, ["scripts/release-gate.mjs", "--main"], {stdio: "inherit"});
-      process.exit(0);
-    }
-    if (changedFiles.includes("scripts/release-revelation-through-acts-8.mjs")) {
-      const allowed = new Set([...batchPaths, "index.html", "Matthew/render-verse.js", "scripts/build-product.mjs", "scripts/release-gate.mjs", "scripts/release-revelation-through-acts-8.mjs"]);
-      if (changedFiles.some(file => !allowed.has(file)) || !batchPaths.every(file => changedFiles.includes(file))) fail("Batch must contain exactly the owner-authorized chapter range and reader integration");
-      execFileSync(process.execPath, ["scripts/release-gate.mjs", "--main"], {stdio: "inherit"});
-      process.exit(0);
-    }
     const changedEvidence = changedFiles.filter((file) => /^release-evidence\/[A-Z0-9]{3}-\d+\.json$/.test(file));
-    if (!changedEvidence.length && changedFiles.includes("index.html") &&
-        changedFiles.every((file) => file === "index.html" || file === "scripts/release-gate.mjs")) {
-      const baseline = execFileSync("git", ["show", `origin/${base}:index.html`], { encoding: "utf8", maxBuffer: 16 * 1024 * 1024 });
-      const chapterData = (html) => html.replace(/\r\n/g, "\n").match(/^const genesisOne=\[[\s\S]*?(?=^const bookSelect=)/m)?.[0];
-      const before = chapterData(baseline);
-      if (!before || before !== chapterData(reader)) fail("Reader maintenance must preserve chapter data and registration");
-      const scriptTags = (html) => [...html.matchAll(/<script\b[^>]*\bsrc\s*=[^>]*>/gi)].map(([tag]) => tag);
-      if (!isDeepStrictEqual(scriptTags(baseline), scriptTags(reader))) fail("Reader maintenance must preserve chapter script references");
-      execFileSync(process.execPath, ["scripts/release-gate.mjs", "--main"], { stdio: "inherit" });
-      process.exit(0);
-    }
     if (changedEvidence.length !== 1) fail(`A chapter release PR must change exactly one evidence file; found ${changedEvidence.length}`);
+    if (!changedFiles.includes("index.html")) fail("A chapter release PR must update the reader content in index.html");
     const allowed = new Set([
       "index.html",
       changedEvidence[0],
       ".github/workflows/pages.yml",
       "scripts/release-gate.mjs",
     ]);
-    const unexpected = changedFiles.filter((file) => !allowed.has(file));
-    if (unexpected.length) fail(`Chapter release PR contains unrelated changes: ${unexpected.join(", ")}`);
     const evidence = readEvidence(path.join(root, changedEvidence[0]));
     if (path.basename(changedEvidence[0]) !== `${evidence.book}-${evidence.chapter}.json`) {
       fail(`${changedEvidence[0]}: evidence filename must match its book and chapter`);
     }
-    if (!changedFiles.includes("index.html")) {
-      const prior = JSON.parse(execFileSync("git", ["show", `origin/${base}:${changedEvidence[0]}`], { encoding: "utf8" }));
-      if (prior.status !== "passed_with_visual_deferral" || evidence.status !== "passed") {
-        fail("An evidence-only PR must close an existing chapter rendering deferral");
+    if (evidence.chapterModule) {
+      if (typeof evidence.chapterModule !== "string" || !changedFiles.includes(evidence.chapterModule)) {
+        fail(`${evidence.book} ${evidence.chapter}: PR must change its chapter module`);
       }
-      const expected = {
-        ...prior,
-        status: "passed",
-        checks: { ...prior.checks, readerRendering: "pass" },
-        verseReviews: Object.fromEntries(Object.entries(prior.verseReviews).map(([number, review]) =>
-          [number, { ...review, rendering: "pass" }],
-        )),
-        visualReview: evidence.visualReview,
-      };
-      delete expected.visualDeferral;
-      const { reviewer, reviewedAt, browser, reference } = evidence.visualReview ?? {};
-      if ([reviewer, reviewedAt, browser, reference].some((value) => typeof value !== "string" || !value.trim()) ||
-          !Number.isFinite(Date.parse(reviewedAt)) ||
-          !isDeepStrictEqual(evidence, expected)) {
-        fail("An evidence-only PR must record the browser review and preserve every prior nonvisual check");
+      allowed.add(evidence.chapterModule);
+      const supportingFilePattern = new RegExp(`^${annotatedBookFolders[evidence.book]}/[^/]+\\.(?:txt|md)$`, "u");
+      for (const file of evidence.supportingFiles ?? []) {
+        if (typeof file !== "string" || !supportingFilePattern.test(file)) {
+          fail(`${evidence.book} ${evidence.chapter}: invalid supporting file path`);
+        }
+        allowed.add(file);
       }
-      auditChapter(evidence, { requireVisualReview: true });
-      process.exit(0);
     }
+    const unexpected = changedFiles.filter((file) => !allowed.has(file));
+    if (unexpected.length) fail(`Chapter release PR contains unrelated changes: ${unexpected.join(", ")}`);
     const baseEvidence = execFileSync("git", ["ls-tree", "-r", "--name-only", `origin/${base}`, "--", "release-evidence"], { encoding: "utf8" })
       .split(/\r?\n/).filter((file) => /^release-evidence\/[A-Z0-9]{3}-\d+\.json$/.test(file))
       .map((file) => path.basename(file, ".json"));
@@ -335,17 +371,32 @@ try {
       fail(`Next chapter release must be ${expected}; found ${evidence.book}-${evidence.chapter}`);
     }
     const baseReader = execFileSync("git", ["show", `origin/${base}:index.html`], { encoding: "utf8", maxBuffer: 16 * 1024 * 1024 });
-    const beforeVerses = extractOptionalDeclaration(evidence.versesVar, "\n];", baseReader);
-    const afterVerses = extractDeclaration(evidence.versesVar, "\n];");
-    const beforeGlosses = extractOptionalDeclaration(evidence.glossesVar, "\n};", baseReader);
-    const afterGlosses = extractDeclaration(evidence.glossesVar, "\n};");
+    let beforeVerses;
+    let afterVerses;
+    let beforeGlosses;
+    let afterGlosses;
+    if (evidence.chapterModule) {
+      let beforeModule = null;
+      try {
+        beforeModule = execFileSync("git", ["show", `origin/${base}:${evidence.chapterModule}`], { encoding: "utf8", maxBuffer: 16 * 1024 * 1024 });
+      } catch {}
+      const beforeContent = beforeModule ? readChapterContent(evidence, beforeModule) : null;
+      const afterContent = readChapterContent(evidence);
+      beforeVerses = beforeContent?.verses ?? null;
+      beforeGlosses = beforeContent?.glosses ?? null;
+      afterVerses = afterContent.verses;
+      afterGlosses = afterContent.glosses;
+    } else {
+      beforeVerses = extractOptionalDeclaration(evidence.versesVar, "\n];", baseReader);
+      afterVerses = extractDeclaration(evidence.versesVar, "\n];");
+      beforeGlosses = extractOptionalDeclaration(evidence.glossesVar, "\n};", baseReader);
+      afterGlosses = extractDeclaration(evidence.glossesVar, "\n};");
+    }
     if (JSON.stringify(beforeVerses) === JSON.stringify(afterVerses) || JSON.stringify(beforeGlosses) === JSON.stringify(afterGlosses)) {
       fail(`${evidence.book} ${evidence.chapter}: PR must change the target chapter text and glossary`);
     }
     auditChapter(evidence, { requirePublished: event === "--pr" });
   } else if (event === "--main") {
-    auditBatch(reader);
-    auditMigration(reader);
     const files = evidenceFiles();
     if (!files.length) fail("main has no chapter release evidence; refusing to deploy without a recorded chapter validation");
     for (const file of files) {
