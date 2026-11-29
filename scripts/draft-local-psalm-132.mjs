@@ -1,0 +1,46 @@
+import { writePsalmsDraft } from './draft-local-psalms-common.mjs';
+
+const row = (text, pcm, yo, de, he, extra = []) => ({
+  text,
+  sw: [['pcm', ...pcm], ['yo', ...yo], ['de', ...de], ['he', ...he], ...extra],
+});
+const rows = [
+  row(`LORD, {{he}}: {{pcm}}. Hold David and {{yo}} in mind, {{de}} too. His hard days were real. {{fr}}; {{ig}}; {{es}}.`,
+    ['remember David well Lord', 'remember David, LORD'], ['gbogbo ìpọ́njú rẹ̀ gan', 'all his afflictions indeed'], ['all seine schweren Leiden', 'all his severe sufferings'], ['Adonai zekhor leDavid et kol unoto', 'LORD, remember David and all his afflictions'], [['fr', 'souviens toi de David', 'remember David'], ['ig', 'cheta Devid na ahụhụ ya', 'remember David and his afflictions'], ['es', 'recuerda todas sus penas', 'remember all his sorrows']]),
+  row(`David {{he}}; {{pcm}} to {{yo}}—{{de}}. For real, he bound himself before the mighty God of Jacob. {{fr}}; {{ig}}; {{sw}}.`,
+    ['him make one serious vow', 'he made a serious vow'], ['Ọlọ́run alágbára ti Jákọ́bù', 'the mighty God of Jacob'], ['er schwor dem Herrn', 'he swore to the LORD'], ['nishba laAdonai nadar laavir Yaakov', 'he swore to the LORD and vowed to Jacob’s Mighty One'], [['fr', 'il fit un voeu', 'he made a vow'], ['ig', 'o kwere Chineke nkwa', 'he made a promise to God'], ['sw', 'aliweka nadhiri kwa Mungu', 'he vowed to God']]),
+  row(`“{{he}},” David pledged; {{pcm}} into {{yo}} or {{de}}. No cap, comfort can wait while the vow stands. {{fr}}; {{ig}}.`,
+    ['I no go enter house', 'I will not enter the house'], ['àgọ́ ilé tèmi náà', 'the dwelling of my own house'], ['mein eigenes Bett betreten', 'enter my own bed'], ['im avo beohol beiti im eeleh al eres yetzuai', 'if I enter my house or climb onto my bed'], [['fr', 'je ne rentrerai pas chez moi', 'I will not enter my home'], ['ig', 'agaghị m arịgo n akwa m', 'I will not climb onto my bed']]),
+  row(`“{{he}}”—{{pcm}} in {{yo}}; {{de}} stays awake too. Seriously, David will not let sleep claim his eyes or slumber his eyelids. {{fr}}; {{ig}}.`,
+    ['I no go sleep now', 'I will not sleep now'], ['ojú mi àti ìpéjú mi', 'my eyes and my eyelids'], ['meine Lider bleiben wach', 'my eyelids stay awake'], ['im eten shenat leeini leatapai tenumah', 'if I give sleep to my eyes or slumber to my eyelids'], [['fr', 'pas de sommeil aux yeux', 'no sleep to the eyes'], ['ig', 'anya m agaghị ehi ụra', 'my eyes will not sleep']]),
+  row(`“{{he}}”—until {{pcm}} for {{yo}}, {{de}}. For real, he seeks a home for Jacob's mighty God. {{ha}}; {{jam}}.`,
+    ['I find place for God', 'I find a place for God'], ['ibùgbé fún Olúwa alágbára', 'a dwelling for the mighty LORD'], ['eine Stätte für den Herrn', 'a place for the LORD'], ['ad emtza makom laAdonai mishkan laavir Yaakov', 'until I find a place for the LORD, a dwelling for Jacob’s Mighty One'], [['ha', 'wuri domin Ubangiji mai ƙarfi', 'a place for the mighty LORD'], ['jam', 'place fi Jacob mighty God', 'a place for Jacob’s mighty God']]),
+  row(`Hold up, {{he}} at {{yo}}; then {{pcm}} in {{de}}. The search moved from news at Ephrathah to discovery in wooded fields. {{ha}}; {{jam}}.`,
+    ['we hear bout it there', 'we heard about it there'], ['a gbọ́ ní Éfúrátà', 'we heard at Ephrathah'], ['in den Feldern des Waldes', 'in the fields of the wood'], ['hinneh shemanuha beEfratah metzanuha bisdei yaar', 'look, we heard of it in Ephrathah and found it in wooded fields'], [['ha', 'mun ji labarinsa a Efrata', 'we heard about it in Ephrathah'], ['jam', 'wi find it inna bush field', 'we found it in a wooded field']]),
+  row(`“{{he}}”—{{pcm}} into {{yo}}; {{de}} there at his footstool. No cap, the people go to worship him. {{ha}}; {{jam}}.`,
+    ['we go inside God dwelling', 'we go inside God’s dwelling'], ['ibùgbé rẹ̀ ká tẹ̀ wọ̀', 'let us enter his dwelling'], ['an seinem Schemel anbeten', 'worship at his footstool'], ['navoah lemishkenotav nishtachaveh lahadom raglav', 'let us enter his dwellings and worship at his footstool'], [['ha', 'mu yi sujada a gabansa', 'let us bow before him'], ['jam', 'wi worship by im footstool', 'we worship at his footstool']]),
+  row(`LORD, {{he}}—{{pcm}} into {{yo}}; bring {{de}} with you. For real, let the ark of your strength rest there. {{ha}}; {{jam}}.`,
+    ['rise and come rest here', 'rise and come to rest here'], ['ibi ìsinmi rẹ̀ Olúwa', 'your resting place, LORD'], ['die Lade deiner Stärke', 'the ark of your strength'], ['kumah Adonai limnuchatekha atah vaaron uzekha', 'arise, LORD, to your rest, you and the ark of your strength'], [['ha', 'tashi ka shiga hutunka', 'rise and enter your rest'], ['jam', 'rise wid ark a strength', 'rise with the ark of strength']]),
+  row(`{{he}}: wrap {{yo}} in {{de}}; {{pcm}}. Seriously, let your faithful ones cry out with joy.`,
+    ['make your holy people rejoice', 'let your holy people rejoice'], ['àwọn àlùfáà rẹ̀ gan', 'your priests indeed'], ['mit Gerechtigkeit bekleidet sein', 'be clothed with righteousness'], ['kohaneikha yilbeshu tzedek vachasideikha yeranenu', 'let your priests wear righteousness and your faithful ones sing for joy']),
+  row(`For {{he}}, {{pcm}} from {{yo}}; {{de}}. LORD, do not turn the face of your anointed away because of your servant David.`,
+    ['no turn away your anointed', 'do not turn away your anointed'], ['ìránṣẹ́ rẹ̀ Dáfídì nítorí', 'for the sake of your servant David'], ['weise deinen Gesalbten nicht ab', 'do not reject your anointed'], ['baavur David avdekha al tashev pnei meshichekha', 'for your servant David’s sake do not turn away the face of your anointed']),
+  row(`{{he}}—{{pcm}} to David, {{yo}}; {{de}}. No cap, one of David's own offspring will sit on his throne.`,
+    ['God swear true to David', 'God swore truthfully to David'], ['ọmọ láti inú rẹ̀ gan', 'a child from your own body'], ['auf deinen Thron setzen', 'set upon your throne'], ['nishba Adonai leDavid emet lo yashuv mimenah', 'the LORD swore truth to David and will not turn from it']),
+  row(`But {{he}}: if {{pcm}} and hold {{yo}}, then {{de}}. For real, their children too will sit on that throne forever—if they keep what God teaches.`,
+    ['your children keep my covenant', 'your children keep my covenant'], ['ẹ̀rí mi tí mo kọ́ wọn', 'my testimony that I teach them'], ['ihre Kinder sitzen ewig', 'their children sit forever'], ['im yishmeru vaneikha beriti veedoti zo alamdem', 'if your children keep my covenant and my testimony that I teach them']),
+  row(`{{he}}—{{pcm}} as {{yo}}; {{de}}. Zion is the home the LORD desired.`,
+    ['God choose Zion himself', 'God himself chose Zion'], ['ibùgbé tí ó fẹ́', 'the dwelling that he desired'], ['zu seiner Wohnung erwählt', 'chosen as his dwelling'], ['ki vachar Adonai beTziyon ivah lemoshav lo', 'for the LORD chose Zion and desired it as his dwelling']),
+  row(`God says, “{{he}}—{{pcm}}; {{yo}}. For real, {{de}} because I wanted this place.” His rest there is forever.`,
+    ['I go stay here forever', 'I will stay here forever'], ['ibi ìsinmi mi títí láé', 'my resting place forever'], ['hier will ich wohnen', 'here I will dwell'], ['zot menuchati adei ad po eshev ki ivitiha', 'this is my rest forever; here I will dwell, for I desired it']),
+  row(`“{{he}}”—{{pcm}} for {{yo}}; {{de}}. Absolutely, the LORD promises abundant provision and bread enough for her poor.`,
+    ['I bless all her food', 'I bless all her provisions'], ['àwọn tálákà rẹ̀ ní oúnjẹ', 'her poor have food'], ['die Armen mit Brot sättigen', 'satisfy the poor with bread'], ['tzeidah barekh avarekh evyoneha asbia lachem', 'I will abundantly bless her provisions and satisfy her poor with bread']),
+  row(`“{{he}}”—{{pcm}} around {{yo}}; {{de}} will ring out. For real, the LORD clothes her priests with salvation and her faithful ones with joy.`,
+    ['I clothe priests with salvation', 'I clothe the priests with salvation'], ['àwọn àlùfáà rẹ̀ ní ìgbàlà', 'her priests in salvation'], ['ihre Frommen jubeln laut', 'her faithful ones shout aloud'], ['vekohaneha albish yesha vachasideha ranen yeranenu', 'I will clothe her priests with salvation and her faithful ones will shout for joy']),
+  row(`“{{he}}”—{{pcm}} in {{yo}}; {{de}} for my anointed. Seriously, David's horn will bud here, and God has set a lamp for his anointed.`,
+    ['David horn go sprout here', 'David’s horn will sprout here'], ['ìwo Dáfídì yóò hù', 'David’s horn will bud'], ['eine Leuchte für meinen Gesalbten', 'a lamp for my anointed'], ['sham atzmiach keren leDavid arakhti ner limshichi', 'there I will make David’s horn sprout; I have prepared a lamp for my anointed']),
+  row(`“{{he}}”—{{pcm}} for {{yo}}, while {{de}}. No cap, shame covers the anointed's enemies, but his crown will flourish.`,
+    ['I cover enemies with shame', 'I cover enemies with shame'], ['àwọn ọ̀tá rẹ̀ ní ìtìjú', 'his enemies in shame'], ['seine Krone wird blühen', 'his crown will flourish'], ['oyevav albish boshet vealav yatzitz nizro', 'I will clothe his enemies with shame, but his crown will flourish']),
+];
+
+writePsalmsDraft(132, rows, 'saved local Chapter 132.txt');

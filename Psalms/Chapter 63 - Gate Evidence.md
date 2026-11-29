@@ -1,0 +1,10 @@
+# Psalm 63 — local draft evidence
+
+Status: **draft; do not mark editorially complete**. Independent voice, language, meaning, and visual review remain pending.
+
+- Source: existing local `Psalms/Chapter 63.txt`; eleven source verses. No download.
+- Source-order draft: `Chapter 63 - Verse Data.mjs` generated `Chapter 63 - Working Draft.md` with eleven numbered verses. The compiler produced eleven emoji-decorated verses and 64 hover glosses.
+- Strict voice heuristic: `parallel=0`, `repeated-core-gloss=0`, `overused-core-phrase=0`, `main-prose-without-voice-cue=0`, `sparkle-heavy=0`. This does not establish editorial quality.
+- Reader data verifier: eleven source/draft verses in order; 64 reader-matched glosses; per-verse Pidgin/Yoruba/German/Hebrew minimums pass. Chapter totals: `pcm=11`, `yo=11`, `de=11`, `he=11`, `fr=5`, `ig=5`, `ha=4`, `jam=4`, `es=1`, `sw=1`.
+- Source meaning review still needed for thirst in the dry land, glory in the sanctuary, praise, night meditation, help under God's wings, the enemies' death, and the king's joy. Native-language review remains pending.
+- No HTML candidate was supplied: reader navigation, actual hover behavior, and visual rendering remain pending. This chapter has not passed the release gate.

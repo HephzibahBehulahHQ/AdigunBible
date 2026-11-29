@@ -1,0 +1,9 @@
+# Psalm 106 — local draft evidence
+
+Status: **structural draft only; editorial review required; not complete or release ready**.
+
+Source: saved local `Chapter 106.txt`, 48 ordered verses. The draft follows the psalm's praise and confession; the Red Sea rescue; wilderness craving, Dathan and Abiram, the Horeb calf, Moses in the breach, Baal Peor and Phinehas, failures among the nations, sacrifice of children, captivity, covenant mercy, and final gathering prayer. Verses 17–18, 23, 28–33, and 34–42 need independent contextual and theological scrutiny. The child sacrifice and judgment lines keep a solemn mood.
+
+Structural checks passed: `compile-local-chapter.mjs` generated 48 verses and 210 hover glosses with palette emoji coverage and four core-language words per verse. `verify-local-psalms-106-to-150.mjs 106` matched all 48 source/draft verse numbers, all 210 hover phrases, and chapter switches in French, Igbo, Hausa, Jamaican Patois, Spanish, and Swahili. The strict voice heuristic found zero parallel-layout, repeated-core-gloss, overused-core-phrase, and sparkle-heavy flags. It flagged **verses 4, 37, and 48** as lacking a recognized main-prose voice cue; those solemn prayer and doxology lines should not be forced into slang for the sake of a heuristic. Targeted prose repairs addressed awkward joins in verses 20, 40, 44, 47, and 48, and corrected verse 17 so Dathan is swallowed while Abiram's company is covered; structural checks were repeated and passed.
+
+Emoji-stripped reading exposed formulaic and sometimes awkward multilingual joins, especially where Hebrew and English restate the same source fact. Full Gen Z editorial voice, natural code-switching, independent language accuracy, contextual gloss precision, Scripture meaning, and reader hover/rendering remain **pending**. The chapter must be rewritten and reviewed before it can be called complete. No reader, Git, or deployment files were changed.

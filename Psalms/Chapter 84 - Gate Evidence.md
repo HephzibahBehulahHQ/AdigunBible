@@ -1,0 +1,14 @@
+# Psalm 84 — local draft evidence
+
+Status: **provisional local draft**; no reader or Git edits. Source: existing `Psalms/Chapter 84.txt` (12 numbered verses).
+
+- Completeness: source and draft each have ordered verses 1–12.
+- Compiler: word-level palette emoji and four or more switched words from Nigerian Pidgin, Yoruba, German, and Hebrew in each verse passed; 66 hover glosses generated.
+- Chapter mix: French, Igbo, Hausa, and Jamaican Patois each appear four times; Spanish and Swahili appear.
+- Strict structural voice audit: zero hard flags; ten verses lack a cue in the prose heuristic (2–9, 11–12). Editorial Gen Z voice is **pending**.
+- Reader token matcher: 66/66 glosses matched draft tokens. Actual reader integration, hover rendering, navigation, and visual checks are **pending**.
+- Source-meaning spot check: longing for the Lord's dwellings and living God (1–2); birds nesting near his altars and blessing of house dwellers (3–4); pilgrims whose strength is in God, Baca's valley, rain, and arrival in Zion (5–7); prayer and anointed face (8–9); one day in his courts over a thousand elsewhere (10); sun, shield, grace, glory, and good gifts to upright walkers (11); final blessing of trust (12).
+- The first voice pass was revised across all 12 verses for conversational framing and grammatical joins; compiler, audit, and matcher were rerun. This does not constitute editorial approval.
+- Manual review remains for the pilgrimage reading of verse 5, Baca imagery and rain in verse 6, the anointed person in verse 9, unforced switch flow, Hebrew and other language accuracy, gloss precision, and full Scripture meaning. **Do not mark release-ready.**
+
+Independent review (2026-11-29): the English frames cover the birds, pilgrimage, Baca, Zion, anointed person, courts, and final trust blessing. The switched clauses repeatedly paraphrase these same claims; verse 5's “pilgrimage roads” is an interpretation of the heart's “ways” that needs editorial confirmation. No new edit or release approval is claimed.

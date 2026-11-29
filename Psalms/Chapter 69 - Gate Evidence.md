@@ -1,0 +1,11 @@
+# Psalm 69 — local draft evidence
+
+Status: **draft; editorial quality gate not passed**. Independent voice, meaning, native-language, hover, navigation, and visual review remain pending.
+
+- Source: existing local `Psalms/Chapter 69.txt`; 36 source verses. No download.
+- Source-order verse data: `Chapter 69 - Verse Data.mjs` generated `Chapter 69 - Working Draft.md`. Compiler produced 36 emoji-decorated verses and 162 hover glosses.
+- Strict voice heuristic: 36 verses; `parallel=0`, `repeated-core-gloss=0`, `overused-core-phrase=0`, `main-prose-without-voice-cue=0`, `sparkle-heavy=0`.
+- **Editorial concern:** The lament and judgment prayers require a solemn, source-faithful voice. Several verses still rely on neighboring translated clauses and restate a fact in English. Human review of rhythm, grief, theological meaning, and contextual glosses is required before release; the heuristic misses these issues.
+- Reader data verifier: 36 source/draft verses in order; 162 reader-matched glosses; per-verse Pidgin/Yoruba/German/Hebrew minimums pass. Chapter totals: `pcm=36`, `yo=36`, `de=36`, `he=36`, `fr=4`, `ig=4`, `ha=4`, `jam=4`, `es=1`, `sw=1`.
+- Source meaning review still needed for confession and unjust enemies, fasting and public mockery, the plea for rescue, imprecations in verses 22–28, praise over animal sacrifice, and Zion's future inheritance.
+- No HTML candidate was supplied: reader navigation, actual hover behavior, and visual rendering remain pending. This chapter has not passed the release gate.
