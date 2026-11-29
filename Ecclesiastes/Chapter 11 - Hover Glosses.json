@@ -1,24 +1,24 @@
 {
   "1": [
     [
-      "Throw your bread for water find am later",
-      "cast your bread on water and find it later",
+      "Trow your bread for wata",
+      "cast your bread on water",
       "pcm"
     ],
     [
-      "Fi búrẹ́dì rẹ lé omi yóò padà",
-      "send your bread over water; it will return",
+      "búrẹ́dì rẹ sórí omi",
+      "your bread over the water",
       "yo"
     ],
     [
-      "Wirf dein Brot aufs Wasser du findest es wieder",
-      "cast your bread upon water; you will find it again",
-      "de"
+      "ki berov hayamim timtzaenu",
+      "for after many days you will find it",
+      "he"
     ],
     [
-      "Shalach lachmekha al pnei hamayim timtzaenu",
-      "cast your bread on the water and you will find it",
-      "he"
+      "du findest es wieder",
+      "you will find it again",
+      "de"
     ],
     [
       "jette ton pain sur les eaux",
@@ -29,22 +29,22 @@
   "2": [
     [
       "Ten chelek leshivah vegam lishmonah",
-      "give a portion to seven and even eight",
+      "give a portion to seven and also eight",
       "he"
     ],
     [
-      "Give seven people even eight their share",
-      "give a share to seven and even eight",
+      "Give seven make eight collect",
+      "give to seven and let eight receive",
       "pcm"
     ],
     [
-      "Pín fún méje àti mẹjọ pẹ̀lú",
-      "divide a share for seven and eight too",
+      "pín fún méje àti mẹjọ",
+      "divide for seven and eight",
       "yo"
     ],
     [
-      "Gib sieben und auch acht einen Anteil",
-      "give a share to seven and eight",
+      "gib auch acht einen Anteil",
+      "give eight a share too",
       "de"
     ],
     [
@@ -55,24 +55,24 @@
   ],
   "3": [
     [
-      "Full cloud pour rain tree stay where e fall",
-      "full clouds release rain and a tree stays where it falls",
+      "Im yimaleu heavim geshem",
+      "if the clouds fill with rain",
+      "he"
+    ],
+    [
+      "full cloud go pour rain",
+      "full clouds will pour rain",
       "pcm"
     ],
     [
-      "Àwọsánmọ̀ kún fún òjò igi dúró níbi tó ṣubú",
-      "clouds fill with rain; a tree remains where it falls",
+      "igi ṣubú sí gúúsù tàbí àríwá",
+      "a tree falls south or north",
       "yo"
     ],
     [
-      "Volle Wolken regnen Bäume bleiben wo sie fallen",
-      "full clouds rain and trees stay where they fall",
+      "Bäume bleiben wo sie fallen",
+      "trees remain where they fall",
       "de"
-    ],
-    [
-      "Im yimaleu heavim geshem al haaretz yariku",
-      "if clouds fill with rain, they pour it onto earth",
-      "he"
     ],
     [
       "Gajimare cike da ruwa suna zubarwa",
@@ -87,23 +87,23 @@
   ],
   "4": [
     [
-      "Shomer ruach lo yizra veroeh veavim lo yiktzor",
-      "who watches wind does not sow; who watches clouds does not reap",
+      "Shomer ruach lo yizra",
+      "who watches wind will not sow",
       "he"
     ],
     [
-      "Watch wind too much you no sow seed",
-      "watch the wind too much and you will not sow",
+      "watch wind you no sow",
+      "watch wind and you will not sow",
       "pcm"
     ],
     [
-      "Tí o bá wo afẹ́fẹ́ o ò ní gbìn",
-      "if you watch the wind you will not sow",
+      "tí o bá wo afẹ́fẹ́",
+      "if you watch the wind",
       "yo"
     ],
     [
-      "Wer den Wind beobachtet sät nicht",
-      "the one who watches wind does not sow",
+      "wer Wolken beobachtet erntet nicht",
+      "whoever watches clouds does not reap",
       "de"
     ],
     [
@@ -114,24 +114,24 @@
   ],
   "5": [
     [
-      "You no know spirit way or baby bones",
-      "you do not know the spirit’s way or baby’s bones",
+      "einekha yodea mah derekh haruach",
+      "you do not know the way of the spirit",
+      "he"
+    ],
+    [
+      "you no sabi spirit road",
+      "you do not know the spirit’s path",
       "pcm"
     ],
     [
-      "O kò mọ ipa ẹ̀mí tàbí ìdàgbàsókè egungun",
-      "you do not know the spirit’s path or bone growth",
+      "egungun ń dàgbà nínú ilé-ọmọ",
+      "bones grow inside the womb",
       "yo"
     ],
     [
-      "Du kennst weder Geistweg noch Knochenwachstum",
-      "you know neither the spirit’s path nor bone growth",
+      "du kennst Gottes Wirken nicht",
+      "you do not know God’s work",
       "de"
-    ],
-    [
-      "Kaasher einekha yodea mah derekh haruach",
-      "you do not know the way of the spirit",
-      "he"
     ],
     [
       "Ị maghị ụzọ mmụọ ma ọ bụ ọkpụkpụ",
@@ -146,23 +146,23 @@
   ],
   "6": [
     [
-      "Baboker zera et zareka velaerev al tanach yadekha",
-      "sow seed in morning and do not rest your hand in evening",
+      "Baboker zera et zareka",
+      "in the morning sow your seed",
       "he"
     ],
     [
-      "Morning sow seed evening no stop hand",
-      "sow in morning and do not stop in evening",
+      "morning sow seed no slack",
+      "sow seed in the morning without slacking",
       "pcm"
     ],
     [
-      "Gbin ní òwúrọ̀ má sì dáwọ́ dúró ní alẹ́",
-      "sow in the morning and do not stop in the evening",
+      "má dáwọ́ dúró ní alẹ́",
+      "do not stop in the evening",
       "yo"
     ],
     [
-      "Säe morgens und lass abends nicht nach",
-      "sow in morning and do not stop in evening",
+      "beide können gut gedeihen",
+      "both can grow well",
       "de"
     ],
     [
@@ -178,24 +178,24 @@
   ],
   "7": [
     [
-      "Light sweet eye glad to see sun",
-      "light is sweet and eyes are glad to see sun",
+      "Umatok haor vetov laeinayim",
+      "light is sweet and good for the eyes",
+      "he"
+    ],
+    [
+      "light sweet for eye",
+      "light is sweet for the eyes",
       "pcm"
     ],
     [
-      "Ìmọ́lẹ̀ dùn ojú sì yọ̀ sí oòrùn",
-      "light is sweet and eyes delight in sun",
+      "ojú yọ̀ sí oòrùn",
+      "eyes delight in the sun",
       "yo"
     ],
     [
-      "Licht ist süß Augen sehen gern Sonne",
-      "light is sweet and eyes gladly see sun",
+      "Augen sehen gern die Sonne",
+      "eyes gladly see the sun",
       "de"
-    ],
-    [
-      "Umatok haor vetov laeinayim lirot et hashemesh",
-      "light is sweet and it is good for eyes to see the sun",
-      "he"
     ],
     [
       "la lumière est douce aux yeux",
@@ -205,23 +205,23 @@
   ],
   "8": [
     [
-      "Ki im shanim harbeh yichyeh haadam bekhulam yismach",
-      "if a person lives many years, let him rejoice in them all",
+      "bekhulam yismach veyizkor et yemei hachoshekh",
+      "rejoice in all of them and remember the days of darkness",
       "he"
     ],
     [
-      "Enjoy long life remember dark days go come",
-      "rejoice in long life but remember coming dark days",
+      "enjoy life wey long well",
+      "enjoy a long life fully",
       "pcm"
     ],
     [
-      "Yọ̀ nínú ọdún púpọ̀ rántí ọjọ́ òkùnkùn",
-      "rejoice in many years and remember dark days",
+      "rántí ọjọ́ òkùnkùn púpọ̀",
+      "remember the many dark days",
       "yo"
     ],
     [
-      "Freue dich viele Jahre und gedenke dunkler Tage",
-      "rejoice many years and remember dark days",
+      "gedenke der dunklen Tage",
+      "remember the dark days",
       "de"
     ],
     [
@@ -237,24 +237,24 @@
   ],
   "9": [
     [
-      "Young person enjoy life God go judge choices",
-      "young person enjoy life but God will judge choices",
-      "pcm"
-    ],
-    [
-      "Ọ̀dọ́ yọ̀ ṣùgbọ́n Ọlọ́run yóò dájọ́",
-      "young person rejoice but God will judge",
-      "yo"
-    ],
-    [
-      "Freue dich jung doch Gott wird richten",
-      "rejoice while young but God will judge",
-      "de"
-    ],
-    [
       "Semach bachur beyaldutekha vitivekha libekha",
       "rejoice young man in youth and let your heart cheer you",
       "he"
+    ],
+    [
+      "enjoy your young days well",
+      "enjoy your youth fully",
+      "pcm"
+    ],
+    [
+      "ọkàn rẹ yọ̀ ní èwe",
+      "let your heart rejoice in youth",
+      "yo"
+    ],
+    [
+      "Gott wird alles richten",
+      "God will judge everything",
+      "de"
     ],
     [
       "Matashi ka yi farin ciki Allah zai yi hukunci",
@@ -274,18 +274,18 @@
       "he"
     ],
     [
-      "Move sorrow from heart evil from body",
-      "remove grief from heart and evil from body",
+      "push bad thing from body",
+      "push evil away from your body",
       "pcm"
     ],
     [
-      "Yọ ìbànújẹ kúrò ní ọkàn rẹ",
-      "remove sorrow from your heart",
+      "yọ ìbànújẹ kúrò ní ọkàn",
+      "remove grief from the heart",
       "yo"
     ],
     [
-      "Entferne Kummer aus deinem Herzen",
-      "remove sorrow from your heart",
+      "die Jugend ist vergänglich",
+      "youth is fleeting",
       "de"
     ],
     [
