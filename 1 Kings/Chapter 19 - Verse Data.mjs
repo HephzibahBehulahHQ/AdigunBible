@@ -1,5 +1,6 @@
-// Original AdigunBible wording from the owner's saved 1 Kings 19 chapter.
-export default [
+// Source scaffold retained for comparison; the revised, woven draft is exported below.
+import revisions from './Chapter 19 - Woven Revision.mjs';
+const sourceRows = [
   [
     `Ahab told Jezebel everything Elijah had done, including how he had killed the prophets with the sword—{{he}}. {{pcm}}; {{yo}}; {{de}}. For real, the news reached the queen in full. {{fr}}.`,
     ['pcm', 'Ahab tell Jezebel everything Elijah do', 'Ahab told Jezebel everything Elijah did'],
@@ -166,3 +167,9 @@ export default [
     ['he', 'vayakom vayelekh acharei Eliyahu vayeshartehu', 'he arose, followed Elijah, and served him'],
   ],
 ];
+
+export default sourceRows.map((row, index) => [
+  revisions[index][0],
+  ...revisions[index].slice(1),
+  ...row.slice(5),
+]);
