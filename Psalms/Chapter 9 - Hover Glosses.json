@@ -1,14 +1,9 @@
 {
   "1": [
     [
-      "I go praise God full chest",
-      "I will praise God wholeheartedly",
+      "I go praise you God",
+      "I will praise you, God",
       "pcm"
-    ],
-    [
-      "odeh Adonai bekhol libi",
-      "I thank the LORD with my whole heart",
-      "he"
     ],
     [
       "pẹ̀lú gbogbo ọkàn mi",
@@ -16,8 +11,13 @@
       "yo"
     ],
     [
-      "Ich erzähle alle deine wunderbaren Taten",
-      "I tell of all your marvelous deeds",
+      "asapperah kol niflotecha Adonai",
+      "I will tell all your wonders, LORD",
+      "he"
+    ],
+    [
+      "du hast Wunderbares getan",
+      "you have done marvelous things",
       "de"
     ],
     [
@@ -28,23 +28,23 @@
   ],
   "2": [
     [
-      "I dey glad for you",
-      "I am glad in you",
+      "my joy no fit stay quiet",
+      "my joy cannot stay quiet",
       "pcm"
     ],
     [
-      "esmechah veeeltzah vakh Elyon",
-      "I rejoice and exult in you, Most High",
-      "he"
-    ],
-    [
-      "mo sì kọrin sí orúkọ rẹ",
-      "and I sing to your name",
+      "nínú rẹ ni mo ń yọ̀",
+      "in you I rejoice",
       "yo"
     ],
     [
-      "mein Jubel wird zum Lied",
-      "my rejoicing becomes a song",
+      "azamerah shimkha Adonai Elohai",
+      "I sing praise to your name, LORD my God",
+      "he"
+    ],
+    [
+      "du bist der Höchste",
+      "you are the Most High",
       "de"
     ],
     [
@@ -55,23 +55,23 @@
   ],
   "3": [
     [
-      "my enemies turn back sharp",
-      "my enemies turn back abruptly",
-      "pcm"
-    ],
-    [
-      "yikashelu veyovedu mipanekha Adonai",
-      "they stumble and perish before you, LORD",
-      "he"
-    ],
-    [
-      "àwọn ọ̀tá mi ṣubú níwájú rẹ",
-      "my enemies fall before you",
+      "àwọn ọ̀tá mi náà",
+      "my enemies themselves",
       "yo"
     ],
     [
-      "vor deinem Angesicht vergehen sie",
-      "before your presence they perish",
+      "dem turn back sharp",
+      "they turn back abruptly",
+      "pcm"
+    ],
+    [
+      "yikashelu mipanekha Adonai Elohai",
+      "they stumble before you, LORD my God",
+      "he"
+    ],
+    [
+      "sie vergehen vor deinem Angesicht",
+      "they perish before your face",
       "de"
     ],
     [
@@ -82,24 +82,24 @@
   ],
   "4": [
     [
-      "God hold my case tight",
-      "God upheld my case firmly",
+      "you back my rights completely",
+      "you upheld my rights fully",
       "pcm"
     ],
     [
-      "yashavta lekise shofet tzedek",
-      "you sat on the throne as a righteous judge",
+      "ẹjọ́ mi wà lọ́wọ́ rẹ",
+      "my case is in your hands",
+      "yo"
+    ],
+    [
+      "yashavta lekise Adonai Elohai",
+      "you sat on the throne, LORD my God",
       "he"
     ],
     [
       "du richtest gerecht und klar",
       "you judge justly and clearly",
       "de"
-    ],
-    [
-      "o dá ẹjọ́ mi ní òdodo",
-      "you judged my case with righteousness",
-      "yo"
     ],
     [
       "Yuh judge mi case fair",
@@ -119,13 +119,13 @@
       "yo"
     ],
     [
-      "shemam machita leolam vaed",
-      "you erased their name forever and ever",
+      "machita shemam Adonai Elohai",
+      "you erased their name, LORD my God",
       "he"
     ],
     [
-      "ihr Name ist ausgelöscht",
-      "their name is erased",
+      "für immer und ewig",
+      "forever and ever",
       "de"
     ],
     [
@@ -136,13 +136,13 @@
   ],
   "6": [
     [
-      "your destruction don finish forever",
-      "your devastation has ended forever",
+      "forever e no go return",
+      "it will never return",
       "pcm"
     ],
     [
-      "haoyev tamu choravot lanetzach",
-      "enemy, devastation has ended forever",
+      "haoyev tamu choravot Adonai",
+      "enemy, devastations have ended, LORD",
       "he"
     ],
     [
@@ -151,8 +151,8 @@
       "yo"
     ],
     [
-      "von deinen Städten bleibt nichts",
-      "nothing remains of your cities",
+      "sogar ihr Andenken ist verschwunden",
+      "even their memory has vanished",
       "de"
     ],
     [
@@ -163,8 +163,8 @@
   ],
   "7": [
     [
-      "God throne no dey expire",
-      "God’s throne does not expire",
+      "God go remain after all",
+      "God will endure beyond everything",
       "pcm"
     ],
     [
@@ -178,8 +178,8 @@
       "he"
     ],
     [
-      "zum Gericht steht er bereit",
-      "for judgment he stands ready",
+      "das Gericht kann beginnen",
+      "the judgment can begin",
       "de"
     ],
     [
@@ -190,14 +190,14 @@
   ],
   "8": [
     [
-      "God go judge whole world",
-      "God will judge the whole world",
-      "pcm"
+      "vehu yishpot tevel Adonai",
+      "and he judges the world, LORD",
+      "he"
     ],
     [
-      "vehu yishpot tevel betzedek",
-      "he judges the world with righteousness",
-      "he"
+      "every people go face im ruling",
+      "every people will face his ruling",
+      "pcm"
     ],
     [
       "pẹ̀lú òdodo ni yóò ṣe é",
@@ -205,8 +205,8 @@
       "yo"
     ],
     [
-      "die Völker erhalten gerechtes Urteil",
-      "the peoples receive a fair judgment",
+      "mit aufrichtigem Urteil für alle",
+      "with an upright verdict for all",
       "de"
     ],
     [
@@ -217,24 +217,24 @@
   ],
   "9": [
     [
-      "àwọn tí a ń ni lára",
-      "the oppressed people",
-      "yo"
-    ],
-    [
-      "God na shelter wey strong",
-      "God is a strong shelter",
+      "God dey stand strong",
+      "God stands strong",
       "pcm"
     ],
     [
-      "Zuflucht in Zeiten der Not",
-      "refuge in times of trouble",
-      "de"
+      "fún àwọn tí a ń ni lára",
+      "for people who are oppressed",
+      "yo"
     ],
     [
-      "misgav ladakh misgav leittot batzarah",
-      "a stronghold for the oppressed, a stronghold in troubled times",
+      "misgav leittot batzarah Adonai",
+      "a stronghold in troubled times, LORD",
       "he"
+    ],
+    [
+      "auch wenn die Not drückt",
+      "even when distress presses in",
+      "de"
     ],
     [
       "Di LORD shelter people in trouble",
@@ -249,8 +249,8 @@
       "yo"
     ],
     [
-      "veyivtechu vekha yodeei shemekha",
-      "those who know your name trust you",
+      "veyivtechu vekha Adonai Elohai",
+      "and they will trust in you, LORD my God",
       "he"
     ],
     [
@@ -276,8 +276,8 @@
       "yo"
     ],
     [
-      "zameru laAdonai yoshev Tziyon",
-      "sing to the LORD dwelling in Zion",
+      "yoshev Tziyon Adonai Elohai",
+      "dwelling in Zion, LORD my God",
       "he"
     ],
     [
@@ -286,8 +286,8 @@
       "pcm"
     ],
     [
-      "erzählt seine Werke allen Völkern",
-      "tell his works to all peoples",
+      "unter allen Völkern überall",
+      "among all peoples everywhere",
       "de"
     ],
     [
@@ -298,13 +298,13 @@
   ],
   "12": [
     [
-      "ki doresh damim otam zakhar",
-      "he investigates bloodshed and remembers them",
+      "ki doresh damim Adonai Elohai",
+      "for the LORD my God investigates bloodshed",
       "he"
     ],
     [
-      "God no forget innocent blood",
-      "God does not forget innocent blood",
+      "e still remember di victims",
+      "he still remembers the victims",
       "pcm"
     ],
     [
@@ -313,8 +313,8 @@
       "yo"
     ],
     [
-      "er fordert Blut zur Rechenschaft",
-      "he calls bloodshed to account",
+      "kein leiser Hilferuf geht verloren",
+      "no quiet cry for help is lost",
       "de"
     ],
     [
@@ -357,18 +357,18 @@
       "pcm"
     ],
     [
-      "asapperah kol tehilotekha beshaarei vat Tziyon",
-      "I will tell all your praise at the gates of daughter Zion",
-      "he"
-    ],
-    [
-      "ní ẹnu ọ̀nà Síónì",
-      "at the gates of Zion",
+      "ní ẹnu ọ̀nà ọmọbìnrin Síónì",
+      "at the gates of daughter Zion",
       "yo"
     ],
     [
-      "Ich freue mich über deine Rettung",
-      "I rejoice over your salvation",
+      "agilah bishuatecha Adonai Elohai",
+      "I rejoice in your salvation, LORD my God",
+      "he"
+    ],
+    [
+      "damit alle es hören können",
+      "so that all can hear it",
       "de"
     ],
     [
@@ -384,19 +384,19 @@
       "he"
     ],
     [
-      "dem fall for pit wey dem dig",
-      "they fall into the pit they dug",
+      "na dem own hand dig am",
+      "their own hands dug it",
       "pcm"
+    ],
+    [
+      "das Netz lag heimlich bereit",
+      "the net lay hidden and ready",
+      "de"
     ],
     [
       "ẹsẹ̀ wọn wọ inú ẹ̀gẹ́",
       "their feet enter the trap",
       "yo"
-    ],
-    [
-      "ihr eigenes Netz fängt sie",
-      "their own net catches them",
-      "de"
     ]
   ],
   "16": [
@@ -406,18 +406,18 @@
       "he"
     ],
     [
-      "wicked catch for own handwork",
-      "the wicked are caught by their own work",
+      "wicked handwork don boomerang",
+      "the wicked person’s own work has come back on him",
       "pcm"
     ],
     [
-      "Ẹlẹ́ṣẹ̀ wọ inú ẹ̀gẹ́ ọwọ́ rẹ̀",
-      "the wicked enter the trap of their own hands",
+      "ẹ̀gẹ́ náà mú ẹni búburú",
+      "the snare catches the wicked person",
       "yo"
     ],
     [
-      "sein eigenes Werk fängt ihn",
-      "his own work catches him",
+      "sein eigenes Werk steckt dahinter",
+      "his own work is behind it",
       "de"
     ],
     [
@@ -428,13 +428,13 @@
   ],
   "17": [
     [
-      "wicked dem turn back to grave",
-      "the wicked turn back to the grave",
+      "wicked dem go turn back",
+      "the wicked will turn back",
       "pcm"
     ],
     [
-      "yashuvu reshaim lisholah Adonai",
-      "the wicked return to Sheol, LORD",
+      "lisholah reshaim Adonai Elohai",
+      "to Sheol go the wicked, LORD my God",
       "he"
     ],
     [
@@ -443,8 +443,8 @@
       "yo"
     ],
     [
-      "alle Völker ohne Gottesgedenken",
-      "all nations without remembrance of God",
+      "auch ganze Völker trifft es",
+      "even entire nations are affected",
       "de"
     ],
     [
@@ -455,23 +455,23 @@
   ],
   "18": [
     [
-      "poor people no go stay forgotten",
-      "the poor will not remain forgotten",
-      "pcm"
-    ],
-    [
       "ki lo lanetzach yishakhach evyon",
       "the needy will not be forgotten forever",
       "he"
     ],
     [
-      "ìrètí aláìní kò ní ṣègbé",
-      "the needy person’s hope will not perish",
+      "their hope still dey breathe",
+      "their hope still lives",
+      "pcm"
+    ],
+    [
+      "ìrètí àwọn aláìní wọ̀nyí",
+      "the hope of these needy people",
       "yo"
     ],
     [
-      "Hoffnung der Armen bleibt bestehen",
-      "the hope of the poor remains",
+      "geht niemals ganz zugrunde",
+      "never perishes entirely",
       "de"
     ],
     [
@@ -487,8 +487,8 @@
       "he"
     ],
     [
-      "make human no get upper hand",
-      "do not let humans gain the upper hand",
+      "human power no be final",
+      "human power is not final",
       "pcm"
     ],
     [
@@ -497,8 +497,8 @@
       "yo"
     ],
     [
-      "vor deinem Angesicht geschieht Gericht",
-      "before your face judgment takes place",
+      "direkt vor deinem Angesicht",
+      "directly before your face",
       "de"
     ],
     [
@@ -514,19 +514,19 @@
       "he"
     ],
     [
-      "make dem fear you God",
-      "make them fear you, God",
+      "dem swagger go meet your fear",
+      "their swagger will meet your fear",
       "pcm"
     ],
     [
-      "orílẹ̀ èdè mọ̀ pé ènìyàn ni wọ́n",
-      "nations know they are human",
-      "yo"
+      "die Nationen sollen es erkennen",
+      "the nations should recognize it",
+      "de"
     ],
     [
-      "sie sind nur Menschen",
-      "they are only humans",
-      "de"
+      "ènìyàn lasán ni wọ́n",
+      "they are mere humans",
+      "yo"
     ],
     [
       "mataifa wajue kuwa wao ni wanadamu",
