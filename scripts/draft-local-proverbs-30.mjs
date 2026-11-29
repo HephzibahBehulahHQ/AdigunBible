@@ -103,6 +103,83 @@ const rows = [
     [['es', 'batir leche da mantequilla y provocar ira trae pelea', 'churning milk makes butter and provoking anger brings a fight'], ['sw', 'kukamua maziwa huleta siagi kuchochea hasira huleta ugomvi', 'churning milk brings butter and stirring anger brings conflict']]),
 ];
 
+// Split each source claim across the core switches within the verse flow.
+const reframe = (verse, text, pcm, yo, de) => {
+  const item = rows[verse - 1];
+  item.text = text;
+  for (const [language, phrase, gloss] of [['pcm', ...pcm], ['yo', ...yo], ['de', ...de]]) {
+    const switchItem = item.sw.find(([key]) => key === language);
+    switchItem[1] = phrase;
+    switchItem[2] = gloss;
+  }
+};
+reframe(1, `{{he}}—{{pcm}}. {{yo}} heard {{de}}. For real, these are Agur son of Jakeh's weighty words to Ithiel and Ucal. {{fr}}.`,
+  ['Agur Jakeh son dey speak', 'Agur son of Jakeh speaks'], ['fún Ithiel àti Ucal', 'to Ithiel and Ucal'], ['eine ernste gewichtige Botschaft', 'a serious weighty message']);
+reframe(2, `{{he}}—{{pcm}}. {{yo}}? {{de}}. No cap, I know how little human understanding I carry. {{ig}}.`,
+  ['I dull pass other people', 'I am duller than other people'], ['òye ènìyàn kò sí lọ́wọ́ mi', 'human understanding is not with me'], ['geringer als andere Menschen', 'less than other people']);
+reframe(3, `{{he}}—{{pcm}}; {{yo}} still eludes me. {{de}}. Seriously, I will not pretend to know the Holy One. {{ha}}.`,
+  ['I never learn wisdom well', 'I have not learned wisdom'], ['ìmọ̀ nípa Ẹni Mímọ́', 'knowledge of the Holy One'], ['mir fehlt dieses Wissen', 'I lack this knowledge']);
+reframe(4, `{{he}}—who climbed heaven and came back down? {{pcm}}; {{yo}}; {{de}}. What is that one's name, and the son's name, if you know? Hold up, who fixed earth's far edges? {{jam}}.`,
+  ['who hold wind for fist', 'who holds the wind in a fist'], ['ta ló di omi mú', 'who held the waters'], ['wer gründete die ganze Erde', 'who established the whole earth']);
+reframe(5, `{{he}}—{{pcm}}; {{yo}} shelters {{de}}. No cap, God's tested words hold firm for anyone taking refuge in him. {{fr}}.`,
+  ['every God word pure well', 'every word of God is pure'], ['ó ń dáàbò bò wọ́n', 'he protects them'], ['alle die bei ihm Zuflucht suchen', 'all who seek refuge with him']);
+reframe(6, `{{he}}—{{pcm}}. {{yo}}, or {{de}}. For real, do not freestyle God's speech; his rebuke will expose a lie. {{ig}}.`,
+  ['no add to God word', 'do not add to God’s word'], ['ó lè bá ọ wí', 'he may rebuke you'], ['du stehst als Lügner da', 'you stand exposed as a liar']);
+reframe(7, `{{he}}—God, {{pcm}}. {{yo}} {{de}}. Seriously, do not withhold these two requests before I die. {{ha}}.`,
+  ['I ask two things abeg', 'I ask for two things, please'], ['má kọ ohun méjèèjì', 'do not refuse both things'], ['vor meinem eigenen Tod', 'before my own death']);
+reframe(8, `{{he}}—{{pcm}}. {{yo}} is my ask, and {{de}}. No cap, give me truth and enough food, neither poverty nor riches. {{jam}}.`,
+  ['take lies far from me', 'take falsehood far from me'], ['má fún mi ní òṣì tàbí ọrọ̀', 'give me neither poverty nor riches'], ['nur das nötige Brot', 'only the food I need']);
+reframe(9, `{{he}}—{{pcm}}? {{yo}}, or {{de}}. For real, fullness might make me deny the LORD, while poverty might make me steal and dishonor his name. {{fr}}.`,
+  ['if I full I deny God', 'if I am full I might deny God'], ['tí mo bá tálákà mo lè jalè', 'if I am poor I might steal'], ['den Namen meines Gottes entehren', 'dishonor the name of my God']);
+reframe(10, `{{he}}—{{pcm}} to {{yo}}; {{de}}. Hold up, an accusation could bring a servant's curse and leave you guilty. {{ig}}.`,
+  ['no slander servant for oga', 'do not slander a servant to the master'], ['ọ̀gá rẹ fúnra rẹ', 'his own master'], ['sonst trifft dich die Schuld', 'otherwise guilt falls on you']);
+reframe(11, `{{he}}—{{pcm}}, while {{yo}}. {{de}}. Seriously, a generation can curse its father and withhold blessing from its mother. {{ha}}.`,
+  ['some people curse their papa', 'some people curse their father'], ['kò sì yin ìyá wọn', 'and they do not bless their mother'], ['eine solche ganze Generation', 'an entire generation like this']);
+reframe(12, `{{he}}—{{pcm}}. {{yo}}, yet {{de}}. No cap, thinking you are clean does not wash the dirt away. {{jam}}.`,
+  ['some people think dem clean', 'some people think they are clean'], ['èérí ṣì wà lára wọn', 'filth still remains on them'], ['in eigenen Augen rein', 'pure in their own eyes']);
+reframe(13, `{{he}}—{{pcm}}. {{yo}} shows in {{de}}. Highkey, pride lifts their eyes and their eyelids. {{fr}}.`,
+  ['some people eye dey high', 'some people’s eyes look lofty'], ['ìgbéraga kún inú wọn', 'pride fills them'], ['ihren hoch erhobenen Lidern', 'their highly raised eyelids']);
+reframe(14, `{{he}}—{{pcm}}, {{yo}}, with {{de}}. Seriously, their mouths make prey of the poor and needy on earth. {{ig}}.`,
+  ['dem teeth be like sword', 'their teeth are like swords'], ['wọ́n ń jẹ talákà àti aláìní run', 'they devour the poor and needy'], ['Messer in ihren Kiefern', 'knives in their jaws']);
+reframe(15, `{{he}}—{{pcm}} cry {{yo}}. {{de}}. Hold up, Agur counts three that never fill up, then four that never say “Enough.” {{ha}}.`,
+  ['leech get two daughters', 'the leech has two daughters'], ['fún mi fún mi', 'give me, give me'], ['vier Dinge werden niemals satt', 'four things are never satisfied']);
+reframe(16, `{{he}}—{{pcm}}, {{yo}}, {{de}}. Seriously, the grave, barren womb, dry earth, and fire never call out “Enough.” {{jam}}.`,
+  ['grave no ever say enough', 'the grave never says enough'], ['inú tí kò lóyún', 'the womb that has not conceived'], ['durstige Erde und Feuer', 'thirsty earth and fire']);
+reframe(17, `{{he}}—{{pcm}}. {{yo}}, and {{de}}. Seriously, the eye scorning father and mother meets valley ravens and young eagles. {{fr}}.`,
+  ['eye wey mock papa', 'an eye that mocks the father'], ['ó kẹ́gàn ìtọ́ni ìyá', 'it scorns a mother’s instruction'], ['Talraben picken es aus', 'valley ravens peck it out']);
+reframe(18, `{{he}}—{{pcm}}; {{yo}}. {{de}}. Hold up, three things amaze me, even four I cannot understand. {{ig}}.`,
+  ['three things dey amaze me', 'three things amaze me'], ['mẹ́rin mi ò lóye', 'four I do not understand'], ['wunderbar und schwer zu begreifen', 'wonderful and hard to comprehend']);
+reframe(19, `{{he}}—{{pcm}}, {{yo}}, {{de}}, and a man with a young woman. For real, who can trace these four paths? {{ha}}.`,
+  ['eagle fly across the sky', 'an eagle flies across the sky'], ['ejò ń rìn lórí àpáta', 'a serpent moves on a rock'], ['ein Schiff im weiten Meer', 'a ship in the wide sea']);
+reframe(20, `{{he}}—{{de}}: {{pcm}}. {{yo}}. Seriously, she wipes her mouth after eating and says she has done nothing wrong. {{jam}}.`,
+  ['she eat wipe her mouth', 'she eats and wipes her mouth'], ['kò ṣe ibi kankan', 'she has done no wrong'], ['eine ehebrecherische Frau handelt so', 'an adulterous woman acts this way']);
+reframe(21, `{{he}}—{{pcm}}; {{yo}}. {{de}}. Hold up, Agur counts three things that shake the earth and a fourth it can scarcely bear. {{fr}}.`,
+  ['three things shake the earth', 'three things shake the earth'], ['mẹ́rin ilẹ̀ kò lè gbà', 'four the earth cannot bear'], ['unter dieser schweren Last', 'under this heavy burden']);
+reframe(22, `{{he}}—{{pcm}}, then {{yo}}. {{de}}. Seriously, a servant taking power and a fool eating to the full are on the list. {{ig}}.`,
+  ['servant take king seat', 'a servant takes the royal seat'], ['aṣiwèrè yó ní oúnjẹ', 'a fool is full of food'], ['beides erschüttert diese Ordnung', 'both disturb this order']);
+reframe(23, `{{he}}—{{pcm}}; {{yo}}—{{de}}. Seriously, this is Agur's picture of a disliked woman marrying and a maid succeeding her mistress. {{ha}}.`,
+  ['woman wey dem dislike marry', 'a woman they dislike marries'], ['ìránṣẹ́bìnrin gba ipò ọ̀gá rẹ', 'a maid takes her mistress’s place'], ['den Platz ihrer Herrin', 'the place of her mistress']);
+reframe(24, `{{he}}—{{pcm}} on earth, but {{yo}}. {{de}}. No cap, small creatures can carry remarkable wisdom. {{jam}}.`,
+  ['four small creatures dey here', 'four small creatures are here'], ['ọgbọ́n ńlá wà lára wọn', 'great wisdom is in them'], ['klein und dennoch überaus klug', 'small yet exceptionally wise']);
+reframe(25, `{{he}}—{{pcm}}, yet {{yo}} {{de}}. For real, ants prepare their food in summer despite their small strength. {{fr}}.`,
+  ['ants no get plenty strength', 'ants are not very strong'], ['wọ́n pèsè oúnjẹ sílẹ̀', 'they prepare food in advance'], ['während der warmen Sommerzeit', 'during the warm summertime']);
+reframe(26, `{{he}}—{{pcm}}, yet {{yo}} nest {{de}}. Lowkey, these weak rock hyraxes make the cliffs their shelter. {{ig}}.`,
+  ['hyrax no get strong power', 'the hyrax has little strength'], ['wọ́n kọ́ ilé wọn', 'they make their homes'], ['in den festen Felsen', 'in the solid rocks']);
+reframe(27, `{{he}}—{{pcm}}, yet {{yo}} move {{de}}. For real, locusts go out in bands without a king. {{ha}}.`,
+  ['locust no get any king', 'locusts have no king'], ['wọ́n ń jáde papọ̀', 'they go out together'], ['in geordneten großen Gruppen', 'in large ordered groups']);
+reframe(28, `{{he}}—{{pcm}} can catch it, yet {{yo}} {{de}}. That's wild, the little creature turns up in kings’ palaces. {{jam}}.`,
+  ['human hand fit catch spider', 'a human hand can catch the spider'], ['ó sì wà níbẹ̀', 'yet it is there'], ['in den Palästen der Könige', 'in the palaces of kings']);
+reframe(29, `{{he}}—{{pcm}}, even {{yo}}. {{de}}. Hold up, watch these stately ways of walking. {{fr}}.`,
+  ['three move with fine stride', 'three move with a stately stride'], ['mẹ́rin ń rìn pẹ̀lú ìyì', 'four walk with dignity'], ['ihr Gang fällt auf', 'their gait stands out']);
+reframe(30, `{{he}}—{{pcm}}; {{yo}}. {{de}}. No cap, the lion is strong among beasts and does not retreat before any. {{ig}}.`,
+  ['lion strong pass other beasts', 'the lion is strong among beasts'], ['kò sá fún ẹnikẹ́ni', 'it runs from no one'], ['es weicht keinem Tier zurück', 'it does not retreat before any animal']);
+reframe(31, `{{he}}—{{pcm}}, {{yo}}, and {{de}}. For real, the list ends with a king whose people do not rise against him. {{ha}}.`,
+  ['greyhound dey move with style', 'the greyhound moves with style'], ['ewúrẹ́ akọ ń rìn', 'the he-goat walks'], ['ein König ohne Gegenwehr', 'a king without opposition']);
+reframe(32, `{{he}}—{{pcm}} or {{yo}}? {{de}}. Seriously, if pride or harmful plotting rose in you, put a hand over your mouth. {{jam}}.`,
+  ['if you foolish lift yourself', 'if you foolishly exalt yourself'], ['tí o bá gbèrò ibi', 'if you planned evil'], ['leg die Hand auf den Mund', 'put your hand over your mouth']);
+reframe(33, `{{he}}—{{pcm}}, {{yo}}, and {{de}}. No cap, pressed milk brings butter, a squeezed nose brings blood, and provoked anger brings strife. {{es}}, {{sw}}.`,
+  ['churn milk butter go come', 'churn milk and butter comes'], ['tẹ imú ẹ̀jẹ̀ yóò jáde', 'press the nose and blood comes out'], ['gereizter Zorn erzeugt Streit', 'provoked anger creates strife']);
+
 for (const [verse, meaning] of [
   [1, 'words of Agur son of Jakeh, an oracle to Ithiel and Ucal'],
   [4, 'who ascended heaven, gathered wind, bound waters, and established earth'],
