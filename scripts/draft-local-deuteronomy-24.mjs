@@ -1,0 +1,60 @@
+import { saveDeuteronomyDraft } from './draft-local-deuteronomy-common.mjs';
+
+const data = [
+  [`If a husband finds something indecent in his wife and sends her away, he gives her a written divorce certificate into her hand. {{he}}; {{pcm}}; {{yo}}; {{de}}. For real, this law describes the written dismissal. {{fr}}.`, 'Husband write divorce paper give wife','Ọkọ kọ ìwé ìkọ̀sílẹ̀ fún aya rẹ','Der Mann gibt ihr einen Scheidebrief','Vekhatav lah sefer keritut venatan beyadah','il lui remet un acte de divorce'],
+  [`Once she leaves his house, she may become another man's wife. {{he}}; {{pcm}}; {{yo}}; {{de}}. No cap, her next marriage is part of the case. {{ig}}.`, 'Woman leave house marry another man','Obìnrin kúrò ní ilé fẹ́ ọkùnrin mìíràn','Sie verlässt sein Haus und heiratet erneut','Veyatzah mibeito vehalekhah vehayetah leish acher','Ọ pụtara n’ụlọ wee lụọ nwoke ọzọ'],
+  [`If that second husband turns against her and gives her a written divorce, or if he dies, the case keeps moving. {{he}}; {{pcm}}; {{yo}}; {{de}}. For real, both paths lead to the next rule. {{ha}}.`, 'Second husband divorce her or die','Ọkọ kejì kọ ọ́ sílẹ̀ tàbí kú','Der zweite Mann scheidet sich oder stirbt','Veseneah haish haacharon vekhatav lah sefer keritut','Miji na biyu ya sake ta ko ya mutu'],
+  [`The first husband may not marry her again after that second marriage. The LORD calls that detestable; do not bring sin on the land he gives you—{{he}}. {{pcm}}; {{yo}}; {{de}}. No cap, no return to that first marriage. {{jam}}.`, 'First husband no take her back','Ọkọ àkọ́kọ́ kò lè tún fẹ́ ẹ','Der erste Mann darf sie nicht zurücknehmen','Lo yukhal baalah harishon lashuv lekachtah','First husband cyaan take her back'],
+  [`A newly married man is free from war and public duty for one year. He stays home and brings joy to his new wife—{{he}}. {{pcm}}; {{yo}}; {{de}}. For real, give that marriage its first year. {{fr}}.`, 'New husband stay home one year','Ọkọ tuntun dúró nílé fún ọdún kan','Ein frisch Vermählter bleibt ein Jahr daheim','Naki yihyeh leveito shanah echat','il reste chez lui une année entière'],
+  [`Do not take either millstone as collateral. That tool grinds a family's food; taking it holds a life in pledge—{{he}}. {{pcm}}; {{yo}}; {{de}}. No cap, leave their livelihood working. {{ig}}.`, 'No take millstone for loan pledge','Má gba òkúta ọlọ gẹ́gẹ́ bí ìdógò','Nimm keinen Mühlstein als Pfand','Lo yachavol rechayim varechev ki nefesh hu chovel','Anapụla nkume igwe nri dịka ihe ibé'],
+  [`If someone kidnaps a fellow Israelite and enslaves or sells that person, the kidnapper must die. Remove that evil from among you—{{he}}. {{pcm}}; {{yo}}; {{de}}. For real, this is a grave crime. {{ha}}.`, 'Kidnap sell brother thief must die','Ẹni tó jí arákùnrin tà á gbọdọ̀ kú','Wer einen Bruder entführt und verkauft stirbt','Ki yimatze ish gonev nefesh meechav','Mai sace mutum ya sayar da shi ya mutu'],
+  [`When a serious skin disease appears, follow carefully everything the Levitical priests teach, just as I commanded them. {{he}}; {{pcm}}; {{yo}}; {{de}}. No cap, do not improvise their instructions. {{jam}}.`, 'Follow priest rules for skin disease','Tẹ̀lé ìtọ́ni àlùfáà fún àrùn awọ','Befolge bei Hautkrankheit die Priesteranweisung','Hishamer benega hatzaraat lishmor meod','Follow priest instruction fi skin sickness'],
+  [`Remember what the LORD your God did to Miriam on the road after you left Egypt. {{he}}; {{pcm}}; {{yo}}; {{de}}. For real, keep that story in view. {{fr}}.`, 'Remember wetin God do Miriam','Rántí ohun tí Olúwa ṣe sí Miriamu','Denke an Gottes Handeln an Mirjam','Zakhor et asher asah Adonai Elohekha leMiryam','souviens-toi de Miriam après Égypte'],
+  [`When you lend your neighbor something, do not step into that person's house to take collateral. {{he}}; {{pcm}}; {{yo}}; {{de}}. No cap, wait outside. {{ig}}.`, 'No enter borrower house for pledge','Má wọ ilé olùyá láti gba ìdógò','Betritt nicht das Haus für ein Pfand','Lo tavo el beito laavot avoto','Abanyela n’ụlọ onye ji gị ụgwọ'],
+  [`Stand outside; the borrower brings the pledge out to you. {{he}}; {{pcm}}; {{yo}}; {{de}}. For real, the lender does not go searching inside. {{ha}}.`, 'Stand outside borrower bring pledge','Dúró síta kí olùyá mú ìdógò wá','Bleib draußen der Schuldner bringt das Pfand','Bachutz taamod vehaish yotzi eleikha et haavot','Ka tsaya waje mai bashi ya fito'],
+  [`If the borrower is poor, do not sleep while holding that person's pledged garment. {{he}}; {{pcm}}; {{yo}}; {{de}}. No cap, the poor neighbor needs it overnight. {{jam}}.`, 'Poor person pledge no keep overnight','Má pa aṣọ olùyá aláìní mọ́ lálẹ́','Behalte das Pfand des Armen nicht über Nacht','Veim ish ani hu lo tishkav baavoto','Poor neighbor need garment fi night'],
+  [`Give that pledge back by sunset so the person can sleep in their own cloak and bless you. The LORD your God counts that as right—{{he}}. {{pcm}}; {{yo}}; {{de}}. For real, return it on time. {{fr}}.`, 'Return cloak by sunset for sleep','Dá aṣọ padà ní ìwọ̀ oòrùn fún oorun','Gib den Mantel vor Sonnenuntergang zurück','Hashev tashiv lo et haavot kevo hashemesh','rends le manteau avant le coucher du soleil'],
+  [`Do not exploit a poor hired worker, whether a fellow Israelite or a foreigner living in your towns. {{he}}; {{pcm}}; {{yo}}; {{de}}. No cap, the rule protects both. {{ig}}.`, 'No cheat poor worker local foreign','Má ni òṣìṣẹ́ aláìní lára ará tàbí àlejò','Beute arme Arbeiter aus Israel oder Fremde nicht','Lo taashok sakhir ani veevyon','Emegbula onye ọrụ ogbenye ma ọbịa'],
+  [`Pay the worker that day before the sun goes down. The wage is needed; if the worker cries to the LORD against you, the sin is yours—{{he}}. {{pcm}}; {{yo}}; {{de}}. For real, do not delay pay. {{ha}}.`, 'Pay worker today before sun go down','San owó òṣìṣẹ́ kí oòrùn tó wọ̀','Zahle den Arbeiter vor Sonnenuntergang aus','Beyomo titen sekharo velo tavo alav hashemesh','Biya ma’aikaci kafin rana ta faɗi'],
+  [`Parents are not executed for their children's sins, nor children for their parents'. Each person answers for their own offense—{{he}}. {{pcm}}; {{yo}}; {{de}}. No cap, guilt is personal. {{jam}}.`, 'No kill parent for child sin','Má pa òbí nítorí ẹ̀ṣẹ̀ ọmọ','Töte Eltern nicht wegen Kinderschuld','Lo yumtu avot al banim uvanim lo yumtu al avot','Each person answer fi dem own sin'],
+  [`Do not twist justice against a foreigner or an orphan, and do not take a widow's garment as collateral. {{he}}; {{pcm}}; {{yo}}; {{de}}. For real, protect those with less power. {{es}}.`, 'No bend justice for stranger orphan','Má yí ìdájọ́ àlejò àti ọmọ aláìní padà','Beuge Recht für Fremde und Waisen nicht','Lo tateh mishpat ger yatom velo tachavol beged almanah','no tuerzas justicia contra extranjero y huérfano'],
+  [`Remember: you were enslaved in Egypt, and the LORD your God redeemed you. That is why I command this care—{{he}}. {{pcm}}; {{yo}}; {{de}}. For real, let memory shape justice. {{sw}}.`, 'Remember God free una from Egypt','Rántí pé Olúwa rà yín padà láti Ejibiti','Denk daran Gott erlöste euch aus Ägypten','Vezakharta ki eved hayita bemitzrayim vayifdekha Adonai','kumbuka Mungu alikukomboa kutoka Misri'],
+  [`Harvesting your field and leave a sheaf behind? Do not go back for it. It belongs to the foreigner, orphan, and widow, and the LORD may bless your work—{{he}}. {{pcm}}; {{yo}}; {{de}}. No cap, leave that grain for them.`, 'Leave forgotten grain for needy people','Fi ìdì ọkà tí o gbàgbé sílẹ̀','Lass die vergessene Garbe für Bedürftige','Veshakhakhta omer basadeh lo tashuv lekachto'],
+  [`When you beat the olives from your trees, do not sweep the branches a second time. Leave what remains for the foreigner, orphan, and widow—{{he}}. {{pcm}}; {{yo}}; {{de}}. For real, let them gather it.`, 'Leave leftover olives for needy people','Fi olifi tó kù fún aláìní','Lass übrige Oliven für Bedürftige stehen','Ki tachbot zeytekha lo tefaer acharekha'],
+  [`When you gather grapes, do not return to strip the vineyard bare. The rest is for the foreigner, orphan, and widow—{{he}}. {{pcm}}; {{yo}}; {{de}}. No cap, leave a harvest for them.`, 'Leave leftover grapes for needy people','Fi èso àjàrà tó kù fún aláìní','Lass übrige Trauben für Bedürftige hängen','Ki tivtzor karmekha lo teolel acharekha'],
+  [`Remember again that you were enslaved in Egypt. That memory is why this command lands here—{{he}}. {{pcm}}; {{yo}}; {{de}}. For real, do not forget the people who need the leftovers.`, 'Remember una slavery for Egypt','Rántí pé ẹrú ni yín ní Ejibiti','Denkt an eure Knechtschaft in Ägypten','Vezakharta ki eved hayita beeretz mitzrayim'],
+];
+
+const extras = {fr:new Set([1,5,9,13]),ig:new Set([2,6,10,14]),ha:new Set([3,7,11,15]),jam:new Set([4,8,12,16]),es:new Set([17]),sw:new Set([18])};
+const meanings = [
+  'the husband gives his wife a written divorce certificate',
+  'she leaves and may marry another man',
+  'the second husband divorces her or dies',
+  'the first husband may not marry her again',
+  'a new husband stays home for one year',
+  'do not take a millstone as collateral',
+  'kidnapping and selling a fellow Israelite is a capital crime',
+  'follow the priests’ directions about serious skin disease',
+  'remember what the LORD did to Miriam',
+  'the lender must not enter the borrower’s house for a pledge',
+  'the lender waits outside while the borrower brings the pledge',
+  'do not keep a poor person’s pledged garment overnight',
+  'return the cloak by sunset so its owner can sleep in it',
+  'do not exploit a poor worker, local or foreign',
+  'pay a needy worker the same day before sunset',
+  'parents and children answer for their own sins',
+  'do not deny justice to foreigners or orphans or take a widow’s cloak',
+  'remember the LORD redeemed you from slavery in Egypt',
+  'leave forgotten sheaves for the foreigner, orphan, and widow',
+  'leave remaining olives for the foreigner, orphan, and widow',
+  'leave remaining grapes for the foreigner, orphan, and widow',
+  'remember you were enslaved in Egypt',
+];
+if (meanings.length !== data.length) throw new Error('One contextual gloss meaning is required per verse');
+const rows = data.map(([text, pcm, yo, de, he, extra], index) => {
+  const verse = index + 1;
+  const language = Object.entries(extras).find(([, verses]) => verses.has(verse))?.[0];
+  const meaning = meanings[index];
+  return {text,sw:[['pcm',pcm,meaning],['yo',yo,meaning],['de',de,meaning],['he',he,meaning],...(language?[[language,extra,meaning]]:[])]};
+});
+saveDeuteronomyDraft(24, rows);
