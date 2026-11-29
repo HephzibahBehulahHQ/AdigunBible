@@ -1,24 +1,24 @@
 {
   "1": [
     [
-      "Aromimkha Adonai ki dilitani velo simachta oyvai li",
-      "I exalt you, LORD, for you lifted me and did not let enemies rejoice",
-      "he"
+      "ich will dich erheben",
+      "I will exalt you",
+      "de"
     ],
     [
-      "God pull me up enemy no rejoice",
-      "God lifted me so enemies did not rejoice",
+      "God pull me up high",
+      "God pulled me up high",
       "pcm"
     ],
     [
-      "Olúwa gbé mi sókè ọ̀tá kò yọ̀",
-      "the LORD raised me; enemies did not rejoice",
-      "yo"
+      "ki dilitani Adonai velo simachta oyvai",
+      "for you lifted me, LORD, and did not let my foes rejoice",
+      "he"
     ],
     [
-      "HERR du hobst mich hoch Feinde jubeln nicht",
-      "LORD, you lifted me; enemies did not rejoice",
-      "de"
+      "ọ̀tá mi kò le yọ̀",
+      "my enemies cannot rejoice",
+      "yo"
     ],
     [
       "tu m’as relevé devant mes ennemis",
@@ -33,24 +33,24 @@
   ],
   "2": [
     [
-      "I cry to God him heal me",
-      "I cried to God and he healed me",
+      "God I cry come you",
+      "God, I cried out to you",
       "pcm"
     ],
     [
-      "Mo ké pe Olúwa ó sì wò mí sàn",
-      "I cried to the LORD and he healed me",
+      "Adonai elohai shivati elekha",
+      "LORD my God, I cried to you",
+      "he"
+    ],
+    [
+      "o wò mí sàn",
+      "you healed me",
       "yo"
     ],
     [
-      "Ich rief zum HERRN er heilte mich",
-      "I cried to the LORD; he healed me",
+      "du hast mich geheilt",
+      "you have healed me",
       "de"
-    ],
-    [
-      "Adonai elohai shivati elekha vatirpaeni",
-      "LORD my God, I cried to you and you healed me",
-      "he"
     ],
     [
       "akpọrọ m Chineke ọ gwọrọ m",
@@ -60,23 +60,23 @@
   ],
   "3": [
     [
-      "Adonai heeleta min Sheol nafshi chiyitani miyordei vor",
-      "LORD, you raised my soul from Sheol and kept me from the pit",
+      "heeleta min Sheol nafshi Adonai",
+      "you lifted my soul from Sheol, LORD",
       "he"
     ],
     [
-      "God bring my soul out grave",
-      "God brought my soul out of the grave",
+      "God pull my soul from grave",
+      "God pulled my soul from the grave",
       "pcm"
     ],
     [
-      "Olúwa mú ọkàn mi jáde nínú ibojì",
-      "the LORD brought my soul out of the grave",
+      "o pa mí mọ́ láàyè",
+      "you kept me alive",
       "yo"
     ],
     [
-      "HERR du holtest meine Seele aus dem Grab",
-      "LORD, you brought my soul from the grave",
+      "nicht hinab in die Grube",
+      "not down into the pit",
       "de"
     ],
     [
@@ -87,23 +87,23 @@
   ],
   "4": [
     [
-      "God people sing thank him holy name",
-      "God’s people sing and thank his holy name",
+      "people of God make una sing",
+      "people of God, sing",
       "pcm"
     ],
     [
-      "Ẹ̀yin olóòótọ́ kọrin sí Olúwa dúpẹ́",
-      "you faithful ones, sing to the LORD and give thanks",
-      "yo"
-    ],
-    [
-      "Ihr Treuen singt dem HERRN und dankt",
-      "you faithful ones, sing to the LORD and give thanks",
+      "ihr Getreuen singt dem HERRN",
+      "you faithful ones, sing to the LORD",
       "de"
     ],
     [
-      "Zameru lAdonai chasidav vehodu lezekher kodsho",
-      "sing to the LORD, his faithful ones; thank his holy remembrance",
+      "dúpẹ́ fún orúkọ mímọ́ rẹ",
+      "give thanks for his holy name",
+      "yo"
+    ],
+    [
+      "vehodu lezekher kodsho Adonai",
+      "give thanks for the remembrance of his holiness, LORD",
       "he"
     ],
     [
@@ -119,24 +119,24 @@
   ],
   "5": [
     [
-      "Ki rega beapo chayim birtzono baerev yalin bekhi velaboker rinah",
-      "his anger lasts a moment, favor gives life; weeping at evening, joy in morning",
-      "he"
-    ],
-    [
-      "Cry fit stay night joy come morning",
-      "weeping may stay at night; joy comes in morning",
+      "anger na just small time",
+      "anger lasts only a moment",
       "pcm"
     ],
     [
-      "Ẹkún lè wà ní alẹ́ ayọ̀ dé ní àárọ̀",
-      "weeping may remain at night; joy arrives in morning",
+      "ìfẹ́ rẹ ń fún ní ìyè",
+      "his favor gives life",
       "yo"
     ],
     [
-      "Weinen bleibt nachts Freude kommt morgens",
-      "weeping stays at night; joy arrives in morning",
+      "Weinen bleibt nur eine Nacht",
+      "weeping stays only one night",
       "de"
+    ],
+    [
+      "velaboker rinah birtzono chayim",
+      "in the morning joy; in his favor life",
+      "he"
     ],
     [
       "akwa na abịa n’abalị ọṅụ n’ụtụtụ",
@@ -151,23 +151,23 @@
   ],
   "6": [
     [
-      "I say I no go shake ever",
-      "I said I would never be shaken",
-      "pcm"
-    ],
-    [
-      "Mo ní mi ò ní mì láéláé",
-      "I said I would never be shaken",
+      "nígbà tí mo ń láásìkí",
+      "while I was prospering",
       "yo"
     ],
     [
-      "Ich sagte ich werde niemals wanken",
-      "I said I would never waver",
+      "I talk say I no shake",
+      "I said I would not be shaken",
+      "pcm"
+    ],
+    [
+      "niemals werde ich wanken",
+      "I shall never waver",
       "de"
     ],
     [
-      "Vaani amarti veshalvi bal emot leolam",
-      "in my ease I said I would never be moved",
+      "vani amarti veshalvi bal emot",
+      "and in prosperity I said I would not be moved",
       "he"
     ],
     [
@@ -178,23 +178,23 @@
   ],
   "7": [
     [
-      "Adonai birtzonkha heemadta lehareri oz histarta fanekha",
-      "LORD, by your favor you made my mountain strong; you hid your face",
-      "he"
-    ],
-    [
-      "God favor make my mountain stand",
-      "God’s favor made my mountain stand",
+      "your favor make mountain stand",
+      "your favor made the mountain stand",
       "pcm"
     ],
     [
-      "Ìfẹ́ Olúwa mú òkè mi dúró ṣinṣin",
-      "the LORD’s favor made my mountain stand firm",
+      "birtzonkha heemadta lehareri oz",
+      "by your favor you made my mountain strong",
+      "he"
+    ],
+    [
+      "o fi ojú rẹ pamọ́",
+      "you hid your face",
       "yo"
     ],
     [
-      "Deine Gunst machte meinen Berg fest",
-      "your favor made my mountain firm",
+      "da geriet ich in Panik",
+      "then I became troubled",
       "de"
     ],
     [
@@ -205,23 +205,23 @@
   ],
   "8": [
     [
-      "I call God beg for mercy",
-      "I called God and pleaded for mercy",
+      "God I cry come you",
+      "God, I cried to you",
       "pcm"
     ],
     [
-      "Mo ké pe Olúwa bẹ̀bẹ̀ fún àánú",
-      "I cried to the LORD and begged for mercy",
-      "yo"
-    ],
-    [
-      "Ich rief den HERRN an und flehte",
-      "I called the LORD and pleaded",
+      "ich rief zum HERRN",
+      "I called to the LORD",
       "de"
     ],
     [
-      "Elekha Adonai ekra veel Adonai etchanan",
-      "to you, LORD, I call; to the Lord I plead",
+      "mo bẹ̀bẹ̀ fún àánú rẹ",
+      "I pleaded for your mercy",
+      "yo"
+    ],
+    [
+      "elekha Adonai ekra vaetchanan",
+      "to you, LORD, I cried and pleaded",
       "he"
     ],
     [
@@ -232,23 +232,23 @@
   ],
   "9": [
     [
-      "Mah betza bedami beridti el shachat hayodkha afar",
-      "what gain in my blood as I descend to the pit? Will dust praise you",
-      "he"
-    ],
-    [
-      "Dust no fit praise God truth",
-      "dust cannot praise God’s truth",
+      "wetin my blood go gain",
+      "what profit will my blood bring",
       "pcm"
     ],
     [
-      "Erùpẹ̀ kò lè yin Ọlọ́run sọ òtítọ́",
-      "dust cannot praise God or tell truth",
+      "mah betza bedami beridti el shachat",
+      "what gain in my blood as I descend to the pit",
+      "he"
+    ],
+    [
+      "Erùpẹ̀ ha lè yin ọ",
+      "can dust praise you",
       "yo"
     ],
     [
-      "Staub kann dich nicht loben noch Wahrheit erzählen",
-      "dust cannot praise you or tell truth",
+      "wird Staub deine Wahrheit verkünden",
+      "will dust proclaim your truth",
       "de"
     ],
     [
@@ -264,23 +264,23 @@
   ],
   "10": [
     [
-      "God hear me show mercy help",
-      "God, hear me, show mercy, and help",
+      "God hear me now abeg",
+      "God, please hear me now",
       "pcm"
     ],
     [
-      "Olúwa gbọ́ mi ṣàánú mi ràn mí lọ́wọ́",
-      "LORD, hear me, show mercy, and help",
+      "ṣàánú fún mi Olúwa",
+      "show me mercy, LORD",
       "yo"
     ],
     [
-      "HERR höre mich erbarme dich hilf mir",
-      "LORD, hear me, have mercy, help me",
+      "sei du mein Helfer",
+      "be my helper",
       "de"
     ],
     [
-      "Shema Adonai vechoneni Adonai heyeh ozer li",
-      "hear me, LORD, be gracious; LORD, be my helper",
+      "shema Adonai vechoneni heyeh ozer li",
+      "hear me, LORD, be gracious, be my helper",
       "he"
     ],
     [
@@ -291,23 +291,23 @@
   ],
   "11": [
     [
-      "Hafakhta mispedi lemachol li pitachta saki vateazreni simchah",
-      "you turned my mourning into dance, loosened sackcloth, and clothed me with joy",
-      "he"
-    ],
-    [
-      "God change my crying to dancing",
-      "God changed my mourning into dancing",
+      "God turn crying to dance",
+      "God turned mourning into dancing",
       "pcm"
     ],
     [
-      "O yí ọ̀fọ̀ mi padà sí ijó",
+      "hafakhta mispedi lemachol li",
       "you turned my mourning into dancing",
+      "he"
+    ],
+    [
+      "o bọ aṣọ ọ̀fọ̀ mi",
+      "you removed my sackcloth",
       "yo"
     ],
     [
-      "Du verwandeltest meine Trauer in Tanz",
-      "you changed my grief into dancing",
+      "mit Freude hast du mich bekleidet",
+      "you clothed me with gladness",
       "de"
     ],
     [
@@ -323,24 +323,24 @@
   ],
   "12": [
     [
-      "I go sing God thanks forever",
-      "I will sing God thanks forever",
+      "I go sing no stay silent",
+      "I will sing and not remain silent",
       "pcm"
     ],
     [
-      "Èmi yóò kọrin dúpẹ́ lọwọ Olúwa títí",
-      "I will sing thanks to the LORD always",
-      "yo"
+      "lemaan yezamerkha kavod velo yidom",
+      "so glory may sing to you and not be silent",
+      "he"
     ],
     [
-      "Ich singe dir Dank für immer",
-      "I sing thanks to you forever",
+      "mein Herz singt dir Lob",
+      "my heart sings praise to you",
       "de"
     ],
     [
-      "Lemaan yezamerkha kavod velo yidom leolam odeka",
-      "so glory sings to you and is not silent; I thank you forever",
-      "he"
+      "dúpẹ́ fún ọ títí láé",
+      "give thanks to you forever",
+      "yo"
     ],
     [
       "zan yi maka godiya har abada",
