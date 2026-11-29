@@ -1,29 +1,29 @@
 {
   "1": [
     [
-      "Lamah rageshu goyim uleumim yehgu rik",
-      "why do nations rage and peoples plot emptiness",
-      "he"
-    ],
-    [
-      "Why nations dey vex for nothing",
-      "why do nations rage for nothing",
+      "Nations dey vex for nothing",
+      "nations rage for nothing",
       "pcm"
     ],
     [
-      "Kí ló dé tí àwọn orílẹ̀ èdè ń ru",
-      "why are the nations raging",
+      "àwọn ènìyàn ń pète asán",
+      "the peoples plot emptiness",
       "yo"
-    ],
-    [
-      "Warum toben die Völker ohne Sinn",
-      "why do the nations rage without purpose",
-      "de"
     ],
     [
       "les peuples complotent en vain",
       "the peoples plot in vain",
       "fr"
+    ],
+    [
+      "Ihre Pläne führen ins Leere",
+      "their plans lead nowhere",
+      "de"
+    ],
+    [
+      "Lamah rageshu goyim uleumim yehgu rik",
+      "why do nations rage and peoples plot emptiness",
+      "he"
     ]
   ],
   "2": [
@@ -33,19 +33,19 @@
       "he"
     ],
     [
-      "Di kings join hand against God anointed",
-      "the kings join forces against God’s anointed",
-      "pcm"
-    ],
-    [
       "Àwọn ọba ilẹ̀ dìde sí Olúwa",
       "the kings of earth rise against the LORD",
       "yo"
     ],
     [
-      "Die Könige verbünden sich gegen den HERRN",
-      "the kings unite against the LORD",
+      "Die Herrscher planen gemeinsam gegen ihn",
+      "the rulers plot together against him",
       "de"
+    ],
+    [
+      "Na God anointed dem target",
+      "God’s anointed is their target",
+      "pcm"
     ],
     [
       "Ndị eze jikọtara ọnụ imegide Onyenweanyị",
@@ -55,13 +55,8 @@
   ],
   "3": [
     [
-      "Nenatkah et mosroteimo venashlikha mimenu avoteimo",
-      "let us break their restraints and cast away their cords",
-      "he"
-    ],
-    [
-      "Make we break their rope throway",
-      "let us break their cords and throw them away",
+      "Make we break their rope",
+      "let us break their cords",
       "pcm"
     ],
     [
@@ -70,9 +65,14 @@
       "yo"
     ],
     [
-      "Wir zerreißen ihre Fesseln und Stricke",
-      "we tear apart their restraints and cords",
+      "ihre Stricke von uns werfen",
+      "throw their cords off us",
       "de"
+    ],
+    [
+      "Nenatkah et mosroteimo venashlikha mimenu avoteimo",
+      "let us break their restraints and cast away their cords",
+      "he"
     ],
     [
       "mu yanke igiyoyin su",
@@ -82,23 +82,23 @@
   ],
   "4": [
     [
-      "Yoshev bashamayim yischak Adonai yilag lamo",
-      "the one seated in heaven laughs; the Lord mocks them",
-      "he"
-    ],
-    [
-      "God wey dey heaven go laugh",
-      "God enthroned in heaven will laugh",
-      "pcm"
-    ],
-    [
       "Ẹni tí ó jókòó ní ọ̀run rẹ́rìn",
       "the one seated in heaven laughs",
       "yo"
     ],
     [
-      "Der im Himmel sitzt lacht",
-      "the one seated in heaven laughs",
+      "God wey dey heaven dey laugh",
+      "God enthroned in heaven laughs",
+      "pcm"
+    ],
+    [
+      "Yoshev bashamayim yischak Adonai yilag lamo",
+      "the one seated in heaven laughs; the Lord mocks them",
+      "he"
+    ],
+    [
+      "Er verspottet ihren großen Aufstand",
+      "he mocks their great uprising",
       "de"
     ],
     [
@@ -124,40 +124,40 @@
       "yo"
     ],
     [
-      "Dann spricht er im Zorn zu ihnen",
-      "then he speaks to them in anger",
+      "sein Zorn erschreckt die Herrscher",
+      "his anger terrifies the rulers",
       "de"
     ],
     [
-      "il leur parle avec colère",
-      "he speaks to them with anger",
+      "avec colère",
+      "with anger",
       "fr"
     ],
     [
-      "los llena de espanto",
-      "he fills them with terror",
+      "llenos de espanto",
+      "filled with terror",
       "es"
     ]
   ],
   "6": [
     [
-      "Va'ani nasakhti malki al Tziyon har kodshi",
-      "I have installed my king on Zion, my holy hill",
+      "Va'ani nasakhti malki al Tziyon",
+      "I have installed my king on Zion",
       "he"
     ],
     [
-      "Na my king I put for Zion",
-      "it is my king I set on Zion",
+      "Na my own king",
+      "it is my own king",
       "pcm"
     ],
     [
-      "Mo ti fi ọba mi sí Síónì",
-      "I have set my king on Zion",
+      "mo fi sí Síónì",
+      "I placed him on Zion",
       "yo"
     ],
     [
-      "Ich habe meinen König auf Zion eingesetzt",
-      "I have installed my king on Zion",
+      "auf meinem heiligen Berg",
+      "on my holy hill",
       "de"
     ],
     [
@@ -167,6 +167,11 @@
     ]
   ],
   "7": [
+    [
+      "Ich verkünde den Beschluss",
+      "I proclaim the decree",
+      "de"
+    ],
     [
       "Asappera el chok Adonai amar elai beni ata ani hayom yelidtikha",
       "I recount the decree: the LORD said to me, you are my son; today I begot you",
@@ -178,14 +183,9 @@
       "pcm"
     ],
     [
-      "Ìwọ ni ọmọ mi lónìí mo bí ọ",
-      "you are my son; today I begot you",
+      "lónìí mo bí ọ",
+      "today I have begotten you",
       "yo"
-    ],
-    [
-      "Du bist mein Sohn heute habe ich dich gezeugt",
-      "you are my son; today I have begotten you",
-      "de"
     ],
     [
       "kai ɗana ne yau na haife ka",
@@ -200,24 +200,24 @@
   ],
   "8": [
     [
-      "Sheal mimeni veetena goyim nachalatekha",
-      "ask of me and I will give nations as your inheritance",
-      "he"
-    ],
-    [
-      "Ask me I go give you nations",
-      "ask me and I will give you nations",
+      "Ask me I go give nations",
+      "ask me and I will give nations",
       "pcm"
     ],
     [
-      "Béèrè lọ́wọ́ mi kí n fún ọ ní orílẹ̀ èdè",
-      "ask me and I will give you nations",
+      "orílẹ̀ èdè yóò jẹ́ ogún rẹ",
+      "nations will be your inheritance",
       "yo"
     ],
     [
-      "Bitte mich um die Völker als Erbe",
-      "ask me for the nations as inheritance",
+      "bis an die Enden der Erde",
+      "to the ends of the earth",
       "de"
+    ],
+    [
+      "Sheal mimeni veetena goyim nachalatekha",
+      "ask of me and I will give nations as your inheritance",
+      "he"
     ],
     [
       "demande-moi les nations en héritage",
@@ -227,24 +227,24 @@
   ],
   "9": [
     [
-      "Teroem beshevet barzel kikhli yotzer tenapetzem",
-      "you break them with an iron rod and shatter them like a potter’s vessel",
-      "he"
-    ],
-    [
-      "Iron rod go break dem like pot",
-      "an iron rod will break them like pottery",
+      "Iron rod dey your hand",
+      "the iron rod is in your hand",
       "pcm"
     ],
     [
-      "Ó fi ọ̀pá irin fọ́ wọn",
-      "he breaks them with an iron rod",
+      "ìwọ yóò fọ́ wọn",
+      "you will break them",
       "yo"
     ],
     [
-      "Du zerbrichst sie mit eisernem Stab",
-      "you break them with an iron rod",
+      "wie Töpferware zerschmetterst du sie",
+      "like pottery you shatter them",
       "de"
+    ],
+    [
+      "Teroem beshevet barzel kikhli yotzer",
+      "you break them with an iron rod like a potter’s vessel",
+      "he"
     ],
     [
       "Ị ga-eji mkpara ígwè tipịa ha",
@@ -259,24 +259,24 @@
   ],
   "10": [
     [
-      "Veata melakhim haskilu hivasru shoftei aretz",
-      "now kings be wise; be warned, judges of the earth",
-      "he"
-    ],
-    [
       "Kings make una wise up now",
       "kings, be wise now",
       "pcm"
     ],
     [
-      "Ẹ̀yin ọba ẹ jẹ́ ọlọ́gbọ́n nísinsìnyí",
-      "you kings, be wise now",
+      "ẹ̀yin adájọ́ ilẹ̀ gba ìkìlọ̀",
+      "you judges of earth, receive warning",
       "yo"
     ],
     [
-      "Ihr Könige handelt jetzt weise",
-      "you kings, act wisely now",
+      "jetzt lasst euch unterweisen",
+      "now let yourselves be instructed",
       "de"
+    ],
+    [
+      "Veata melakhim haskilu hivasru shoftei aretz",
+      "now kings be wise; be warned, judges of the earth",
+      "he"
     ],
     [
       "ya ku sarakuna ku yi hikima",
@@ -291,24 +291,24 @@
   ],
   "11": [
     [
-      "Ivdu et Adonai beyirah vegilu bireadah",
-      "serve the LORD with fear and rejoice with trembling",
-      "he"
-    ],
-    [
-      "Serve God with fear rejoice with shaking",
-      "serve God with fear and rejoice with trembling",
-      "pcm"
-    ],
-    [
       "Ẹ sin Olúwa pẹ̀lú ìbẹ̀rù",
       "serve the LORD with fear",
       "yo"
     ],
     [
-      "Dient dem HERRN mit Furcht und Freude",
-      "serve the LORD with fear and joy",
+      "jubelt mit ehrfürchtigem Zittern",
+      "rejoice with reverent trembling",
       "de"
+    ],
+    [
+      "Joy dey inside holy fear too",
+      "joy belongs even within holy fear",
+      "pcm"
+    ],
+    [
+      "Ivdu et Adonai beyirah vegilu bireadah",
+      "serve the LORD with fear and rejoice with trembling",
+      "he"
     ],
     [
       "Jirinụ egwu jeere Onyenwe anyị ozi",
@@ -323,24 +323,24 @@
   ],
   "12": [
     [
-      "Nashku var pen yeenaf vetovedu derekh",
-      "kiss the son lest he be angry and you perish from the way",
-      "he"
-    ],
-    [
-      "Make una kiss di Son trust am",
-      "kiss the Son and trust him",
+      "Kiss di Son honor am",
+      "kiss the Son and honor him",
       "pcm"
     ],
     [
-      "Ẹ fi ẹnu kò Ọmọ náà",
+      "ẹ fi ẹnu kò Ọmọ",
       "kiss the Son",
       "yo"
     ],
     [
-      "Küsst den Sohn und vertraut ihm",
-      "kiss the Son and trust him",
+      "bevor sein Zorn entbrennt",
+      "before his anger flares",
       "de"
+    ],
+    [
+      "Nashku var pen yeenaf vetovedu derekh",
+      "kiss the son lest he be angry and you perish from the way",
+      "he"
     ],
     [
       "heureux ceux qui se réfugient en lui",
