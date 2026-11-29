@@ -29,6 +29,60 @@ const data = [
   [`“Cursed is the one who does not uphold and do the words of this law.” All the people answer, “Amen.” {{he}}; {{pcm}}; {{yo}}; {{de}}. For real, the whole law is in view.`, 'Curse who no obey all law Amen','Èpè ni fún ẹni tí kò pa òfin mọ́','Verflucht wer dieses Gesetz nicht hält','Arur asher lo yakim et divrei hatorah hazot'],
 ];
 
+const refined = new Map([
+  [1, {text: `Moses and the elders {{pcm}}. To {{yo}} they say, “{{he}}.” {{de}}—every command matters, for real. {{fr}}.`,
+    sw: [['pcm','give dis charge today','give this charge today'],['yo','gbogbo àwọn ènìyàn Israẹli','all the people of Israel'],['he','Shamor et kol hamitzvah asher anokhi metzaveh etkhem hayom','keep every command I give you today'],['de','heute gilt das Gebot','the command applies today']] }],
+  [2, {text: `At the Jordan, {{he}}—{{pcm}}—{{yo}} and {{de}}. Set those large plastered stones up, no cap. {{ig}}.`,
+    sw: [['he','Vehayah bayom asher taavru et hayarden','on the day you cross the Jordan'],['pcm','God give una land','God gives you the land'],['yo','gbé àwọn òkúta ńlá','set up large stones'],['de','überzieht sie mit Kalk','coat them with plaster']] }],
+  [3, {text: `Once over, {{he}} {{pcm}}. This is {{yo}}, {{de}}. Write the whole law where the promise is lived, for real. {{ha}}.`,
+    sw: [['he','Vekhatavta aleihen et kol divrei hatorah hazot','write every word of this law on them'],['pcm','after una cross over','after you cross over'],['yo','ilẹ̀ wàrà àti oyin','a land of milk and honey'],['de','wie den Vätern versprochen','as promised to the ancestors']] }],
+  [4, {text: `After {{pcm}}, {{he}}—{{yo}}—{{de}}. Mount Ebal is the named place, no cap. {{jam}}.`,
+    sw: [['pcm','after crossing Jordan river','after crossing the Jordan River'],['he','Takimu et haavanim haeleh behar Eival','set these stones on Mount Ebal'],['yo','òkúta tí a fi pilásítà bo','stones that are coated with plaster'],['de','genau wie heute befohlen','exactly as commanded today']] }],
+  [5, {text: `There, {{he}}: {{pcm}}, but {{yo}}—{{de}}. Leave iron tools off the altar stones, for real. {{fr}}.`,
+    sw: [['he','Uvanita sham mizbeach laAdonai Elohekha','build an altar there to the LORD your God'],['pcm','use stone for altar','use stone for the altar'],['yo','má fi irin kọ ọ́','do not shape it with iron'],['de','kein eisernes Werkzeug daran','no iron tool upon it']] }],
+  [6, {text: `For the altar, {{he}}—{{de}}—then {{pcm}} and {{yo}}. Whole stones and burnt offerings belong together here, no cap. {{ig}}.`,
+    sw: [['he','Avanim shlemot tivneh et mizbach Adonai','build the LORD’s altar of whole stones'],['de','aus unbehauenen Steinen errichten','build it from unhewn stones'],['pcm','bring burnt offering there','bring a burnt offering there'],['yo','rú ẹbọ sísun fún Olúwa','offer a burnt sacrifice to the LORD']] }],
+  [7, {text: `There, {{he}}: {{yo}}, {{pcm}}, {{de}}. Worship and rejoicing share the place, for real. {{ha}}.`,
+    sw: [['he','Vezavachta shelamim veakhalta sham vesamakhta','offer fellowship sacrifices, eat there, and rejoice'],['yo','rú ẹbọ àlàáfíà níbẹ̀','offer fellowship sacrifices there'],['pcm','chop there with joy','eat there with joy'],['de','freut euch vor dem HERRN','rejoice before the LORD']] }],
+  [8, {text: `On {{yo}}, {{he}} and {{pcm}}—{{de}}. Make the full law clear on those stones, no cap. {{jam}}.`,
+    sw: [['yo','lórí àwọn òkúta náà','on those stones'],['he','Vekhatavta al haavanim et kol divrei hatorah hazot','write every word of this law on the stones'],['pcm','make every word clear','make every word clear'],['de','gut lesbar für alle','clearly legible for all']] }],
+  [9, {text: `Moses and the Levitical priests call, “{{he}}—{{pcm}}. {{yo}}; {{de}}.” Israel is told to listen, for real. {{fr}}.`,
+    sw: [['he','Hasket ushma Yisrael hayom hazeh nihyeita leam','be still and listen, Israel; today you became a people'],['pcm','Israel make una listen','Israel, listen now'],['yo','ẹ ti di ènìyàn Olúwa','you have become the LORD’s people'],['de','heute gehört ihr Gott','today you belong to God']] }],
+  [10, {text: `So {{he}}: {{pcm}}, {{yo}} and {{de}}. Let the declaration become obedience today, no cap. {{ig}}.`,
+    sw: [['he','Veshamata bekol Adonai Elohekha veasita et mitzvotav','hear the LORD your God and do his commands'],['pcm','hear God voice today','listen to God’s voice today'],['yo','pa àṣẹ rẹ mọ́','keep his commandments'],['de','befolgt seine Satzungen heute','obey his statutes today']] }],
+  [11, {text: `Then {{he}}: {{pcm}}, {{yo}}, {{de}}. Moses gives Israel another charge, for real. {{ha}}.`,
+    sw: [['he','Vayetzav Moshe et haam bayom hahu','Moses commanded the people on that day'],['pcm','Moses call people today','Moses called the people today'],['yo','ó fún wọn ní àṣẹ','he gave them instruction'],['de','am selben Tag genau','on that very same day']] }],
+  [12, {text: `After the Jordan, {{he}}: {{pcm}}—{{yo}} with {{de}}. Simeon, Levi, Judah, Issachar, Joseph, and Benjamin stand on Gerizim to bless, for real. {{jam}}.`,
+    sw: [['he','Eleh yaamdu levarekh et haam al har Gerizim','these stand to bless the people on Mount Gerizim'],['yo','Simeoni Lefi Juda Isakari','Simeon, Levi, Judah, and Issachar'],['de','Josef und Benjamin folgen','Joseph and Benjamin follow'],['pcm','six tribes stand for blessing','six tribes stand to bless']] }],
+  [13, {text: `And {{he}}: {{pcm}}—{{yo}} with {{de}}. Reuben, Gad, Asher, Zebulun, Dan, and Naphtali stand on Ebal for the curses, seriously. {{fr}}.`,
+    sw: [['he','Veeleh yaamdu al hakelalah behar Eival','these stand for the curses on Mount Ebal'],['pcm','other six tribes go Ebal','the other six tribes go to Ebal'],['yo','Reubeni Gadi Aseri Sebuluni','Reuben, Gad, Asher, and Zebulun'],['de','Dan und Naftali stehen dort','Dan and Naphtali stand there']] }],
+  [14, {text: `Then {{he}}—{{pcm}} {{yo}}, {{de}}. The Levites speak so all Israel can hear, for real. {{ig}}.`,
+    sw: [['he','Veanu haleviyim veameru el kol ish Yisrael kol ram','the Levites answer every Israelite man with a loud voice'],['pcm','dem shout make all hear','they speak loudly for all to hear'],['yo','sí gbogbo ọkùnrin Israẹli','to every man of Israel'],['de','mit lauter Stimme sprechen','speak with a loud voice']] }],
+  [15, {text: `The Levites warn, “{{he}}—{{pcm}}, {{yo}}, {{de}}.” All the people answer, “Amen.” Hidden idols still matter, seriously. {{ha}}.`,
+    sw: [['he','Arur haish asher yaaseh pesel umasekhah','cursed is the one who makes a carved or cast idol'],['pcm','hide am away from people','hide it away from people'],['yo','iṣẹ́ ọwọ́ oníṣẹ́ ọnà','the work of a craftsman’s hands'],['de','dem HERRN ein Gräuel','detestable to the LORD']] }],
+  [16, {text: `The next warning: “{{he}}—{{yo}} {{pcm}} {{de}}.” All the people answer, “Amen.” Dishonor has a name here, for real. {{jam}}.`,
+    sw: [['he','Arur makleh aviv veimo','cursed is one who dishonors father or mother'],['yo','ẹni tó ń kẹ́gàn òbí','one who treats parents with contempt'],['pcm','person no respect papa mama','a person disrespects father and mother'],['de','Vater oder Mutter verachtet','despises father or mother']] }],
+  [17, {text: `The Levites say, “{{he}}—{{pcm}} {{yo}} {{de}}.” The people answer, “Amen.” Neighbor land markers stay put, no cap. {{es}}.`,
+    sw: [['he','Arur masig gevul reehu','cursed is one who moves a neighbor’s boundary'],['pcm','shift neighbour land marker','shift a neighbor’s land marker'],['yo','ààlà ilẹ̀ aládùúgbò rẹ̀','the boundary of your neighbor’s land'],['de','beim Nachbarn die Grenze','the boundary at a neighbor’s place']] }],
+  [18, {text: `The warning continues: “{{he}}—{{pcm}} {{yo}}, {{de}}.” Everyone says, “Amen.” Misleading a blind neighbor is condemned, seriously. {{sw}}.`,
+    sw: [['he','Arur mashgeh iver badarekh','cursed is one who misleads a blind person on the road'],['pcm','lead blind person wrong way','lead a blind person the wrong way'],['yo','afọ́jú náà lójú ọ̀nà','the blind person on the road'],['de','absichtlich in die Irre','deliberately astray']] }],
+  [19, {text: `The Levites call, “{{he}}—{{pcm}} {{yo}}, {{de}}.” All reply, “Amen.” The foreigner, orphan, and widow deserve fair judgment, seriously.`,
+    sw: [['he','Arur mateh mishpat ger yatom vealmanah','cursed is one who perverts justice for foreigner, orphan, or widow'],['pcm','bend court judgement for outsider','twist a court judgment against a foreigner'],['yo','ọmọ aláìní àti opó','the orphan and widow'],['de','kein Recht für Schwache beugen','do not pervert justice for the vulnerable']] }],
+  [20, {text: `They warn, “{{he}}—{{pcm}}; {{yo}} {{de}}.” The people say, “Amen.” The father's marriage bond is protected, seriously.`,
+    sw: [['he','Arur shokhev im eshet aviv','cursed is one who sleeps with his father’s wife'],['pcm','father wife no be yours','your father’s wife is not yours'],['yo','ó ba ìbòrí baba rẹ̀ jẹ́','he violates his father’s covering'],['de','die Ehe des Vaters verletzen','violate the father’s marriage']] }],
+  [21, {text: `The Levites say, “{{he}}—{{pcm}}; {{yo}}.” {{de}}. The people answer, “Amen.” This prohibition is direct, seriously.`,
+    sw: [['he','Arur shokhev im kol behemah','cursed is one who lies with any animal'],['pcm','any animal no matter which','any animal, no matter which'],['yo','ẹni tó bá ṣe bẹ́ẹ̀','the person who does so'],['de','alle antworten mit Amen','all answer with Amen']] }],
+  [22, {text: `The warning names {{he}}: {{pcm}}, {{yo}} {{de}}. All the people answer, “Amen.” Both parental lines are covered, seriously.`,
+    sw: [['he','Arur shokhev im achoto bat aviv o bat imo','cursed is one who sleeps with a sister from father or mother'],['pcm','own sister no be partner','one’s sister is not a sexual partner'],['yo','bóyá baba ni wọ́n jọ ní','whether they share a father'],['de','oder dieselbe Mutter haben','or have the same mother']] }],
+  [23, {text: `Then, “{{he}}—{{pcm}} {{yo}}.” {{de}}. All answer, “Amen.” The mother-in-law boundary is named, seriously.`,
+    sw: [['he','Arur shokhev im chotanto','cursed is one who sleeps with his mother-in-law'],['pcm','man with wife mama','a man with his wife’s mother'],['yo','ìyá aya rẹ̀ ni','she is his wife’s mother'],['de','alle antworten mit Amen','all answer with Amen']] }],
+  [24, {text: `The Levites call, “{{he}}—{{pcm}} {{yo}}, {{de}}.” All say, “Amen.” Even hidden violence against a neighbor is condemned, for real.`,
+    sw: [['he','Arur makeh reehu basater','cursed is one who strikes a neighbor secretly'],['pcm','attack neighbour for secret','attack a neighbor in secret'],['yo','ẹni náà ni aládùúgbò rẹ̀','that person is your neighbor'],['de','niemand sieht den Schlag','no one sees the blow']] }],
+  [25, {text: `They warn, “{{he}}—{{pcm}} {{yo}}, {{de}}.” All answer, “Amen.” No payment can justify innocent blood, seriously.`,
+    sw: [['he','Arur lokeach shochad lehakot nefesh dam naki','cursed is one who takes a bribe to shed innocent blood'],['pcm','take money to kill person','take money to kill someone'],['yo','ẹ̀jẹ̀ ẹni aláìṣẹ̀ ni','it is the blood of an innocent person'],['de','Bestechung für einen Mord','a bribe for a murder']] }],
+  [26, {text: `Finally, “{{he}}—{{pcm}} {{yo}}.” {{de}}. All the people answer, “Amen.” The whole law is in view, for real.`,
+    sw: [['he','Arur asher lo yakim et divrei hatorah hazot','cursed is one who does not uphold the words of this law'],['pcm','person no do wetin law talk','a person does not do what the law says'],['yo','gbogbo ọ̀rọ̀ òfin yìí','all the words of this law'],['de','das Volk antwortet Amen','the people answer Amen']] }],
+]);
 const extras = {fr:new Set([1,5,9,13]),ig:new Set([2,6,10,14]),ha:new Set([3,7,11,15]),jam:new Set([4,8,12,16]),es:new Set([17]),sw:new Set([18])};
 const meanings = [
   'Moses and the elders command Israel to keep every command',
@@ -63,6 +117,8 @@ const rows = data.map(([text, pcm, yo, de, he, extra], index) => {
   const verse = index + 1;
   const language = Object.entries(extras).find(([, verses]) => verses.has(verse))?.[0];
   const meaning = meanings[index];
+  const custom = refined.get(verse);
+  if (custom) return {text: custom.text, sw: [...custom.sw, ...(language ? [[language, extra, meaning]] : [])]};
   return {text,sw:[['pcm',pcm,meaning],['yo',yo,meaning],['de',de,meaning],['he',he,meaning],...(language?[[language,extra,meaning]]:[])]};
 });
 saveDeuteronomyDraft(27, rows);
