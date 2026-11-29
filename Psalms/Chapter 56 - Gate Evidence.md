@@ -9,3 +9,9 @@ Status: **provisional local draft**; no reader or Git edits. Source: existing `P
 - Reader token matcher: 91/91 glosses matched draft tokens. Actual reader integration, hover rendering, navigation, and visual checks are **pending**.
 - Source-meaning spot check: mercy amid relentless opponents (1–2); trust when afraid and praise of God's word (3–4); distorted words and surveillance (5–6); plea for judgment (7); counted wandering and tears (8); enemies retreat when God answers (9); repeated praise and trust (10–11); vows and praise (12); deliverance from death and a petition to keep feet from falling so he can walk before God (13).
 - Manual review remains for the lament's tone, the final verse's rhetorical question, unforced switch flow, Hebrew and other language accuracy, gloss precision, and full Scripture meaning. **Do not mark release-ready.**
+
+## Current local editorial pass
+
+- Compared all 13 saved source verses with the emoji-stripped draft. Verse 3's fear-to-trust turn no longer has a trivializing tag; verse 6 now says the enemies gather **against** the speaker, matching source and gloss.
+- Regenerated and compiled: 13/13 verses and 91/91 reader-matched glosses. Strict audit has no hard structural failures but flags all 13 verses for no main-prose cue. Repeated multilingual paraphrases still need a deeper natural-voice pass.
+- Independent native-language, final meaning and voice review, current reader rendering and actual hover inspection remain **pending**. This is not a release approval.

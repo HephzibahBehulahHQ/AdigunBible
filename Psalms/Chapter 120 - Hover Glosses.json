@@ -1,11 +1,6 @@
 {
   "1": [
     [
-      "el Adonai batzaratah li karati vayaaneni",
-      "in my distress I cried to the LORD and he answered me",
-      "he"
-    ],
-    [
       "I cry to God",
       "I cried to God",
       "pcm"
@@ -16,36 +11,41 @@
       "yo"
     ],
     [
+      "el Adonai batzaratah li karati vayaaneni",
+      "in my distress I cried to the LORD and he answered me",
+      "he"
+    ],
+    [
       "er hörte meinen Ruf",
       "he heard my cry",
       "de"
     ],
     [
-      "il a entendu mon cri",
-      "he heard my cry",
+      "entendu",
+      "heard",
       "fr"
     ],
     [
-      "o nuru mkpu m",
-      "he heard my cry",
+      "ọ nụrụ",
+      "he heard",
       "ig"
     ],
     [
-      "escuchó mi clamor",
-      "he heard my cry",
+      "mi clamor",
+      "my cry",
       "es"
     ]
   ],
   "2": [
     [
-      "Adonai hatzilah nafshi misefat sheker milashon remiyah",
-      "LORD, rescue my soul from lying lips and a deceitful tongue",
-      "he"
-    ],
-    [
       "save my soul from lies",
       "save my soul from lies",
       "pcm"
+    ],
+    [
+      "Adonai hatzilah nafshi misefat sheker milashon remiyah",
+      "LORD, rescue my soul from lying lips and a deceitful tongue",
+      "he"
     ],
     [
       "ètè tí ń parọ́",
@@ -63,8 +63,8 @@
       "fr"
     ],
     [
-      "ire aghụghọ na ekwu ụgha",
-      "a deceitful tongue that lies",
+      "ire aghụghọ",
+      "deceitful tongue",
       "ig"
     ],
     [
@@ -75,14 +75,14 @@
   ],
   "3": [
     [
-      "mah yiten lekha umah yosif lakh lashon remiyah",
-      "what will be given or added to you, deceitful tongue",
-      "he"
-    ],
-    [
       "you false talking tongue",
       "you false-speaking tongue",
       "pcm"
+    ],
+    [
+      "mah yiten lekha umah yosif lakh lashon remiyah",
+      "what will be given or added to you, deceitful tongue",
+      "he"
     ],
     [
       "ìdájọ́ wo ni yóò dé",
@@ -95,13 +95,13 @@
       "de"
     ],
     [
-      "que te sera donné",
-      "what will be given to you",
+      "langue trompeuse",
+      "deceitful tongue",
       "fr"
     ],
     [
-      "gịnị ka a ga enye gị",
-      "what will be given you",
+      "ire aghụghọ",
+      "deceitful tongue",
       "ig"
     ]
   ],
@@ -110,11 +110,6 @@
       "chitzei gibor shenunim im gachalei retamim",
       "sharp arrows of a warrior with burning coals of juniper",
       "he"
-    ],
-    [
-      "sharp arrows dey come",
-      "sharp arrows are coming",
-      "pcm"
     ],
     [
       "ọfà akíkanjú tó mú",
@@ -127,18 +122,23 @@
       "de"
     ],
     [
-      "flèches aiguës du guerrier",
-      "sharp arrows of the warrior",
+      "sharp arrows dey come",
+      "sharp arrows are coming",
+      "pcm"
+    ],
+    [
+      "flèches aiguës",
+      "sharp arrows",
       "fr"
     ],
     [
-      "akụ dị nkọ nke dike",
-      "sharp arrows of the mighty",
+      "akụ dị nkọ",
+      "sharp arrows",
       "ig"
     ],
     [
-      "kibiyoyi masu kaifi sosai",
-      "very sharp arrows",
+      "kibiyoyi masu kaifi",
+      "sharp arrows",
       "ha"
     ],
     [
@@ -148,11 +148,6 @@
     ]
   ],
   "5": [
-    [
-      "oyah li ki garti Meshekh shakhanti im oholei Kedar",
-      "woe to me, for I sojourn in Meshech and dwell in Kedar’s tents",
-      "he"
-    ],
     [
       "woe be to me",
       "woe to me",
@@ -167,6 +162,11 @@
       "in Kedars Zelten wohnen",
       "live in Kedar’s tents",
       "de"
+    ],
+    [
+      "oyah li ki garti Meshekh shakhanti im oholei Kedar",
+      "woe to me, for I sojourn in Meshech and dwell in Kedar’s tents",
+      "he"
     ],
     [
       "ina zaune cikin tantunan Kedar",
@@ -213,14 +213,14 @@
   ],
   "7": [
     [
-      "ani shalom vechi adaber hemmah lamilchamah",
-      "I am for peace, but when I speak they are for war",
-      "he"
-    ],
-    [
       "I dey for peace",
       "I am for peace",
       "pcm"
+    ],
+    [
+      "ani shalom vechi adaber hemmah lamilchamah",
+      "I am for peace, but when I speak they are for war",
+      "he"
     ],
     [
       "mo bá wọn sọ̀rọ̀",

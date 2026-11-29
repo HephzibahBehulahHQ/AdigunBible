@@ -9,3 +9,9 @@ Status: **draft; editorial quality gate not passed**. Independent voice, meaning
 - Reader data verifier: five source/draft verses in order; 38 reader-matched glosses; per-verse Pidgin/Yoruba/German/Hebrew minimums pass. Chapter totals: `pcm=5`, `yo=5`, `de=5`, `he=5`, `fr=4`, `ig=4`, `ha=4`, `jam=4`, `es=1`, `sw=1`.
 - Source meaning review still needed for the urgent plea, shame of the mockers, joy of those seeking God, and the closing confession of poverty and need.
 - No HTML candidate was supplied: reader navigation, actual hover behavior, and visual rendering remain pending. This chapter has not passed the release gate.
+
+## Current local editorial pass
+
+- Read all five saved source verses against the emoji-stripped draft. Removed invented haste from the enemies' shame in verse 2 and casual tags from the mockers' reversal in verse 3 and the urgent poverty plea in verse 5. The “Aha, aha” taunt and repeated requests for quick help remain intact.
+- Regenerated and compiled: 5/5 ordered verses and 38/38 hover gloss matches. Strict audit has no hard structural failures and flags verses 3 and 5 for no main-prose cue. The dense eight-language repetition in these short verses remains a voice gate concern.
+- Independent native-language and theological review, current reader rendering and actual mouse-hover inspection remain **pending**. This is not release approval.

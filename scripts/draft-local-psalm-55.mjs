@@ -10,10 +10,10 @@ const rows = [
   { text: `My enemies {{pcm}}; the wicked {{yo}}. They {{de}} and hate me in anger, {{he}}. {{fr}}; {{ha}}; {{es}}.`, sw: [
     ['pcm','dey shout threats at me','shout threats at me'], ['yo','ń ni mí lára','oppress me'], ['de','werfen Unrecht auf mich','cast wrongdoing upon me'], ['he','mipnei kol oyev mipnei akat rasha','because of the enemy’s voice and the wicked’s oppression'], ['fr','ils me haïssent avec colère','they hate me with anger'], ['ha','suna tsanata da fushi','they hate me in anger'], ['es','me oprimen los malvados','the wicked oppress me'],
   ] },
-  { text: `My heart {{pcm}}. {{yo}}; {{de}}. {{he}}—this is terror, not drama. {{ig}}; {{ha}}; {{jam}}.`, sw: [
+  { text: `My heart {{pcm}}. {{yo}}; {{de}}. {{he}}—death's terror has landed on me. {{ig}}; {{ha}}; {{jam}}.`, sw: [
     ['pcm','dey pain me deep inside','aches deeply within me'], ['yo','ìbẹ̀rù ikú ń bọ̀ lórí mi','the terror of death falls upon me'], ['de','mein Herz bebt in mir','my heart trembles within me'], ['he','libi yachil bekirbi v-eimot mavet','my heart is in anguish within me and the terrors of death fall on me'], ['ig','egwu ọnwụ dakwasịrị m','fear of death has fallen on me'], ['ha','zuciyata tana ciwo a cikina','my heart aches within me'], ['jam','Death fear drop pon mi','terror of death falls on me'],
   ] },
-  { text: `Fear {{pcm}}, and trembling {{yo}}. Horror {{de}}; {{he}}. I'm overwhelmed, for real. {{fr}}; {{ha}}; {{sw}}.`, sw: [
+  { text: `Fear {{pcm}}, and trembling {{yo}}. Horror {{de}}; {{he}}. I can barely stand under it. {{fr}}; {{ha}}; {{sw}}.`, sw: [
     ['pcm','don grip me tight','has gripped me tightly'], ['yo','ń mú mi gbọ̀n','makes me tremble'], ['de','überfällt mich mit Schrecken','overwhelms me with horror'], ['he','yirah varad yavo vi','fear and trembling come upon me'], ['fr','l’horreur me recouvre','horror covers me'], ['ha','tsoro ya mamaye ni','fear has overwhelmed me'], ['sw','hofu imenifunika kabisa','fear has covered me completely'],
   ] },
   { text: `I said, “If only {{pcm}}—{{yo}}! I'd {{de}} and find rest, {{he}}.” {{ig}}; {{ha}}; {{jam}}.`, sw: [
@@ -25,10 +25,10 @@ const rows = [
   { text: `I'd {{pcm}} before the {{yo}} catches me; {{de}}. {{he}}—I need out of that storm fast. {{fr}}; {{ha}}; {{es}}.`, sw: [
     ['pcm','run escape quick quick','escape very quickly'], ['yo','ìjì líle ń bọ̀','a fierce storm is coming'], ['de','dem Sturm schnell entkommen','escape the storm quickly'], ['he','achisha miflat li meruach soa','I would hasten my escape from the raging wind'], ['fr','loin de la tempête','away from the storm'], ['ha','daga guguwar iska','from the windstorm'], ['es','escapar de la tormenta','escape from the storm'],
   ] },
-  { text: `Lord, {{pcm}}; {{yo}}. I've {{de}} filling the city—violence and fights, {{he}}. {{ig}}; {{ha}}; {{jam}}.`, sw: [
+  { text: `Lord, {{pcm}}; {{yo}}. In the city I've {{de}}—violence and strife, {{he}}. {{ig}}; {{ha}}; {{jam}}.`, sw: [
     ['pcm','scatter their talk apart','divide their speech'], ['yo','ba ọ̀rọ̀ wọn jẹ́','confound their speech'], ['de','Gewalt und Streit gesehen','seen violence and strife'], ['he','bala Adonai palag leshonam','destroy, Lord, divide their tongues'], ['ig','ime ihe ike dị n’obodo','violence is in the city'], ['ha','na ga tashin hankali','I have seen violence'], ['jam','Strife fill di city','strife fills the city'],
   ] },
-  { text: `Day and night, they {{pcm}}; {{yo}} inside. {{de}}—the walls see this loop, {{he}}. {{fr}}; {{ig}}; {{jam}}.`, sw: [
+  { text: `Day and night, they {{pcm}}; {{yo}} inside. {{de}}—they keep circling the walls, {{he}}. {{fr}}; {{ig}}; {{jam}}.`, sw: [
     ['pcm','dey circle city walls','circle the city walls'], ['yo','ìbànújẹ́ wà ní àárín rẹ̀','sorrow is within it'], ['de','Unheil wohnt mitten darin','mischief dwells within it'], ['he','yomam valailah yesovevuha al chomoteha','day and night they go about it upon its walls'], ['fr','jour et nuit','day and night'], ['ig','ihe ọjọọ nọ n’etiti ya','evil is in its midst'], ['jam','Dem circle di walls all night','they circle the walls all night'],
   ] },
   { text: `Wickedness {{pcm}}; deceit {{yo}}. {{de}}—its streets stay full of guile, {{he}}. {{fr}}; {{ha}}; {{sw}}.`, sw: [
@@ -37,26 +37,26 @@ const rows = [
   { text: `If an enemy {{pcm}}, I could carry that. If someone who hated me {{yo}}, I'd {{de}}. {{he}}—that wound I could have dodged. {{ig}}; {{ha}}; {{jam}}.`, sw: [
     ['pcm','come mock me openly','openly reproached me'], ['yo','gbé ara rẹ̀ ga sí mi','exalted himself against me'], ['de','mich vor ihm verstecken','hide myself from him'], ['he','ki lo oyev yecharfeni vesa','for it was not an enemy reproaching me, which I could bear'], ['ig','m ga-ezo onwe m','I would hide myself'], ['ha','zan iya jurewa hakan','I could bear that'], ['jam','Mi coulda hide from him','I could have hidden from him'],
   ] },
-  { text: `But it's {{pcm}}—{{yo}}, the one I knew. {{de}}; {{he}}. That betrayal hits different, no cap. {{fr}}; {{ha}}.`, sw: [
+  { text: `But it's {{pcm}}—{{yo}}, the one I knew. {{de}}; {{he}}. You were close enough to guide me. {{fr}}; {{ha}}.`, sw: [
     ['pcm','you wey be my equal','you who were my equal'], ['yo','ẹni tí ń tọ́ mi sọ́nà','one who guided me'], ['de','mein vertrauter guter Freund','my trusted good friend'], ['he','ve-attah enosh ke-erki allufi ume-yudai','but you, a man my equal, my companion and acquaintance'], ['fr','mon compagnon bien connu','my well-known companion'], ['ha','abokina na kusa','my close friend'],
   ] },
   { text: `We {{pcm}}; together we {{yo}}. {{de}}—right into God's house, {{he}}. {{ig}}; {{ha}}; {{jam}}; {{es}}.`, sw: [
     ['pcm','dey share sweet counsel','shared sweet counsel'], ['yo','rìn lọ sí ilé Ọlọ́run pọ̀','walked together to God’s house'], ['de','gingen gemeinsam zum Gotteshaus','went together to God’s house'], ['he','asher yachdav namtik sod','we sweetened counsel together'], ['ig','anyị jere n’ụlọ Chineke','we went to God’s house'], ['ha','mun shiga gidan Allah tare','we entered God’s house together'], ['jam','Wi walk together to God house','we walked together to God’s house'], ['es','compartíamos dulce consejo','we shared sweet counsel'],
   ] },
-  { text: `Let death {{pcm}}; let them {{yo}}. {{de}}—evil lives among them and in their homes, {{he}}. This is a hard plea, not a punchline. {{fr}}; {{ig}}; {{jam}}.`, sw: [
+  { text: `Let death {{pcm}}; let them {{yo}}. {{de}}—evil lives among them and in their homes, {{he}}. Let the judgment be sudden. {{fr}}; {{ig}}; {{jam}}.`, sw: [
     ['pcm','grab them all sudden','seize them suddenly'], ['yo','sọ̀kalẹ̀ láàyè sínú ibojì','go down alive into the grave'], ['de','Bosheit wohnt in ihren Häusern','wickedness dwells in their homes'], ['he','yerdu sheol chayyim ki raot bim-guram','let them go down alive to Sheol for evil is in their dwellings'], ['fr','la mort les surprenne','may death surprise them'], ['ig','ihe ọjọọ bi n’etiti ha','evil dwells among them'], ['jam','Evil live inna dem home','evil lives in their homes'],
   ] },
   { text: `Me? I {{pcm}}; the Lord {{yo}}. {{de}}—God is who I call, {{he}}. {{ig}}; {{ha}}; {{jam}}.`, sw: [
     ['pcm','go call upon God','will call upon God'], ['yo','yóò gbà mí là','will save me'], ['de','der Herr wird mich retten','the Lord will save me'], ['he','ani el Elohim ekra va-Adonai yoshi-eni','I will call upon God and the Lord will save me'], ['ig','Onyenwe anyị ga-azọpụta m','the Lord will save me'], ['ha','Ubangiji zai cece ni','the Lord will save me'], ['jam','Mi call pon God','I call upon God'],
   ] },
-  { text: `Evening, morning, noon—I {{pcm}}. {{yo}} and {{de}}; {{he}}. God hears the cry, for real. {{fr}}; {{ha}}; {{sw}}.`, sw: [
+  { text: `Evening, morning, noon—I {{pcm}}. {{yo}} and {{de}}; {{he}}. He will hear my voice. {{fr}}; {{ha}}; {{sw}}.`, sw: [
     ['pcm','dey pray and cry loud','pray and cry aloud'], ['yo','ní àárọ̀ àti ọ̀sán','in morning and at noon'], ['de','am Abend klage ich','in the evening I complain'], ['he','erev va-voker ve-tzohorayim asicha','evening, morning, and noon I complain'], ['fr','il entendra ma voix','he will hear my voice'], ['ha','zai ji muryata','he will hear my voice'], ['sw','atasikia sauti yangu','he will hear my voice'],
   ] },
   { text: `He {{pcm}} from the fight against me; {{yo}}. {{de}}—many were up against me, yet he brought peace, {{he}}. {{ig}}; {{ha}}; {{jam}}.`, sw: [
     ['pcm','don rescue my soul in peace','has rescued my soul in peace'], ['yo','ogun ń bá mi jà','battle was against me'], ['de','viele standen gegen mich','many stood against me'], ['he','padah veshalom nafshi mikrav li','he redeemed my soul in peace from the battle against me'], ['ig','ọtụtụ mmadụ megidere m','many people opposed me'], ['ha','da yawa sun taso mini','many rose against me'], ['jam','God bring mi peace from battle','God brought me peace from battle'],
   ] },
-  { text: `God, who {{pcm}}, will hear and {{yo}}. {{de}}; {{he}}. They won't change, and they don't fear God. Selah. {{fr}}; {{ig}}; {{jam}}.`, sw: [
-    ['pcm','dey reign from long ago','reigns from long ago'], ['yo','máa fìyà jẹ wọ́n','will afflict them'], ['de','sie fürchten Gott nicht','they do not fear God'], ['he','yishma El veya-anem yoshev kedem','God who abides of old will hear and afflict them'], ['fr','ils ne changent jamais','they never change'], ['ig','ha adịghị atụ egwu Chineke','they do not fear God'], ['jam','Dem nah fear God','they do not fear God'],
+  { text: `{{pcm}}; he will hear and {{yo}}. {{de}}; {{he}}. Their ease goes on, and they don't fear God. Selah. {{fr}}; {{ig}}; {{jam}}.`, sw: [
+    ['pcm','God dey from long ago','God has abided from long ago'], ['yo','máa fìyà jẹ wọ́n','will afflict them'], ['de','sie fürchten Gott nicht','they do not fear God'], ['he','yishma El veya-anem yoshev kedem','God who abides of old will hear and afflict them'], ['fr','ils ne subissent aucun revers','they suffer no reversal'], ['ig','ha adịghị atụ egwu Chineke','they do not fear God'], ['jam','Dem nah fear God','they do not fear God'],
   ] },
   { text: `That man {{pcm}} at people who were at peace with him. He {{yo}}; {{de}}. {{he}}—trust got broken by his own hands. {{ig}}; {{ha}}; {{jam}}.`, sw: [
     ['pcm','stretch hand against friends','stretched his hand against friends'], ['yo','ó fọ májẹ̀mú tirẹ̀','he broke his own covenant'], ['de','bricht seinen eigenen Bund','breaks his own covenant'], ['he','shalach yadav bishlomav chilel berito','he stretched out his hands against those at peace with him and broke his covenant'], ['ig','ọ mebiri ọgbụgba ndụ ya','he broke his covenant'], ['ha','ya karya alkawarinsa','he broke his covenant'], ['jam','Him break him own promise','he broke his own promise'],

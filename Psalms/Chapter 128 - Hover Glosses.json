@@ -1,11 +1,6 @@
 {
   "1": [
     [
-      "ashrei kol yere Adonai haholekh bidrachav",
-      "blessed is everyone fearing the LORD and walking his ways",
-      "he"
-    ],
-    [
       "blessed person fear the Lord",
       "blessed is one who reveres the LORD",
       "pcm"
@@ -19,6 +14,11 @@
       "seine Wege wirklich geht",
       "truly walks his ways",
       "de"
+    ],
+    [
+      "ashrei kol yere Adonai haholekh bidrachav",
+      "blessed is everyone fearing the LORD and walking his ways",
+      "he"
     ],
     [
       "marche dans ses voies",
@@ -38,19 +38,19 @@
   ],
   "2": [
     [
-      "yegia kapeikha ki tokhel ashrekha vetov lakh",
-      "you eat the fruit of your hands’ work; happy and well are you",
-      "he"
-    ],
-    [
       "eat food from your work",
       "eat food from your work",
       "pcm"
     ],
     [
-      "iṣẹ́ ọwọ́ tirẹ̀ gan",
+      "iṣẹ́ ọwọ́ tirẹ gan",
       "the work of your own hands",
       "yo"
+    ],
+    [
+      "yegia kapeikha ki tokhel ashrekha vetov lakh",
+      "you eat the fruit of your hands’ work; happy and well are you",
+      "he"
     ],
     [
       "glücklich und wohlauf sein",
@@ -58,8 +58,8 @@
       "de"
     ],
     [
-      "manger le travail de tes mains",
-      "eat from the work of your hands",
+      "manger le fruit du travail de tes mains",
+      "eat the fruit of your hands’ work",
       "fr"
     ],
     [
@@ -75,11 +75,6 @@
   ],
   "3": [
     [
-      "eshtekha kegefen poriyah beyarketei veitekha",
-      "your wife is like a fruitful vine by your house",
-      "he"
-    ],
-    [
       "your wife like fruitful vine",
       "your wife like a fruitful vine",
       "pcm"
@@ -93,6 +88,11 @@
       "Kinder wie junge Olivenbäume",
       "children like young olive trees",
       "de"
+    ],
+    [
+      "eshtekha kegefen poriyah beyarketei veitekha",
+      "your wife is like a fruitful vine by your house",
+      "he"
     ],
     [
       "tes enfants comme jeunes oliviers",
@@ -117,11 +117,6 @@
   ],
   "4": [
     [
-      "hineh ki chen yevorakh gaver yere Adonai",
-      "behold, thus is the person blessed who fears the LORD",
-      "he"
-    ],
-    [
       "God bless person like this",
       "God blesses a person this way",
       "pcm"
@@ -135,6 +130,11 @@
       "den HERRN wirklich fürchtet",
       "truly reveres the LORD",
       "de"
+    ],
+    [
+      "hineh ki chen yevorakh gaver yere Adonai",
+      "behold, thus is the person blessed who fears the LORD",
+      "he"
     ],
     [
       "béni celui qui craint Dieu",
@@ -159,19 +159,19 @@
   ],
   "5": [
     [
-      "yevarekhekha Adonai mitziyon ureeh betuv Yerushalayim",
-      "the LORD bless you from Zion and let you see Jerusalem’s good",
-      "he"
-    ],
-    [
       "Lord bless you from Zion",
       "the LORD blesses you from Zion",
       "pcm"
     ],
     [
-      "Òkè Síónì ibi mímọ́",
-      "Mount Zion, a holy place",
+      "láti Òkè Síónì gan-an",
+      "from Mount Zion itself",
       "yo"
+    ],
+    [
+      "yevarekhekha Adonai mitziyon ureeh betuv Yerushalayim",
+      "the LORD bless you from Zion and let you see Jerusalem’s good",
+      "he"
     ],
     [
       "Jerusalems Wohlergehen täglich sehen",
@@ -191,19 +191,19 @@
   ],
   "6": [
     [
-      "ureeh vanim levaneikha shalom al Yisrael",
-      "see your children’s children and peace upon Israel",
-      "he"
-    ],
-    [
       "you see your grandchildren",
       "you see your grandchildren",
       "pcm"
     ],
     [
-      "àwọn ọmọ ọmọ rẹ̀",
+      "àwọn ọmọ ọmọ rẹ",
       "your children’s children",
       "yo"
+    ],
+    [
+      "ureeh vanim levaneikha shalom al Yisrael",
+      "see your children’s children and peace upon Israel",
+      "he"
     ],
     [
       "Friede sei über Israel",

@@ -8,9 +8,9 @@ const rows = [
     ['pcm','cry call on God','cry out to God'], ['yo','ń ṣe ohun gbogbo fún mi','does all things for me'], ['de','Gott vollendet alles für mich','God accomplishes everything for me'], ['he','ekra le-Elohim elyon la-El gomer alai','I cry to God Most High, to God who fulfills all for me'], ['fr','Dieu agit pour moi','God acts for me'], ['ig','Chineke na-eme ihe niile nye m','God does all things for me'], ['jam','God finish what concern mi','God accomplishes what concerns me'],
   ] },
   { text: `{{pcm}}; he'll save me from the reproach of the one who {{yo}}. Selah. God {{de}}—mercy and truth together, {{he}}. {{fr}}; {{ha}}; {{es}}.`, sw: [
-    ['pcm','Help go come from heaven','help will come from heaven'], ['yo','ń fẹ́ gbé mi mì','wants to swallow me'], ['de','sendet Gnade und Wahrheit','sends mercy and truth'], ['he','yishlach mishamayim veyoshi-eni yishlach Elohim chasdo va-amito','he sends from heaven and saves me; God sends mercy and truth'], ['fr','il me sauvera','he will save me'], ['ha','zai aiko rahamarsa','he will send his mercy'], ['es','su misericordia y verdad','his mercy and truth'],
+    ['pcm','God go send help from heaven','God will send help from heaven'], ['yo','ń fẹ́ gbé mi mì','wants to swallow me'], ['de','sendet Gnade und Wahrheit','sends mercy and truth'], ['he','yishlach mishamayim veyoshi-eni yishlach Elohim chasdo va-amito','he sends from heaven and saves me; God sends mercy and truth'], ['fr','il me sauvera','he will save me'], ['ha','zai aiko rahamarsa','he will send his mercy'], ['es','su misericordia y verdad','his mercy and truth'],
   ] },
-  { text: `My soul {{pcm}}. I'm lying among fiery people; their teeth {{yo}}, their tongue {{de}}. {{he}}—the threat is close, no cap. {{ig}}; {{ha}}; {{jam}}.`, sw: [
+  { text: `My soul {{pcm}}. I'm lying among fiery people; their teeth {{yo}}, their tongue {{de}}. {{he}}—their words cut close. {{ig}}; {{ha}}; {{jam}}.`, sw: [
     ['pcm','dey among fierce lions','is among fierce lions'], ['yo','bí ọ̀kọ̀ àti ọfà ni','are like spears and arrows'], ['de','ist ein scharfes Schwert','is a sharp sword'], ['he','nafshi betokh levaim shinneihem chanit vechitzim','my soul is among lions; their teeth are spears and arrows'], ['ig','ire ha dị ka mma agha','their tongue is like a sword'], ['ha','haƙoransu kamar mashi da kibau','their teeth are like spears and arrows'], ['jam','Dem tongue sharp like sword','their tongue is sharp like a sword'],
   ] },
   { text: `God, {{pcm}} above the heavens; let your glory {{yo}}. {{de}}—over all the earth, {{he}}. {{fr}}; {{ig}}; {{sw}}.`, sw: [
@@ -22,7 +22,7 @@ const rows = [
   { text: `God, my heart {{pcm}}, steady twice over. {{yo}}; {{de}}—I will sing and give praise, {{he}}. {{fr}}; {{ha}}; {{es}}.`, sw: [
     ['pcm','dey fixed firm firm','is firmly fixed'], ['yo','èmi yóò kọrin ìyìn','I will sing praise'], ['de','ich singe und lobe dich','I sing and praise you'], ['he','nakhon libi Elohim nakhon libi ashirah','my heart is firm God, my heart is firm; I will sing'], ['fr','mon cœur est ferme','my heart is firm'], ['ha','zuciyata ta kafu sosai','my heart is firmly fixed'], ['es','cantaré y alabaré','I will sing and praise'],
   ] },
-  { text: `Wake up, my glory! {{pcm}}, psaltery and harp; {{yo}} at daybreak. {{de}}; {{he}}—I myself will wake the dawn. {{ig}}; {{ha}}; {{jam}}.`, sw: [
+  { text: `Wake up, my glory! {{pcm}}, psaltery and harp; {{yo}} at daybreak. {{de}}; {{he}}—I myself will rise early. {{ig}}; {{ha}}; {{jam}}.`, sw: [
     ['pcm','make all di instruments wake','make all the instruments wake'], ['yo','èmi yóò jí ní kùtùkùtù','I will wake early'], ['de','wacht auf Harfe und Psalter','wake up, harp and psaltery'], ['he','urah khevodi urah hanevel vekhinor','awake my glory, awake psaltery and harp'], ['ig','m ga-eteta n’isi ụtụtụ','I will wake early in the morning'], ['ha','zan farka da sassafe','I will wake at dawn'], ['jam','Mi wake up early early','I wake up very early'],
   ] },
   { text: `Lord, I'll {{pcm}} among peoples and {{yo}} among nations. {{de}}—your praise crosses borders, {{he}}. {{fr}}; {{ig}}; {{sw}}.`, sw: [

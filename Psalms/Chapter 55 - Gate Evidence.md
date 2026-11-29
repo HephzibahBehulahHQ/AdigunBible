@@ -10,3 +10,9 @@ Status: **provisional local draft**; no reader or Git edits. Source: existing `P
 - Source-meaning spot check: distressed prayer and enemy oppression (1–5); desired flight and escape (6–8); city violence, evil, and deceit (9–11); betrayal by an intimate companion (12–14); judgment prayer, trust, and daily cries (15–19); broken covenant and treacherous speech (20–21); burden-bearing counsel and final trust amid judgment (22–23).
 - Verses 4, 21, and 22 were revised for grammatical code-switch flow after source spot review; compiler, audit, and matcher were rerun.
 - Manual review remains for the psalm's anguish and betrayal without invented levity, the exact interpretation of verse 19's “no changes,” unforced switch flow, Hebrew and other language accuracy, gloss precision, and full Scripture meaning. **Do not mark release-ready.**
+
+## Current local editorial pass
+
+- Read all 23 saved source verses against the emoji-stripped draft. Removed trivializing and editorial side comments from verses 4, 5, 13, 15, and 17; corrected the city imagery in verses 9–10. Verse 19 no longer states that the people *refuse to change*; the new phrase treats the source's “no changes” as no reversal of their ease. That interpretation still needs independent theological review.
+- Regenerated and compiled: 23/23 ordered verses and 161/161 reader-matched glosses. Strict voice audit has no hard structural failures but flags 22 verses for no main-prose cue. Stacked multilingual restatements still need a deeper spoken-voice pass.
+- Native-language review, full editorial/meaning approval, current reader rendering and actual hover inspection remain **pending**. This local draft is not release approved.

@@ -16,9 +16,14 @@
       "de"
     ],
     [
-      "Adonai malakh geut lavesh oz hitazzar af tikon tevel",
-      "the LORD reigns clothed in majesty and strength; the world stands firm",
-      "he"
+      "duniya ta tabbata daram",
+      "the world stands firm",
+      "ha"
+    ],
+    [
+      "Di world nah move",
+      "the world does not move",
+      "jam"
     ],
     [
       "le Seigneur règne en majesté",
@@ -31,14 +36,9 @@
       "ig"
     ],
     [
-      "duniya ta tabbata daram",
-      "the world stands firm",
-      "ha"
-    ],
-    [
-      "Di world nah move",
-      "the world does not move",
-      "jam"
+      "Adonai malakh geut lavesh oz hitazzar af tikon tevel",
+      "the LORD reigns clothed in majesty and strength; the world stands firm",
+      "he"
     ]
   ],
   "2": [
@@ -56,11 +56,6 @@
       "dein Thron steht seit jeher",
       "your throne stands from of old",
       "de"
-    ],
-    [
-      "nakhon kisekha meaz meolam atah",
-      "your throne is established from old; you are from everlasting",
-      "he"
     ],
     [
       "tu es depuis toujours",
@@ -81,6 +76,11 @@
       "Yuh throne deh from long time",
       "your throne is from long ago",
       "jam"
+    ],
+    [
+      "nakhon kisekha meaz meolam atah",
+      "your throne is established from old; you are from everlasting",
+      "he"
     ]
   ],
   "3": [
@@ -98,11 +98,6 @@
       "die Fluten heben Wellen",
       "the floods lift waves",
       "de"
-    ],
-    [
-      "naseu neharot Adonai naseu neharot kolam yisu neharot dokhyam",
-      "the floods lift up LORD, lift their voice and waves",
-      "he"
     ],
     [
       "les fleuves élèvent leur voix",
@@ -123,6 +118,11 @@
       "Floods lift up dem waves",
       "floods lift up their waves",
       "jam"
+    ],
+    [
+      "naseu neharot Adonai naseu neharot kolam yisu neharot dokhyam",
+      "the floods lift up LORD, lift their voice and waves",
+      "he"
     ]
   ],
   "4": [
@@ -140,11 +140,6 @@
       "mächtiger als die Meereswogen",
       "mightier than the sea waves",
       "de"
-    ],
-    [
-      "mikolot mayim rabbim addirim mishberei yam addir bamarom Adonai",
-      "the LORD on high is mightier than the noise of many waters and sea waves",
-      "he"
     ],
     [
       "plus puissant que les flots",
@@ -165,6 +160,11 @@
       "Lord stronger dan sea noise",
       "the LORD is stronger than sea noise",
       "jam"
+    ],
+    [
+      "mikolot mayim rabbim addirim mishberei yam addir bamarom Adonai",
+      "the LORD on high is mightier than the noise of many waters and sea waves",
+      "he"
     ]
   ],
   "5": [
@@ -184,11 +184,6 @@
       "de"
     ],
     [
-      "edoteikha neemnu meod leveitekha naavah kodesh Adonai leorekh yamim",
-      "your testimonies are very sure; holiness befits your house LORD forever",
-      "he"
-    ],
-    [
       "la santidad conviene a tu casa",
       "holiness befits your house",
       "es"
@@ -197,6 +192,11 @@
       "ushuhuda wako ni thabiti",
       "your testimonies are sure",
       "sw"
+    ],
+    [
+      "edoteikha neemnu meod leveitekha naavah kodesh Adonai leorekh yamim",
+      "your testimonies are very sure; holiness befits your house LORD forever",
+      "he"
     ]
   ]
 }

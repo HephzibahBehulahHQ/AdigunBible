@@ -9,3 +9,9 @@ Status: **provisional local draft**; no reader or Git edits. Source: existing `P
 - Reader token matcher: 84/84 glosses matched draft tokens. Actual reader integration, hover rendering, navigation, and visual checks are **pending**.
 - Source-meaning spot check: casting off, earthquake, hard experience, and the banner (1–4); plea for beloved deliverance (5); holy speech naming Shechem, Succoth, Gilead, Manasseh, Ephraim, Judah, Moab, Edom, and Philistia (6–8); appeal for entry into Edom and acknowledgement of army abandonment (9–10); human help's futility and God's victory (11–12).
 - Manual review is especially needed for speaker attribution and the exact Hebrew sense of the holy oracle in verses 6–8, plus unforced switch flow, Hebrew and other language accuracy, gloss precision, and full Scripture meaning. **Do not mark release-ready.**
+
+## Current local editorial pass
+
+- Read all 12 saved source verses against the emoji-stripped draft. The sequence of the holy oracle, place names, army plea, and final trust is represented, but the speaker and Philistia line in verses 6–8 still need a source-language check before editorial approval. I made no wording change where that ambiguity could be worsened.
+- Rechecked the existing local candidate: 12/12 ordered verses and 84/84 gloss matches. Strict audit has no hard structural failures but flags all 12 verses for no main-prose cue. Formulaic multilingual restatement still blocks full spoken-voice approval.
+- Independent native-language/theological review, current reader rendering and actual hover inspection remain **pending**. No release approval is claimed.

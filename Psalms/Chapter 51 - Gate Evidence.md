@@ -11,3 +11,14 @@ Status: **provisional draft; editorial and visual gates pending**. Source: exist
 - Verse 11 correction: the Pidgin petition now explicitly says **do not** cast me away, matching the source; compiler and reader token checks were rerun after this edit.
 - Independent source review identified and corrected verse 12's unclear source of the willing spirit, verse 16's softened claim about burnt offerings, and verse 19's missing whole burnt offering and invented closing petition. A separate switch/gloss review corrected concrete Hebrew, Yoruba, German, and Pidgin wording in verses 2, 6, 7, 12, 17, 18, and 19. Hausa hyssop spelling was updated; the Igbo bloodguilt phrase in verse 14 still needs native review.
 - Pending editorial review: preserve the serious confession and God's justice in verse 4, avoid implying blame of the mother in verse 5, check “free/willing spirit” in verse 12, bloodguilt in verse 14, and the relationship of verses 16–17 to the later accepted offerings in verse 19. Hebrew transliteration, all switched-language grammar, contextual glosses, word-choice tone, and full line-by-line Scripture meaning require human review. **Do not mark this chapter release-ready.**
+
+## Current local editorial pass
+
+- Read the 19 saved source verses against the emoji-stripped draft. Revised verses 1, 7, 8, 17, and 18 to remove trivializing tags or invented imagery while preserving the confession, hyssop cleansing, broken bones, contrition, and petition for Zion.
+- Regenerated and compiled: 19/19 verses and 94/94 reader-matched hover glosses. Strict structural voice audit passes hard flags, but flags all 19 verses for no main-prose vocabulary cue. Several multilingual clauses still repeat the same thought; spoken whole-verse voice remains **pending** rather than approved.
+- Native-language review, deeper theological comparison, current-reader rendering, and actual mouse-hover inspection remain **pending**. The prior published batch is not evidence that these local edits render correctly.
+
+## Stricter source/voice follow-up, 29 November 2026
+
+- Read all 19 saved source verses against emoji-stripped prose and glosses. Verse 18's Yoruba and German “rebuild” asserted a prior destroyed-wall condition not in the saved wording; both now say “build” and match their contextual hover glosses. The confession and the transition from broken spirit to accepted righteous offerings remain in source order.
+- Regenerated 19/19 verses and 94/94 reader-matched hover phrases. Strict audit has zero hard failures but 19 main-prose cue advisories. Repeated translated clauses and the full spoken voice, difficult bloodguilt/free-spirit meaning, native-language, actual hover/navigation, and visual rendering remain open.

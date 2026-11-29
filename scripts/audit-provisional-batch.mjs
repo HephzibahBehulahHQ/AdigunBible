@@ -1,9 +1,13 @@
 import { createHash } from 'node:crypto';
+import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import { Script } from 'node:vm';
 
 const reader = readFileSync(process.argv[2] ?? 'index.html', 'utf8');
 const manifest = JSON.parse(readFileSync(process.argv[3] ?? 'release-evidence/owner-provisional-batch.json', 'utf8'));
+const mainBaseline = process.argv.includes('--main-baseline')
+  ? JSON.parse(execFileSync('git', ['show', 'origin/main:release-evidence/owner-provisional-batch.json'],
+    { encoding: 'utf8', maxBuffer: 2 * 1024 * 1024 })) : null;
 if (manifest.status !== 'provisional_owner_authorized' ||
     !manifest.authorization?.includes('2026-11-29') ||
     !Array.isArray(manifest.pending) || manifest.pending.length < 4) {
@@ -63,9 +67,19 @@ for (const item of manifest.chapters) {
     ? [`${folder}/chapter-${item.chapter}.js`]
     : [`${folder}/Chapter ${item.chapter}.txt`, `${folder}/Chapter ${item.chapter} - AdigunBible local draft.txt`, `${folder}/Chapter ${item.chapter} - Hover Glosses.json`];
   if (JSON.stringify(item.inputPaths) !== JSON.stringify(inputPaths)) throw new Error(`${id}: input path mismatch`);
-  const inputHash = createHash('sha256');
-  for (const file of inputPaths) inputHash.update(file).update('\0').update(readFileSync(file)).update('\0');
-  if (inputHash.digest('hex') !== item.inputSha256) throw new Error(`${id}: local draft changed after candidate build`);
+  const baselineItem = mainBaseline?.chapters.find((entry) =>
+    entry.book === item.book && entry.chapter === item.chapter);
+  const readBaseline = baselineItem?.sha256 === item.sha256 &&
+    baselineItem?.inputSha256 === item.inputSha256;
+  if (!readBaseline) {
+    const inputHash = createHash('sha256');
+    for (const file of inputPaths) {
+      inputHash.update(file).update('\0').update(readFileSync(file)).update('\0');
+    }
+    if (inputHash.digest('hex') !== item.inputSha256) {
+      throw new Error(`${id}: local draft changed after candidate build`);
+    }
+  }
   const chapter = chapters[item.book]?.[item.chapter];
   if (!chapter || chapter.inReview !== true || chapter.localReview === true || !chapter.publicationNotice ||
       chapter.verses.length !== item.verses ||

@@ -1,7 +1,7 @@
 import { writePsalmsDraft } from './draft-local-psalms-common.mjs';
 
 const rows = [
-  { text: `God, I'm here with no cover story: {{pcm}}. {{yo}}; {{de}}. {{he}}—please wipe my rebellion clean, for real. {{fr}}.`, sw: [
+  { text: `God, no cover story from me: {{pcm}}. {{he}}; {{yo}}. {{de}}, {{fr}}—wipe this rebellion away.`, sw: [
     ['pcm','abeg show me your mercy','please show me your mercy'], ['yo','àánú rẹ pọ̀ ju ẹ̀ṣẹ̀ mi lọ','your compassion exceeds my sin'], ['de','tilg meine Übertretungen aus','blot out my transgressions'], ['he','chaneni Elohim kechasdekha kerov rachamekha','be gracious to me God according to your mercy and compassion'], ['fr','efface mes fautes par ta bonté','erase my faults through your kindness'],
   ] },
   { text: `Don't just rinse the surface—{{pcm}}. {{yo}}; {{de}}. {{he}}—God, wash the wrong right out of me. {{ig}}.`, sw: [
@@ -19,10 +19,10 @@ const rows = [
   { text: `You want truth where nobody else can see—{{pcm}}. {{yo}}; {{de}}. {{he}}—teach wisdom in that hidden place, God. {{ig}}.`, sw: [
     ['pcm','truth for inside my heart','truth within my heart'], ['yo','ìwọ fẹ́ òtítọ́ nínú mi','you desire truth within me'], ['de','lehre mich Weisheit im Verborgenen','teach me wisdom in the hidden place'], ['he','hen emet chafatzta vatuchot uvesatum chokhmah todieni','behold you desire truth inwardly and make me know wisdom secretly'], ['ig','kuziri m amamihe n’ime','teach me wisdom within'],
   ] },
-  { text: `God, {{pcm}}; {{yo}}. {{de}}—wash me until even snow looks dim beside me, {{he}}. {{ha}}.`, sw: [
+  { text: `God, {{pcm}}; {{yo}}. {{de}}—clean through and through. {{he}}; {{ha}}. Whiter than snow: that's my plea.`, sw: [
     ['pcm','clean me with hyssop now','clean me with hyssop now'], ['yo','wẹ̀ mí kí n funfun ju yìnyín lọ','wash me so I am whiter than snow'], ['de','wasch mich weißer als Schnee','wash me whiter than snow'], ['he','techataeni beezov veetahar techabbeseni umisheleg albin','purge me with hyssop and I will be clean; wash me whiter than snow'], ['ha','ka tsarkake ni da hizzob','purify me with hyssop'],
   ] },
-  { text: `Let me hear joy again—{{pcm}}. {{yo}}; {{de}}. {{he}}—let even the crushed parts celebrate, for real. {{jam}}.`, sw: [
+  { text: `Let joy reach me again—{{pcm}}. Even {{yo}}; {{de}}. {{he}}. {{jam}}. Let the bones you broke rejoice.`, sw: [
     ['pcm','make me hear happy sound','make me hear joyful sounds'], ['yo','egungun tí o fọ́ yọ̀','the bones you broke rejoice'], ['de','lass meine zerschlagenen Knochen jubeln','let my crushed bones rejoice'], ['he','tashmieni sason vesimchah tagelnah atzamot dikhita','make me hear joy and gladness; let the bones you crushed rejoice'], ['jam','Mek mi hear joy again','make me hear joy again'],
   ] },
   { text: `God, please turn away from the record of my sin: {{pcm}}. {{yo}}; {{de}}, {{he}}—erase every wrong I brought here. {{fr}}.`, sw: [
@@ -49,11 +49,11 @@ const rows = [
   { text: `If sacrifice was what you wanted, {{pcm}}. But {{yo}}; {{de}}. {{he}}—you take no delight in burnt offerings. {{jam}}.`, sw: [
     ['pcm','I for bring am quick','I would bring it readily'], ['yo','ìwọ kò fẹ́ ẹbọ sísun','you do not desire burnt offerings'], ['de','an Brandopfern hast du keine Freude','you take no delight in burnt offerings'], ['he','ki lo tachpotz zevach veetenah olah lo tirtzeh','for you do not desire sacrifice or I would give; burnt offering you do not delight in'], ['jam','Yuh nuh want burnt offering','you do not want burnt offering'],
   ] },
-  { text: `What reaches you, God, is {{pcm}}—a spirit broken open, {{yo}}. {{de}}; {{he}}. You won't reject a heart crushed by repentance. {{es}}.`, sw: [
+  { text: `God, here's the offering: {{pcm}}. {{yo}}—{{de}}; {{he}}. You won't turn away a heart broken by repentance. {{es}}.`, sw: [
     ['pcm','na my broken spirit be di offering','my broken spirit is the offering'], ['yo','ọkàn tí ó ronú pìwàdà','a heart that repents deeply'], ['de','ein zerbrochenes reumütiges Herz','a broken repentant heart'], ['he','zivchei Elohim ruach nishbarah lev nishbar venidkeh','God’s sacrifices are a broken spirit and a broken contrite heart'], ['es','no desprecias un corazón arrepentido','you do not despise a repentant heart'],
   ] },
-  { text: `Turn your good pleasure toward Zion—{{pcm}}. {{yo}}; {{de}}. {{he}}—build Jerusalem's walls again, God. {{sw}}.`, sw: [
-    ['pcm','do good for Zion now','do good for Zion now'], ['yo','kọ́ odi Jerúsálẹ́mù padà','rebuild the walls of Jerusalem'], ['de','baue Jerusalems Mauern wieder auf','rebuild Jerusalem’s walls'], ['he','heitivah birtzonekha et Tziyon tivneh chomot Yerushalayim','do good in your favor to Zion; build the walls of Jerusalem'], ['sw','jenga kuta za Yerusalemu','build the walls of Jerusalem'],
+  { text: `God, turn your favor toward Zion: {{pcm}}. {{yo}}; {{de}}. {{he}}—build Jerusalem's walls. {{sw}}.`, sw: [
+    ['pcm','do good for Zion now','do good for Zion now'], ['yo','kọ́ àwọn odi Jerúsálẹ́mù','build the walls of Jerusalem'], ['de','baue Jerusalems Mauern auf','build Jerusalem’s walls'], ['he','heitivah birtzonekha et Tziyon tivneh chomot Yerushalayim','do good in your favor to Zion; build the walls of Jerusalem'], ['sw','jenga kuta za Yerusalemu','build the walls of Jerusalem'],
   ] },
   { text: `Then righteous sacrifices will please you—{{pcm}}. The burnt offering and the whole burnt offering: {{yo}}; {{de}}. {{he}}. Bulls will be offered on your altar.`, sw: [
     ['pcm','right sacrifices go please you','righteous sacrifices will please you'], ['yo','ẹbọ sísun pẹ̀lú ẹbọ pípé','burnt offering and whole offering'], ['de','Stiere werden auf deinem Altar geopfert','bulls are offered on your altar'], ['he','az tachpotz zivchei tzedek olah vechalil yaalu farim','then you delight in righteous sacrifices, burnt and whole offerings; bulls are offered'],

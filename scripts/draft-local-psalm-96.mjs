@@ -4,9 +4,9 @@ const rows = [
   row(`New song alert, fam: {{pcm}}. {{yo}}—{{de}}. Every corner of the earth, bring your voice to the LORD; {{he}}. {{fr}}; {{es}}.`,
     ['make whole earth sing new song','let all the earth sing a new song'], ['ẹ kọ orin tuntun sí Olúwa','sing a new song to the LORD'], ['die ganze Erde singt dem HERRN','the whole earth sings to the LORD'], ['shiru laAdonai shir chadash shiru laAdonai kol haaretz','sing a new song to the LORD; sing to the LORD all the earth'], [['fr','chantez un chant nouveau','sing a new song'], ['es','toda la tierra cante','let all the earth sing']]),
   row(`Keep the praise on repeat, day after day, fam: {{pcm}}; {{yo}}. {{de}}—{{he}}. Bless his name, tell the world how he saves. {{ig}}.`,
-    ['sing God name tell rescue every day','sing the name of God and tell of his rescue daily'], ['ẹ yin orúkọ rẹ lójoojúmọ́','praise his name every day'], ['verkündet täglich sein Heil','proclaim his salvation daily'], ['shiru laAdonai barekhu shemo bassru miyom leyom yeshuato','sing to the LORD, bless his name, announce his salvation daily'], [['ig','kwusaa nzọpụta ya kwa ụbọchị','proclaim his salvation every day']]),
+    ['sing God name tell rescue every day','sing the name of God and tell of his rescue daily'], ['ẹ yin orúkọ rẹ̀ lójoojúmọ́','praise his name every day'], ['verkündet täglich sein Heil','proclaim his salvation daily'], ['shiru laAdonai barekhu shemo bassru miyom leyom yeshuato','sing to the LORD, bless his name, announce his salvation daily'], [['ig','kwusaa nzọpụta ya kwa ụbọchị','proclaim his salvation every day']]),
   row(`Tell every nation what his glory looks like: {{pcm}}; {{yo}}. {{de}}—{{he}}. His wonders are for all peoples to hear, no cap. {{ha}}.`,
-    ['tell nations God glory and wonders','tell nations the glory and wonders of God'], ['ẹ kéde ògo rẹ láàrin àwọn orílẹ̀-èdè','declare his glory among nations'], ['seine Wunder unter allen Völkern','his wonders among all peoples'], ['sapperu vaggoyim kevodo bekhol haammim nifleotav','declare his glory among the nations and his wonders among all peoples'], [['ha','ku faɗi ɗaukakarsa ga alummomi','tell his glory to the nations']]),
+    ['tell nations God glory and wonders','tell nations the glory and wonders of God'], ['ẹ kéde ògo rẹ̀ láàrin àwọn orílẹ̀-èdè','declare his glory among nations'], ['seine Wunder unter allen Völkern','his wonders among all peoples'], ['sapperu vaggoyim kevodo bekhol haammim nifleotav','declare his glory among the nations and his wonders among all peoples'], [['ha','ku faɗi ɗaukakarsa ga alummomi','tell his glory to the nations']]),
   row(`The LORD is great—praise him big time: {{pcm}}. {{yo}}; {{de}}—{{he}}. Stand in awe of him above every god. {{jam}}; {{ha}}.`,
     ['God big pass all gods fear am','God is greater than all gods; fear him'], ['Olúwa tóbi ó yẹ fún ìyìn púpọ̀','the LORD is great and worthy of great praise'], ['ehrfurcht über allen Göttern','awe above all gods'], ['ki gadol Adonai umehullal meod nora hu al kol elohim','the LORD is great and much praised, feared above all gods'], [['jam','Him great praise him plenty','he is great, praise him greatly'], ['ha','Ubangiji mai girma ne','the LORD is great']]),
   row(`Those nations' gods? Empty idols, let's be real: {{pcm}}. {{yo}}—{{de}}. The LORD, though, made the heavens; {{he}}. {{fr}}.`,
@@ -16,7 +16,7 @@ const rows = [
   row(`Every family of the nations, bring it to the LORD: {{pcm}}; {{yo}}. {{de}}—{{he}}. Give him the glory and the strength that are his, for real. {{ha}}.`,
     ['all people give God glory and strength','all peoples give God glory and strength'], ['ẹ̀yin ìdílé àwọn orílẹ̀-èdè ẹ fi ògo fún Olúwa','families of nations, give glory to the LORD'], ['gebt dem HERRN Ehre und Macht','give the LORD glory and strength'], ['havu laAdonai mishpechot ammim havu laAdonai kavod vaoz','families of peoples, give the LORD glory and strength'], [['ha','ku ba Ubangiji ɗaukaka da ƙarfi','give the LORD glory and strength']]),
   row(`Give his name the honour it deserves, fam: {{pcm}}. {{yo}}; {{de}}—{{he}}. Bring an offering right into his courts. {{jam}}.`,
-    ['bring offering enter God court','bring an offering and enter the courts of God'], ['ẹ mú ọrẹ wá sí àgbàlá rẹ','bring an offering into his courts'], ['gebt seinem Namen die Ehre','give his name the glory'], ['havu laAdonai kevod shemo seu minchah uvo u lechatzrotav','give the LORD the glory due his name; bring an offering into his courts'], [['jam','Bring gift an enter him court','bring an offering and enter his courts']]),
+    ['bring offering enter God court','bring an offering and enter the courts of God'], ['ẹ mú ọrẹ wá sí àgbàlá rẹ̀','bring an offering into his courts'], ['gebt seinem Namen die Ehre','give his name the glory'], ['havu laAdonai kevod shemo seu minchah uvo u lechatzrotav','give the LORD the glory due his name; bring an offering into his courts'], [['jam','Bring gift an enter him court','bring an offering and enter his courts']]),
   row(`Fam, the whole earth is invited to bow before the LORD in the beauty of holiness: {{pcm}}; {{yo}}. {{de}}—{{he}}. Let that reverent trembling be real. {{fr}}.`,
     ['worship God in holy beauty tremble','worship God in holy beauty and tremble'], ['ẹ tẹríba ní ẹwà mímọ́','bow in holy beauty'], ['die ganze Erde erbebt vor ihm','the whole earth trembles before him'], ['hishtachavu laAdonai behadrat kodesh chilu mipanav kol haaretz','worship the LORD in holy beauty; tremble before him, all the earth'], [['fr','tremblez devant lui tous','all of you tremble before him']]),
   row(`Take this headline to the nations: “The LORD reigns,” no cap. {{pcm}}; {{yo}}. {{de}}—{{he}}. The world stands firm, and he judges peoples with justice. {{ig}}; {{sw}}.`,
@@ -28,4 +28,21 @@ const rows = [
   row(`Why the celebration? The LORD is coming—yes, coming to judge the earth, for real: {{pcm}}. {{yo}}; {{de}}—{{he}}. He judges the world with righteousness and the peoples with his truth. {{fr}}; {{ig}}.`,
     ['God dey come judge world right','God is coming to judge the world righteously'], ['Olúwa ń bọ̀ láti dá ayé lẹ́jọ́','the LORD is coming to judge the earth'], ['er richtet die Völker in Treue','he judges the peoples with faithfulness'], ['ki va ki va lishpot haaretz yishpot tevel betzedek veammim beemunato','he comes to judge the earth, the world in righteousness and the peoples in faithfulness'], [['fr','il jugera le monde avec justice','he will judge the world with righteousness'], ['ig','ọ ga-ekpe ụwa ikpe n’ezi omume','he will judge the world righteously']]),
 ];
+
+const voice = [
+  `Earth, bring the Lord a song you haven't sung before—{{pcm}}! {{yo}}; {{de}}; {{fr}}; {{es}}. {{he}}.`,
+  `Sing to him, bless his name, and pass on the news of his rescue every day: {{pcm}}; {{yo}}; {{de}}; {{ig}}. {{he}}.`,
+  `Tell the nations about his glory, and let every people hear about his wonders—{{pcm}}. {{yo}}; {{de}}; {{ha}}. {{he}}.`,
+  `The Lord is great enough for our highest praise, {{yo}}; awe belongs to him above every god, {{pcm}}. {{de}}; {{jam}}; {{ha}}. {{he}}.`,
+  `The nations' gods are idols, {{pcm}}; the Lord made the heavens. {{yo}}; {{de}}; {{fr}}. {{he}}.`,
+  `Honour and majesty stand before him, {{yo}}; strength and beauty fill his sanctuary, {{pcm}}. {{de}}; {{ig}}. {{he}}.`,
+  `Families of every nation, give the Lord the glory and strength that belong to him—{{pcm}}. {{yo}}; {{de}}; {{ha}}. {{he}}.`,
+  `Give his name the glory it's due; {{pcm}}. Come into his courts with a gift, {{yo}}; {{de}}; {{jam}}. {{he}}.`,
+  `Worship the Lord in holy splendour, {{yo}}; all the earth should tremble before him, {{pcm}}. {{de}}; {{fr}}. {{he}}.`,
+  `Tell the nations plainly: “The Lord reigns.” {{pcm}}; the world stands firm, and he judges peoples fairly, {{yo}}. {{de}}; {{ig}}; {{sw}}. {{he}}.`,
+  `Let the heavens celebrate and the earth be glad—{{pcm}}. Sea, let all that's in you roar, {{yo}}; {{de}}; {{ha}}; {{jam}}. {{he}}.`,
+  `Fields, let everything growing in you rejoice, {{pcm}}; then let the forest trees join in, {{yo}}. {{de}}; {{jam}}. {{he}}.`,
+  `Before the Lord, because he is coming—coming to judge the earth, {{pcm}}. He will judge the world with righteousness and its peoples with truth, {{yo}}; {{de}}; {{fr}}; {{ig}}. {{he}}.`,
+];
+for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
 writePsalmsDraft(96, rows, 'saved bible.zip Psalm 96 (13 verses)');

@@ -8,3 +8,10 @@ Status: **draft; do not mark editorially complete**. Independent voice, language
 - Reader data verifier: eight source/draft verses in order; 50 reader-matched glosses; per-verse Pidgin/Yoruba/German/Hebrew minimums pass. Chapter totals: `pcm=8`, `yo=8`, `de=8`, `he=8`, `fr=4`, `ig=4`, `ha=4`, `jam=4`, `es=1`, `sw=1`.
 - Source meaning review still needed for the singer's cry, high rock, shelter, tent and wings, vows and inheritance, long life for the king, mercy and truth, and daily praise. Native-language review remains pending.
 - No HTML candidate was supplied: reader navigation, actual hover behavior, and visual rendering remain pending. This chapter has not passed the release gate.
+
+## Current local editorial pass
+
+- Read all eight saved source verses against the emoji-stripped draft. Removed repeated casual tags that flattened the prayer and corrected the Hebrew/gloss of verse 1. In verse 5, Pidgin and Yoruba now state that God **has heard** the vows.
+- Checked Yoruba `rẹ̀` by context: verse 4's “your wings” and verse 8's “your name” now use second-person `rẹ`; verse 6's “his years” keeps third-person `rẹ̀`. The `rẹ̀` in verse 2 is part of a verb phrase, not a possessive.
+- Regenerated and compiled: 8/8 verses and 50/50 hover gloss matches. Strict audit has no hard structural failures but flags all eight verses for no main-prose cue. The removed tags expose remaining formulaic multilingual restatement; full original spoken-voice approval remains **pending**.
+- Independent native-language/theological review, current reader rendering and mouse-hover inspection remain **pending**. This is not release approval.

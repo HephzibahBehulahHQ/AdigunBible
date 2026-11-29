@@ -16,11 +16,6 @@
       "de"
     ],
     [
-      "hariu laAdonai kol haaretz",
-      "shout for joy to the LORD, all the earth",
-      "he"
-    ],
-    [
       "toute la terre crie de joie",
       "all the earth shouts for joy",
       "fr"
@@ -44,6 +39,11 @@
       "toda la tierra cante alegre",
       "all the earth sings joyfully",
       "es"
+    ],
+    [
+      "hariu laAdonai kol haaretz",
+      "shout for joy to the LORD, all the earth",
+      "he"
     ]
   ],
   "2": [
@@ -61,11 +61,6 @@
       "kommt singend vor sein Angesicht",
       "come singing before his presence",
       "de"
-    ],
-    [
-      "ivdu et Adonai besimchah bou lefanav birnanah",
-      "serve the LORD with gladness; come before him singing",
-      "he"
     ],
     [
       "servez le Seigneur dans la joie",
@@ -86,6 +81,11 @@
       "Serve him wid gladness an song",
       "serve him with gladness and song",
       "jam"
+    ],
+    [
+      "ivdu et Adonai besimchah bou lefanav birnanah",
+      "serve the LORD with gladness; come before him singing",
+      "he"
     ]
   ],
   "3": [
@@ -95,7 +95,7 @@
       "pcm"
     ],
     [
-      "àwa ni ènìyàn rẹ àti àgùntàn rẹ",
+      "àwa ni ènìyàn rẹ̀ àti àgùntàn rẹ̀",
       "we are his people and his sheep",
       "yo"
     ],
@@ -103,11 +103,6 @@
       "er allein ist Gott und unser Schöpfer",
       "he alone is God and our creator",
       "de"
-    ],
-    [
-      "deu ki Adonai hu Elohim hu asanu velo anachnu ammo vetzon marito",
-      "know that the LORD is God; he made us, not ourselves; we are his people and sheep",
-      "he"
     ],
     [
       "nous sommes son peuple",
@@ -128,6 +123,11 @@
       "Him mek wi wi belong fi him",
       "he made us and we belong to him",
       "jam"
+    ],
+    [
+      "deu ki Adonai hu Elohim hu asanu velo anachnu ammo vetzon marito",
+      "know that the LORD is God; he made us, not ourselves; we are his people and sheep",
+      "he"
     ]
   ],
   "4": [
@@ -137,7 +137,7 @@
       "pcm"
     ],
     [
-      "ẹ wọ àgbàlá rẹ pẹ̀lú ìyìn",
+      "ẹ wọ àgbàlá rẹ̀ pẹ̀lú ìyìn",
       "enter his courts with praise",
       "yo"
     ],
@@ -145,11 +145,6 @@
       "dankt ihm und segnet seinen Namen",
       "thank him and bless his name",
       "de"
-    ],
-    [
-      "bou she arav betodah chatzerotav bitehillah hodu lo barekhu shemo",
-      "enter his gates with thanksgiving and courts with praise; thank and bless him",
-      "he"
     ],
     [
       "entrez dans ses portes avec reconnaissance",
@@ -170,6 +165,11 @@
       "Come in wid thanks an praise",
       "come in with thanks and praise",
       "jam"
+    ],
+    [
+      "bou she arav betodah chatzerotav bitehillah hodu lo barekhu shemo",
+      "enter his gates with thanksgiving and courts with praise; thank and bless him",
+      "he"
     ]
   ],
   "5": [
@@ -179,7 +179,7 @@
       "pcm"
     ],
     [
-      "àánú rẹ wà títí láé",
+      "àánú rẹ̀ wà títí láé",
       "his mercy lasts forever",
       "yo"
     ],
@@ -187,11 +187,6 @@
       "seine Treue gilt jeder Generation",
       "his faithfulness reaches every generation",
       "de"
-    ],
-    [
-      "ki tov Adonai leolam chasdo vead dor vador emunato",
-      "the LORD is good; his mercy forever and faithfulness to all generations",
-      "he"
     ],
     [
       "sa bonté dure toujours",
@@ -217,6 +212,11 @@
       "uaminifu wake kwa vizazi vyote",
       "his faithfulness is to all generations",
       "sw"
+    ],
+    [
+      "ki tov Adonai leolam chasdo vead dor vador emunato",
+      "the LORD is good; his mercy forever and faithfulness to all generations",
+      "he"
     ]
   ]
 }

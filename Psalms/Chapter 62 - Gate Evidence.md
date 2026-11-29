@@ -8,3 +8,9 @@ Status: **draft; do not mark editorially complete**. Independent voice, language
 - Reader data verifier: twelve source/draft verses in order; 66 reader-matched glosses; per-verse Pidgin/Yoruba/German/Hebrew minimums pass. Chapter totals: `pcm=12`, `yo=12`, `de=12`, `he=12`, `fr=4`, `ig=4`, `ha=4`, `jam=4`, `es=1`, `sw=1`.
 - Source meaning review still needed for the repeated rock/refuge refrain, the enemies' threat, outward blessing with inward curse, the status/scale image, warnings against oppression and riches, and power, mercy, and judgment belonging to God. Native-language review remains pending.
 - No HTML candidate was supplied: reader navigation, actual hover behavior, and visual rendering remain pending. This chapter has not passed the release gate.
+
+## Current local editorial pass
+
+- Read all 12 saved source verses against the emoji-stripped draft. Verse 3's awkward repeated “this man/one man” became a direct address with a matching Pidgin gloss. Removed an invented smile in verse 4, the unsupported worth claim in verse 9, and a human-voice contrast not in verse 11.
+- Regenerated and compiled: 12/12 ordered verses and 66/66 hover gloss matches. Strict audit has no hard structural failures and flags four verses for no main-prose cue; its cue count is not final whole-verse voice approval. Multilingual restatement remains visible.
+- Independent native-language and theological review, current reader rendering and actual mouse-hover inspection remain **pending**. This local draft is not release approved.

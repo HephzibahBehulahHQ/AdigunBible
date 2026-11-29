@@ -1,11 +1,6 @@
 {
   "1": [
     [
-      "rabat tzeraruni mineurai yomar na Yisrael",
-      "often they afflicted me from youth; let Israel say",
-      "he"
-    ],
-    [
       "dem afflict me plenty times",
       "they afflicted me many times",
       "pcm"
@@ -19,6 +14,11 @@
       "Israel soll es sagen",
       "let Israel say it",
       "de"
+    ],
+    [
+      "rabat tzeraruni mineurai yomar na Yisrael",
+      "often they afflicted me from youth; let Israel say",
+      "he"
     ],
     [
       "ils m ont souvent opprimé",
@@ -38,11 +38,6 @@
   ],
   "2": [
     [
-      "rabat tzeraruni mineurai gam lo yachlu li",
-      "often they afflicted me from youth, yet could not prevail",
-      "he"
-    ],
-    [
       "dem trouble me many times",
       "they troubled me many times",
       "pcm"
@@ -56,6 +51,11 @@
       "sie überwältigten mich nicht",
       "they did not overcome me",
       "de"
+    ],
+    [
+      "rabat tzeraruni mineurai gam lo yachlu li",
+      "often they afflicted me from youth, yet could not prevail",
+      "he"
     ],
     [
       "ils ne m ont pas vaincu",
@@ -75,11 +75,6 @@
   ],
   "3": [
     [
-      "al gabi charshu chorshim heerichu lemaanitam",
-      "plowers plowed my back and lengthened their furrows",
-      "he"
-    ],
-    [
       "dem plow my back",
       "they plowed my back",
       "pcm"
@@ -95,6 +90,11 @@
       "de"
     ],
     [
+      "al gabi charshu chorshim heerichu lemaanitam",
+      "plowers plowed my back and lengthened their furrows",
+      "he"
+    ],
+    [
       "ils ont labouré mon dos",
       "they plowed my back",
       "fr"
@@ -107,12 +107,7 @@
   ],
   "4": [
     [
-      "Adonai tzadik kitzetz avot reshaim",
-      "the LORD is righteous; he cut the wicked people’s cords",
-      "he"
-    ],
-    [
-      "Lord be righteous always",
+      "Lord na righteous one always",
       "the LORD is always righteous",
       "pcm"
     ],
@@ -120,6 +115,11 @@
       "òdodo Olúwa tó péye",
       "the LORD’s complete righteousness",
       "yo"
+    ],
+    [
+      "Adonai tzadik kitzetz avot reshaim",
+      "the LORD is righteous; he cut the wicked people’s cords",
+      "he"
     ],
     [
       "Fesseln der Bösen zerschneiden",
@@ -139,9 +139,9 @@
   ],
   "5": [
     [
-      "yevshu veyisogu achor kol sonei Tziyon",
-      "let all hating Zion be shamed and turned back",
-      "he"
+      "àwọn tó kórìíra Síónì",
+      "those who hate Zion",
+      "yo"
     ],
     [
       "Zion haters turn back",
@@ -149,14 +149,14 @@
       "pcm"
     ],
     [
-      "àwọn tó kórìíra Síónì",
-      "those who hate Zion",
-      "yo"
-    ],
-    [
       "beschämt kehren sie zurück",
       "they return ashamed",
       "de"
+    ],
+    [
+      "yevshu veyisogu achor kol sonei Tziyon",
+      "let all hating Zion be shamed and turned back",
+      "he"
     ],
     [
       "masu ƙin Sihiyona su koma baya",
@@ -171,9 +171,9 @@
   ],
   "6": [
     [
-      "yihyu kachatzir gagot shekadmat shalaf yavesh",
-      "let them be like roof grass that withers before growing",
-      "he"
+      "koríko lórí orùlé ilé",
+      "grass upon the house roof",
+      "yo"
     ],
     [
       "dem like roof grass",
@@ -181,14 +181,14 @@
       "pcm"
     ],
     [
-      "koríko lórí orùlé ilé",
-      "grass upon the house roof",
-      "yo"
-    ],
-    [
       "verdorrt bevor es wächst",
       "withers before it grows",
       "de"
+    ],
+    [
+      "yihyu kachatzir gagot shekadmat shalaf yavesh",
+      "let them be like roof grass that withers before growing",
+      "he"
     ],
     [
       "ciyawar rufi tana bushewa",
@@ -202,11 +202,6 @@
     ]
   ],
   "7": [
-    [
-      "shelo mile chafo kotzer vechitzno meammer",
-      "the reaper does not fill his hand nor the binder his arm",
-      "he"
-    ],
     [
       "mower hand no fill",
       "the mower’s hand does not fill",
@@ -223,6 +218,11 @@
       "de"
     ],
     [
+      "shelo mile chafo kotzer vechitzno meammer",
+      "the reaper does not fill his hand nor the binder his arm",
+      "he"
+    ],
+    [
       "mai girbi bai cika hannunsa ba",
       "the reaper did not fill his hand",
       "ha"
@@ -235,11 +235,6 @@
   ],
   "8": [
     [
-      "velo amru haovrim birkat Adonai aleikhem",
-      "passersby do not say the LORD’s blessing is upon you",
-      "he"
-    ],
-    [
       "passers no bless dem",
       "passersby do not bless them",
       "pcm"
@@ -248,6 +243,11 @@
       "ìbùkún Olúwa lórí yín",
       "the LORD’s blessing upon you",
       "yo"
+    ],
+    [
+      "velo amru haovrim birkat Adonai aleikhem",
+      "passersby do not say the LORD’s blessing is upon you",
+      "he"
     ],
     [
       "wir segnen euch nicht",

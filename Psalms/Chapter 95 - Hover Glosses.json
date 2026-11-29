@@ -16,11 +16,6 @@
       "de"
     ],
     [
-      "nerannenah laAdonai nariah letzur yisheinu",
-      "let us sing to the LORD and shout to the rock of our salvation",
-      "he"
-    ],
-    [
       "chantons avec joie au Seigneur",
       "let us sing joyfully to the LORD",
       "fr"
@@ -29,6 +24,11 @@
       "cantemos al Señor con gozo",
       "let us sing to the LORD with joy",
       "es"
+    ],
+    [
+      "nerannenah laAdonai nariah letzur yisheinu",
+      "let us sing to the LORD and shout to the rock of our salvation",
+      "he"
     ]
   ],
   "2": [
@@ -38,7 +38,7 @@
       "pcm"
     ],
     [
-      "ẹ jẹ́ ká dúpẹ́ níwájú rẹ",
+      "ẹ jẹ́ ká dúpẹ́ níwájú rẹ̀",
       "let us thank him in his presence",
       "yo"
     ],
@@ -46,11 +46,6 @@
       "mit Psalmen vor ihm jubeln",
       "rejoice before him with psalms",
       "de"
-    ],
-    [
-      "nekaddemah fanav betodah bizmirot naria lo",
-      "let us come before him with thanksgiving and shout with psalms",
-      "he"
     ],
     [
       "ka anyị bịa na ekele",
@@ -61,28 +56,28 @@
       "mu zo da godiya",
       "let us come with thanksgiving",
       "ha"
+    ],
+    [
+      "nekaddemah fanav betodah bizmirot naria lo",
+      "let us come before him with thanksgiving and shout with psalms",
+      "he"
     ]
   ],
   "3": [
-    [
-      "God big pass every other god",
-      "God is greater than all other gods",
-      "pcm"
-    ],
     [
       "Olúwa ni Ọlọ́run ńlá",
       "the LORD is a great God",
       "yo"
     ],
     [
+      "God big pass every other god",
+      "God is greater than all other gods",
+      "pcm"
+    ],
+    [
       "ein großer König über alle Götter",
       "a great King above all gods",
       "de"
-    ],
-    [
-      "ki el gadol Adonai umelekh gadol al kol elohim",
-      "the LORD is a great God and a great King above all gods",
-      "he"
     ],
     [
       "shi babban sarki ne",
@@ -93,6 +88,11 @@
       "nnukwu eze karịa chi niile",
       "great king above all gods",
       "ig"
+    ],
+    [
+      "ki el gadol Adonai umelekh gadol al kol elohim",
+      "the LORD is a great God and a great King above all gods",
+      "he"
     ]
   ],
   "4": [
@@ -102,7 +102,7 @@
       "pcm"
     ],
     [
-      "ìsàlẹ̀ ayé wà lọ́wọ́ rẹ",
+      "ìsàlẹ̀ ayé wà lọ́wọ́ rẹ̀",
       "the depths of the earth are in his hand",
       "yo"
     ],
@@ -112,14 +112,14 @@
       "de"
     ],
     [
-      "asher beyado mechkre aretz vetoeafot harim lo",
-      "in his hand are earth’s depths and the mountain heights are his",
-      "he"
-    ],
-    [
       "Di deep an high hills belong fi him",
       "the depths and high hills belong to him",
       "jam"
+    ],
+    [
+      "asher beyado mechkre aretz vetoeafot harim lo",
+      "in his hand are earth’s depths and the mountain heights are his",
+      "he"
     ]
   ],
   "5": [
@@ -129,7 +129,7 @@
       "pcm"
     ],
     [
-      "ọwọ́ rẹ ni ó dá ilẹ̀ gbígbẹ",
+      "ọwọ́ rẹ̀ ni ó dá ilẹ̀ gbígbẹ",
       "his hands formed the dry land",
       "yo"
     ],
@@ -137,11 +137,6 @@
       "das Meer gehört ihm",
       "the sea belongs to him",
       "de"
-    ],
-    [
-      "asher lo hayam vehu asahu veyabbeshet yadav yatzaru",
-      "the sea is his, he made it, and his hands formed the dry land",
-      "he"
     ],
     [
       "ses mains ont formé la terre",
@@ -152,6 +147,11 @@
       "Him mek di sea an land",
       "he made the sea and land",
       "jam"
+    ],
+    [
+      "asher lo hayam vehu asahu veyabbeshet yadav yatzaru",
+      "the sea is his, he made it, and his hands formed the dry land",
+      "he"
     ]
   ],
   "6": [
@@ -171,14 +171,14 @@
       "de"
     ],
     [
-      "bohu nishtachaveh venikhraah nivrekhah lifnei Adonai oseinu",
-      "come worship, bow, and kneel before the LORD our Maker",
-      "he"
-    ],
-    [
       "ka anyị kpọọ isiala n’ihu Chineke",
       "let us bow before God",
       "ig"
+    ],
+    [
+      "bohu nishtachaveh venikhraah nivrekhah lifnei Adonai oseinu",
+      "come worship, bow, and kneel before the LORD our Maker",
+      "he"
     ]
   ],
   "7": [
@@ -188,7 +188,7 @@
       "pcm"
     ],
     [
-      "àgùntàn ọwọ́ rẹ ni wá",
+      "àgùntàn ọwọ́ rẹ̀ ni wá",
       "we are sheep of his hand",
       "yo"
     ],
@@ -196,11 +196,6 @@
       "er ist unser Gott",
       "he is our God",
       "de"
-    ],
-    [
-      "ki hu Eloheinu vaanachnu am marito vetzon yado hayom im bekolo tishmau",
-      "he is our God and we are his pasture people and sheep; today if you hear his voice",
-      "he"
     ],
     [
       "ku saurari muryarsa yau",
@@ -211,6 +206,11 @@
       "écoutez sa voix aujourd’hui",
       "hear his voice today",
       "fr"
+    ],
+    [
+      "ki hu Eloheinu vaanachnu am marito vetzon yado hayom im bekolo tishmau",
+      "he is our God and we are his pasture people and sheep; today if you hear his voice",
+      "he"
     ]
   ],
   "8": [
@@ -230,14 +230,14 @@
       "de"
     ],
     [
-      "al takshu levavkhem kimrivah keyom massah bamidbar",
-      "do not harden your hearts as at Meribah, as at Massah in the wilderness",
-      "he"
-    ],
-    [
       "Nuh lock up yuh heart",
       "do not harden your heart",
       "jam"
+    ],
+    [
+      "al takshu levavkhem kimrivah keyom massah bamidbar",
+      "do not harden your hearts as at Meribah, as at Massah in the wilderness",
+      "he"
     ]
   ],
   "9": [
@@ -257,20 +257,20 @@
       "de"
     ],
     [
-      "asher nissuni avoteikhem bechanuni gam rau faoli",
-      "your fathers tested and tried me though they saw my work",
-      "he"
-    ],
-    [
       "ils ont vu mon œuvre",
       "they saw my work",
       "fr"
+    ],
+    [
+      "asher nissuni avoteikhem bechanuni gam rau faoli",
+      "your fathers tested and tried me though they saw my work",
+      "he"
     ]
   ],
   "10": [
     [
-      "forty years dem hearts dey wander",
-      "forty years their hearts wandered",
+      "dem hearts dey wander still",
+      "their hearts keep straying",
       "pcm"
     ],
     [
@@ -284,11 +284,6 @@
       "de"
     ],
     [
-      "arbaim shanah akut bedor vaomar am toei levav hem vehem lo yadeu derakhai",
-      "for forty years I loathed that generation: their hearts err and they do not know my ways",
-      "he"
-    ],
-    [
       "ha amaghị ụzọ m",
       "they did not know my ways",
       "ig"
@@ -297,6 +292,11 @@
       "hawakuzijua njia zangu",
       "they did not know my ways",
       "sw"
+    ],
+    [
+      "arbaim shanah akut bedor vaomar am toei levav hem vehem lo yadeu derakhai",
+      "for forty years I loathed that generation: their hearts err and they do not know my ways",
+      "he"
     ]
   ],
   "11": [
@@ -316,11 +316,6 @@
       "de"
     ],
     [
-      "asher nishbati veapi im yevo un el menuchati",
-      "I swore in my anger they shall not enter my rest",
-      "he"
-    ],
-    [
       "ba za su shiga hutuna ba",
       "they will not enter my rest",
       "ha"
@@ -329,6 +324,11 @@
       "Dem nah enter mi rest",
       "they will not enter my rest",
       "jam"
+    ],
+    [
+      "asher nishbati veapi im yevo un el menuchati",
+      "I swore in my anger they shall not enter my rest",
+      "he"
     ]
   ]
 }

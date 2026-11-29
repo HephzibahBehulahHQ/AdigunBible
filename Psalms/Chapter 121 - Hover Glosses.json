@@ -1,11 +1,6 @@
 {
   "1": [
     [
-      "esa einai el heharim meayin yavo ezri",
-      "I lift my eyes to the hills; where will my help come from",
-      "he"
-    ],
-    [
       "I lift my eyes",
       "I lift my eyes",
       "pcm"
@@ -16,32 +11,32 @@
       "yo"
     ],
     [
+      "esa einai el heharim meayin yavo ezri",
+      "I lift my eyes to the hills; where will my help come from",
+      "he"
+    ],
+    [
       "woher kommt meine Hilfe",
       "where does my help come from",
       "de"
     ],
     [
-      "je lève les yeux vers les montagnes",
-      "I lift my eyes to the hills",
+      "les montagnes",
+      "the hills",
       "fr"
     ],
     [
-      "ele anya m n ugwu",
-      "I lift my eyes to the hills",
+      "ugwu",
+      "hills",
       "ig"
     ],
     [
-      "de dónde vendrá mi ayuda",
-      "where will my help come from",
+      "ayuda",
+      "help",
       "es"
     ]
   ],
   "2": [
-    [
-      "ezri meim Adonai oseh shamayim vaaretz",
-      "my help comes from the LORD, maker of heaven and earth",
-      "he"
-    ],
     [
       "my help come from God",
       "my help comes from God",
@@ -53,36 +48,41 @@
       "yo"
     ],
     [
+      "ezri meim Adonai oseh shamayim vaaretz",
+      "my help comes from the LORD, maker of heaven and earth",
+      "he"
+    ],
+    [
       "Himmel und Erde geschaffen hat",
       "made heaven and earth",
       "de"
     ],
     [
-      "mon secours vient du Seigneur",
-      "my help comes from the LORD",
+      "secours",
+      "help",
       "fr"
     ],
     [
-      "enyemaka m sitere n Onyenwe anyị",
-      "my help comes from the LORD",
+      "enyemaka",
+      "help",
       "ig"
     ],
     [
-      "msaada wangu watoka kwa Bwana",
-      "my help comes from the LORD",
+      "msaada",
+      "help",
       "sw"
     ]
   ],
   "3": [
     [
-      "al yiten lamot raglekha al yanum shomrekha",
-      "he will not let your foot slip; your keeper will not slumber",
-      "he"
-    ],
-    [
       "your foot no go slip",
       "your foot will not slip",
       "pcm"
+    ],
+    [
+      "al yiten lamot raglekha al yanum shomrekha",
+      "he will not let your foot slip; your keeper will not slumber",
+      "he"
     ],
     [
       "ẹni tó ń ṣọ́ ọ",
@@ -90,18 +90,18 @@
       "yo"
     ],
     [
-      "niemals in Schlaf fallen",
-      "never fall asleep",
+      "er wird niemals einschlafen",
+      "he will never fall asleep",
       "de"
     ],
     [
-      "il ne laissera pas glisser ton pied",
-      "he will not let your foot slip",
+      "ton pied",
+      "your foot",
       "fr"
     ],
     [
-      "onye nche gị anaghị arahụ ụra",
-      "your keeper does not sleep",
+      "onye nche gị",
+      "your keeper",
       "ig"
     ]
   ],
@@ -127,26 +127,26 @@
       "de"
     ],
     [
-      "le gardien Israël veille",
-      "Israel’s keeper watches",
+      "le gardien d’Israël",
+      "the keeper of Israel",
       "fr"
     ],
     [
-      "onye nche Izrel anaghị ehi ụra",
-      "Israel’s keeper does not sleep",
+      "onye nche Izrel",
+      "the keeper of Israel",
       "ig"
     ]
   ],
   "5": [
     [
-      "Adonai shomrekha Adonai tzilkha al yad yeminekha",
-      "the LORD guards you and is your shade at your right hand",
-      "he"
-    ],
-    [
       "Lord dey guard you",
       "the LORD guards you",
       "pcm"
+    ],
+    [
+      "Adonai shomrekha Adonai tzilkha al yad yeminekha",
+      "the LORD guards you and is your shade at your right hand",
+      "he"
     ],
     [
       "òjìji ní ọwọ́ ọ̀tún",
@@ -171,11 +171,6 @@
   ],
   "6": [
     [
-      "yomam hashemesh lo yakekah veyareach balaylah",
-      "the sun will not strike by day nor the moon by night",
-      "he"
-    ],
-    [
       "sun no hurt by day",
       "the sun will not harm by day",
       "pcm"
@@ -186,8 +181,13 @@
       "yo"
     ],
     [
-      "der Mond nicht nachts",
-      "the moon not at night",
+      "yomam hashemesh lo yakekah veyareach balaylah",
+      "the sun will not strike by day nor the moon by night",
+      "he"
+    ],
+    [
+      "der Mond trifft dich nicht",
+      "the moon does not strike you",
       "de"
     ],
     [
@@ -203,14 +203,14 @@
   ],
   "7": [
     [
-      "Adonai yishmorkha mikol ra yishmor et nafshekha",
-      "the LORD guards you from all evil and keeps your soul",
-      "he"
-    ],
-    [
       "God guard you from evil",
       "God guards you from evil",
       "pcm"
+    ],
+    [
+      "Adonai yishmorkha mikol ra yishmor et nafshekha",
+      "the LORD guards you from all evil and keeps your soul",
+      "he"
     ],
     [
       "ibi gbogbo tó ń bọ̀",
@@ -235,19 +235,19 @@
   ],
   "8": [
     [
-      "Adonai yishmor tzetkha uvoekha meatah vead olam",
-      "the LORD guards your going out and coming in from now forever",
-      "he"
-    ],
-    [
       "God guard your going out",
       "God guards your going out",
       "pcm"
     ],
     [
-      "ìpadàbọ̀ rẹ sí ilé",
-      "your coming back home",
+      "bí o ṣe ń wọlé",
+      "as you come in",
       "yo"
+    ],
+    [
+      "Adonai yishmor tzetkha uvoekha meatah vead olam",
+      "the LORD guards your going out and coming in from now forever",
+      "he"
     ],
     [
       "von jetzt an für immer",

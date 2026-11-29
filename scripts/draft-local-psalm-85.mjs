@@ -17,7 +17,7 @@ const rows = [
   row(`Lord, {{pcm}}; {{yo}}. {{de}}—{{he}}. {{ig}}; {{ha}}. We need your rescue, for real.`,
     ['show us yuh mercy','show us your mercy'], ['fún wa ní ìgbàlà rẹ','grant us your salvation'], ['zeige uns deine Gnade','show us your mercy'], ['hareinu Adonai chasdekha veyeshakha titen lanu','show us your mercy LORD and grant us your salvation'], [['ig','gosi anyị ebere gị','show us your mercy'], ['ha','ka ba mu cetonka','grant us your salvation']]),
   row(`{{pcm}}—God is speaking peace. He {{yo}}, but {{de}}. {{he}}; {{ha}}. No going back to foolishness.`,
-    ['I go listen God word','I will listen to God’s word'], ['ń sọ àlàáfíà sí àwọn ènìyàn rẹ àti àwọn ẹni mímọ́','speaks peace to his people and holy ones'], ['kehrt nicht zur Torheit zurück','do not return to folly'], ['eshmeah mah yedaber haEl Adonai ki yedaber shalom el ammo ve-el chasidav','I will hear what the Lord God says; he speaks peace to his people and saints'], [['ha','kada su koma ga wauta','let them not return to folly']]),
+    ['I go listen God word','I will listen to God’s word'], ['ń sọ àlàáfíà sí àwọn ènìyàn rẹ̀ àti àwọn ẹni mímọ́','speaks peace to his people and holy ones'], ['kehrt nicht zur Torheit zurück','do not return to folly'], ['eshmeah mah yedaber haEl Adonai ki yedaber shalom el ammo ve-el chasidav','I will hear what the Lord God says; he speaks peace to his people and saints'], [['ha','kada su koma ga wauta','let them not return to folly']]),
   row(`{{pcm}}; {{yo}}. {{de}}—{{he}}. {{ha}}; his glory can settle right here.`,
     ['His rescue dey near God fearers','his salvation is near those who fear him'], ['ògo yóò gbé ilẹ̀ wa','glory will dwell in our land'], ['sein Heil ist nahe','his salvation is near'], ['akh karov lireav yisho lishkon kavod beartzeinu','surely his salvation is near those fearing him, so glory may dwell in our land'], [['ha','ɗaukaka ta zauna a ƙasarmu','glory dwells in our land']]),
   row(`No way—{{pcm}}; {{yo}}! {{de}}—{{he}}. {{ha}}; {{jam}}. Mercy and truth meet face to face.`,
@@ -27,8 +27,25 @@ const rows = [
   row(`Yes, {{pcm}}; our land {{yo}}. {{de}}—{{he}}. {{jam}}. Good gifts and crops, fr.`,
     ['Lord go give good things','the Lord will give good things'], ['yóò mú èso rẹ jáde','will yield its produce'], ['unser Land bringt Ertrag','our land brings forth increase'], ['gam Adonai yiten hatov veartzeinu titen yevulah','yes, the LORD gives what is good and our land yields its increase'], [['jam','Di land bear good fruit','the land bears good fruit']]),
   row(`{{pcm}}; {{yo}}. {{de}}—{{he}}. {{jam}}; righteousness sets us on the path of his steps.`,
-    ['Righteousness go walk ahead of him','righteousness will go ahead of him'], ['fi wa sí ọ̀nà ìṣísẹ̀ rẹ','set us in the way of his steps'], ['bereitet den Weg seiner Schritte','prepares the way of his steps'], ['tzedek lefanav yehalech veyasem lederekh peamav','righteousness goes before him and sets the way for his steps'], [['jam','Justice go before him','righteousness goes before him']]),
+    ['Righteousness go walk ahead of him','righteousness will go ahead of him'], ['ó fi wa sí ọ̀nà ìṣísẹ̀ rẹ̀','it sets us in the way of his steps'], ['bereitet den Weg seiner Schritte','prepares the way of his steps'], ['tzedek lefanav yehalech veyasem lederekh peamav','righteousness goes before him and sets the way for his steps'], [['jam','Justice go before him','righteousness goes before him']]),
 ];
+
+const voice = [
+  `LORD, {{pcm}}; you brought Jacob back from captivity, {{yo}}. {{de}}—{{he}}, {{fr}}.`,
+  `{{pcm}} and {{yo}}; {{de}}—{{he}}. Selah. {{fr}}.`,
+  `{{pcm}} and {{yo}}; your fiercest anger has turned away, {{de}}—{{he}}, {{fr}}, {{es}}.`,
+  `Now, God who saves us, {{pcm}}; {{yo}}. {{de}}—{{he}}, {{fr}}, {{ig}}.`,
+  `{{pcm}}? {{yo}}? {{de}}—{{he}}, {{ig}}.`,
+  `Won't you {{pcm}} again so your people {{yo}}? {{de}}—{{he}}, {{ig}}.`,
+  `LORD, {{pcm}} and {{yo}}; {{de}}—{{he}}, {{ig}}, {{ha}}.`,
+  `{{pcm}}; God speaks peace to his people and faithful ones, {{yo}}. Let them not slide back into folly—{{de}}, {{he}}, {{ha}}.`,
+  `{{pcm}}; {{yo}}. {{de}}—{{he}}, {{ha}}.`,
+  `{{pcm}}—see how {{yo}}! {{de}}—{{he}}, {{ha}}, {{jam}}.`,
+  `{{pcm}}; righteousness {{yo}}. {{de}}—{{he}}, {{jam}}, {{sw}}.`,
+  `Yes, {{pcm}} and our land {{yo}}; {{de}}—{{he}}, {{jam}}.`,
+  `{{pcm}}; {{yo}}, {{de}}—{{he}}, {{jam}}.`,
+];
+for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
 
 if (rows.length !== 13) throw new Error(`Psalm 85 draft incomplete: ${rows.length}/13 verses`);
 writePsalmsDraft(85, rows, 'saved local Psalm 85 (13 verses)');

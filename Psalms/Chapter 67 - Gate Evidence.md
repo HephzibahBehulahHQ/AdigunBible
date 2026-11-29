@@ -9,3 +9,9 @@ Status: **draft; editorial quality gate not passed**. Independent voice, meaning
 - Reader data verifier: seven source/draft verses in order; 46 reader-matched glosses; per-verse Pidgin/Yoruba/German/Hebrew minimums pass. Chapter totals: `pcm=7`, `yo=7`, `de=7`, `he=7`, `fr=4`, `ig=4`, `ha=4`, `jam=4`, `es=1`, `sw=1`.
 - Source meaning review still needed for blessing and the shining face, God's saving way among nations, universal praise, righteous judgment, harvest, and reverent fear.
 - No HTML candidate was supplied: reader navigation, actual hover behavior, and visual rendering remain pending. This chapter has not passed the release gate.
+
+## Current local editorial pass
+
+- Read all seven saved source verses against the emoji-stripped draft. Corrected second-person Yoruba `rẹ` in verses 1, 2, and 4 (“your blessing/salvation/judgment”), and corrected the English hover gloss for verse 2's Pidgin. Verse 7's `rẹ̀` refers to **him** and remains third-person.
+- Regenerated and compiled: 7/7 ordered verses and 46/46 hover gloss matches. Strict audit has no hard structural failures but flags verses 1, 2, and 4 for no main-prose cue. These very short and source-repeated verses still carry parallel translated clauses; this remains an **open voice gate**, not a resolved stylistic issue.
+- Independent native-language/theological review, current reader rendering and actual mouse-hover inspection remain **pending**. This is not release approval.

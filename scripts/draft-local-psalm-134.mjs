@@ -8,7 +8,7 @@ const paint = (text) => text.replace(word, (token) => `${token}${emoji(token)}`)
 const entry = (lang, phrase, meaning) => ({ lang, phrase, meaning });
 const rows = [
   {
-    text: `Look, {{he}}: {{pcm}}! All {{yo}} who {{de}} in the LORD's house through the night, bless him. {{fr}}; {{ig}}; {{ha}}; {{jam}}. {{es}}. For real, even the night watch is worship.`,
+    text: `Look, {{he}}—{{pcm}}! {{yo}}—you who {{de}}, bless the LORD as you stand in his house by night. {{fr}}, {{ig}}, {{ha}}, {{jam}}, {{es}}.`,
     switches: {
       he: entry('he', 'hinneh barakhu et Adonai', 'look, bless the LORD'),
       pcm: entry('pcm', 'all God servants praise am', 'all God’s servants praise him'),
@@ -22,7 +22,7 @@ const rows = [
     },
   },
   {
-    text: `{{he}}—{{pcm}} inside {{yo}}, {{de}} toward God. {{fr1}}; {{ig1}}. {{ha1}}; {{jam1}}. Then {{fr2}}, {{ig2}}, {{ha2}}, {{jam2}}: bless the LORD there. {{sw}}. Seriously, hands lifted in the holy place bless him.`,
+    text: `In {{yo}}, {{pcm}}—{{de}}. {{he}}—bless the LORD there. {{fr1}}, {{ig1}}, {{ha1}}, {{jam1}}; {{fr2}}, {{ig2}}, {{ha2}}, {{jam2}}, {{sw}}.`,
     switches: {
       he: entry('he', 'seu yedeikhem kodesh uvarekhu et Adonai', 'lift your hands in the holy place and bless the LORD'),
       pcm: entry('pcm', 'raise una hands for worship', 'raise your hands in worship'),
@@ -40,16 +40,16 @@ const rows = [
     },
   },
   {
-    text: `And now {{he}}: {{pcm}} from {{yo}}. {{de}} is the giver—he made heaven and earth. {{fr}}; {{ig}}; {{ha}}; {{jam}}. No cap, may the maker of all this bless you out of Zion.`,
+    text: `May the LORD bless you from Zion, {{pcm}}; {{yo}}. {{he}}—he made heaven and earth, {{de}}. {{fr}}, {{ig}}, {{ha}}, {{jam}}.`,
     switches: {
       he: entry('he', 'yevarekhekha Adonai miTziyon oseh shamayim vaaretz', 'may the LORD bless you from Zion, maker of heaven and earth'),
       pcm: entry('pcm', 'make God bless you well', 'may God bless you richly'),
-      yo: entry('yo', 'láti Síónì wá sí ọ', 'come to you from Zion'),
+      yo: entry('yo', 'ìbùkún láti Síónì dé ọ', 'blessing from Zion reaches you'),
       de: entry('de', 'Schöpfer von Himmel und Erde', 'maker of heaven and earth'),
       fr: entry('fr', 'le créateur du ciel et de la terre', 'the maker of heaven and earth'),
       ig: entry('ig', 'onye kere eluigwe na ụwa', 'the one who made heaven and earth'),
       ha: entry('ha', 'wanda ya halicci sama da ƙasa', 'the one who created heaven and earth'),
-      jam: entry('jam', 'God bless yuh from Zion', 'God blesses you from Zion'),
+      jam: entry('jam', 'God bless yuh from Zion', 'may God bless you from Zion'),
     },
   },
 ];

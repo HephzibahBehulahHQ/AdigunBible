@@ -9,3 +9,9 @@ Status: **draft; editorial quality gate not passed**. Independent voice, meaning
 - Reader data verifier: 23 source/draft verses in order; 110 reader-matched glosses; per-verse Pidgin/Yoruba/German/Hebrew minimums pass. Chapter totals: `pcm=23`, `yo=23`, `de=23`, `he=23`, `fr=4`, `ig=4`, `ha=4`, `jam=4`, `es=1`, `sw=1`.
 - Source meaning review still needed for sanctuary destruction, missing signs and prophet, God's ancient acts over the sea, Leviathan, covenant, and the plea for the oppressed.
 - No HTML candidate was supplied: reader navigation, actual hover behavior, and visual rendering remain pending. This chapter has not passed the release gate.
+
+## Current local editorial pass
+
+- Read all 23 saved source verses against the emoji-stripped draft. Verse 6 now has the carving smashed **at once**; verse 14 restores Leviathan being given as food to wilderness dwellers in place of metacommentary. Corrected second-person Yoruba `rẹ` in verses 1–3, 7, 10–11, 18–19, and 21–22. Verse 16's `tirẹ̀` is an independent “yours” form and was retained.
+- Regenerated and compiled: 23/23 ordered verses and 110/110 hover gloss matches. Strict audit has no hard structural failures but flags verses 6 and 14 for no main-prose cue. Sanctuary destruction, sea-creature poetry, stacked switches and current-reader behavior still require deeper review.
+- Independent native-language/theological review, actual rendering and mouse-hover inspection remain **pending**. This is not release approval.

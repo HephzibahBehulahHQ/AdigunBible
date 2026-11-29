@@ -16,11 +16,6 @@
       "de"
     ],
     [
-      "shiru laAdonai shir chadash shiru laAdonai kol haaretz",
-      "sing a new song to the LORD; sing to the LORD all the earth",
-      "he"
-    ],
-    [
       "chantez un chant nouveau",
       "sing a new song",
       "fr"
@@ -29,6 +24,11 @@
       "toda la tierra cante",
       "let all the earth sing",
       "es"
+    ],
+    [
+      "shiru laAdonai shir chadash shiru laAdonai kol haaretz",
+      "sing a new song to the LORD; sing to the LORD all the earth",
+      "he"
     ]
   ],
   "2": [
@@ -38,7 +38,7 @@
       "pcm"
     ],
     [
-      "ẹ yin orúkọ rẹ lójoojúmọ́",
+      "ẹ yin orúkọ rẹ̀ lójoojúmọ́",
       "praise his name every day",
       "yo"
     ],
@@ -48,14 +48,14 @@
       "de"
     ],
     [
-      "shiru laAdonai barekhu shemo bassru miyom leyom yeshuato",
-      "sing to the LORD, bless his name, announce his salvation daily",
-      "he"
-    ],
-    [
       "kwusaa nzọpụta ya kwa ụbọchị",
       "proclaim his salvation every day",
       "ig"
+    ],
+    [
+      "shiru laAdonai barekhu shemo bassru miyom leyom yeshuato",
+      "sing to the LORD, bless his name, announce his salvation daily",
+      "he"
     ]
   ],
   "3": [
@@ -65,7 +65,7 @@
       "pcm"
     ],
     [
-      "ẹ kéde ògo rẹ láàrin àwọn orílẹ̀-èdè",
+      "ẹ kéde ògo rẹ̀ láàrin àwọn orílẹ̀-èdè",
       "declare his glory among nations",
       "yo"
     ],
@@ -75,36 +75,31 @@
       "de"
     ],
     [
-      "sapperu vaggoyim kevodo bekhol haammim nifleotav",
-      "declare his glory among the nations and his wonders among all peoples",
-      "he"
-    ],
-    [
       "ku faɗi ɗaukakarsa ga alummomi",
       "tell his glory to the nations",
       "ha"
+    ],
+    [
+      "sapperu vaggoyim kevodo bekhol haammim nifleotav",
+      "declare his glory among the nations and his wonders among all peoples",
+      "he"
     ]
   ],
   "4": [
-    [
-      "God big pass all gods fear am",
-      "God is greater than all gods; fear him",
-      "pcm"
-    ],
     [
       "Olúwa tóbi ó yẹ fún ìyìn púpọ̀",
       "the LORD is great and worthy of great praise",
       "yo"
     ],
     [
+      "God big pass all gods fear am",
+      "God is greater than all gods; fear him",
+      "pcm"
+    ],
+    [
       "ehrfurcht über allen Göttern",
       "awe above all gods",
       "de"
-    ],
-    [
-      "ki gadol Adonai umehullal meod nora hu al kol elohim",
-      "the LORD is great and much praised, feared above all gods",
-      "he"
     ],
     [
       "Him great praise him plenty",
@@ -115,6 +110,11 @@
       "Ubangiji mai girma ne",
       "the LORD is great",
       "ha"
+    ],
+    [
+      "ki gadol Adonai umehullal meod nora hu al kol elohim",
+      "the LORD is great and much praised, feared above all gods",
+      "he"
     ]
   ],
   "5": [
@@ -134,26 +134,26 @@
       "de"
     ],
     [
-      "ki kol elohei haammim elilim vaAdonai shamayim asah",
-      "all nations’ gods are idols; the LORD made the heavens",
-      "he"
-    ],
-    [
       "le Seigneur a créé les cieux",
       "the LORD created the heavens",
       "fr"
+    ],
+    [
+      "ki kol elohei haammim elilim vaAdonai shamayim asah",
+      "all nations’ gods are idols; the LORD made the heavens",
+      "he"
     ]
   ],
   "6": [
     [
-      "honour and beauty dey before God",
-      "honour and beauty are before God",
-      "pcm"
-    ],
-    [
       "ọlá àti ọ̀lá ńlá wà níwájú rẹ",
       "honour and majesty are before him",
       "yo"
+    ],
+    [
+      "honour and beauty dey before God",
+      "honour and beauty are before God",
+      "pcm"
     ],
     [
       "Kraft und Schönheit in seinem Heiligtum",
@@ -161,14 +161,14 @@
       "de"
     ],
     [
-      "hod vehadar lefanav oz vetiferet bemikdasho",
-      "honour and majesty are before him; strength and beauty are in his sanctuary",
-      "he"
-    ],
-    [
       "ike na ịma mma dị n’ebe nsọ ya",
       "strength and beauty are in his sanctuary",
       "ig"
+    ],
+    [
+      "hod vehadar lefanav oz vetiferet bemikdasho",
+      "honour and majesty are before him; strength and beauty are in his sanctuary",
+      "he"
     ]
   ],
   "7": [
@@ -188,14 +188,14 @@
       "de"
     ],
     [
-      "havu laAdonai mishpechot ammim havu laAdonai kavod vaoz",
-      "families of peoples, give the LORD glory and strength",
-      "he"
-    ],
-    [
       "ku ba Ubangiji ɗaukaka da ƙarfi",
       "give the LORD glory and strength",
       "ha"
+    ],
+    [
+      "havu laAdonai mishpechot ammim havu laAdonai kavod vaoz",
+      "families of peoples, give the LORD glory and strength",
+      "he"
     ]
   ],
   "8": [
@@ -205,7 +205,7 @@
       "pcm"
     ],
     [
-      "ẹ mú ọrẹ wá sí àgbàlá rẹ",
+      "ẹ mú ọrẹ wá sí àgbàlá rẹ̀",
       "bring an offering into his courts",
       "yo"
     ],
@@ -215,26 +215,26 @@
       "de"
     ],
     [
-      "havu laAdonai kevod shemo seu minchah uvo u lechatzrotav",
-      "give the LORD the glory due his name; bring an offering into his courts",
-      "he"
-    ],
-    [
       "Bring gift an enter him court",
       "bring an offering and enter his courts",
       "jam"
+    ],
+    [
+      "havu laAdonai kevod shemo seu minchah uvo u lechatzrotav",
+      "give the LORD the glory due his name; bring an offering into his courts",
+      "he"
     ]
   ],
   "9": [
     [
-      "worship God in holy beauty tremble",
-      "worship God in holy beauty and tremble",
-      "pcm"
-    ],
-    [
       "ẹ tẹríba ní ẹwà mímọ́",
       "bow in holy beauty",
       "yo"
+    ],
+    [
+      "worship God in holy beauty tremble",
+      "worship God in holy beauty and tremble",
+      "pcm"
     ],
     [
       "die ganze Erde erbebt vor ihm",
@@ -242,14 +242,14 @@
       "de"
     ],
     [
-      "hishtachavu laAdonai behadrat kodesh chilu mipanav kol haaretz",
-      "worship the LORD in holy beauty; tremble before him, all the earth",
-      "he"
-    ],
-    [
       "tremblez devant lui tous",
       "all of you tremble before him",
       "fr"
+    ],
+    [
+      "hishtachavu laAdonai behadrat kodesh chilu mipanav kol haaretz",
+      "worship the LORD in holy beauty; tremble before him, all the earth",
+      "he"
     ]
   ],
   "10": [
@@ -269,11 +269,6 @@
       "de"
     ],
     [
-      "imru vaggoyim Adonai malakh af tikkon tevel bal timmot yadin ammim bemesharim",
-      "say among nations the LORD reigns, the world is firm, and he judges the peoples rightly",
-      "he"
-    ],
-    [
       "ọ na-ekpe ndị mmadụ ikpe n’ezi omume",
       "he judges people righteously",
       "ig"
@@ -282,6 +277,11 @@
       "atawahukumu watu kwa haki",
       "he will judge people justly",
       "sw"
+    ],
+    [
+      "imru vaggoyim Adonai malakh af tikkon tevel bal timmot yadin ammim bemesharim",
+      "say among nations the LORD reigns, the world is firm, and he judges the peoples rightly",
+      "he"
     ]
   ],
   "11": [
@@ -301,11 +301,6 @@
       "de"
     ],
     [
-      "yismechu hashamayim vetagel haaretz yiram hayam umelo o",
-      "let heaven rejoice, earth be glad, sea roar and all its fullness",
-      "he"
-    ],
-    [
       "bari te yi murna teku ya yi ruri",
       "let heaven rejoice and the sea roar",
       "ha"
@@ -314,6 +309,11 @@
       "Di sea roar wid all inside",
       "the sea roars with all within it",
       "jam"
+    ],
+    [
+      "yismechu hashamayim vetagel haaretz yiram hayam umelo o",
+      "let heaven rejoice, earth be glad, sea roar and all its fullness",
+      "he"
     ]
   ],
   "12": [
@@ -333,14 +333,14 @@
       "de"
     ],
     [
-      "yaaloz sadai vekhol asher bo az yerannenu kol atzei yaar",
-      "let the field and all in it exult; then all trees of the forest sing",
-      "he"
-    ],
-    [
       "Di field an tree dem rejoice",
       "the field and trees rejoice",
       "jam"
+    ],
+    [
+      "yaaloz sadai vekhol asher bo az yerannenu kol atzei yaar",
+      "let the field and all in it exult; then all trees of the forest sing",
+      "he"
     ]
   ],
   "13": [
@@ -360,11 +360,6 @@
       "de"
     ],
     [
-      "ki va ki va lishpot haaretz yishpot tevel betzedek veammim beemunato",
-      "he comes to judge the earth, the world in righteousness and the peoples in faithfulness",
-      "he"
-    ],
-    [
       "il jugera le monde avec justice",
       "he will judge the world with righteousness",
       "fr"
@@ -373,6 +368,11 @@
       "ọ ga-ekpe ụwa ikpe n’ezi omume",
       "he will judge the world righteously",
       "ig"
+    ],
+    [
+      "ki va ki va lishpot haaretz yishpot tevel betzedek veammim beemunato",
+      "he comes to judge the earth, the world in righteousness and the peoples in faithfulness",
+      "he"
     ]
   ]
 }

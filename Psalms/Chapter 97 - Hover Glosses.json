@@ -16,11 +16,6 @@
       "de"
     ],
     [
-      "Adonai malakh tagel haaretz yismechu iyyim rabbim",
-      "the LORD reigns; let earth rejoice and many islands be glad",
-      "he"
-    ],
-    [
       "que les îles soient heureuses",
       "let the islands be glad",
       "fr"
@@ -29,6 +24,11 @@
       "alégrense las muchas islas",
       "let the many islands rejoice",
       "es"
+    ],
+    [
+      "Adonai malakh tagel haaretz yismechu iyyim rabbim",
+      "the LORD reigns; let earth rejoice and many islands be glad",
+      "he"
     ]
   ],
   "2": [
@@ -38,7 +38,7 @@
       "pcm"
     ],
     [
-      "òdodo àti ìdájọ́ ni ìpìlẹ̀ ìtẹ́ rẹ",
+      "òdodo àti ìdájọ́ ni ìpìlẹ̀ ìtẹ́ rẹ̀",
       "righteousness and justice are the foundation of his throne",
       "yo"
     ],
@@ -46,11 +46,6 @@
       "Recht und Gerechtigkeit tragen seinen Thron",
       "justice and righteousness support his throne",
       "de"
-    ],
-    [
-      "anan vaarafel sevivav tzedek umishpat mekhon kiso",
-      "cloud and darkness surround him; righteousness and justice found his throne",
-      "he"
     ],
     [
       "ezi omume na ikpe ziri ezi",
@@ -61,11 +56,16 @@
       "justice et droiture soutiennent son trône",
       "justice and righteousness support his throne",
       "fr"
+    ],
+    [
+      "anan vaarafel sevivav tzedek umishpat mekhon kiso",
+      "cloud and darkness surround him; righteousness and justice found his throne",
+      "he"
     ]
   ],
   "3": [
     [
-      "fire dey go before God burn enemies",
+      "fire dey go before God and burn enemies",
       "fire goes before God and burns enemies",
       "pcm"
     ],
@@ -80,11 +80,6 @@
       "de"
     ],
     [
-      "esh lefanav telekh utlahet saviv tzarav",
-      "fire goes before him and consumes his enemies around",
-      "he"
-    ],
-    [
       "wuta tana ƙona maƙiyansa",
       "fire burns his enemies",
       "ha"
@@ -93,16 +88,21 @@
       "ọkụ na-ere ndị iro ya",
       "fire burns his enemies",
       "ig"
+    ],
+    [
+      "esh lefanav telekh utlahet saviv tzarav",
+      "fire goes before him and consumes his enemies around",
+      "he"
     ]
   ],
   "4": [
     [
-      "lightning light world earth shake",
+      "lightning light up world earth shake",
       "lightning lights the world and the earth shakes",
       "pcm"
     ],
     [
-      "mànàmáná rẹ tan ayé ilẹ̀ sì mì",
+      "mànàmáná rẹ̀ tan ayé ilẹ̀ sì mì",
       "his lightning lit the world and the earth shook",
       "yo"
     ],
@@ -110,11 +110,6 @@
       "die Erde sah es und bebte",
       "the earth saw it and trembled",
       "de"
-    ],
-    [
-      "heiru verakav tevel raatah vatachel haaretz",
-      "his lightning lit the world; earth saw and trembled",
-      "he"
     ],
     [
       "Di earth see it an tremble",
@@ -125,6 +120,11 @@
       "ƙasa ta gani ta girgiza",
       "the earth saw it and trembled",
       "ha"
+    ],
+    [
+      "heiru verakav tevel raatah vatachel haaretz",
+      "his lightning lit the world; earth saw and trembled",
+      "he"
     ]
   ],
   "5": [
@@ -144,11 +144,6 @@
       "de"
     ],
     [
-      "harim kadonag namassu millifnei Adonai millifnei adon kol haaretz",
-      "mountains melt like wax before the LORD, Lord of all earth",
-      "he"
-    ],
-    [
       "les montagnes fondent comme cire",
       "the mountains melt like wax",
       "fr"
@@ -157,18 +152,23 @@
       "Di hills melt like wax",
       "the hills melt like wax",
       "jam"
+    ],
+    [
+      "harim kadonag namassu millifnei Adonai millifnei adon kol haaretz",
+      "mountains melt like wax before the LORD, Lord of all earth",
+      "he"
     ]
   ],
   "6": [
     [
-      "heaven tell God rightness all people see glory",
-      "heaven proclaims divine righteousness; all see his glory",
-      "pcm"
-    ],
-    [
-      "ọ̀run ń kéde òdodo rẹ",
+      "ọ̀run ń kéde òdodo rẹ̀",
       "heaven declares his righteousness",
       "yo"
+    ],
+    [
+      "heaven dey show God righteousness all people see glory",
+      "heaven proclaims divine righteousness; all see his glory",
+      "pcm"
     ],
     [
       "alle Völker sehen seine Herrlichkeit",
@@ -176,20 +176,20 @@
       "de"
     ],
     [
-      "higgidu hashamayim tzidko verau kol haammim kevodo",
-      "the heavens declare his righteousness and all peoples see his glory",
-      "he"
-    ],
-    [
       "mmadụ niile hụrụ ebube ya",
       "all people saw his glory",
       "ig"
+    ],
+    [
+      "higgidu hashamayim tzidko verau kol haammim kevodo",
+      "the heavens declare his righteousness and all peoples see his glory",
+      "he"
     ]
   ],
   "7": [
     [
-      "idol worshippers go shame their gods bow",
-      "idol worshippers are shamed and their gods bow",
+      "idol worshippers go dey shame",
+      "idol worshippers will be ashamed",
       "pcm"
     ],
     [
@@ -203,14 +203,14 @@
       "de"
     ],
     [
-      "yevshu kol ovdei fesel hamithallelim baelilim hishtachavu lo kol elohim",
-      "shame to idol servants and boasters; all gods worship him",
-      "he"
-    ],
-    [
       "masu bautar gumaka su ji kunya",
       "idol worshippers should be ashamed",
       "ha"
+    ],
+    [
+      "yevshu kol ovdei fesel hamithallelim baelilim hishtachavu lo kol elohim",
+      "shame to idol servants and boasters; all gods worship him",
+      "he"
     ]
   ],
   "8": [
@@ -230,26 +230,26 @@
       "de"
     ],
     [
-      "shamah vattismach Tziyyon vattagelnah benot Yehudah lemaan mishpatekha Adonai",
-      "Zion heard and rejoiced; daughters of Judah were glad for your judgments",
-      "he"
-    ],
-    [
       "Zion hear an rejoice fi yuh judgement",
       "Zion hears and rejoices for your judgment",
       "jam"
+    ],
+    [
+      "shamah vattismach Tziyyon vattagelnah benot Yehudah lemaan mishpatekha Adonai",
+      "Zion heard and rejoiced; daughters of Judah were glad for your judgments",
+      "he"
     ]
   ],
   "9": [
     [
-      "God high pass earth and all gods",
-      "God is above earth and all gods",
-      "pcm"
-    ],
-    [
       "ìwọ ga ju gbogbo ayé lọ",
       "you are high above all the earth",
       "yo"
+    ],
+    [
+      "God high pass earth and all gods",
+      "God is above earth and all gods",
+      "pcm"
     ],
     [
       "hoch erhaben über alle Götter",
@@ -257,24 +257,24 @@
       "de"
     ],
     [
-      "ki atah Adonai elyon al kol haaretz meod naaleita al kol elohim",
-      "you LORD are most high above all earth, far exalted above all gods",
-      "he"
-    ],
-    [
       "tu es au-dessus de tous les dieux",
       "you are above all gods",
       "fr"
+    ],
+    [
+      "ki atah Adonai elyon al kol haaretz meod naaleita al kol elohim",
+      "you LORD are most high above all earth, far exalted above all gods",
+      "he"
     ]
   ],
   "10": [
     [
-      "love God hate evil im rescue faithful",
+      "love God hate evil im rescue faithful ones",
       "love God, hate evil; he rescues the faithful",
       "pcm"
     ],
     [
-      "ó ń pa ẹ̀mí àwọn olóòótọ́ rẹ mọ́",
+      "ó ń pa ẹ̀mí àwọn olóòótọ́ rẹ̀ mọ́",
       "he preserves the lives of his faithful",
       "yo"
     ],
@@ -282,11 +282,6 @@
       "er rettet sie aus bösen Händen",
       "he saves them from wicked hands",
       "de"
-    ],
-    [
-      "ohavei Adonai sinu ra shomer nafshot chasidav miyad reshaim yatzilem",
-      "you who love the LORD hate evil; he guards faithful lives and delivers them from the wicked",
-      "he"
     ],
     [
       "kpọọ ihe ọjọọ asị",
@@ -297,11 +292,16 @@
       "huwaokoa na waovu",
       "he rescues them from the wicked",
       "sw"
+    ],
+    [
+      "ohavei Adonai sinu ra shomer nafshot chasidav miyad reshaim yatzilem",
+      "you who love the LORD hate evil; he guards faithful lives and delivers them from the wicked",
+      "he"
     ]
   ],
   "11": [
     [
-      "light planted for right people joy grow",
+      "light dey planted for righteous people joy grow",
       "light is planted for righteous people and joy grows",
       "pcm"
     ],
@@ -316,14 +316,14 @@
       "de"
     ],
     [
-      "or zarua latzaddik uleyishrei lev simchah",
-      "light is sown for the righteous and joy for upright hearts",
-      "he"
-    ],
-    [
       "farin ciki ga masu adalci",
       "joy for the righteous",
       "ha"
+    ],
+    [
+      "or zarua latzaddik uleyishrei lev simchah",
+      "light is sown for the righteous and joy for upright hearts",
+      "he"
     ]
   ],
   "12": [
@@ -333,7 +333,7 @@
       "pcm"
     ],
     [
-      "ẹ dúpẹ́ nígbà tí ẹ rántí mímọ́ rẹ",
+      "ẹ dúpẹ́ nígbà tí ẹ rántí mímọ́ rẹ̀",
       "give thanks when you remember his holiness",
       "yo"
     ],
@@ -343,14 +343,14 @@
       "de"
     ],
     [
-      "simchu tzaddikim baAdonai vehodu lezekher kodsho",
-      "rejoice in the LORD, righteous ones, and thank the remembrance of his holiness",
-      "he"
-    ],
-    [
       "Rejoice an tank him fi holiness",
       "rejoice and thank him for holiness",
       "jam"
+    ],
+    [
+      "simchu tzaddikim baAdonai vehodu lezekher kodsho",
+      "rejoice in the LORD, righteous ones, and thank the remembrance of his holiness",
+      "he"
     ]
   ]
 }

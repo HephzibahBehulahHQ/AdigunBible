@@ -16,11 +16,6 @@
       "de"
     ],
     [
-      "chesed umishpat ashirah lekha Adonai azammerah",
-      "I sing of mercy and justice; to you, LORD, I sing",
-      "he"
-    ],
-    [
       "je chante ta bonté et ta justice",
       "I sing of your goodness and justice",
       "fr"
@@ -34,6 +29,11 @@
       "canto misericordia y justicia",
       "I sing mercy and justice",
       "es"
+    ],
+    [
+      "chesed umishpat ashirah lekha Adonai azammerah",
+      "I sing of mercy and justice; to you, LORD, I sing",
+      "he"
     ]
   ],
   "2": [
@@ -53,11 +53,6 @@
       "de"
     ],
     [
-      "askilah bederekh tamim matai tavo elai ethalech betom levavi bekerev beiti",
-      "I act wisely in a blameless way; when will you come to me; I walk with integrity at home",
-      "he"
-    ],
-    [
       "zan yi tafiya da zuciya tsarkaka",
       "I will walk with a pure heart",
       "ha"
@@ -66,6 +61,11 @@
       "Mi walk clean inside mi house",
       "I walk blamelessly inside my house",
       "jam"
+    ],
+    [
+      "askilah bederekh tamim matai tavo elai ethalech betom levavi bekerev beiti",
+      "I act wisely in a blameless way; when will you come to me; I walk with integrity at home",
+      "he"
     ]
   ],
   "3": [
@@ -85,11 +85,6 @@
       "de"
     ],
     [
-      "lo ashit leneged einai devar beliyaal asoh setim saneti lo yidbak bi",
-      "I set no wicked thing before my eyes; I hate the work of those turning aside; it shall not cling to me",
-      "he"
-    ],
-    [
       "je hais les actes mauvais",
       "I hate evil acts",
       "fr"
@@ -98,6 +93,11 @@
       "agaghị m ele ihe ọjọọ",
       "I will not look at evil",
       "ig"
+    ],
+    [
+      "lo ashit leneged einai devar beliyaal asoh setim saneti lo yidbak bi",
+      "I set no wicked thing before my eyes; I hate the work of those turning aside; it shall not cling to me",
+      "he"
     ]
   ],
   "4": [
@@ -117,11 +117,6 @@
       "de"
     ],
     [
-      "levav ikkesh yasur mimmeni ra lo eda",
-      "a perverse heart shall depart from me; I will not know evil",
-      "he"
-    ],
-    [
       "muguwar zuciya ta rabu da ni",
       "let a wicked heart depart from me",
       "ha"
@@ -130,6 +125,11 @@
       "Crooked heart haffi leave mi",
       "a crooked heart must leave me",
       "jam"
+    ],
+    [
+      "levav ikkesh yasur mimmeni ra lo eda",
+      "a perverse heart shall depart from me; I will not know evil",
+      "he"
     ]
   ],
   "5": [
@@ -149,11 +149,6 @@
       "de"
     ],
     [
-      "melashni vaseter reehu oto atzmit geva einayim urechav levav oto lo ukhal",
-      "I will cut off one who slanders secretly; proud eyes and heart I will not endure",
-      "he"
-    ],
-    [
       "je ne supporte pas les orgueilleux",
       "I do not tolerate the proud",
       "fr"
@@ -162,6 +157,11 @@
       "agaghị m anabata obi mpako",
       "I will not tolerate a proud heart",
       "ig"
+    ],
+    [
+      "melashni vaseter reehu oto atzmit geva einayim urechav levav oto lo ukhal",
+      "I will cut off one who slanders secretly; proud eyes and heart I will not endure",
+      "he"
     ]
   ],
   "6": [
@@ -181,11 +181,6 @@
       "de"
     ],
     [
-      "einai beneemnei eretz lashevet immadi holekh bederekh tamim hu yesharteni",
-      "my eyes are on the faithful in the land to dwell with me; the blameless one serves me",
-      "he"
-    ],
-    [
       "masu aminci su zauna tare da ni",
       "let the faithful dwell with me",
       "ha"
@@ -194,6 +189,11 @@
       "Faithful ones can dwell wid mi",
       "faithful ones may live with me",
       "jam"
+    ],
+    [
+      "einai beneemnei eretz lashevet immadi holekh bederekh tamim hu yesharteni",
+      "my eyes are on the faithful in the land to dwell with me; the blameless one serves me",
+      "he"
     ]
   ],
   "7": [
@@ -213,11 +213,6 @@
       "de"
     ],
     [
-      "lo yeshev bekerev beiti oseh remiyyah dover shekarim lo yikkon leneged einai",
-      "the deceiver shall not dwell in my house; a liar shall not remain before my eyes",
-      "he"
-    ],
-    [
       "les menteurs ne restent pas ici",
       "liars do not remain here",
       "fr"
@@ -226,6 +221,11 @@
       "onye ụgha agaghị anọ n’ihu m",
       "a liar will not stay before me",
       "ig"
+    ],
+    [
+      "lo yeshev bekerev beiti oseh remiyyah dover shekarim lo yikkon leneged einai",
+      "the deceiver shall not dwell in my house; a liar shall not remain before my eyes",
+      "he"
     ]
   ],
   "8": [
@@ -245,11 +245,6 @@
       "de"
     ],
     [
-      "labbeqarim atzmit kol rishei aretz lehakhrit miir Adonai kol poalei aven",
-      "each morning I destroy the wicked of the land, cutting evildoers from the LORD’s city",
-      "he"
-    ],
-    [
       "zan kawar da mugaye da safe",
       "I will remove the wicked in the morning",
       "ha"
@@ -263,6 +258,11 @@
       "kuwaondoa watenda maovu mjini",
       "remove evildoers from the city",
       "sw"
+    ],
+    [
+      "labbeqarim atzmit kol rishei aretz lehakhrit miir Adonai kol poalei aven",
+      "each morning I destroy the wicked of the land, cutting evildoers from the LORD’s city",
+      "he"
     ]
   ]
 }

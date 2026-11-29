@@ -9,3 +9,9 @@ Status: **provisional local draft**; no reader or Git edits. Source: existing `P
 - Reader token matcher: 77/77 glosses matched draft tokens. Actual reader integration, hover rendering, navigation, and visual checks are **pending**.
 - Source-meaning spot check: doubled mercy plea and refuge under God's wings (1); appeal to God Most High (2); rescue from a devourer's reproach and heavenly mercy/truth (3); lionlike enemies and weapon imagery (4); exaltation refrain (5, 11); net and pit reversing on enemies (6); steady praise, instruments, early waking, and song among nations (7–9); mercy to heaven and truth to clouds (10).
 - Manual review remains for the tone and rhythm of the refuge prayer, unforced switch flow, Hebrew and other language accuracy, gloss precision, and full Scripture meaning. **Do not mark release-ready.**
+
+## Current local editorial pass
+
+- Compared all 11 saved source verses with the emoji-stripped draft. Verse 3's Pidgin now names God as the sender from heaven; verse 4 no longer trivializes the sword-tongue threat; verse 8 now follows the saved source's early waking rather than claiming the singer awakens the dawn.
+- Regenerated and compiled: 11/11 verses and 77/77 reader-matched glosses. Strict audit has no hard structural failures but flags all 11 verses for no main-prose cue. Multilingual restatement and full spoken-voice review remain open.
+- Independent native-language and theological review, current reader rendering and actual hover inspection remain **pending**. This local draft is not approved for release.

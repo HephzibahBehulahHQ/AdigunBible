@@ -22,9 +22,23 @@ const rows = [
   row(`{{he}}—{{pcm}} stands {{yo}}, worked {{de}}. For real, his commands hold through all ages in truth and uprightness. {{ha}}; {{jam}}.`,
     ['God word stand forever', 'God’s word stands forever'], ['títí láé àti láéláé', 'forever and ever'], ['in Wahrheit und Geradheit getan', 'done in truth and uprightness'], ['semuchim laad leolam asuyim beemet veyashar', 'they stand forever, made in truth and uprightness'], [['ha', 'suna tsaye har abada', 'they stand forever'], ['jam', 'truth and right stand firm', 'truth and right stand firm']]),
   row(`{{he}}—{{pcm}} reached {{yo}}; {{de}} is his name. Seriously, he ordered his covenant forever and sent his people redemption. {{ha}}; {{jam}}.`,
-    ['God send rescue to people', 'God sent redemption to his people'], ['àwọn ènìyàn tirẹ̀ gan', 'his very own people'], ['heilig und ehrfurchtgebietend heißt er', 'his name is holy and awe-inspiring'], ['pedut shalach leamo tzivah leolam berito', 'he sent redemption to his people and commanded his covenant forever'], [['ha', 'ya aika fansa ga jama arsa', 'he sent redemption to his people'], ['jam', 'God covenant stay fi eva', 'God’s covenant remains forever']]),
+    ['God send rescue to people', 'God sent redemption to his people'], ['àwọn ènìyàn tirẹ̀ gan', 'his very own people'], ['sein Name ist heilig und ehrfurchtgebietend', 'his name is holy and awe-inspiring'], ['pedut shalach leamo tzivah leolam berito', 'he sent redemption to his people and commanded his covenant forever'], [['ha', 'ya aika fansa ga jama arsa', 'he sent redemption to his people'], ['jam', 'God covenant stay fi eva', 'God’s covenant remains forever']]),
   row(`{{he}}—{{pcm}} starts with {{yo}}; {{de}} belongs to those who obey. No cap, his praise keeps rolling forever. {{jam}}; {{ha}}.`,
     ['wisdom start with fear God', 'wisdom begins with fear of God'], ['ìbẹ̀rù Olúwa tó tọ́', 'proper reverence for the LORD'], ['gute Einsicht durch Gehorsam', 'good understanding through obedience'], ['reshit chokhmah yirat Adonai sechel tov lechol oseihem', 'fear of the LORD is the start of wisdom; those doing his commands have good understanding'], [['jam', 'God praise stay fi eva', 'God’s praise remains forever'], ['ha', 'yabonsa yana dawwama har abada', 'his praise endures forever']]),
 ];
+
+const voice = [
+  `Praise the Lord! With my whole heart I will thank him among the upright and the gathered people—{{pcm}}, {{yo}}, {{de}}, {{fr}}, {{es}}. {{he}}.`,
+  `The Lord's works are great; anyone who delights in them keeps searching them out, {{pcm}}, {{yo}}, {{de}}, {{fr}}, {{sw}}. {{he}}.`,
+  `His work carries honour and splendour, {{pcm}}, {{yo}}; his righteousness keeps standing forever, {{de}}, {{fr}}, {{ig}}. {{he}}.`,
+  `He has made his wonders unforgettable, {{pcm}}, {{yo}}; the Lord is gracious and full of compassion, {{de}}, {{fr}}, {{ig}}. {{he}}.`,
+  `He has given food to those who fear him, {{pcm}}, {{yo}}, and keeps his covenant in mind forever, {{de}}, {{ig}}, {{ha}}. {{he}}.`,
+  `He showed his people how powerful his works are, {{pcm}}, {{yo}}, so he could give them the nations' inheritance, {{de}}, {{ig}}, {{ha}}. {{he}}.`,
+  `The works of his hands are true and just, {{pcm}}, {{yo}}; every one of his commands is dependable, {{de}}, {{ha}}, {{jam}}. {{he}}.`,
+  `Those commands stand forever and ever, {{pcm}}, {{yo}}, made in truth and uprightness, {{de}}, {{ha}}, {{jam}}. {{he}}.`,
+  `He sent redemption to his people, {{pcm}}, {{yo}}, and established his covenant forever; his name is holy and worthy of awe, {{de}}, {{ha}}, {{jam}}. {{he}}.`,
+  `Wisdom starts with fear of the Lord, {{pcm}}, {{yo}}; those who carry out his commands have sound understanding, {{de}}. His praise endures forever, {{jam}}, {{ha}}. {{he}}.`,
+];
+for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
 
 writePsalmsDraft(111, rows, 'saved local Chapter 111.txt');

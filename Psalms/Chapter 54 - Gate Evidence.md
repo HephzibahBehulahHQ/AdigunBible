@@ -9,3 +9,9 @@ Status: **provisional local draft**; no reader or Git edits. Source: existing `P
 - Reader token matcher: 49/49 glosses matched draft tokens. Actual reader integration, hover rendering, navigation, and visual checks are **pending**.
 - Source-meaning spot check: prayer for saving and judgment (1–2), hostile strangers and oppressors (3), God and supporters (4), recompense in truth (5), voluntary sacrifice and praise (6), deliverance and the sight of enemies' outcome (7).
 - Manual review remains for unforced switch flow, serious prayer tone, Hebrew and other language accuracy, gloss precision, and full Scripture meaning. **Do not mark release-ready.**
+
+## Current local editorial pass
+
+- Read all seven saved source verses against the emoji-stripped draft. Removed an unsupported violence detail in verse 5, tied voluntary giving to the sacrifice rather than to the praise in verse 6, and corrected the third-person deliverance and Pidgin grammar in verse 7.
+- Regenerated and compiled: 7/7 verses and 49/49 gloss matches. Strict voice audit has no hard structural failures but flags all seven verses for no main-prose cue. Multilingual repetition and the full spoken voice remain editorial concerns.
+- Independent native-language, theological, current-reader rendering and mouse-hover checks remain **pending**; this is not final approval.

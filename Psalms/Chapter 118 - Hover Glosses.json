@@ -1,13 +1,8 @@
 {
   "1": [
     [
-      "hodu laAdonai ki tov ki leolam chasdo",
-      "give thanks to the LORD, for he is good and mercy is forever",
-      "he"
-    ],
-    [
-      "make una thank the Lord",
-      "let everyone thank the LORD",
+      "make una thank am",
+      "let everyone thank him",
       "pcm"
     ],
     [
@@ -16,26 +11,36 @@
       "yo"
     ],
     [
+      "miséricorde",
+      "mercy",
+      "fr"
+    ],
+    [
       "seine Güte bleibt ewig",
       "his mercy remains forever",
       "de"
     ],
     [
-      "sa miséricorde dure toujours",
-      "his mercy endures forever",
-      "fr"
+      "hodu laAdonai ki tov",
+      "give thanks to the LORD for he is good",
+      "he"
     ]
   ],
   "2": [
     [
-      "yomar na Yisrael ki leolam chasdo",
-      "let Israel say now that his mercy is forever",
-      "he"
+      "Israël",
+      "Israel",
+      "fr"
     ],
     [
-      "talk am now Israel",
-      "say it now, Israel",
+      "make una talk am now",
+      "let everyone say it now",
       "pcm"
+    ],
+    [
+      "yomar na Yisrael ki leolam chasdo",
+      "let Israel now say his mercy is forever",
+      "he"
     ],
     [
       "àánú rẹ̀ títí láé",
@@ -46,23 +51,23 @@
       "seine Güte bleibt ewig",
       "his mercy remains forever",
       "de"
-    ],
-    [
-      "Israël le dise maintenant",
-      "let Israel say it now",
-      "fr"
     ]
   ],
   "3": [
     [
-      "yomru na veit Aharon ki leolam chasdo",
-      "let the house of Aaron say his mercy is forever",
-      "he"
+      "la maison d’Aaron",
+      "the house of Aaron",
+      "fr"
     ],
     [
-      "Aaron family talk am",
-      "Aaron’s family says it",
+      "make una talk am now",
+      "let everyone say it now",
       "pcm"
+    ],
+    [
+      "yomru na veit Aharon ki leolam chasdo",
+      "let the house of Aaron now say his mercy is forever",
+      "he"
     ],
     [
       "àánú rẹ̀ títí láé",
@@ -73,23 +78,23 @@
       "seine Güte bleibt ewig",
       "his mercy remains forever",
       "de"
-    ],
-    [
-      "la maison Aaron le dise",
-      "let Aaron’s house say it",
-      "fr"
     ]
   ],
   "4": [
     [
-      "yomru na yirei Adonai ki leolam chasdo",
-      "let those fearing the LORD say his mercy is forever",
-      "he"
+      "ceux qui le craignent",
+      "those who fear him",
+      "fr"
     ],
     [
-      "fear the Lord speak up",
-      "those fearing the LORD speak up",
+      "make una talk am now",
+      "let everyone say it now",
       "pcm"
+    ],
+    [
+      "yomru na yirei Adonai ki leolam chasdo",
+      "let those fearing the LORD now say his mercy is forever",
+      "he"
     ],
     [
       "àánú rẹ̀ títí láé",
@@ -100,50 +105,50 @@
       "seine Güte bleibt ewig",
       "his mercy remains forever",
       "de"
-    ],
-    [
-      "ceux qui le craignent parlent",
-      "those who fear him speak",
-      "fr"
     ]
   ],
   "5": [
-    [
-      "min hametzar karati Yah anani vamerchav Yah",
-      "from distress I called the LORD; he answered with a wide place",
-      "he"
-    ],
-    [
-      "I call God for trouble",
-      "I called God in trouble",
-      "pcm"
-    ],
     [
       "ìpọ́njú tó dì mí mú",
       "distress that trapped me",
       "yo"
     ],
     [
+      "min hametzar karati Yah",
+      "from distress I called the LORD",
+      "he"
+    ],
+    [
+      "I call am for trouble",
+      "I called him in trouble",
+      "pcm"
+    ],
+    [
+      "ọ zara m",
+      "he answered me",
+      "ig"
+    ],
+    [
       "er gab mir weiten Raum",
       "he gave me wide space",
       "de"
-    ],
-    [
-      "ọ zara m n nsogbu",
-      "he answered me in distress",
-      "ig"
     ]
   ],
   "6": [
     [
-      "Adonai li lo ira mah yaaseh li adam",
-      "the LORD is for me; I will not fear; what can a person do",
+      "God dey my side",
+      "God is on my side",
+      "pcm"
+    ],
+    [
+      "Adonai li lo ira",
+      "the LORD is for me; I will not fear",
       "he"
     ],
     [
-      "God dey for my side",
-      "God is on my side",
-      "pcm"
+      "Onyenwe anyị",
+      "the LORD",
+      "ig"
     ],
     [
       "kí ni ènìyàn lè ṣe",
@@ -154,22 +159,12 @@
       "ich fürchte mich nicht",
       "I am not afraid",
       "de"
-    ],
-    [
-      "Onyenwe anyị nọ n akụkụ m",
-      "the LORD is on my side",
-      "ig"
     ]
   ],
   "7": [
     [
-      "Adonai li beozrai vaani ereh vesonai",
-      "the LORD is among my helpers; I will look on those hating me",
-      "he"
-    ],
-    [
-      "God dey help my helpers",
-      "God helps those who help me",
+      "God dey among my helpers",
+      "God is among my helpers",
       "pcm"
     ],
     [
@@ -178,8 +173,13 @@
       "yo"
     ],
     [
+      "Adonai li beozrai vaani ereh",
+      "the LORD is with my helpers and I will see",
+      "he"
+    ],
+    [
       "meinen Wunsch an Hassern sehen",
-      "see my desired outcome against haters",
+      "see my desired outcome concerning those who hate me",
       "de"
     ],
     [
@@ -195,19 +195,19 @@
       "he"
     ],
     [
-      "trust God pass human being",
-      "trust God more than humans",
+      "sich auf Menschen verlassen",
+      "rely on people",
+      "de"
+    ],
+    [
+      "trust God pass people",
+      "trust God more than people",
       "pcm"
     ],
     [
       "gbẹ́kẹ̀lé Olúwa ní gbogbo ìgbà",
       "trust the LORD at all times",
       "yo"
-    ],
-    [
-      "sich auf Menschen verlassen",
-      "rely on human beings",
-      "de"
     ],
     [
       "tụkwasị Onyenwe anyị obi karịa mmadụ",
@@ -217,24 +217,24 @@
   ],
   "9": [
     [
+      "Vertrauen auf mächtige Fürsten",
+      "trust in powerful princes",
+      "de"
+    ],
+    [
       "tov lachasot baAdonai mibetoach bindivim",
       "better to take refuge in the LORD than trust princes",
       "he"
     ],
     [
-      "trust God pass big rulers",
-      "trust God more than great rulers",
+      "trust God pass rulers",
+      "trust God more than rulers",
       "pcm"
     ],
     [
       "Olúwa ni ibi ààbò",
       "the LORD is the place of refuge",
       "yo"
-    ],
-    [
-      "Vertrauen auf mächtige Fürsten",
-      "trust in powerful princes",
-      "de"
     ],
     [
       "dogara ga Ubangiji ya fi kyau",
@@ -244,9 +244,9 @@
   ],
   "10": [
     [
-      "kol goyim sevavuni beshem Adonai ki amilam",
-      "all nations surrounded me; in the LORD’s name I will cut them off",
-      "he"
+      "al ummai",
+      "the nations",
+      "ha"
     ],
     [
       "all nations surround me",
@@ -254,6 +254,11 @@
       "pcm"
     ],
     [
+      "beshem Adonai ki amilam",
+      "in the LORD’s name I will cut them off",
+      "he"
+    ],
+    [
       "ní orúkọ Olúwa gan",
       "in the LORD’s own name",
       "yo"
@@ -262,25 +267,25 @@
       "sie endgültig ganz vernichten",
       "utterly destroy them",
       "de"
-    ],
-    [
-      "al ummai sun kewaye ni",
-      "the nations surrounded me",
-      "ha"
     ]
   ],
   "11": [
-    [
-      "savvuni gam sevavuni beshem Adonai ki amilam",
-      "they surrounded me, yes surrounded me, but in the LORD’s name I will cut them off",
-      "he"
-    ],
     [
       "dem surround me plenty",
       "they surrounded me repeatedly",
       "pcm"
     ],
     [
+      "sun kewaye ni sosai",
+      "they surrounded me closely",
+      "ha"
+    ],
+    [
+      "beshem Adonai ki amilam",
+      "in the LORD’s name I will cut them off",
+      "he"
+    ],
+    [
       "ní orúkọ Olúwa gan",
       "in the LORD’s own name",
       "yo"
@@ -289,23 +294,18 @@
       "sie endgültig ganz vernichten",
       "utterly destroy them",
       "de"
-    ],
-    [
-      "sun kewaye ni sosai",
-      "they surrounded me closely",
-      "ha"
     ]
   ],
   "12": [
     [
-      "savvuni chidvorim doachu keesh kotzim beshem Adonai amilam",
-      "they surrounded me like bees, died out like thorn-fire; in the LORD’s name I cut them off",
-      "he"
+      "dem swarm like bees",
+      "they swarmed like bees",
+      "pcm"
     ],
     [
-      "dem surround like angry bees",
-      "they surrounded me like angry bees",
-      "pcm"
+      "ƙudan zuma",
+      "bees",
+      "ha"
     ],
     [
       "oyin tí ń fò ká",
@@ -318,26 +318,26 @@
       "de"
     ],
     [
-      "kamar ƙudan zuma sun kewaye ni",
-      "they surrounded me like bees",
-      "ha"
+      "beshem Adonai ki amilam",
+      "in the LORD’s name I will cut them off",
+      "he"
     ]
   ],
   "13": [
-    [
-      "dacho dechitani linpol vaAdonai azar ani",
-      "you shoved me hard to make me fall, but the LORD helped me",
-      "he"
-    ],
     [
       "you push me hard",
       "you pushed me hard",
       "pcm"
     ],
     [
-      "ṣubú sínú ìparun ńlá",
-      "fall into great ruin",
+      "kí n lè ṣubú",
+      "so that I might fall",
       "yo"
+    ],
+    [
+      "dacho dechitani linpol vaAdonai azar ani",
+      "you shoved me hard to make me fall, but the LORD helped me",
+      "he"
     ],
     [
       "der HERR half mir",
@@ -352,12 +352,7 @@
   ],
   "14": [
     [
-      "ozi vezimrat Yah vayehi li lishuah",
-      "the LORD is my strength and song and became my salvation",
-      "he"
-    ],
-    [
-      "Lord be my strength",
+      "Lord na my strength",
       "the LORD is my strength",
       "pcm"
     ],
@@ -367,21 +362,26 @@
       "yo"
     ],
     [
-      "mein Lied und meine Rettung",
-      "my song and my salvation",
-      "de"
-    ],
-    [
       "God strength and song fi mi",
       "God is strength and song to me",
       "jam"
+    ],
+    [
+      "ozi vezimrat Yah vayehi li lishuah",
+      "the LORD is my strength and song and became my salvation",
+      "he"
+    ],
+    [
+      "mein Lied und meine Rettung",
+      "my song and my salvation",
+      "de"
     ]
   ],
   "15": [
     [
-      "kol rinah vishuah beoholei tzadikim yemin Adonai osah chayil",
-      "joy and salvation sound in righteous tents; the LORD’s right hand acts valiantly",
-      "he"
+      "àwọn àgọ́ olódodo ń yọ̀",
+      "the tents of the righteous rejoice",
+      "yo"
     ],
     [
       "joy shout for righteous tents",
@@ -389,26 +389,26 @@
       "pcm"
     ],
     [
-      "àwọn àgọ́ olódodo ń yọ̀",
-      "the tents of the righteous rejoice",
-      "yo"
+      "rescue song ring through tents",
+      "rescue songs ring through the tents",
+      "jam"
+    ],
+    [
+      "yemin Adonai osah chayil",
+      "the LORD’s right hand acts valiantly",
+      "he"
     ],
     [
       "die Rechte des HERRN wirkt",
       "the LORD’s right hand acts",
       "de"
-    ],
-    [
-      "rescue song ring through tents",
-      "rescue songs ring through the tents",
-      "jam"
     ]
   ],
   "16": [
     [
-      "yemin Adonai romemah yemin Adonai osah chayil",
-      "the LORD’s right hand is exalted and acts with power",
-      "he"
+      "ọwọ́ ọ̀tún Olúwa náà",
+      "the LORD’s right hand",
+      "yo"
     ],
     [
       "God right hand rise high",
@@ -416,9 +416,9 @@
       "pcm"
     ],
     [
-      "ọwọ́ ọ̀tún Olúwa náà",
-      "the LORD’s right hand",
-      "yo"
+      "yemin Adonai osah chayil",
+      "the LORD’s right hand acts valiantly",
+      "he"
     ],
     [
       "mächtige Taten immer vollbringen",
@@ -433,14 +433,14 @@
   ],
   "17": [
     [
-      "lo amut ki echyeh vaasaper maasei Yah",
-      "I will not die but live and recount the LORD’s works",
-      "he"
-    ],
-    [
       "I go live not die",
       "I will live and not die",
       "pcm"
+    ],
+    [
+      "lo amut ki echyeh vaasaper maasei Yah",
+      "I will not die but live and recount the LORD’s works",
+      "he"
     ],
     [
       "ìyè tó ń tẹ̀síwájú",
@@ -460,19 +460,19 @@
   ],
   "18": [
     [
-      "yassor yisserani Yah velamavet lo netanani",
-      "the LORD chastened me severely but did not give me to death",
-      "he"
-    ],
-    [
-      "God discipline me hard",
-      "God disciplined me severely",
+      "e correct me hard",
+      "he corrected me severely",
       "pcm"
     ],
     [
       "ìjìyà tó le gan",
       "discipline that was very severe",
       "yo"
+    ],
+    [
+      "yassor yisserani Yah velamavet lo netanani",
+      "the LORD chastened me severely but did not give me to death",
+      "he"
     ],
     [
       "nicht dem Tod übergeben",
@@ -487,19 +487,19 @@
   ],
   "19": [
     [
-      "pitchu li shaarei tzedek avo vam odeh Yah",
-      "open righteous gates to me; I will enter and thank the LORD",
-      "he"
-    ],
-    [
-      "open righteous gate for me",
-      "open the righteous gate for me",
-      "pcm"
-    ],
-    [
       "ẹnu-ọ̀nà ìdájọ́ ododo náà",
       "the gate of righteousness",
       "yo"
+    ],
+    [
+      "make una open am now",
+      "open it for me now",
+      "pcm"
+    ],
+    [
+      "pitchu li shaarei tzedek",
+      "open for me the gates of righteousness",
+      "he"
     ],
     [
       "hineingehen und Gott danken",
@@ -509,9 +509,9 @@
   ],
   "20": [
     [
-      "zeh hashaar laAdonai tzadikim yavo uvo",
-      "this is the LORD’s gate; the righteous enter it",
-      "he"
+      "ẹnu-ọ̀nà Olúwa tó ṣí",
+      "the LORD’s gate that opens",
+      "yo"
     ],
     [
       "this na God gate",
@@ -519,9 +519,9 @@
       "pcm"
     ],
     [
-      "ẹnu-ọ̀nà Olúwa tó ṣí",
-      "the LORD’s gate that opens",
-      "yo"
+      "zeh hashaar laAdonai tzadikim yavo uvo",
+      "this is the LORD’s gate; the righteous enter it",
+      "he"
     ],
     [
       "Gerechte gehen hier hinein",
@@ -531,19 +531,19 @@
   ],
   "21": [
     [
-      "odekha ki anitani vatehi li lishuah",
-      "I thank you because you answered me and became my salvation",
-      "he"
-    ],
-    [
       "I go thank you Lord",
       "I will thank you, LORD",
       "pcm"
     ],
     [
-      "o gbọ́ ìpè mi",
-      "you heard my call",
+      "o dá mi lóhùn",
+      "you answered me",
       "yo"
+    ],
+    [
+      "odekha ki anitani vatehi li lishuah",
+      "I thank you because you answered me and became my salvation",
+      "he"
     ],
     [
       "du wurdest meine Rettung",
@@ -552,11 +552,6 @@
     ]
   ],
   "22": [
-    [
-      "even maasu habonim hayetah lerosh pinah",
-      "the stone rejected by builders became the head of the corner",
-      "he"
-    ],
     [
       "builders reject the stone",
       "builders rejected the stone",
@@ -568,17 +563,17 @@
       "yo"
     ],
     [
+      "even maasu habonim hayetah lerosh pinah",
+      "the stone the builders refused became the head of the corner",
+      "he"
+    ],
+    [
       "zum wichtigsten Eckstein geworden",
       "become the most important cornerstone",
       "de"
     ]
   ],
   "23": [
-    [
-      "meet Adonai hayetah zot hi niflat beeineinu",
-      "this came from the LORD and is marvelous in our eyes",
-      "he"
-    ],
     [
       "God do this work",
       "God did this work",
@@ -590,6 +585,11 @@
       "yo"
     ],
     [
+      "meet Adonai hayetah zot hi niflat beeineinu",
+      "this came from the LORD and is marvelous in our eyes",
+      "he"
+    ],
+    [
       "wunderbar in unseren Augen",
       "wonderful in our eyes",
       "de"
@@ -597,9 +597,9 @@
   ],
   "24": [
     [
-      "zeh hayom asah Adonai nagilah venismechah vo",
-      "this is the day the LORD made; let us rejoice and be glad",
-      "he"
+      "ọjọ́ tí Olúwa ṣe",
+      "the day the LORD made",
+      "yo"
     ],
     [
       "God make this day",
@@ -607,9 +607,9 @@
       "pcm"
     ],
     [
-      "ọjọ́ tí Olúwa ṣe",
-      "the day the LORD made",
-      "yo"
+      "zeh hayom asah Adonai",
+      "this is the day the LORD made",
+      "he"
     ],
     [
       "freuen und froh sein",
@@ -619,8 +619,8 @@
   ],
   "25": [
     [
-      "anna Adonai hoshiah na anna Adonai hatzlichah na",
-      "please LORD save now; please LORD grant success now",
+      "Adonai hoshiah na hatzlichah na",
+      "LORD, save now and grant success now",
       "he"
     ],
     [
@@ -641,8 +641,8 @@
   ],
   "26": [
     [
-      "barukh haba beshem Adonai berachnuchem mibeit Adonai",
-      "blessed is one coming in the LORD’s name; we bless you from his house",
+      "barukh haba beshem Adonai",
+      "blessed is one coming in the LORD’s name",
       "he"
     ],
     [
@@ -663,19 +663,19 @@
   ],
   "27": [
     [
-      "El Adonai vayaer lanu isru chag baavotim",
-      "God is the LORD and gave us light; bind the sacrifice with cords",
+      "El Adonai vayaer lanu",
+      "God is the LORD and gave us light",
       "he"
-    ],
-    [
-      "God show us light",
-      "God showed us light",
-      "pcm"
     ],
     [
       "ìmọ́lẹ̀ rẹ̀ sí wa",
       "his light to us",
       "yo"
+    ],
+    [
+      "God show us light",
+      "God showed us light",
+      "pcm"
     ],
     [
       "Opfer mit Seilen anbinden",
@@ -685,14 +685,14 @@
   ],
   "28": [
     [
-      "Eli atah veodeka Elohai aromemeka",
-      "you are my God and I will thank and exalt you",
-      "he"
-    ],
-    [
       "you be my God",
       "you are my God",
       "pcm"
+    ],
+    [
+      "Eli atah veodeka Elohai",
+      "you are my God and I will thank you",
+      "he"
     ],
     [
       "èmi yóò yìn ọ",
@@ -707,19 +707,19 @@
   ],
   "29": [
     [
-      "hodu laAdonai ki tov ki leolam chasdo",
-      "give thanks to the LORD for he is good and his mercy is forever",
-      "he"
-    ],
-    [
-      "make una thank the Lord",
-      "let everyone thank the LORD",
+      "make una thank am",
+      "let everyone thank him",
       "pcm"
     ],
     [
       "ó dára ní gbogbo ìgbà",
       "he is good at all times",
       "yo"
+    ],
+    [
+      "hodu laAdonai ki tov",
+      "give thanks to the LORD for he is good",
+      "he"
     ],
     [
       "seine Güte bleibt ewig",

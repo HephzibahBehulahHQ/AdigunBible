@@ -7,7 +7,7 @@ const rows = [
   row(`“How long {{pcm}}? {{yo}}—{{de}}! {{he}}.” Selah. {{fr}}; {{ig}}.`,
     ['una go judge anyhow','will you judge unjustly'], ['ń ṣe ojúsàájú fún àwọn búburú','show favoritism to the wicked'], ['bevorzugt ihr die Gottlosen','do you favor the wicked'], ['ad matai tishpetu avel ufnei reshaim tisu','how long will you judge unjustly and favor the wicked'], [['fr','favoriser les méchants','favor the wicked'], ['ig','unu na-ekpe ikpe na-ezighị ezi','you judge unjustly']]),
   row(`“{{pcm}}—poor folk and fatherless children need justice. {{yo}}; {{de}}. {{he}}—give the needy a fair ruling.” {{fr}}; {{ig}}.`,
-    ['stand up for poor ones','defend the poor'], ['dájọ́ òdodo fún aláìní','do justice for the needy'], ['schützt die armen Waisen','protect the poor orphans'], ['shiftu dal veyatom ani varash hatzdiku','defend the poor and fatherless; do justice to the afflicted and needy'], [['fr','défendez le pauvre et l’orphelin','defend the poor and the orphan'], ['ig','chebe ogbenye na nwa mgbei','defend the poor and orphan']]),
+    ['Stand up for poor ones','defend the poor'], ['dájọ́ òdodo fún aláìní','do justice for the needy'], ['schützt die armen Waisen','protect the poor orphans'], ['shiftu dal veyatom ani varash hatzdiku','defend the poor and fatherless; do justice to the afflicted and needy'], [['fr','défendez le pauvre et l’orphelin','defend the poor and the orphan'], ['ig','chebe ogbenye na nwa mgbei','defend the poor and orphan']]),
   row(`“{{pcm}}; {{yo}}. {{de}}—pull them clear of wicked hands, {{he}}.” {{fr}}; {{ig}}.`,
     ['Carry poor people comot danger','bring poor people out of danger'], ['gbà wọ́n lọ́wọ́ àwọn búburú','save them from the wicked'], ['rettet die Armen und Bedürftigen','rescue the poor and needy'], ['paltu dal ve-evyon miyad reshaim hatzilu','deliver the poor and needy; rescue them from the wicked’s hand'], [['fr','délivrez les pauvres','deliver the poor'], ['ig','napụta ndị nọ ná mkpa','deliver those in need']]),
   row(`They {{pcm}}; {{yo}} with no clue where they're going. {{de}}—even earth's foundations wobble, {{he}}. {{ha}}; {{jam}}; {{es}}.`,
@@ -17,8 +17,20 @@ const rows = [
   row(`“But {{pcm}}; {{yo}}. {{de}}—your rank won't hold off death, {{he}}.” {{ha}}; {{jam}}.`,
     ['una go die like men','you will die like men'], ['yóò ṣubú bí ọ̀kan àwọn olóyè','will fall like one of the princes'], ['werdet wie Fürsten fallen','will fall like princes'], ['akhen keadam temutun ucheachad hasarim tipolu','but you shall die like men and fall like one of the princes'], [['ha','za ku mutu kamar mutane','you will die like humans'], ['jam','Dem fall like princes','they fall like princes']]),
   row(`God, {{pcm}}! {{yo}}; {{de}}—the nations are yours, {{he}}. {{ha}}; {{jam}}.`,
-    ['abeg rise judge di earth','please arise and judge the earth'], ['gbogbo orílẹ̀ èdè jẹ́ tirẹ','all nations belong to you'], ['alle Völker gehören dir','all nations belong to you'], ['kumah Elohim shaftah haaretz ki atah tinchal bechol hagoyim','arise God and judge the earth, for you inherit all nations'], [['ha','ka yi hukunci a duniya','judge the earth'], ['jam','Every nation belong to yuh','every nation belongs to you']]),
+    ['make you rise judge di earth','may you rise and judge the earth'], ['gbogbo orílẹ̀ èdè jẹ́ tirẹ','all nations belong to you'], ['alle Völker gehören dir','all nations belong to you'], ['kumah Elohim shaftah haaretz ki atah tinchal bechol hagoyim','arise God and judge the earth, for you inherit all nations'], [['ha','ka yi hukunci a duniya','judge the earth'], ['jam','Every nation belong to yuh','every nation belongs to you']]),
 ];
+
+const voice = [
+  `{{pcm}}, {{de}}; there among the gods he {{yo}}—{{he}}, {{fr}}, {{ig}}.`,
+  `“How long {{pcm}} and {{yo}}? {{de}}—{{he}}.” Selah. {{fr}}, {{ig}}.`,
+  `“{{pcm}} and the fatherless; {{yo}} for the afflicted and needy. {{de}}—{{he}}, {{fr}}, {{ig}}.”`,
+  `“{{pcm}}; {{yo}}. {{de}}—get them clear of wicked hands, {{he}}, {{fr}}, {{ig}}.”`,
+  `They {{pcm}} and don't understand; {{yo}}, while {{de}}. {{he}}—{{ha}}, {{jam}}, {{es}}.`,
+  `“{{pcm}}: you are gods, and {{yo}}. {{de}}—{{he}}, {{ha}}, {{jam}}, {{sw}}.”`,
+  `“But {{pcm}} and {{yo}}; {{de}}—no title can stop that fall. {{he}}, {{ha}}, {{jam}}.”`,
+  `God, {{pcm}}; {{yo}}, because {{de}}. {{he}}—{{ha}}, {{jam}}.`,
+];
+for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
 
 if (rows.length !== 8) throw new Error(`Psalm 82 draft incomplete: ${rows.length}/8 verses`);
 writePsalmsDraft(82, rows, 'saved local Psalm 82 (8 verses)');

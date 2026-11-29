@@ -21,7 +21,7 @@ const rows = [
   row(`God, {{pcm}}; {{yo}}. {{de}}—{{he}}. Remember the Kishon defeat, {{sw}}.`,
     ['do dem like Midian','do to them as to Midian'], ['bí Sísérà àti Jábínì','as with Sisera and Jabin'], ['am Bach von Kischon','at the brook of Kishon'], ['aseh lahem keMidyan keSisera kheYavin benachal Kishon','do to them as to Midian, Sisera, and Jabin by the Kishon brook'], [['sw','kama Midiani na Sisera','as with Midian and Sisera']]),
   row(`At Endor {{pcm}}; their bodies {{yo}}. {{de}}—{{he}}. Their defeat left them like dung on the earth, seriously.`,
-    ['Dem perish for Endor','they perished at Endor'], ['di ìdọ̀tí fún ilẹ̀','became refuse for the earth'], ['wurden Dung für die Erde','became dung for the earth'], ['nishmedu veEin Dor hayu domen laadamah','they perished at Endor and became dung for the ground']),
+    ['Dem die for Endor','they died at Endor'], ['di ìdọ̀tí fún ilẹ̀','became refuse for the earth'], ['wurden Dung für die Erde','became dung for the earth'], ['nishmedu veEin Dor hayu domen laadamah','they perished at Endor and became dung for the ground']),
   row(`Make their nobles {{pcm}} and Zeeb; let their princes end up {{yo}}. {{de}}—{{he}}.`,
     ['end up like Oreb','become like Oreb'], ['bí Séba àti Sálmúnà','like Zebah and Zalmunna'], ['ihre Fürsten wie Sebach und Zalmunna','their princes like Zebah and Zalmunna'], ['shitemo nediveimo keOrev vechiZeev ukhol nesicheimo kheZevach uchiTzalmuna','make their nobles like Oreb and Zeeb, all princes like Zebah and Zalmunna']),
   row(`They said, “{{pcm}}!” {{yo}}—{{de}}. {{he}}; they aimed to claim God's dwellings.`,
@@ -33,12 +33,34 @@ const rows = [
   row(`So {{pcm}}; {{yo}}. {{de}}—{{he}}. Let the storm make them afraid.`,
     ['chase dem with storm','pursue them with a storm'], ['fi ìjì rẹ dẹ́rù bà wọ́n','terrify them with your storm'], ['verfolge sie im Sturm','pursue them in the storm'], ['ken tirdfem besaarekha uvesufatekha tevahaleim','so pursue them with your tempest and terrify them with your storm']),
   row(`{{pcm}} so {{yo}}, Lord. {{de}}—{{he}}. Let that shame drive them to your name.`,
-    ['fill dem face with shame','fill their faces with shame'], ['kí wọ́n wá orúkọ rẹ','that they seek your name'], ['damit sie deinen Namen suchen','so they seek your name'], ['maleh feneihem kalon vivakshu shimkha Adonai','fill their faces with shame, that they may seek your name, LORD']),
+    ['Fill dem face with shame','fill their faces with shame'], ['kí wọ́n wá orúkọ rẹ','that they seek your name'], ['damit sie deinen Namen suchen','so they seek your name'], ['maleh feneihem kalon vivakshu shimkha Adonai','fill their faces with shame, that they may seek your name, LORD']),
   row(`{{pcm}} forever; {{yo}}. Let them perish, {{de}}—{{he}}.`,
     ['Make dem stay confounded and troubled','let them remain confounded and troubled'], ['jẹ́ kí ìtìjú bá wọn','let shame fall on them'], ['für immer beschämt werden','be shamed forever'], ['yevshu veyibahalu adei ad veyachperu veyovedu','let them be shamed and troubled forever, disgraced and perish']),
   row(`So people {{pcm}}: you alone, whose name is Jehovah, {{yo}}. {{de}}; {{he}}—Most High over all the earth.`,
-    ['go know this truth','will know this truth'], ['ni Ọ̀gá Gíga lórí gbogbo ayé','are Most High over all earth'], ['allein du heißt Jehova','you alone are called Jehovah'], ['veyedu ki atah shimkha YHWH levadekha Elyon al kol haaretz','let them know you alone, whose name is YHWH, are Most High over all the earth']),
+    ['go know this truth','will know this truth'], ['ìwọ ni Ọ̀gá Gíga lórí gbogbo ayé','you are Most High over all the earth'], ['allein du heißt Jehova','you alone are called Jehovah'], ['veyedu ki atah shimkha YHWH levadekha Elyon al kol haaretz','let them know you alone, whose name is YHWH, are Most High over all the earth']),
 ];
+
+const voice = [
+  `God, {{pcm}}; {{yo}}, {{de}}. We need you to answer—{{he}}, {{fr}}, {{ig}}, {{ha}}, {{jam}}.`,
+  `Look—your enemies {{pcm}} and your haters {{yo}}; {{de}}. {{he}}—{{fr}}, {{ig}}, {{ha}}, {{jam}}.`,
+  `They {{pcm}} against your people, {{yo}}; {{de}}. {{he}}—{{fr}}, {{ig}}, {{ha}}, {{jam}}.`,
+  `They say, “{{pcm}} as a nation, {{yo}}!” {{de}}—{{he}}, {{fr}}, {{ig}}, {{ha}}, {{jam}}.`,
+  `{{pcm}}; they're joined in a pact against you—{{yo}}, {{de}}, {{he}}, {{es}}.`,
+  `Their camps gather: {{pcm}}; {{yo}} with {{de}}—{{he}}.`,
+  `The list keeps coming: {{pcm}}, {{yo}}, and {{de}}—{{he}}.`,
+  `{{pcm}}; Lot's children get help—{{yo}}, {{de}}, {{he}}. Selah.`,
+  `God, {{pcm}}—{{yo}}; {{de}}. {{he}}; {{sw}}.`,
+  `{{pcm}}; like dung across the ground they lay—{{yo}}, {{de}}, {{he}}.`,
+  `Make their nobles {{pcm}} and Zeeb; their princes, {{yo}}. {{de}}—{{he}}.`,
+  `They said, “{{pcm}}!” {{yo}}, {{de}}—{{he}}.`,
+  `My God, {{pcm}}; scatter them {{yo}}, {{de}}—{{he}}.`,
+  `As {{pcm}} and flame {{yo}}, {{de}}—{{he}}.`,
+  `So {{pcm}} and {{yo}}; {{de}}—{{he}}.`,
+  `{{pcm}}; {{yo}}, LORD; {{de}}—{{he}}.`,
+  `{{pcm}} forever; {{yo}}. Let them perish—{{de}}, {{he}}.`,
+  `Then people {{pcm}}: you alone bear the name Jehovah—{{yo}}, {{de}}, {{he}}.`,
+];
+for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
 
 if (rows.length !== 18) throw new Error(`Psalm 83 draft incomplete: ${rows.length}/18 verses`);
 writePsalmsDraft(83, rows, 'saved local Psalm 83 (18 verses)');

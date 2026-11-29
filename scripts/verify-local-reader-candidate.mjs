@@ -22,10 +22,19 @@ if (sourceCount !== verses.length) throw new Error(`Source has ${sourceCount} ve
 let scriptCount = 0;
 if (candidate) {
   const html = readFileSync(candidate, 'utf8');
-  const scripts = [...html.matchAll(/<script([^>]*)>([\s\S]*?)<\/script>/gu)]
-    .filter(([, attrs, code]) => !/\bsrc=/u.test(attrs) && code.trim() && !/application\/ld\+json/u.test(attrs));
-  for (const [, , code] of scripts) new Script(code);
-  scriptCount = scripts.length;
+  const scriptTags = /<script\b([^>]*)>/giu;
+  const lower = html.toLowerCase();
+  let tag;
+  while ((tag = scriptTags.exec(html))) {
+    const close = lower.indexOf('</script>', scriptTags.lastIndex);
+    if (close < 0) throw new Error('Unclosed reader script tag');
+    const code = html.slice(scriptTags.lastIndex, close);
+    if (!/\bsrc\s*=/iu.test(tag[1]) && code.trim() && !/application\/ld\+json/iu.test(tag[1])) {
+      new Script(code);
+      scriptCount += 1;
+    }
+    scriptTags.lastIndex = close + '</script>'.length;
+  }
   if (versesVar && !html.includes(`verses:${versesVar}`)) throw new Error('Reader verse entry missing');
   if (glossesVar && !html.includes(`${chapter}:${glossesVar}`)) throw new Error('Reader gloss entry missing');
 }
@@ -40,7 +49,8 @@ for (let verse = 1; verse <= verses.length; verse++) {
   if (!rows?.length) throw new Error(`Missing verse ${verse} glosses`);
   for (const [phrase, meaning, language] of [...rows].sort((a, b) => b[0].split(' ').length - a[0].split(' ').length)) {
     if (!meaning || !language) throw new Error(`Verse ${verse}: empty gloss`);
-    const parts = phrase.split(' ');
+    const parts = phrase.match(word) ?? [];
+    if (!parts.length) throw new Error(`Verse ${verse}: empty gloss phrase`);
     const start = words.findIndex((_, i) => parts.every((part, j) => words[i + j]?.[1] === part && !used.has(i + j)));
     if (start < 0) throw new Error(`Verse ${verse}: reader cannot match ${language} phrase ${phrase}`);
     parts.forEach((_, j) => used.add(start + j));

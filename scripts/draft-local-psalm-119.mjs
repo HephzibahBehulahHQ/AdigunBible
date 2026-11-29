@@ -3,28 +3,28 @@ import { writePsalmsDraft } from './draft-local-psalms-common.mjs';
 // Psalm 119 is drafted by eight-verse Hebrew letter stanzas. Keep source order.
 const rows = [
   // Aleph — verses 1–8
-  { text: `Fam, {{pcm}}; {{yo}}. {{he}}—{{de}}. The LORD's teaching keeps their steps clean, for real. {{fr}}.`, sw: [
+  { text: `Fam, {{pcm}}. Their road stays clean as they walk in the LORD's teaching: {{yo}}; {{he}}. {{de}}; {{fr}}.`, sw: [
     ['pcm','person wey walk clean dey blessed','the person who walks blamelessly is blessed'], ['yo','alábùkún ni ẹni tó ń rìn ní òfin Olúwa','blessed is the one walking in the LORD’s law'], ['he','ashrei temimei derekh haholkhim betorat Adonai','blessed are the blameless in the way who walk in the LORD’s law'], ['de','sie gehen im Gesetz des HERRN','they walk in the LORD’s law'], ['fr','heureux ceux qui suivent sa loi','blessed are those who follow his law'],
   ] },
-  { text: `Checking boxes alone? That's not the vibe. {{pcm}}; {{yo}}. {{he}}, {{de}}—God gets a real whole-heart search, and that path is blessed. {{ig}}.`, sw: [
-    ['pcm','dem hold im words search God full heart','they keep his testimonies and seek God wholeheartedly'], ['yo','wọn ń pa ẹ̀rí rẹ mọ́ tọkàntọkàn','they keep his testimonies wholeheartedly'], ['he','ashrei notzrei edotav bekhol lev yidreshuhu','blessed are those keeping his testimonies and seeking him with all the heart'], ['de','sie suchen ihn mit ganzem Herzen','they seek him with their whole heart'], ['ig','ha na-achọ ya n’obi ha niile','they seek him with all their heart'],
+  { text: `Blessed are the whole-hearted seekers: {{pcm}}; {{yo}}. {{he}}; {{de}}. {{ig}}—they hold his testimonies close.`, sw: [
+    ['pcm','dem hold im words search God full heart','they keep his testimonies and seek God wholeheartedly'], ['yo','wọn ń pa ẹ̀rí rẹ̀ mọ́ tọkàntọkàn','they keep his testimonies wholeheartedly'], ['he','ashrei notzrei edotav bekhol lev yidreshuhu','blessed are those keeping his testimonies and seeking him with all the heart'], ['de','sie suchen ihn mit ganzem Herzen','they seek him with their whole heart'], ['ig','ha na-achọ ya n’obi ha niile','they seek him with all their heart'],
   ] },
-  { text: `No crooked side quest: {{pcm}}; {{yo}}. {{he}}—{{de}}. Their feet stay on his road, no cap. {{ha}}.`, sw: [
+  { text: `No crooked steps here, {{pcm}}; {{yo}}. {{he}}—their feet stay on his road, {{de}}; {{ha}}.`, sw: [
     ['pcm','dem no dey do wicked thing','they do no wicked thing'], ['yo','wọn kò ṣe ohun búburú rárá','they do no evil at all'], ['he','af lo faalu avlah bidrakhav halakhu','they do no iniquity and walk in his ways'], ['de','sie gehen auf seinen Wegen','they walk in his ways'], ['ha','ba sa aikata mugunta ba','they do not commit evil'],
   ] },
-  { text: `God, you made this assignment clear: {{he}}; {{pcm}}. {{yo}}—{{de}}. Keep your precepts with serious care, no cap; a half-hearted skim will not carry them. {{jam}}.`, sw: [
+  { text: `God, you gave the charge: {{he}}. {{pcm}}; {{yo}}; {{de}}. We will guard your precepts with care, {{jam}}.`, sw: [
     ['he','atah tzivita pikkudeikha lishmor meod','you commanded your precepts to be kept diligently'], ['pcm','you order us make we keep am well','you ordered us to keep them carefully'], ['yo','o pàṣẹ kí a pa ìlànà rẹ mọ́','you commanded us to keep your precepts'], ['de','deine Gebote sollen wir sorgfältig bewahren','we must carefully keep your commands'], ['jam','Keep di instruction dem good an proper','keep the instructions well and properly'],
   ] },
-  { text: `Lowkey, I need my own steps lined up: {{pcm}}. {{yo}}; {{he}}—{{de}}. Let me actually keep your statutes, God. {{fr}}.`, sw: [
+  { text: `God, set my steps firm, {{pcm}}. {{yo}}; {{he}}. Let me keep your statutes, {{de}}; {{fr}}.`, sw: [
     ['pcm','make my road straight to your law','set my path straight toward your law'], ['yo','kí ọ̀nà mi lè dúró ṣinṣin','may my way stand firm'], ['he','achlai yikkonu derakhai lishmor chukkeikha','oh that my ways were established to keep your statutes'], ['de','meine Wege sollen deine Satzungen bewahren','my ways should keep your statutes'], ['fr','guide mes pas vers tes règles','guide my steps toward your rules'],
   ] },
-  { text: `When every command stays in my sight, shame has nowhere to hold on. {{pcm}}; {{yo}}. {{he}}, {{de}}—for real, I want the whole set in view. {{ig}}.`, sw: [
+  { text: `When all your commands stay in view, shame cannot hold me, {{pcm}}. {{yo}}; {{he}}. {{de}}; {{ig}}.`, sw: [
     ['pcm','I no go shame when I look all','I will not be ashamed when I look at all'], ['yo','mi ò ní tìjú mọ́ rárá','I will not be ashamed at all'], ['he','az lo evosh behabiti el kol mitzvoteikha','then I will not be ashamed when looking at all your commandments'], ['de','ich achte auf alle deine Gebote','I regard all your commands'], ['ig','agaghị m enwe ihere ọzọ','I will no longer be ashamed'],
   ] },
-  { text: `As I learn your right judgments, {{pcm}}; {{yo}}. {{he}}—{{de}}. My whole heart will give you praise, for real. {{ha}}.`, sw: [
+  { text: `As your right judgments sink in, {{de}}, my praise rises from an honest heart, {{pcm}}. {{yo}}; {{he}}; {{ha}}.`, sw: [
     ['pcm','I go praise you with honest heart','I will praise you with an honest heart'], ['yo','ọkàn mi yóò yìn ọ ní òtítọ́','my heart will praise you sincerely'], ['he','odekha beyoser levav belomdi mishpetei tzidkekha','I will praise you with upright heart as I learn your righteous judgments'], ['de','ich lerne deine gerechten Urteile','I learn your righteous judgments'], ['ha','zan yabe ka da zuciya ɗaya','I will praise you with a whole heart'],
   ] },
-  { text: `God, {{pcm}}; {{yo}}. {{he}}—{{de}}. I will keep your statutes; please do not leave me stranded, fr. {{jam}}.`, sw: [
+  { text: `God, I will keep your statutes, {{pcm}}; {{yo}}. Please do not leave me utterly, {{de}}. {{he}}; {{jam}}.`, sw: [
     ['pcm','I go keep your word no leave me','I will keep your word; do not leave me'], ['yo','màá pa òfin rẹ mọ́ má fi mí sílẹ̀','I will keep your law; do not abandon me'], ['he','et chukkeikha eshmor al taazveni ad meod','I will keep your statutes; do not forsake me utterly'], ['de','verlass mich bitte nicht völlig','please do not forsake me completely'], ['jam','Mi keep yuh rule nuh lef mi','I keep your rule; do not leave me'],
   ] },
   // Beth — verses 9–16
@@ -53,7 +53,7 @@ const rows = [
     ['pcm','I dey enjoy your law no forget','I delight in your law and will not forget'], ['yo','màá yọ̀ nínú òfin rẹ kò ní gbàgbé','I will delight in your law and not forget'], ['he','bechukkoteikha eshtaasha lo eshkach devarekha','I delight in your statutes and will not forget your word'], ['de','ich vergesse dein Wort nicht','I do not forget your word'], ['ig','agaghị m echefu okwu gị','I will not forget your word'],
   ] },
   // Gimel — verses 17–24
-  { text: `God, I'm asking for life, not a vague boost: {{pcm}}; {{yo}}. {{he}}—{{de}}. Let me breathe and keep your word, for real. {{ha}}.`, sw: [
+  { text: `God, show your servant kindness so I can live, {{pcm}}; {{yo}}. {{he}}—{{de}}. Let me keep your word as I breathe, for real. {{ha}}.`, sw: [
     ['pcm','treat your servant well make I live','deal generously with your servant so I may live'], ['yo','ṣe rere fún ìránṣẹ́ rẹ kí n lè wà láàyè','do good to your servant so I may live'], ['he','gemol al avdekha echyeh veeshmerah devarekha','deal generously with your servant so I may live and keep your word'], ['de','ich will leben und dein Wort bewahren','I want to live and keep your word'], ['ha','ka yi wa bawanka alheri','show goodness to your servant'],
   ] },
   { text: `Open my eyes, God: {{pcm}}. {{yo}}; {{he}}—{{de}}. Let me catch the wonders hiding in your law, for real. {{jam}}.`, sw: [
@@ -65,13 +65,13 @@ const rows = [
   { text: `My soul is stretched thin with longing: {{pcm}}. {{yo}}—{{he}}; {{de}}. For real, your judgments stay on my mind all day. {{ig}}. {{es}}.`, sw: [
     ['pcm','my soul dey break from longing','my soul breaks from longing'], ['yo','ọkàn mi ń fọ́ nítorí ìfẹ́ sí ìdájọ́ rẹ','my soul breaks with longing for your judgments'], ['he','garsah nafshi letaavah el mishpateikha','my soul is crushed with longing for your judgments'], ['de','ich sehne mich ständig nach deinen Urteilen','I long constantly for your judgments'], ['ig','mkpụrụ obi m na-achọ ikpe gị','my soul longs for your judgments'], ['es','anhelo tus juicios todo el tiempo','I long for your judgments all the time'],
   ] },
-  { text: `The proud wander off your commands, and {{pcm}}. {{yo}}; {{he}}—{{de}}. Your rebuke lands on their arrogance, no cap. {{ha}}.`, sw: [
+  { text: `The proud stray from your commands and stand under a curse; {{pcm}}. {{yo}}; {{he}}—{{de}}. Your rebuke reaches them, no cap. {{ha}}.`, sw: [
     ['pcm','you don rebuke proud people wey stray','you rebuked proud people who stray'], ['yo','o bá àwọn agbéraga tó ṣìnà wí','you rebuke the proud who stray'], ['he','gaarta zedim arurim hashogim mimitzvoteikha','you rebuked the cursed proud who stray from your commands'], ['de','du tadelst die stolzen Verirrten','you rebuke the proud who have strayed'], ['ha','ka tsawata wa masu girman kai','you rebuke the proud'],
   ] },
   { text: `God, I've held on to your testimonies while shame keeps reaching for me: {{pcm}}; {{yo}}. {{he}}—{{de}}. Please lift that contempt off me, for real. {{jam}}.`, sw: [
     ['pcm','take shame and scorn comot from me','take shame and scorn away from me'], ['yo','mú ẹ̀gàn àti àbùkù kúrò lọ́dọ̀ mi','remove reproach and contempt from me'], ['he','gal mealai cherpah vavuz ki edotekha natzarti','remove reproach and contempt from me for I kept your testimonies'], ['de','ich habe deine Zeugnisse bewahrt','I have kept your testimonies'], ['jam','Tek di shame an scorn offa mi','take the shame and scorn off me'],
   ] },
-  { text: `Princes can sit in a circle and talk against me all they want; {{pcm}}. {{yo}}. {{he}}—{{de}}. No cap, I keep turning my mind toward your statutes. {{fr}}.`, sw: [
+  { text: `Princes sit and speak against me, {{pcm}}. {{yo}}. {{he}}—{{de}}. Even there I keep turning my mind toward your statutes, no cap. {{fr}}.`, sw: [
     ['pcm','dem sit dey talk against me','they sit and speak against me'], ['yo','àwọn olórí jókòó ń sọ̀rọ̀ lòdì sí mi','the leaders sit and speak against me'], ['he','gam yashvu sarim bi nidbaru avdekha yasiach bechukkeikha','princes sat and spoke against me; your servant meditates on your statutes'], ['de','ich sinne über deine Satzungen nach','I meditate on your statutes'], ['fr','les princes parlent contre moi','the princes speak against me'],
   ] },
   { text: `Your testimonies are my go-to counsel, and I actually enjoy listening: {{pcm}}. {{yo}}; {{he}}—{{de}}. No cap, their guidance is a delight. {{ig}}. {{sw}}.`, sw: [
@@ -84,7 +84,7 @@ const rows = [
   { text: `I put my whole route on the table before you: {{pcm}}; {{yo}}. {{he}}—{{de}}. You answered; now teach me your statutes, no cap. {{jam}}.`, sw: [
     ['pcm','I tell you my way you answer','I told you my ways and you answered'], ['yo','mo sọ ọ̀nà mi o sì gbọ́ mi','I told my ways and you heard me'], ['he','derakhai siparti vataaneni lamdeni chukkeikha','I declared my ways and you answered; teach me your statutes'], ['de','lehre mich jetzt deine Satzungen','teach me your statutes now'], ['jam','Mi tell yuh mi way teach mi','I told you my way; teach me'],
   ] },
-  { text: `A quick glance at your precepts won't cut it: {{pcm}}. {{yo}}; {{he}}—{{de}}. Give me understanding, and I'll talk through your wonders for real. {{fr}}.`, sw: [
+  { text: `Make the path of your precepts clear to me, {{pcm}}. {{yo}}; {{he}}—{{de}}. Then I will tell of your wondrous works, for real. {{fr}}.`, sw: [
     ['pcm','make I understand how your rules work','let me understand the way of your rules'], ['yo','jẹ́ kí n lóye ọ̀nà ìlànà rẹ','let me understand the way of your precepts'], ['he','derekh pikkudeikha havineni veasichah benifleotekha','make me understand your precepts; I will speak of your wonders'], ['de','dann erzähle ich deine Wunder','then I will tell of your wonders'], ['fr','je parlerai de tes merveilles','I will speak of your wonders'],
   ] },
   { text: `Grief has my soul sliding toward the floor: {{pcm}}. {{yo}}; {{he}}—{{de}}. God, let your word lift me back up, for real. {{ig}}.`, sw: [
@@ -113,12 +113,12 @@ const rows = [
     ['pcm','make I walk for your command road','make me walk in your command path'], ['yo','darí mi sí ọ̀nà àwọn àṣẹ rẹ','lead me into the path of your commands'], ['he','hadrikheni bintiv mitzvoteikha ki vo chafatzti','lead me in your command path for I delight in it'], ['de','denn dieser Weg macht mir Freude','for this way brings me joy'], ['fr','conduis moi sur ta voie','lead me on your way'],
   ] },
   { text: `God, turn my heart toward your testimonies: {{pcm}}. {{yo}}; {{he}}—{{de}}. Profit can stay off the throne of my desire, for real. {{ig}}.`, sw: [
-    ['pcm','turn my heart from money to you','turn my heart from money toward you'], ['yo','yí ọkàn mi sí ẹ̀rí rẹ kì í ṣe owó','turn my heart to your testimonies, not money'], ['he','hat libi el edotekha veal el batza','incline my heart to your testimonies and not to gain'], ['de','nicht zu gierigem Gewinn','not toward greedy gain'], ['ig','tụgharịa obi m n okwu gị','turn my heart toward your word'],
+    ['pcm','turn my heart from greedy gain','turn my heart from greedy gain'], ['yo','yí ọkàn mi sí ẹ̀rí rẹ kì í ṣe ojúkòkòrò','turn my heart to your testimonies, not greed'], ['he','hat libi el edotekha veal el batza','incline my heart to your testimonies and not to gain'], ['de','nicht zu gierigem Gewinn','not toward greedy gain'], ['ig','tụgharịa obi m n okwu gị','turn my heart toward your word'],
   ] },
   { text: `God, pull my gaze away from empty things: {{pcm}}. {{yo}}; {{he}}—{{de}}. No cap, bring me alive on your road instead. {{ha}}.`, sw: [
     ['pcm','turn my eyes from useless things','turn my eyes from worthless things'], ['yo','yí ojú mi kúrò ní asán','turn my eyes from vanity'], ['he','haaver einai mereot shav bidrakekha chayeni','turn my eyes from vanity and revive me in your way'], ['de','belebe mich auf deinem Weg','revive me in your way'], ['ha','ka kawar da idanuna daga banza','turn my eyes from vanity'],
   ] },
-  { text: `God, lock your promise in place for your servant: {{pcm}}. {{yo}}; {{he}}—{{de}}. For real, I want to live among those who revere you. {{jam}}.`, sw: [
+  { text: `God, make your word firm for your servant: {{pcm}}. {{yo}}; {{he}}—{{de}}. I am devoted to revering you; let your promise hold, for real. {{jam}}.`, sw: [
     ['pcm','make your word stand firm for me','make your word stand firm for me'], ['yo','mú ọ̀rọ̀ rẹ dúró ṣinṣin fún mi','establish your word firmly for me'], ['he','hakem leavdekha imratekha asher leyiratekha','establish your word for your servant devoted to fearing you'], ['de','dein Diener lebt in Ehrfurcht','your servant lives in reverence'], ['jam','Mek yuh promise stand fi mi','make your promise stand for me'],
   ] },
   { text: `That shame hanging over me? {{pcm}}. {{yo}}; {{he}}—{{de}}. Please take it off me; your judgments are good, no cap. {{fr}}.`, sw: [
@@ -190,7 +190,7 @@ const rows = [
   { text: `No delay, God; my feet answered your commands right away: {{pcm}}. {{yo}}; {{he}}—{{de}}. For real, I moved before excuses could start. {{ig}}.`, sw: [
     ['pcm','I hurry no delay to obey','I hurry and do not delay obeying'], ['yo','mo yára mi ò sì pẹ́ láti gbọ́ràn','I hurried and did not delay obeying'], ['he','chashti velo hitmahmahti lishmor mitzvoteikha','I hurried and did not delay keeping your commands'], ['de','ich zögere keinen Augenblick beim Gehorsam','I do not delay a moment in obedience'], ['ig','agaghị m egbu oge irube isi','I will not delay obedience'],
   ] },
-  { text: `The wicked wrapped their ropes around me, but they cannot take your law out of my mind: {{pcm}}. {{yo}}; {{he}}—{{de}}. No cap, I still remember. {{ha}}.`, sw: [
+  { text: `The wicked closed in and robbed me, but they cannot take your law out of my mind: {{pcm}}. {{yo}}; {{he}}—{{de}}. No cap, I still remember. {{ha}}.`, sw: [
     ['pcm','wicked people rob me I remember law','wicked people rob me but I remember the law'], ['yo','àwọn aṣebi ja mí lólè mi ò gbàgbé òfin','the wicked robbed me but I did not forget the law'], ['he','chevlei reshaim ivduni toratekha lo shakhachti','the bands of the wicked robbed me; I did not forget your law'], ['de','dein Gesetz vergesse ich trotzdem nicht','I still do not forget your law'], ['ha','miyagu sun kwace ni amma na tuna','the wicked robbed me but I remember'],
   ] },
   { text: `Even at midnight I get up to thank you: {{pcm}}. {{yo}}; {{he}}—{{de}}. For real, your righteous judgments are worth waking for. {{jam}}.`, sw: [
@@ -224,17 +224,17 @@ const rows = [
   { text: `Affliction hurt, no cap, but {{pcm}}. {{yo}}; {{he}}—{{de}}. In that hard stretch I learned your statutes for real. {{fr}}.`, sw: [
     ['pcm','trouble teach me your law well','affliction taught me your law well'], ['yo','ìpọ́njú kọ́ mi ní òfin rẹ','affliction taught me your statutes'], ['he','tov li ki uneti lemaan elmad chukkeikha','it was good that I was afflicted so I might learn your statutes'], ['de','so lernte ich deine Satzungen','so I learned your statutes'], ['fr','la souffrance m a instruit','suffering taught me'],
   ] },
-  { text: `Pile up thousands in gold and silver if you like; {{pcm}}. {{yo}}; {{he}}—{{de}}. Your spoken law still wins my heart, no cap. {{ig}}.`, sw: [
+  { text: `Gold and silver can stack by the thousands; {{pcm}}. {{yo}}; {{he}}—{{de}}. Your spoken law still outweighs them for me, no cap. {{ig}}.`, sw: [
     ['pcm','your word worth pass plenty gold','your word is worth more than much gold'], ['yo','òfin ẹnu rẹ ju wúrà lọ','the law of your mouth exceeds gold'], ['he','tov li torat pikha mealfei zahav vachesef','the law of your mouth is better to me than thousands of gold and silver'], ['de','besser als tausendmal Gold und Silber','better than thousands of gold and silver'], ['ig','iwu ọnụ gị karịrị ọlaedo','the law of your mouth surpasses gold'],
   ] },
   // Yod — verses 73–80
   { text: `God, these hands of yours made and shaped me: {{pcm}}. {{yo}}; {{he}}—{{de}}. Now help my mind catch what your commands mean, for real. {{ha}}.`, sw: [
     ['pcm','your hands make me shape me well','your hands made and shaped me'], ['yo','ọwọ́ rẹ dá mí ó sì mọ mí','your hands made and fashioned me'], ['he','yadekha asuni vayekhonenuni havineni veelmedah mitzvoteikha','your hands made and formed me; give understanding to learn your commands'], ['de','gib mir Einsicht für deine Gebote','give me insight for your commands'], ['ha','hannuwanka sun halicce ni','your hands created me'],
   ] },
-  { text: `When the people who revere you see me, let them light up: {{pcm}}. {{yo}}; {{he}}—{{de}}. They'll see I kept my hope locked on your word, for real. {{jam}}.`, sw: [
+  { text: `When the people who revere you see me, they light up: {{pcm}}. {{yo}}; {{he}}—{{de}}. They'll see I kept my hope fixed on your word, for real. {{jam}}.`, sw: [
     ['pcm','people wey fear you go rejoice seeing me','those who fear you will rejoice seeing me'], ['yo','àwọn tó bẹ̀rù rẹ yóò yọ̀ rí mi','those who fear you will rejoice seeing me'], ['he','yereekha yirauni veyismachu ki lidvarekha yichalti','those who fear you see me and rejoice because I hoped in your word'], ['de','ich hoffe fest auf dein Wort','I firmly hope in your word'], ['jam','Dem who fear yuh smile seeing mi','those who fear you rejoice seeing me'],
   ] },
-  { text: `LORD, your judgments are right; I know that deep down: {{pcm}}. {{yo}}; {{he}}—{{de}}. Even the pain you allowed came with faithfulness, no cap. {{fr}}.`, sw: [
+  { text: `LORD, your judgments are right; I know that deep down: {{pcm}}. {{yo}}; {{he}}—{{de}}. Even when you afflicted me, you acted faithfully, no cap. {{fr}}.`, sw: [
     ['pcm','your judgment right even when I suffer','your judgments are right even in my suffering'], ['yo','ìdájọ́ rẹ tọ́ ọ sì fi òtítọ́ dá mi lóró','your judgments are right and you afflicted me faithfully'], ['he','yadati Adonai ki tzedek mishpateikha veemunah inanitani','I know, LORD, your judgments are right and you afflicted me faithfully'], ['de','du hast mich in Treue gedemütigt','you afflicted me in faithfulness'], ['fr','tes jugements sont justes Seigneur','your judgments are right, LORD'],
   ] },
   { text: `Please let your loyal love come close and steady me: {{pcm}}. {{yo}}; {{he}}—{{de}}. I'm leaning on the promise you gave your servant, for real. {{ig}}.`, sw: [
@@ -328,26 +328,26 @@ const rows = [
     ['pcm','your rules give sense I hate lies','your precepts give understanding; I hate falsehood'], ['yo','ìlànà rẹ fún mi ní òye mo kórìíra irọ́','your precepts give understanding; I hate lies'], ['he','mipikkudeikha etbonan al ken saneti kol orach sheker','from your precepts I gain understanding; therefore I hate every false way'], ['de','ich hasse jeden falschen Weg','I hate every false way'], ['ig','iwu gị nyere m nghọta','your precepts gave me understanding'],
   ] },
   // Nun — verses 105–112
-  { text: `When the road goes dark, your word is my foot-level glow, God: {{pcm}}; {{yo}}. {{he}}—{{de}}. I can see the next step now, no cap. {{fr}}.`, sw: [
+  { text: `When the road goes dark, your word lights my next step like a lamp, God: {{pcm}}; {{yo}}. {{he}}—{{de}}. Your light carries my path forward, no cap. {{fr}}.`, sw: [
     ['pcm','your word dey show my foot road','your word shows the path for my feet'], ['yo','ọ̀rọ̀ rẹ jẹ́ ìmọ́lẹ̀ fún ẹsẹ̀ mi','your word is light for my feet'], ['he','ner leragli devarekha veor lintivati','your word is a lamp to my feet and a light to my path'], ['de','dein Wort leuchtet auf meinem Weg','your word shines on my path'], ['fr','ta parole éclaire mon chemin','your word lights my path'],
   ] },
   { text: `I made the vow and I mean it, Lord: {{pcm}}; {{yo}}. {{he}}—{{de}}. Your right judgments get my actual obedience, for real. {{ig}}.`, sw: [
     ['pcm','I swear say I go obey','I swear I will obey'], ['yo','mo búra pé èmi yóò pa á mọ́','I swore I would keep it'], ['he','nishbati vaakayem lishmor mishpetei tzidkekha','I swore and will keep your righteous judgments'], ['de','ich halte deine gerechten Urteile','I keep your righteous judgments'], ['ig','aga m edebe ikpe gị ziri ezi','I will keep your righteous judgments'],
   ] },
   { text: `This pain is doing the most, God; {{pcm}}. {{yo}}; {{he}}—{{de}}. Breathe life back into me as you promised, please, for real. {{ha}}.`, sw: [
-    ['pcm','suffer don too much give me life','the suffering is great; give me life'], ['yo','ìpọ́njú mi pọ̀ fún mi ní ìyè','my affliction is great; give me life'], ['he','naaniti ad meod Adonai chayeni khidvarekha','I am greatly afflicted; LORD revive me according to your word'], ['de','belebe mich nach deinem Wort','revive me according to your word'], ['ha','ka rayar da ni bisa maganarka','revive me according to your word'],
+    ['pcm','suffering don too much Lord revive me','my suffering is great; LORD, revive me'], ['yo','ìpọ́njú mi pọ̀ fún mi ní ìyè','my affliction is great; give me life'], ['he','naaniti ad meod Adonai chayeni khidvarekha','I am greatly afflicted; LORD revive me according to your word'], ['de','belebe mich nach deinem Wort','revive me according to your word'], ['ha','ka rayar da ni bisa maganarka','revive me according to your word'],
   ] },
   { text: `Lord, this praise from my mouth is freely yours: {{pcm}}; {{yo}}. {{he}}—{{de}}. Receive it, then teach me your judgments, for real. {{jam}}.`, sw: [
     ['pcm','accept praise wey my mouth give free','accept the praise my mouth freely gives'], ['yo','gba ẹbọ ìyìn ẹnu mi','accept the praise offering of my mouth'], ['he','nidvot pi retze na Adonai umishpatekha lamdeni','please accept the freewill offerings of my mouth, LORD, and teach me your judgments'], ['de','lehre mich deine gerechten Urteile','teach me your righteous judgments'], ['jam','Tek mi praise an teach mi','accept my praise and teach me'],
   ] },
-  { text: `My life stays on the line, fam: {{pcm}}; {{yo}}. {{he}}—{{de}}. Still, your law has not slipped out of my mind. {{fr}}.`, sw: [
+  { text: `My life stays on the line: {{pcm}}; {{yo}}. {{he}}—{{de}}. Still, your law has not slipped out of my mind. {{fr}}.`, sw: [
     ['pcm','my life dey my hand every time','my life is in my hand continually'], ['yo','ẹ̀mí mi wà lọ́wọ́ mi nígbà gbogbo','my life is in my hand continually'], ['he','nafshi vekhapi tamid vetoratekha lo shakhakhti','my life is in my hand continually, yet I do not forget your law'], ['de','dein Gesetz vergesse ich nicht','I do not forget your law'], ['fr','je n’oublie pas ta loi','I do not forget your law'],
   ] },
   { text: `The wicked set a trap right across my route, but I did not drift from your instructions: {{pcm}}; {{yo}}. {{he}}—{{de}}. Their setup cannot steer me, no cap. {{ig}}.`, sw: [
     ['pcm','bad people set trap I no stray','the wicked set a trap; I did not stray'], ['yo','àwọn búburú dẹ pàkúté mi ò ṣìnà','the wicked set a trap; I did not stray'], ['he','natnu reshaim pach li umipikkudeikha lo taati','the wicked set a snare for me; I did not stray from your precepts'], ['de','ich weiche von deinen Geboten nicht ab','I do not depart from your commands'], ['ig','agaghị m ahapụ iwu gị','I will not leave your commands'],
   ] },
   { text: `Your testimonies are the inheritance I claim forever, God: {{pcm}}; {{yo}}. {{he}}—{{de}}. They put real joy in my heart, for real. {{ha}}.`, sw: [
-    ['pcm','your witness na my forever inheritance','your testimonies are my inheritance forever'], ['yo','ẹ̀rí rẹ ni ogún mi títí láé','your testimonies are my inheritance forever'], ['he','nachalti edoteikha leolam ki seson libi hemah','I inherit your testimonies forever because they are my heart’s joy'], ['de','sie erfreuen mein Herz für immer','they delight my heart forever'], ['ha','shaidunka gādon zuciyata ne','your testimonies are my heart’s inheritance'],
+    ['pcm','your testimonies na my forever inheritance','your testimonies are my inheritance forever'], ['yo','ẹ̀rí rẹ ni ogún mi títí láé','your testimonies are my inheritance forever'], ['he','nachalti edoteikha leolam ki seson libi hemah','I inherit your testimonies forever because they are my heart’s joy'], ['de','sie erfreuen mein Herz für immer','they delight my heart forever'], ['ha','shaidunka gādon zuciyata ne','your testimonies are my heart’s inheritance'],
   ] },
   { text: `My heart is all in on doing what you set down: {{pcm}}; {{yo}}. {{he}}—{{de}}. I mean all the way to the end, no cap. {{jam}}.`, sw: [
     ['pcm','my heart go do your law till end','my heart will keep your statutes to the end'], ['yo','mo fi ọkàn mi sí pípa òfin rẹ mọ́','I set my heart on keeping your statutes'], ['he','natiti libi laasot chukkeikha leolam ekev','I incline my heart to perform your statutes forever to the end'], ['de','ich halte deine Satzungen bis ans Ende','I keep your statutes to the end'], ['jam','Mi heart set fi obey till di end','my heart is set to obey until the end'],
@@ -368,8 +368,8 @@ const rows = [
   { text: `Lord, keep your grip on me and I will be safe: {{pcm}}; {{yo}}. {{he}}—{{de}}. My eyes will stay on your statutes, for real. {{fr}}.`, sw: [
     ['pcm','hold me firm make I safe','hold me firm so I am safe'], ['yo','dì mí mú kí n lè wà ní ààbò','hold me so I may be safe'], ['he','seadeni veivvashea veesha bechukkeikha tamid','uphold me and I will be safe; I will regard your statutes continually'], ['de','ich achte stets auf deine Satzungen','I always attend to your statutes'], ['fr','je suivrai toujours tes règles','I will always follow your statutes'],
   ] },
-  { text: `You reject the ones who wander from your statutes: {{pcm}}; {{yo}}. {{he}}—{{de}}. Their deceit is a whole lie; it cannot stand before you, no cap. {{ig}}.`, sw: [
-    ['pcm','you reject people wey leave your rules','you reject people who depart from your statutes'], ['yo','o kọ àwọn tí wọ́n ṣìnà kúrò nínú òfin rẹ','you reject those who stray from your statutes'], ['he','salita kol shogim mechukkeikha ki sheker tarmitam','you reject all who stray from your statutes; their deceit is falsehood'], ['de','ihre Täuschung ist nichts als Lüge','their deception is nothing but a lie'], ['ig','aghụghọ ha bụ ụgha','their deceit is falsehood'],
+  { text: `You tread down those who wander from your statutes: {{pcm}}; {{yo}}. {{he}}—{{de}}. Their deceit is a whole lie; it cannot stand before you, no cap. {{ig}}.`, sw: [
+    ['pcm','you trample people wey leave your rules','you trample people who depart from your statutes'], ['yo','o tẹ àwọn tó ṣìnà kúrò nínú òfin rẹ mọ́lẹ̀','you trample those who stray from your statutes'], ['he','salita kol shogim mechukkeikha ki sheker tarmitam','you reject all who stray from your statutes; their deceit is falsehood'], ['de','ihre Täuschung ist nichts als Lüge','their deception is nothing but a lie'], ['ig','aghụghọ ha bụ ụgha','their deceit is falsehood'],
   ] },
   { text: `You sweep earth's wicked away like dross from metal: {{pcm}}; {{yo}}. {{he}}—{{de}}. Your testimonies have my heart because of that, for real. {{ha}}.`, sw: [
     ['pcm','you throw wicked people like metal dirt','you cast away the wicked like metal dross'], ['yo','o yọ àwọn búburú kúrò bí ìdọ̀tí irin','you remove the wicked like metal dross'], ['he','sigim hishbata kol rishei aretz lakhen ahavti edoteikha','you remove all earth’s wicked as dross; therefore I love your testimonies'], ['de','darum liebe ich deine Zeugnisse','therefore I love your testimonies'], ['ha','ina ƙaunar shaidunka saboda haka','therefore I love your testimonies'],
@@ -413,7 +413,7 @@ const rows = [
     ['pcm','I open mouth dey pant for your rules','I open my mouth panting for your commands'], ['yo','mo ya ẹnu mi mo ń halẹ̀ fún àṣẹ rẹ','I open my mouth and pant for your commands'], ['he','pi faarti vaeshaafah ki lemitzvotekha yaavti','I open my mouth and pant because I long for your commands'], ['de','ich sehne mich nach deinen Geboten','I long for your commands'], ['ha','ina marmarin umarninka ƙwarai','I greatly long for your commands'],
   ] },
   { text: `Lord, look my way and show mercy: {{pcm}}; {{yo}}. {{he}}—{{de}}. You do that for people who love your name; please remember me too, for real. {{jam}}.`, sw: [
-    ['pcm','look me show mercy like your lovers','look on me with the mercy you show those who love you'], ['yo','wo mí ṣàánú bí o ti ń ṣe fún olùfẹ́ orúkọ rẹ','look on me mercifully as for those who love your name'], ['he','peneh elai vechoneni khmishpat leohavei shemekha','turn toward me and have mercy as is your custom for those who love your name'], ['de','erweise mir deine gewohnte Gnade','show me your customary grace'], ['jam','Show mi mercy like yuh show yuh lovers','show me mercy as you show those who love you'],
+    ['pcm','look me show mercy like people wey love your name','look on me with mercy as on those who love your name'], ['yo','wo mí ṣàánú bí o ti ń ṣe fún olùfẹ́ orúkọ rẹ','look on me mercifully as for those who love your name'], ['he','peneh elai vechoneni khmishpat leohavei shemekha','turn toward me and have mercy as is your custom for those who love your name'], ['de','erweise mir deine gewohnte Gnade','show me your customary grace'], ['jam','Show mi mercy like dem who love yuh name','show me mercy as those who love your name'],
   ] },
   { text: `Set my steps to the beat of your word: {{pcm}}; {{yo}}. {{he}}—{{de}}. Sin in the driver's seat over me? That's not the vibe, God. {{fr}}.`, sw: [
     ['pcm','make my steps follow your word no sin rule','guide my steps by your word and let no sin rule'], ['yo','fi ọ̀rọ̀ rẹ tọ́ ìgbésẹ̀ mi má jẹ́ kí ẹ̀ṣẹ̀ jọba','guide my steps by your word; let no sin reign'], ['he','peamai hachen beimratekha veal tashlet bi kol aven','establish my steps in your word; let no iniquity rule over me'], ['de','lass keine Schuld über mich herrschen','let no sin rule over me'], ['fr','qu’aucun mal ne me domine','let no evil dominate me'],
@@ -434,7 +434,7 @@ const rows = [
   { text: `The testimonies you commanded are right and deeply dependable: {{pcm}}; {{yo}}. {{he}}—{{de}}. God, you gave us truth we can lean on, no cap. {{ig}}.`, sw: [
     ['pcm','your witness dey right and faithful well','your testimonies are righteous and very faithful'], ['yo','ẹ̀rí rẹ jẹ́ òdodo ó sì ṣeé gbẹ́kẹ̀lé','your testimonies are righteous and trustworthy'], ['he','tzivita tzedek edoteikha veemunah meod','you commanded your testimonies in righteousness and great faithfulness'], ['de','deine Zeugnisse sind sehr zuverlässig','your testimonies are very reliable'], ['ig','ama gị ziri ezi ma bụrụ eziokwu','your testimonies are right and true'],
   ] },
-  { text: `My zeal burns me up because my enemies act like your words never existed: {{pcm}}; {{yo}}. {{he}}—{{de}}. Their forgetting hurts, for real. {{ha}}.`, sw: [
+  { text: `My zeal burns me up because my enemies have forgotten your words: {{pcm}}; {{yo}}. {{he}}—{{de}}. Their forgetting hurts, for real. {{ha}}.`, sw: [
     ['pcm','my passion burn me cause enemies forget word','my zeal consumes me because enemies forget your word'], ['yo','ìtara mi ń jó mi nítorí ọ̀tá gbàgbé ọ̀rọ̀ rẹ','my zeal burns because enemies forget your word'], ['he','tzimetatni kinati ki shachechu devarekha tzarai','my zeal consumes me because my enemies forget your words'], ['de','meine Feinde vergessen deine Worte','my enemies forget your words'], ['ha','maƙiyana sun manta da maganarka','my enemies have forgotten your word'],
   ] },
   { text: `Your word is pure, through and through: {{pcm}}; {{yo}}. {{he}}—{{de}}. That is why I, your servant, love it, no cap. {{jam}}.`, sw: [
@@ -474,7 +474,7 @@ const rows = [
   { text: `But you are close to me, Lord: {{pcm}}; {{yo}}. {{he}}—{{de}}. And every command you give is truth, no cap. {{ha}}.`, sw: [
     ['pcm','God you dey near all your rules true','God, you are near and all your commands are true'], ['yo','Olúwa ìwọ súnmọ́ gbogbo àṣẹ rẹ jẹ́ òtítọ́','LORD, you are near and all your commands are true'], ['he','karov atah Adonai vekhol mitzvotekha emet','you are near, LORD, and all your commands are truth'], ['de','alle deine Gebote sind Wahrheit','all your commands are truth'], ['ha','duk umarninka gaskiya ne','all your commands are true'],
   ] },
-  { text: `Long ago I learned the foundation under your testimonies: {{pcm}}; {{yo}}. {{he}}—{{de}}. You set them there forever, no cap. {{jam}}.`, sw: [
+  { text: `Long ago I learned that you founded your testimonies to last forever: {{pcm}}; {{yo}}. {{he}}—{{de}}. Your word still stands, no cap. {{jam}}.`, sw: [
     ['pcm','long time I know your witness last forever','I have long known your testimonies last forever'], ['yo','láti ìgbà pípẹ́ ni mo ti mọ̀ pé ẹ̀rí rẹ dúró títí láé','I have known for long that your testimonies endure forever'], ['he','kedem yadati meedoteikha ki leolam yesadtam','long ago I knew your testimonies were founded forever'], ['de','du hast sie für immer gegründet','you established them forever'], ['jam','Long time mi know dem last forever','I have long known they last forever'],
   ] },
   // Resh — verses 153–160

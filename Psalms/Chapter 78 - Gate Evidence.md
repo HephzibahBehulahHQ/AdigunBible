@@ -8,3 +8,10 @@ Status: **draft; editorial quality gate not passed**. Independent voice, meaning
 - **Editorial concern:** This 72-verse history requires a sustained voice through teaching, wilderness rebellion, plagues, land settlement, Shiloh, Judah, and David. Many verses still place core-language clauses next to each other; a full natural-flow and native-language rewrite remains necessary. Review source details especially in verses 14, 21–31, 38, 49, 63–66, and 69–72. The heuristic misses these issues.
 - Reader data verifier: 72 source/draft verses in order; 306 reader-matched glosses; per-verse Pidgin/Yoruba/German/Hebrew minimums pass. Chapter totals: `pcm=72`, `yo=72`, `de=72`, `he=72`, `fr=4`, `ig=4`, `ha=4`, `jam=4`, `es=1`, `sw=1`.
 - No HTML candidate was supplied: reader navigation, actual hover behavior, and visual rendering remain pending. This chapter has not passed the release gate.
+
+## Current local editorial pass
+
+- Read all 72 saved source verses against the emoji-stripped draft through the teaching, sea crossing, rebellion, plagues, Shiloh, Judah and David sequence. Verse 34 now states that God killed some of them before they sought him; verse 63 assigns fire to young men and lost marriage to young women; verse 65 replaces metacommentary with the source's roused-warrior image.
+- All existing Yoruba `rẹ̀` occurrences in this chapter refer to God or David in third person and were retained. Verse 57's `ọfà` (“arrow”) was corrected to `wọ́n yí bí ọrun ẹ̀tàn` (“they turned like a deceitful bow”), matching the source image and hover gloss. The phrase follows the [Yoruba Psalm 78:57](https://fathersheartbible.com/read/yo/psalms/78/); final native review remains pending.
+- Regenerated and compiled: 72/72 ordered verses and 306/306 hover gloss matches. Strict audit has no hard structural failures but flags verses 34, 63, and 65 for no main-prose cue. This does **not** clear the verse 57 gloss, the 72-verse voice, theological details, or native-language gate.
+- Current reader rendering and actual mouse-hover inspection remain **pending**. This chapter is not release approved.
