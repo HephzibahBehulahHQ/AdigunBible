@@ -14,6 +14,15 @@ const rows = [
     ['dey sure for true','are surely reliable'], ['ìwà mímọ́ yẹ ilé rẹ','holiness befits your house'], ['deine Zeugnisse sind gewiss','your testimonies are sure'], ['edoteikha neemnu meod leveitekha naavah kodesh Adonai leorekh yamim','your testimonies are very sure; holiness befits your house LORD forever'], [['es','la santidad conviene a tu casa','holiness befits your house'], ['sw','ushuhuda wako ni thabiti','your testimonies are sure']]),
 ];
 
+const voice = [
+  `The Lord {{pcm}}, clothed in majesty. Strength wraps him like a robe—{{yo}}—and the world holds firm: {{de}}, {{ha}}, {{jam}}. {{fr}}; {{ig}}; {{he}}.`,
+  `Your throne {{pcm}}; you yourself are older than time, {{yo}}. {{de}}; {{fr}}; {{ig}}; {{ha}}; {{jam}}. {{he}}.`,
+  `Lord, the floods {{pcm}}—{{yo}}—and their waves keep lifting. {{de}}; {{fr}}; {{ig}}; {{ha}}; {{jam}}. {{he}}.`,
+  `The sea can roar and its waves can rise, but the Lord on high {{pcm}}. {{yo}}; {{de}}; {{fr}}; {{ig}}; {{ha}}; {{jam}}. {{he}}.`,
+  `Your testimonies {{pcm}}; what you've spoken stands firm. Lord, holiness belongs in your house for all time: {{yo}}; {{de}}; {{es}}; {{sw}}. {{he}}.`,
+];
+for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
+
 if (rows.length !== 5) throw new Error(`Psalm 93 draft incomplete: ${rows.length}/5 verses`);
 writePsalmsDraft(93, rows, 'saved local Psalm 93 (5 verses)');
 

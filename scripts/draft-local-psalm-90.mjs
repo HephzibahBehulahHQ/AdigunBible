@@ -21,7 +21,7 @@ const rows = [
   row(`All our days {{pcm}} under your wrath; our years {{yo}} like a finished tale. {{de}}—{{he}}. {{ha}}.`,
     ['dey pass away fast','pass away quickly'], ['parí bí ìtàn kúkúrú','end like a brief story'], ['unsere Jahre vergehen schnell','our years pass quickly'], ['ki chol yameinu panu veevratekha kilinu shaneinu kemo hegeh','all our days pass in your wrath; our years end like a passing sound'], [['ha','shekarunmu kamar labarin da aka gama','our years are like a finished story']]),
   row(`Seventy years {{pcm}}; eighty if strong—but {{yo}}. {{de}}—soon we fly away, {{he}}. {{ha}}.`,
-    ['na normal life span','are the usual span of years'], ['iṣẹ́ àti ìbànújẹ́ ló pọ̀','labor and sorrow abound'], ['auch achtzig vergehen schnell','even eighty years pass quickly'], ['yemei shenoteinu vahem shivim shanah veim bigvurot shemonim shanah','our years are seventy, or eighty with strength'], [['ha','wahala da baƙin ciki','labor and sorrow']]),
+    ['fit reach seventy years','can reach seventy years'], ['iṣẹ́ àti ìbànújẹ́ ló pọ̀','labor and sorrow abound'], ['auch achtzig vergehen schnell','even eighty years pass quickly'], ['yemei shenoteinu vahem shivim shanah veim bigvurot shemonim shanah','our years are seventy, or eighty with strength'], [['ha','wahala da baƙin ciki','labor and sorrow']]),
   row(`Who {{pcm}} your anger's power? {{yo}} matches the fear owed you. {{de}}—{{he}}. {{ha}}.`,
     ['fit measure yuh anger','can measure your anger'], ['ìbínú rẹ bá ìbẹ̀rù rẹ mu','your wrath accords with reverence for you'], ['wer kennt deine Zornesmacht','who knows your anger’s power'], ['mi yodea oz apekha ucheyiratekha evratekha','who knows your anger’s power, and your wrath according to your fear'], [['ha','waye ya san ƙarfin fushinka','who knows the power of your anger']]),
   row(`Teach us {{pcm}} our days, so our hearts {{yo}}. {{de}}—{{he}}. {{ha}}.`,
@@ -29,14 +29,35 @@ const rows = [
   row(`Lord, {{pcm}}—how long? {{yo}} toward your servants. {{de}}—{{he}}. {{jam}}.`,
     ['abeg come back now','please return now'], ['ṣàánú fún ìránṣẹ́ rẹ','have compassion on your servants'], ['hab Erbarmen mit deinen Dienern','have compassion on your servants'], ['shuvah Adonai ad matai vehinachem al avadeikha','return LORD, how long, and have compassion on your servants'], [['jam','Lord come back to wi','Lord return to us']]),
   row(`At morning, {{pcm}} with mercy; {{yo}} all our days. {{de}}—{{he}}. {{jam}}.`,
-    ['fill us up early','satisfy us early'], ['ká yọ̀ kí a sì láyọ̀','let us rejoice and be glad'], ['mit deiner Güte sättigen','satisfy with your mercy'], ['sabbenu vaboker chasdekha uneranenah venismechah bechol yameinu','satisfy us in morning with mercy, so we rejoice all our days'], [['jam','Make wi glad every day','make us glad every day']]),
+    ['Fill us up early','satisfy us early'], ['ká yọ̀ kí a sì láyọ̀','let us rejoice and be glad'], ['mit deiner Güte sättigen','satisfy with your mercy'], ['sabbenu vaboker chasdekha uneranenah venismechah bechol yameinu','satisfy us in morning with mercy, so we rejoice all our days'], [['jam','Make wi glad every day','make us glad every day']]),
   row(`Make us {{pcm}} for as many days as you afflicted us, as many years {{yo}}. {{de}}—{{he}}. {{jam}}.`,
-    ['glad again after pain','glad again after pain'], ['a rí ìwà búburú','we saw evil'], ['so lange wir Leid sahen','for as long as we saw suffering'], ['samchenu kimot inita-nu shenot rainu raah','make us glad for the days you afflicted us and years we saw evil'], [['jam','Joy match di years of pain','joy match the years of pain']]),
+    ['glad again after pain','glad again after pain'], ['a rí ọjọ́ ìpọnjú','we saw days of suffering'], ['so lange wir Leid sahen','for as long as we saw suffering'], ['samchenu kimot inita-nu shenot rainu raah','make us glad for the days you afflicted us and years we saw evil'], [['jam','Joy match di years of pain','joy match the years of pain']]),
   row(`Let your work {{pcm}} to your servants; {{yo}} to their children. {{de}}—{{he}}. {{jam}}.`,
     ['show up clear now','appear clearly now'], ['ògo rẹ hàn sí àwọn ọmọ wọn','your glory appears to their children'], ['deine Werke vor Dienern erscheinen','your works appear to servants'], ['yeraeh el avadeikha poolekha vahadarekha al beneihem','let your work appear to your servants and your glory to their children'], [['jam','Show di children yuh glory','show the children your glory']]),
   row(`Lord our God, let your beauty {{pcm}} on us; {{yo}} the work of our hands—yes, establish it. {{de}}—{{he}}. {{sw}}.`,
     ['dey rest upon us','rest upon us'], ['mú iṣẹ́ ọwọ́ wa dúró','establish the work of our hands'], ['bestätige unsere Hände Werk','establish the work of our hands'], ['vihi noam Adonai Eloheinu aleinu umaaseh yadeinu konenah aleinu','let the Lord our God’s beauty be upon us; establish the work of our hands'], [['sw','thibitisha kazi ya mikono yetu','establish the work of our hands']]),
 ];
+
+const voice = [
+  `LORD, {{pcm}} across every generation; {{yo}}, {{de}}—{{he}}, {{fr}}.`,
+  `Before mountains {{pcm}} or you formed earth, {{yo}}; {{de}}—{{he}}, {{fr}}, {{es}}.`,
+  `You {{pcm}} and tell humanity, “{{yo}}.” {{de}}—{{he}}, {{fr}}.`,
+  `A thousand years {{pcm}} in your sight, or {{yo}}. {{de}}—{{he}}, {{fr}}.`,
+  `You {{pcm}} like a flood; they pass like sleep, then grass {{yo}}. {{de}}—{{he}}, {{ig}}.`,
+  `At sunrise it {{pcm}}; by evening {{yo}}, {{de}}—{{he}}, {{ig}}.`,
+  `Your anger {{pcm}}; your wrath {{yo}}. {{de}}—{{he}}, {{ig}}.`,
+  `You {{pcm}}; even {{yo}} in the light of your face. {{de}}—{{he}}, {{ig}}.`,
+  `All our days {{pcm}} under your wrath; our years {{yo}}. {{de}}—{{he}}, {{ha}}.`,
+  `Our span {{pcm}}, maybe eighty with strength; yet {{yo}}, and soon we fly away. {{de}}—{{he}}, {{ha}}.`,
+  `Who {{pcm}}? Who can weigh wrath against the reverence due you—{{yo}}, {{de}}, {{he}}, {{ha}}?`,
+  `Teach us to {{pcm}} so our hearts {{yo}}. {{de}}—{{he}}, {{ha}}.`,
+  `LORD, {{pcm}}—how long? {{yo}}, {{de}}—{{he}}, {{jam}}.`,
+  `{{pcm}} with your mercy; {{yo}} all our days. {{de}}—{{he}}, {{jam}}.`,
+  `Make us {{pcm}} for as many days as you afflicted us, as many years {{yo}}. {{de}}—{{he}}, {{jam}}.`,
+  `Let your work {{pcm}} to your servants, and {{yo}}. {{de}}—{{he}}, {{jam}}.`,
+  `LORD our God, let your beauty {{pcm}}; {{yo}}—yes, establish the work of our hands. {{de}}—{{he}}, {{sw}}.`,
+];
+for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
 
 if (rows.length !== 17) throw new Error(`Psalm 90 draft incomplete: ${rows.length}/17 verses`);
 writePsalmsDraft(90, rows, 'saved local Psalm 90 (17 verses)');

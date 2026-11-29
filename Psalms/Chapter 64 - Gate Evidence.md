@@ -8,3 +8,9 @@ Status: **draft; do not mark editorially complete**. Independent voice, language
 - Reader data verifier: ten source/draft verses in order; 58 reader-matched glosses; per-verse Pidgin/Yoruba/German/Hebrew minimums pass. Chapter totals: `pcm=10`, `yo=10`, `de=10`, `he=10`, `fr=4`, `ig=4`, `ha=4`, `jam=4`, `es=1`, `sw=1`.
 - Source meaning review still needed for fear of the enemy, the attackers' secret schemes and bitter words, their fall, God's sudden judgment, public recognition, and righteous trust. Native-language review remains pending.
 - No HTML candidate was supplied: reader navigation, actual hover behavior, and visual rendering remain pending. This chapter has not passed the release gate.
+
+## Current local editorial pass
+
+- Read all ten saved source verses against the emoji-stripped draft. Removed repeated casual tags in verses 2, 6, 8, and 10 and restored the diligent search of verse 6 to the main prose. The secret assembly, sudden arrow, self-defeating tongue, public recognition and righteous trust remain in order.
+- Regenerated and compiled: 10/10 ordered verses and 58/58 hover gloss matches. Strict audit has no hard structural failures and flags four verses for no main-prose cue. The remaining stacked multilingual paraphrases keep full voice and language approval open.
+- Independent native-language/theological review, current reader rendering and actual mouse-hover inspection remain **pending**. This is not release approval.

@@ -18,4 +18,16 @@ const rows = [
   row(`Every morning I will destroy the wicked of the land, and I mean it: {{pcm}}; {{yo}}. {{de}}—{{he}}. I will cut evildoers out of the LORD's city, for real. {{ha}}; {{jam}}; {{sw}}.`,
     ['every morning I go destroy wicked','every morning I will destroy the wicked'], ['ní gbogbo òwúrọ̀ n ó pa àwọn búburú run','every morning I will destroy the wicked'], ['Übeltäter aus der Stadt des HERRN entfernen','remove evildoers from the city of the LORD'], ['labbeqarim atzmit kol rishei aretz lehakhrit miir Adonai kol poalei aven','each morning I destroy the wicked of the land, cutting evildoers from the LORD’s city'], [['ha','zan kawar da mugaye da safe','I will remove the wicked in the morning'], ['jam','Cut evildoers outta di LORD city','cut evildoers out of the LORD city'], ['sw','kuwaondoa watenda maovu mjini','remove evildoers from the city']]),
 ];
+
+const voice = [
+  `Lord, my song will hold both mercy and justice—{{pcm}}. To you I sing, {{yo}}; {{de}}; {{fr}}; {{ig}}; {{es}}. {{he}}.`,
+  `I will choose the wise, blameless way; God, when will you come to me? Even at home I'll walk with integrity in my heart—{{pcm}}, {{yo}}; {{de}}; {{ha}}; {{jam}}. {{he}}.`,
+  `I won't put wicked things before my eyes, {{pcm}}. I hate the deeds of those who turn away; they won't cling to me, {{yo}}; {{de}}; {{fr}}; {{ig}}. {{he}}.`,
+  `A twisted heart must leave me, {{pcm}}, {{yo}}; I will keep clear of wicked people, {{de}}. {{ha}}; {{jam}}. {{he}}.`,
+  `Anyone who quietly slanders a neighbour, I will cut off—{{pcm}}, {{yo}}. Haughty eyes and a proud heart will not get my approval, {{de}}; {{fr}}; {{ig}}. {{he}}.`,
+  `I will look for faithful people across the land, {{pcm}}, {{yo}}; they can live with me, and the blameless one can serve me, {{de}}. {{ha}}; {{jam}}. {{he}}.`,
+  `A deceitful person has no place in my house, {{pcm}}; a liar will not remain before my eyes, {{yo}}. {{de}}; {{fr}}; {{ig}}. {{he}}.`,
+  `Morning by morning I will destroy the wicked of the land, {{pcm}}, {{yo}}; I will cut evildoers off from the Lord's city, {{de}}. {{ha}}; {{jam}}; {{sw}}. {{he}}.`,
+];
+for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
 writePsalmsDraft(101, rows, 'saved bible.zip Psalm 101 (8 verses)');

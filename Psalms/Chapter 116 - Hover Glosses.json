@@ -1,14 +1,14 @@
 {
   "1": [
     [
-      "ahavti ki yishma Adonai et koli tachanunai",
-      "I love the LORD because he heard my voice and pleas",
-      "he"
+      "I love di Lord",
+      "I love the LORD",
+      "pcm"
     ],
     [
-      "love the Lord plenty",
-      "love the LORD deeply",
-      "pcm"
+      "ahavti ki yishma Adonai",
+      "I love because the LORD hears",
+      "he"
     ],
     [
       "ó gbọ́ ohùn mi",
@@ -16,26 +16,26 @@
       "yo"
     ],
     [
+      "ma supplication",
+      "my plea",
+      "fr"
+    ],
+    [
       "mein Flehen erreichte ihn",
       "my plea reached him",
       "de"
-    ],
-    [
-      "il a entendu ma supplication",
-      "he heard my plea",
-      "fr"
     ]
   ],
   "2": [
     [
-      "ki hitah ozno li uveyamai ekra",
-      "he inclined his ear to me, so I will call all my days",
-      "he"
-    ],
-    [
       "God bend ear for me",
       "God bent his ear to me",
       "pcm"
+    ],
+    [
+      "ki hitah ozno li",
+      "because he inclined his ear to me",
+      "he"
     ],
     [
       "ní gbogbo ọjọ́ ayé mi",
@@ -48,16 +48,16 @@
       "de"
     ],
     [
-      "je l appellerai toute ma vie",
-      "I will call on him all my life",
+      "toute ma vie",
+      "all my life",
       "fr"
     ]
   ],
   "3": [
     [
-      "afafuni chevlei mavet umetzarei sheol metzauni",
-      "death’s cords encircled me and Sheol’s pains found me",
-      "he"
+      "les liens de mort",
+      "death’s cords",
+      "fr"
     ],
     [
       "death sorrow surround me",
@@ -75,21 +75,21 @@
       "de"
     ],
     [
-      "les liens de mort m entouraient",
-      "death’s cords surrounded me",
-      "fr"
+      "Afafuni chevlei mavet umetzarei sheol metzauni",
+      "death’s cords encircled me and Sheol’s pains found me",
+      "he"
     ]
   ],
   "4": [
     [
-      "uveshem Adonai ekra anna Adonai malta nafshi",
-      "I called on the LORD’s name: please rescue my soul",
-      "he"
-    ],
-    [
       "call on the Lord",
       "call on the LORD",
       "pcm"
+    ],
+    [
+      "uveshem Adonai ekra anna",
+      "I call on the LORD’s name: please",
+      "he"
     ],
     [
       "Olúwa gba ẹ̀mí mi là",
@@ -97,26 +97,26 @@
       "yo"
     ],
     [
-      "bitte rette meine Seele",
+      "Bitte rette meine Seele",
       "please save my soul",
       "de"
     ],
     [
-      "Seigneur délivre mon âme",
-      "LORD, deliver my soul",
+      "délivre mon âme",
+      "deliver my soul",
       "fr"
     ]
   ],
   "5": [
     [
-      "chanun Adonai vetzadik veEloheinu merachem",
-      "the LORD is gracious and righteous; our God is merciful",
-      "he"
-    ],
-    [
       "God kind and just",
       "God is kind and just",
       "pcm"
+    ],
+    [
+      "chanun Adonai vetzadik veEloheinu merachem",
+      "the LORD is gracious and righteous; our God is merciful",
+      "he"
     ],
     [
       "Olúwa kún fún àánú",
@@ -129,16 +129,16 @@
       "de"
     ],
     [
-      "Chineke anyị nwere obi ebere",
-      "our God has mercy",
+      "obi ebere",
+      "compassion",
       "ig"
     ]
   ],
   "6": [
     [
-      "shomer petaim Adonai daloti veli yehoshia",
-      "the LORD guards the simple; I was low and he helped me",
-      "he"
+      "er behütet die Einfachen",
+      "he preserves the simple",
+      "de"
     ],
     [
       "I dey low down",
@@ -151,31 +151,26 @@
       "yo"
     ],
     [
-      "er behütet die Einfachen",
-      "he preserves the simple",
-      "de"
+      "Shomer petaim Adonai daloti",
+      "the LORD guards the simple; I was brought low",
+      "he"
     ],
     [
-      "o nyeere m aka",
-      "he helped me",
+      "nyeere m aka",
+      "helped me",
       "ig"
     ]
   ],
   "7": [
-    [
-      "shuvi nafshi limnuchaykhi ki Adonai gamal alaykhi",
-      "return to rest, my soul, because the LORD has dealt generously",
-      "he"
-    ],
     [
       "return to your rest",
       "return to your rest",
       "pcm"
     ],
     [
-      "ìsinmi tí Ọlọ́run fún ọ",
-      "the rest God gave you",
-      "yo"
+      "ki Adonai gamal alaykhi",
+      "because the LORD has dealt generously with you",
+      "he"
     ],
     [
       "der HERR war gütig",
@@ -183,21 +178,26 @@
       "de"
     ],
     [
-      "laghachi n izu ike gị",
-      "return to your rest",
+      "izu ike",
+      "rest",
       "ig"
+    ],
+    [
+      "ìsinmi tí Ọlọ́run fún ọ",
+      "the rest God gave you",
+      "yo"
     ]
   ],
   "8": [
     [
-      "ki chilatzta nafshi mimavet et eini min dimah",
-      "you delivered my soul from death and my eyes from tears",
-      "he"
-    ],
-    [
       "save my soul from death",
       "save my soul from death",
       "pcm"
+    ],
+    [
+      "ki chilatzta nafshi mimavet",
+      "because you rescued my soul from death",
+      "he"
     ],
     [
       "ojú mi kúrò nínú ẹkún",
@@ -217,19 +217,14 @@
   ],
   "9": [
     [
-      "ethalekh lifnei Adonai beeretzot hachayim",
-      "I will walk before the LORD in the lands of the living",
-      "he"
-    ],
-    [
       "I go walk before God",
       "I will walk before God",
       "pcm"
     ],
     [
-      "iwájú Olúwa nígbà gbogbo",
-      "before the LORD always",
-      "yo"
+      "ethalekh lifnei Adonai beeretzot hachayim",
+      "I will walk before the LORD in the lands of the living",
+      "he"
     ],
     [
       "im Land der Lebenden",
@@ -237,21 +232,31 @@
       "de"
     ],
     [
-      "zan yi tafiya a gabansa",
-      "I will walk before him",
+      "iwájú Olúwa nígbà gbogbo",
+      "before the LORD always",
+      "yo"
+    ],
+    [
+      "a gabansa",
+      "before him",
       "ha"
     ]
   ],
   "10": [
     [
-      "heemanti ki adaber ani aniti meod",
-      "I believed and spoke although greatly afflicted",
-      "he"
+      "na gaskata",
+      "I believed",
+      "ha"
     ],
     [
       "I believe so I speak",
       "I believed, so I spoke",
       "pcm"
+    ],
+    [
+      "heemanti ki adaber ani aniti meod",
+      "I believed and spoke although greatly afflicted",
+      "he"
     ],
     [
       "ìpọ́njú tó pọ̀ gan",
@@ -262,45 +267,40 @@
       "trotz schwerer Bedrängnis reden",
       "speak despite severe affliction",
       "de"
-    ],
-    [
-      "na gaskata don haka na yi magana",
-      "I believed, so I spoke",
-      "ha"
     ]
   ],
   "11": [
-    [
-      "ani amarti bechofzi kol haadam kozev",
-      "I said in my haste, all people are liars",
-      "he"
-    ],
     [
       "I talk quick quick",
       "I spoke in great haste",
       "pcm"
     ],
     [
-      "gbogbo ènìyàn ni òpùrọ́",
+      "Ani amarti bechofzi kol haadam kozev",
+      "I said in my haste, all people are liars",
+      "he"
+    ],
+    [
+      "Gbogbo ènìyàn ni òpùrọ́",
       "all people are liars",
       "yo"
+    ],
+    [
+      "cikin gaggawa",
+      "in haste",
+      "ha"
     ],
     [
       "aus meiner Hast heraus",
       "out of my haste",
       "de"
-    ],
-    [
-      "na ce cikin gaggawa",
-      "I said in haste",
-      "ha"
     ]
   ],
   "12": [
     [
-      "mah ashiv laAdonai kol tagmulohi alai",
-      "what shall I return to the LORD for all his benefits to me",
-      "he"
+      "Ubangiji",
+      "the LORD",
+      "ha"
     ],
     [
       "wetin I fit give God",
@@ -318,21 +318,21 @@
       "de"
     ],
     [
-      "me zan mayar wa Ubangiji",
-      "what shall I return to the LORD",
-      "ha"
+      "Mah ashiv laAdonai kol tagmulohi alai",
+      "what shall I return to the LORD for all his benefits to me",
+      "he"
     ]
   ],
   "13": [
     [
-      "kos yeshuot esa uveshem Adonai ekra",
-      "I will lift the cup of salvation and call on the LORD’s name",
-      "he"
-    ],
-    [
       "I go lift rescue cup",
       "I will lift the cup of salvation",
       "pcm"
+    ],
+    [
+      "ƙoƙon ceto",
+      "cup of salvation",
+      "ha"
     ],
     [
       "ife ìgbàlà tó fún mi",
@@ -340,27 +340,22 @@
       "yo"
     ],
     [
+      "Kos yeshuot esa uveshem Adonai ekra",
+      "I will lift the cup of salvation and call on the LORD’s name",
+      "he"
+    ],
+    [
       "den Namen des HERRN anrufen",
       "call on the LORD’s name",
       "de"
     ],
     [
-      "zan ɗaga ƙoƙon ceto",
-      "I will raise the cup of salvation",
-      "ha"
-    ],
-    [
-      "mi call pon di Lord",
+      "Mi call pon di Lord",
       "I call on the LORD",
       "jam"
     ]
   ],
   "14": [
-    [
-      "nedarai laAdonai ashalem negdah na lechol amo",
-      "I will pay my vows to the LORD before all his people",
-      "he"
-    ],
     [
       "I go pay my vows",
       "I will fulfill my vows",
@@ -377,8 +372,13 @@
       "de"
     ],
     [
-      "mi fulfill vow before people",
-      "I fulfill my vow before the people",
+      "Nedarai laAdonai ashalem negdah na lechol amo",
+      "I will pay my vows to the LORD before all his people",
+      "he"
+    ],
+    [
+      "before di people",
+      "before the people",
       "jam"
     ]
   ],
@@ -389,14 +389,14 @@
       "he"
     ],
     [
-      "death of God people precious",
-      "the death of God’s people is precious",
-      "pcm"
-    ],
-    [
       "àwọn ẹni mímọ́ tirẹ̀",
       "his holy ones",
       "yo"
+    ],
+    [
+      "death of God people dey precious",
+      "the death of God’s people is precious",
+      "pcm"
     ],
     [
       "kostbar in seinen Augen",
@@ -411,17 +411,17 @@
   ],
   "16": [
     [
-      "annah Adonai ki ani avdekha ben amatekha pitachta lemoserai",
-      "LORD, I am your servant, son of your maidservant; you loosened my bonds",
-      "he"
-    ],
-    [
       "I be your servant",
       "I am your servant",
       "pcm"
     ],
     [
-      "ọmọ ìránṣẹ́bìnrin rẹ̀ gan-an",
+      "ani avdekha ben amatekha",
+      "I am your servant, son of your maidservant",
+      "he"
+    ],
+    [
+      "ọmọ ìránṣẹ́bìnrin rẹ gan-an",
       "child of your very own maidservant",
       "yo"
     ],
@@ -438,11 +438,6 @@
   ],
   "17": [
     [
-      "lekha ezbach zevach todah uveshem Adonai ekra",
-      "I will offer a sacrifice of thanks and call on the LORD’s name",
-      "he"
-    ],
-    [
       "I bring thanks offering",
       "I bring a thanksgiving offering",
       "pcm"
@@ -453,22 +448,22 @@
       "yo"
     ],
     [
+      "lekha ezbach zevach todah",
+      "to you I offer a sacrifice of thanks",
+      "he"
+    ],
+    [
       "seinen Namen laut anrufen",
       "call on his name aloud",
       "de"
     ],
     [
-      "ofreceré sacrificio de gratitud",
-      "I will offer a sacrifice of gratitude",
+      "gratitud",
+      "gratitude",
       "es"
     ]
   ],
   "18": [
-    [
-      "nedarai laAdonai ashalem negdah na lechol amo",
-      "I will pay my vows to the LORD before all his people",
-      "he"
-    ],
     [
       "I go keep my vow",
       "I will keep my vow",
@@ -485,21 +480,26 @@
       "de"
     ],
     [
-      "nitazitimiza nadhiri zangu mbele yao",
+      "negdah na lechol amo",
+      "now before all his people",
+      "he"
+    ],
+    [
+      "Nitazitimiza nadhiri zangu mbele yao",
       "I will fulfill my vows before them",
       "sw"
     ]
   ],
   "19": [
     [
-      "bechatzrot beit Adonai betokheki Yerushalayim halelu Yah",
-      "in the courts of the LORD’s house, in Jerusalem’s midst, praise the LORD",
-      "he"
+      "I dey inside Jerusalem now",
+      "I am inside Jerusalem now",
+      "pcm"
     ],
     [
-      "I stand for God court",
-      "I stand in God’s court",
-      "pcm"
+      "in den Höfen seines Hauses",
+      "in the courts of his house",
+      "de"
     ],
     [
       "àárín ìlú Jerúsálẹ́mù gan-an",
@@ -507,9 +507,9 @@
       "yo"
     ],
     [
-      "in den Höfen seines Hauses",
-      "in the courts of his house",
-      "de"
+      "Betokheki Yerushalayim halelu Yah",
+      "in your midst, Jerusalem; praise the LORD",
+      "he"
     ]
   ]
 }

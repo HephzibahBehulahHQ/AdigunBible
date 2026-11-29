@@ -1,11 +1,6 @@
 {
   "1": [
     [
-      "im Adonai lo yivneh bayit shav amlu vonav bo",
-      "unless the LORD builds the house, its builders work in vain",
-      "he"
-    ],
-    [
       "God build the house",
       "God builds the house",
       "pcm"
@@ -14,6 +9,11 @@
       "iṣẹ́ àwọn akọ́lé di òfo",
       "the builders’ work becomes vain",
       "yo"
+    ],
+    [
+      "im Adonai lo yivneh bayit shav amlu vonav bo",
+      "unless the LORD builds the house, its builders work in vain",
+      "he"
     ],
     [
       "die Stadt selbst bewacht",
@@ -38,14 +38,14 @@
   ],
   "2": [
     [
-      "shav lakhem mashkimei kum meacharei shevet okhlei lechem haatzavim",
-      "it is vain to rise early, sit late, and eat sorrowful bread",
-      "he"
-    ],
-    [
       "wake early work late",
       "wake early and work late",
       "pcm"
+    ],
+    [
+      "Brot voller Sorgen essen",
+      "eat bread full of sorrows",
+      "de"
     ],
     [
       "oorun tí kò tó",
@@ -53,9 +53,9 @@
       "yo"
     ],
     [
-      "Brot voller Sorgen essen",
-      "eat bread full of sorrows",
-      "de"
+      "shav lakhem mashkimei kum meacharei shevet okhlei lechem haatzavim",
+      "it is vain to rise early, sit late, and eat sorrowful bread",
+      "he"
     ],
     [
       "il donne le sommeil à ses bien aimés",
@@ -85,11 +85,6 @@
   ],
   "3": [
     [
-      "hineh nachalat Adonai banim sachar peri habaten",
-      "children are the LORD’s heritage; womb-fruit is his reward",
-      "he"
-    ],
-    [
       "children na gift from God",
       "children are a gift from God",
       "pcm"
@@ -98,6 +93,11 @@
       "ogún láti ọwọ́ Olúwa",
       "an inheritance from the LORD",
       "yo"
+    ],
+    [
+      "hineh nachalat Adonai banim sachar peri habaten",
+      "children are the LORD’s heritage; womb-fruit is his reward",
+      "he"
     ],
     [
       "Frucht des Leibes als Lohn",
@@ -127,11 +127,6 @@
   ],
   "4": [
     [
-      "kechitzim beyad gibor ken benei haneurim",
-      "like arrows in a warrior’s hand are children of youth",
-      "he"
-    ],
-    [
       "young children like arrows",
       "children of youth are like arrows",
       "pcm"
@@ -140,6 +135,11 @@
       "ọwọ́ akíkanjú tó lágbára",
       "the strong warrior’s hand",
       "yo"
+    ],
+    [
+      "kechitzim beyad gibor ken benei haneurim",
+      "like arrows in a warrior’s hand are children of youth",
+      "he"
     ],
     [
       "Kinder aus jungen Jahren",
@@ -169,11 +169,6 @@
   ],
   "5": [
     [
-      "ashrei hagever asher mile et ashpato mehem",
-      "happy the man whose quiver is full of them",
-      "he"
-    ],
-    [
       "happy man get full quiver",
       "the happy man has a full quiver",
       "pcm"
@@ -184,19 +179,24 @@
       "yo"
     ],
     [
+      "ashrei hagever asher mile et ashpato mehem",
+      "happy the man whose quiver is full of them",
+      "he"
+    ],
+    [
       "sie werden nicht beschämt",
       "they will not be shamed",
       "de"
     ],
     [
+      "dem talk to enemies at gate",
+      "they speak with enemies at the gate",
+      "jam"
+    ],
+    [
       "ba zai ji kunya ba",
       "he will not be ashamed",
       "ha"
-    ],
-    [
-      "dem face enemies at gate",
-      "they face enemies at the gate",
-      "jam"
     ]
   ]
 }

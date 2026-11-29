@@ -2,9 +2,9 @@ import { writePsalmsDraft } from './draft-local-psalms-common.mjs';
 const row = (text, pcm, yo, de, he, extra) => ({ text, sw: [['pcm', ...pcm], ['yo', ...yo], ['de', ...de], ['he', ...he], ...extra] });
 const rows = [
   row(`New song, fam—the LORD has pulled off wonders: {{pcm}}; {{yo}}. {{de}}—{{he}}. His own right hand, his holy arm, won this victory. {{fr}}; {{ig}}; {{es}}.`,
-    ['God do wonders im hand win','God did wonders; his hand won'], ['ọwọ́ ọ̀tún rẹ mú ìṣẹ́gun wá','his right hand brought victory'], ['sein heiliger Arm errang den Sieg','his holy arm gained victory'], ['shiru laAdonai shir chadash ki niflaot asah hoshi ah lo yemino uzroa kodsho','sing a new song; he has done wonders, his right hand and holy arm won'], [['fr','sa main droite a gagné','his right hand won'], ['ig','aka nri ya meriri','his right hand won'], ['es','cantemos un canto nuevo','let us sing a new song']]),
+    ['God do wonders im hand win','God did wonders; his hand won'], ['ọwọ́ ọ̀tún rẹ̀ mú ìṣẹ́gun wá','his right hand brought victory'], ['sein heiliger Arm errang den Sieg','his holy arm gained victory'], ['shiru laAdonai shir chadash ki niflaot asah hoshi ah lo yemino uzroa kodsho','sing a new song; he has done wonders, his right hand and holy arm won'], [['fr','sa main droite a gagné','his right hand won'], ['ig','aka nri ya meriri','his right hand won'], ['es','cantemos un canto nuevo','let us sing a new song']]),
   row(`The LORD made his rescue public: {{pcm}}; {{yo}}. {{de}}—{{he}}. Nations watched his righteousness on display, no cap. {{ha}}; {{jam}}.`,
-    ['God show im rescue to everybody','God showed his rescue to everyone'], ['ó fi òdodo rẹ hàn àwọn orílẹ̀-èdè','he showed his righteousness to the nations'], ['sein Heil wurde bekannt','his salvation became known'], ['hodia Adonai yeshuato leinei haggoyim gillah tzidkato','the LORD made his salvation known; revealed his righteousness before the nations'], [['ha','ya bayyana cetonsa ga alummomi','he showed his salvation to the nations'], ['jam','Him show di nations righteousness','he showed righteousness to the nations']]),
+    ['God show im rescue to everybody','God showed his rescue to everyone'], ['ó fi òdodo rẹ̀ hàn àwọn orílẹ̀-èdè','he showed his righteousness to the nations'], ['sein Heil wurde bekannt','his salvation became known'], ['hodia Adonai yeshuato leinei haggoyim gillah tzidkato','the LORD made his salvation known; revealed his righteousness before the nations'], [['ha','ya bayyana cetonsa ga alummomi','he showed his salvation to the nations'], ['jam','Him show di nations righteousness','he showed righteousness to the nations']]),
   row(`He did not forget his loyal love and truth for Israel's house: {{pcm}}; {{yo}}. {{de}}—{{he}}. Now even the ends of the earth have seen our God's salvation, for real. {{fr}}; {{ig}}.`,
     ['God remember mercy truth for Israel','God remembered mercy and truth for Israel'], ['ó rántí àánú àti òtítọ́ fún Ísírẹ́lì','he remembered mercy and truth for Israel'], ['alle Enden der Erde sahen sein Heil','all ends of the earth saw his salvation'], ['zakhar chasdo veemunato leveit Yisrael rau kol afsei aretz et yeshuat Eloheinu','he remembered love and faithfulness for Israel; all earth’s ends saw his salvation'], [['fr','il a gardé sa bonté pour Israël','he kept his goodness for Israel'], ['ig','ụwa niile hụrụ nzọpụta ya','all the earth saw his salvation']]),
   row(`Whole earth, turn the volume up for the LORD: {{pcm}}; {{yo}}. {{de}}—{{he}}. Joy, loud praise, and singing all together, fam. {{ha}}; {{jam}}.`,
@@ -20,4 +20,17 @@ const rows = [
   row(`The LORD is coming, and the whole earth meets its Judge: {{pcm}}; {{yo}}. {{de}}—{{he}}. His verdict for the world is righteous, his judgment of peoples fair, no cap. {{fr}}; {{ig}}; {{sw}}.`,
     ['God dey come judge earth fair','God comes to judge the earth fairly'], ['ó ń bọ̀ láti dá ayé lẹ́jọ́ ní òdodo','he comes to judge earth righteously'], ['er richtet die Völker mit Gerechtigkeit','he judges the peoples with justice'], ['ki va lishpot haaretz yishpot tevel betzedek veammim bemesharim','he comes to judge earth, the world in righteousness and peoples with equity'], [['fr','il jugera le monde avec justice','he will judge the world justly'], ['ig','ọ ga-ekpe ụwa ikpe ziri ezi','he will judge the world justly'], ['sw','atawahukumu watu kwa usawa','he will judge the peoples fairly']]),
 ];
+
+const voice = [
+  `Sing the Lord a fresh song: his wonders deserve it, {{pcm}}. His own right hand and holy arm won the victory, {{yo}}; {{de}}; {{fr}}; {{ig}}; {{es}}. {{he}}.`,
+  `The Lord has made his salvation known—{{pcm}}—and shown the nations his righteousness, {{yo}}. {{de}}; {{ha}}; {{jam}}. {{he}}.`,
+  `He remembered his steadfast love and truth toward Israel, {{pcm}}; now the farthest places have seen our God's salvation. {{yo}}; {{de}}; {{fr}}; {{ig}}. {{he}}.`,
+  `Whole earth, break into loud, joyful song for the Lord—{{pcm}}! {{yo}}; {{de}}; {{ha}}; {{jam}}. {{he}}.`,
+  `Let the harp carry the song—{{pcm}}—and sing a psalm to the Lord, {{yo}}. {{de}}; {{fr}}; {{ig}}. {{he}}.`,
+  `Let trumpets and the horn ring out before the Lord, the King—{{pcm}}. {{yo}}; {{de}}; {{ha}}; {{jam}}. {{he}}.`,
+  `Sea, roar with everything in you; world, let all your people join—{{pcm}}. {{yo}}; {{de}}; {{fr}}; {{ig}}. {{he}}.`,
+  `Rivers, clap your hands; hills, sing together—{{pcm}}. {{yo}}; {{de}}; {{ha}}; {{jam}}. {{he}}.`,
+  `Sing before the Lord, because he is coming to judge the earth—{{pcm}}. He will judge the world in righteousness and its peoples with equity, {{yo}}; {{de}}; {{fr}}; {{ig}}; {{sw}}. {{he}}.`,
+];
+for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
 writePsalmsDraft(98, rows, 'saved bible.zip Psalm 98 (9 verses)');

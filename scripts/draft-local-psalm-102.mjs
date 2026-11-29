@@ -58,4 +58,36 @@ const rows = [
   row(`Your servants' children will keep living on: {{pcm}}; {{yo}}. {{de}}—{{he}}. Their descendants will stand secure before you, God; that is the closing hope. {{jam}}.`,
     ['servants children remain descendants stand firm','the children of the servants remain and descendants stand firm'], ['ọmọ àwọn ìránṣẹ́ rẹ yóò dúró','the children of your servants will remain'], ['ihre Nachkommen stehen fest vor dir','their descendants stand firm before you'], ['benei avadekha yishkonu vezaram lefaneikha yikkon','the children of your servants continue; their descendants are established before you'], [['jam','Dem children stay an seed stand firm','their children remain and descendants stand firm']]),
 ];
+
+const voice = [
+  `Lord, hear my prayer; let this cry make it all the way to you—{{pcm}}. {{yo}}; {{de}}; {{fr}}; {{es}}. {{he}}.`,
+  `I'm in trouble; please don't hide your face, {{pcm}}. Lean your ear toward me and answer quickly when I call, {{yo}}; {{de}}; {{ig}}. {{he}}.`,
+  `My days vanish like smoke, {{pcm}}; my bones burn like a hearth, {{yo}}. {{de}}; {{ha}}. {{he}}.`,
+  `My heart has been struck down and dried up like grass—{{pcm}}—so I even forget my bread, {{yo}}. {{de}}; {{jam}}. {{he}}.`,
+  `I groan until my bones feel pressed against my skin, {{pcm}}; {{yo}}. {{de}}; {{fr}}. {{he}}.`,
+  `I'm like a pelican out in the wilderness, {{pcm}}; like an owl in the desert, {{yo}}. {{de}}; {{ig}}. {{he}}.`,
+  `I lie awake, a lone sparrow on a rooftop, {{pcm}}; {{yo}}. {{de}}; {{ha}}. {{he}}.`,
+  `My enemies insult me all day, {{pcm}}; those raging against me swear against me, {{yo}}. {{de}}; {{jam}}. {{he}}.`,
+  `Ashes are my bread now, {{pcm}}, and my drink is mixed with tears, {{yo}}. {{de}}; {{fr}}. {{he}}.`,
+  `It's because of your indignation and anger: you lifted me up and threw me down, {{pcm}}, {{yo}}. {{de}}; {{ig}}. {{he}}.`,
+  `My days stretch like a fading shadow, {{pcm}}; I'm drying out like grass, {{yo}}. {{de}}; {{ha}}. {{he}}.`,
+  `But you, Lord, remain forever—{{pcm}}—and your name stays remembered through every generation, {{yo}}. {{de}}; {{jam}}. {{he}}.`,
+  `Rise and show Zion mercy now, {{pcm}}; her appointed time for favour has come, {{yo}}. {{de}}; {{fr}}. {{he}}.`,
+  `Your servants love even Zion's stones, {{pcm}}; they care for her dust, {{yo}}. {{de}}; {{ig}}. {{he}}.`,
+  `Then nations will revere your name, Lord, {{pcm}}; every king will see your glory, {{yo}}. {{de}}; {{ha}}. {{he}}.`,
+  `When the Lord rebuilds Zion, {{pcm}}, he will appear in glory, {{yo}}. {{de}}; {{jam}}. {{he}}.`,
+  `He will turn toward the destitute person's prayer, {{pcm}}; he won't despise it, {{yo}}. {{de}}; {{fr}}. {{he}}.`,
+  `Write this for a generation still to come, {{pcm}}; people not yet born will praise the Lord, {{yo}}. {{de}}; {{ig}}. {{he}}.`,
+  `From his high sanctuary, the Lord looked down; from heaven he saw the earth, {{pcm}}, {{yo}}. {{de}}; {{ha}}. {{he}}.`,
+  `He heard the prisoners groan, {{pcm}}, and came to release those marked for death, {{yo}}. {{de}}; {{jam}}. {{he}}.`,
+  `So the Lord's name will be declared in Zion, {{pcm}}, and his praise heard in Jerusalem, {{yo}}. {{de}}; {{fr}}. {{he}}.`,
+  `Peoples and kingdoms will gather to serve the Lord together, {{pcm}}, {{yo}}. {{de}}; {{ig}}; {{sw}}. {{he}}.`,
+  `But on the road he weakened my strength, {{pcm}}; he shortened my days, {{yo}}. {{de}}; {{ha}}. {{he}}.`,
+  `I said, “My God, don't take me in the middle of my days, {{pcm}}. Your years stretch through every generation, {{yo}}; {{de}}; {{jam}}. {{he}}.”`,
+  `Long ago, you laid the earth's foundation, {{pcm}}; the heavens are the work of your hands, {{yo}}. {{de}}; {{fr}}. {{he}}.`,
+  `Earth and heavens will perish and wear out like clothing, {{pcm}}, but you will remain. You will change them like a garment, {{yo}}; {{de}}; {{ig}}. {{he}}.`,
+  `But you remain the same, {{pcm}}; your years will never end, {{yo}}. {{de}}; {{ha}}. {{he}}.`,
+  `Your servants' children will keep living before you, {{pcm}}; their descendants will stand secure, {{yo}}. {{de}}; {{jam}}. {{he}}.`,
+];
+for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
 writePsalmsDraft(102, rows, 'saved bible.zip Psalm 102 (28 verses)');

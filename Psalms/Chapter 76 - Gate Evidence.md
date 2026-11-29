@@ -8,3 +8,9 @@ Status: **draft; editorial quality gate not passed**. Independent voice, meaning
 - **Editorial concern:** Judgment and defeated-warrior images need source review. Several verses have adjacent parallel multilingual clauses and require a stronger whole-verse voice. Native-language and gloss accuracy remain pending.
 - Reader data verifier: 12 source/draft verses in order; 66 reader-matched glosses; per-verse Pidgin/Yoruba/German/Hebrew minimums pass. Chapter totals: `pcm=12`, `yo=12`, `de=12`, `he=12`, `fr=4`, `ig=4`, `ha=4`, `jam=4`, `es=1`, `sw=1`.
 - No HTML candidate was supplied: reader navigation, actual hover behavior, and visual rendering remain pending. This chapter has not passed the release gate.
+
+## Current local editorial pass
+
+- Read all 12 saved source verses against the emoji-stripped draft. Verse 6 now names a **chariot** rather than an ordinary cart; verse 11 separates paid vows from gifts brought by those around God; verse 12 no longer adds “proud” to the princes. Verse 4's “your glory” now uses second-person Yoruba `rẹ`; verses 1–2 and 12 retain third-person `rẹ̀` for God.
+- Regenerated and compiled: 12/12 ordered verses and 66/66 hover gloss matches. Strict audit has no hard structural failures but flags verse 11 for no main-prose cue. The defeated-warrior scene, mountains image and stacked multilingual clauses remain editorial/native/theological review items.
+- Current reader rendering and actual mouse-hover inspection remain **pending**. This is not release approval.

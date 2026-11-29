@@ -3,7 +3,7 @@ import { writePsalmsDraft } from './draft-local-psalms-common.mjs';
 const row = (text, pcm, yo, de, he, extra = []) => ({ text, sw: [['pcm', ...pcm], ['yo', ...yo], ['de', ...de], ['he', ...he], ...extra] });
 const rows = [
   row(`Lord of hosts, {{pcm}}—{{yo}}. {{de}}; {{he}}. {{fr}}; for real, I can't get over your dwelling.`,
-    ['dey beautiful beyond words','are beautiful beyond words'], ['àwọn àgọ́ rẹ lẹ́wà gan','your tabernacles are very lovely'], ['deine Wohnungen sind lieblich','your dwellings are lovely'], ['mah yedidot mishkenoteikha Adonai tzevaot','how lovely are your dwellings, LORD of hosts'], [['fr','tes demeures sont si belles','your dwellings are so lovely']]),
+    ['your dwelling places dey lovely','your dwelling places are lovely'], ['àwọn àgọ́ rẹ lẹ́wà gan','your tabernacles are very lovely'], ['deine Wohnungen sind lieblich','your dwellings are lovely'], ['mah yedidot mishkenoteikha Adonai tzevaot','how lovely are your dwellings, LORD of hosts'], [['fr','tes demeures sont si belles','your dwellings are so lovely']]),
   row(`My soul {{pcm}} for your courts; heart and body {{yo}}. {{de}}—{{he}}. {{fr}}; I ache to be near the living God.`,
     ['dey long till e faint','longs until it faints'], ['ń ké pe Ọlọ́run alààyè','cry out to the living God'], ['meine Seele sehnt sich','my soul longs'], ['nikhsefah vegam kaltah nafshi lechatzrot Adonai','my soul longs and faints for the LORD’s courts'], [['fr','mon cœur crie vers Dieu','my heart cries to God']]),
   row(`Look—even a sparrow {{pcm}}, and a swallow {{yo}} near your altars. My King and God, {{de}}—{{he}}. {{fr}}; {{ig}}.`,
@@ -27,6 +27,22 @@ const rows = [
   row(`Lord of hosts, {{pcm}} is blessed—{{yo}}. {{de}}; {{he}}. {{jam}}; that's the one whose trust is in you.`,
     ['person wey trust you','person who trusts you'], ['ẹni tí ń gbọ́kànlé ọ','one who trusts you'], ['dir von Herzen vertraut','trusts you from the heart'], ['Adonai tzevaot ashrei adam boteach bakh','LORD of hosts, blessed is the person trusting in you'], [['jam','Blessed who trust yuh','blessed is whoever trusts you']]),
 ];
+
+const voice = [
+  `LORD of hosts, {{pcm}}! {{yo}}, {{de}}—{{he}}, {{fr}}.`,
+  `My soul {{pcm}} for your courts; heart and body {{yo}}. {{de}}—{{he}}, {{fr}}.`,
+  `Even the sparrow {{pcm}}; the swallow {{yo}} by your altars, my King and God. {{de}}—{{he}}, {{fr}}, {{ig}}.`,
+  `Those who {{pcm}} are blessed; they {{yo}} and {{de}}. {{he}}—Selah. {{fr}}, {{ig}}, {{es}}.`,
+  `Blessed is the person {{pcm}}; the ways toward you live in the heart, {{yo}}, {{de}}—{{he}}, {{ig}}, {{ha}}.`,
+  `Passing through Baca's valley, they {{pcm}}; {{yo}}, {{de}}—{{he}}, {{ig}}, {{ha}}.`,
+  `They {{pcm}}; {{yo}} before God. {{de}}—{{he}}, {{ha}}.`,
+  `LORD God of hosts, {{pcm}}; {{yo}}. {{de}}—{{he}}. Selah. {{ha}}.`,
+  `God our shield, {{pcm}}; {{yo}}. {{de}}—{{he}}, {{jam}}, {{sw}}.`,
+  `One day {{pcm}} than a thousand; I'll take {{yo}} over {{de}} any day. {{he}}—{{jam}}.`,
+  `The LORD God {{pcm}}; he {{yo}} and glory, {{de}}. He holds no good back from those who walk uprightly—{{he}}, {{jam}}.`,
+  `LORD of hosts, {{pcm}} is blessed: {{yo}}, {{de}}—{{he}}, {{jam}}.`,
+];
+for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
 
 if (rows.length !== 12) throw new Error(`Psalm 84 draft incomplete: ${rows.length}/12 verses`);
 writePsalmsDraft(84, rows, 'saved local Psalm 84 (12 verses)');

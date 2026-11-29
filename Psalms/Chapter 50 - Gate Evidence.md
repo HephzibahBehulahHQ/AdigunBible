@@ -16,3 +16,14 @@ Status: **local draft; do not release as a final chapter**. The source is the sa
 - A local source-versus-draft read covered all 23 verses and corrected the identified past-tense issue in verse 21. Independent theological review, native language grammar and gloss accuracy, visual rendering of the current edits, and browser hover inspection: **pending**. A local browser preview was attempted but its UI service timed out; Edge and Chrome headless exits produced no screenshot. No visual pass is claimed.
 
 This evidence does not mark Psalm 50 editorially complete.
+
+## Current local editorial pass
+
+- Re-read all 23 saved source verses against the emoji-stripped local draft. Reworked the chapter-specific generator to keep God's direct speech and the Psalm's judgments in spoken form; corrected duplicated joins in verses 13, 17–20 and retained the devouring fire in verse 3.
+- Regenerated and compiled the chapter: 23/23 ordered verses and 115 hover gloss entries. `verify-local-reader-candidate.mjs Psalms 50` passed with 23 each of Pidgin, Yoruba, German and Hebrew; French 5, Igbo 5, Hausa 5, Jamaican 4, Spanish 2, Swahili 2. The strict voice audit passed its structural failures but still flagged 21/23 verses for no main-prose cue.
+- Full editorial voice approval remains **pending**: several verses still repeat the same source clause across multiple switched phrases, so the joins need a deeper rewrite for distinct grammatical roles. Independent native-language, theological, current-reader rendering and hover checks also remain **pending**. These local edits are not a release gate pass.
+
+## Stricter source/voice follow-up, 29 November 2026
+
+- Reread all 23 saved source verses against emoji-stripped prose and gloss strings. Removed verse 3's unsupported claim that the fire devours “everything in its path”; kept the devouring fire before God and tempest around him. Verse 6 no longer invents a seated posture for God as judge.
+- Regenerated 23/23 ordered verses, 115/115 reader-matched hover phrases; strict audit has zero hard failures and 21 advisory main-prose cue flags. Many short verses still repeat a source clause across several languages and need a natural weaving/native-language pass. Final meaning, voice, live hover/navigation, and rendering gates remain open.

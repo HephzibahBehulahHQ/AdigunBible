@@ -8,7 +8,7 @@ const paint = (text) => text.replace(word, (token) => `${token}${emoji(token)}`)
 const entry = (lang, phrase, meaning) => ({ lang, phrase, meaning });
 const rows = [
   {
-    text: `Look, {{he}}: {{pcm}}. {{yo}} feels {{de}}—family living together with one heart. {{fr}}; {{ig}}; {{ha}}; {{jam}}. {{es}}. For real, this is good and deeply pleasant.`,
+    text: `Look, {{he}}: {{pcm}}; {{yo}}—brothers living as one. {{de}}, {{fr}}, {{ig}}, {{ha}}, {{jam}}, {{es}}: good and pleasant together.`,
     switches: {
       he: entry('he', 'hinneh mah tov umah naim', 'look, how good and how pleasant'),
       pcm: entry('pcm', 'brothers dey live as one', 'brothers live as one'),
@@ -22,7 +22,7 @@ const rows = [
     },
   },
   {
-    text: `{{he}}: {{pcm}} from {{yo}}; {{de}} slips down Aaron's beard. {{fr1}} and {{ig1}}—the precious oil keeps moving. {{ha1}}; {{jam1}}. Then {{fr2}}, {{ig2}}, {{ha2}}, {{jam2}}: it reaches the edge of his garments. {{sw}}.`,
+    text: `{{he}}—{{fr1}}, {{ig1}}: {{pcm}} from {{yo}}, {{ha1}}, {{jam1}}. It runs over Aaron's beard, {{de}}, all the way to his garments' hem, {{fr2}}, {{ig2}}, {{ha2}}, {{jam2}}, {{sw}}.`,
     switches: {
       he: entry('he', 'kashemen hatov al harosh', 'like fine oil upon the head'),
       pcm: entry('pcm', 'fine oil dey flow down', 'precious oil flows down'),
@@ -40,7 +40,7 @@ const rows = [
     },
   },
   {
-    text: `And {{he}}—{{pcm}} over {{yo}}. {{de}} is the other picture: Hermon's dew and dew on Zion's mountains. There {{fr}}, {{ig}}, {{ha}}, {{jam}}. No cap, the LORD commands the blessing there: life forever.`,
+    text: `{{de}}—{{he}}. {{pcm}} across {{yo}}; there the LORD commands blessing, {{fr}}, {{ig}}, {{ha}}, {{jam}}: life forever.`,
     switches: {
       he: entry('he', 'ketal Chermon sheyored al harerei Tziyon', 'like Hermon’s dew descending on Zion’s mountains'),
       pcm: entry('pcm', 'dew dey settle for Zion', 'dew settles upon Zion'),

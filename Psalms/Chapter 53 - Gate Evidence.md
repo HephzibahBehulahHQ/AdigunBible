@@ -1,5 +1,7 @@
 # Psalm 53 — local draft evidence
 
+Reverse Yoruba possessive audit (2026-11-29): verse 6 refers to God's people in the third person; `àwọn ènìyàn rẹ` (“your people”) conflicted with the hover gloss “his people.” Corrected to `àwọn ènìyàn rẹ̀`. Regenerated 6/6 verses and 42/42 hover matches; strict audit has zero hard failures and six advisory cue flags. Final native/voice/meaning and visual hover checks remain pending.
+
 Status: **provisional local draft**; no reader or Git edits. Source: existing `Psalms/Chapter 53.txt` (6 numbered verses).
 
 - Completeness: source and draft each have ordered verses 1–6.
@@ -10,3 +12,9 @@ Status: **provisional local draft**; no reader or Git edits. Source: existing `P
 - Source-meaning spot check: denial of God and universal corruption (1–3); the workers' devouring of God's people and refusal to call on God (4); fear, scattered besieger bones, and disgrace (5); Zion's salvation and Jacob/Israel's restored joy (6).
 - Verses 2 and 6 were corrected after source review: God's look is past narration, and the restoration explicitly comes from captivity. Compiler, audit, and matcher were rerun.
 - Manual review remains for the Gen Z rhythm of the plain prose, repeated multilingual restatements, Hebrew and other language accuracy, gloss precision, and full Scripture meaning. **Do not mark release-ready.**
+
+## Current local editorial pass
+
+- Compared all six source verses with the emoji-stripped draft. Corrected the awkward heart wording in verse 1, removed the trivializing tag from the universal corruption in verse 3, and kept the second-person agent of shame in verse 5 rather than attributing it to God. The German and Hausa glosses in verse 5 were adjusted to match their new phrases.
+- Regenerated and compiled: 6/6 verses and 42/42 gloss matches. Strict voice audit has no hard structural failures; all six verses remain flagged by its plain-prose cue heuristic. Repeated translated clauses remain an editorial voice concern.
+- Independent native-language, theological, final whole-verse voice, reader rendering and hover checks remain **pending**. This draft is not release approved.

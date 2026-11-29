@@ -1,9 +1,9 @@
 {
   "1": [
     [
-      "lulei Adonai shehayah lanu yomar na Yisrael",
-      "if the LORD had not been for us, let Israel say it",
-      "he"
+      "Ísírẹ́lì sọ ó ní báyìí",
+      "Israel, say it like this now",
+      "yo"
     ],
     [
       "Lord no dey our side",
@@ -11,9 +11,9 @@
       "pcm"
     ],
     [
-      "Ísírẹ́lì sọ ó ní báyìí",
-      "Israel, say it like this now",
-      "yo"
+      "lulei Adonai shehayah lanu yomar na Yisrael",
+      "if the LORD had not been for us, let Israel say it",
+      "he"
     ],
     [
       "es jetzt laut sagen",
@@ -38,11 +38,6 @@
   ],
   "2": [
     [
-      "lulei Adonai shehayah lanu bekum aleinu adam",
-      "if the LORD had not been for us when people rose against us",
-      "he"
-    ],
-    [
       "Lord no dey our side",
       "the LORD were not on our side",
       "pcm"
@@ -51,6 +46,11 @@
       "àwọn ènìyàn dìde sí wa",
       "people rose against us",
       "yo"
+    ],
+    [
+      "lulei Adonai shehayah lanu bekum aleinu adam",
+      "if the LORD had not been for us when people rose against us",
+      "he"
     ],
     [
       "Menschen griffen uns an",
@@ -68,17 +68,12 @@
       "ig"
     ],
     [
-      "watu walitushambulia ghafla",
-      "people attacked us suddenly",
+      "watu walitushambulia",
+      "people attacked us",
       "sw"
     ]
   ],
   "3": [
-    [
-      "azai chayim belaunu bacharot apam banu",
-      "then they would have swallowed us alive when anger burned against us",
-      "he"
-    ],
     [
       "dem for swallow us alive",
       "they would have swallowed us alive",
@@ -88,6 +83,11 @@
       "ìbínú wọn jó sí wa",
       "their anger burned against us",
       "yo"
+    ],
+    [
+      "azai chayim belaunu bacharot apam banu",
+      "then they would have swallowed us alive when anger burned against us",
+      "he"
     ],
     [
       "lebendig wären wir verschlungen",
@@ -107,9 +107,9 @@
   ],
   "4": [
     [
-      "azai hamayim shetafuni nachlah avar al nafsheinu",
-      "then waters would have swept us away and the stream crossed over our soul",
-      "he"
+      "omi tó ń ya wọlé",
+      "water rushing in",
+      "yo"
     ],
     [
       "water for cover us",
@@ -117,9 +117,9 @@
       "pcm"
     ],
     [
-      "omi tó ń ya wọlé",
-      "water rushing in",
-      "yo"
+      "azai hamayim shetafuni nachlah avar al nafsheinu",
+      "then waters would have swept us away and the stream crossed over our soul",
+      "he"
     ],
     [
       "der Strom überflutete unsere Seele",
@@ -139,24 +139,24 @@
   ],
   "5": [
     [
-      "azai avar al nafsheinu hamayim hazeidonim",
-      "then proud waters would have passed over our soul",
-      "he"
-    ],
-    [
-      "proud water cover us",
-      "proud waters covered us",
-      "pcm"
-    ],
-    [
       "omi agbéraga ń ru sókè",
       "raging waters surge upward",
       "yo"
     ],
     [
+      "proud water for cover us",
+      "proud waters would have covered us",
+      "pcm"
+    ],
+    [
       "über unsere Seele hinweg",
       "over our soul",
       "de"
+    ],
+    [
+      "azai avar al nafsheinu hamayim hazeidonim",
+      "then proud waters would have passed over our soul",
+      "he"
     ],
     [
       "ruwa masu ƙarfi sun mamaye mu",
@@ -171,18 +171,18 @@
   ],
   "6": [
     [
-      "barukh Adonai shelo netananu teref leshineihem",
-      "blessed is the LORD who did not give us as prey to their teeth",
-      "he"
-    ],
-    [
       "make we bless the Lord",
       "let us bless the LORD",
       "pcm"
     ],
     [
-      "fi wá lé wọn lọ́wọ́",
-      "hand us into their hands",
+      "barukh Adonai shelo netananu teref leshineihem",
+      "blessed is the LORD who did not give us as prey to their teeth",
+      "he"
+    ],
+    [
+      "fi wá ṣe ohun ọdẹ fún eyín wọn",
+      "make us prey for their teeth",
       "yo"
     ],
     [
@@ -203,11 +203,6 @@
   ],
   "7": [
     [
-      "nafsheinu ketzipor nimletah mipach yokshim hapach nishbar",
-      "our soul escaped like a bird from the trap; the snare broke",
-      "he"
-    ],
-    [
       "our soul escape like bird",
       "our soul escaped like a bird",
       "pcm"
@@ -216,6 +211,11 @@
       "ẹyẹ kúrò nínú ìdẹkùn",
       "a bird out of the snare",
       "yo"
+    ],
+    [
+      "nafsheinu ketzipor nimletah mipach yokshim hapach nishbar",
+      "our soul escaped like a bird from the trap; the snare broke",
+      "he"
     ],
     [
       "die Falle ist zerbrochen",
@@ -235,19 +235,19 @@
   ],
   "8": [
     [
-      "ezreinu beshem Adonai oseh shamayim vaaretz",
-      "our help is in the LORD’s name, maker of heaven and earth",
-      "he"
-    ],
-    [
       "our help na God name",
       "our help is in God’s name",
       "pcm"
     ],
     [
-      "orúkọ Olúwa tó lágbára",
-      "the LORD’s powerful name",
+      "ìrànlọ́wọ́ wa wà nínú orúkọ Olúwa",
+      "our help is in the LORD’s name",
       "yo"
+    ],
+    [
+      "ezreinu beshem Adonai oseh shamayim vaaretz",
+      "our help is in the LORD’s name, maker of heaven and earth",
+      "he"
     ],
     [
       "Himmel und Erde gemacht",

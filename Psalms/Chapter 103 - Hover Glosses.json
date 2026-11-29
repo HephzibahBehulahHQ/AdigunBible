@@ -16,11 +16,6 @@
       "de"
     ],
     [
-      "barkhi nafshi et Adonai vekhol keravai et shem kodsho",
-      "bless the LORD my soul and all within me his holy name",
-      "he"
-    ],
-    [
       "tout mon être bénit son nom",
       "all my being blesses his name",
       "fr"
@@ -29,6 +24,11 @@
       "alma mía bendice al Señor",
       "my soul blesses the LORD",
       "es"
+    ],
+    [
+      "barkhi nafshi et Adonai vekhol keravai et shem kodsho",
+      "bless the LORD my soul and all within me his holy name",
+      "he"
     ]
   ],
   "2": [
@@ -38,7 +38,7 @@
       "pcm"
     ],
     [
-      "ọkàn mi má gbàgbé gbogbo oore rẹ",
+      "ọkàn mi má gbàgbé gbogbo oore rẹ̀",
       "my soul must not forget all his benefits",
       "yo"
     ],
@@ -48,14 +48,14 @@
       "de"
     ],
     [
-      "barkhi nafshi et Adonai veal tishkechi kol gemulav",
-      "bless the LORD my soul and forget none of his benefits",
-      "he"
-    ],
-    [
       "echefula onyinye ọma ya",
       "do not forget his good gifts",
       "ig"
+    ],
+    [
+      "barkhi nafshi et Adonai veal tishkechi kol gemulav",
+      "bless the LORD my soul and forget none of his benefits",
+      "he"
     ]
   ],
   "3": [
@@ -75,14 +75,14 @@
       "de"
     ],
     [
-      "hassoleach lekhol avoneikhi harofe lekhol tachaluaikhi",
-      "he forgives all your iniquity and heals all your diseases",
-      "he"
-    ],
-    [
       "yana gafarta dukan zunubai",
       "he forgives all sins",
       "ha"
+    ],
+    [
+      "hassoleach lekhol avoneikhi harofe lekhol tachaluaikhi",
+      "he forgives all your iniquity and heals all your diseases",
+      "he"
     ]
   ],
   "4": [
@@ -102,20 +102,20 @@
       "de"
     ],
     [
-      "haggoel mishachat chayyakhi hameatterekhi chesed verachamim",
-      "he redeems your life from destruction and crowns you with mercy and compassion",
-      "he"
-    ],
-    [
       "Him rescue yuh life an crown mercy",
       "he rescues your life and crowns with mercy",
       "jam"
+    ],
+    [
+      "haggoel mishachat chayyakhi hameatterekhi chesed verachamim",
+      "he redeems your life from destruction and crowns you with mercy and compassion",
+      "he"
     ]
   ],
   "5": [
     [
-      "God fill me with good renew eagle strength",
-      "God fills me with good and renews eagle-like strength",
+      "God fill you with good renew your youth",
+      "God fills you with good and renews your youth",
       "pcm"
     ],
     [
@@ -129,14 +129,14 @@
       "de"
     ],
     [
-      "hamasbia battov edyekhi titchaddesh kannesher neurayekhi",
-      "he satisfies you with good and renews your youth like the eagle",
-      "he"
-    ],
-    [
       "il renouvelle ta jeunesse",
       "he renews your youth",
       "fr"
+    ],
+    [
+      "hamasbia battov edyekhi titchaddesh kannesher neurayekhi",
+      "he satisfies you with good and renews your youth like the eagle",
+      "he"
     ]
   ],
   "6": [
@@ -156,14 +156,14 @@
       "de"
     ],
     [
-      "oseh tzedakot Adonai umishpatim lekhol ashukim",
-      "the LORD executes righteousness and judgment for all oppressed",
-      "he"
-    ],
-    [
       "ọ na-ekpe ndị a na-emegbu ikpe ziri ezi",
       "he judges justly for the oppressed",
       "ig"
+    ],
+    [
+      "oseh tzedakot Adonai umishpatim lekhol ashukim",
+      "the LORD executes righteousness and judgment for all oppressed",
+      "he"
     ]
   ],
   "7": [
@@ -173,7 +173,7 @@
       "pcm"
     ],
     [
-      "ó fi ọ̀nà rẹ hàn Mósè",
+      "ó fi ọ̀nà rẹ̀ hàn Mósè",
       "he showed his ways to Moses",
       "yo"
     ],
@@ -183,14 +183,14 @@
       "de"
     ],
     [
-      "yodia derakhav leMoshe livnei Yisrael alilotav",
-      "he made his ways known to Moses and his deeds to Israel’s children",
-      "he"
-    ],
-    [
       "ya nuna ayyukansa ga Isra’ila",
       "he showed his deeds to Israel",
       "ha"
+    ],
+    [
+      "yodia derakhav leMoshe livnei Yisrael alilotav",
+      "he made his ways known to Moses and his deeds to Israel’s children",
+      "he"
     ]
   ],
   "8": [
@@ -210,14 +210,14 @@
       "de"
     ],
     [
-      "rachum vechannun Adonai erekh appayim verav chesed",
-      "the LORD is merciful, gracious, slow to anger, rich in mercy",
-      "he"
-    ],
-    [
       "Him slow fi vex an full a mercy",
       "he is slow to anger and full of mercy",
       "jam"
+    ],
+    [
+      "rachum vechannun Adonai erekh appayim verav chesed",
+      "the LORD is merciful, gracious, slow to anger, rich in mercy",
+      "he"
     ]
   ],
   "9": [
@@ -237,14 +237,14 @@
       "de"
     ],
     [
-      "lo lanetzach yariv velo leolam yittor",
-      "he will not always contend and will not keep anger forever",
-      "he"
-    ],
-    [
       "sa colère ne dure pas toujours",
       "his anger does not last forever",
       "fr"
+    ],
+    [
+      "lo lanetzach yariv velo leolam yittor",
+      "he will not always contend and will not keep anger forever",
+      "he"
     ]
   ],
   "10": [
@@ -264,14 +264,14 @@
       "de"
     ],
     [
-      "lo khachataenu asah lanu velo kaavonoteinu gamal aleinu",
-      "he has not done to us according to our sins or repaid our iniquities",
-      "he"
-    ],
-    [
       "ọ naghị akwụ anyị ụgwọ dịka mmehie anyị",
       "he does not repay us according to our sins",
       "ig"
+    ],
+    [
+      "lo khachataenu asah lanu velo kaavonoteinu gamal aleinu",
+      "he has not done to us according to our sins or repaid our iniquities",
+      "he"
     ]
   ],
   "11": [
@@ -281,7 +281,7 @@
       "pcm"
     ],
     [
-      "àánú rẹ ga fún àwọn tó bẹ̀rù rẹ",
+      "àánú rẹ̀ ga fún àwọn tó bẹ̀rù rẹ̀",
       "his mercy is great for those who fear him",
       "yo"
     ],
@@ -291,14 +291,14 @@
       "de"
     ],
     [
-      "ki khigvoah shamayim al haaretz gavar chasdo al yereav",
-      "as heaven is high above earth, his mercy is great toward those who fear him",
-      "he"
-    ],
-    [
       "jinƙansa ya fi tsawo ga masu tsoronsa",
       "his mercy is great toward those who fear him",
       "ha"
+    ],
+    [
+      "ki khigvoah shamayim al haaretz gavar chasdo al yereav",
+      "as heaven is high above earth, his mercy is great toward those who fear him",
+      "he"
     ]
   ],
   "12": [
@@ -318,14 +318,14 @@
       "de"
     ],
     [
-      "kirchok mizrach mimaarav hirchik mimenu et peshaeinu",
-      "as far as east from west he removes our transgressions",
-      "he"
-    ],
-    [
       "Him move wi wrong far away",
       "he moves our wrongs far away",
       "jam"
+    ],
+    [
+      "kirchok mizrach mimaarav hirchik mimenu et peshaeinu",
+      "as far as east from west he removes our transgressions",
+      "he"
     ]
   ],
   "13": [
@@ -335,7 +335,7 @@
       "pcm"
     ],
     [
-      "bí baba ṣe ń ṣàánú ọmọ rẹ",
+      "bí baba ṣe ń ṣàánú ọmọ rẹ̀",
       "as a father has compassion on his child",
       "yo"
     ],
@@ -345,14 +345,14 @@
       "de"
     ],
     [
-      "kerachem av al banim richem Adonai al yereav",
-      "as a father pities children, the LORD pities those who fear him",
-      "he"
-    ],
-    [
       "un père a compassion de ses enfants",
       "a father has compassion on his children",
       "fr"
+    ],
+    [
+      "kerachem av al banim richem Adonai al yereav",
+      "as a father pities children, the LORD pities those who fear him",
+      "he"
     ]
   ],
   "14": [
@@ -372,14 +372,14 @@
       "de"
     ],
     [
-      "ki hu yada yitzrenu zakhur ki afar anachnu",
-      "he knows our frame and remembers we are dust",
-      "he"
-    ],
-    [
       "ọ na-echeta na anyị bụ uzuzu",
       "he remembers we are dust",
       "ig"
+    ],
+    [
+      "ki hu yada yitzrenu zakhur ki afar anachnu",
+      "he knows our frame and remembers we are dust",
+      "he"
     ]
   ],
   "15": [
@@ -399,14 +399,14 @@
       "de"
     ],
     [
-      "enosh kechatzir yamav ketzitz hassadeh ken yatzitz",
-      "human days are like grass; he flourishes as a field flower",
-      "he"
-    ],
-    [
       "rayuwar mutum kamar ciyawa take",
       "human life is like grass",
       "ha"
+    ],
+    [
+      "enosh kechatzir yamav ketzitz hassadeh ken yatzitz",
+      "human days are like grass; he flourishes as a field flower",
+      "he"
     ]
   ],
   "16": [
@@ -426,14 +426,14 @@
       "de"
     ],
     [
-      "ki ruach avrah bo veeinennu velo yakkirennu od mekomo",
-      "the wind passes over it, it is gone, and its place no longer knows it",
-      "he"
-    ],
-    [
       "Wind pass an flower gone",
       "wind passes and the flower is gone",
       "jam"
+    ],
+    [
+      "ki ruach avrah bo veeinennu velo yakkirennu od mekomo",
+      "the wind passes over it, it is gone, and its place no longer knows it",
+      "he"
     ]
   ],
   "17": [
@@ -453,14 +453,14 @@
       "de"
     ],
     [
-      "vechesed Adonai meolam vead olam al yereav vetzidkato livnei vanim",
-      "the LORD’s mercy from everlasting to everlasting for those fearing him; his righteousness to children’s children",
-      "he"
-    ],
-    [
       "sa justice va jusqu’aux petits-enfants",
       "his righteousness reaches the grandchildren",
       "fr"
+    ],
+    [
+      "vechesed Adonai meolam vead olam al yereav vetzidkato livnei vanim",
+      "the LORD’s mercy from everlasting to everlasting for those fearing him; his righteousness to children’s children",
+      "he"
     ]
   ],
   "18": [
@@ -470,7 +470,7 @@
       "pcm"
     ],
     [
-      "wọ́n ń pa májẹ̀mú rẹ mọ́",
+      "wọ́n ń pa májẹ̀mú rẹ̀ mọ́",
       "they keep his covenant",
       "yo"
     ],
@@ -480,14 +480,14 @@
       "de"
     ],
     [
-      "leshomrei verito ulezokhrei pikkudav laasotam",
-      "to those keeping his covenant and remembering his precepts to do them",
-      "he"
-    ],
-    [
       "ha na-edebe ọgbụgba ndụ ya",
       "they keep his covenant",
       "ig"
+    ],
+    [
+      "leshomrei verito ulezokhrei pikkudav laasotam",
+      "to those keeping his covenant and remembering his precepts to do them",
+      "he"
     ]
   ],
   "19": [
@@ -497,7 +497,7 @@
       "pcm"
     ],
     [
-      "ìjọba rẹ ń ṣàkóso ohun gbogbo",
+      "ìjọba rẹ̀ ń ṣàkóso ohun gbogbo",
       "his kingdom rules everything",
       "yo"
     ],
@@ -507,14 +507,14 @@
       "de"
     ],
     [
-      "Adonai bashamayim hechin kiso umalkhuto bakkol mashalah",
-      "the LORD established his throne in heaven and his kingdom rules over all",
-      "he"
-    ],
-    [
       "mulkinsa yana iko bisa kome",
       "his kingdom rules over everything",
       "ha"
+    ],
+    [
+      "Adonai bashamayim hechin kiso umalkhuto bakkol mashalah",
+      "the LORD established his throne in heaven and his kingdom rules over all",
+      "he"
     ]
   ],
   "20": [
@@ -534,14 +534,14 @@
       "de"
     ],
     [
-      "barkhu Adonai malakhav giborei koach osei devaro lishmoa bekol devaro",
-      "bless the LORD, his angels mighty in strength, doing his word and listening to its voice",
-      "he"
-    ],
-    [
       "Strong angel dem obey him word",
       "strong angels obey his word",
       "jam"
+    ],
+    [
+      "barkhu Adonai malakhav giborei koach osei devaro lishmoa bekol devaro",
+      "bless the LORD, his angels mighty in strength, doing his word and listening to its voice",
+      "he"
     ]
   ],
   "21": [
@@ -551,7 +551,7 @@
       "pcm"
     ],
     [
-      "gbogbo ọmọ-ogun rẹ ẹ yin Olúwa",
+      "gbogbo ọmọ-ogun rẹ̀ ẹ yin Olúwa",
       "all his hosts bless the LORD",
       "yo"
     ],
@@ -561,14 +561,14 @@
       "de"
     ],
     [
-      "barkhu Adonai kol tzevaav meshartav osei retzono",
-      "bless the LORD, all his hosts, his servants doing his pleasure",
-      "he"
-    ],
-    [
       "vous faites sa volonté",
       "you do his will",
       "fr"
+    ],
+    [
+      "barkhu Adonai kol tzevaav meshartav osei retzono",
+      "bless the LORD, all his hosts, his servants doing his pleasure",
+      "he"
     ]
   ],
   "22": [
@@ -578,7 +578,7 @@
       "pcm"
     ],
     [
-      "gbogbo iṣẹ́ rẹ ní gbogbo ibi ẹ yin Olúwa",
+      "gbogbo iṣẹ́ rẹ̀ ní gbogbo ibi ẹ yin Olúwa",
       "all his works everywhere bless the LORD",
       "yo"
     ],
@@ -586,11 +586,6 @@
       "meine Seele lobe den HERRN",
       "my soul praises the LORD",
       "de"
-    ],
-    [
-      "barkhu Adonai kol maasav bekhol mekomot memshalto barkhi nafshi et Adonai",
-      "all his works in all places of his rule bless the LORD; bless the LORD my soul",
-      "he"
     ],
     [
       "mkpụrụobi m gọzie Onyenweanyị",
@@ -601,6 +596,11 @@
       "nafsi yangu imhimidi Bwana",
       "my soul praises the LORD",
       "sw"
+    ],
+    [
+      "barkhu Adonai kol maasav bekhol mekomot memshalto barkhi nafshi et Adonai",
+      "all his works in all places of his rule bless the LORD; bless the LORD my soul",
+      "he"
     ]
   ]
 }

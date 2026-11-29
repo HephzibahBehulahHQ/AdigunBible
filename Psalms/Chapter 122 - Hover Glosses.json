@@ -1,9 +1,9 @@
 {
   "1": [
     [
-      "samachti beomrim li beit Adonai nelekh",
-      "I rejoiced when they said to me, let us go to the LORD’s house",
-      "he"
+      "ẹ jẹ́ ká lọ sílé Olúwa",
+      "let us go to the LORD’s house",
+      "yo"
     ],
     [
       "I happy well well",
@@ -11,9 +11,9 @@
       "pcm"
     ],
     [
-      "ẹ jẹ́ ká lọ sílé Olúwa",
-      "let us go to the LORD’s house",
-      "yo"
+      "samachti beomrim li beit Adonai nelekh",
+      "I rejoiced when they said to me, let us go to the LORD’s house",
+      "he"
     ],
     [
       "zum Haus des HERRN gehen",
@@ -38,11 +38,6 @@
   ],
   "2": [
     [
-      "omedot hayu ragleinu bishaarayikh Yerushalayim",
-      "our feet stood within your gates, Jerusalem",
-      "he"
-    ],
-    [
       "our feet don reach",
       "our feet have arrived",
       "pcm"
@@ -51,6 +46,11 @@
       "nínú ẹnu-ọ̀nà ìlú Jerúsálẹ́mù",
       "inside Jerusalem city’s gates",
       "yo"
+    ],
+    [
+      "omedot hayu ragleinu bishaarayikh Yerushalayim",
+      "our feet stood within your gates, Jerusalem",
+      "he"
     ],
     [
       "in deinen Toren stehen",
@@ -75,11 +75,6 @@
   ],
   "3": [
     [
-      "Yerushalayim habenuyah keir shechubrah lah yachdav",
-      "Jerusalem is built as a city joined closely together",
-      "he"
-    ],
-    [
       "Jerusalem join together tight",
       "Jerusalem is joined tightly together",
       "pcm"
@@ -88,6 +83,11 @@
       "ìlú tí a kọ́ pọ̀",
       "a city built together",
       "yo"
+    ],
+    [
+      "Yerushalayim habenuyah keir shechubrah lah yachdav",
+      "Jerusalem is built as a city joined closely together",
+      "he"
     ],
     [
       "fest miteinander verbunden gebaut",
@@ -107,11 +107,6 @@
   ],
   "4": [
     [
-      "shesham alu shevatim shivtei Yah edut leYisrael",
-      "there the LORD’s tribes go up, a testimony to Israel",
-      "he"
-    ],
-    [
       "tribes go up together",
       "the tribes go up together",
       "pcm"
@@ -120,6 +115,11 @@
       "àwọn ẹ̀yà Olúwa náà",
       "the LORD’s tribes",
       "yo"
+    ],
+    [
+      "shesham alu shevatim shivtei Yah edut leYisrael",
+      "there the LORD’s tribes go up, a testimony to Israel",
+      "he"
     ],
     [
       "nach Israels festem Zeugnis",
@@ -139,11 +139,6 @@
   ],
   "5": [
     [
-      "ki shamah yashvu chisot lemishpat kisot leveit David",
-      "there thrones for judgment are set, the thrones of David’s house",
-      "he"
-    ],
-    [
       "judgment thrones dey there",
       "judgment thrones are there",
       "pcm"
@@ -152,6 +147,11 @@
       "ìtẹ́ ìdájọ́ dúró níbẹ̀",
       "a judgment throne stands there",
       "yo"
+    ],
+    [
+      "ki shamah yashvu chisot lemishpat kisot leveit David",
+      "there thrones for judgment are set, the thrones of David’s house",
+      "he"
     ],
     [
       "dem Haus Davids zugehörig",
@@ -171,11 +171,6 @@
   ],
   "6": [
     [
-      "shaalu shelom Yerushalayim yishlayu ohavayikh",
-      "pray for Jerusalem’s peace; those loving you shall prosper",
-      "he"
-    ],
-    [
       "pray for Jerusalem peace",
       "pray for Jerusalem’s peace",
       "pcm"
@@ -186,8 +181,13 @@
       "yo"
     ],
     [
-      "deine Liebhaber sollen gedeihen",
-      "those loving you shall prosper",
+      "shaalu shelom Yerushalayim yishlayu ohavayikh",
+      "pray for Jerusalem’s peace; those loving you shall prosper",
+      "he"
+    ],
+    [
+      "wer dich liebt soll gedeihen",
+      "whoever loves you shall prosper",
       "de"
     ],
     [
@@ -202,11 +202,6 @@
     ]
   ],
   "7": [
-    [
-      "yehi shalom becheilekh shalvah bearmenotayikh",
-      "may peace be within your walls and prosperity in your palaces",
-      "he"
-    ],
     [
       "peace stay inside walls",
       "peace stays inside the walls",
@@ -223,6 +218,11 @@
       "de"
     ],
     [
+      "yehi shalom becheilekh shalvah bearmenotayikh",
+      "may peace be within your walls and prosperity in your palaces",
+      "he"
+    ],
+    [
       "salama ta kasance cikin ganuwarki",
       "peace be within your walls",
       "ha"
@@ -234,11 +234,6 @@
     ]
   ],
   "8": [
-    [
-      "lemaan achai vereai adaberah na shalom bakh",
-      "for my brothers and companions I will say, peace be in you",
-      "he"
-    ],
     [
       "my brothers my companions",
       "my brothers and my companions",
@@ -255,6 +250,11 @@
       "de"
     ],
     [
+      "lemaan achai vereai adaberah na shalom bakh",
+      "for my brothers and companions I will say, peace be in you",
+      "he"
+    ],
+    [
       "saboda yan uwana da abokaina",
       "for my brothers and friends",
       "ha"
@@ -267,6 +267,11 @@
   ],
   "9": [
     [
+      "ilé Olúwa Ọlọ́run wa",
+      "the house of the LORD our God",
+      "yo"
+    ],
+    [
       "lemaan beit Adonai Eloheinu avakshah tov lakh",
       "because of the LORD our God’s house, I will seek your good",
       "he"
@@ -275,11 +280,6 @@
       "I seek good for city",
       "I seek good for the city",
       "pcm"
-    ],
-    [
-      "ilé Olúwa Ọlọ́run wa",
-      "the house of the LORD our God",
-      "yo"
     ],
     [
       "dein Wohl aktiv suchen",

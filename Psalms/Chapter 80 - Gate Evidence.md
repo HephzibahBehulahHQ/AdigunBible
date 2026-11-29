@@ -8,3 +8,11 @@ Status: **draft; editorial quality gate not passed**. Independent voice, meaning
 - **Editorial concern:** The threefold restoration refrain and the vine image must keep one coherent communal lament. Several switched clauses are adjacent translations, and verse 17's man/son-of-man wording needs careful theological review. Human source, voice, language, and contextual gloss checks remain pending.
 - Reader data verifier: 19 source/draft verses in order; 94 reader-matched glosses; per-verse Pidgin/Yoruba/German/Hebrew minimums pass. Chapter totals: `pcm=19`, `yo=19`, `de=19`, `he=19`, `fr=4`, `ig=4`, `ha=4`, `jam=4`, `es=1`, `sw=1`.
 - No HTML candidate was supplied: reader navigation, actual hover behavior, and visual rendering remain pending. This chapter has not passed the release gate.
+
+## Independent source and voice pass, 29 November 2026
+
+- Read all 19 saved source verses against the emoji-stripped draft. Reworked the verse openings and joins to keep the three restoration refrains, vine's journey from Egypt, broken hedges, burning, and the man at God's right hand in their source order. The lament remains sober and communal. This is a provisional pass: repeated translated facts and final whole-verse voice judgment still need editorial work.
+- Corrected the verse 1 Yoruba subject to **God leads Joseph**; verse 8 now states **God drove out the nations**; verse 9 Spanish now states the **vine**, rather than its roots, filled the land. Verse 16 no longer identifies the ambiguous “they” as the vine's people. Verse 17 keeps “son of man” without adding a separate interpretation.
+- Checked contextual Yoruba possessives. Verses 2, 3, 4, 7, and 19 use `rẹ` for “your”; third-person vine `rẹ̀` remains in verses 9–11, 15–16. Verse 17 was recast to “whom you strengthened.” Recompiled contextual hover glosses from verse data.
+- Regenerated 19/19 ordered verses and 94/94 reader-matched glosses. Reader-candidate verifier passes. Strict audit has no hard failures, but flags all 19 main clauses for lack of a fixed voice cue; this cue count is advisory and does not establish voice quality.
+- Final native-language, whole-verse voice, theological, hover interaction, navigation, and visual rendering checks remain pending. No release approval recorded.

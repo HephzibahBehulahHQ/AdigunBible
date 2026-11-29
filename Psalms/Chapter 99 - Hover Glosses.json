@@ -16,11 +16,6 @@
       "de"
     ],
     [
-      "Adonai malakh yirgezu ammim yoshev keruvim tanut haaretz",
-      "the LORD reigns; peoples tremble; he sits on cherubim; earth shakes",
-      "he"
-    ],
-    [
       "que les peuples tremblent",
       "let the peoples tremble",
       "fr"
@@ -29,6 +24,11 @@
       "tiemble toda la tierra",
       "let all the earth tremble",
       "es"
+    ],
+    [
+      "Adonai malakh yirgezu ammim yoshev keruvim tanut haaretz",
+      "the LORD reigns; peoples tremble; he sits on cherubim; earth shakes",
+      "he"
     ]
   ],
   "2": [
@@ -48,11 +48,6 @@
       "de"
     ],
     [
-      "Adonai betziyyon gadol veram hu al kol haammim",
-      "the LORD is great in Zion and exalted over all peoples",
-      "he"
-    ],
-    [
       "ọ dị elu karịa mba niile",
       "he is high above all nations",
       "ig"
@@ -61,6 +56,11 @@
       "ya fi dukan alummomi ɗaukaka",
       "he is exalted above all peoples",
       "ha"
+    ],
+    [
+      "Adonai betziyyon gadol veram hu al kol haammim",
+      "the LORD is great in Zion and exalted over all peoples",
+      "he"
     ]
   ],
   "3": [
@@ -80,11 +80,6 @@
       "de"
     ],
     [
-      "yodu shimkha gadol venora kadosh hu",
-      "let them praise your great and awe-inspiring name; he is holy",
-      "he"
-    ],
-    [
       "Praise di great holy name",
       "praise the great holy name",
       "jam"
@@ -93,6 +88,11 @@
       "ton nom est grand et saint",
       "your name is great and holy",
       "fr"
+    ],
+    [
+      "yodu shimkha gadol venora kadosh hu",
+      "let them praise your great and awe-inspiring name; he is holy",
+      "he"
     ]
   ],
   "4": [
@@ -112,11 +112,6 @@
       "de"
     ],
     [
-      "veoz melekh mishpat ahev atah konanta mesharim mishpat utzedakah beYaakov atah asita",
-      "the strong King loves justice; you establish equity and do judgment and righteousness in Jacob",
-      "he"
-    ],
-    [
       "ị na-eme ikpe ziri ezi",
       "you do just judgment",
       "ig"
@@ -125,6 +120,11 @@
       "kana tabbatar da adalci",
       "you establish justice",
       "ha"
+    ],
+    [
+      "veoz melekh mishpat ahev atah konanta mesharim mishpat utzedakah beYaakov atah asita",
+      "the strong King loves justice; you establish equity and do judgment and righteousness in Jacob",
+      "he"
     ]
   ],
   "5": [
@@ -134,7 +134,7 @@
       "pcm"
     ],
     [
-      "ẹ tẹríba ní ibi ìtẹ̀sẹ̀ rẹ",
+      "ẹ tẹríba ní ibi ìtẹ̀sẹ̀ rẹ̀",
       "bow at his footstool",
       "yo"
     ],
@@ -142,11 +142,6 @@
       "betet an vor seinem Fußschemel",
       "worship at his footstool",
       "de"
-    ],
-    [
-      "romemu Adonai Eloheinu vehishtachavu lahadom raglav kadosh hu",
-      "exalt the LORD our God and worship at his footstool; he is holy",
-      "he"
     ],
     [
       "Bow down at him footstool",
@@ -157,28 +152,28 @@
       "adorez-le à ses pieds",
       "worship him at his feet",
       "fr"
+    ],
+    [
+      "romemu Adonai Eloheinu vehishtachavu lahadom raglav kadosh hu",
+      "exalt the LORD our God and worship at his footstool; he is holy",
+      "he"
     ]
   ],
   "6": [
-    [
-      "Moses Aaron Samuel call God answer",
-      "Moses, Aaron, and Samuel called and God answered",
-      "pcm"
-    ],
     [
       "Mósè àti Árónì wà lára àwọn àlùfáà",
       "Moses and Aaron were among the priests",
       "yo"
     ],
     [
+      "Moses Aaron Samuel call God answer",
+      "Moses, Aaron, and Samuel called and God answered",
+      "pcm"
+    ],
+    [
       "Samuel rief seinen Namen an",
       "Samuel called on his name",
       "de"
-    ],
-    [
-      "Moshe veAharon bekhohanav uShmuel bekorei shemo korim el Adonai vehu yaanem",
-      "Moses and Aaron among his priests and Samuel among callers; they called on the LORD and he answered",
-      "he"
     ],
     [
       "ha kpọrọ ya ọ zara ha",
@@ -189,6 +184,11 @@
       "suka kira shi ya amsa",
       "they called him and he answered",
       "ha"
+    ],
+    [
+      "Moshe veAharon bekhohanav uShmuel bekorei shemo korim el Adonai vehu yaanem",
+      "Moses and Aaron among his priests and Samuel among callers; they called on the LORD and he answered",
+      "he"
     ]
   ],
   "7": [
@@ -208,11 +208,6 @@
       "de"
     ],
     [
-      "beammud anan yedabber aleihem shamru edotav vechok natan lamo",
-      "he spoke in the cloud pillar; they kept his testimonies and the decree he gave",
-      "he"
-    ],
-    [
       "Dem keep di rule him give",
       "they kept the rule he gave",
       "jam"
@@ -221,6 +216,11 @@
       "ils ont gardé ses lois",
       "they kept his laws",
       "fr"
+    ],
+    [
+      "beammud anan yedabber aleihem shamru edotav vechok natan lamo",
+      "he spoke in the cloud pillar; they kept his testimonies and the decree he gave",
+      "he"
     ]
   ],
   "8": [
@@ -240,11 +240,6 @@
       "de"
     ],
     [
-      "Adonai Eloheinu atah anitam el nose hayita lahem venokem al alilotam",
-      "LORD our God, you answered them, forgave them, and punished their deeds",
-      "he"
-    ],
-    [
       "ị gbaghaara ha ma taa ha ahụhụ",
       "you forgave them yet punished them",
       "ig"
@@ -253,6 +248,11 @@
       "ka gafarta musu amma ka hukunta laifuffukansu",
       "you forgave them but punished their wrongs",
       "ha"
+    ],
+    [
+      "Adonai Eloheinu atah anitam el nose hayita lahem venokem al alilotam",
+      "LORD our God, you answered them, forgave them, and punished their deeds",
+      "he"
     ]
   ],
   "9": [
@@ -262,7 +262,7 @@
       "pcm"
     ],
     [
-      "ẹ tẹríba ní òkè mímọ́ rẹ",
+      "ẹ tẹríba ní òkè mímọ́ rẹ̀",
       "worship on his holy hill",
       "yo"
     ],
@@ -270,11 +270,6 @@
       "der HERR unser Gott ist heilig",
       "the LORD our God is holy",
       "de"
-    ],
-    [
-      "romemu Adonai Eloheinu vehishtachavu lehar kodsho ki kadosh Adonai Eloheinu",
-      "exalt the LORD our God and worship at his holy hill, for he is holy",
-      "he"
     ],
     [
       "Worship pon him holy hill",
@@ -290,6 +285,11 @@
       "Mungu wetu ni mtakatifu",
       "our God is holy",
       "sw"
+    ],
+    [
+      "romemu Adonai Eloheinu vehishtachavu lehar kodsho ki kadosh Adonai Eloheinu",
+      "exalt the LORD our God and worship at his holy hill, for he is holy",
+      "he"
     ]
   ]
 }

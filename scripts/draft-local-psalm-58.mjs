@@ -1,7 +1,7 @@
 import { writePsalmsDraft } from './draft-local-psalms-common.mjs';
 
 const rows = [
-  { text: `You rulers, {{pcm}}? Do you {{yo}} among people? {{de}}; {{he}}—let's be real about what justice sounds like. {{fr}}; {{ig}}; {{ha}}.`, sw: [
+  { text: `You gathered people, {{pcm}}? Do you {{yo}} among others? {{de}}; {{he}}—let's be real about your justice. {{fr}}; {{ig}}; {{ha}}.`, sw: [
     ['pcm','una really dey speak right','do you truly speak what is right'], ['yo','ń dájọ́ pẹ̀lú òdodo','judge with uprightness'], ['de','redet ihr wirklich gerecht','do you truly speak justly'], ['he','haomnam elem tzedek tedaberun meisharim tishpetu','do you indeed speak righteousness and judge uprightly'], ['fr','jugez-vous avec droiture','do you judge uprightly'], ['ig','unu na-ekpe ikpe ziri ezi','do you judge rightly'], ['ha','kuna yin hukunci da adalci','do you judge with justice'],
   ] },
   { text: `No—your hearts {{pcm}}; your hands {{yo}} across the earth. {{de}}; {{he}}—the violence is deliberate. {{fr}}; {{ha}}; {{jam}}.`, sw: [
@@ -19,7 +19,7 @@ const rows = [
   { text: `God, {{pcm}} in their mouths; Lord, {{yo}}. {{de}}—break the young lions' fangs, {{he}}. {{ig}}; {{ha}}; {{jam}}.`, sw: [
     ['pcm','break dem teeth inside mouth','break their teeth in their mouths'], ['yo','fọ eyín àwọn kìnnìún ọ̀dọ́','break the teeth of young lions'], ['de','zerbrich die Zähne der Löwen','break the lions’ teeth'], ['he','Elohim haros shinneimo befimo maltet kefirim netotz Adonai','God break their teeth in their mouths; Lord break young lions’ fangs'], ['ig','gbajie ezé ha n’ọnụ ha','break their teeth in their mouths'], ['ha','ka karya haƙoransu','break their teeth'], ['jam','Break di young lion fang','break the young lion’s fang'],
   ] },
-  { text: `Let them {{pcm}} like water running off; when the bow {{yo}}, let its arrows {{de}}. {{he}}—take the force out of the shot. {{fr}}; {{ha}}; {{es}}.`, sw: [
+  { text: `Let them {{pcm}} like water running off; when he bends the bow, {{yo}}, let his arrows {{de}}. {{he}}—break the shot apart. {{fr}}; {{ha}}; {{es}}.`, sw: [
     ['pcm','melt away like flowing water','melt away like running water'], ['yo','ń fa ọfà rẹ̀','draws his arrow'], ['de','wie zerbrochene Pfeile werden','become like broken arrows'], ['he','yimmasu khemo mayim yithaleku yidrok chitzav','let them melt like running water; when he bends his bow'], ['fr','qu’ils se dissipent comme l’eau','may they dissipate like water'], ['ha','su narke kamar ruwa','may they melt like water'], ['es','como flechas quebradas','like broken arrows'],
   ] },
   { text: `Let them {{pcm}} like a snail melting away; like {{yo}}, never seeing the sun. {{de}}; {{he}}. {{ig}}; {{ha}}; {{jam}}.`, sw: [

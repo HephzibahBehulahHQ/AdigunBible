@@ -75,11 +75,6 @@
   ],
   "3": [
     [
-      "im avo beohol beiti im eeleh al eres yetzuai",
-      "if I enter my house or climb onto my bed",
-      "he"
-    ],
-    [
       "I no go enter house",
       "I will not enter the house",
       "pcm"
@@ -95,6 +90,11 @@
       "de"
     ],
     [
+      "im avo beohol beiti im eeleh al eres yetzuai",
+      "if I enter my house or climb onto my bed",
+      "he"
+    ],
+    [
       "je ne rentrerai pas chez moi",
       "I will not enter my home",
       "fr"
@@ -106,11 +106,6 @@
     ]
   ],
   "4": [
-    [
-      "im eten shenat leeini leatapai tenumah",
-      "if I give sleep to my eyes or slumber to my eyelids",
-      "he"
-    ],
     [
       "I no go sleep now",
       "I will not sleep now",
@@ -127,6 +122,11 @@
       "de"
     ],
     [
+      "im eten shenat leeini leatapai tenumah",
+      "if I give sleep to my eyes or slumber to my eyelids",
+      "he"
+    ],
+    [
       "pas de sommeil aux yeux",
       "no sleep to the eyes",
       "fr"
@@ -138,11 +138,6 @@
     ]
   ],
   "5": [
-    [
-      "ad emtza makom laAdonai mishkan laavir Yaakov",
-      "until I find a place for the LORD, a dwelling for Jacob’s Mighty One",
-      "he"
-    ],
     [
       "I find place for God",
       "I find a place for God",
@@ -159,6 +154,11 @@
       "de"
     ],
     [
+      "ad emtza makom laAdonai mishkan laavir Yaakov",
+      "until I find a place for the LORD, a dwelling for Jacob’s Mighty One",
+      "he"
+    ],
+    [
       "wuri domin Ubangiji mai ƙarfi",
       "a place for the mighty LORD",
       "ha"
@@ -170,11 +170,6 @@
     ]
   ],
   "6": [
-    [
-      "hinneh shemanuha beEfratah metzanuha bisdei yaar",
-      "look, we heard of it in Ephrathah and found it in wooded fields",
-      "he"
-    ],
     [
       "a gbọ́ ní Éfúrátà",
       "we heard at Ephrathah",
@@ -191,6 +186,11 @@
       "de"
     ],
     [
+      "hinneh shemanuha beEfratah metzanuha bisdei yaar",
+      "look, we heard of it in Ephrathah and found it in wooded fields",
+      "he"
+    ],
+    [
       "mun ji labarinsa a Efrata",
       "we heard about it in Ephrathah",
       "ha"
@@ -202,11 +202,6 @@
     ]
   ],
   "7": [
-    [
-      "navoah lemishkenotav nishtachaveh lahadom raglav",
-      "let us enter his dwellings and worship at his footstool",
-      "he"
-    ],
     [
       "we go inside God dwelling",
       "we go inside God’s dwelling",
@@ -223,6 +218,11 @@
       "de"
     ],
     [
+      "navoah lemishkenotav nishtachaveh lahadom raglav",
+      "let us enter his dwellings and worship at his footstool",
+      "he"
+    ],
+    [
       "mu yi sujada a gabansa",
       "let us bow before him",
       "ha"
@@ -235,17 +235,12 @@
   ],
   "8": [
     [
-      "kumah Adonai limnuchatekha atah vaaron uzekha",
-      "arise, LORD, to your rest, you and the ark of your strength",
-      "he"
-    ],
-    [
       "rise and come rest here",
       "rise and come to rest here",
       "pcm"
     ],
     [
-      "ibi ìsinmi rẹ̀ Olúwa",
+      "ibi ìsinmi rẹ Olúwa",
       "your resting place, LORD",
       "yo"
     ],
@@ -253,6 +248,11 @@
       "die Lade deiner Stärke",
       "the ark of your strength",
       "de"
+    ],
+    [
+      "kumah Adonai limnuchatekha atah vaaron uzekha",
+      "arise, LORD, to your rest, you and the ark of your strength",
+      "he"
     ],
     [
       "tashi ka shiga hutunka",
@@ -267,12 +267,7 @@
   ],
   "9": [
     [
-      "kohaneikha yilbeshu tzedek vachasideikha yeranenu",
-      "let your priests wear righteousness and your faithful ones sing for joy",
-      "he"
-    ],
-    [
-      "àwọn àlùfáà rẹ̀ gan",
+      "àwọn àlùfáà rẹ gan",
       "your priests indeed",
       "yo"
     ],
@@ -282,6 +277,11 @@
       "de"
     ],
     [
+      "kohaneikha yilbeshu tzedek vachasideikha yeranenu",
+      "let your priests wear righteousness and your faithful ones sing for joy",
+      "he"
+    ],
+    [
       "make your holy people rejoice",
       "let your holy people rejoice",
       "pcm"
@@ -289,9 +289,9 @@
   ],
   "10": [
     [
-      "baavur David avdekha al tashev pnei meshichekha",
-      "for your servant David’s sake do not turn away the face of your anointed",
-      "he"
+      "nítorí Dáfídì ìránṣẹ́ rẹ",
+      "for the sake of your servant David",
+      "yo"
     ],
     [
       "no turn away your anointed",
@@ -299,29 +299,29 @@
       "pcm"
     ],
     [
-      "ìránṣẹ́ rẹ̀ Dáfídì nítorí",
-      "for the sake of your servant David",
-      "yo"
-    ],
-    [
       "weise deinen Gesalbten nicht ab",
       "do not reject your anointed",
       "de"
+    ],
+    [
+      "baavur David avdekha al tashev pnei meshichekha",
+      "for your servant David’s sake do not turn away the face of your anointed",
+      "he"
     ]
   ],
   "11": [
-    [
-      "nishba Adonai leDavid emet lo yashuv mimenah",
-      "the LORD swore truth to David and will not turn from it",
-      "he"
-    ],
     [
       "God swear true to David",
       "God swore truthfully to David",
       "pcm"
     ],
     [
-      "ọmọ láti inú rẹ̀ gan",
+      "nishba Adonai leDavid emet lo yashuv mimenah",
+      "the LORD swore truth to David and will not turn from it",
+      "he"
+    ],
+    [
+      "ọmọ láti inú rẹ gan",
       "a child from your own body",
       "yo"
     ],
@@ -332,11 +332,6 @@
     ]
   ],
   "12": [
-    [
-      "im yishmeru vaneikha beriti veedoti zo alamdem",
-      "if your children keep my covenant and my testimony that I teach them",
-      "he"
-    ],
     [
       "your children keep my covenant",
       "your children keep my covenant",
@@ -351,31 +346,41 @@
       "ihre Kinder sitzen ewig",
       "their children sit forever",
       "de"
+    ],
+    [
+      "im yishmeru vaneikha beriti veedoti zo alamdem",
+      "if your children keep my covenant and my testimony that I teach them",
+      "he"
     ]
   ],
   "13": [
-    [
-      "ki vachar Adonai beTziyon ivah lemoshav lo",
-      "for the LORD chose Zion and desired it as his dwelling",
-      "he"
-    ],
     [
       "God choose Zion himself",
       "God himself chose Zion",
       "pcm"
     ],
     [
-      "ibùgbé tí ó fẹ́",
-      "the dwelling that he desired",
-      "yo"
+      "ki vachar Adonai beTziyon ivah lemoshav lo",
+      "for the LORD chose Zion and desired it as his dwelling",
+      "he"
     ],
     [
       "zu seiner Wohnung erwählt",
       "chosen as his dwelling",
       "de"
+    ],
+    [
+      "ibùgbé tí ó fẹ́",
+      "the dwelling that he desired",
+      "yo"
     ]
   ],
   "14": [
+    [
+      "ibi ìsinmi mi títí láé",
+      "my resting place forever",
+      "yo"
+    ],
     [
       "zot menuchati adei ad po eshev ki ivitiha",
       "this is my rest forever; here I will dwell, for I desired it",
@@ -387,11 +392,6 @@
       "pcm"
     ],
     [
-      "ibi ìsinmi mi títí láé",
-      "my resting place forever",
-      "yo"
-    ],
-    [
       "hier will ich wohnen",
       "here I will dwell",
       "de"
@@ -399,14 +399,14 @@
   ],
   "15": [
     [
-      "tzeidah barekh avarekh evyoneha asbia lachem",
-      "I will abundantly bless her provisions and satisfy her poor with bread",
-      "he"
-    ],
-    [
       "I bless all her food",
       "I bless all her provisions",
       "pcm"
+    ],
+    [
+      "tzeidah barekh avarekh evyoneha asbia lachem",
+      "I will abundantly bless her provisions and satisfy her poor with bread",
+      "he"
     ],
     [
       "àwọn tálákà rẹ̀ ní oúnjẹ",
@@ -421,11 +421,6 @@
   ],
   "16": [
     [
-      "vekohaneha albish yesha vachasideha ranen yeranenu",
-      "I will clothe her priests with salvation and her faithful ones will shout for joy",
-      "he"
-    ],
-    [
       "I clothe priests with salvation",
       "I clothe the priests with salvation",
       "pcm"
@@ -436,17 +431,17 @@
       "yo"
     ],
     [
+      "vekohaneha albish yesha vachasideha ranen yeranenu",
+      "I will clothe her priests with salvation and her faithful ones will shout for joy",
+      "he"
+    ],
+    [
       "ihre Frommen jubeln laut",
       "her faithful ones shout aloud",
       "de"
     ]
   ],
   "17": [
-    [
-      "sham atzmiach keren leDavid arakhti ner limshichi",
-      "there I will make David’s horn sprout; I have prepared a lamp for my anointed",
-      "he"
-    ],
     [
       "David horn go sprout here",
       "David’s horn will sprout here",
@@ -458,17 +453,17 @@
       "yo"
     ],
     [
+      "sham atzmiach keren leDavid arakhti ner limshichi",
+      "there I will make David’s horn sprout; I have prepared a lamp for my anointed",
+      "he"
+    ],
+    [
       "eine Leuchte für meinen Gesalbten",
       "a lamp for my anointed",
       "de"
     ]
   ],
   "18": [
-    [
-      "oyevav albish boshet vealav yatzitz nizro",
-      "I will clothe his enemies with shame, but his crown will flourish",
-      "he"
-    ],
     [
       "I cover enemies with shame",
       "I cover enemies with shame",
@@ -483,6 +478,11 @@
       "seine Krone wird blühen",
       "his crown will flourish",
       "de"
+    ],
+    [
+      "oyevav albish boshet vealav yatzitz nizro",
+      "I will clothe his enemies with shame, but his crown will flourish",
+      "he"
     ]
   ]
 }

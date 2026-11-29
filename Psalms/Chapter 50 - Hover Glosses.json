@@ -33,11 +33,6 @@
       "yo"
     ],
     [
-      "mi Tziyon mikhlal yofi",
-      "from Zion, perfection of beauty",
-      "he"
-    ],
-    [
       "God dey shine bright",
       "God shines brightly",
       "pcm"
@@ -48,6 +43,11 @@
       "de"
     ],
     [
+      "mi Tziyon mikhlal yofi",
+      "from Zion, perfection of beauty",
+      "he"
+    ],
+    [
       "ìhè si na Zaịọn pụta",
       "light comes out of Zion",
       "ig"
@@ -55,14 +55,14 @@
   ],
   "3": [
     [
-      "Eloheinu yavo ve lo yecherash",
-      "our God comes and will not be silent",
-      "he"
-    ],
-    [
       "dey come no keep quiet",
       "is coming and will not stay silent",
       "pcm"
+    ],
+    [
+      "Eloheinu yavo ve lo yecherash",
+      "our God comes and will not be silent",
+      "he"
     ],
     [
       "iná ń jó kíkankíkan níwájú rẹ̀",
@@ -87,14 +87,14 @@
       "he"
     ],
     [
-      "call heaven and earth witness",
-      "calls heaven and earth as witnesses",
-      "pcm"
-    ],
-    [
       "pe ọ̀run àti ayé",
       "call heaven and earth",
       "yo"
+    ],
+    [
+      "call heaven and earth witness",
+      "calls heaven and earth as witnesses",
+      "pcm"
     ],
     [
       "er richtet sein Volk",
@@ -109,11 +109,6 @@
   ],
   "5": [
     [
-      "bring my people wey make covenant",
-      "gather my people who made covenant",
-      "pcm"
-    ],
-    [
       "kó àwọn ènìyàn májẹ̀mú mi jọ",
       "gather my covenant people",
       "yo"
@@ -122,6 +117,11 @@
       "isfu li chasidai koretei briti",
       "gather to me my faithful ones who made my covenant",
       "he"
+    ],
+    [
+      "bring my people wey make covenant",
+      "gather my people who made covenant",
+      "pcm"
     ],
     [
       "versammelt mein Bundesvolk zu mir",
@@ -190,6 +190,11 @@
   ],
   "8": [
     [
+      "deine Opfer stehen stets vor mir",
+      "your offerings are continually before me",
+      "de"
+    ],
+    [
       "no be your sacrifice I dey blame",
       "I am not rebuking you for your sacrifices",
       "pcm"
@@ -198,11 +203,6 @@
       "èmi kì í bá ọ wí nítorí ẹbọ",
       "I do not rebuke you because of sacrifices",
       "yo"
-    ],
-    [
-      "deine Opfer stehen stets vor mir",
-      "your offerings are continually before me",
-      "de"
     ],
     [
       "lo al zevacheikha ochichekha",
@@ -249,6 +249,11 @@
       "he"
     ],
     [
+      "das Vieh auf tausend Hügeln gehört mir",
+      "the cattle on a thousand hills belong to me",
+      "de"
+    ],
+    [
       "gbogbo ẹranko igbó jẹ́ tèmi",
       "all forest animals are mine",
       "yo"
@@ -259,11 +264,6 @@
       "pcm"
     ],
     [
-      "das Vieh auf tausend Hügeln gehört mir",
-      "the cattle on a thousand hills belong to me",
-      "de"
-    ],
-    [
       "anụ ọhịa niile bụ nke m",
       "all wild animals are mine",
       "ig"
@@ -271,19 +271,19 @@
   ],
   "11": [
     [
-      "yadati kol of harim",
-      "I know every bird of the mountains",
-      "he"
-    ],
-    [
       "I sabi every bird for mountain",
       "I know every mountain bird",
       "pcm"
     ],
     [
-      "mo mọ gbogbo ẹyẹ òkè",
+      "yadati kol of harim",
       "I know every bird of the mountains",
-      "yo"
+      "he"
+    ],
+    [
+      "na san tsuntsayen duwatsu",
+      "I know the birds of the mountains",
+      "ha"
     ],
     [
       "alle wilden Tiere gehören mir",
@@ -291,9 +291,9 @@
       "de"
     ],
     [
-      "na san tsuntsayen duwatsu",
-      "I know the birds of the mountains",
-      "ha"
+      "mo mọ gbogbo ẹyẹ òkè",
+      "I know every bird of the mountains",
+      "yo"
     ]
   ],
   "12": [
@@ -303,14 +303,14 @@
       "pcm"
     ],
     [
-      "ki li tevel umeloah",
-      "for the world and its fullness are mine",
-      "he"
-    ],
-    [
       "ayé àti ohun gbogbo inú rẹ̀ jẹ́ tèmi",
       "the world and all within it are mine",
       "yo"
+    ],
+    [
+      "ki li tevel umeloah",
+      "for the world and its fullness are mine",
+      "he"
     ],
     [
       "die Welt und ihre Fülle gehören mir",
@@ -357,14 +357,9 @@
       "yo"
     ],
     [
-      "zevach lelohim todah veshalem neder",
-      "offer God thanks and fulfill your vow",
-      "he"
-    ],
-    [
-      "bring thanks come fulfill your vow",
-      "bring thanksgiving and fulfill your vow",
-      "pcm"
+      "mtolee Mungu sadaka ya shukrani",
+      "offer God a sacrifice of thanksgiving",
+      "sw"
     ],
     [
       "erfülle deine Gelübde dem Höchsten",
@@ -372,16 +367,31 @@
       "de"
     ],
     [
-      "mtolee Mungu sadaka ya shukrani",
-      "offer God a sacrifice of thanksgiving",
-      "sw"
+      "bring thanks come fulfill your vow",
+      "bring thanksgiving and fulfill your vow",
+      "pcm"
+    ],
+    [
+      "zevach lelohim todah veshalem neder",
+      "offer God thanks and fulfill your vow",
+      "he"
     ]
   ],
   "15": [
     [
+      "call me when wahala land",
+      "call me when trouble arrives",
+      "pcm"
+    ],
+    [
       "pè mí ní ọjọ́ ìṣòro",
       "call me in the day of trouble",
       "yo"
+    ],
+    [
+      "invoque-moi au jour de détresse",
+      "call on me in the day of distress",
+      "fr"
     ],
     [
       "ukraeni beyom tzarah achaltzekha",
@@ -389,19 +399,9 @@
       "he"
     ],
     [
-      "call me when wahala land",
-      "call me when trouble arrives",
-      "pcm"
-    ],
-    [
       "ich rette dich dann ehrst du mich",
       "I rescue you, then you honor me",
       "de"
-    ],
-    [
-      "invoque-moi au jour de détresse",
-      "call on me in the day of distress",
-      "fr"
     ]
   ],
   "16": [
@@ -433,14 +433,9 @@
   ],
   "17": [
     [
-      "veata saneta musar vatashlekh devarai",
-      "you hate instruction and throw away my words",
-      "he"
-    ],
-    [
-      "you hate correction throw my word away",
-      "you hate correction and discard my word",
-      "pcm"
+      "ka ƙi karɓar koyarwa",
+      "you refuse to receive instruction",
+      "ha"
     ],
     [
       "o kọ́ ẹ̀kọ́ mi sílẹ̀",
@@ -448,14 +443,19 @@
       "yo"
     ],
     [
+      "you throw my words behind you",
+      "you cast my words behind you",
+      "pcm"
+    ],
+    [
       "du wirfst meine Worte hinter dich",
       "you throw my words behind you",
       "de"
     ],
     [
-      "ka ƙi karɓar koyarwa",
-      "you refuse to receive instruction",
-      "ha"
+      "veata saneta musar vatashlekh devarai",
+      "you hate instruction and throw away my words",
+      "he"
     ]
   ],
   "18": [
@@ -475,14 +475,14 @@
       "yo"
     ],
     [
-      "mit Ehebrechern machst du gemeinsame Sache",
-      "you make common cause with adulterers",
-      "de"
-    ],
-    [
       "Yuh side wid di thief",
       "you side with the thief",
       "jam"
+    ],
+    [
+      "mit Ehebrechern machst du gemeinsame Sache",
+      "you make common cause with adulterers",
+      "de"
     ]
   ],
   "19": [
@@ -556,14 +556,14 @@
       "he"
     ],
     [
-      "ich stelle dir alles vor Augen",
-      "I set everything before your eyes",
-      "de"
-    ],
-    [
       "tu pensais que je te ressemblais",
       "you thought I was like you",
       "fr"
+    ],
+    [
+      "ich stelle dir alles vor Augen",
+      "I set everything before your eyes",
+      "de"
     ]
   ],
   "22": [
@@ -571,6 +571,11 @@
       "binu na zot shocheche Eloah",
       "consider this, you who forget God",
       "he"
+    ],
+    [
+      "Tụgharịanụ uche na nke a unu ndị na-echefu Chineke",
+      "consider this, you who forget God",
+      "ig"
     ],
     [
       "ẹ ronú sí èyí ẹ̀yin tí ẹ ń gbàgbé Ọlọ́run",
@@ -586,19 +591,9 @@
       "niemand wird euch dann retten",
       "no one will then rescue you",
       "de"
-    ],
-    [
-      "Tụgharịanụ uche na nke a unu ndị na-echefu Chineke",
-      "consider this, you who forget God",
-      "ig"
     ]
   ],
   "23": [
-    [
-      "zoveach todah yekhabbedaneni vesam derekh",
-      "one who offers thanksgiving honors me; one who orders a way",
-      "he"
-    ],
     [
       "when you bring thanks you honor me",
       "when you bring thanks you honor me",
@@ -610,14 +605,19 @@
       "yo"
     ],
     [
+      "mai miƙa godiya yana ɗaukaka ni",
+      "one who offers thanks glorifies me",
+      "ha"
+    ],
+    [
       "wer seinen Weg ordnet sieht Rettung",
       "whoever orders their way sees salvation",
       "de"
     ],
     [
-      "mai miƙa godiya yana ɗaukaka ni",
-      "one who offers thanks glorifies me",
-      "ha"
+      "zoveach todah yekhabbedaneni vesam derekh",
+      "one who offers thanksgiving honors me; one who orders a way",
+      "he"
     ]
   ]
 }

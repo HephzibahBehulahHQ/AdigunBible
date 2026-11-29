@@ -8,3 +8,9 @@ Status: **draft; do not mark editorially complete**. Independent voice, language
 - Reader data verifier: eleven source/draft verses in order; 64 reader-matched glosses; per-verse Pidgin/Yoruba/German/Hebrew minimums pass. Chapter totals: `pcm=11`, `yo=11`, `de=11`, `he=11`, `fr=5`, `ig=5`, `ha=4`, `jam=4`, `es=1`, `sw=1`.
 - Source meaning review still needed for thirst in the dry land, glory in the sanctuary, praise, night meditation, help under God's wings, the enemies' death, and the king's joy. Native-language review remains pending.
 - No HTML candidate was supplied: reader navigation, actual hover behavior, and visual rendering remain pending. This chapter has not passed the release gate.
+
+## Current local editorial pass
+
+- Read all 11 saved source verses against the emoji-stripped draft. Removed repetitive or metacommentary tags from verses 1–3, 7, and 10; changed verse 3's Pidgin to say God's mercy is better than life. Checked Yoruba context: second-person “your” in verses 2, 6, 7, and 8 now uses `rẹ`; verse 11's “his name” correctly keeps `rẹ̀`.
+- Regenerated and compiled: 11/11 ordered verses and 64/64 hover gloss matches. Strict audit has no hard structural failures and flags five verses for no main-prose cue. Repeated multilingual clauses still require full spoken-voice and native review.
+- The exact prayer and judgment tone, current reader rendering, and actual mouse-hover inspection remain **pending**. This local draft is not release approved.

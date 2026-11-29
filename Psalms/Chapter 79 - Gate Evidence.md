@@ -8,3 +8,10 @@ Status: **draft; editorial quality gate not passed**. Independent voice, meaning
 - **Editorial concern:** This national lament involves unburied bodies, divine wrath, and sevenfold requital. It requires solemn speaker and source review. Several switched clauses are adjacent translations rather than woven speech. Human voice, meaning, language, and gloss review remain pending.
 - Reader data verifier: 13 source/draft verses in order; 70 reader-matched glosses; per-verse Pidgin/Yoruba/German/Hebrew minimums pass. Chapter totals: `pcm=13`, `yo=13`, `de=13`, `he=13`, `fr=4`, `ig=4`, `ha=4`, `jam=4`, `es=1`, `sw=1`.
 - No HTML candidate was supplied: reader navigation, actual hover behavior, and visual rendering remain pending. This chapter has not passed the release gate.
+
+## Independent source and voice pass, 29 November 2026
+
+- Read all 13 saved source verses against the emoji-stripped draft. Reworked the 13 lead sentences to keep the lament's direct address, unburied bodies, wrath petition, sevenfold reproach, and closing praise in spoken phrasing. This remains a provisional editorial pass; adjacent translated clauses and native-language idiom still need review.
+- Corrected contextual second-person Yoruba possessives in verses 1, 5, 6, 8, 11, and 13 from `rẹ̀` to `rẹ`; retained third-person verse 7 `rẹ̀` for Jacob. Recompiled hover glosses from verse data.
+- Regenerated 13/13 ordered verses and 70/70 reader-matched hover glosses. Reader-candidate verifier passes. Strict heuristic: no hard failures; main-prose cue advisories in verses 5 and 9. These advisories do not determine actual voice quality.
+- Final native-language, whole-verse voice, theological, hover interaction, navigation, and visual rendering checks remain pending. No release approval recorded.

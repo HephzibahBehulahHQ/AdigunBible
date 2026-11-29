@@ -8,3 +8,9 @@ Status: **draft; do not mark editorially complete**. Independent voice, meaning,
 - Reader data verifier: 20 source/draft verses in order; 98 reader-matched glosses; per-verse Pidgin/Yoruba/German/Hebrew minimums pass. Chapter totals: `pcm=20`, `yo=20`, `de=20`, `he=20`, `fr=4`, `ig=4`, `ha=4`, `jam=4`, `es=1`, `sw=1`.
 - Source meaning review still needed for universal praise, the dry sea crossing, God's rule and warning to rebels, testing and deliverance, the promised sacrifices, and the distinction between cherished sin and heard prayer.
 - No HTML candidate was supplied: reader navigation, actual hover behavior, and visual rendering remain pending. This chapter has not passed the release gate.
+
+## Current local editorial pass
+
+- Read all 20 saved source verses against the emoji-stripped draft. Corrected verse 7's Jamaican from inability to the source's prohibition against rebel self-exaltation; verse 12 now names the abundant place after fire and water rather than only relief. Yoruba `rẹ̀` uses in verses 2, 5, 7, 8, and 20 refer to God's **his** name/work/eyes/praise/mercy and were retained.
+- Regenerated and compiled: 20/20 ordered verses and 98/98 hover gloss matches. Strict audit has no hard structural failures and flags verse 12 for no main-prose cue. Repeated multilingual paraphrase still needs full original spoken-voice and native review.
+- Independent theological review, current reader rendering and actual mouse-hover inspection remain **pending**. This is not release approval.

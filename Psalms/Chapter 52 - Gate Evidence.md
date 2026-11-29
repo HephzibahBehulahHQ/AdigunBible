@@ -10,3 +10,16 @@ Status: **provisional local draft**; no reader or Git edits. Source: existing `P
 - Source-meaning spot check: destructive boasting and tongue (1–4); God's judgment and the righteous response (5–7); olive-tree trust and enduring thanks (8–9).
 - Verse 6 retains the source's unstated object of fear; verse 7 now states that wealth was his chosen reliance instead of God. Draft and gloss checks were rerun after both corrections.
 - Manual review remains for the serious tone of God's judgment in verse 5 and the righteous laughter in verse 6, speaker attribution of the quoted reaction in verse 7, original Gen Z rhythm rather than repeated translations, Hebrew and other language accuracy, gloss precision, and full Scripture meaning. **Do not mark release-ready.**
+
+## Current local editorial pass
+
+- Compared all nine saved source verses with the draft stripped of emoji. Removed the unsupported image of the boast fading in verse 1, a metacomment about the righteous response in verse 6, and a casual tag that weakened verse 9's praise.
+- Regenerated and compiled: 9/9 verses and 54/54 hover gloss matches. The strict audit has no hard structural failures but flags eight verses for no main-prose cue. Repeated multilingual restatements remain a whole-verse voice concern.
+- Full editorial voice, independent native-language and meaning review, current reader rendering and actual hover checks remain **pending**. These local edits are not release approved.
+
+Reverse Yoruba possessive audit (2026-11-29): verse 7 addresses a man in the third person; `ọ̀pọ̀ ọrọ̀ rẹ` (“your abundant wealth”) conflicted with the hover gloss “his abundant wealth.” Corrected to `ọ̀pọ̀ ọrọ̀ rẹ̀`. Regenerated 9/9 verses and 54/54 hover matches; strict audit has zero hard failures and eight advisory cue flags. Final native/voice/meaning and visual hover checks remain pending.
+
+## Stricter source/voice follow-up, 29 November 2026
+
+- Reread all nine saved source verses against emoji-stripped prose and gloss strings. Verse 5's out-of-verse narrator label “God's answer is severe” was replaced with the source's direct divine overthrow claim; the dwelling/land-of-the-living details and `Selah` remain.
+- Regenerated 9/9 ordered verses and 54/54 reader-matched glosses; strict audit has zero hard failures and eight advisory main-prose cue flags. Repeated translations, native-language accuracy, final spoken voice/meaning, actual hover/navigation, and rendering remain pending.

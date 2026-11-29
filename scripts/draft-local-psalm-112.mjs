@@ -27,4 +27,18 @@ const rows = [
     ['bad person see vex', 'the wicked person sees and grieves'], ['eyín rẹ̀ ń gbọn ní ìbínú', 'his teeth gnash in anger'], ['sein Wunsch wird vergehen', 'his desire will perish'], ['rasha yireh vechaas shinav yacharok venamas', 'the wicked sees, grieves, gnashes teeth, and melts away'], [['jam', 'wicked wish fade away', 'the wicked wish fades away'], ['ha', 'burin mugu zai lalace', 'the wicked person’s desire will perish']]),
 ];
 
+const voice = [
+  `Praise the Lord! Blessed is the person who fears him and takes real delight in his commands—{{pcm}}, {{yo}}, {{de}}, {{fr}}, {{ig}}, {{es}}. {{he}}.`,
+  `Their descendants will be mighty on earth, {{pcm}}, {{yo}}; the upright generation will be blessed, {{de}}, {{fr}}, {{ig}}, {{sw}}. {{he}}.`,
+  `Wealth and riches will fill his house, {{pcm}}, {{yo}}, and his righteousness will endure forever, {{de}}, {{fr}}, {{ig}}. {{he}}.`,
+  `Light rises in the dark for the upright, {{pcm}}, {{yo}}; he is gracious, compassionate, and righteous, {{de}}, {{fr}}, {{ig}}. {{he}}.`,
+  `A good person shows favour and lends, {{pcm}}, {{yo}}; he handles his affairs with sound judgment, {{de}}, {{ha}}. {{he}}.`,
+  `The righteous will not be shaken forever, {{pcm}}, {{yo}}; their memory will endure, {{de}}, {{ha}}. {{he}}.`,
+  `Bad news will not frighten him, {{pcm}}; his heart stands steady because he trusts the Lord, {{yo}}, {{de}}, {{ha}}, {{jam}}. {{he}}.`,
+  `His heart stays firm and unafraid, {{pcm}}, {{yo}}, until he sees the outcome he seeks concerning his enemies, {{de}}, {{ha}}, {{jam}}. {{he}}.`,
+  `He gives freely to the poor, {{pcm}}, {{yo}}; his righteousness lasts forever, and his horn rises in honour, {{de}}, {{jam}}, {{ha}}. {{he}}.`,
+  `The wicked see it and grieve, {{pcm}}; they gnash their teeth, {{yo}}, and melt away; their desire comes to nothing, {{de}}, {{jam}}, {{ha}}. {{he}}.`,
+];
+for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
+
 writePsalmsDraft(112, rows, 'saved local Chapter 112.txt');

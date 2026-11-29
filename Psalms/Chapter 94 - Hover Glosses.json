@@ -1,24 +1,19 @@
 {
   "1": [
     [
-      "show your face now",
-      "show yourself now",
-      "pcm"
-    ],
-    [
       "ìgbẹ̀san jẹ́ tìrẹ nìkan",
       "vengeance belongs to you alone",
       "yo"
     ],
     [
+      "show your face now",
+      "show yourself now",
+      "pcm"
+    ],
+    [
       "Gott der Vergeltung erscheine",
       "God of vengeance, appear",
       "de"
-    ],
-    [
-      "El neqamot Adonai El neqamot hofia",
-      "God of vengeance, LORD, God of vengeance, shine forth",
-      "he"
     ],
     [
       "Dieu des vengeances parais",
@@ -39,6 +34,11 @@
       "God fi justice show yuhself",
       "God of justice, show yourself",
       "jam"
+    ],
+    [
+      "El neqamot Adonai El neqamot hofia",
+      "God of vengeance, LORD, God of vengeance, shine forth",
+      "he"
     ]
   ],
   "2": [
@@ -56,11 +56,6 @@
       "Richter der Erde erhebe dich",
       "Judge of earth, rise up",
       "de"
-    ],
-    [
-      "hinnase shofet haarets hashev gemul al geim",
-      "rise, Judge of the earth; repay the proud",
-      "he"
     ],
     [
       "Juge de la terre lève toi",
@@ -81,6 +76,11 @@
       "Pay back di proud dem",
       "repay the proud",
       "jam"
+    ],
+    [
+      "hinnase shofet haarets hashev gemul al geim",
+      "rise, Judge of the earth; repay the proud",
+      "he"
     ]
   ],
   "3": [
@@ -98,11 +98,6 @@
       "wie lange triumphieren die Frevler",
       "how long do the wicked triumph",
       "de"
-    ],
-    [
-      "ad matai reshaim Adonai ad matai reshaim yaalozu",
-      "how long, LORD, will the wicked rejoice",
-      "he"
     ],
     [
       "jusques à quand les méchants",
@@ -123,28 +118,28 @@
       "How long wicked dem rejoice",
       "how long the wicked rejoice",
       "jam"
+    ],
+    [
+      "ad matai reshaim Adonai ad matai reshaim yaalozu",
+      "how long, LORD, will the wicked rejoice",
+      "he"
     ]
   ],
   "4": [
-    [
-      "dem mouth dey boast",
-      "they keep boasting",
-      "pcm"
-    ],
     [
       "sọ ọ̀rọ̀ líle bẹ́ẹ̀",
       "speak such hard things",
       "yo"
     ],
     [
+      "dem mouth dey boast",
+      "they keep boasting",
+      "pcm"
+    ],
+    [
       "sie reden frech und prahlen",
       "they speak insolently and boast",
       "de"
-    ],
-    [
-      "yabiu yedaberu ataq yityameru kol poale aven",
-      "they pour out hard speech and all evildoers boast",
-      "he"
     ],
     [
       "ils profèrent des paroles dures",
@@ -165,6 +160,11 @@
       "Dem wicked mouth too loud",
       "their wicked mouths boast loudly",
       "jam"
+    ],
+    [
+      "yabiu yedaberu ataq yityameru kol poale aven",
+      "they pour out hard speech and all evildoers boast",
+      "he"
     ]
   ],
   "5": [
@@ -182,11 +182,6 @@
       "sie zermalmen dein Volk",
       "they crush your people",
       "de"
-    ],
-    [
-      "ammekha Adonai yedakeu venakhalatekha yeannu",
-      "LORD, they crush your people and oppress your inheritance",
-      "he"
     ],
     [
       "ils écrasent ton peuple",
@@ -207,6 +202,11 @@
       "Dem hurt yuh own people",
       "they hurt your own people",
       "jam"
+    ],
+    [
+      "ammekha Adonai yedakeu venakhalatekha yeannu",
+      "LORD, they crush your people and oppress your inheritance",
+      "he"
     ]
   ],
   "6": [
@@ -224,11 +224,6 @@
       "sie ermorden die Waisen",
       "they murder the fatherless",
       "de"
-    ],
-    [
-      "almanah veger yaharogu vitomim yeratsechu",
-      "they slay widow and stranger and murder the fatherless",
-      "he"
     ],
     [
       "ils tuent veuves et étrangers",
@@ -249,11 +244,16 @@
       "Dem murder di fatherless pickney",
       "they murder fatherless children",
       "jam"
+    ],
+    [
+      "almanah veger yaharogu vitomim yeratsechu",
+      "they slay widow and stranger and murder the fatherless",
+      "he"
     ]
   ],
   "7": [
     [
-      "dem still dey say",
+      "dem still dey talk",
       "they still say",
       "pcm"
     ],
@@ -266,11 +266,6 @@
       "Jakobs Gott merkt nichts",
       "Jacob’s God notices nothing",
       "de"
-    ],
-    [
-      "lo yireh Yah velo yavin Elohei Yaaqov",
-      "the LORD does not see and Jacob’s God does not understand",
-      "he"
     ],
     [
       "le Dieu de Jacob ne voit pas",
@@ -291,6 +286,11 @@
       "Dem say God nah see",
       "they say God does not see",
       "jam"
+    ],
+    [
+      "lo yireh Yah velo yavin Elohei Yaaqov",
+      "the LORD does not see and Jacob’s God does not understand",
+      "he"
     ]
   ],
   "8": [
@@ -317,8 +317,8 @@
   ],
   "9": [
     [
-      "put ear for head",
-      "put an ear on the head",
+      "give people ears to hear",
+      "gave people ears to hear",
       "pcm"
     ],
     [
@@ -361,11 +361,6 @@
   ],
   "11": [
     [
-      "No cap he knows",
-      "truly he knows",
-      "pcm"
-    ],
-    [
       "èrò inú gbogbo ènìyàn",
       "the thoughts of all people",
       "yo"
@@ -374,6 +369,11 @@
       "sie sind nur ein Hauch",
       "they are only a breath",
       "de"
+    ],
+    [
+      "he sabi our thoughts well",
+      "he knows our thoughts well",
+      "pcm"
     ],
     [
       "Adonai yodea machshevot adam ki hemah havel",
@@ -405,8 +405,8 @@
   ],
   "13": [
     [
-      "give am rest inside",
-      "give that person rest within",
+      "give am rest from trouble",
+      "give that person rest from trouble",
       "pcm"
     ],
     [
@@ -432,7 +432,7 @@
       "pcm"
     ],
     [
-      "kì yóò kọ ogún rẹ sílẹ̀",
+      "kì yóò kọ ogún rẹ̀ sílẹ̀",
       "will not abandon his inheritance",
       "yo"
     ],
@@ -559,8 +559,8 @@
   ],
   "20": [
     [
-      "ever join hands close",
-      "ever join hands closely",
+      "ever join hands at all",
+      "ever join hands at all",
       "pcm"
     ],
     [
@@ -581,8 +581,8 @@
   ],
   "21": [
     [
-      "gather against their life",
-      "gather against that life",
+      "plot against righteous life",
+      "plot against a righteous life",
       "pcm"
     ],
     [
@@ -640,11 +640,6 @@
       "de"
     ],
     [
-      "vayashev aleihem et onam uvraaatam yatsmitem yatsmitem Adonai Eloheinu",
-      "he returns their guilt upon them and destroys them in their wickedness; the LORD our God destroys them",
-      "he"
-    ],
-    [
       "su maldad vuelve sobre ellos",
       "their evil returns on them",
       "es"
@@ -653,6 +648,11 @@
       "Bwana Mungu wetu atawaangamiza",
       "the LORD our God will destroy them",
       "sw"
+    ],
+    [
+      "vayashev aleihem et onam uvraaatam yatsmitem yatsmitem Adonai Eloheinu",
+      "he returns their guilt upon them and destroys them in their wickedness; the LORD our God destroys them",
+      "he"
     ]
   ]
 }
