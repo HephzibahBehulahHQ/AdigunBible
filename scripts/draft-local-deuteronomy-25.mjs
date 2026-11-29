@@ -48,6 +48,46 @@ const woven = [
 if (woven.length !== data.length) throw new Error('One woven template is required per verse');
 data.forEach((row, index) => { row[0] = woven[index]; });
 
+const refined = new Map([
+  [1, {text: `When {{pcm}}, judges {{he}}: {{yo}} {{de}}. The court must tell right from wrong, for real. {{fr}}.`,
+    sw: [['pcm','two people carry matter go court','two people bring a dispute to court'],['he','Vehitzdiku et hatzadik vehirshiu et harasha','clear the righteous and condemn the wicked'],['yo','dá olódodo náà sílẹ̀','acquit the one in the right'],['de','und verurteilt den Schuldigen','and condemn the guilty']] }],
+  [2, {text: `If {{he}}, {{pcm}}; {{yo}} {{de}}. The blows must fit the offense and be counted, seriously. {{ig}}.`,
+    sw: [['he','Vehayah im bin hakot harasha','if the guilty person deserves blows'],['pcm','judge make am lie down','the judge makes him lie down'],['yo','ka ìlù gẹ́gẹ́ bí ẹ̀ṣẹ̀','count blows according to the offense'],['de','in seiner Gegenwart vollziehen','administer them in his presence']] }],
+  [3, {text: `For the penalty, {{he}}: {{pcm}}. {{yo}}, {{de}}. Do not degrade your fellow Israelite, seriously. {{ha}}.`,
+    sw: [['he','Arbaim yakenu lo yosif','forty blows, and no more'],['pcm','forty na final limit','forty is the final limit'],['yo','má fi ìlù pọ̀ sí i','do not add more blows'],['de','sonst wird dein Bruder entehrt','otherwise your brother is dishonored']] }],
+  [4, {text: `For the working ox, {{he}}: {{pcm}}, {{yo}}—{{de}}. Let it eat while threshing, for real. {{jam}}.`,
+    sw: [['he','Lo tachsom shor bedisho','do not muzzle an ox while it threshes'],['pcm','ox dey tread grain','the ox is treading grain'],['yo','jẹ́ kí ó jẹun','let it eat'],['de','binde das Maul nicht zu','do not bind its mouth shut']] }],
+  [5, {text: `If {{he}} and {{pcm}}, {{yo}}; {{de}}. The surviving brother has a family duty, seriously. {{fr}}.`,
+    sw: [['he','Ki yeshvu achim yachdav umet echad mehem','if brothers live together and one dies'],['pcm','dead brother no get pikin','the dead brother has no child'],['yo','opó náà má fẹ́ àlejò','the widow must not marry an outsider'],['de','sein Bruder übernimmt die Ehepflicht','his brother takes up the marriage duty']] }],
+  [6, {text: `When {{he}}, {{pcm}} so {{yo}} {{de}}. His first son preserves the dead brother's name in Israel, no cap. {{ig}}.`,
+    sw: [['he','Vehayah habekhor asher teled','the firstborn son whom she bears'],['pcm','first son carry dead brother name','the first son carries the dead brother’s name'],['yo','kí orúkọ rẹ má bàjẹ́','so his name does not disappear'],['de','in Israel weiter lebendig bleibt','remains alive in Israel']] }],
+  [7, {text: `If {{he}}, the {{pcm}} and {{yo}}: {{de}}. She can bring that refusal before the town elders, for real. {{ha}}.`,
+    sw: [['he','Veim lo yachpotz haish lakachat et yevimto','if the man does not wish to take his brother’s widow'],['pcm','widow go town gate','the widow goes to the town gate'],['yo','ó sọ fún àwọn àgbà','she tells the elders'],['de','er weigert sich den Namen fortzuführen','he refuses to preserve the brother’s name']] }],
+  [8, {text: `Then {{he}}: {{pcm}}. He still says, “{{de}}”; {{yo}}. The elders hear the refusal directly, no cap. {{jam}}.`,
+    sw: [['he','Vekareu lo ziknei iro vedibru elav','his town elders summon and speak to him'],['pcm','dem call am come','they call him to come'],['de','ich will sie nicht nehmen','I do not want to marry her'],['yo','ó tún kọ̀ láti fẹ́ ẹ','he still refuses to marry her']] }],
+  [9, {text: `Before the elders, {{he}}: {{pcm}}, {{yo}}. Then she declares, “{{de}}.” This is public, seriously. {{fr}}.`,
+    sw: [['he','Vehaletzah naalo meal raglo veyarkah befanav','she removes his sandal and spits in his face'],['pcm','widow pull sandal comot','the widow pulls off his sandal'],['yo','ó tú itọ́ sí ojú rẹ̀','she spits in his face'],['de','der das Haus des Bruders nicht baut','the one who does not build his brother’s house']] }],
+  [10, {text: `After that, {{he}}—{{pcm}}: {{yo}}. {{de}}. Israel remembers his refusal in the family name, for real. {{ig}}.`,
+    sw: [['he','Vnikra shemo beYisrael beit chalutz hanaal','he is named in Israel the house of the removed sandal'],['pcm','people remember dat house','people remember that household'],['yo','ilé ẹni tí a yọ bàtà','the house of the man whose sandal was removed'],['de','sein Name bleibt in Israel','his name remains in Israel']] }],
+  [11, {text: `If {{he}}, a {{pcm}} and {{de}}; {{yo}}. She reaches to save her husband by grabbing the other man's genitals, seriously. {{ha}}.`,
+    sw: [['he','Ki yinatzu anashim yachdav ish veachiv','if two men fight with one another'],['pcm','wife wan save her husband','a wife wants to save her husband'],['de','während des Kampfes eingreifen','intervene during the fight'],['yo','ó di ẹ̀yà ara ẹni kejì mú','she grabs the other man’s genitals']] }],
+  [12, {text: `The sentence says {{he}}: {{pcm}}; {{yo}}, {{de}}. This is a severe penalty, seriously. {{jam}}.`,
+    sw: [['he','Vekatzotah et kapah lo tachos einekha','cut off her hand; do not let your eye pity her'],['pcm','cut off her hand','cut off her hand'],['yo','má ṣe ṣàánú rẹ̀','do not pity her'],['de','dieses Urteil bleibt bestehen','this judgment stands']] }],
+  [13, {text: `In your trade bag, {{he}}—{{pcm}} {{yo}} {{de}}. Use one honest standard, no cap. {{fr}}.`,
+    sw: [['he','Lo yihyeh lekha bekisekha even vaaven gedolah uktanah','do not carry both large and small weights in your bag'],['pcm','big one small one','one large and one small weight'],['yo','ní inú àpò rẹ̀','inside your bag'],['de','zum Betrug beim Handel','to cheat in trade']] }],
+  [14, {text: `And at home, {{he}}: {{pcm}}, {{yo}} {{de}}. Do not rig the measuring containers, for real. {{ig}}.`,
+    sw: [['he','Lo yihyeh lekha beveitekha eifah veeifah gedolah uktanah','do not keep large and small measures in your house'],['pcm','different measure for house','different measures in the house'],['yo','ìwọ̀n ńlá àti kékeré','a large and small measure'],['de','für denselben Handel benutzen','used for the same trade']] }],
+  [15, {text: `Instead, {{he}} and {{pcm}}, {{yo}} {{de}}. Fair measures belong in the LORD's land, no cap. {{ha}}.`,
+    sw: [['he','Even shlemah vatzedek yihyeh lakh','you shall have a complete and just weight'],['pcm','measure am honest honest','measure it honestly'],['yo','kí ọjọ́ rẹ lè gùn','so your days may be long'],['de','in dem Land des HERRN','in the LORD’s land']] }],
+  [16, {text: `Because {{he}}: {{pcm}} and {{yo}}—{{de}}. Fraud and injustice are detestable to the LORD, seriously. {{jam}}.`,
+    sw: [['he','Ki toavat Adonai Elohekha kol oseh eleh','everyone doing these things is detestable to the LORD'],['pcm','cheat people no dey okay','cheating people is not right'],['yo','ẹni tí ń ṣe àìṣòdodo','a person acting unjustly'],['de','der HERR verabscheut Betrug','the LORD detests fraud']] }],
+  [17, {text: `Remember {{he}} {{yo}} {{pcm}}; {{de}}. Do not erase that attack from memory, for real. {{es}}.`,
+    sw: [['he','Zakhor et asher asah lekha Amalek','remember what Amalek did to you'],['yo','ní ọ̀nà tí ẹ ń lọ','on the road you traveled'],['pcm','after una comot from Egypt','after you came out of Egypt'],['de','vergesst diesen Angriff nicht','do not forget this attack']] }],
+  [18, {text: `They {{he}}—{{pcm}} {{yo}}, {{de}}. Amalek struck the exhausted rear without fearing God, seriously. {{sw}}.`,
+    sw: [['he','Asher karkha baderekh vayezanev bekha kol hanecheshalim','they attacked your stragglers on the road'],['pcm','dem strike weak ones behind','they struck weak people at the rear'],['yo','nígbà tí ẹ rẹ̀','when you were tired'],['de','ohne Furcht vor Gott','without fear of God']] }],
+  [19, {text: `When {{pcm}} {{yo}}, {{he}}—{{de}}. The LORD grants rest from enemies in the promised land; do not forget, seriously.`,
+    sw: [['pcm','when God give una rest','when God gives you rest'],['yo','ní ilẹ̀ tí ó fi fún yín','in the land he gives you'],['he','Timcheh et zekher Amalek mitachat hashamayim lo tishkach','erase Amalek’s memory from under heaven; do not forget'],['de','tilgt Amaleks Andenken vollständig','wipe out Amalek’s memory completely']] }],
+]);
 const extras = {fr:new Set([1,5,9,13]),ig:new Set([2,6,10,14]),ha:new Set([3,7,11,15]),jam:new Set([4,8,12,16]),es:new Set([17]),sw:new Set([18])};
 const meanings = [
   'judges clear the innocent and condemn the guilty',
@@ -75,6 +115,8 @@ const rows = data.map(([text, pcm, yo, de, he, extra], index) => {
   const verse = index + 1;
   const language = Object.entries(extras).find(([, verses]) => verses.has(verse))?.[0];
   const meaning = meanings[index];
+  const custom = refined.get(verse);
+  if (custom) return {text: custom.text, sw: [...custom.sw, ...(language ? [[language, extra, meaning]] : [])]};
   return {text,sw:[['pcm',pcm,meaning],['yo',yo,meaning],['de',de,meaning],['he',he,meaning],...(language?[[language,extra,meaning]]:[])]};
 });
 saveDeuteronomyDraft(25, rows);

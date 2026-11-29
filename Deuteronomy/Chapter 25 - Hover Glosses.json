@@ -1,23 +1,23 @@
 {
   "1": [
     [
-      "Vehitzdiku et hatzadik vehirshiu et harasha",
-      "judges clear the innocent and condemn the guilty",
-      "he"
-    ],
-    [
-      "Judge clear right person condemn wrong",
-      "judges clear the innocent and condemn the guilty",
+      "two people carry matter go court",
+      "two people bring a dispute to court",
       "pcm"
     ],
     [
-      "Onídàájọ́ dá olódodo sílẹ̀ dá ẹni búburú lẹ́bi",
-      "judges clear the innocent and condemn the guilty",
+      "Vehitzdiku et hatzadik vehirshiu et harasha",
+      "clear the righteous and condemn the wicked",
+      "he"
+    ],
+    [
+      "dá olódodo náà sílẹ̀",
+      "acquit the one in the right",
       "yo"
     ],
     [
-      "Richter sprechen Gerechte frei verurteilen Schuldige",
-      "judges clear the innocent and condemn the guilty",
+      "und verurteilt den Schuldigen",
+      "and condemn the guilty",
       "de"
     ],
     [
@@ -29,22 +29,22 @@
   "2": [
     [
       "Vehayah im bin hakot harasha",
-      "the judge orders a measured beating for the guilty person",
+      "if the guilty person deserves blows",
       "he"
     ],
     [
-      "Judge count blows fit the offense",
-      "the judge orders a measured beating for the guilty person",
+      "judge make am lie down",
+      "the judge makes him lie down",
       "pcm"
     ],
     [
-      "Onídàájọ́ ka ìlù gẹ́gẹ́ bí ẹ̀ṣẹ̀",
-      "the judge orders a measured beating for the guilty person",
+      "ka ìlù gẹ́gẹ́ bí ẹ̀ṣẹ̀",
+      "count blows according to the offense",
       "yo"
     ],
     [
-      "Der Richter bestimmt Schläge nach dem Vergehen",
-      "the judge orders a measured beating for the guilty person",
+      "in seiner Gegenwart vollziehen",
+      "administer them in his presence",
       "de"
     ],
     [
@@ -56,22 +56,22 @@
   "3": [
     [
       "Arbaim yakenu lo yosif",
-      "forty blows are the upper limit",
+      "forty blows, and no more",
       "he"
     ],
     [
-      "Forty lashes max no pass am",
-      "forty blows are the upper limit",
+      "forty na final limit",
+      "forty is the final limit",
       "pcm"
     ],
     [
-      "Ìlù ogójì ni òpin má kọjá",
-      "forty blows are the upper limit",
+      "má fi ìlù pọ̀ sí i",
+      "do not add more blows",
       "yo"
     ],
     [
-      "Vierzig Schläge höchstens niemals mehr",
-      "forty blows are the upper limit",
+      "sonst wird dein Bruder entehrt",
+      "otherwise your brother is dishonored",
       "de"
     ],
     [
@@ -83,22 +83,22 @@
   "4": [
     [
       "Lo tachsom shor bedisho",
-      "do not muzzle an ox while it threshes grain",
+      "do not muzzle an ox while it threshes",
       "he"
     ],
     [
-      "No cover ox mouth while threshing",
-      "do not muzzle an ox while it threshes grain",
+      "ox dey tread grain",
+      "the ox is treading grain",
       "pcm"
     ],
     [
-      "Má di ẹnu akọmalu nígbà ìpakà",
-      "do not muzzle an ox while it threshes grain",
+      "jẹ́ kí ó jẹun",
+      "let it eat",
       "yo"
     ],
     [
-      "Binde dem dreschenden Ochsen das Maul nicht",
-      "do not muzzle an ox while it threshes grain",
+      "binde das Maul nicht zu",
+      "do not bind its mouth shut",
       "de"
     ],
     [
@@ -110,22 +110,22 @@
   "5": [
     [
       "Ki yeshvu achim yachdav umet echad mehem",
-      "the surviving brother marries his childless brother’s widow",
+      "if brothers live together and one dies",
       "he"
     ],
     [
-      "Brother marry widow if no child",
-      "the surviving brother marries his childless brother’s widow",
+      "dead brother no get pikin",
+      "the dead brother has no child",
       "pcm"
     ],
     [
-      "Arákùnrin fẹ́ opó arákùnrin tí kò ní ọmọ",
-      "the surviving brother marries his childless brother’s widow",
+      "opó náà má fẹ́ àlejò",
+      "the widow must not marry an outsider",
       "yo"
     ],
     [
-      "Der Bruder heiratet die kinderlose Witwe",
-      "the surviving brother marries his childless brother’s widow",
+      "sein Bruder übernimmt die Ehepflicht",
+      "his brother takes up the marriage duty",
       "de"
     ],
     [
@@ -136,23 +136,23 @@
   ],
   "6": [
     [
-      "Vehayah habekhor asher teled yakum al shem achiv hamet",
-      "her firstborn carries the dead brother’s name",
+      "Vehayah habekhor asher teled",
+      "the firstborn son whom she bears",
       "he"
     ],
     [
-      "First son carry dead brother name",
-      "her firstborn carries the dead brother’s name",
+      "first son carry dead brother name",
+      "the first son carries the dead brother’s name",
       "pcm"
     ],
     [
-      "Akọ́bí gba orúkọ arákùnrin tó kú",
-      "her firstborn carries the dead brother’s name",
+      "kí orúkọ rẹ má bàjẹ́",
+      "so his name does not disappear",
       "yo"
     ],
     [
-      "Der Erstgeborene trägt den Namen des Toten",
-      "her firstborn carries the dead brother’s name",
+      "in Israel weiter lebendig bleibt",
+      "remains alive in Israel",
       "de"
     ],
     [
@@ -164,22 +164,22 @@
   "7": [
     [
       "Veim lo yachpotz haish lakachat et yevimto",
-      "the widow tells elders when the surviving brother refuses",
+      "if the man does not wish to take his brother’s widow",
       "he"
     ],
     [
-      "Widow tell elders brother refuse duty",
-      "the widow tells elders when the surviving brother refuses",
+      "widow go town gate",
+      "the widow goes to the town gate",
       "pcm"
     ],
     [
-      "Opó sọ fún àgbà pé arákùnrin kọ̀",
-      "the widow tells elders when the surviving brother refuses",
+      "ó sọ fún àwọn àgbà",
+      "she tells the elders",
       "yo"
     ],
     [
-      "Die Witwe meldet seine Weigerung den Ältesten",
-      "the widow tells elders when the surviving brother refuses",
+      "er weigert sich den Namen fortzuführen",
+      "he refuses to preserve the brother’s name",
       "de"
     ],
     [
@@ -191,23 +191,23 @@
   "8": [
     [
       "Vekareu lo ziknei iro vedibru elav",
-      "the elders hear the brother’s continued refusal",
+      "his town elders summon and speak to him",
       "he"
     ],
     [
-      "Elders call man he still refuse",
-      "the elders hear the brother’s continued refusal",
+      "dem call am come",
+      "they call him to come",
       "pcm"
     ],
     [
-      "Àwọn àgbà pe ọkùnrin ó tún kọ̀",
-      "the elders hear the brother’s continued refusal",
-      "yo"
+      "ich will sie nicht nehmen",
+      "I do not want to marry her",
+      "de"
     ],
     [
-      "Die Ältesten rufen ihn er weigert sich",
-      "the elders hear the brother’s continued refusal",
-      "de"
+      "ó tún kọ̀ láti fẹ́ ẹ",
+      "he still refuses to marry her",
+      "yo"
     ],
     [
       "Elders call him hear him refusal",
@@ -218,22 +218,22 @@
   "9": [
     [
       "Vehaletzah naalo meal raglo veyarkah befanav",
-      "the widow removes his sandal and spits before the elders",
+      "she removes his sandal and spits in his face",
       "he"
     ],
     [
-      "Widow remove sandal spit before elders",
-      "the widow removes his sandal and spits before the elders",
+      "widow pull sandal comot",
+      "the widow pulls off his sandal",
       "pcm"
     ],
     [
-      "Opó yọ bàtà rẹ̀ tú itọ́ sí ojú",
-      "the widow removes his sandal and spits before the elders",
+      "ó tú itọ́ sí ojú rẹ̀",
+      "she spits in his face",
       "yo"
     ],
     [
-      "Die Witwe zieht Sandale aus und spuckt",
-      "the widow removes his sandal and spits before the elders",
+      "der das Haus des Bruders nicht baut",
+      "the one who does not build his brother’s house",
       "de"
     ],
     [
@@ -245,22 +245,22 @@
   "10": [
     [
       "Vnikra shemo beYisrael beit chalutz hanaal",
-      "his family is named for the removed sandal",
+      "he is named in Israel the house of the removed sandal",
       "he"
     ],
     [
-      "House of sandal removed na name",
-      "his family is named for the removed sandal",
+      "people remember dat house",
+      "people remember that household",
       "pcm"
     ],
     [
-      "Ilé ẹni tí a yọ bàtà rẹ̀",
-      "his family is named for the removed sandal",
+      "ilé ẹni tí a yọ bàtà",
+      "the house of the man whose sandal was removed",
       "yo"
     ],
     [
-      "Haus des Mannes mit ausgezogenem Schuh",
-      "his family is named for the removed sandal",
+      "sein Name bleibt in Israel",
+      "his name remains in Israel",
       "de"
     ],
     [
@@ -272,23 +272,23 @@
   "11": [
     [
       "Ki yinatzu anashim yachdav ish veachiv",
-      "a wife grabs the other man’s genitals during a fight",
+      "if two men fight with one another",
       "he"
     ],
     [
-      "Wife grab other man genitals fight",
-      "a wife grabs the other man’s genitals during a fight",
+      "wife wan save her husband",
+      "a wife wants to save her husband",
       "pcm"
     ],
     [
-      "Aya di ẹ̀yà ara ọkùnrin mìíràn mú",
-      "a wife grabs the other man’s genitals during a fight",
-      "yo"
+      "während des Kampfes eingreifen",
+      "intervene during the fight",
+      "de"
     ],
     [
-      "Die Frau greift beim Kampf seine Genitalien",
-      "a wife grabs the other man’s genitals during a fight",
-      "de"
+      "ó di ẹ̀yà ara ẹni kejì mú",
+      "she grabs the other man’s genitals",
+      "yo"
     ],
     [
       "Matar ta kama al’aurar ɗayan mutum",
@@ -299,22 +299,22 @@
   "12": [
     [
       "Vekatzotah et kapah lo tachos einekha",
-      "the law imposes the severe hand-cutting penalty",
+      "cut off her hand; do not let your eye pity her",
       "he"
     ],
     [
-      "Cut her hand no pity sentence",
-      "the law imposes the severe hand-cutting penalty",
+      "cut off her hand",
+      "cut off her hand",
       "pcm"
     ],
     [
-      "Gé ọwọ́ rẹ̀ má ṣe ṣàánú",
-      "the law imposes the severe hand-cutting penalty",
+      "má ṣe ṣàánú rẹ̀",
+      "do not pity her",
       "yo"
     ],
     [
-      "Schneide ihre Hand ab ohne Nachsicht",
-      "the law imposes the severe hand-cutting penalty",
+      "dieses Urteil bleibt bestehen",
+      "this judgment stands",
       "de"
     ],
     [
@@ -326,22 +326,22 @@
   "13": [
     [
       "Lo yihyeh lekha bekisekha even vaaven gedolah uktanah",
-      "do not use unequal weights to cheat",
+      "do not carry both large and small weights in your bag",
       "he"
     ],
     [
-      "No carry big small cheating weights",
-      "do not use unequal weights to cheat",
+      "big one small one",
+      "one large and one small weight",
       "pcm"
     ],
     [
-      "Má ní òṣùwọ̀n ńlá àti kékeré",
-      "do not use unequal weights to cheat",
+      "ní inú àpò rẹ̀",
+      "inside your bag",
       "yo"
     ],
     [
-      "Trage keine großen und kleinen Betrugsgewichte",
-      "do not use unequal weights to cheat",
+      "zum Betrug beim Handel",
+      "to cheat in trade",
       "de"
     ],
     [
@@ -353,22 +353,22 @@
   "14": [
     [
       "Lo yihyeh lekha beveitekha eifah veeifah gedolah uktanah",
-      "do not keep unequal measures for trade",
+      "do not keep large and small measures in your house",
       "he"
     ],
     [
-      "No keep two different cheating measures",
-      "do not keep unequal measures for trade",
+      "different measure for house",
+      "different measures in the house",
       "pcm"
     ],
     [
-      "Má ní ìwọ̀n ńlá àti kékeré",
-      "do not keep unequal measures for trade",
+      "ìwọ̀n ńlá àti kékeré",
+      "a large and small measure",
       "yo"
     ],
     [
-      "Bewahre keine großen und kleinen Falschmaße",
-      "do not keep unequal measures for trade",
+      "für denselben Handel benutzen",
+      "used for the same trade",
       "de"
     ],
     [
@@ -380,22 +380,22 @@
   "15": [
     [
       "Even shlemah vatzedek yihyeh lakh",
-      "use full and fair weights and measures",
+      "you shall have a complete and just weight",
       "he"
     ],
     [
-      "Use correct weight and honest measure",
-      "use full and fair weights and measures",
+      "measure am honest honest",
+      "measure it honestly",
       "pcm"
     ],
     [
-      "Lo òṣùwọ̀n òdodo àti ìwọ̀n pípé",
-      "use full and fair weights and measures",
+      "kí ọjọ́ rẹ lè gùn",
+      "so your days may be long",
       "yo"
     ],
     [
-      "Benutze volle gerechte Gewichte und Maße",
-      "use full and fair weights and measures",
+      "in dem Land des HERRN",
+      "in the LORD’s land",
       "de"
     ],
     [
@@ -407,22 +407,22 @@
   "16": [
     [
       "Ki toavat Adonai Elohekha kol oseh eleh",
-      "the LORD detests dishonest and unjust acts",
+      "everyone doing these things is detestable to the LORD",
       "he"
     ],
     [
-      "God hate people wey cheat others",
-      "the LORD detests dishonest and unjust acts",
+      "cheat people no dey okay",
+      "cheating people is not right",
       "pcm"
     ],
     [
-      "Olúwa kórìíra ẹni tó ń ṣe èrú",
-      "the LORD detests dishonest and unjust acts",
+      "ẹni tí ń ṣe àìṣòdodo",
+      "a person acting unjustly",
       "yo"
     ],
     [
-      "Der HERR verabscheut betrügerisches Handeln",
-      "the LORD detests dishonest and unjust acts",
+      "der HERR verabscheut Betrug",
+      "the LORD detests fraud",
       "de"
     ],
     [
@@ -434,22 +434,22 @@
   "17": [
     [
       "Zakhor et asher asah lekha Amalek",
-      "remember what Amalek did after the exodus",
+      "remember what Amalek did to you",
       "he"
     ],
     [
-      "Remember Amalek attack after Egypt",
-      "remember what Amalek did after the exodus",
-      "pcm"
-    ],
-    [
-      "Rántí ohun tí Amaleki ṣe lẹ́yìn Ejibiti",
-      "remember what Amalek did after the exodus",
+      "ní ọ̀nà tí ẹ ń lọ",
+      "on the road you traveled",
       "yo"
     ],
     [
-      "Denke an Amaleks Angriff nach Ägypten",
-      "remember what Amalek did after the exodus",
+      "after una comot from Egypt",
+      "after you came out of Egypt",
+      "pcm"
+    ],
+    [
+      "vergesst diesen Angriff nicht",
+      "do not forget this attack",
       "de"
     ],
     [
@@ -461,22 +461,22 @@
   "18": [
     [
       "Asher karkha baderekh vayezanev bekha kol hanecheshalim",
-      "Amalek attacked the weak stragglers behind Israel",
+      "they attacked your stragglers on the road",
       "he"
     ],
     [
-      "Amalek attack weak tired people behind",
-      "Amalek attacked the weak stragglers behind Israel",
+      "dem strike weak ones behind",
+      "they struck weak people at the rear",
       "pcm"
     ],
     [
-      "Amaleki kọlu àwọn aláìlera tó ń tẹ̀lé",
-      "Amalek attacked the weak stragglers behind Israel",
+      "nígbà tí ẹ rẹ̀",
+      "when you were tired",
       "yo"
     ],
     [
-      "Amalek griff erschöpfte Schwache hinten an",
-      "Amalek attacked the weak stragglers behind Israel",
+      "ohne Furcht vor Gott",
+      "without fear of God",
       "de"
     ],
     [
@@ -487,23 +487,23 @@
   ],
   "19": [
     [
-      "Timcheh et zekher Amalek mitachat hashamayim lo tishkach",
-      "erase Amalek’s memory once the LORD grants rest",
-      "he"
-    ],
-    [
-      "When God give rest erase Amalek memory",
-      "erase Amalek’s memory once the LORD grants rest",
+      "when God give una rest",
+      "when God gives you rest",
       "pcm"
     ],
     [
-      "Nígbà ìsinmi pa ìrántí Amaleki rẹ́",
-      "erase Amalek’s memory once the LORD grants rest",
+      "ní ilẹ̀ tí ó fi fún yín",
+      "in the land he gives you",
       "yo"
     ],
     [
-      "Nach der Ruhe tilge Amaleks Andenken",
-      "erase Amalek’s memory once the LORD grants rest",
+      "Timcheh et zekher Amalek mitachat hashamayim lo tishkach",
+      "erase Amalek’s memory from under heaven; do not forget",
+      "he"
+    ],
+    [
+      "tilgt Amaleks Andenken vollständig",
+      "wipe out Amalek’s memory completely",
       "de"
     ]
   ]
