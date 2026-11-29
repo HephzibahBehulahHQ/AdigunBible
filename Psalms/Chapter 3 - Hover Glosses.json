@@ -11,6 +11,11 @@
       "pcm"
     ],
     [
+      "mes ennemis se lèvent contre moi",
+      "my enemies rise against me",
+      "fr"
+    ],
+    [
       "Olúwa àwọn ọ̀tá mi pọ̀ gan",
       "LORD, my enemies are very many",
       "yo"
@@ -21,11 +26,6 @@
       "de"
     ],
     [
-      "mes ennemis se lèvent contre moi",
-      "my enemies rise against me",
-      "fr"
-    ],
-    [
       "maƙiyana sun yi yawa sosai",
       "my enemies have become very many",
       "ha"
@@ -33,23 +33,23 @@
   ],
   "2": [
     [
-      "Rabbim omrim lenafshi ein yeshuatah lo bElohim",
-      "many say of me that God offers him no salvation",
-      "he"
-    ],
-    [
       "Dem say God no go save am",
       "they say God will not save him",
       "pcm"
     ],
     [
-      "Ọ̀pọ̀ ń sọ pé kò sí ìgbàlà fún un lọ́dọ̀ Ọlọ́run",
-      "many say there is no salvation for him with God",
+      "kò sí ìgbàlà fún un",
+      "there is no salvation for him",
       "yo"
     ],
     [
-      "Viele sagen Gott rettet ihn nicht",
-      "many say God will not save him",
+      "Rabbim omrim lenafshi ein yeshuatah lo bElohim",
+      "many say of me that God offers him no salvation",
+      "he"
+    ],
+    [
+      "Viele reden gegen meine Seele",
+      "many speak against my soul",
       "de"
     ],
     [
@@ -65,24 +65,24 @@
   ],
   "3": [
     [
-      "Veatah Adonai magen baadi kevodi umerim roshi",
-      "but you, LORD, are a shield for me, my glory and lifter of my head",
-      "he"
-    ],
-    [
       "God na shield wey cover me",
       "God is the shield that covers me",
       "pcm"
     ],
     [
-      "Olúwa ìwọ ni apata mi",
-      "LORD, you are my shield",
+      "ìwọ ni ògo mi",
+      "you are my glory",
       "yo"
     ],
     [
-      "Du bist mein Schild und meine Ehre",
-      "you are my shield and my glory",
+      "du hebst meinen Kopf wieder hoch",
+      "you lift my head up again",
       "de"
+    ],
+    [
+      "Veatah Adonai magen baadi kevodi umerim roshi",
+      "but you, LORD, are a shield for me, my glory and lifter of my head",
+      "he"
     ],
     [
       "tu relèves ma tête",
@@ -97,24 +97,24 @@
   ],
   "4": [
     [
-      "Koli el Adonai ekra vaya'aneni mehar kodsho",
-      "my voice cried to the LORD and he answered from his holy hill",
-      "he"
-    ],
-    [
       "I call God e answer me",
       "I called God and he answered me",
       "pcm"
     ],
     [
-      "Mo ké pe Olúwa ó sì dá mi lóhùn",
-      "I cried to the LORD and he answered me",
+      "ó sì dá mi lóhùn",
+      "and he answered me",
       "yo"
     ],
     [
-      "Ich rief laut und der HERR antwortete",
-      "I cried aloud and the LORD answered",
+      "von seinem heiligen Berg her",
+      "from his holy hill",
       "de"
+    ],
+    [
+      "Koli el Adonai ekra vaya'aneni mehar kodsho",
+      "my voice cried to the LORD and he answered from his holy hill",
+      "he"
     ],
     [
       "Akpọrọ m Onyenweanyị ọ zara m",
@@ -129,24 +129,24 @@
   ],
   "5": [
     [
-      "Ani shakhavti vaishanah hekitztoti ki Adonai yismekheni",
-      "I lay down and slept; I woke because the LORD sustains me",
-      "he"
-    ],
-    [
-      "I sleep wake God hold me up",
-      "I slept and woke because God sustained me",
+      "I sleep for night",
+      "I slept at night",
       "pcm"
     ],
     [
-      "Mo sùn mo sì jí Olúwa ń gbé mi ró",
-      "I slept and woke; the LORD sustains me",
+      "mo sì jí padà",
+      "and I woke again",
       "yo"
     ],
     [
-      "Ich schlief und erwachte weil Gott mich stützte",
-      "I slept and woke because God upheld me",
+      "Gott hielt mich die ganze Nacht",
+      "God sustained me throughout the night",
       "de"
+    ],
+    [
+      "Ani shakhavti vaishanah hekitztoti ki Adonai yismekheni",
+      "I lay down and slept; I woke because the LORD sustains me",
+      "he"
     ],
     [
       "je me suis couché puis réveillé",
@@ -161,24 +161,24 @@
   ],
   "6": [
     [
-      "Lo ira merivvot am asher saviv shatu alai",
-      "I will not fear myriads of people set against me all around",
-      "he"
-    ],
-    [
-      "Ten thousand surround me I no fear",
-      "ten thousands surround me, but I do not fear",
+      "Ten thousand people dey surround me",
+      "ten thousand people surround me",
       "pcm"
     ],
     [
-      "Èmi kì yóò bẹ̀rù ọ̀pọ̀ ẹgbẹ̀rún ènìyàn",
-      "I will not fear many thousands of people",
+      "von allen Seiten gegen mich",
+      "against me on all sides",
+      "de"
+    ],
+    [
+      "Èmi kì yóò bẹ̀rù",
+      "I will not fear",
       "yo"
     ],
     [
-      "Ich fürchte die vielen Tausenden ringsum nicht",
-      "I do not fear the many thousands around me",
-      "de"
+      "Lo ira merivvot am asher saviv shatu alai",
+      "I will not fear myriads of people set against me all around",
+      "he"
     ],
     [
       "Agaghị m atụ egwu ọtụtụ puku mmadụ",
@@ -198,13 +198,8 @@
   ],
   "7": [
     [
-      "Kumah Adonai hoshieni Elohai ki hikita et kol oyvai lechi",
-      "arise LORD, save me my God, for you struck all my enemies on the cheek",
-      "he"
-    ],
-    [
-      "God rise save me break wicked teeth",
-      "God, rise and save me; break the wicked’s teeth",
+      "God rise save me now",
+      "God, arise and save me now",
       "pcm"
     ],
     [
@@ -213,8 +208,13 @@
       "yo"
     ],
     [
-      "Steh auf HERR und rette mich",
-      "rise, LORD, and save me",
+      "Kumah Adonai hoshieni Elohai ki hikita et kol oyvai lechi",
+      "arise LORD, save me my God, for you struck all my enemies on the cheek",
+      "he"
+    ],
+    [
+      "die Zähne der Bösen zerbrichst du",
+      "you break the teeth of the wicked",
       "de"
     ],
     [
@@ -230,39 +230,39 @@
   ],
   "8": [
     [
-      "LaAdonai hayeshuah al amkha birkhatekha selah",
-      "salvation belongs to the LORD; your blessing is on your people; selah",
-      "he"
-    ],
-    [
-      "Na God get salvation bless im people",
-      "salvation belongs to God and he blesses his people",
+      "Na God get salvation",
+      "salvation belongs to God",
       "pcm"
     ],
     [
-      "Ìgbàlà jẹ́ ti Olúwa ìbùkún rẹ wà lórí àwọn ènìyàn rẹ",
-      "salvation belongs to the LORD; his blessing is on his people",
-      "yo"
-    ],
-    [
-      "Rettung gehört dem HERRN sein Segen ruht auf dem Volk",
-      "salvation belongs to the LORD; his blessing rests on the people",
+      "Rettung gehört dem HERRN allein",
+      "salvation belongs to the LORD alone",
       "de"
     ],
     [
-      "le salut vient du Seigneur",
-      "salvation comes from the LORD",
+      "sa bénédiction",
+      "his blessing",
       "fr"
     ],
     [
-      "Nzọpụta bụ nke Onyenweanyị",
-      "salvation belongs to the LORD",
+      "n’elu ndị ya",
+      "upon his people",
       "ig"
     ],
     [
-      "wokovu ni wa Bwana",
-      "salvation belongs to the LORD",
+      "kwa watu wake",
+      "for his people",
       "sw"
+    ],
+    [
+      "ìbùkún rẹ wà lórí àwọn ènìyàn rẹ",
+      "his blessing is on his people",
+      "yo"
+    ],
+    [
+      "LaAdonai hayeshuah al amkha birkhatekha selah",
+      "salvation belongs to the LORD; your blessing is on your people; selah",
+      "he"
     ]
   ]
 }
