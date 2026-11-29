@@ -8,4 +8,6 @@ Local checks passed: the existing compiler found 14 verses, word-level palette e
 
 Retrofit: the four per-verse core switches now occur within the unfolding images and closing counsel instead of one four-language paraphrase block. This is a local draft improvement; literary voice, source fidelity, and gloss accuracy still need independent review.
 
+Second pass: verses 7, 8, 12, and 13 still repeated the same core statement. Their phrases now distinguish dust/spirit/giver, Teacher/refrain/transience, endless books/child's warning/study, and fear/command/duty. The tightened strict audit reports zero identical core-gloss flags; independent semantic and language review remains pending.
+
 Reader registration, visual hover/rendering, independent language review, and final editorial sign-off are **pending**. No tracked reader file, merge, or deployment was changed in this draft.
