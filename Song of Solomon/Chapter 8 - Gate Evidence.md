@@ -12,7 +12,7 @@ Source: `bible.zip` → `bible/Song Of Solomon/Chapter 8.txt`, saved locally as 
 | French, Igbo, Hausa, Jamaican Patois | Four contextual phrases each across the chapter |
 | Rotating languages | Spanish and Swahili present |
 | Hover meanings | 74 nonempty contextual glosses; all phrases match the reader's token rules |
-| Main prose voice | Local strict audit: zero plain-cue, parallel-layout, or sparkle-heavy flags; manual read performed |
+| Main prose voice | Local strict audit: zero plain-cue, parallel-layout, or sparkle-heavy flags; contextual switch integration revised; independent literary review pending |
 | Reader integration and visual rendering | Pending; no tracked `index.html` edit or live deployment |
 | Final language and theological editorial sign-off | Pending independent review |
 
@@ -36,3 +36,5 @@ Source: `bible.zip` → `bible/Song Of Solomon/Chapter 8.txt`, saved locally as 
 | 14 | Beloved urged to hurry like gazelle or young stag over spice mountains. |
 
 Local checks: `node scripts/draft-local-song-8.mjs`, `node scripts/compile-local-chapter.mjs "Song of Solomon/Chapter 8 - Working Draft.md"`, `node scripts/audit-local-voice.mjs --strict --details "Song of Solomon/Chapter 8 - Working Draft.md"`, `node scripts/verify-local-song.mjs 8`.
+
+Retrofit note: the earlier four-language tail lists were rewritten into shorter contextual switches within the verse flow. The 14-verse compiler, strict cue audit, and hover verifier were rerun successfully after that change. The text is still an in-review draft; naturalness, theological/language accuracy, and reader visual rendering require independent sign-off.

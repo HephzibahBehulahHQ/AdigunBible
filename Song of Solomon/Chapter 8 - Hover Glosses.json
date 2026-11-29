@@ -1,51 +1,51 @@
 {
   "1": [
     [
-      "I for kiss you outside nobody go shame me",
-      "I could kiss you outside and no one would shame me",
-      "pcm"
-    ],
-    [
-      "Ní òde màá fi ẹnu kò ọ́ láìtìjú",
-      "outside I would kiss you without shame",
-      "yo"
-    ],
-    [
-      "Draußen könnte ich dich ohne Schande küssen",
-      "outside I could kiss you without shame",
-      "de"
-    ],
-    [
       "Mi yitenkha keach li",
       "if only you were like a brother to me",
       "he"
     ],
     [
-      "je pourrais t’embrasser dehors sans honte",
-      "I could kiss you outside without shame",
+      "I for kiss you outside",
+      "I could kiss you outside",
+      "pcm"
+    ],
+    [
+      "kò sí ẹni tó ń fi mí ṣe ẹlẹ́yà",
+      "no one would mock me",
+      "yo"
+    ],
+    [
+      "ohne Schande vor allen Leuten",
+      "without shame before everyone",
+      "de"
+    ],
+    [
+      "sans honte devant tout le monde",
+      "without shame before everyone",
       "fr"
     ]
   ],
   "2": [
     [
-      "Màá mú ọ wọ ilé ìyá mi",
-      "I would bring you into my mother’s house",
-      "yo"
-    ],
-    [
-      "I go carry you enter mama house",
-      "I would lead you into my mother’s house",
+      "I go lead you home",
+      "I would lead you home",
       "pcm"
     ],
     [
-      "Aviakha el beit imi ashkekha yayin harekach",
-      "I would bring you to my mother’s house and give spiced wine",
-      "he"
+      "sínú ilé ìyá mi",
+      "into my mother’s house",
+      "yo"
     ],
     [
-      "Ich bringe dich ins Haus meiner Mutter",
-      "I bring you into my mother’s house",
+      "wo sie mich unterrichtet",
+      "where she teaches me",
       "de"
+    ],
+    [
+      "Ashkekha yayin harekach measis rimoni",
+      "I would give you spiced wine and pomegranate juice",
+      "he"
     ],
     [
       "Aga m ebuga gị n’ụlọ nne m",
@@ -55,11 +55,6 @@
   ],
   "3": [
     [
-      "Semolo tachat roshi vimino techabkeni",
-      "his left hand is under my head and his right embraces me",
-      "he"
-    ],
-    [
       "En left hand dey under my head",
       "his left hand is beneath my head",
       "pcm"
@@ -68,6 +63,11 @@
       "Ọwọ́ òsì rẹ̀ wà lábẹ́ orí mi",
       "his left hand is beneath my head",
       "yo"
+    ],
+    [
+      "Semolo tachat roshi vimino techabkeni",
+      "his left hand is under my head and his right embraces me",
+      "he"
     ],
     [
       "Seine Linke liegt unter meinem Kopf",
@@ -81,6 +81,11 @@
     ]
   ],
   "4": [
+    [
+      "Hishbati etkhem benot Yerushalayim mah tairu et haahavah",
+      "I adjure the daughters of Jerusalem not to rouse love",
+      "he"
+    ],
     [
       "Make una no wake love till e ready",
       "do not awaken love until it is ready",
@@ -97,11 +102,6 @@
       "de"
     ],
     [
-      "Hishbati etkhem benot Yerushalayim mah tairu et haahavah",
-      "I adjure the daughters of Jerusalem not to rouse love",
-      "he"
-    ],
-    [
       "Nuh wake up luv till it ready",
       "do not awaken love until it is ready",
       "jam"
@@ -114,18 +114,18 @@
       "he"
     ],
     [
-      "Who be dis wey lean on en love",
-      "who is this leaning on her beloved",
+      "Who be dis wey dey come",
+      "who is this coming",
       "pcm"
     ],
     [
-      "Ta ni yìí tó fi ara ti olólùfẹ́",
-      "who is this leaning on the beloved",
+      "Lábẹ́ igi ápù ni mo jí ọ",
+      "under the apple tree I woke you",
       "yo"
     ],
     [
-      "Wer lehnt sich an den Geliebten",
-      "who leans on the beloved",
+      "dort gebar dich deine Mutter",
+      "there your mother gave birth to you",
       "de"
     ],
     [
@@ -163,24 +163,24 @@
   ],
   "7": [
     [
-      "Mayim rabim lo yukhelu lekhabot et haahavah",
-      "many waters cannot extinguish love",
-      "he"
-    ],
-    [
       "Plenty water no fit quench love",
       "many waters cannot quench love",
       "pcm"
     ],
     [
-      "Ọ̀pọ̀ omi kò lè pa ìfẹ́ run",
-      "many waters cannot extinguish love",
+      "ìṣàn omi kò lè rì í",
+      "floods cannot drown it",
       "yo"
     ],
     [
-      "Viele Wasser löschen die Liebe nicht",
-      "many waters do not extinguish love",
+      "alle Schätze des Hauses für Liebe",
+      "all the house’s treasures for love",
       "de"
+    ],
+    [
+      "Boz yavuzu lo bo",
+      "they would utterly scorn him for it",
+      "he"
     ],
     [
       "Ruwa mai yawa ba ya kashe ƙauna",
@@ -190,24 +190,24 @@
   ],
   "8": [
     [
+      "Achot lanu ketanah veshadayim ein lah",
+      "we have a little sister without breasts",
+      "he"
+    ],
+    [
       "Our small sister never grow breast yet",
       "our little sister has not developed breasts yet",
       "pcm"
     ],
     [
-      "Arábìnrin wa kékeré kò tíì ní ọmú",
-      "our little sister does not yet have breasts",
+      "ní ọjọ́ tí wọ́n bá sọ̀rọ̀ nípa rẹ",
+      "on the day they speak for her",
       "yo"
     ],
     [
-      "Unsere kleine Schwester hat noch keine Brüste",
-      "our little sister does not yet have breasts",
+      "Was sollen wir für sie tun",
+      "what shall we do for her",
       "de"
-    ],
-    [
-      "Achot lanu ketanah veshadayim ein lah",
-      "we have a little sister without breasts",
-      "he"
     ],
     [
       "Wi likkle sista nuh grow yet",
@@ -222,18 +222,18 @@
       "he"
     ],
     [
-      "If she be wall we go build silver palace",
-      "if she is a wall, we will build a silver palace",
-      "pcm"
-    ],
-    [
-      "Bí ó bá jẹ́ odi a ó kọ́ ilé fàdákà lórí rẹ",
-      "if she is a wall, we will build a silver house upon her",
+      "a ó kọ́ ilé fàdákà lórí rẹ",
+      "we will build a silver structure on her",
       "yo"
     ],
     [
-      "Wir bauen einen Palast aus Silber darauf",
-      "we build a palace of silver on it",
+      "if she be door we go board am",
+      "if she is a door, we will board her in",
+      "pcm"
+    ],
+    [
+      "wir umschließen sie mit Zedernholz",
+      "we will enclose her with cedar wood",
       "de"
     ],
     [
@@ -244,23 +244,23 @@
   ],
   "10": [
     [
-      "I be wall my breast like towers",
-      "I am a wall and my breasts are like towers",
+      "I be wall for real",
+      "I am a wall indeed",
       "pcm"
     ],
     [
-      "Èmi ni odi ọmú mi dà bí ilé ìṣọ́",
-      "I am a wall and my breasts are like towers",
+      "ọmú mi dà bí ilé ìṣọ́",
+      "my breasts are like towers",
       "yo"
     ],
     [
-      "Ich bin eine Mauer meine Brüste sind Türme",
-      "I am a wall and my breasts are towers",
+      "in seinen Augen fand ich Gunst",
+      "in his eyes I found favor",
       "de"
     ],
     [
-      "Ani chomah veshaday kamigdalot hayiti beeinav kemotzet shalom",
-      "I am a wall and my breasts like towers; I found peace in his eyes",
+      "Hayiti beeinav kemotzet shalom",
+      "I was in his eyes like one finding peace",
       "he"
     ],
     [
@@ -276,23 +276,23 @@
   ],
   "11": [
     [
-      "Kerem hayah liShlomo bevaal hamon netano lanotrim",
-      "Solomon had a vineyard at Baalhamon and gave it to keepers",
-      "he"
-    ],
-    [
-      "Solomon give vineyard to people wey guard am",
-      "Solomon entrusted the vineyard to keepers",
-      "pcm"
-    ],
-    [
       "Solomoni ní ọgbà àjàrà ní Baali Hamoni",
       "Solomon had a vineyard at Baalhamon",
       "yo"
     ],
     [
-      "Salomo gab den Weinberg an die Hüter",
-      "Solomon entrusted the vineyard to the keepers",
+      "Kerem hayah liShlomo bevaal hamon netano lanotrim",
+      "Solomon had a vineyard at Baalhamon and gave it to keepers",
+      "he"
+    ],
+    [
+      "e give am to keepers",
+      "he entrusted it to keepers",
+      "pcm"
+    ],
+    [
+      "tausend Silberstücke für seinen Ertrag",
+      "a thousand silver pieces for its produce",
       "de"
     ],
     [
@@ -313,13 +313,13 @@
       "yo"
     ],
     [
-      "Mein eigener Weinberg liegt vor mir",
-      "my own vineyard lies before me",
+      "deine tausend Silberstücke bleiben dir",
+      "your thousand silver pieces stay with you",
       "de"
     ],
     [
-      "Karmi sheli lefanai haelef lekha Shlomo",
-      "my vineyard is before me; the thousand is yours, Solomon",
+      "Umatayim lenotrim et piryo",
+      "and two hundred to those guarding its fruit",
       "he"
     ],
     [
@@ -330,23 +330,23 @@
   ],
   "13": [
     [
-      "Hayoshevet baganim chaverim makshivim lekolekh hashmiini",
-      "you who dwell in gardens, companions listen to your voice; let me hear",
+      "Hayoshevet baganim chaverim makshivim lekolekh",
+      "you who dwell in gardens, companions listen to your voice",
       "he"
     ],
     [
-      "You dey garden make I hear your voice",
-      "you in the garden, let me hear your voice",
+      "your friends dey listen well",
+      "your companions are listening closely",
       "pcm"
     ],
     [
-      "Ìwọ tó ń gbé nínú ọgbà jẹ́ kí n gbọ́ ọ",
-      "you in the garden, let me hear you",
+      "jẹ́ kí n gbọ́ ọ",
+      "let me hear you",
       "yo"
     ],
     [
-      "Lass mich deine Stimme im Garten hören",
-      "let me hear your voice in the garden",
+      "lass deine Stimme mich erreichen",
+      "let your voice reach me",
       "de"
     ],
     [
@@ -362,23 +362,23 @@
   ],
   "14": [
     [
-      "Berach dodi udemeh lekha litzvi al harei vesamim",
-      "hurry my beloved, like a gazelle on the spice mountains",
-      "he"
-    ],
-    [
-      "Come quick my love like young deer",
-      "come quickly, my beloved, like a young deer",
+      "Come quick my love",
+      "come quickly, my beloved",
       "pcm"
     ],
     [
-      "Wá kíákíá olólùfẹ́ mi bí àgbọ̀nrín",
-      "come quickly, my beloved, like a deer",
+      "bí àgbọ̀nrín kékeré tí ń sáré",
+      "like a young deer running",
       "yo"
     ],
     [
-      "Eile mein Geliebter wie eine Gazelle",
-      "hurry, my beloved, like a gazelle",
+      "Berach dodi udemeh lekha litzvi",
+      "hurry my beloved, and be like a gazelle",
+      "he"
+    ],
+    [
+      "über die duftenden Berge",
+      "over the fragrant mountains",
       "de"
     ],
     [
