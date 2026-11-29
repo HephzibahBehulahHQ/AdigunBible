@@ -15,11 +15,11 @@ const rows = [
     ],
   },
   {
-    text: `The LORD's teaching is this person's real vibe—{{he}}, {{yo}}. The word stays on repeat {{fr}}: {{pcm}}, {{de}}, {{ig}}. {{jam}}, for real; delight keeps pulling their thoughts back to it.`,
+    text: `The LORD's teaching is this person's real vibe—{{he}}. The word stays on repeat {{fr}}: {{pcm}} {{yo}}, {{de}}, {{ig}}. {{jam}}, for real; delight keeps pulling their thoughts back to it.`,
     sw: [
-      ['pcm', 'E dey think God word day night', 'he meditates on God’s word day and night'],
-      ['yo', 'Ó ní inú dídùn sí òfin Olúwa', 'he delights in the LORD’s law'],
-      ['de', 'Tag und Nacht denkt er darüber nach', 'day and night he meditates on it'],
+      ['pcm', 'E dey chew on', 'he keeps meditating on'],
+      ['yo', 'òfin Olúwa náà gan-an', 'that very law of the LORD'],
+      ['de', 'Tag und Nacht ohne Pause', 'day and night without pause'],
       ['he', 'Ki im betorat Adonai cheftzo', 'rather, his delight is in the LORD’s teaching'],
       ['fr', 'jour et nuit', 'day and night'],
       ['ig', 'Ọ na-atụgharị uche ehihie na abalị', 'he meditates day and night'],
@@ -39,12 +39,12 @@ const rows = [
     ],
   },
   {
-    text: `The wicked? {{pcm}}. {{yo}}—{{he}}—and {{de}} when the {{ig}} rises. The {{ha}} carries them off; {{jam}} leaves no place to land. No cap, their way cannot hold.`,
+    text: `The wicked? {{pcm}}. {{he}} {{yo}}—and {{de}} when the {{ig}} rises. The {{ha}} carries them off; {{jam}} leaves no place to land. No cap, their way cannot hold.`,
     sw: [
-      ['pcm', 'Wicked people no be rooted tree', 'wicked people are not like the rooted tree'],
-      ['yo', 'wọ́n dà bí ìyàngbò afẹ́fẹ́ ń gbá', 'they are like chaff the wind blows'],
-      ['de', 'ohne Wurzeln vom Wind verweht', 'without roots, blown away by wind'],
-      ['he', 'Kamotz asher tidfenu ruach', 'like chaff that the wind drives away'],
+      ['pcm', 'Wicked people no stand solid', 'wicked people do not stand firm'],
+      ['yo', 'wọ́n dà bí ìyàngbò', 'they are like chaff'],
+      ['de', 'vom Wind weit fortgetragen', 'carried far away by wind'],
+      ['he', 'Lo ken hareshaim ki im', 'it is not so with the wicked, but rather'],
       ['ig', 'ifufe', 'wind'],
       ['ha', 'iska', 'wind'],
       ['jam', 'di breeze', 'the breeze'],
@@ -53,9 +53,9 @@ const rows = [
   {
     text: `At {{fr}}—{{ha}}—{{he}}, so {{pcm}}. Among the righteous, {{ig}} has no seat for them: {{de}}, {{yo}}, {{es}}. For real, the wicked have no place to stand.`,
     sw: [
-      ['pcm', 'Wicked no fit stand for judgment', 'the wicked cannot stand in judgment'],
+      ['pcm', 'dem no fit pass that test', 'they cannot pass that judgment'],
       ['yo', 'ẹlẹ́ṣẹ̀ kò sí nínú ìjọ olódodo', 'sinners are not in the righteous assembly'],
-      ['de', 'keinen Platz in der Gemeinde der Gerechten', 'no place in the assembly of the righteous'],
+      ['de', 'die Gerechten stehen beisammen', 'the righteous stand together'],
       ['he', 'Lo yakumu reshaim bamishpat', 'the wicked will not stand in judgment'],
       ['fr', 'le jour du jugement', 'the day of judgment'],
       ['ig', 'ọgbakọ ndị ezi omume', 'assembly of the righteous'],
@@ -64,12 +64,12 @@ const rows = [
     ],
   },
   {
-    text: `{{yo}}—{{he}}—so {{pcm}} is not a guess. But the wicked road? {{de}}; {{jam}} when it breaks apart, {{sw}} when it disappears. No cap, one path is known and the other is gone.`,
+    text: `{{he}} {{yo}}. {{pcm}}; no cap, that is not a guess. But the wicked road? {{de}}; {{jam}} when it breaks apart, {{sw}} when it disappears. One path is known and the other is gone.`,
     sw: [
-      ['pcm', 'God sabi road wey righteous dey take', 'God knows the path the righteous take'],
-      ['yo', 'Olúwa mọ ọ̀nà àwọn olódodo', 'the LORD knows the way of the righteous'],
+      ['pcm', 'God sabi their next steps', 'God knows their next steps'],
+      ['yo', 'tí àwọn olódodo ń rìn', 'that the righteous walk'],
       ['de', 'Der Weg der Bösen vergeht', 'the way of the wicked perishes'],
-      ['he', 'Ki yodea Adonai derekh tzadikim', 'for the LORD knows the way of the righteous'],
+      ['he', 'Ki yodea Adonai derekh', 'for the LORD knows the way'],
       ['jam', 'Wicked road ago mash up', 'the wicked path will perish'],
       ['sw', 'njia ya waovu itaangamia', 'the path of the wicked will perish'],
     ],

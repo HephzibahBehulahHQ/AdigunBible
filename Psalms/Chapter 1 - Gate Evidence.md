@@ -8,9 +8,9 @@ Status: **draft; not approved for merge or deployment**. Reviewed against `Psalm
 | Word-level palette emoji | Pass: `compile-local-chapter.mjs` checks every token |
 | Core switched words | Pass: at least four Nigerian Pidgin, Yoruba, German, and Hebrew words in each verse |
 | Wider language mix | Pass: four switches each in French, Igbo, Hausa, Jamaican Patois; Spanish and Swahili also used |
-| Hover phrase matching | Pass: all 42 regenerated glosses match the local reader word matcher |
-| Voice audit | Pass: no parallel verse, missing voice cue, or excessive generic emoji flagged |
-| Contextual code-switch flow | Revised: core phrases now appear at counsel, path, delight, tree, judgment, and way clauses instead of one appended four-language block; final editorial review remains pending |
+| Hover phrase matching | Pass: all 42 regenerated gloss phrases occur exactly in the compiled text; current reader matching is pending |
+| Voice audit | Pass: zero parallel, repeated-core-gloss, missing voice cue, or excessive generic emoji flags |
+| Contextual code-switch flow | Revised again in verses 2, 4–6: distinct grammatical pieces now carry the law/meditation, chaff/wind, judgment/assembly, and righteous/wicked path; final editorial review remains pending |
 | Reader syntax and book entry | Previous candidate parsed; candidate must be regenerated after this retrofit |
 | Visual reader rendering | Pending |
 | Final language and theological editorial review | Pending |
@@ -26,12 +26,10 @@ Meaning notes checked while drafting:
 5. The wicked cannot stand in judgment; sinners do not belong in the righteous gathering.
 6. The LORD knows the righteous way, while the wicked way perishes.
 
-Local commands run:
+Latest local checks:
 
 ```text
 node scripts/draft-local-psalm-1.mjs
 node scripts/compile-local-chapter.mjs 'Psalms/Chapter 1 - Working Draft.md'
-node scripts/prepare-local-psalm-1.mjs
-node scripts/verify-local-psalm-1.mjs
 node scripts/audit-local-voice.mjs --strict --details 'Psalms/Chapter 1 - Working Draft.md'
 ```
