@@ -1,4 +1,5 @@
 // Original local draft from the owner's saved 2 Kings 2 source.
+import revisions from './Chapter 2 - Woven Revision.mjs';
 import { core as previous } from './Chapter 1 - Verse Data.mjs';
 const core = {
   ...previous,
@@ -122,9 +123,15 @@ const verses = [
   ['Elisha turned, looked at them, and cursed them in the LORD’s name. Two female bears came from the woods and mauled forty-two of the youths. Seriously, the account leaves the harm stark.', 'bethel'],
   ['Elisha went from there to Mount Carmel and then back to Samaria. For real, his route continued after Bethel.', 'route'],
 ];
-export default verses.map(([prose, scene], i) => {
+const sourceRows = verses.map(([prose, scene], i) => {
   const supplement = extra[i + 1];
   if (!core[scene]) throw new Error(`Verse ${i + 1}: unknown scene`);
   return [`${prose.replace(/’/gu, "'")} {{pcm}}; {{yo}}; {{de}}; {{he}}.${supplement ? ` {{${supplement[0]}}}.` : ''}`,
     ...core[scene], ...(supplement ? [[supplement[0], supplement[1], supplement[2]]] : [])];
 });
+if (revisions.length !== sourceRows.length) throw new Error('2 Kings 2 revision count mismatch');
+export default sourceRows.map((row, index) => [
+  revisions[index][0],
+  ...revisions[index].slice(1),
+  ...row.slice(5),
+]);
