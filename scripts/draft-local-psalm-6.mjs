@@ -2,9 +2,9 @@ import { writePsalmsDraft } from './draft-local-psalms-common.mjs';
 
 const rows = [
   {
-    text: `LORD, {{pcm}}. When {{de}}, {{yo}}. And {{he}}—hold back that discipline. For real, {{fr}}; {{ha}}.`,
+    text: `{{pcm}}. When {{de}}, {{yo}}. And {{he}}—hold back that discipline. For real, {{fr}}; {{ha}}.`,
     sw: [
-      ['pcm', 'no rebuke me with vex', 'do not rebuke me in anger'],
+      ['pcm', 'God your anger dey scare me', 'God, your anger frightens me'],
       ['yo', 'má bá mi wí nínú ìbínú', 'do not rebuke me in anger'],
       ['de', 'dein Zorn brennt so heiß', 'your anger burns so hot'],
       ['he', 'al bachamatkha teyasserēni Adonai', 'do not discipline me in your wrath, LORD'],
@@ -13,7 +13,7 @@ const rows = [
     ],
   },
   {
-    text: `{{yo}}—{{pcm}}. LORD, {{he}}; {{de}}. For real, I feel this quake down to the bone. {{ig}}; {{jam}}.`,
+    text: `{{yo}}—{{pcm}}. {{he}}; {{de}}. For real, I feel this quake down to the bone. {{ig}}; {{jam}}.`,
     sw: [
       ['pcm', 'I weak well well', 'I am very weak'],
       ['yo', 'Olúwa ṣàánú mi jọ̀wọ́', 'LORD, have mercy on me, please'],
@@ -24,21 +24,21 @@ const rows = [
     ],
   },
   {
-    text: `{{pcm}}—{{yo}}. But you, LORD: {{he}}? {{de}}? For real, {{ha}}.`,
+    text: `{{pcm}}—{{yo}}. {{he}}? {{de}}. For real, {{ha}}.`,
     sw: [
       ['pcm', 'My soul dey shake badly', 'my soul is trembling badly'],
-      ['yo', 'Ọkàn mi dàrú gan', 'my soul is greatly troubled'],
-      ['de', 'HERR wie lange noch', 'LORD, how much longer'],
-      ['he', 'veatah Adonai ad matai', 'and you, LORD, how long'],
+      ['yo', 'ọkàn mi nínú ìbànújẹ́', 'my heart is in grief'],
+      ['de', 'deine Antwort bleibt aus', 'your answer remains absent'],
+      ['he', 'Veatah Adonai ad matai', 'and you, LORD, how long'],
       ['ha', 'har yaushe zan jira haka', 'how long must I wait like this'],
     ],
   },
   {
-    text: `{{yo}}, LORD—{{pcm}}. LORD, {{de}}, because {{he}}. For real, {{fr}}; {{jam}}.`,
+    text: `{{yo}}—{{pcm}}. {{de}}; {{he}}. For real, {{fr}}; {{jam}}.`,
     sw: [
       ['pcm', 'save my soul abeg', 'save my soul, please'],
       ['yo', 'Padà Olúwa padà wá', 'return, LORD, come back'],
-      ['de', 'rette mein Leben jetzt', 'save my life now'],
+      ['de', 'Mein Leben braucht Rettung', 'my life needs rescue'],
       ['he', 'lemaan chasdekha hoshieni Adonai', 'for your mercy’s sake save me, LORD'],
       ['fr', 'sauve-moi à cause de ta bonté', 'save me because of your mercy'],
       ['jam', 'Come back LORD save mi soul', 'return, LORD, and save my soul'],
@@ -58,7 +58,7 @@ const rows = [
     text: `{{pcm}}. Every night, {{he}}; {{yo}}. My bed, {{de}}; {{jam}}. No cap, {{fr}}—this groaning has drained me.`,
     sw: [
       ['pcm', 'I don tire from crying', 'I am worn out from crying'],
-      ['yo', 'omijé mi ń rọ̀ sórí ibùsùn', 'my tears are falling on the bed'],
+      ['yo', 'omijé mi ń rọ̀ lálẹ́', 'my tears fall at night'],
       ['de', 'von Tränen völlig durchnässt', 'completely soaked with tears'],
       ['he', 'ascheh bekhol laylah mitati', 'I flood my bed every night'],
       ['fr', 'mes larmes trempent mon lit', 'my tears soak my bed'],
@@ -69,7 +69,7 @@ const rows = [
     text: `{{pcm}}—{{yo}}. Its look is {{de}} because {{he}}. For real, {{ig}}; {{es}}—grief has aged my eyes.`,
     sw: [
       ['pcm', 'My eye don weak from sorrow', 'my eye has grown weak from sorrow'],
-      ['yo', 'ojú mi rẹ̀ gidigidi', 'my eye is deeply worn out'],
+      ['yo', 'ìbànújẹ́ kún ojú mi', 'grief fills my eyes'],
       ['de', 'durch Kummer alt geworden', 'grown old through grief'],
       ['he', 'bekhol tzorerei atkah eini', 'my eye grows old because of all my foes'],
       ['ig', 'Anya m agwụla n’ihi mwute', 'my eyes are worn out with grief'],
@@ -79,9 +79,9 @@ const rows = [
   {
     text: `{{yo}}, you workers of evil; {{pcm}}. Why? {{he}}—{{de}}. For real, {{ha}}; {{sw}}.`,
     sw: [
-      ['pcm', 'una no fit stay here', 'you cannot stay here'],
+      ['pcm', 'wicked work no get place', 'wicked work has no place here'],
       ['yo', 'Ẹ kúrò lọ́dọ̀ mi', 'depart from me'],
-      ['de', 'der HERR hört mein Weinen', 'the LORD hears my weeping'],
+      ['de', 'mein Weinen erreicht den HERRN', 'my weeping reaches the LORD'],
       ['he', 'ki shama Adonai kol bikhyi', 'for the LORD has heard my weeping'],
       ['ha', 'Ubangiji ya ji sautin kukana', 'the LORD heard the sound of my weeping'],
       ['sw', 'Bwana amesikia kilio changu', 'the LORD has heard my cry'],
@@ -103,7 +103,7 @@ const rows = [
     sw: [
       ['pcm', 'Make dem shame well well', 'let them be greatly ashamed'],
       ['yo', 'kí wọ́n dàrú gan-an', 'let them be deeply troubled'],
-      ['de', 'plötzlich tief beschämt zurückweichen', 'retreat suddenly in deep shame'],
+      ['de', 'auf einmal erschrocken zurückweichen', 'retreat suddenly, terrified'],
       ['he', 'kol oyvai yashuvu yevoshu raga', 'all my enemies turn back suddenly in shame'],
       ['ig', 'Ka ndị iro m laghachi n’ihere', 'let my enemies return in shame'],
       ['ha', 'maƙiyana su koma cikin kunya nan take', 'let my enemies turn back in shame at once'],
