@@ -1,4 +1,5 @@
 // Original local draft from the owner's saved 2 Kings 1 source.
+import revisions from './Chapter 1 - Woven Revision.mjs';
 export const core = {
   moab: [
     ['pcm','Moab rise against Israel after Ahab','Moab rebelled against Israel after Ahab'],
@@ -89,9 +90,15 @@ const verses = [
   ['Ahaziah died just as the LORD had spoken through Elijah. With no son to succeed him, Jehoram became king in the second year of Jehoram son of Jehoshaphat, Judah’s king. For real, two Jehorams mark the timing.', 'death'],
   ['Ahaziah’s other deeds are recorded in Israel’s royal chronicles. No cap, this chapter leaves those details to that record.', 'death'],
 ];
-export default verses.map(([prose, scene], i) => {
+const sourceRows = verses.map(([prose, scene], i) => {
   const supplement = extra[i + 1];
   if (!core[scene]) throw new Error(`Verse ${i + 1}: unknown scene`);
   return [`${prose.replace(/’/gu, "'")} {{pcm}}; {{yo}}; {{de}}; {{he}}.${supplement ? ` {{${supplement[0]}}}.` : ''}`,
     ...core[scene], ...(supplement ? [[supplement[0], supplement[1], supplement[2]]] : [])];
 });
+if (revisions.length !== sourceRows.length) throw new Error('2 Kings 1 revision count mismatch');
+export default sourceRows.map((row, index) => [
+  revisions[index][0],
+  ...revisions[index].slice(1),
+  ...row.slice(5),
+]);
