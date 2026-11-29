@@ -55,24 +55,24 @@
   ],
   "3": [
     [
-      "Your two breast like twin young deer",
-      "your two breasts are like twin young deer",
-      "pcm"
-    ],
-    [
-      "Ọmú rẹ méjì bí ọmọ àgbọ̀nrín ìbejì",
-      "your two breasts are like twin fawns",
-      "yo"
-    ],
-    [
-      "Deine Brüste gleichen zwei jungen Rehen",
-      "your breasts resemble two young deer",
-      "de"
-    ],
-    [
       "Shnei shadayikh kishnei ofarim teomei tzeviyah",
       "your two breasts are like twin young gazelles",
       "he"
+    ],
+    [
+      "your two breast dey paired",
+      "your two breasts are a pair",
+      "pcm"
+    ],
+    [
+      "bí ọmọ àgbọ̀nrín ìbejì",
+      "like twin young gazelles",
+      "yo"
+    ],
+    [
+      "zwei junge Gazellen nebeneinander",
+      "two young gazelles side by side",
+      "de"
     ],
     [
       "Ƙirjinki biyu kamar tagwayen barewa",
@@ -141,18 +141,18 @@
       "he"
     ],
     [
-      "You fine well well my love",
-      "you are very beautiful, my love",
+      "you fine well well",
+      "you are very beautiful",
       "pcm"
     ],
     [
-      "Ìwọ lẹ́wà ó sì dùn láti fẹ́",
-      "you are beautiful and delightful to love",
+      "ìfẹ́ rẹ dùn gan-an",
+      "your love is very delightful",
       "yo"
     ],
     [
-      "Wie schön und wie lieblich du bist",
-      "how beautiful and lovely you are",
+      "Liebe voller süßer Freuden",
+      "love full of sweet delights",
       "de"
     ],
     [
@@ -163,23 +163,23 @@
   ],
   "7": [
     [
-      "Your body tall like palm tree",
-      "your stature is tall like a palm tree",
-      "pcm"
-    ],
-    [
-      "Ìdúró rẹ dà bí igi ọ̀pẹ",
-      "your stature is like a palm tree",
-      "yo"
-    ],
-    [
       "Zot komatekh damtah letamar veshadayikh leeshkolot",
       "your stature is like a palm, your breasts like clusters",
       "he"
     ],
     [
-      "Deine Gestalt gleicht einer Palme",
-      "your stature resembles a palm tree",
+      "your body tall like palm",
+      "your stature is like a palm",
+      "pcm"
+    ],
+    [
+      "ọmú rẹ dà bí ìṣùpọ̀ èso",
+      "your breasts are like clusters of fruit",
+      "yo"
+    ],
+    [
+      "Fruchtbüschel hängen an der Palme",
+      "fruit clusters hang on the palm",
       "de"
     ],
     [
@@ -190,19 +190,19 @@
   ],
   "8": [
     [
-      "I go climb palm tree hold branches",
-      "I will climb the palm and hold its branches",
-      "pcm"
-    ],
-    [
-      "Màá gun igi ọ̀pẹ kí n di ẹ̀ka",
-      "I will climb the palm and hold its branches",
-      "yo"
-    ],
-    [
       "Amarti eeleh vetamar ochazah besansinnav",
       "I said I will climb the palm and take its branches",
       "he"
+    ],
+    [
+      "I go climb di palm",
+      "I will climb the palm tree",
+      "pcm"
+    ],
+    [
+      "màá di àwọn ẹ̀ka rẹ",
+      "I will hold its branches",
+      "yo"
     ],
     [
       "dein Atem duftet nach Äpfeln",
@@ -217,19 +217,19 @@
   ],
   "9": [
     [
-      "Your mouth sweet like best wine",
-      "your mouth is sweet like the best wine",
-      "pcm"
-    ],
-    [
-      "Ẹnu rẹ bí ọtí wáìnì dídùn jù",
-      "your mouth is like the sweetest wine",
-      "yo"
-    ],
-    [
       "Vechikekh keyein hatov holekh ledodi lemeisharim",
       "your mouth is like fine wine flowing smoothly to my beloved",
       "he"
+    ],
+    [
+      "your mouth be finest wine",
+      "your mouth is like fine wine",
+      "pcm"
+    ],
+    [
+      "ó ń ṣàn lọ́rẹ̀ẹ́rẹ̀ sí olólùfẹ́",
+      "it flows smoothly to the beloved",
+      "yo"
     ],
     [
       "schlafende Lippen beginnen zu sprechen",
@@ -249,18 +249,18 @@
       "he"
     ],
     [
-      "I belong to my love e want me",
-      "I belong to my beloved and he desires me",
+      "I belong to my love",
+      "I belong to my beloved",
       "pcm"
     ],
     [
-      "Èmi jẹ́ ti olólùfẹ́ mi ó fẹ́ mí",
-      "I belong to my beloved and he desires me",
+      "ó fẹ́ mí gan-an",
+      "he strongly desires me",
       "yo"
     ],
     [
-      "Ich gehöre meinem Geliebten er verlangt nach mir",
-      "I belong to my beloved and he desires me",
+      "sein Verlangen gilt mir",
+      "his desire is directed toward me",
       "de"
     ],
     [
@@ -276,23 +276,23 @@
   ],
   "11": [
     [
-      "Come my love make we go field",
-      "come, my beloved, let us go into the fields",
-      "pcm"
-    ],
-    [
-      "Wá olólùfẹ́ mi ká lọ sí pápá",
-      "come, my beloved, let us go to the field",
-      "yo"
-    ],
-    [
       "Lekha dodi netze hasadeh nalinah bakfarim",
       "come my beloved, let us go to the fields and stay in villages",
       "he"
     ],
     [
-      "Komm mein Geliebter wir gehen aufs Feld",
-      "come my beloved, we go into the field",
+      "come with me my love",
+      "come with me, my beloved",
+      "pcm"
+    ],
+    [
+      "ká lọ sí pápá pọ̀",
+      "let us go to the field together",
+      "yo"
+    ],
+    [
+      "übernachten wir in den Dörfern",
+      "let us spend the night in the villages",
       "de"
     ],
     [
@@ -303,19 +303,19 @@
   ],
   "12": [
     [
-      "Make we wake early go vineyard",
-      "let us wake early and go to the vineyard",
-      "pcm"
-    ],
-    [
-      "Ká jí kutukutu lọ sí ọgbà àjàrà",
-      "let us rise early and go to the vineyard",
-      "yo"
-    ],
-    [
       "Nashkimah lakramim nireh im parchah hagefen",
       "let us rise early to vineyards and see whether the vine blossomed",
       "he"
+    ],
+    [
+      "make we wake early",
+      "let us rise early",
+      "pcm"
+    ],
+    [
+      "lọ sí ọgbà àjàrà",
+      "go to the vineyard",
+      "yo"
     ],
     [
       "mein Geliebter ich schenke dir Liebe",
@@ -340,18 +340,18 @@
       "he"
     ],
     [
-      "New and old fruit dey our door",
-      "new and old fruit are at our door",
+      "mandrakes dey sweet for air",
+      "mandrakes send fragrance into the air",
       "pcm"
     ],
     [
-      "Èso tuntun àti àtijọ́ wà lẹ́nu ibodè",
-      "new and old fruit are by the gate",
+      "èso tuntun àti àtijọ́ wà",
+      "new and old fruit are here",
       "yo"
     ],
     [
-      "Neue und alte Früchte liegen vor unseren Türen",
-      "new and old fruit lie before our doors",
+      "für dich habe ich sie bewahrt",
+      "I have saved them for you",
       "de"
     ],
     [
