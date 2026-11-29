@@ -1,0 +1,11 @@
+# 2 Chronicles 2 — local provisional draft evidence
+
+Status: **local draft; not a final chapter release**. Independent voice, native-language, meaning, reader navigation, hover interaction, and visual rendering review remain pending.
+
+- Source: `bible.zip` → `bible/2 Chronicles/Chapter 2.txt`, saved locally as `Chapter 2.txt`; 18 numbered verses.
+- Draft: `Chapter 2 - Verse Data.mjs` produced the 18-verse `Working Draft.md` in source order. The draft was read without emojis against all 18 source verses. The two building plans; workforce totals; Solomon's request to Huram; incense, showbread, offerings and calendar; God's uncontainable greatness; materials and artisan skills; four-part payment; Huram's written reply, artisan, and timber route; and the census and assignments remain in sequence.
+- Source syntax and compiler: `node --check '2 Chronicles/Chapter 2 - Verse Data.mjs'`; `node scripts/draft-local-historical-chapter.mjs '2 Chronicles' 2`; `node scripts/compile-local-chapter.mjs '2 Chronicles/Chapter 2 - Working Draft.md'`. Compilation yielded 18 ordered verses and 91 contextual hover glosses with a palette emoji after every word and at least four switched words from each core language in each verse.
+- Strict voice heuristic: `node scripts/audit-local-voice.mjs --strict --details '2 Chronicles/Chapter 2 - Working Draft.md'` passed with zero parallel patterns, repeated core glosses, overused core phrases, verses lacking a voice cue, or sparkle-heavy verses. This is a structural signal, not independent editorial approval.
+- Local reader-data check: `node scripts/verify-local-reader-candidate.mjs '2 Chronicles' 2` passed all 91 phrase-to-token matches and verse counts. Switch groups: Nigerian Pidgin 18, Yoruba 18, German 18, Hebrew 18, French 5, Igbo 4, Hausa 4, Jamaican Patois 4, Spanish 1, Swahili 1. No HTML candidate was supplied; navigation and actual hover rendering remain pending.
+- Interpretation still requiring independent review: verse 13 calls the skilled artisan Huram-Abi; the saved KJV phrase `of Huram my father's` is syntactically opaque. Verse 17's French number wording and the chapter's language accuracy need native review.
+- No branch switch, staging, push, merge, or deployment was performed.

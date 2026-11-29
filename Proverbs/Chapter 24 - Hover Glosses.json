@@ -1,11 +1,6 @@
 {
   "1": [
     [
-      "Al tekane beanshei raah veal titav lihyot itam",
-      "do not envy or desire the company of evil people",
-      "he"
-    ],
-    [
       "no envy bad people",
       "do not envy evil people",
       "pcm"
@@ -21,6 +16,11 @@
       "de"
     ],
     [
+      "Al tekane beanshei raah veal titav lihyot itam",
+      "do not envy or desire the company of evil people",
+      "he"
+    ],
+    [
       "n’envie pas les méchants et ne cherche pas leur compagnie",
       "do not envy the wicked or seek their company",
       "fr"
@@ -28,14 +28,14 @@
   ],
   "2": [
     [
-      "Ki shod yehegeh libam veamal sifteihem tedabernah",
-      "evil people plan destruction and speak mischief",
-      "he"
-    ],
-    [
       "their heart dey plot",
       "their heart plots",
       "pcm"
+    ],
+    [
+      "Ki shod yehegeh libam veamal sifteihem tedabernah",
+      "evil people plan destruction and speak mischief",
+      "he"
     ],
     [
       "ìparun fún àwọn míì",
@@ -55,14 +55,14 @@
   ],
   "3": [
     [
-      "Bechokhmah yibaneh bayit uvitevunah yitkonan",
-      "wisdom builds a house and understanding establishes it",
-      "he"
-    ],
-    [
       "wisdom fit build well",
       "wisdom can build well",
       "pcm"
+    ],
+    [
+      "Bechokhmah yibaneh bayit uvitevunah yitkonan",
+      "wisdom builds a house and understanding establishes it",
+      "he"
     ],
     [
       "ilé tí ó ń dúró",
@@ -82,11 +82,6 @@
   ],
   "4": [
     [
-      "Uvedaat chadarim yimalu kol hon yakar venaim",
-      "knowledge fills a house’s rooms with pleasant, valuable goods",
-      "he"
-    ],
-    [
       "knowledge fill house rooms",
       "knowledge fills a house’s rooms",
       "pcm"
@@ -102,6 +97,11 @@
       "de"
     ],
     [
+      "Uvedaat chadarim yimalu kol hon yakar venaim",
+      "knowledge fills a house’s rooms with pleasant, valuable goods",
+      "he"
+    ],
+    [
       "knowledge fill di rooms wid precious good tings",
       "knowledge fills the rooms with precious good things",
       "jam"
@@ -109,14 +109,14 @@
   ],
   "5": [
     [
-      "Gever chacham baoz veish daat meametz koach",
-      "wisdom and knowledge increase strength",
-      "he"
-    ],
-    [
       "wise person get power",
       "a wise person has strength",
       "pcm"
+    ],
+    [
+      "Gever chacham baoz veish daat meametz koach",
+      "wisdom and knowledge increase strength",
+      "he"
     ],
     [
       "agbára tó wà lọ́wọ́ rẹ",
@@ -136,11 +136,6 @@
   ],
   "6": [
     [
-      "Ki vetachbulot taaseh lekha milchamah uteshuah berov yoetz",
-      "through wise counsel make war and many advisers provide safety",
-      "he"
-    ],
-    [
       "war no be blind move",
       "war is no blind move",
       "pcm"
@@ -156,17 +151,17 @@
       "de"
     ],
     [
+      "Ki vetachbulot taaseh lekha milchamah uteshuah berov yoetz",
+      "through wise counsel make war and many advisers provide safety",
+      "he"
+    ],
+    [
       "ọgụ chọrọ ndụmọdụ amamihe ọtụtụ ndị ndụmọdụ na-eweta nchekwa",
       "war needs wise counsel and many advisers bring safety",
       "ig"
     ]
   ],
   "7": [
-    [
-      "Ramot leevil chakhmot bashaar lo yiftach pihu",
-      "wisdom is beyond a fool; the fool cannot speak at the gate",
-      "he"
-    ],
     [
       "wisdom high pass fool",
       "wisdom is beyond a fool",
@@ -183,17 +178,17 @@
       "de"
     ],
     [
+      "Ramot leevil chakhmot bashaar lo yiftach pihu",
+      "wisdom is beyond a fool; the fool cannot speak at the gate",
+      "he"
+    ],
+    [
       "hikima ta yi wa wawa nisa a ƙofa ba ya magana",
       "wisdom is too high for a fool, who cannot speak at the gate",
       "ha"
     ]
   ],
   "8": [
-    [
-      "Mechashev leharea lo baal mezimot yikrau",
-      "one devising evil is known as a troublemaker",
-      "he"
-    ],
     [
       "person dey plan bad thing",
       "a person plans evil",
@@ -210,17 +205,17 @@
       "de"
     ],
     [
+      "Mechashev leharea lo baal mezimot yikrau",
+      "one devising evil is known as a troublemaker",
+      "he"
+    ],
+    [
       "plot evil an people call yuh troublemaker",
       "one who plans evil is called a troublemaker",
       "jam"
     ]
   ],
   "9": [
-    [
-      "Zimat ivalet chataat vetoavat leadam letz",
-      "the planning of folly is sin and a scoffer is abhorrent",
-      "he"
-    ],
     [
       "foolish plan no pure",
       "a foolish plan is not pure",
@@ -237,17 +232,17 @@
       "de"
     ],
     [
+      "Zimat ivalet chataat vetoavat leadam letz",
+      "the planning of folly is sin and a scoffer is abhorrent",
+      "he"
+    ],
+    [
       "le projet insensé est péché et le moqueur est détesté",
       "foolish plotting is sin and the mocker is detested",
       "fr"
     ]
   ],
   "10": [
-    [
-      "Hitrappita beyom tzarah tzar koch eka",
-      "if you grow weak in adversity your strength is small",
-      "he"
-    ],
     [
       "you give up too quick",
       "you faint too quickly",
@@ -264,17 +259,17 @@
       "de"
     ],
     [
+      "Hitrappita beyom tzarah tzar koch eka",
+      "if you grow weak in adversity your strength is small",
+      "he"
+    ],
+    [
       "ọ bụrụ na ị daa n’ụbọchị nsogbu ike gị dị nta",
       "if you collapse in trouble, your strength is small",
       "ig"
     ]
   ],
   "11": [
-    [
-      "Hatzel lekuchim lamavet umatim lahereg im tachsoch",
-      "rescue those taken to death and do not withhold from those being slain",
-      "he"
-    ],
     [
       "save people from death",
       "rescue people from death",
@@ -291,17 +286,17 @@
       "de"
     ],
     [
+      "Hatzel lekuchim lamavet umatim lahereg im tachsoch",
+      "rescue those taken to death and do not withhold from those being slain",
+      "he"
+    ],
+    [
       "ka ceci waɗanda ake ja zuwa mutuwa kada ka tsaya gefe",
       "rescue those led toward death; do not stand aside",
       "ha"
     ]
   ],
   "12": [
-    [
-      "Ki tomar hen lo yadanu halo tokhen libot hu yavin venotzer nafshekha hu yeda",
-      "God weighs hearts, knows what you knew, and repays deeds",
-      "he"
-    ],
     [
       "no say we no know",
       "do not say we did not know",
@@ -318,17 +313,17 @@
       "de"
     ],
     [
+      "Ki tomar hen lo yadanu halo tokhen libot hu yavin venotzer nafshekha hu yeda",
+      "God weighs hearts, knows what you knew, and repays deeds",
+      "he"
+    ],
+    [
       "nuh seh we never know God see heart an repay deeds",
       "do not say we did not know; God sees the heart and repays deeds",
       "jam"
     ]
   ],
   "13": [
-    [
-      "Echol beni devash ki tov venofet matok al chikecha",
-      "honey and honeycomb are good and sweet",
-      "he"
-    ],
     [
       "my pikin chop honey",
       "my child, eat honey",
@@ -345,17 +340,17 @@
       "de"
     ],
     [
+      "Echol beni devash ki tov venofet matok al chikecha",
+      "honey and honeycomb are good and sweet",
+      "he"
+    ],
+    [
       "mon enfant mange le miel il est bon et doux",
       "my child, eat honey; it is good and sweet",
       "fr"
     ]
   ],
   "14": [
-    [
-      "Ken deah chokhmah lenafshekha im matzata veyesh acharitah vetikvatkha lo tikaret",
-      "wisdom to the soul brings future reward and hope not cut off",
-      "he"
-    ],
     [
       "find wisdom for yourself",
       "find wisdom for yourself",
@@ -372,17 +367,17 @@
       "de"
     ],
     [
+      "Ken deah chokhmah lenafshekha im matzata veyesh acharitah vetikvatkha lo tikaret",
+      "wisdom to the soul brings future reward and hope not cut off",
+      "he"
+    ],
+    [
       "chọta amamihe maka mkpụrụ obi gị olileanya agaghị akwụsị",
       "find wisdom for your soul and hope will not end",
       "ig"
     ]
   ],
   "15": [
-    [
-      "Al tearov rasha linveh tzadik al teshaded rivtzo",
-      "do not ambush or destroy the righteous person’s dwelling",
-      "he"
-    ],
     [
       "bad person no ambush",
       "wicked person, do not ambush",
@@ -399,17 +394,17 @@
       "de"
     ],
     [
+      "Al tearov rasha linveh tzadik al teshaded rivtzo",
+      "do not ambush or destroy the righteous person’s dwelling",
+      "he"
+    ],
+    [
       "mugu kada ka yi kwanton bauna ga gidan mai adalci ko ka lalata hutunsa",
       "wicked one, do not ambush the righteous home or destroy its rest",
       "ha"
     ]
   ],
   "16": [
-    [
-      "Ki sheva yipol tzadik vakam ureshaim yikashlu veraah",
-      "the righteous fall repeatedly and rise; the wicked fall into trouble",
-      "he"
-    ],
     [
       "good person fall seven times",
       "the righteous person falls seven times",
@@ -426,17 +421,17 @@
       "de"
     ],
     [
+      "Ki sheva yipol tzadik vakam ureshaim yikashlu veraah",
+      "the righteous fall repeatedly and rise; the wicked fall into trouble",
+      "he"
+    ],
+    [
       "righteous fall seven time an rise wicked fall inna trouble",
       "the righteous fall seven times and rise; the wicked stumble into trouble",
       "jam"
     ]
   ],
   "17": [
-    [
-      "Binpol oyivkha al tismach uvekashelo al yagel libekha",
-      "do not rejoice at an enemy’s fall",
-      "he"
-    ],
     [
       "enemy fall no celebrate",
       "do not celebrate an enemy’s fall",
@@ -453,17 +448,17 @@
       "de"
     ],
     [
+      "Binpol oyivkha al tismach uvekashelo al yagel libekha",
+      "do not rejoice at an enemy’s fall",
+      "he"
+    ],
+    [
       "ne te réjouis pas de la chute de ton ennemi",
       "do not rejoice at your enemy’s fall",
       "fr"
     ]
   ],
   "18": [
-    [
-      "Pen yireh Adonai vera be einav veheshiv mealav apo",
-      "the LORD may dislike gloating and turn wrath from the enemy",
-      "he"
-    ],
     [
       "Lord fit see your gloat",
       "the LORD may see your gloating",
@@ -480,17 +475,17 @@
       "de"
     ],
     [
+      "Pen yireh Adonai vera be einav veheshiv mealav apo",
+      "the LORD may dislike gloating and turn wrath from the enemy",
+      "he"
+    ],
+    [
       "Onyenwe anyị nwere ike ịhụ ọṅụ ọjọọ gị wee wepụ iwe n’aka onye iro",
       "the LORD may see your gloating and turn anger away from the enemy",
       "ig"
     ]
   ],
   "19": [
-    [
-      "Al titchar bamereim al tekane bares haim",
-      "do not fret over or envy the wicked",
-      "he"
-    ],
     [
       "no burn because bad people",
       "do not burn with worry over evil people",
@@ -507,17 +502,17 @@
       "de"
     ],
     [
+      "Al titchar bamereim al tekane bares haim",
+      "do not fret over or envy the wicked",
+      "he"
+    ],
+    [
       "kada ka damu saboda mugaye ko ka yi musu hassada",
       "do not fret over evil people or envy them",
       "ha"
     ]
   ],
   "20": [
-    [
-      "Ki lo tihyeh acharit lara ner reshaim yidakh",
-      "the wicked have no future reward and their lamp is extinguished",
-      "he"
-    ],
     [
       "bad person no future reward",
       "the wicked have no future reward",
@@ -534,17 +529,17 @@
       "de"
     ],
     [
+      "Ki lo tihyeh acharit lara ner reshaim yidakh",
+      "the wicked have no future reward and their lamp is extinguished",
+      "he"
+    ],
+    [
       "wicked nuh have future reward dem lamp go out",
       "the wicked have no future reward and their lamp goes out",
       "jam"
     ]
   ],
   "21": [
-    [
-      "Yera et Adonai beni vamelech im shonim al titarev",
-      "my child, fear the LORD and king; do not mix with rebels",
-      "he"
-    ],
     [
       "fear the Lord for real",
       "fear the LORD truly",
@@ -561,17 +556,17 @@
       "de"
     ],
     [
+      "Yera et Adonai beni vamelech im shonim al titarev",
+      "my child, fear the LORD and king; do not mix with rebels",
+      "he"
+    ],
+    [
       "crains le Seigneur et le roi évite les rebelles",
       "fear the LORD and king; avoid rebels",
       "fr"
     ]
   ],
   "22": [
-    [
-      "Ki fiteom yakum eidam ufid sheneihem mi yodea",
-      "their disaster rises suddenly, who knows ruin from both",
-      "he"
-    ],
     [
       "trouble fit come sudden",
       "disaster can come suddenly",
@@ -588,17 +583,17 @@
       "de"
     ],
     [
+      "Ki fiteom yakum eidam ufid sheneihem mi yodea",
+      "their disaster rises suddenly, who knows ruin from both",
+      "he"
+    ],
+    [
       "mbibi ha nwere ike ịbịa na mberede onye maara oke ya",
       "their ruin may come suddenly; who knows its extent",
       "ig"
     ]
   ],
   "23": [
-    [
-      "Gam eleh lachachamim haker panim bamishpat bal tov",
-      "these sayings belong to wise people; partiality in judgment is bad",
-      "he"
-    ],
     [
       "wise people dey talk",
       "wise people are speaking",
@@ -615,17 +610,17 @@
       "de"
     ],
     [
+      "Gam eleh lachachamim haker panim bamishpat bal tov",
+      "these sayings belong to wise people; partiality in judgment is bad",
+      "he"
+    ],
+    [
       "masu hikima sun ce nuna bambanci a shari’a ba kyau",
       "the wise say favoritism in judgment is not good",
       "ha"
     ]
   ],
   "24": [
-    [
-      "Omer lerasha tzadik atah yikvuhu amim yizamuhu leumim",
-      "one calling the wicked righteous is cursed by people and abhorred by nations",
-      "he"
-    ],
     [
       "call bad person good",
       "call a wicked person good",
@@ -642,17 +637,17 @@
       "de"
     ],
     [
+      "Omer lerasha tzadik atah yikvuhu amim yizamuhu leumim",
+      "one calling the wicked righteous is cursed by people and abhorred by nations",
+      "he"
+    ],
+    [
       "call wicked righteous an people curse dat verdict",
       "calling the wicked righteous makes people curse the verdict",
       "jam"
     ]
   ],
   "25": [
-    [
-      "Vlamochichim yinam vealeihem tavo birkat tov",
-      "rebuking the wicked brings delight and blessing",
-      "he"
-    ],
     [
       "rebuke badness for real",
       "rebuke wickedness truly",
@@ -669,17 +664,17 @@
       "de"
     ],
     [
+      "Vlamochichim yinam vealeihem tavo birkat tov",
+      "rebuking the wicked brings delight and blessing",
+      "he"
+    ],
+    [
       "ceux qui réprimandent le mal reçoivent joie et bénédiction",
       "those rebuking evil receive joy and blessing",
       "fr"
     ]
   ],
   "26": [
-    [
-      "Sefatayim yishak meshiv devarim nechochim",
-      "an honest answer is compared to a kiss on the lips",
-      "he"
-    ],
     [
       "straight answer dey sweet",
       "a correct answer is pleasing",
@@ -696,17 +691,17 @@
       "de"
     ],
     [
+      "Sefatayim yishak meshiv devarim nechochim",
+      "an honest answer is compared to a kiss on the lips",
+      "he"
+    ],
+    [
       "azịza ziri ezi dị ka nsusu ọnụ n’egbugbere ọnụ",
       "a right answer resembles a kiss on the lips",
       "ig"
     ]
   ],
   "27": [
-    [
-      "Hachen bachutz melachtecha veatdah basadeh lakh achar uvanita veitekha",
-      "prepare work outside and field, then build your house",
-      "he"
-    ],
     [
       "prepare outside work first",
       "prepare your outside work first",
@@ -723,17 +718,17 @@
       "de"
     ],
     [
+      "Hachen bachutz melachtecha veatdah basadeh lakh achar uvanita veitekha",
+      "prepare work outside and field, then build your house",
+      "he"
+    ],
+    [
       "ka shirya aikin waje da gona kafin ka gina gida",
       "prepare outside work and the field before building a house",
       "ha"
     ]
   ],
   "28": [
-    [
-      "Al tehi ed chinam bereakha vahafitita bisfatekha",
-      "do not give baseless testimony against a neighbor or deceive",
-      "he"
-    ],
     [
       "no testify without cause",
       "do not testify without cause",
@@ -750,17 +745,17 @@
       "de"
     ],
     [
+      "Al tehi ed chinam bereakha vahafitita bisfatekha",
+      "do not give baseless testimony against a neighbor or deceive",
+      "he"
+    ],
+    [
       "nuh testify against neighbor without cause nuh lie wid yuh lips",
       "do not testify without cause or deceive a neighbor",
       "jam"
     ]
   ],
   "29": [
-    [
-      "Al tomar kaasher asah li ken eeseh lo ashiv laish kefoolo",
-      "do not seek to repay a person in kind for their harm",
-      "he"
-    ],
     [
       "no plan to repay",
       "do not plan to repay",
@@ -777,17 +772,17 @@
       "de"
     ],
     [
+      "Al tomar kaasher asah li ken eeseh lo ashiv laish kefoolo",
+      "do not seek to repay a person in kind for their harm",
+      "he"
+    ],
+    [
       "no digas le haré lo mismo que él me hizo",
       "do not say I will do to him what he did to me",
       "es"
     ]
   ],
   "30": [
-    [
-      "Al sedeh ish atzel avarti veal kerem adam chasar lev",
-      "I passed the sluggard’s field and the senseless person’s vineyard",
-      "he"
-    ],
     [
       "I don walk past",
       "I have walked past",
@@ -804,17 +799,17 @@
       "de"
     ],
     [
+      "Al sedeh ish atzel avarti veal kerem adam chasar lev",
+      "I passed the sluggard’s field and the senseless person’s vineyard",
+      "he"
+    ],
+    [
       "nilipita shamba la mvivu na shamba la mizabibu la mpumbavu",
       "I passed the sluggard’s field and the fool’s vineyard",
       "sw"
     ]
   ],
   "31": [
-    [
-      "Vehineh alah chulo kimshonim kassu fanav charulim vegeder avonav neherasah",
-      "thorns and nettles covered it and the stone wall was broken",
-      "he"
-    ],
     [
       "thorns don take over",
       "thorns have taken over",
@@ -829,14 +824,14 @@
       "die Steinmauer war zerfallen",
       "the stone wall had fallen",
       "de"
+    ],
+    [
+      "Vehineh alah chulo kimshonim kassu fanav charulim vegeder avonav neherasah",
+      "thorns and nettles covered it and the stone wall was broken",
+      "he"
     ]
   ],
   "32": [
-    [
-      "Va echezeh anokhi ashit libi raiti lakachti musar",
-      "the speaker observed the neglected field and learned from it",
-      "he"
-    ],
     [
       "I look am well",
       "I looked at it closely",
@@ -851,14 +846,14 @@
       "daraus zog ich eine Lehre",
       "from it I drew a lesson",
       "de"
+    ],
+    [
+      "Va echezeh anokhi ashit libi raiti lakachti musar",
+      "the speaker observed the neglected field and learned from it",
+      "he"
     ]
   ],
   "33": [
-    [
-      "Meat shenot meat tenumot meat chibuk yadayim lishkav",
-      "a little sleep, slumber, and folded hands prolong inaction",
-      "he"
-    ],
     [
       "small sleep small slumber",
       "a little sleep and a little slumber",
@@ -873,14 +868,14 @@
       "noch ein wenig liegenbleiben",
       "lie down a little longer",
       "de"
+    ],
+    [
+      "Meat shenot meat tenumot meat chibuk yadayim lishkav",
+      "a little sleep, slumber, and folded hands prolong inaction",
+      "he"
     ]
   ],
   "34": [
-    [
-      "Uva mithalekh reishekha umachsoreikha keish magen",
-      "poverty comes like a traveler and need like an armed person",
-      "he"
-    ],
     [
       "poverty go come quick",
       "poverty will come quickly",
@@ -895,6 +890,11 @@
       "Mangel wie ein Bewaffneter",
       "want like an armed man",
       "de"
+    ],
+    [
+      "Uva mithalekh reishekha umachsoreikha keish magen",
+      "poverty comes like a traveler and need like an armed person",
+      "he"
     ]
   ]
 }

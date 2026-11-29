@@ -3,25 +3,38 @@ import { readFileSync } from 'node:fs';
 import { Script } from 'node:vm';
 
 const reader = readFileSync(process.argv[2] ?? 'index.html', 'utf8');
-const manifest = JSON.parse(readFileSync('release-evidence/owner-provisional-batch.json', 'utf8'));
+const manifest = JSON.parse(readFileSync(process.argv[3] ?? 'release-evidence/owner-provisional-batch.json', 'utf8'));
 if (manifest.status !== 'provisional_owner_authorized' ||
     !manifest.authorization?.includes('2026-11-29') ||
     !Array.isArray(manifest.pending) || manifest.pending.length < 4) {
   throw new Error('Owner-authorized provisional status and pending checks are required');
 }
-const start = reader.indexOf('const provisionalBatchChapters=');
+const start = reader.indexOf('const ownerBatchChapters=');
 const end = reader.indexOf(';\nconst johnChapters=', start);
-if (start < 0 || end < 0) throw new Error('Provisional chapter data is missing from reader');
-const chapters = JSON.parse(reader.slice(start + 'const provisionalBatchChapters='.length, end));
+if (start < 0 || end < 0) throw new Error('Owner batch chapter data is missing from reader');
+const chapters = JSON.parse(reader.slice(start + 'const ownerBatchChapters='.length, end));
+const folders = {
+  DEU: 'Deuteronomy', '1KI': '1 Kings', '2KI': '2 Kings', '1CH': '1 Chronicles',
+  '2CH': '2 Chronicles', EZR: 'Ezra', NEH: 'Nehemiah', EST: 'Esther', JOB: 'Job',
+  PSA: 'Psalms', PRO: 'Proverbs', ECC: 'Ecclesiastes', SNG: 'Song of Solomon',
+  ISA: 'Isaiah', JHN: 'John',
+};
 if (!reader.includes('Object.assign(migratedChapters[code]??=(Object.create(null)),chapterMap)') ||
     !reader.includes('Object.assign(johnChapters,chapterMap)') ||
     !reader.includes('data?.inReview?" · Provisional draft"')) {
   throw new Error('Provisional navigation or reader label is missing');
 }
-for (const [, attributes, source] of reader.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script\s*>/giu)) {
-  if (!/\bsrc\s*=/iu.test(attributes) && source.trim() && !/application\/ld\+json/iu.test(attributes)) {
+const scriptTags = /<script\b([^>]*)>/giu;
+const readerLower = reader.toLowerCase();
+let scriptTag;
+while ((scriptTag = scriptTags.exec(reader))) {
+  const close = readerLower.indexOf('</script>', scriptTags.lastIndex);
+  if (close < 0) throw new Error('Unclosed reader script tag');
+  const source = reader.slice(scriptTags.lastIndex, close);
+  if (!/\bsrc\s*=/iu.test(scriptTag[1]) && source.trim() && !/application\/ld\+json/iu.test(scriptTag[1])) {
     new Script(source);
   }
+  scriptTags.lastIndex = close + '</script>'.length;
 }
 const escapeHtml = (value) => value.replace(/[&<>"']/g, (char) => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
@@ -44,8 +57,17 @@ let verseTotal = 0;
 let glossTotal = 0;
 for (const item of manifest.chapters) {
   const id = `${item.book}-${item.chapter}`;
+  const folder = folders[item.book];
+  if (!folder || !Number.isInteger(item.chapter) || item.chapter < 1) throw new Error(`${id}: unknown source chapter`);
+  const inputPaths = item.book === 'ISA' || item.book === 'JHN'
+    ? [`${folder}/chapter-${item.chapter}.js`]
+    : [`${folder}/Chapter ${item.chapter}.txt`, `${folder}/Chapter ${item.chapter} - AdigunBible local draft.txt`, `${folder}/Chapter ${item.chapter} - Hover Glosses.json`];
+  if (JSON.stringify(item.inputPaths) !== JSON.stringify(inputPaths)) throw new Error(`${id}: input path mismatch`);
+  const inputHash = createHash('sha256');
+  for (const file of inputPaths) inputHash.update(file).update('\0').update(readFileSync(file)).update('\0');
+  if (inputHash.digest('hex') !== item.inputSha256) throw new Error(`${id}: local draft changed after candidate build`);
   const chapter = chapters[item.book]?.[item.chapter];
-  if (!chapter || chapter.inReview !== true || !chapter.publicationNotice ||
+  if (!chapter || chapter.inReview !== true || chapter.localReview === true || !chapter.publicationNotice ||
       chapter.verses.length !== item.verses ||
       createHash('sha256').update(JSON.stringify(chapter)).digest('hex') !== item.sha256) {
     throw new Error(`${id}: chapter content, provisional label, or digest mismatch`);
@@ -63,6 +85,13 @@ for (const item of manifest.chapters) {
     }
     const html = renderVerseText(verse.text, verse.glosses);
     const spans = [...html.matchAll(/<span class="verse-gloss" title="([^"]*)" lang="([^"]*)" dir="auto">([^<]*)<\/span>/gu)];
+    const glossedWords = new Set(spans.flatMap((span) =>
+      [...normalized(span[3]).matchAll(word)].map(([token]) => token.toLocaleLowerCase())));
+    for (const token of verse.text.matchAll(word)) {
+      if (/[^\u0000-\u007f]/u.test(token[0].replace(/[’‘]/gu, '')) && !glossedWords.has(token[0].toLocaleLowerCase())) {
+        throw new Error(`${id}:${index + 1}: switched word has no rendered hover gloss: ${token[0]}`);
+      }
+    }
     const used = new Set();
     for (const [phrase, meaning, language] of verse.glosses) {
       if (!phrase || !meaning || !language) throw new Error(`${id}:${index + 1}: empty gloss row`);
@@ -106,4 +135,4 @@ const actual = new Set(Object.entries(chapters).flatMap(([code, map]) =>
 if (actual.size !== expected.size || [...actual].some((id) => !expected.has(id))) {
   throw new Error('Manifest and reader chapter sets differ');
 }
-console.log(`PASS provisional batch: ${expected.size} chapters, ${verseTotal} verses, ${glossTotal} rendered glosses`);
+console.log(`PASS owner provisional batch: ${expected.size} chapters, ${verseTotal} verses, ${glossTotal} rendered glosses`);

@@ -1,0 +1,11 @@
+# 2 Chronicles 5 — local provisional draft evidence
+
+Status: **local draft; not a final chapter release**. Independent voice, native-language, meaning, reader navigation, hover interaction, and visual rendering review remain pending.
+
+- Source: `bible.zip` → `bible/2 Chronicles/Chapter 5.txt`, saved locally as `Chapter 5.txt`; 14 numbered verses.
+- Draft: `Chapter 5 - Verse Data.mjs` produced the 14-verse `Working Draft.md` in source order. All verses were read without emojis against the saved source. David's dedicated treasures, the assembly and ark procession, priestly and Levite roles, uncountable sacrifices, the ark and poles beneath the cherubim, the two tablets, the singers and trumpeters, the praise declaration, cloud, and glory remain in sequence.
+- Source syntax and compiler: `node --check '2 Chronicles/Chapter 5 - Verse Data.mjs'`; `node scripts/draft-local-historical-chapter.mjs '2 Chronicles' 5`; `node scripts/compile-local-chapter.mjs '2 Chronicles/Chapter 5 - Working Draft.md'`. Compilation yielded 14 ordered verses and 74 contextual hover glosses with a palette emoji after every word and at least four switched words from each core language in each verse.
+- Strict voice heuristic: `node scripts/audit-local-voice.mjs --strict --details '2 Chronicles/Chapter 5 - Working Draft.md'` passed with zero parallel patterns, repeated core glosses, overused core phrases, verses lacking a voice cue, or sparkle-heavy verses. This is a structural signal, not independent editorial approval.
+- Local reader-data check: `node scripts/verify-local-reader-candidate.mjs '2 Chronicles' 5` passed all 74 phrase-to-token matches and verse counts. Switch groups: Nigerian Pidgin 14, Yoruba 14, German 14, Hebrew 14, French 4, Igbo 4, Hausa 4, Jamaican Patois 4, Spanish 1, Swahili 1. No HTML candidate was supplied; navigation and actual hover rendering remain pending.
+- Verse 9 was revised to locate the visible pole ends in the Holy Place before the inner sanctuary, while preserving that they were not seen from outside. Verse 14's voice was revised to keep the weight of the divine glory and the priests' inability to stand.
+- No branch switch, staging, push, merge, or deployment was performed.

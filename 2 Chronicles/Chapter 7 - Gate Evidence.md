@@ -1,0 +1,11 @@
+# 2 Chronicles 7 — local provisional draft evidence
+
+Status: **local draft; not a final chapter release**. Independent voice, native-language, theological meaning, reader navigation, hover interaction, and visual rendering review remain pending.
+
+- Source: `bible.zip` → `bible/2 Chronicles/Chapter 7.txt`, saved locally as `Chapter 7.txt`; 22 numbered verses.
+- Draft: `Chapter 7 - Verse Data.mjs` produced the 22-verse `Working Draft.md` in source order. All verses were read without emojis against the saved source. Fire and glory, the people's worship, dedication quantities, priestly music, courtyard offerings, feast dates, God's night appearance, the conditional restoration promise, and the obedience and apostasy warnings remain in order.
+- Source syntax and compiler: `node --check '2 Chronicles/Chapter 7 - Verse Data.mjs'`; `node scripts/draft-local-historical-chapter.mjs '2 Chronicles' 7`; `node scripts/compile-local-chapter.mjs '2 Chronicles/Chapter 7 - Working Draft.md'`. Compilation yielded 22 ordered verses and 106 contextual hover glosses with a palette emoji after every word and at least four switched words from each core language in each verse.
+- Strict voice heuristic: `node scripts/audit-local-voice.mjs --strict --details '2 Chronicles/Chapter 7 - Working Draft.md'` passed with zero parallel patterns, repeated core glosses, overused core phrases, verses lacking a voice cue, or sparkle-heavy verses. This is a structural signal, not independent editorial approval.
+- Local reader-data check: `node scripts/verify-local-reader-candidate.mjs '2 Chronicles' 7` passed all 106 phrase-to-token matches and verse counts. Switch groups: Nigerian Pidgin 22, Yoruba 22, German 22, Hebrew 22, French 4, Igbo 4, Hausa 4, Jamaican Patois 4, Spanish 1, Swahili 1. No HTML candidate was supplied; navigation and actual hover rendering remain pending.
+- Source-meaning and language corrections during review: verse 7 Hausa now says bronze rather than iron altar; verse 10 keeps the people returning to their tents; verse 19 German stays conditional (`if you abandon`). The force of God's conditional promises and warnings requires independent theological and language review.
+- No branch switch, staging, push, merge, or deployment was performed.

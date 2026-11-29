@@ -1,11 +1,6 @@
 {
   "1": [
     [
-      "Gam eleh mishlei Shlomo asher heetiku anshei Chizkiyahu melekh Yehudah",
-      "these are Solomon’s proverbs copied by the men of Hezekiah king of Judah",
-      "he"
-    ],
-    [
       "Solomon proverbs dey here",
       "Solomon’s proverbs are here",
       "pcm"
@@ -21,6 +16,11 @@
       "de"
     ],
     [
+      "Gam eleh mishlei Shlomo asher heetiku anshei Chizkiyahu melekh Yehudah",
+      "these are Solomon’s proverbs copied by the men of Hezekiah king of Judah",
+      "he"
+    ],
+    [
       "les hommes du roi Ézéchias ont recopié ces proverbes de Salomon",
       "King Hezekiah’s men copied Solomon’s proverbs",
       "fr"
@@ -28,14 +28,14 @@
   ],
   "2": [
     [
-      "Kevod Elohim hester davar uchevod melakhim chakor davar",
-      "God conceals matters; kings gain honor by searching them out",
-      "he"
-    ],
-    [
       "God glory dey hidden matter",
       "God’s glory rests in a concealed matter",
       "pcm"
+    ],
+    [
+      "Kevod Elohim hester davar uchevod melakhim chakor davar",
+      "God conceals matters; kings gain honor by searching them out",
+      "he"
     ],
     [
       "fi ọ̀ràn náà pamọ́",
@@ -55,11 +55,6 @@
   ],
   "3": [
     [
-      "Shamayim larum vearetz laomek velev melakhim ein cheker",
-      "height of heavens, depth of earth, and a king’s heart cannot be searched",
-      "he"
-    ],
-    [
       "heaven high pass eye",
       "heaven is beyond sight above",
       "pcm"
@@ -75,17 +70,17 @@
       "de"
     ],
     [
+      "Shamayim larum vearetz laomek velev melakhim ein cheker",
+      "height of heavens, depth of earth, and a king’s heart cannot be searched",
+      "he"
+    ],
+    [
       "sama tana da tsawo ƙasa tana da zurfi zuciyar sarki ba a bincika",
       "heaven is high, earth is deep, and a king’s heart is hard to search",
       "ha"
     ]
   ],
   "4": [
-    [
-      "Hago sigim mikasef vayetze latzoref keli",
-      "remove silver dross and a smith can make a vessel",
-      "he"
-    ],
     [
       "remove dirty dross well",
       "remove the dirty dross thoroughly",
@@ -102,17 +97,17 @@
       "de"
     ],
     [
+      "Hago sigim mikasef vayetze latzoref keli",
+      "remove silver dross and a smith can make a vessel",
+      "he"
+    ],
+    [
       "tek dross outta silver an smith make vessel",
       "remove dross from silver and a smith makes a vessel",
       "jam"
     ]
   ],
   "5": [
-    [
-      "Hago rasha lifnei melekh veyikon batzedek kiso",
-      "remove wicked people from a king and the throne is established in righteousness",
-      "he"
-    ],
     [
       "remove wicked people quick",
       "remove wicked people",
@@ -129,17 +124,17 @@
       "de"
     ],
     [
+      "Hago rasha lifnei melekh veyikon batzedek kiso",
+      "remove wicked people from a king and the throne is established in righteousness",
+      "he"
+    ],
+    [
       "écarte les méchants du roi et son trône sera juste",
       "remove wicked people from the king and his throne will be just",
       "fr"
     ]
   ],
   "6": [
-    [
-      "Al tit hadar lifnei melekh uvimekom gedolim al taamod",
-      "do not promote yourself before the king or stand in a great person’s place",
-      "he"
-    ],
     [
       "no push yourself high",
       "do not exalt yourself",
@@ -156,17 +151,17 @@
       "de"
     ],
     [
+      "Al tit hadar lifnei melekh uvimekom gedolim al taamod",
+      "do not promote yourself before the king or stand in a great person’s place",
+      "he"
+    ],
+    [
       "ebuli onwe gị elu n’ihu eze ma ọ bụ n’ebe ndị ukwu nọ",
       "do not exalt yourself before a king or among great people",
       "ig"
     ]
   ],
   "7": [
-    [
-      "Ki tov amar lekha aleh henah mehashpilekha lifnei nadiv",
-      "better to be called up than put down before a prince",
-      "he"
-    ],
     [
       "make dem call you higher",
       "let them invite you higher",
@@ -183,17 +178,17 @@
       "de"
     ],
     [
+      "Ki tov amar lekha aleh henah mehashpilekha lifnei nadiv",
+      "better to be called up than put down before a prince",
+      "he"
+    ],
+    [
       "gara a ce maka ka hau sama da a sauke ka gaban sarki",
       "better to be called higher than lowered before a prince",
       "ha"
     ]
   ],
   "8": [
-    [
-      "Al tetze lariv maher pen mah taaseh beacharitah behachlim otkha reakha",
-      "do not rush into a quarrel lest your neighbor shame you at its end",
-      "he"
-    ],
     [
       "no rush go quarrel",
       "do not rush into a quarrel",
@@ -210,17 +205,17 @@
       "de"
     ],
     [
+      "Al tetze lariv maher pen mah taaseh beacharitah behachlim otkha reakha",
+      "do not rush into a quarrel lest your neighbor shame you at its end",
+      "he"
+    ],
+    [
       "nuh rush into fight neighbor might shame yuh later",
       "do not rush into a dispute; a neighbor may shame you",
       "jam"
     ]
   ],
   "9": [
-    [
-      "Rivkha riv et reakha vesod acher al tegal",
-      "argue directly with a neighbor without disclosing another’s secret",
-      "he"
-    ],
     [
       "settle your own case",
       "settle your own case",
@@ -237,17 +232,17 @@
       "de"
     ],
     [
+      "Rivkha riv et reakha vesod acher al tegal",
+      "argue directly with a neighbor without disclosing another’s secret",
+      "he"
+    ],
+    [
       "discute avec ton voisin sans révéler le secret d’autrui",
       "discuss with your neighbor without revealing another’s secret",
       "fr"
     ]
   ],
   "10": [
-    [
-      "Pen yechasedkha shomea vedibatkha lo tashuv",
-      "revealing a secret may bring lasting shame and bad reputation",
-      "he"
-    ],
     [
       "person wey hear am",
       "the person who hears it",
@@ -264,17 +259,17 @@
       "de"
     ],
     [
+      "Pen yechasedkha shomea vedibatkha lo tashuv",
+      "revealing a secret may bring lasting shame and bad reputation",
+      "he"
+    ],
+    [
       "onye nụrụ ya nwere ike ime gị ihere aha ọjọọ dịgide",
       "a hearer may shame you and a bad name remain",
       "ig"
     ]
   ],
   "11": [
-    [
-      "Tapuchei zahav bemaskiyot kesef davar davur al ofnav",
-      "a well-timed word is like golden fruit in a silver setting",
-      "he"
-    ],
     [
       "right word for right time",
       "the right word at the right time",
@@ -291,17 +286,17 @@
       "de"
     ],
     [
+      "Tapuchei zahav bemaskiyot kesef davar davur al ofnav",
+      "a well-timed word is like golden fruit in a silver setting",
+      "he"
+    ],
+    [
       "maganar da ta dace a lokaci kamar tuffar zinariya cikin azurfa",
       "a timely word is like a golden apple in silver",
       "ha"
     ]
   ],
   "12": [
-    [
-      "Nezem zahav vachali ketem mokhiach chacham al ozen shomaat",
-      "wise correction to a receptive ear is like fine gold jewelry",
-      "he"
-    ],
     [
       "wise rebuke fit land well",
       "a wise rebuke can be received well",
@@ -318,17 +313,17 @@
       "de"
     ],
     [
+      "Nezem zahav vachali ketem mokhiach chacham al ozen shomaat",
+      "wise correction to a receptive ear is like fine gold jewelry",
+      "he"
+    ],
+    [
       "wise correction to ear weh listen shine like gold",
       "wise correction to a listening ear is like gold",
       "jam"
     ]
   ],
   "13": [
-    [
-      "Ketzinat sheleg beyom katzir tzir neeman lesholchav",
-      "a faithful messenger refreshes those who send him like coolness at harvest",
-      "he"
-    ],
     [
       "faithful messenger bring relief",
       "a faithful messenger brings relief",
@@ -345,17 +340,17 @@
       "de"
     ],
     [
+      "Ketzinat sheleg beyom katzir tzir neeman lesholchav",
+      "a faithful messenger refreshes those who send him like coolness at harvest",
+      "he"
+    ],
+    [
       "un messager fidèle rafraîchit ceux qui l’envoient",
       "a faithful messenger refreshes those who send him",
       "fr"
     ]
   ],
   "14": [
-    [
-      "Nesiim veruach vegeshem ayin ish mithalel bematat shaker",
-      "boasting of an ungiven gift is like rainless clouds and wind",
-      "he"
-    ],
     [
       "person dey boast loud",
       "a person boasts loudly",
@@ -372,17 +367,17 @@
       "de"
     ],
     [
+      "Nesiim veruach vegeshem ayin ish mithalel bematat shaker",
+      "boasting of an ungiven gift is like rainless clouds and wind",
+      "he"
+    ],
+    [
       "ịta ọnụ onyinye a na-enyeghị dị ka igwe ojii na-enweghị mmiri",
       "boasting of an ungiven gift is like a rainless cloud",
       "ig"
     ]
   ],
   "15": [
-    [
-      "Beorekh apayim yefuteh katzin velashon rakah tishbar garem",
-      "patience persuades a ruler and gentle speech breaks strong resistance",
-      "he"
-    ],
     [
       "patient talk fit persuade",
       "patient speech can persuade",
@@ -399,17 +394,17 @@
       "de"
     ],
     [
+      "Beorekh apayim yefuteh katzin velashon rakah tishbar garem",
+      "patience persuades a ruler and gentle speech breaks strong resistance",
+      "he"
+    ],
+    [
       "haƙuri na rinjayar shugaba harshe mai laushi na karya tauri",
       "patience persuades a leader and gentle speech breaks hardness",
       "ha"
     ]
   ],
   "16": [
-    [
-      "Devash matzata echol dayekha pen tisbaenu vehakaato",
-      "eat enough honey but not so much that it makes you vomit",
-      "he"
-    ],
     [
       "you find honey today",
       "you have found honey",
@@ -426,17 +421,17 @@
       "de"
     ],
     [
+      "Devash matzata echol dayekha pen tisbaenu vehakaato",
+      "eat enough honey but not so much that it makes you vomit",
+      "he"
+    ],
+    [
       "find honey eat enough nuh overload an vomit",
       "eat enough honey without overdoing it and vomiting",
       "jam"
     ]
   ],
   "17": [
-    [
-      "Hoker raglekha mibeit reakha pen yisbaakha usneekha",
-      "visit a neighbor sparingly lest they tire of you",
-      "he"
-    ],
     [
       "no go visit too much",
       "do not visit too often",
@@ -453,17 +448,17 @@
       "de"
     ],
     [
+      "Hoker raglekha mibeit reakha pen yisbaakha usneekha",
+      "visit a neighbor sparingly lest they tire of you",
+      "he"
+    ],
+    [
       "ne visite pas trop ton voisin de peur qu’il se lasse",
       "do not visit a neighbor too often lest they tire",
       "fr"
     ]
   ],
   "18": [
-    [
-      "Mefitz vescherev vechetz shanun ish oneh vereehu ed shaker",
-      "false witness against a neighbor is like club, sword, and sharp arrow",
-      "he"
-    ],
     [
       "false witness dey strike",
       "false testimony strikes",
@@ -480,17 +475,17 @@
       "de"
     ],
     [
+      "Mefitz vescherev vechetz shanun ish oneh vereehu ed shaker",
+      "false witness against a neighbor is like club, sword, and sharp arrow",
+      "he"
+    ],
+    [
       "àmà ụgha megide onye agbata obi dị ka osisi mma agha na akụ",
       "false testimony against a neighbor is like club, sword, and arrow",
       "ig"
     ]
   ],
   "19": [
-    [
-      "Shen roah veregel muadet mivtach boged beyom tzarah",
-      "trust in an unfaithful person during trouble is like broken tooth or injured foot",
-      "he"
-    ],
     [
       "trust person wey betray",
       "trust someone who betrays",
@@ -507,17 +502,17 @@
       "de"
     ],
     [
+      "Shen roah veregel muadet mivtach boged beyom tzarah",
+      "trust in an unfaithful person during trouble is like broken tooth or injured foot",
+      "he"
+    ],
+    [
       "dogaro da marar aminci lokacin wahala kamar karyayyen haƙori da gurguwar ƙafa",
       "trusting the unfaithful in trouble is like a broken tooth and injured foot",
       "ha"
     ]
   ],
   "20": [
-    [
-      "Maadeh beged beyom karah chometz al nater veshar bashirim al lev ra",
-      "songs to a grieving heart are like taking a coat in cold or vinegar on soda",
-      "he"
-    ],
     [
       "sing happy song anyhow",
       "sing a cheerful song thoughtlessly",
@@ -534,17 +529,17 @@
       "de"
     ],
     [
+      "Maadeh beged beyom karah chometz al nater veshar bashirim al lev ra",
+      "songs to a grieving heart are like taking a coat in cold or vinegar on soda",
+      "he"
+    ],
+    [
       "happy song to heavy heart sting like tek coat in cold",
       "a happy song to a heavy heart stings like taking a coat in cold",
       "jam"
     ]
   ],
   "21": [
-    [
-      "Im raev sonakha haachilehu lachem veim tzama hashkehu mayim",
-      "feed a hungry enemy and give water to a thirsty one",
-      "he"
-    ],
     [
       "enemy hungry give bread",
       "when an enemy is hungry give bread",
@@ -561,17 +556,17 @@
       "de"
     ],
     [
+      "Im raev sonakha haachilehu lachem veim tzama hashkehu mayim",
+      "feed a hungry enemy and give water to a thirsty one",
+      "he"
+    ],
+    [
       "si ton ennemi a faim donne-lui du pain et de l’eau s’il a soif",
       "feed a hungry enemy and give water if thirsty",
       "fr"
     ]
   ],
   "22": [
-    [
-      "Ki gechalim atah choteh al rosho vaAdonai yeshalem lakh",
-      "feeding an enemy heaps hot coals on their head and the LORD rewards",
-      "he"
-    ],
     [
       "Lord go reward you",
       "the LORD will reward you",
@@ -588,17 +583,17 @@
       "de"
     ],
     [
+      "Ki gechalim atah choteh al rosho vaAdonai yeshalem lakh",
+      "feeding an enemy heaps hot coals on their head and the LORD rewards",
+      "he"
+    ],
+    [
       "inye onye iro nri dị ka icheku ọkụ n’isi ya Onyenwe anyị ga-akwụ gị ụgwọ",
       "feeding the enemy is like coals on their head, and the LORD rewards you",
       "ig"
     ]
   ],
   "23": [
-    [
-      "Ruach tzafon techolel gashem ufanim nizamim leshon sater",
-      "north wind drives rain; angry face drives a backbiting tongue",
-      "he"
-    ],
     [
       "north wind dey blow",
       "the north wind blows",
@@ -615,17 +610,17 @@
       "de"
     ],
     [
+      "Ruach tzafon techolel gashem ufanim nizamim leshon sater",
+      "north wind drives rain; angry face drives a backbiting tongue",
+      "he"
+    ],
+    [
       "iskar arewa tana korar ruwan sama fuskar fushi tana hana gulma",
       "north wind drives rain and an angry face stops slander",
       "ha"
     ]
   ],
   "24": [
-    [
-      "Tov shevet al pinat gag me eshet midyanim uveit chaver",
-      "a roof corner is better than a large house with a quarrelsome woman",
-      "he"
-    ],
     [
       "small roof corner better",
       "a small roof corner is better",
@@ -642,17 +637,17 @@
       "de"
     ],
     [
+      "Tov shevet al pinat gag me eshet midyanim uveit chaver",
+      "a roof corner is better than a large house with a quarrelsome woman",
+      "he"
+    ],
+    [
       "roof corner better dan big house wid constant quarrel",
       "a roof corner is better than a large house with constant quarrels",
       "jam"
     ]
   ],
   "25": [
-    [
-      "Mayim karim al nefesh ayefah ushemuah tovah meeretz mer chak",
-      "cold water to a thirsty soul resembles good news from faraway land",
-      "he"
-    ],
     [
       "good news dey come",
       "good news is coming",
@@ -669,17 +664,17 @@
       "de"
     ],
     [
+      "Mayim karim al nefesh ayefah ushemuah tovah meeretz mer chak",
+      "cold water to a thirsty soul resembles good news from faraway land",
+      "he"
+    ],
+    [
       "une bonne nouvelle lointaine rafraîchit comme une eau fraîche",
       "faraway good news refreshes like cold water",
       "fr"
     ]
   ],
   "26": [
-    [
-      "Maayan nirpas umakor mashchat tzadik mat lifnei rasha",
-      "a righteous one falling before the wicked is like a muddied spring",
-      "he"
-    ],
     [
       "good person bow down",
       "a righteous person yields",
@@ -696,17 +691,17 @@
       "de"
     ],
     [
+      "Maayan nirpas umakor mashchat tzadik mat lifnei rasha",
+      "a righteous one falling before the wicked is like a muddied spring",
+      "he"
+    ],
+    [
       "onye ezi omume daba n’ihu ajọ mmadụ dị ka isi iyi ruru unyi",
       "a righteous person yielding to wickedness resembles a polluted spring",
       "ig"
     ]
   ],
   "27": [
-    [
-      "Achol devash harbeh lo tov vecheker kevodam kavod",
-      "much honey is not good and seeking one’s own glory is no glory",
-      "he"
-    ],
     [
       "too much honey no good",
       "too much honey is not good",
@@ -723,17 +718,17 @@
       "de"
     ],
     [
+      "Achol devash harbeh lo tov vecheker kevodam kavod",
+      "much honey is not good and seeking one’s own glory is no glory",
+      "he"
+    ],
+    [
       "yawan zuma ba kyau neman yabon kai ba daraja ba ne",
       "too much honey is bad; seeking self-praise is not honor",
       "ha"
     ]
   ],
   "28": [
-    [
-      "Ir perutzah ein chomah ish asher ein matzar lerucho",
-      "a person without control of spirit is like a broken city without walls",
-      "he"
-    ],
     [
       "person no control e spirit",
       "a person does not control their spirit",
@@ -748,6 +743,11 @@
       "ohne schützende feste Mauern",
       "without firm protective walls",
       "de"
+    ],
+    [
+      "Ir perutzah ein chomah ish asher ein matzar lerucho",
+      "a person without control of spirit is like a broken city without walls",
+      "he"
     ],
     [
       "no control yuh spirit like city wall bruk down",

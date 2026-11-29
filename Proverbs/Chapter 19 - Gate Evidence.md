@@ -1,0 +1,11 @@
+# Proverbs 19 — local draft evidence
+
+Status: **in review; not eligible for merge or deployment**.
+
+The existing `bible.zip` source was extracted to `Chapter 19.txt` with 29 ordered verses. The local draft follows the source's contrasts between integrity and crooked speech, knowledge and haste, wealth and abandoned poverty, true and false testimony, instruction, mercy for the poor, divine counsel, and fear of the LORD. Verses 10, 13–14, 18–19, 23, 25, and 29 require independent contextual and theological review. Child-discipline and punishment images are identified as ancient proverb imagery without introducing a joke or a new modern command.
+
+Local checks passed: the compiler found 29 verses, generated palette emojis on each word token, and produced 134 hover glosses. The current strict voice audit reported zero parallel-layout, repeated-core-gloss, overused-core-phrase, and sparkle-heavy flags, with 29 plain-cue review flags. `verify-local-wisdom.mjs` confirmed sequential source/draft verses, at least four Nigerian Pidgin/Yoruba/German/Hebrew words per verse, four phrases each in French/Igbo/Hausa/Jamaican Patois across the chapter, Spanish and Swahili, and all 134 gloss phrases matching reader tokens.
+
+2026-11-29 editorial update: all 29 verses were reread without emojis and revised into conversational proverb lines with shorter Hebrew clauses and more contextual switch placement. The earlier tacked-on cue tags and English restatements were removed, then the chapter was regenerated, recompiled, and verified at 134 matched glosses. This **provisional whole-verse voice pass is complete**; native naturalness and precise gloss sign-off remain pending. The fixed-cue heuristic flags all 29 lines, so its cue count is not used as voice approval. Independent source review still needs to resolve v18's child-discipline wording, v22's kindness/desire sense, and v24's saved KJV “bosom” against the common “dish” reading used in the switches.
+
+Independent language accuracy, gloss precision and naturalness, verse-by-verse Scripture meaning, full Gen Z editorial voice, reader registration, and visual hover/rendering remain **pending**. Automated checks do not approve a release. No tracked reader file, merge, or deployment was changed.

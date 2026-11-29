@@ -1,0 +1,554 @@
+{
+  "1": [
+    [
+      "dem tear idol places down",
+      "they tore the idol places down",
+      "pcm"
+    ],
+    [
+      "wọ́n wó ibi òrìṣà lulẹ̀",
+      "they demolished idol sites",
+      "yo"
+    ],
+    [
+      "sie rissen die Höhen nieder",
+      "they tore down the high places",
+      "de"
+    ],
+    [
+      "harsu et habamot vehamizbechot",
+      "they demolished high places and altars",
+      "he"
+    ],
+    [
+      "ils détruisirent les autels",
+      "they destroyed the altars",
+      "fr"
+    ]
+  ],
+  "2": [
+    [
+      "priests Levites get their duties",
+      "priests and Levites received their duties",
+      "pcm"
+    ],
+    [
+      "àlùfáà àti Léfì gba iṣẹ́",
+      "priests and Levites received duties",
+      "yo"
+    ],
+    [
+      "Priester und Leviten erhielten Aufgaben",
+      "priests and Levites received tasks",
+      "de"
+    ],
+    [
+      "hakohanim vehaleviyim lechol mishmarotam",
+      "priests and Levites to each of their divisions",
+      "he"
+    ],
+    [
+      "chacun reçut sa tâche",
+      "each received their task",
+      "fr"
+    ]
+  ],
+  "3": [
+    [
+      "king pay for daily offerings",
+      "the king paid for daily offerings",
+      "pcm"
+    ],
+    [
+      "ọba pèsè owó fún ẹbọ",
+      "the king provided funds for offerings",
+      "yo"
+    ],
+    [
+      "der König finanzierte tägliche Opfer",
+      "the king funded daily offerings",
+      "de"
+    ],
+    [
+      "hamelech natan chelko laolot hatamid",
+      "the king gave his share for regular burnt offerings",
+      "he"
+    ],
+    [
+      "le roi fournit sa part",
+      "the king provided his share",
+      "fr"
+    ]
+  ],
+  "4": [
+    [
+      "give priests Levites their share",
+      "give priests and Levites their share",
+      "pcm"
+    ],
+    [
+      "ẹ fún àlùfáà àti Léfì",
+      "give to priests and Levites",
+      "yo"
+    ],
+    [
+      "gebt Priestern und Leviten Anteile",
+      "give priests and Levites portions",
+      "de"
+    ],
+    [
+      "tenu menat hakohanim vehaleviyim",
+      "give the priests’ and Levites’ portion",
+      "he"
+    ],
+    [
+      "donnez leur part aux prêtres",
+      "give the priests their share",
+      "fr"
+    ]
+  ],
+  "5": [
+    [
+      "people bring first fruits plenty",
+      "people brought plentiful firstfruits",
+      "pcm"
+    ],
+    [
+      "àwọn ènìyàn mú àkọ́so púpọ̀",
+      "the people brought many firstfruits",
+      "yo"
+    ],
+    [
+      "sie brachten reichlich Erstlinge",
+      "they brought abundant firstfruits",
+      "de"
+    ],
+    [
+      "heviu reshit dagan tirosh veyitzhar",
+      "they brought firstfruits of grain wine and oil",
+      "he"
+    ],
+    [
+      "ha wetara mkpụrụ mbụ n’ụba",
+      "they brought firstfruits in abundance",
+      "ig"
+    ]
+  ],
+  "6": [
+    [
+      "dem pile tithes into heaps",
+      "they piled tithes into heaps",
+      "pcm"
+    ],
+    [
+      "wọ́n kó ìdámẹ́wàá jọ",
+      "they gathered the tithes",
+      "yo"
+    ],
+    [
+      "Zehnten wurden zu Haufen gestapelt",
+      "tithes were piled in heaps",
+      "de"
+    ],
+    [
+      "heviu maaser bakar vetzon",
+      "they brought tithes of cattle and sheep",
+      "he"
+    ],
+    [
+      "ha chịkọtara onyinye n’ùkwù",
+      "they gathered offerings in heaps",
+      "ig"
+    ]
+  ],
+  "7": [
+    [
+      "heaps start third finish seventh",
+      "the heaps began in the third and finished in the seventh",
+      "pcm"
+    ],
+    [
+      "wọ́n bẹ̀rẹ̀ oṣù kẹta parí keje",
+      "they began in the third month and ended in the seventh",
+      "yo"
+    ],
+    [
+      "im dritten begonnen im siebten beendet",
+      "begun in the third and finished in the seventh",
+      "de"
+    ],
+    [
+      "hechelu bachodesh hashlishi vekilu bashvii",
+      "they began in the third month and finished in the seventh",
+      "he"
+    ],
+    [
+      "ha malitere n’ọnwa atọ mechaa asaa",
+      "they began in month three and finished in seven",
+      "ig"
+    ]
+  ],
+  "8": [
+    [
+      "king bless God and people",
+      "the king blessed God and the people",
+      "pcm"
+    ],
+    [
+      "ọba súre fún Ọlọ́run àti ènìyàn",
+      "the king blessed God and the people",
+      "yo"
+    ],
+    [
+      "sie segneten Gott und Israel",
+      "they blessed God and Israel",
+      "de"
+    ],
+    [
+      "berchu et Adonai veet amo Yisrael",
+      "they blessed the LORD and his people Israel",
+      "he"
+    ],
+    [
+      "ha gọziri Chineke na Izrel",
+      "they blessed God and Israel",
+      "ig"
+    ]
+  ],
+  "9": [
+    [
+      "king ask priests about heaps",
+      "the king asked priests about the heaps",
+      "pcm"
+    ],
+    [
+      "ọba béèrè nípa àkójọ",
+      "the king asked about the piles",
+      "yo"
+    ],
+    [
+      "Hiskia fragte nach den Haufen",
+      "Hezekiah asked about the heaps",
+      "de"
+    ],
+    [
+      "Chizkiyahu shaal al haereim",
+      "Hezekiah asked about the heaps",
+      "he"
+    ],
+    [
+      "sarki ya tambayi firistoci",
+      "the king asked the priests",
+      "ha"
+    ]
+  ],
+  "10": [
+    [
+      "God bless people plenty remain",
+      "God blessed the people and plenty remained",
+      "pcm"
+    ],
+    [
+      "Ọlọ́run súre fún wọn púpọ̀ kù",
+      "God blessed them and much remained",
+      "yo"
+    ],
+    [
+      "Gott segnete das Volk reichlich",
+      "God blessed the people abundantly",
+      "de"
+    ],
+    [
+      "Adonai berach et amo venotar harbeh",
+      "the LORD blessed his people and much remained",
+      "he"
+    ],
+    [
+      "Allah ya albarkaci jama’a",
+      "God blessed the people",
+      "ha"
+    ]
+  ],
+  "11": [
+    [
+      "dem prepare rooms for temple",
+      "they prepared rooms in the temple",
+      "pcm"
+    ],
+    [
+      "wọ́n pèsè yàrá nínú tẹ́ńpìlì",
+      "they prepared rooms inside the temple",
+      "yo"
+    ],
+    [
+      "sie richteten Räume im Tempel",
+      "they prepared rooms in the temple",
+      "de"
+    ],
+    [
+      "hechinu leshachot beveit Adonai",
+      "they prepared rooms in the LORD’s house",
+      "he"
+    ],
+    [
+      "sun shirya ɗakuna a haikali",
+      "they prepared rooms in the temple",
+      "ha"
+    ]
+  ],
+  "12": [
+    [
+      "Cononiah Shimei manage temple stores",
+      "Cononiah and Shimei managed temple stores",
+      "pcm"
+    ],
+    [
+      "Kónonáyà àti Síméì ṣàkóso ìṣúra",
+      "Cononiah and Shimei managed the store",
+      "yo"
+    ],
+    [
+      "Konanja und Schimi leiteten Vorräte",
+      "Cononiah and Shimei managed supplies",
+      "de"
+    ],
+    [
+      "Konanyahu al haotzar vShimei mishnehu",
+      "Cononiah over the store and Shimei his deputy",
+      "he"
+    ],
+    [
+      "Konaniya da Shimei sun kula",
+      "Cononiah and Shimei oversaw them",
+      "ha"
+    ]
+  ],
+  "13": [
+    [
+      "ten supervisors work under leaders",
+      "ten supervisors served under the leaders",
+      "pcm"
+    ],
+    [
+      "alábòójútó mẹ́wàá ṣiṣẹ́ lábẹ́ wọn",
+      "ten supervisors worked under them",
+      "yo"
+    ],
+    [
+      "zehn Aufseher arbeiteten unter ihnen",
+      "ten overseers worked under them",
+      "de"
+    ],
+    [
+      "asarah pekidim tachat Konanyahu",
+      "ten overseers under Cononiah",
+      "he"
+    ],
+    [
+      "ten overseer work under dem",
+      "ten overseers worked under them",
+      "jam"
+    ]
+  ],
+  "14": [
+    [
+      "Kore handle gifts at east gate",
+      "Kore handled gifts at the east gate",
+      "pcm"
+    ],
+    [
+      "Kórè ṣàkóso ẹ̀bùn ẹnu ọ̀nà",
+      "Kore managed the gate offerings",
+      "yo"
+    ],
+    [
+      "Kore verwaltete freiwillige Gaben",
+      "Kore managed freewill gifts",
+      "de"
+    ],
+    [
+      "Kore ben Yimna al hanedavot",
+      "Kore son of Imnah was over freewill offerings",
+      "he"
+    ],
+    [
+      "Kore handle freewill gift dem",
+      "Kore handled the freewill gifts",
+      "jam"
+    ]
+  ],
+  "15": [
+    [
+      "six helpers share portions fairly",
+      "six helpers distributed portions fairly",
+      "pcm"
+    ],
+    [
+      "olùrànlọ́wọ́ mẹ́fà pín ìpín",
+      "six helpers shared portions",
+      "yo"
+    ],
+    [
+      "sechs Helfer verteilten Anteile",
+      "six helpers distributed portions",
+      "de"
+    ],
+    [
+      "shisha ozrim chilku manot",
+      "six helpers distributed portions",
+      "he"
+    ],
+    [
+      "six helper share out portion",
+      "six helpers distributed portions",
+      "jam"
+    ]
+  ],
+  "16": [
+    [
+      "boys three years get portions",
+      "boys aged three received portions",
+      "pcm"
+    ],
+    [
+      "ọmọkùnrin ọdún mẹ́ta gba ìpín",
+      "boys aged three received portions",
+      "yo"
+    ],
+    [
+      "Jungen ab drei Jahren bekamen Anteile",
+      "boys from age three received portions",
+      "de"
+    ],
+    [
+      "zcharim miben shalosh shanim",
+      "males from three years old",
+      "he"
+    ],
+    [
+      "boy from age three get share",
+      "boys from age three received portions",
+      "jam"
+    ]
+  ],
+  "17": [
+    [
+      "Levites twenty up get shares",
+      "Levites aged twenty up received shares",
+      "pcm"
+    ],
+    [
+      "Léfì ọdún ogún gba ìpín",
+      "Levites aged twenty received portions",
+      "yo"
+    ],
+    [
+      "Leviten ab zwanzig bekamen Anteile",
+      "Levites from twenty received portions",
+      "de"
+    ],
+    [
+      "haleviyim miben esrim shana",
+      "the Levites from twenty years old",
+      "he"
+    ]
+  ],
+  "18": [
+    [
+      "families children wives receive shares",
+      "families, children, and wives received shares",
+      "pcm"
+    ],
+    [
+      "ìyàwó àti ọmọ gba ìpín",
+      "wives and children received portions",
+      "yo"
+    ],
+    [
+      "Frauen und Kinder wurden erfasst",
+      "women and children were included",
+      "de"
+    ],
+    [
+      "nashim vanim uvanot nikhtavu",
+      "wives sons and daughters were recorded",
+      "he"
+    ]
+  ],
+  "19": [
+    [
+      "named workers distribute country portions",
+      "named workers distributed portions in the countryside",
+      "pcm"
+    ],
+    [
+      "olùpín fún àwọn àlùfáà",
+      "distributors gave portions to priests",
+      "yo"
+    ],
+    [
+      "Beauftragte verteilten Anteile auf dem Land",
+      "appointed people distributed portions in rural areas",
+      "de"
+    ],
+    [
+      "anashim nikvu lashkim manot",
+      "named men were appointed to distribute portions",
+      "he"
+    ]
+  ],
+  "20": [
+    [
+      "Hezekiah do right before God",
+      "Hezekiah did right before God",
+      "pcm"
+    ],
+    [
+      "Hesekáyà ṣe rere níwájú Ọlọ́run",
+      "Hezekiah did good before God",
+      "yo"
+    ],
+    [
+      "Hiskia handelte gut vor Gott",
+      "Hezekiah acted well before God",
+      "de"
+    ],
+    [
+      "Chizkiyahu asa hatov vehayashar",
+      "Hezekiah did what was good and right",
+      "he"
+    ]
+  ],
+  "21": [
+    [
+      "him serve God with whole heart",
+      "he served God with his whole heart",
+      "pcm"
+    ],
+    [
+      "ó fi gbogbo ọkàn sin Ọlọ́run",
+      "he served God with his whole heart",
+      "yo"
+    ],
+    [
+      "er suchte Gott mit ganzem Herzen",
+      "he sought God with his whole heart",
+      "de"
+    ],
+    [
+      "darash Elohav bechol levavo vehitzliach",
+      "he sought his God with all his heart and prospered",
+      "he"
+    ],
+    [
+      "buscó a Dios de corazón",
+      "he sought God wholeheartedly",
+      "es"
+    ],
+    [
+      "alimtafuta Mungu kwa moyo wote",
+      "he sought God with all his heart",
+      "sw"
+    ]
+  ]
+}

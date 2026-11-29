@@ -1,0 +1,8 @@
+# 2 Chronicles 22 — provisional local chapter evidence
+
+- Saved source: `Chapter 22.txt`, 12 verses. Draft covers verses 1–12 in order.
+- Local artifacts: `Chapter 22 - Verse Data.mjs`, `Chapter 22 - Working Draft.md`, `Chapter 22 - AdigunBible local draft.txt`, and `Chapter 22 - Hover Glosses.json`.
+- `node --check` passed. Local draft and compiler produced 12 verses and 66 hover glosses. After v9 repeated-gloss correction, strict voice heuristic reported no parallel wording, repeated core glosses, overused core phrases, or excess sparkle. It flags 12 verses for lacking a fixed cue; the undecorated lines were manually read for conversational rhythm and sober violence, with final editorial judgment pending.
+- Reader candidate check passed: 12 verses, all 66 hover glosses matched, zero inline script parse failures. Per-language glosses: pcm 12, yo 12, de 12, he 12, fr 4, ig 4, ha 4, jam 4, es 1, sw 1.
+- Every undecorated verse was read against the saved source. Ahaziah's forty-two-year age in v2 and Azariah's name in v6 follow the saved KJV source but are textual/chronological anomalies requiring independent source review before final approval. The Jehoram/Ahaziah relationship, Jehu's action, Ahaziah's capture and burial, Athaliah's attack, and Jehoshabeath's rescue of Joash with his nurse remain in order.
+- Pending before final approval: independent native-language and theological/editorial review, full voice judgment, visual hover/rendering and navigation verification in the reader, branch/PR review, and live deployment verification. This is a provisional local draft, not a complete or released chapter.

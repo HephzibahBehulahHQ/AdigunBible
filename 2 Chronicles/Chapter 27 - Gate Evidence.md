@@ -1,0 +1,8 @@
+# 2 Chronicles 27 — provisional local chapter evidence
+
+- Saved source: `Chapter 27.txt`, 9 verses. Draft covers verses 1–9 in order.
+- Local artifacts: `Chapter 27 - Verse Data.mjs`, `Chapter 27 - Working Draft.md`, `Chapter 27 - AdigunBible local draft.txt`, and `Chapter 27 - Hover Glosses.json`.
+- `node --check` passed. Local draft and compiler produced 9 verses and 54 hover glosses. Strict voice heuristic reported no parallel wording, repeated core glosses, overused core phrases, or excess sparkle. It flags 9 verses for lacking a fixed cue; the undecorated lines were manually read for conversational rhythm, with final editorial judgment pending.
+- Reader candidate check passed: 9 verses, all 54 hover glosses matched, zero inline script parse failures. Per-language glosses: pcm 9, yo 9, de 9, he 9, fr 4, ig 4, ha 4, jam 4, es 1, sw 1.
+- Every undecorated verse was read against the saved source. Jotham's obedience and refusal to enter the temple remain distinct from the people's corruption. The High Gate/Ophel construction and Ammon's three annual payments of 100 talents of silver plus 10,000 measures each of wheat and barley retain their source details. The source repeats his age and sixteen-year reign in v8, and the draft preserves the repetition without a metatextual cue.
+- Pending before final approval: independent native-language and theological/editorial review, full voice judgment, visual hover/rendering and navigation verification in the reader, branch/PR review, and live deployment verification. This is a provisional local draft, not a complete or released chapter.

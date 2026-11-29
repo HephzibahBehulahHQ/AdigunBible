@@ -1,0 +1,11 @@
+# 2 Chronicles 12 — local provisional draft evidence
+
+Status: **local draft; not a final chapter release**. Independent voice, native-language, theological meaning, reader navigation, hover interaction, and visual rendering review remain pending.
+
+- Source: `bible.zip` → `bible/2 Chronicles/Chapter 12.txt`, saved locally as `Chapter 12.txt`; 16 numbered verses.
+- Draft: `Chapter 12 - Verse Data.mjs` produced the 16-verse `Working Draft.md` in source order. All verses were read without emojis against the saved source. Rehoboam's abandonment of the law, Shishak's forces, Shemaiah's warning, the leaders' humility, partial deliverance and continued servitude, the plunder and bronze replacements, Judah's respite, reign details, moral verdict, records, and succession remain in sequence.
+- Source syntax and compiler: `node --check '2 Chronicles/Chapter 12 - Verse Data.mjs'`; `node scripts/draft-local-historical-chapter.mjs '2 Chronicles' 12`; `node scripts/compile-local-chapter.mjs '2 Chronicles/Chapter 12 - Working Draft.md'`. Compilation yielded 16 ordered verses and 82 contextual hover glosses with a palette emoji after every word and at least four switched words from each core language in each verse.
+- Strict voice heuristic: `node scripts/audit-local-voice.mjs --strict --details '2 Chronicles/Chapter 12 - Working Draft.md'` passed with zero parallel patterns, repeated core glosses, overused core phrases, verses lacking a voice cue, or sparkle-heavy verses. This is a structural signal, not independent editorial approval.
+- Local reader-data check: `node scripts/verify-local-reader-candidate.mjs '2 Chronicles' 12` passed all 82 phrase-to-token matches and verse counts. Switch groups: Nigerian Pidgin 16, Yoruba 16, German 16, Hebrew 16, French 4, Igbo 4, Hausa 4, Jamaican Patois 4, Spanish 1, Swahili 1. No HTML candidate was supplied; navigation and actual hover rendering remain pending.
+- Verse 12 was revised to retain the source's claim that things in Judah **went well**, without implying the presence of moral good. God's mercy in verses 7–8 remains qualified by continued service to Shishak. Independent theological and language review remains pending.
+- No branch switch, staging, push, merge, or deployment was performed.
