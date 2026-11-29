@@ -1,23 +1,23 @@
 {
   "1": [
     [
-      "Lo tizbach laAdonai Elohekha shor vaseh mum",
-      "do not sacrifice a defective bull or sheep to the LORD your God",
+      "Lo tizbach laAdonai Elohekha",
+      "do not sacrifice to the LORD your God",
       "he"
     ],
     [
-      "No bring sick cow or sheep",
-      "do not bring a defective cow or sheep",
+      "cow wey get bad defect",
+      "a cow with a serious defect",
       "pcm"
     ],
     [
-      "Má fi akọmalu tàbí àgùntàn aláàbùkù rúbọ",
-      "do not sacrifice a defective bull or sheep",
+      "tàbí àgùntàn tí ó ní àbùkù",
+      "or a sheep with a defect",
       "yo"
     ],
     [
-      "Opfere kein fehlerhaftes Rind oder Schaf",
-      "do not sacrifice a defective bull or sheep",
+      "als Opfer das er verabscheut",
+      "as an offering he abhors",
       "de"
     ],
     [
@@ -33,18 +33,18 @@
       "he"
     ],
     [
-      "Man or woman break God covenant",
-      "a man or woman breaks God’s covenant",
+      "for one town wey God give",
+      "in a town God gave",
       "pcm"
     ],
     [
-      "Ọkùnrin tàbí obìnrin rú májẹ̀mú Olúwa",
-      "a man or woman breaks the LORD’s covenant",
+      "tí ó ṣe ibi níwájú Olúwa",
+      "who does evil before the LORD",
       "yo"
     ],
     [
-      "Mann oder Frau bricht den Bund",
-      "a man or woman breaks the covenant",
+      "und seinen Bund verletzt",
+      "and violates his covenant",
       "de"
     ],
     [
@@ -55,24 +55,24 @@
   ],
   "3": [
     [
-      "Vayelekh vayaavod elohim acherim vayishtachu lahem",
-      "they went and served other gods and bowed to them",
+      "Vayelekh vayaavod elohim acherim",
+      "they went and served other gods",
       "he"
     ],
     [
-      "Dem worship sun moon and stars",
-      "they worship sun, moon, and stars",
+      "sun moon and stars dem",
+      "the sun, moon, and stars",
       "pcm"
     ],
     [
-      "Wọ́n sin òrìṣà mìíràn àti oòrùn",
-      "they worship other gods and the sun",
-      "yo"
+      "und beten sie an",
+      "and worship them",
+      "de"
     ],
     [
-      "Sie verehren andere Götter und Gestirne",
-      "they worship other gods and heavenly bodies",
-      "de"
+      "tí Ọlọ́run kò pàṣẹ rẹ̀",
+      "which God did not command",
+      "yo"
     ],
     [
       "Sun bauta wa wasu alloli",
@@ -82,23 +82,23 @@
   ],
   "4": [
     [
+      "when report reach una ear",
+      "when the report reaches you",
+      "pcm"
+    ],
+    [
+      "ṣàyẹ̀wò ọ̀rọ̀ náà dáadáa",
+      "investigate the matter carefully",
+      "yo"
+    ],
+    [
       "Vedarshta heitev vehineh emet nakhon hadavar",
       "inquire carefully and see that the matter is true and certain",
       "he"
     ],
     [
-      "Hear report check am well first",
-      "hear the report and investigate carefully first",
-      "pcm"
-    ],
-    [
-      "Gbọ́ ìròyìn kí o sì wádìí dáadáa",
-      "hear the report and investigate thoroughly",
-      "yo"
-    ],
-    [
-      "Höre den Bericht und prüfe gründlich",
-      "hear the report and examine carefully",
+      "ob es wirklich stimmt",
+      "whether it really is true",
       "de"
     ],
     [
@@ -114,18 +114,18 @@
       "he"
     ],
     [
-      "Bring guilty person for town gate",
-      "bring the guilty person to the town gate",
-      "pcm"
-    ],
-    [
-      "Mú ọkùnrin tàbí obìnrin náà sí ẹnubodè",
-      "bring that man or woman to the gate",
+      "ọkùnrin tàbí obìnrin yẹn",
+      "that man or woman",
       "yo"
     ],
     [
-      "Führe Mann oder Frau zum Stadttor",
-      "lead the man or woman to the town gate",
+      "to di town gate",
+      "to the town gate",
+      "pcm"
+    ],
+    [
+      "die Hinrichtung durch Steinigung",
+      "the execution by stoning",
       "de"
     ],
     [
@@ -136,24 +136,24 @@
   ],
   "6": [
     [
-      "Al pi shnayim edim o shloshah edim",
-      "by the testimony of two or three witnesses",
+      "Al pi shnayim edim",
+      "by the testimony of two witnesses",
       "he"
     ],
     [
-      "Two or three witness must speak",
-      "two or three witnesses must testify",
+      "or three witness wey talk",
+      "or three witnesses who testify",
       "pcm"
     ],
     [
-      "Ẹlẹ́rìí méjì tàbí mẹ́ta gbọdọ̀ sọ",
-      "two or three witnesses must speak",
-      "yo"
+      "vor einem Todesurteil aussagen",
+      "testify before a death sentence",
+      "de"
     ],
     [
-      "Zwei oder drei Zeugen müssen aussagen",
-      "two or three witnesses must testify",
-      "de"
+      "ẹlẹ́rìí kan kò tó",
+      "one witness is not enough",
+      "yo"
     ],
     [
       "Otu onye akaebe ezughị oke",
@@ -168,18 +168,18 @@
       "he"
     ],
     [
-      "Witness people start then everybody follow",
-      "witnesses act first, then the people follow",
+      "then everybody else join dem",
+      "then everyone else joins them",
       "pcm"
     ],
     [
-      "Ọwọ́ àwọn ẹlẹ́rìí kọ́kọ́ bẹ̀rẹ̀",
-      "the witnesses’ hands begin first",
+      "kí ẹ yọ ibi kúrò",
+      "so that you remove evil",
       "yo"
     ],
     [
-      "Die Zeugen handeln zuerst dann das Volk",
-      "the witnesses act first, then the people",
+      "aus eurer Mitte hinaus",
+      "from among you",
       "de"
     ],
     [
@@ -195,19 +195,19 @@
       "he"
     ],
     [
-      "Hard case make una go God place",
-      "for a hard case go to God’s chosen place",
+      "blood matter or injury case",
+      "a bloodshed matter or an injury case",
       "pcm"
+    ],
+    [
+      "auch bei umstrittenem Anspruch",
+      "including a disputed claim",
+      "de"
     ],
     [
       "Ẹ lọ sí ibi tí Olúwa yàn",
       "go to the place the LORD chooses",
       "yo"
-    ],
-    [
-      "Geht mit schwierigen Fällen zum erwählten Ort",
-      "take difficult cases to the chosen place",
-      "de"
     ],
     [
       "Hard case need proper judgment there",
@@ -217,23 +217,23 @@
   ],
   "9": [
     [
-      "Uvaata el hakohanim haleviyim veel hashofet",
-      "go to the Levitical priests and to the judge",
+      "Uvaata el hakohanim haleviyim",
+      "go to the Levitical priests",
       "he"
     ],
     [
-      "Ask priest and judge for verdict",
-      "ask the priest and judge for the verdict",
+      "and judge wey dey serve now",
+      "and the judge serving at that time",
       "pcm"
     ],
     [
-      "Béèrè lọ́wọ́ àlùfáà àti onídàájọ́",
-      "ask the priest and the judge",
+      "béèrè ìdájọ́ lọ́wọ́ wọn",
+      "ask them for the judgment",
       "yo"
     ],
     [
-      "Frage die Priester und den Richter",
-      "ask the priests and the judge",
+      "sie sagen euch das Urteil",
+      "they tell you the judgment",
       "de"
     ],
     [
@@ -244,23 +244,23 @@
   ],
   "10": [
     [
+      "from God chosen place dem talk",
+      "they speak from God’s chosen place",
+      "pcm"
+    ],
+    [
       "Veasita al pi hadavar asher yagidu lekha",
       "act according to the word they tell you",
       "he"
     ],
     [
-      "Do wetin dem judge tell una",
-      "do what the judges tell you",
-      "pcm"
-    ],
-    [
-      "Ṣe gẹ́gẹ́ bí ìdájọ́ wọn ṣe sọ",
-      "do according to their judgment",
+      "Ṣe gbogbo ìtọ́ni wọn",
+      "do all their instructions",
       "yo"
     ],
     [
-      "Handle nach dem Urteil das sie geben",
-      "act according to the judgment they give",
+      "das Urteil vollständig ausführen",
+      "carry out the verdict fully",
       "de"
     ],
     [
@@ -271,24 +271,24 @@
   ],
   "11": [
     [
+      "do wetin dem teach una",
+      "do what they teach you",
+      "pcm"
+    ],
+    [
+      "nach ihrem Urteil handeln",
+      "act according to their verdict",
+      "de"
+    ],
+    [
       "Lo tasur min hadavar asher yagidu lekha",
       "do not turn from the word they tell you",
       "he"
     ],
     [
-      "No turn right or left from verdict",
-      "do not turn right or left from the verdict",
-      "pcm"
-    ],
-    [
-      "Má yà kúrò ní ìdájọ́ wọn",
-      "do not depart from their judgment",
+      "má yà sí ọ̀tún tàbí òsì",
+      "do not turn right or left",
       "yo"
-    ],
-    [
-      "Weiche vom Urteil weder rechts noch links ab",
-      "do not depart from the judgment right or left",
-      "de"
     ],
     [
       "Kada ku kauce daga hukunci",
@@ -303,18 +303,18 @@
       "he"
     ],
     [
-      "Proud person refuse priest and judge",
-      "an arrogant person refuses priest and judge",
+      "priest wey dey serve God",
+      "the priest serving God",
       "pcm"
     ],
     [
-      "Agbéraga kọ̀ láti gbọ́ àlùfáà",
-      "an arrogant person refuses to hear the priest",
+      "tàbí onídàájọ́ tó wà níbẹ̀",
+      "or the judge there",
       "yo"
     ],
     [
-      "Der Überhebliche hört nicht auf Priester",
-      "the arrogant person does not hear the priest",
+      "wird mit dem Tod bestraft",
+      "is punished by death",
       "de"
     ],
     [
@@ -330,18 +330,18 @@
       "he"
     ],
     [
-      "Everybody hear fear stop proud action",
-      "everyone hears, fears, and stops arrogance",
-      "pcm"
-    ],
-    [
-      "Gbogbo ènìyàn gbọ́ kí wọ́n bẹ̀rù",
-      "all people hear and fear",
+      "kí gbogbo wọn bẹ̀rù",
+      "so that all of them fear",
       "yo"
     ],
     [
-      "Alle hören fürchten sich und handeln nicht vermessen",
-      "all hear, fear, and stop acting presumptuously",
+      "make dem no proud again",
+      "so they are no longer arrogant",
+      "pcm"
+    ],
+    [
+      "und nicht mehr vermessen handeln",
+      "and no longer act presumptuously",
       "de"
     ],
     [
@@ -352,23 +352,23 @@
   ],
   "14": [
     [
-      "Asimah alai melekh kekhol hagoyim",
-      "I will set a king over me like all the nations",
+      "Ki tavo el haaretz",
+      "when you enter the land",
       "he"
     ],
     [
-      "We want king like nearby nations",
-      "we want a king like neighboring nations",
+      "wey God give una",
+      "which God gives you",
       "pcm"
     ],
     [
-      "A fẹ́ ọba bí àwọn orílẹ̀ èdè mìíràn",
-      "we want a king like other nations",
+      "A fẹ́ ọba kan",
+      "we want a king",
       "yo"
     ],
     [
-      "Wir wollen einen König wie andere Völker",
-      "we want a king like other peoples",
+      "wie die Völker ringsum",
+      "like the surrounding nations",
       "de"
     ],
     [
@@ -384,18 +384,18 @@
       "he"
     ],
     [
-      "Choose king wey God choose from brothers",
-      "choose the king God chooses from your brothers",
+      "from among una own brothers",
+      "from among your own people",
       "pcm"
     ],
     [
-      "Yan ọba tí Olúwa yàn láàárín ará yín",
-      "choose the king the LORD chooses from among your people",
+      "Má fi àlejò ṣe ọba",
+      "do not make a foreigner king",
       "yo"
     ],
     [
-      "Setze den König ein den der HERR erwählt",
-      "install the king the LORD chooses",
+      "keinen Fremden über euch",
+      "no foreigner over you",
       "de"
     ],
     [
@@ -411,18 +411,18 @@
       "he"
     ],
     [
-      "King no pile horses send people Egypt",
-      "the king must not stock horses or send people to Egypt",
+      "no send people back Egypt",
+      "do not send people back to Egypt",
       "pcm"
     ],
     [
-      "Ọba má kó ẹṣin pọ̀ tàbí padà sí Ejibiti",
-      "the king must not accumulate horses or return to Egypt",
+      "Ọba má kó ẹṣin pọ̀",
+      "the king must not accumulate horses",
       "yo"
     ],
     [
-      "Der König häuft keine Pferde an",
-      "the king must not accumulate horses",
+      "diesen Weg nie wieder",
+      "never take this road again",
       "de"
     ],
     [
@@ -438,18 +438,18 @@
       "he"
     ],
     [
-      "King no pile wives silver gold",
-      "the king must not accumulate wives, silver, or gold",
+      "so e heart no turn",
+      "so his heart does not turn away",
       "pcm"
     ],
     [
-      "Ọba má kó aya tàbí wúrà pọ̀",
-      "the king must not accumulate wives or gold",
+      "má kó fàdákà pọ̀",
+      "do not amass silver",
       "yo"
     ],
     [
-      "Er häuft weder Frauen noch Gold an",
-      "he accumulates neither wives nor gold",
+      "und Gold für sich selbst",
+      "and gold for himself",
       "de"
     ],
     [
@@ -460,23 +460,23 @@
   ],
   "18": [
     [
+      "when e sit for throne",
+      "when he sits on the throne",
+      "pcm"
+    ],
+    [
       "Vekhatav lo et mishneh hatorah hazot al sefer",
       "he writes for himself a copy of this law in a book",
       "he"
     ],
     [
-      "King write law copy from priest book",
-      "the king writes a copy of the law from the priests’ book",
-      "pcm"
-    ],
-    [
-      "Ọba kọ ẹ̀dà òfin láti ọ̀dọ̀ àlùfáà",
-      "the king writes a copy of the law from the priests",
+      "láti ọ̀dọ̀ àwọn àlùfáà Lefi",
+      "from the Levitical priests",
       "yo"
     ],
     [
-      "Der König schreibt eine Abschrift des Gesetzes",
-      "the king writes a copy of the law",
+      "nach der vorhandenen Vorlage",
+      "according to the existing copy",
       "de"
     ],
     [
@@ -487,23 +487,23 @@
   ],
   "19": [
     [
+      "keep di book with am",
+      "keep the book with him",
+      "pcm"
+    ],
+    [
       "Vekara vo kol yemei chayav",
       "read in it all the days of his life",
       "he"
     ],
     [
-      "Read di law every day obey",
-      "read the law daily and obey",
-      "pcm"
-    ],
-    [
-      "Ka òfin náà lójoojúmọ́ kí o sì pa á mọ́",
-      "read the law daily and keep it",
+      "kí ó bẹ̀rù Olúwa Ọlọ́run rẹ",
+      "so he fears the LORD his God",
       "yo"
     ],
     [
-      "Lies das Gesetz täglich und halte es",
-      "read the law daily and keep it",
+      "und alle Gebote befolgt",
+      "and obeys all the commands",
       "de"
     ]
   ],
@@ -514,18 +514,18 @@
       "he"
     ],
     [
-      "King no raise heart above brothers",
-      "the king must not raise his heart above his brothers",
+      "no turn right or left",
+      "do not turn right or left",
       "pcm"
     ],
     [
-      "Ọkàn rẹ má ga ju ará rẹ lọ",
-      "his heart must not rise above his brothers",
+      "kí ọjọ́ ìjọba rẹ gùn",
+      "so his reign may last long",
       "yo"
     ],
     [
-      "Sein Herz erhebt sich nicht über Brüder",
-      "his heart does not rise above his brothers",
+      "für ihn und seine Kinder",
+      "for him and his children",
       "de"
     ]
   ]
