@@ -6,4 +6,6 @@ The saved `bible.zip` source was extracted to `Chapter 4.txt` (16 ordered verses
 
 Local checks passed: the existing compiler found 16 verses, word-level palette emojis, and 82 contextual glosses; the strict voice audit found zero plain-cue, parallel-layout, or sparkle-heavy verses; `node scripts/verify-local-wisdom.mjs Ecclesiastes 4` confirmed sequential source/draft verses, 4+ Nigerian Pidgin/Yoruba/German/Hebrew words per verse, 4 phrases each in French/Igbo/Hausa/Jamaican Patois across the chapter, Spanish and Swahili, and all 82 gloss phrases matching reader tokens.
 
+Retrofit: shorter core phrases now interrupt and carry the verse's own reasoning rather than forming an appended multilingual paraphrase. The oppression and death comparison in verses 1–3 needs particularly careful source and tone review. Independent voice, language, and reader visual checks remain pending.
+
 Reader registration, visual hover/rendering, independent language review, and final editorial sign-off are **pending**. No tracked reader file, merge, or deployment was changed in this draft.
