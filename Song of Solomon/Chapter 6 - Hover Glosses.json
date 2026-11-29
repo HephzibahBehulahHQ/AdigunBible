@@ -1,24 +1,24 @@
 {
   "1": [
     [
-      "Where your love go make we find am",
-      "where did your beloved go so we can find him",
-      "pcm"
-    ],
-    [
-      "Níbo ni olólùfẹ́ rẹ lọ ká wá a",
-      "where has your beloved gone so we can seek him",
-      "yo"
-    ],
-    [
-      "Wohin ging dein Geliebter wir suchen ihn",
-      "where has your beloved gone; we will seek him",
-      "de"
-    ],
-    [
       "Anah halakh dodekh hayafah banashim",
       "where has your beloved gone, fairest among women",
       "he"
+    ],
+    [
+      "where e turn go now",
+      "which way did he turn",
+      "pcm"
+    ],
+    [
+      "ká wá a pọ̀",
+      "let us seek him together",
+      "yo"
+    ],
+    [
+      "wir suchen ihn mit dir",
+      "we will seek him with you",
+      "de"
     ],
     [
       "où est parti ton bien-aimé",
@@ -33,19 +33,19 @@
       "he"
     ],
     [
-      "My love don go garden gather lilies",
-      "my beloved has gone to the garden to gather lilies",
-      "pcm"
-    ],
-    [
-      "Olólùfẹ́ mi sọ̀kalẹ̀ sínú ọgbà rẹ",
-      "my beloved has gone down into his garden",
+      "ó ń jẹ ní ọgbà",
+      "he grazes in the garden",
       "yo"
     ],
     [
-      "Mein Geliebter ging in seinen Garten hinab",
-      "my beloved went down into his garden",
+      "er pflückt Lilien dort",
+      "he picks lilies there",
       "de"
+    ],
+    [
+      "e dey gather lily flowers",
+      "he gathers lily flowers",
+      "pcm"
     ],
     [
       "Onye m hụrụ n’anya gara n’ubi",
@@ -87,19 +87,19 @@
       "he"
     ],
     [
-      "You fine like Tirzah strong like army",
-      "you are beautiful as Tirzah and formidable as an army",
-      "pcm"
-    ],
-    [
-      "Ìwọ lẹ́wà bí Tirsa ó sì lágbára",
-      "you are beautiful as Tirzah and strong",
+      "ìwọ lẹ́wà bí Tirsa",
+      "you are beautiful like Tirzah",
       "yo"
     ],
     [
-      "Du bist schön wie Tirza und Jerusalem",
-      "you are beautiful like Tirzah and Jerusalem",
+      "du bist lieblich wie Jerusalem",
+      "you are lovely like Jerusalem",
       "de"
+    ],
+    [
+      "you strong like banner army",
+      "you are formidable like an army with banners",
+      "pcm"
     ],
     [
       "Yuh pretty an strong like army",
@@ -109,24 +109,24 @@
   ],
   "5": [
     [
-      "Your eyes dey overpower me turn dem",
-      "your eyes overwhelm me, turn them away",
-      "pcm"
+      "Hasebi einayikh minegdi ki hem hirhivuni",
+      "turn your eyes away from me because they overwhelm me",
+      "he"
     ],
     [
-      "Yí ojú rẹ kúrò lọ́dọ̀ mi",
+      "yí ojú rẹ kúrò lọ́dọ̀ mi",
       "turn your eyes away from me",
       "yo"
     ],
     [
-      "Wende deine Augen ab sie überwältigen mich",
-      "turn your eyes away; they overwhelm me",
-      "de"
+      "your hair fall like goats",
+      "your hair flows like a flock of goats",
+      "pcm"
     ],
     [
-      "Hasebi einayikh minegdi ki hem hirhivuni",
-      "turn your eyes away from me because they overwhelm me",
-      "he"
+      "vom Berg Gilead herab",
+      "down from Mount Gilead",
+      "de"
     ],
     [
       "tes yeux me bouleversent vraiment",
@@ -141,18 +141,18 @@
       "he"
     ],
     [
-      "Your teeth like sheep just wash clean",
-      "your teeth are like sheep freshly washed",
+      "fresh wash sheep dey shine",
+      "freshly washed sheep shine",
       "pcm"
     ],
     [
-      "Eyín rẹ bí àgùntàn tí a wẹ̀",
-      "your teeth are like washed sheep",
+      "kọ̀ọ̀kan wọn bí ìbejì",
+      "each bears twins",
       "yo"
     ],
     [
-      "Deine Zähne gleichen frisch gewaschenen Schafen",
-      "your teeth resemble newly washed sheep",
+      "keines von ihnen bleibt unfruchtbar",
+      "none of them is barren",
       "de"
     ],
     [
@@ -162,6 +162,11 @@
     ]
   ],
   "7": [
+    [
+      "Kefelach harimon rakatekh mibaad letzamatekh",
+      "your temple behind your hair is like a slice of pomegranate",
+      "he"
+    ],
     [
       "Your temple like pomegranate behind hair",
       "your temple is like pomegranate behind the hair",
@@ -178,11 +183,6 @@
       "de"
     ],
     [
-      "Kefelach harimon rakatekh mibaad letzamatekh",
-      "your temple behind your hair is like a slice of pomegranate",
-      "he"
-    ],
-    [
       "Kumatunki kamar yankin rumman",
       "your temple is like a piece of pomegranate",
       "ha"
@@ -195,19 +195,19 @@
       "he"
     ],
     [
-      "Sixty queens eighty concubines plenty young women",
-      "sixty queens, eighty concubines, many young women",
-      "pcm"
-    ],
-    [
-      "Ayaba ọgọ́ta àlè ọgọ́rin wà",
-      "there are sixty queens and eighty concubines",
+      "ayaba ọgọ́ta ni wọ́n",
+      "there are sixty queens",
       "yo"
     ],
     [
-      "Sechzig Königinnen achtzig Nebenfrauen unzählige Mädchen",
-      "sixty queens, eighty concubines, countless young women",
+      "achtzig Nebenfrauen sind dort",
+      "there are eighty concubines there",
       "de"
+    ],
+    [
+      "young women plenty no count",
+      "young women are too many to count",
+      "pcm"
     ],
     [
       "Sixty queen eighty concubine plenty girls",
@@ -217,24 +217,24 @@
   ],
   "9": [
     [
-      "My dove na one mother choose am",
-      "my dove is the one chosen by her mother",
-      "pcm"
-    ],
-    [
-      "Àdàbà mi kan ṣoṣo ni ìyá rẹ yàn",
-      "my one dove is chosen by her mother",
-      "yo"
-    ],
-    [
-      "Meine Taube ist die Einzige ihrer Mutter",
-      "my dove is her mother’s only one",
-      "de"
-    ],
-    [
       "Achat hi yonati tammati achat hi leimah",
       "my dove, my perfect one, is unique to her mother",
       "he"
+    ],
+    [
+      "her mama choose her one",
+      "her mother chose her as the one",
+      "pcm"
+    ],
+    [
+      "àwọn ọmọbìnrin pè é ní alábùkún",
+      "the daughters call her blessed",
+      "yo"
+    ],
+    [
+      "Königinnen und Nebenfrauen preisen sie",
+      "queens and concubines praise her",
+      "de"
     ],
     [
       "ma colombe est unique pour sa mère",
@@ -249,18 +249,18 @@
       "he"
     ],
     [
-      "Who be dis bright like moon and sun",
-      "who is she, bright like moon and sun",
-      "pcm"
-    ],
-    [
-      "Ta ni yìí tó lẹ́wà bí òṣùpá",
-      "who is she, beautiful like the moon",
+      "ẹlẹ́wà bí òṣùpá ni",
+      "she is beautiful like the moon",
       "yo"
     ],
     [
-      "Wer ist sie schön wie der Mond",
-      "who is she, beautiful as the moon",
+      "she bright like rising sun",
+      "she is bright like the rising sun",
+      "pcm"
+    ],
+    [
+      "furchtgebietend wie ein Bannerheer",
+      "awe-inspiring like an army with banners",
       "de"
     ],
     [
@@ -276,24 +276,24 @@
   ],
   "11": [
     [
-      "I go nut garden check vines grow",
-      "I went to the nut garden to check the vines",
-      "pcm"
-    ],
-    [
-      "Mo sọ̀kalẹ̀ sí ọgbà èso láti wo",
-      "I went down to the fruit garden to see",
-      "yo"
-    ],
-    [
-      "Ich ging hinab in den Nussgarten",
-      "I went down into the nut garden",
-      "de"
-    ],
-    [
       "El ginnat egoz yaradti lirot beibei hanachal",
       "I went down to the nut garden to see the valley growth",
       "he"
+    ],
+    [
+      "vine don bud for valley",
+      "the vine has budded in the valley",
+      "pcm"
+    ],
+    [
+      "pomegiranate ti bẹ̀rẹ̀ sí í yọ",
+      "pomegranates have begun to bloom",
+      "yo"
+    ],
+    [
+      "sind die Pflanzen schon grün",
+      "are the plants already green",
+      "de"
     ],
     [
       "Na gangara zuwa lambun goro",
@@ -302,11 +302,6 @@
     ]
   ],
   "12": [
-    [
-      "Lo yadati nafshi samatni markevot ammi nadiv",
-      "before I knew, my soul placed me among Amminadib’s chariots",
-      "he"
-    ],
     [
       "Before I know my soul carry me like chariot",
       "before I knew, my soul carried me like a chariot",
@@ -323,6 +318,11 @@
       "de"
     ],
     [
+      "Lo yadati nafshi samatni markevot ammi nadiv",
+      "before I knew, my soul placed me among Amminadib’s chariots",
+      "he"
+    ],
+    [
       "Before mi know mi soul carry mi",
       "before I knew, my soul carried me",
       "jam"
@@ -335,6 +335,11 @@
   ],
   "13": [
     [
+      "Shuvi shuvi hashulamit shuvi venechezeh bakh",
+      "return Shulamite, return so we may look at you",
+      "he"
+    ],
+    [
       "Come back Shulamite make we see you",
       "return Shulamite so we can see you",
       "pcm"
@@ -345,14 +350,9 @@
       "yo"
     ],
     [
-      "Kehre zurück Sulamit wir wollen dich sehen",
-      "return Shulamite, we want to see you",
+      "wie der Tanz zweier Heere",
+      "like the dance of two armies",
       "de"
-    ],
-    [
-      "Shuvi shuvi hashulamit shuvi venechezeh bakh",
-      "return Shulamite, return so we may look at you",
-      "he"
     ],
     [
       "reviens Sulamite que nous te voyions",
