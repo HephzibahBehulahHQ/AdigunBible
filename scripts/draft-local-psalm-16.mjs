@@ -2,7 +2,7 @@ import { writePsalmsDraft } from './draft-local-psalms-common.mjs';
 
 const rows = [
   { text: `{{he}}—{{pcm}}. {{yo}}; {{de}}. For real, {{fr}}—I run to you for refuge.`, sw: [
-    ['pcm', 'God keep me safe abeg', 'God, please keep me safe'],
+    ['pcm', 'God abeg hold me tight', 'God, please hold me securely'],
     ['yo', 'Ọlọ́run mo gbẹ́kẹ̀lé ọ', 'God, I trust you'],
     ['de', 'bei dir finde ich Zuflucht', 'with you I find refuge'],
     ['he', 'Shamreni El ki chasiti vakh', 'keep me, God, for I take refuge in you'],
@@ -48,15 +48,15 @@ const rows = [
   ] },
   { text: `No cap, {{he}}—{{pcm}}. {{yo}}; {{de}}. For real, {{fr}}; {{es}}—even through the night, I am taught.`, sw: [
     ['pcm', 'God give me counsel', 'God gives me counsel'],
-    ['yo', 'ní alẹ́ ọkàn mi ń kọ́ mi', 'at night my heart instructs me'],
-    ['de', 'nachts mahnt mich mein Inneres', 'at night my inward self instructs me'],
+    ['yo', 'ní gbogbo àkókò alẹ́', 'through every season of the night'],
+    ['de', 'mein Inneres mahnt mich weiter', 'my inward self keeps instructing me'],
     ['he', 'avarekh et Adonai asher yeatzani', 'I bless the LORD who counsels me'],
     ['fr', 'mon cœur m’instruit pendant la nuit', 'my heart instructs me during the night'],
     ['es', 'mi interior me instruye de noche', 'my inward self instructs me at night'],
   ] },
   { text: `{{he}}—{{pcm}}. {{yo}}; {{de}}. For real, {{ig}}—with him beside me, I stand.`, sw: [
     ['pcm', 'God dey my right hand', 'God is at my right hand'],
-    ['yo', 'mi ò ní mì', 'I will not be shaken'],
+    ['yo', 'nítorí ó wà lẹ́gbẹ̀ẹ́ mi', 'because he is beside me'],
     ['de', 'deshalb wanke ich niemals', 'therefore I never waver'],
     ['he', 'Shiviti Adonai lenegdi tamid', 'I set the LORD before me always'],
     ['ig', 'Onyenweanyị nọ n’aka nri m', 'the LORD is at my right hand'],
