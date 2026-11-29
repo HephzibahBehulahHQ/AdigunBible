@@ -8,4 +8,6 @@ Local checks passed: the existing compiler found 22 verses, word-level palette e
 
 Retrofit: the core switches in the seasons list and later reflections now appear among the paired images and questions instead of a separate four-language tail. The God/eternity claim in verse 11, judgment in verse 17, and mortality/spirit questions in verses 18–21 require independent theological and source review. Literary voice, gloss accuracy, and reader visual remain pending.
 
+Second pass: revised verses 6–8 and 19–22 so their four core switches describe distinct paired events or parts of the Teacher’s questions. The tightened strict audit reported `repeated-core-gloss=0` and `overused-core-phrase=0`; compiler and hover verifier pass for 22 verses and 106 phrases. The sensitive claims remain pending independent review.
+
 Reader registration, visual hover/rendering, independent language review, and final editorial sign-off are **pending**. No tracked reader file, merge, or deployment was changed in this draft.
