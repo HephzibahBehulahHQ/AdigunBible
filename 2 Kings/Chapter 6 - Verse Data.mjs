@@ -1,4 +1,5 @@
 // Original local draft from the owner's saved 2 Kings 6 source.
+import revisions from './Chapter 6 - Woven Revision.mjs';
 const core = {
   building:[
     ['pcm','Prophet students need bigger place','the prophets’ students needed a larger place'],
@@ -92,9 +93,15 @@ const verses = [
   ['Elisha was at home with elders when the king sent a man. Before the messenger arrived, Elisha warned them the king had sent someone to behead him; they were to bar the door, because the king was close behind. Seriously, the threat reached his house.', 'siege'],
   ['While Elisha spoke, the messenger arrived. A voice said this disaster came from the LORD and asked why anyone should wait for the LORD any longer. Seriously, the chapter closes in accusation and despair.', 'siege'],
 ];
-export default verses.map(([prose, scene], i) => {
+const sourceRows = verses.map(([prose, scene], i) => {
   const supplement = extra[i + 1];
   if (!core[scene]) throw new Error(`Verse ${i + 1}: unknown scene`);
   return [`${prose.replace(/’/gu, "'")} {{pcm}}; {{yo}}; {{de}}; {{he}}.${supplement ? ` {{${supplement[0]}}}.` : ''}`,
     ...core[scene], ...(supplement ? [[supplement[0], supplement[1], supplement[2]]] : [])];
 });
+if (revisions.length !== sourceRows.length) throw new Error('2 Kings 6 revision count mismatch');
+export default sourceRows.map((row, index) => [
+  revisions[index][0],
+  ...revisions[index].slice(1),
+  ...row.slice(5),
+]);
