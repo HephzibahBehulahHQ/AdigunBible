@@ -14,3 +14,8 @@ Independent follow-up (2026-11-29): reread all 21 source verses and emoji-stripp
 29 November 2026 continued voice pass: shortened the Hebrew switches in verses 1–7 from whole-verse restatements to short phrases, tightened the Pidgin/German/Yoruba joins, and removed some plain English recaps while retaining the source sequence and speakers. Regenerated and checked 21 ordered verses and 102 matched hover glosses; language quotas, emoji placement, and strict structural checks pass. Thirteen cue advisories and wider native-language/meaning/visual review remain; this is not a final chapter approval.
 
 Further same-day pass: shortened Hebrew retellings in verses 9–10, 12–13, and 15–17, 19–21; revised the spoken flow around Egypt, the defeated kings, inheritance, the idols, and the final blessing calls. Verse 14 now states judgment and compassion without a plain formal recap. Regenerated/compiled all 21 ordered verses and 102 hover glosses; the strict audit reports zero hard flags and eight cue advisories (verses 7, 8, 10, 11, 14, 16, 17, 20). These advisories and independent voice, native-language, meaning, actual hover, and visual checks are still open.
+
+## Editorial continuation, 1 December 2026
+
+- Verse 9 now addresses Egypt's signs and wonders soberly instead of opening the judgment with “hold up”; Pharaoh and his servants remain explicit.
+- Regenerated 21/21 ordered verses and 102/102 matching glosses. Current reader verifier and strict structural audit pass, with nine main-prose cue advisories. Independent whole-verse voice/meaning, native language and hover-gloss precision, and reader rendering remain pending.

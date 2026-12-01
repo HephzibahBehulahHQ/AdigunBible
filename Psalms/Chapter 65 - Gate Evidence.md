@@ -14,3 +14,9 @@ Status: **draft; do not mark editorially complete**. Independent voice, meaning,
 - Read all 13 saved source verses against the emoji-stripped draft. Verse 4 again says God **chooses** the person he brings near; verse 9 now ties the earth's enrichment to water and grain. Its Yoruba “your blessing” uses second-person `rẹ` and names the earth in the gloss.
 - Regenerated and compiled: 13/13 ordered verses and 70/70 hover gloss matches. Strict audit has no hard structural failures and flags two verses for no main-prose cue. The formulaic switched clauses still need full spoken-voice and native-language review.
 - Independent theological review, current reader rendering and actual mouse-hover inspection remain **pending**. This is not release approval.
+
+## Independent source and gloss follow-up, 1 December 2026
+
+- Verse 5 now speaks of people far out at sea rather than shores that “trust,” matching the saved source's distant people at sea. The German switch now says God is hope **for** those people; its prior `deine Hoffnung` could read as God's own hope and did not match its hover gloss.
+- Updated the verse-data input and bracketed working draft, then recompiled 13/13 ordered verses and 70/70 matched glosses. Current reader verifier and strict structural audit pass, with two main-prose cue advisories.
+- The old verse-data generator is absent from this checkout, so this correction was made in the chapter input and working draft directly. Native-language review beyond this high-confidence German correction, full voice and meaning, live hover/navigation, and rendering remain pending.

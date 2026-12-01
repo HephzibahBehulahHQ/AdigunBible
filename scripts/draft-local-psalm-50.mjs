@@ -9,7 +9,7 @@ const rows = [
     ['yo','látinú Síónì ẹwà pípé','from Zion, perfection of beauty'], ['he','mi Tziyon mikhlal yofi','from Zion, perfection of beauty'], ['pcm','God dey shine bright','God shines brightly'], ['de','Gott strahlt aus Zion','God shines from Zion'], ['ig','ìhè si na Zaịọn pụta','light comes out of Zion'],
   ] },
   { text: `Our God is coming—no silent mode, for real: {{pcm}}, {{he}}. Before him, fire devours: {{yo}}, {{ha}}; around him, the storm rages: {{de}}.`, sw: [
-    ['pcm','dey come no keep quiet','is coming and will not stay silent'], ['he','Eloheinu yavo ve lo yecherash','our God comes and will not be silent'], ['yo','iná ń jó kíkankíkan níwájú rẹ̀','fire burns fiercely before him'], ['de','Sturm tobt rings um ihn','storm rages all around him'], ['ha','wuta tana gabansa','fire is before him'],
+    ['pcm','E dey come, e no go keep quiet','he is coming and will not stay silent'], ['he','Eloheinu yavo ve lo yecherash','our God comes and will not be silent'], ['yo','iná ń jó kíkankíkan níwájú rẹ̀','fire burns fiercely before him'], ['de','Sturm tobt rings um ihn','storm rages all around him'], ['ha','wuta tana gabansa','fire is before him'],
   ] },
   { text: `He calls heaven above and earth below—{{he}}, {{yo}}, {{pcm}}—and the judgment lands on his own people, for real: {{de}}, {{jam}}.`, sw: [
     ['he',"yikra el hashamayim me'al",'he calls to the heavens above'], ['pcm','e go call heaven and earth together','he will call heaven and earth together'], ['yo','pe ọ̀run àti ayé','call heaven and earth'], ['de','er richtet sein Volk','he judges his people'], ['jam','Him judge him own people','he judges his own people'],
@@ -42,7 +42,7 @@ const rows = [
     ['he','ha okhal besar abirim','would I eat the flesh of bulls'], ['pcm','you think say I dey chop bull','do you think I eat bull meat'], ['yo','ṣé èmi ń mu ẹ̀jẹ̀ ewúrẹ́','would I drink the blood of goats'], ['de','esse ich Fleisch von Stieren','do I eat the flesh of bulls'], ['es','comería carne de toros','would I eat bull meat'],
   ] },
   { text: `“Bring me thanksgiving—{{yo}}, {{sw}}. What you vowed to the Most High, pay it: {{de}}. {{pcm}}; {{he}}. Keep your word before me.”`, sw: [
-    ['yo','fi ọpẹ́ rúbọ sí Ọlọ́run','offer thanksgiving to God'], ['he','zevach lelohim todah veshalem neder','offer God thanks and fulfill your vow'], ['pcm','bring thanks come fulfill your vow','bring thanksgiving and fulfill your vow'], ['de','erfülle deine Gelübde dem Höchsten','fulfill your vows to the Most High'], ['sw','mtolee Mungu sadaka ya shukrani','offer God a sacrifice of thanksgiving'],
+    ['yo','fi ọpẹ́ rúbọ sí Ọlọ́run','offer thanksgiving to God'], ['he','zevach lelohim todah veshalem neder','offer God thanks and fulfill your vow'], ['pcm','bring thanks come pay wetin you promise','bring thanksgiving and fulfill what you promised'], ['de','erfülle deine Gelübde dem Höchsten','fulfill your vows to the Most High'], ['sw','mtolee Mungu sadaka ya shukrani','offer God a sacrifice of thanksgiving'],
   ] },
   { text: `“Trouble comes? {{pcm}}—{{yo}}, {{fr}}. {{he}}; {{de}}. Call me, and when I rescue you, give me glory.”`, sw: [
     ['yo','pè mí ní ọjọ́ ìṣòro','call me in the day of trouble'], ['he','ukraeni beyom tzarah achaltzekha','call on me in trouble; I will rescue you'], ['pcm','call me when wahala land','call me when trouble arrives'], ['de','ich rette dich, dann ehrst du mich','I rescue you, then you honor me'], ['fr','invoque-moi au jour de détresse','call on me in the day of distress'],
@@ -63,13 +63,13 @@ const rows = [
     ['pcm','you sit dey drag your own brother','you sit and slander your own brother'], ['yo','o ń sọ̀rọ̀ ìbàjẹ́ nípa arákùnrin rẹ','you speak harmful words about your brother'], ['he','beachikha tedaber ben imekha','you speak against your brother, your mother’s son'], ['de','du verleumdest den Sohn deiner Mutter','you slander your mother’s son'], ['sw','unamsingizia ndugu yako','you slander your brother'],
   ] },
   { text: `“You did all this while {{pcm}}—{{yo}}. You imagined I was like you: {{he}}, {{fr}}. Now I confront you; {{de}}. I lay each charge before your eyes.”`, sw: [
-    ['pcm','I bin keep quiet you bin think say we be same','I was silent and you thought we were alike'], ['yo','mo dákẹ́ o rò pé a jọra','I was silent and you thought we were alike'], ['he','dimita heyot ehyeh kamokha','you thought I was altogether like you'], ['de','ich stelle dir alles vor Augen','I set everything before your eyes'], ['fr','tu pensais que je te ressemblais','you thought I was like you'],
+    ['pcm','I bin keep quiet you bin think say we be same','I was silent and you thought we were alike'], ['yo','mo dákẹ́ o rò pé a jọra','I was silent and you thought we were alike'], ['he','dimita heyot ehyeh kamokha','you thought I was altogether like you'], ['de','ich lege dir deine Taten der Reihe nach vor Augen','I lay your deeds in order before your eyes'], ['fr','tu pensais que je te ressemblais','you thought I was like you'],
   ] },
   { text: `“You who have forgotten God, take this seriously—{{he}}, {{ig}}, {{yo}}. {{pcm}}—or I will tear you apart. {{de}}.”`, sw: [
     ['he','binu na zot shocheche Eloah','consider this, you who forget God'], ['yo','ẹ ronú sí èyí ẹ̀yin tí ẹ ń gbàgbé Ọlọ́run','consider this, you who forget God'], ['pcm','Make una think well before I tear una','consider carefully before I tear you apart'], ['de','Niemand wird euch dann retten','no one will then rescue you'], ['ig','Tụgharịanụ uche na nke a unu ndị na-echefu Chineke','consider this, you who forget God'],
   ] },
   { text: `“Who honors me? The one who brings thanksgiving—{{pcm}}, {{yo}}, {{ha}}. Whoever sets their path right—{{de}}, {{he}}—I will show them God's salvation, for real.”`, sw: [
-    ['he','zoveach todah yekhabbedaneni vesam derekh','one who offers thanksgiving honors me; one who orders a way'], ['pcm','wen you bring thanks you dey honor me','when you bring thanks, you honor me'], ['yo','ẹni tí ń fi ọpẹ́ bọ mi','the one who offers me thanksgiving'], ['de','wer seinen Weg ordnet, sieht Rettung','whoever orders their way sees salvation'], ['ha','mai miƙa godiya yana ɗaukaka ni','one who offers thanks glorifies me'],
+    ['he','zoveach todah yekhabbedaneni vesam derekh','one who offers thanksgiving honors me; one who orders a way'], ['pcm','wen you bring thanks you dey honor me','when you bring thanks, you honor me'], ['yo','ẹni tí ń fi ọpẹ́ bọ mi','the one who offers me thanksgiving'], ['de','Wer seinen Weg ordnet, dem zeige ich Gottes Heil','whoever sets their way right, I will show them God’s salvation'], ['ha','mai miƙa godiya yana ɗaukaka ni','one who offers thanks glorifies me'],
   ] },
 ];
 

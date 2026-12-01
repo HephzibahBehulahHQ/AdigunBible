@@ -65,7 +65,7 @@ export default [
     ['deine Rettung komme zu uns', 'let your rescue come to us'],
     ['ozrenu Elohei yisheinu al devar', 'help us God of our salvation for the sake'],
     ['es', 'perdona nuestros pecados por tu nombre', 'forgive our sins for your name']),
-  r(`Why let the nations ask, “{{pcm}}?”—{{he}}? Let us see you answer the blood of your servants: {{yo}}, {{de}}. For real, make your justice visible among those nations. {{sw}}.`,
+  r(`Why let the nations ask, “{{pcm}}?”—{{he}}? Let us see you avenge your servants' shed blood: {{yo}}, {{de}}. Let those nations know it was you. {{sw}}.`,
     ['where their God dey', 'where is their God'],
     ['ìdájọ́ ẹ̀jẹ̀ hàn gbangba', 'judgment for bloodshed becomes visible'],
     ['die Vergeltung werde sichtbar', 'let the requital become visible'],

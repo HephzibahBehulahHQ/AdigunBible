@@ -9,3 +9,8 @@ All three source verses were read against the emoji-stripped compiled draft in o
 Release QA correction: verse 3's Jamaican Patois hover now reads `may God bless you from Zion`, preserving the benediction rather than reporting it as an accomplished fact. The source, compiled line, and hover were rechecked; regeneration, compilation, verifier, and strict audit passed again.
 
 The short chapter's quotas produce conspicuous strings of near-translation, especially verses 1–2. Full natural spoken voice, independent native-language accuracy, gloss precision, theological meaning, and reader hover/rendering remain **pending**. Automated checks do not approve a release. No reader, Git, or deployment files were changed.
+
+## Editorial continuation, 1 December 2026
+
+- Rewove the three verses around the night servants' blessing, raised hands in the holy place, and the blessing from Zion by heaven and earth's Maker. The saved source's commands and benediction remain intact.
+- Regenerated 3/3 ordered verses and 30/30 hover glosses. Current reader verifier and strict structural audit pass, with one main-prose cue advisory. Independent language, full voice/meaning, hover/navigation, and rendering review remain pending; this is provisional.

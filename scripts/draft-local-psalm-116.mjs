@@ -37,12 +37,12 @@ const rows = [
     ['death of God people dey precious', 'the death of God’s people is precious'], ['àwọn ẹni mímọ́ tirẹ̀', 'his holy ones'], ['kostbar in seinen Augen', 'precious in his eyes'], ['yakar beeinei Adonai hamavetah lachasidav', 'precious in the LORD’s sight is the death of his faithful ones'], [['jam', 'God see faithful death precious', 'God sees the faithful one’s death as precious']]),
   row(`LORD, I am your servant—{{pcm}}. Yours, truly, {{he}}. My mother was your maidservant, {{yo}}. You loosed my bonds, {{de}}; {{jam}}.`,
     ['I be your servant', 'I am your servant'], ['ọmọ ìránṣẹ́bìnrin rẹ gan-an', 'child of your very own maidservant'], ['meine Fesseln hast du gelöst', 'you have loosened my bonds'], ['ani avdekha ben amatekha', 'I am your servant, son of your maidservant'], [['jam', 'yuh loose mi chains', 'you loosed my chains']]),
-  row(`I bring a thanksgiving offering, {{pcm}}. This gift, {{yo}}, is yours, {{he}}. I call your name aloud, {{de}}. My sacrifice carries {{es}}.`,
-    ['I bring thanks offering', 'I bring a thanksgiving offering'], ['ẹbọ ọpẹ́ sí ọ', 'an offering of thanks to you'], ['seinen Namen laut anrufen', 'call on his name aloud'], ['lekha ezbach zevach todah', 'to you I offer a sacrifice of thanks'], [['es', 'gratitud', 'gratitude']]),
+  row(`I bring a thanksgiving offering, {{pcm}}. This gift, {{yo}}, is yours, {{he}}. I call on your name, {{de}}. My sacrifice carries {{es}}.`,
+    ['I bring thanks offering', 'I bring a thanksgiving offering'], ['ẹbọ ọpẹ́ sí ọ', 'an offering of thanks to you'], ['den Namen des HERRN anrufen', 'call on the LORD’s name'], ['lekha ezbach zevach todah', 'to you I offer a sacrifice of thanks'], [['es', 'gratitud', 'gratitude']]),
   row(`Again I will keep my vows to the LORD, {{pcm}}. Your people will be there, {{yo}}. Before everyone, {{de}}; {{he}}. Yes, {{sw}}.`,
     ['I go keep my vow', 'I will keep my vow'], ['gbogbo àwọn ènìyàn rẹ̀', 'all his people'], ['vor allen Menschen erfüllen', 'fulfill before all people'], ['negdah na lechol amo', 'now before all his people'], [['sw', 'Nitazitimiza nadhiri zangu mbele yao', 'I will fulfill my vows before them']]),
-  row(`I'm standing inside Jerusalem, {{pcm}}. In the courts of the LORD's house, {{de}}. Here in your midst, {{yo}}. {{he}}—praise the LORD!`,
-    ['I dey inside Jerusalem now', 'I am inside Jerusalem now'], ['àárín ìlú Jerúsálẹ́mù gan-an', 'the very middle of Jerusalem'], ['in den Höfen seines Hauses', 'in the courts of his house'], ['Betokheki Yerushalayim halelu Yah', 'in your midst, Jerusalem; praise the LORD']),
+  row(`In the LORD's house courts, {{de}}, right in Jerusalem's heart, {{pcm}}, {{yo}}. {{he}}: praise the LORD!`,
+    ['for inside Jerusalem city', 'within the city of Jerusalem'], ['àárín ìlú Jerúsálẹ́mù gan-an', 'the very middle of Jerusalem'], ['in den Höfen seines Hauses', 'in the courts of his house'], ['Betokheki Yerushalayim halelu Yah', 'in your midst, Jerusalem; praise the LORD']),
 ];
 
 const voice = [
@@ -64,7 +64,7 @@ const voice = [
   `LORD, {{pcm}}—{{he}}. As {{yo}}, I still belong to you. And these bonds? {{de}}; {{jam}}.`,
   `{{pcm}}—{{yo}}. I'll call on the LORD's name as I bring {{es}} before you; {{de}}, {{he}}.`,
   `{{pcm}} again, now with {{yo}} looking on. {{he}}; {{de}}. {{sw}}.`,
-  `{{pcm}}—here, {{de}}, {{yo}}. {{he}}: Praise the LORD!`,
+  `In the LORD's house courts, {{de}}, right in Jerusalem's heart—{{pcm}}, {{yo}}. {{he}}: praise the LORD, y'all!`,
 ];
 if (voice.length !== rows.length) throw new Error('Psalm 116 voice length mismatch');
 for (let index = 0; index < rows.length; index++) rows[index].text = voice[index];

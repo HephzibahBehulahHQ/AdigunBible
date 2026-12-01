@@ -9,7 +9,7 @@ const paint = (text) => text.replace(word, (token) => `${token}${emoji(token)}`)
 const entry = (lang, phrase, meaning) => ({ lang, phrase, meaning });
 const rows = [
   {
-    text: `LORD, {{he}}; {{pcm}}. {{fr1}}, {{ig1}}—my heart stays low. {{yo}}, {{de}}—my eyes refuse the high seat. {{ha1}}, {{jam1}}. {{fr2}}, {{ig2}}, {{ha2}}, {{jam2}}—I do not reach for matters too great, {{es}}.`,
+    text: `LORD, my heart check is real: {{he}}, {{pcm}}, {{fr1}}, {{ig1}}, {{ha1}}. My eyes won't flex high: {{yo}}, {{de}}, {{jam1}}. And things beyond my reach? I won't chase them, no cap: {{fr2}}, {{ig2}}, {{ha2}}, {{jam2}}, {{es}}.`,
     switches: {
       he: entry('he', 'lo gava libi Adonai', 'my heart is not proud, LORD'),
       pcm: entry('pcm', 'my heart no dey proud', 'my heart is not proud'),
@@ -27,7 +27,7 @@ const rows = [
     },
   },
   {
-    text: `I have quieted my soul, {{he}}, {{pcm}}, {{de}}. Like {{yo}} {{fr}}, my soul rests. {{ig}}, {{ha}}, {{jam}}; {{sw}}—that is the calm I know.`,
+    text: `I've brought my soul down to quiet—{{he}}, {{pcm}}, {{de}}. Picture {{yo}} {{fr}}: that deep calm is where my soul rests, for real. {{ig}}, {{ha}}, {{jam}}; {{sw}}.`,
     switches: {
       he: entry('he', 'im lo shiviti vedomamti nafshi', 'surely I have calmed and quieted my soul'),
       pcm: entry('pcm', 'I don calm my soul', 'I have calmed my soul'),
@@ -41,7 +41,7 @@ const rows = [
     },
   },
   {
-    text: `Israel, {{he}}; {{pcm}} in {{yo}}. {{de}}, {{fr}}, {{ig}}, {{ha}}, {{jam}}—from now and forever, keep hoping in the LORD.`,
+    text: `Israel, lock your hope on the LORD: {{he}}, {{pcm}}, {{yo}}. From now to forever, keep holding that hope—{{de}}, {{fr}}, {{ig}}, {{ha}}, {{jam}}.`,
     switches: {
       he: entry('he', 'yachel Yisrael el Adonai', 'let Israel hope in the LORD'),
       pcm: entry('pcm', 'make Israel hope for God', 'let Israel hope in God'),

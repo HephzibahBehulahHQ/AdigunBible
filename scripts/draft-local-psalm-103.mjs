@@ -22,7 +22,7 @@ const rows = [
   row(`If he paid us back sin for sin, where would we be? {{pcm}}; {{yo}}. {{de}}—{{he}}. He has not treated us as our wrongs deserve, no cap. {{ig}}.`,
     ['God no pay us according to our sins','God does not repay us according to sins'], ['kò san án padà bí ẹ̀ṣẹ̀ wa ṣe yẹ','he did not repay us as our sins merit'], ['nicht nach unseren Sünden behandelt','not treated according to our sins'], ['lo khachataenu asah lanu velo kaavonoteinu gamal aleinu','he has not done to us according to our sins or repaid our iniquities'], [['ig','ọ naghị akwụ anyị ụgwọ dịka mmehie anyị','he does not repay us according to our sins']]),
   row(`See how far the sky sits above the earth? {{pcm}}; {{yo}}. {{de}}—{{he}}. His mercy towers that far over those who fear him, for real. {{ha}}.`,
-    ['sky high above earth mercy big for God fearers','sky high above earth; mercy great for those fearing God'], ['àánú rẹ̀ ga fún àwọn tó bẹ̀rù rẹ̀','his mercy is great for those who fear him'], ['so groß ist seine Gnade über Gottesfürchtigen','so great is his mercy over those fearing God'], ['ki khigvoah shamayim al haaretz gavar chasdo al yereav','as heaven is high above earth, his mercy is great toward those who fear him'], [['ha','jinƙansa ya fi tsawo ga masu tsoronsa','his mercy is great toward those who fear him']]),
+    ['sky high above earth mercy big for God fearers','sky high above earth; mercy great for those fearing God'], ['àánú rẹ̀ ga fún àwọn tó bẹ̀rù rẹ̀','his mercy is great for those who fear him'], ['so groß ist seine Gnade für alle, die ihn fürchten','so great is his mercy for all who fear him'], ['ki khigvoah shamayim al haaretz gavar chasdo al yereav','as heaven is high above earth, his mercy is great toward those who fear him'], [['ha','jinƙansa ya fi tsawo ga masu tsoronsa','his mercy is great toward those who fear him']]),
   row(`East to west—try to measure that gap, fam: {{pcm}}; {{yo}}. {{de}}—{{he}}. That far he has pushed our transgressions away from us. {{jam}}.`,
     ['God carry sins far like east from west','God carries sins far like east from west'], ['ó mú ẹ̀ṣẹ̀ wa jìnnà bí ìlà-oòrùn sí ìwọ̀-oòrùn','he removed our sins as far as east from west'], ['so weit entfernt er unsere Schuld','so far he removes our guilt'], ['kirchok mizrach mimaarav hirchik mimenu et peshaeinu','as far as east from west he removes our transgressions'], [['jam','Him move wi wrong far away','he moves our wrongs far away']]),
   row(`Like a father bending toward his children with compassion: {{pcm}}; {{yo}}. {{de}}—{{he}}. That is how the LORD cares for those who fear him, for real. {{fr}}.`,
@@ -48,10 +48,10 @@ const rows = [
 ];
 
 const voice = [
-  `Soul of mine, bless the Lord with everything in me—{{pcm}}; praise his holy name, {{yo}}. {{de}}; {{fr}}; {{es}}. {{he}}.`,
-  `Soul, bless the Lord again, and don't forget a single good thing he's done—{{pcm}}. {{yo}}; {{de}}; {{ig}}. {{he}}.`,
-  `He forgives all your wrongs, {{pcm}}, and heals all your diseases, {{yo}}. {{de}}; {{ha}}. {{he}}.`,
-  `He rescues your life from destruction, {{pcm}}, then crowns you with steadfast love and tender mercy, {{yo}}. {{de}}; {{jam}}. {{he}}.`,
+  `Soul of mine, put every part of me into blessing the LORD—{{pcm}}. Give his holy name your whole voice: {{yo}}, {{de}}, {{fr}}, {{es}}. {{he}}.`,
+  `Soul, keep blessing the LORD. Don't let even one of his gifts slip your mind—{{pcm}}, {{yo}}, {{de}}, {{ig}}. {{he}}.`,
+  `He pardons every one of your sins—{{pcm}}—and heals every disease that hits you, {{yo}}, {{de}}, {{ha}}. {{he}}.`,
+  `He pulls your life back from destruction—{{pcm}}, {{yo}}—then sets steadfast love and tender mercy on you like a crown: {{de}}, {{jam}}. {{he}}.`,
   `He fills your mouth with good things, {{pcm}}, until your youth feels renewed like an eagle's, {{yo}}. {{de}}; {{fr}}. {{he}}.`,
   `For every person under oppression, the Lord acts with righteousness and justice—{{pcm}}. {{yo}}; {{de}}; {{ig}}. {{he}}.`,
   `He showed Moses his ways, {{pcm}}; Israel's children saw his deeds, {{yo}}. {{de}}; {{ha}}. {{he}}.`,

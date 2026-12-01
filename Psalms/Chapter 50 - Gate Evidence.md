@@ -51,3 +51,10 @@ This evidence does not mark Psalm 50 editorially complete.
 - Rewove verse 2 once more so the Yoruba “from Zion, perfect beauty” phrase attaches to the spoken clause without treating “from Zion” as a name for Zion. Verse count, gloss matching, and strict audit remain clear.
 - The German switches in verses 15 and 23 now punctuate their clauses correctly, and the verse 22 warning no longer leaves the final rescue clause in a lowercase fragment. Regenerated 23 ordered verses and 115 matched glosses; strict structural audit passes. This is a targeted language edit, not a full native-language sign-off.
 - Replaced plain-English-looking Pidgin in verses 4, 17, and 23 with more distinct spoken Pidgin while preserving the summons, rejection of God's words, and thanksgiving promise. The chapter still passes the 23-verse, 115-gloss verifier and strict structural audit; independent Pidgin review remains pending.
+
+## Independent source and core-gloss follow-up, 1 December 2026
+
+- Compared all 23 saved source verses with the emoji-stripped active draft and reviewed the core-language phrases with their contextual glosses. Verse 21's German now explicitly lays the deeds out in order before the hearer. Verse 23's German now preserves God's first-person promise to show salvation.
+- Improved spoken Nigerian Pidgin in verse 3 (`E dey come, e no go keep quiet`) and verse 14 (`bring thanks come pay wetin you promise`), retaining the source's coming without silence, thanksgiving, and vow.
+- Regenerated Psalm 50 and compiled 23 ordered verses with 115 hover glosses. The reader-candidate verifier matched all 115 glosses and found 23 switches each for Yoruba, Pidgin, Hebrew, and German; the strict voice audit had zero hard failures and 16 main-prose cue advisories.
+- Independent native-language fluency, full theological/editorial voice approval, and actual mouse-hover and current-reader rendering checks remain pending. This pass does not mark the chapter final.

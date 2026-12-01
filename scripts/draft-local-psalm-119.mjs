@@ -174,7 +174,7 @@ const rows = [
   { text: `At night your name is still on my mind, LORD: {{pcm}}. {{yo}}; {{he}}—{{de}}. Darkness does not cancel my hold on your law. {{fr}}.`, sw: [
     ['pcm','I remember your name for night','I remember your name at night'], ['yo','mo rántí orúkọ rẹ ní òru','I remember your name in the night'], ['he','zakharti balaylah shimkha Adonai vaeshmerah toratekha','I remember your name at night, LORD, and keep your law'], ['de','auch nachts bewahre ich dein Gesetz','even at night I keep your law'], ['fr','la nuit je garde ta loi','at night I keep your law'],
   ] },
-  { text: `This is the portion I have, and I keep walking it: {{pcm}}. {{yo}}; {{he}}—{{de}}. I have held on to your precepts. {{ig}}.`, sw: [
+  { text: `This came to me because I held on to your precepts—{{pcm}}, {{yo}}, {{he}}, {{de}}, {{ig}}.`, sw: [
     ['pcm','dis one come because I keep your rules','this came because I kept your precepts'], ['yo','èyí jẹ́ tèmi nítorí mo pa ìlànà mọ́','this is mine because I kept the precepts'], ['he','zot haytah li ki pikkudeikha natzarti','this became mine because I kept your precepts'], ['de','weil ich deine Vorschriften bewahrt habe','because I kept your precepts'], ['ig','ọ bụ nke m nihi iwu gị','it is mine because of your command'],
   ] },
   // Heth — verses 57–64
@@ -312,7 +312,7 @@ const rows = [
   { text: `My teachers taught me, yet your testimonies keep giving me deeper understanding: {{pcm}}. {{yo}}; {{he}}—{{de}}. I sit with them and learn. {{fr}}.`, sw: [
     ['pcm','your testimonies teach me past my teachers','your testimonies teach me beyond my teachers'], ['yo','ẹ̀rí rẹ ń fún mi ní òye ju olùkọ́ mi lọ','your testimonies give me more insight than my teachers'], ['he','mikol melamdai hiskalti ki edotekha sichah li','I understand more than my teachers because your testimonies are my meditation'], ['de','ich denke über deine Zeugnisse nach','I meditate on your testimonies'], ['fr','tes témoignages nourrissent ma pensée','your testimonies nourish my thinking'],
   ] },
-  { text: `Even the elders don't have this understanding by age alone: {{pcm}}. {{yo}}; {{he}}—{{de}}. Keeping your precepts taught me. {{ig}}.`, sw: [
+  { text: `I have more insight than the elders, for real, because I keep your precepts—{{pcm}}, {{yo}}, {{he}}, {{de}}, {{ig}}.`, sw: [
     ['pcm','I understand past elders by keeping rules','I understand beyond elders by keeping the rules'], ['yo','mo lóye ju àwọn àgbà lọ nítorí ìlànà rẹ','I understand more than elders because of your precepts'], ['he','mizekenim etbonan ki pikkudeikha natzarti','I understand more than the elders because I keep your precepts'], ['de','ich bewahre deine Vorschriften treu','I keep your precepts faithfully'], ['ig','aghọtara m karịa ndị okenye','I understand more than the elders'],
   ] },
   { text: `Every evil road calls, but I pull my feet back: {{pcm}}. {{yo}}; {{he}}—{{de}}. I want to keep your word, God. {{ha}}.`, sw: [
@@ -379,7 +379,7 @@ const rows = [
   ] },
   // Ayin — verses 121–128
   { text: `I have done what is right and just, God: {{pcm}}; {{yo}}. {{he}}—{{de}}. Please don't leave me in my oppressors' grip. {{fr}}.`, sw: [
-    ['pcm','I do wetin right and fair','I have done what is right and fair'], ['yo','mo ṣe òdodo àti ìdájọ́ tó tọ́','I have done justice and righteousness'], ['he','asiti mishpat vatze dek bal tanicheni leoshkai','I have done justice and righteousness; do not leave me to my oppressors'], ['de','lass mich meinen Bedrückern nicht aus','do not abandon me to my oppressors'], ['fr','ne me livre pas à mes oppresseurs','do not hand me to my oppressors'],
+    ['pcm','I do wetin right and fair','I have done what is right and fair'], ['yo','mo ṣe òdodo àti ìdájọ́ tó tọ́','I have done justice and righteousness'], ['he','asiti mishpat vatze dek bal tanicheni leoshkai','I have done justice and righteousness; do not leave me to my oppressors'], ['de','überlass mich nicht meinen Bedrückern','do not abandon me to my oppressors'], ['fr','ne me livre pas à mes oppresseurs','do not hand me to my oppressors'],
   ] },
   { text: `Lord, stand as the pledge that things will go well for your servant: {{pcm}}; {{yo}}. {{he}}—{{de}}. Don't let the proud crush me. {{ig}}.`, sw: [
     ['pcm','stand for your servant make good come','stand surety for your servant for good'], ['yo','dúró fún ìránṣẹ́ rẹ fún rere','stand for your servant for good'], ['he','arov avdekha letov al yaashkuni zedim','be surety for your servant for good; let not the proud oppress me'], ['de','lass die Stolzen mich nicht bedrücken','do not let the proud oppress me'], ['ig','ekwela ka ndị nganga megbuo m','do not let the proud oppress me'],
@@ -481,7 +481,7 @@ const rows = [
   { text: `Lord, see this affliction and pull me out: {{pcm}}; {{yo}}. {{he}}—{{de}}. Your law has not left my memory. {{fr}}.`, sw: [
     ['pcm','see my trouble rescue me I remember law','see my trouble, rescue me; I remember your law'], ['yo','wo ìpọ́njú mi gbà mí mo rántí òfin rẹ','see my affliction, deliver me; I remember your law'], ['he','reeh onyi vechaltzeni ki toratekha lo shachakhti','see my affliction and deliver me, for I do not forget your law'], ['de','ich vergesse dein Gesetz nicht','I do not forget your law'], ['fr','délivre-moi de ma détresse','deliver me from my trouble'],
   ] },
-  { text: `God, take up my case and fight for me: {{pcm}}; {{yo}}. {{he}}—{{de}}. Your promise can rescue and revive me. {{ig}}.`, sw: [
+  { text: `God, step into my case and deliver me—{{pcm}}, {{yo}}, {{ig}}. Breathe life into me according to your word: {{he}}, {{de}}.`, sw: [
     ['pcm','fight my case save me give life','plead my cause, save me, give life'], ['yo','gbèjà mí gbà mí fún mi ní ìyè','defend me, deliver me, give me life'], ['he','rivah rivi ugealeni leimratekha chayeni','plead my cause and redeem me; revive me by your word'], ['de','belebe mich nach deinem Wort','revive me according to your word'], ['ig','gbaa m ikpe zọpụta m','plead my case and save me'],
   ] },
   { text: `Salvation stays far from the wicked: {{pcm}}; {{yo}}. {{he}}—{{de}}. They won't even seek your statutes; that's why. {{ha}}.`, sw: [

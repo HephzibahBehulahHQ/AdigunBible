@@ -1,14 +1,14 @@
 {
   "1": [
     [
-      "betzet Yisrael miMitzrayim beit Yaakov meam loez",
-      "when Israel left Egypt, Jacob’s house left a people of foreign speech",
-      "he"
-    ],
-    [
       "Israel comot from Egypt",
       "Israel came out of Egypt",
       "pcm"
+    ],
+    [
+      "Israël sortit de l Égypte",
+      "Israel left Egypt",
+      "fr"
     ],
     [
       "ilé Jákọ́bù tó jáde",
@@ -21,11 +21,6 @@
       "de"
     ],
     [
-      "Israël sortit de l Égypte",
-      "Israel left Egypt",
-      "fr"
-    ],
-    [
       "ụlọ Jekọb hapụrụ Ijipt",
       "Jacob’s house left Egypt",
       "ig"
@@ -34,14 +29,14 @@
       "salieron de un pueblo extranjero",
       "they left a foreign people",
       "es"
+    ],
+    [
+      "betzet Yisrael miMitzrayim beit Yaakov meam loez",
+      "when Israel left Egypt, Jacob’s house left a people of foreign speech",
+      "he"
     ]
   ],
   "2": [
-    [
-      "hayetah Yehudah lekodsho Yisrael mamshelotav",
-      "Judah became his sanctuary and Israel his dominion",
-      "he"
-    ],
     [
       "Judah become God holy place",
       "Judah became God’s holy place",
@@ -51,11 +46,6 @@
       "ibùjọ́sìn rẹ̀ ní Júdà",
       "his sanctuary in Judah",
       "yo"
-    ],
-    [
-      "Israel war sein Herrschaftsgebiet",
-      "Israel was his dominion",
-      "de"
     ],
     [
       "Juda devint son sanctuaire",
@@ -68,9 +58,19 @@
       "ig"
     ],
     [
+      "Israel war sein Herrschaftsgebiet",
+      "Israel was his dominion",
+      "de"
+    ],
+    [
       "Israeli ikawa utawala wake",
       "Israel became his dominion",
       "sw"
+    ],
+    [
+      "hayetah Yehudah lekodsho Yisrael mamshelotav",
+      "Judah became his sanctuary and Israel his dominion",
+      "he"
     ]
   ],
   "3": [
@@ -203,11 +203,6 @@
   ],
   "7": [
     [
-      "mipnei Adonai chuli aretz mipnei Eloah Yaakov",
-      "tremble, earth, before the Lord, before the God of Jacob",
-      "he"
-    ],
-    [
       "earth tremble for Lord",
       "earth, tremble before the LORD",
       "pcm"
@@ -218,11 +213,6 @@
       "yo"
     ],
     [
-      "vor dem Gott Jakobs",
-      "before the God of Jacob",
-      "de"
-    ],
-    [
       "ƙasa ta yi rawar jiki",
       "earth, tremble",
       "ha"
@@ -231,14 +221,19 @@
       "earth shake before di Lord",
       "earth shakes before the LORD",
       "jam"
+    ],
+    [
+      "vor dem Gott Jakobs",
+      "before the God of Jacob",
+      "de"
+    ],
+    [
+      "mipnei Adonai chuli aretz mipnei Eloah Yaakov",
+      "tremble, earth, before the Lord, before the God of Jacob",
+      "he"
     ]
   ],
   "8": [
-    [
-      "hahofkhi hatzur agam mayim chalamish lemayeno mayim",
-      "he turns rock to a pool and flint to a water spring",
-      "he"
-    ],
     [
       "rock turn pool water",
       "rock turned into a pool of water",
@@ -250,19 +245,24 @@
       "yo"
     ],
     [
-      "aus Feuerstein sprudelt Wasser",
-      "water springs from flint",
-      "de"
-    ],
-    [
       "dutse ya koma tafkin ruwa",
       "stone became a pool of water",
       "ha"
     ],
     [
+      "aus Feuerstein sprudelt Wasser",
+      "water springs from flint",
+      "de"
+    ],
+    [
       "stone turn to water spring",
       "stone turned into a spring of water",
       "jam"
+    ],
+    [
+      "hahofkhi hatzur agam mayim chalamish lemayeno mayim",
+      "he turns rock to a pool and flint to a water spring",
+      "he"
     ]
   ]
 }

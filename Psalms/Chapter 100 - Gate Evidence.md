@@ -13,3 +13,8 @@ Editorial pass (2026-11-29): read all 5 saved source verses against stripped dra
 Pronoun/source precision pass (2026-11-29): corrected third-person Yoruba possessive tone from `rẹ` to `rẹ̀` in verses 3, 4, 5; valid second-person forms were retained. Regenerated the chapter draft and compiled verse/gloss artifacts. Source verse count and order, compiler emoji/core-language checks, hover-token matching, and strict structural audit passed. This focused correction does not close native-language, full meaning, or visual rendering review; status remains provisional.
 
 Source-clause follow-up (2026-12-01): verse 3's English frame now explicitly says “we didn't make ourselves,” preserving the saved source's creator/creature contrast outside the Pidgin and Hebrew switches. Regenerated and compiled five ordered verses/42 glosses; reader-token matching and strict structural audit passed. Natural voice, language accuracy, independent full-meaning review, and visual hover/navigation/rendering remain pending; the chapter stays provisional.
+
+## Independent voice follow-up, 1 December 2026
+
+- Verse 1 now calls all lands into the joyful noise in a direct, conversational opening. Its source scope and existing switched phrases remain intact.
+- Regenerated 5/5 ordered verses and 42/42 matching glosses; current reader verifier and strict structural audit pass, with four main-prose cue advisories. Natural voice across the other verses, native-language and meaning review, live hover/navigation, and rendering remain pending.

@@ -2,7 +2,7 @@ import { writePsalmsDraft } from './draft-local-psalms-common.mjs';
 
 const rows = [
   { text: `God, I have no defense here: {{pcm}}. {{he}}; {{yo}}. {{de}}, {{fr}}—this rebellion needs erasing, all of it.`, sw: [
-    ['pcm','abeg show me your mercy','please show me your mercy'], ['yo','àánú rẹ pọ̀ ju ẹ̀ṣẹ̀ mi lọ','your compassion exceeds my sin'], ['de','tilg meine Übertretungen aus','blot out my transgressions'], ['he','chaneni Elohim kechasdekha kerov rachamekha','be gracious to me God according to your mercy and compassion'], ['fr','efface mes fautes par ta bonté','erase my faults through your kindness'],
+    ['pcm','abeg show me your mercy','please show me your mercy'], ['yo','àánú rẹ pọ̀ gidigidi','your mercy is abundant'], ['de','tilg meine Übertretungen aus','blot out my transgressions'], ['he','chaneni Elohim kechasdekha kerov rachamekha','be gracious to me God according to your mercy and compassion'], ['fr','efface mes fautes par ta bonté','erase my faults through your kindness'],
   ] },
   { text: `I can't scrub this off myself—{{pcm}}. {{yo}}; {{de}}. {{he}}—wash the wrong right out of me, God. {{ig}}.`, sw: [
     ['pcm','wash me well from wrong','wash me thoroughly from wrongdoing'], ['yo','wẹ̀ mí mọ́ kúrò nínú ẹ̀ṣẹ̀','wash me clean of sin'], ['de','reinige mich von meiner Schuld','cleanse me from my guilt'], ['he','harbeh kabbeseni meavoni umichatati tahareni','wash me much from my iniquity and cleanse me from my sin'], ['ig','sachapụ m mmehie m niile','wash away all my sin'],
@@ -10,7 +10,7 @@ const rows = [
   { text: `I know what I did; it isn't leaving my mind: {{pcm}}. {{yo}}; {{de}}, {{he}}. Every time I look up, that sin is still there. {{ha}}.`, sw: [
     ['pcm','I know wetin I do','I know what I did'], ['yo','ẹ̀ṣẹ̀ mi wà níwájú mi títí','my sin stays before me always'], ['de','meine Schuld steht mir ständig vor Augen','my guilt is always before my eyes'], ['he','ki feshaai ani eda vechatati negdi tamid','for I know my transgressions and my sin is always before me'], ['ha','na san laifina sosai','I know my wrongs well'],
   ] },
-  { text: `God, this evil happened in your sight: {{pcm}}. {{yo}}; {{de}}. {{he}}—when you speak and judge, you are right. {{jam}}.`, sw: [
+  { text: `God, I sinned against you, you alone, and did evil in your sight: {{pcm}}. {{yo}}; {{de}}. {{he}}—when you speak and judge, you are right. {{jam}}.`, sw: [
     ['pcm','na you I sin against','against you I have sinned'], ['yo','mo ṣe ibi ní ojú rẹ','I did evil in your sight'], ['de','du bist gerecht in deinem Urteil','you are righteous in your judgment'], ['he','lekha levadekha chatati vehara beeneikha asiti','against you alone I sinned and did evil in your sight'], ['jam','Yuh judgement stand right God','your judgment stands right God'],
   ] },
   { text: `This didn't begin yesterday: {{pcm}}. {{yo}}; {{de}}, {{he}}. Sin was already in my story before I took a breath. {{fr}}.`, sw: [
@@ -22,7 +22,7 @@ const rows = [
   { text: `God, use the hyssop and make me clean: {{pcm}}; {{yo}}. {{de}}—wash until even snow looks less white. {{he}}; {{ha}}.`, sw: [
     ['pcm','clean me with hyssop now','clean me with hyssop now'], ['yo','wẹ̀ mí kí n funfun ju yìnyín lọ','wash me so I am whiter than snow'], ['de','wasch mich weißer als Schnee','wash me whiter than snow'], ['he','techataeni beezov veetahar techabbeseni umisheleg albin','purge me with hyssop and I will be clean; wash me whiter than snow'], ['ha','ka tsarkake ni da hizzob','purify me with hyssop'],
   ] },
-  { text: `Let me hear joy again—{{pcm}}. Even {{yo}}; {{de}}. {{he}}. {{jam}}. Let the bones you broke finally rejoice.`, sw: [
+  { text: `God, let joy and gladness reach my ears again—{{pcm}}. Let the bones you crushed rejoice: {{yo}}; {{de}}. {{he}}. {{jam}}.`, sw: [
     ['pcm','make me hear happy sound','make me hear joyful sounds'], ['yo','egungun tí o fọ́ yọ̀','the bones you broke rejoice'], ['de','lass meine zerschlagenen Knochen jubeln','let my crushed bones rejoice'], ['he','tashmieni sason vesimchah tagelnah atzamot dikhita','make me hear joy and gladness; let the bones you crushed rejoice'], ['jam','Mek mi hear joy again','make me hear joy again'],
   ] },
   { text: `God, don't keep your eyes on my sins: {{pcm}}. {{yo}}; {{de}}, {{he}}—wipe every last wrong off the page. {{fr}}.`, sw: [
@@ -46,8 +46,8 @@ const rows = [
   { text: `Lord, open my lips; I can't force praise past this silence: {{pcm}}. {{yo}}; {{de}}. {{he}}—then my mouth will speak your praise. {{ha}}.`, sw: [
     ['pcm','open my lips for me','open my lips for me'], ['yo','ẹnu mi yóò kéde ìyìn rẹ','my mouth will declare your praise'], ['de','mein Mund verkündet dein Lob','my mouth proclaims your praise'], ['he','Adonai sefatai tiftach ufi yagid tehilatekha','Lord open my lips and my mouth will declare your praise'], ['ha','bakina zai bayyana yabonka','my mouth will declare your praise'],
   ] },
-  { text: `If a sacrifice would settle this, I'd bring one: {{pcm}}. But {{yo}}; {{de}}. {{he}}—a burnt offering doesn't delight you. {{jam}}.`, sw: [
-    ['pcm','I for bring am quick','I would bring it readily'], ['yo','ìwọ kò fẹ́ ẹbọ sísun','you do not desire burnt offerings'], ['de','an Brandopfern hast du keine Freude','you take no delight in burnt offerings'], ['he','ki lo tachpotz zevach veetenah olah lo tirtzeh','for you do not desire sacrifice or I would give; burnt offering you do not delight in'], ['jam','Yuh nuh want burnt offering','you do not want burnt offering'],
+  { text: `If you wanted sacrifice, I'd bring it, God: {{pcm}}. But {{yo}}; {{de}}. {{he}}—a burnt offering doesn't delight you. {{jam}}.`, sw: [
+    ['pcm','I for bring am','I would bring it'], ['yo','ìwọ kò fẹ́ ẹbọ sísun','you do not desire burnt offerings'], ['de','an Brandopfern hast du keine Freude','you take no delight in burnt offerings'], ['he','ki lo tachpotz zevach veetenah olah lo tirtzeh','for you do not desire sacrifice or I would give; burnt offering you do not delight in'], ['jam','Yuh nuh want burnt offering','you do not want burnt offering'],
   ] },
   { text: `God, here's what I can bring: {{pcm}}. {{yo}}—{{de}}; {{he}}. You won't turn away this broken, repentant heart. {{es}}.`, sw: [
     ['pcm','na my broken spirit be di offering','my broken spirit is the offering'], ['yo','ọkàn tí ó ronú pìwàdà','a heart that repents deeply'], ['de','ein zerbrochenes reumütiges Herz','a broken repentant heart'], ['he','zivchei Elohim ruach nishbarah lev nishbar venidkeh','God’s sacrifices are a broken spirit and a broken contrite heart'], ['es','no desprecias un corazón arrepentido','you do not despise a repentant heart'],

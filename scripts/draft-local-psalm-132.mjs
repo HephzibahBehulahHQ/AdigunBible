@@ -27,7 +27,7 @@ const rows = [
     ['no turn away your anointed', 'do not turn away your anointed'], ['nítorí Dáfídì ìránṣẹ́ rẹ', 'for the sake of your servant David'], ['weise deinen Gesalbten nicht ab', 'do not reject your anointed'], ['baavur David avdekha al tashev pnei meshichekha', 'for your servant David’s sake do not turn away the face of your anointed']),
   row(`The LORD swore truth to David, {{pcm}}, and will not turn back, {{he}}. “From your own body, {{yo}}, I will set one on your throne. {{de}}.”`,
     ['God swear true to David', 'God swore truthfully to David'], ['ọmọ láti inú rẹ gan', 'a child from your own body'], ['auf deinen Thron setzen', 'set upon your throne'], ['nishba Adonai leDavid emet lo yashuv mimenah', 'the LORD swore truth to David and will not turn from it']),
-  row(`“If {{pcm}} and honor {{yo}}, then {{de}}—their children too will sit on your throne forever.” {{he}}.`,
+  row(`“If {{pcm}} and keep {{yo}}, then {{de}}—their children too will sit on your throne forever.” {{he}}.`,
     ['your children keep my covenant', 'your children keep my covenant'], ['ẹ̀rí mi tí mo kọ́ wọn', 'my testimony that I teach them'], ['ihre Kinder sitzen ewig', 'their children sit forever'], ['im yishmeru vaneikha beriti veedoti zo alamdem', 'if your children keep my covenant and my testimony that I teach them']),
   row(`The LORD chose Zion, {{pcm}}; {{he}}—{{de}}. {{yo}} is what he desired.`,
     ['God choose Zion himself', 'God himself chose Zion'], ['ibùgbé tí ó fẹ́', 'the dwelling that he desired'], ['zu seiner Wohnung erwählt', 'chosen as his dwelling'], ['ki vachar Adonai beTziyon ivah lemoshav lo', 'for the LORD chose Zion and desired it as his dwelling']),

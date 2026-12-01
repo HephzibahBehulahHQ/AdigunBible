@@ -14,7 +14,7 @@ const rows = [
 ];
 
 const voice = [
-  `Every land, lift a joyful shout to the Lord—{{pcm}}! {{yo}}; {{de}}; {{fr}}; {{ig}}; {{ha}}; {{jam}}; {{es}}. {{he}}.`,
+  `Y'all across every land, make that joyful noise for the LORD—{{pcm}}! {{yo}}; {{de}}; {{fr}}; {{ig}}; {{ha}}; {{jam}}; {{es}}. {{he}}.`,
   `Serve the Lord with real joy, {{pcm}}; walk into his presence singing, {{yo}}. {{de}}; {{fr}}; {{ig}}; {{ha}}; {{jam}}. {{he}}.`,
   `Know this: the Lord is God. He made us; we didn't make ourselves—{{pcm}}. We are his people, the sheep in his pasture, {{yo}}. {{de}}; {{fr}}; {{ig}}; {{ha}}; {{jam}}. {{he}}.`,
   `Come through his gates giving thanks, {{pcm}}; come into his courts praising him, {{yo}}. Thank him and bless his name: {{de}}; {{fr}}; {{ig}}; {{ha}}; {{jam}}. {{he}}.`,

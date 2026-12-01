@@ -141,7 +141,7 @@ export default [
     ['ìrìn rẹ dé ibi mímọ́', 'your procession reached the sanctuary'],
     ['dein Zug ist sichtbar geworden', 'your procession became visible'],
     ['rau halikhoteikha Elohim malki', 'they saw your processions God my king']),
-  r(`First {{pcm}}; {{yo}}. {{de}}; {{he}}. Highkey, the music led the procession.`,
+  r(`First {{pcm}}; {{yo}}. {{de}}; {{he}}. Highkey, the singers opened the line and the players followed.`,
     ['singers dem go front', 'the singers go in front'],
     ['olùṣeré ohun èlò tẹ̀lé', 'the instrumentalists followed'],
     ['junge Frauen schlugen Tamburine', 'young women struck tambourines'],

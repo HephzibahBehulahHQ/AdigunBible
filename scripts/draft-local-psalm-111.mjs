@@ -28,16 +28,16 @@ const rows = [
 ];
 
 const voice = [
-  `Praise the Lord! With my whole heart I will thank him among the upright and the gathered people—{{pcm}}, {{yo}}, {{de}}, {{fr}}, {{es}}. {{he}}.`,
-  `The Lord's works are great; anyone who delights in them keeps searching them out, {{pcm}}, {{yo}}, {{de}}, {{fr}}, {{sw}}. {{he}}.`,
-  `His work carries honour and splendour, {{pcm}}, {{yo}}; his righteousness keeps standing forever, {{de}}, {{fr}}, {{ig}}. {{he}}.`,
-  `He has made his wonders unforgettable, {{pcm}}, {{yo}}; the Lord is gracious and full of compassion, {{de}}, {{fr}}, {{ig}}. {{he}}.`,
-  `He has given food to those who fear him, {{pcm}}, {{yo}}, and keeps his covenant in mind forever, {{de}}, {{ig}}, {{ha}}. {{he}}.`,
-  `He showed his people how powerful his works are, {{pcm}}, {{yo}}, so he could give them the nations' inheritance, {{de}}, {{ig}}, {{ha}}. {{he}}.`,
-  `The works of his hands are true and just, {{pcm}}, {{yo}}; every one of his commands is dependable, {{de}}, {{ha}}, {{jam}}. {{he}}.`,
-  `Those commands stand forever and ever, {{pcm}}, {{yo}}, made in truth and uprightness, {{de}}, {{ha}}, {{jam}}. {{he}}.`,
-  `He sent redemption to his people, {{pcm}}, {{yo}}, and established his covenant forever; his name is holy and worthy of awe, {{de}}, {{ha}}, {{jam}}. {{he}}.`,
-  `Wisdom starts with fear of the Lord, {{pcm}}, {{yo}}; those who carry out his commands have sound understanding, {{de}}. His praise endures forever, {{jam}}, {{ha}}. {{he}}.`,
+  `Praise the LORD! I'm bringing my whole heart into this, right there with the upright and the congregation—{{pcm}}, {{yo}}, {{de}}, {{fr}}, {{es}}. {{he}}.`,
+  `The LORD's works are massive; people who delight in them keep looking closer, {{pcm}}, {{yo}}, {{de}}, {{fr}}, {{sw}}. {{he}}.`,
+  `His work shines with honour and splendour—{{pcm}}, {{yo}}—and his righteousness has no expiry date: {{de}}, {{fr}}, {{ig}}. {{he}}.`,
+  `He made his wonders impossible to forget—{{pcm}}, {{yo}}—and the LORD overflows with grace and compassion: {{de}}, {{fr}}, {{ig}}. {{he}}.`,
+  `He fed the people who fear him—{{pcm}}, {{yo}}—and his covenant never slips his mind: {{de}}, {{ig}}, {{ha}}. {{he}}.`,
+  `He showed his people the full force of his works—{{pcm}}, {{yo}}—so he could give them the nations' inheritance: {{de}}, {{ig}}, {{ha}}. {{he}}.`,
+  `Everything his hands do is true and just—{{pcm}}, {{yo}}—and every command he gives can be trusted: {{de}}, {{ha}}, {{jam}}. {{he}}.`,
+  `Those commands are built to last forever—{{pcm}}, {{yo}}—carried out in truth and uprightness: {{de}}, {{ha}}, {{jam}}. {{he}}.`,
+  `He sent redemption to his people—{{pcm}}, {{yo}}—and set his covenant to stand forever. His name is holy and deserves deep awe: {{de}}, {{ha}}, {{jam}}. {{he}}.`,
+  `Reverence for the LORD is where wisdom starts—{{pcm}}, {{yo}}. Those who live his commands gain sound understanding, {{de}}; praise for him never runs out, {{jam}}, {{ha}}. {{he}}.`,
 ];
 for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
 

@@ -30,8 +30,8 @@ const rows = [
     ['my people bin listen to me','my people had listened to me'], ['rìn ní àwọn ọ̀nà mi','walked in my ways'], ['hätten sie auf mich gehört','if only they had listened to me'], ['lu ammi shomea li Yisrael bidrachai yehallechu','if my people listened to me and Israel walked in my ways'], [['jam','If only dem walk mi way','if only they walked in my way']]),
   row(`“Then {{pcm}}; {{yo}}. {{de}} as my hand moved—{{he}}. {{jam}}.”`,
     ['I go subdue dem enemies quick','I would subdue their enemies quickly'], ['èmi yóò yí ọwọ́ mi sí àwọn ọ̀tá wọn','I would turn my hand against their adversaries'], ['ich beuge ihre Gegner rasch','I quickly subdue their opponents'], ['kimat oyveihem achnia veal tzareihem ashiv yadi','I would quickly subdue their enemies and turn my hand on their adversaries'], [['jam','Mi turn hand pon foes','I turn my hand against enemies']]),
-  row(`“If Israel had listened, the LORD's haters {{pcm}}; {{yo}}. {{de}}—{{he}}. Their time would last, {{jam}}.”`,
-    ['dem wey hate LORD go cower','those who hate the LORD would cower'], ['ìtìjú wọn yóò pé títí láé','their disgrace would last forever'], ['ihre Demütigung wird ewig dauern','their humiliation would endure forever'], ['mesanei Adonai yekhachashu lo vihi itam leolam','the LORD’s haters would cower; their time of humiliation would endure'], [['jam','Dem shame go last forever','their shame would endure forever']]),
+  row(`May the LORD's haters cower: {{pcm}}! {{yo}}—{{de}}. {{he}}; {{jam}}.`,
+    ['Make dem wey hate di LORD cower before am','may those who hate the LORD cower before him'], ['kí ìtìjú wọn pẹ́ títí láé','may their disgrace last forever'], ['mögen sie auf ewig erniedrigt sein','may they be humiliated forever'], ['mesanei Adonai yekhachashu lo vihi itam leolam','may the LORD’s haters cower; may their time of humiliation endure forever'], [['jam','Mek dem shame last forever','may their shame last forever']]),
   row(`“And {{pcm}}—{{yo}}! {{de}}; {{he}}. I'd satisfy you fully; {{jam}}.”`,
     ['He for don feed dem best wheat','He would have fed them the finest wheat'], ['oyin láti inú àpáta','honey from the rock'], ['er hätte sie mit bestem Weizen genährt','he would have fed them the finest wheat'], ['vayaachilehu mechelev chittah umitzur devash asbi-ekha','he would have fed them the finest wheat and I would have satisfied you with honey from the rock'], [['jam','Honey come from di rock','honey comes from the rock']]),
 ];
@@ -51,7 +51,7 @@ const voice = [
   `“So {{pcm}}; they {{yo}}. {{de}}; {{he}}; {{ha}}; {{sw}}.”`,
   `“If only {{pcm}}! Israel, if only you had {{yo}}. {{de}}; {{he}}; {{jam}}.”`,
   `“Then {{pcm}}; my hand would turn on their adversaries: {{yo}}. {{de}}; {{he}}; {{jam}}.”`,
-  `“The LORD's haters—{{pcm}}. {{yo}}; {{de}}. {{he}}; {{jam}}.”`,
+  `May the LORD's haters cower: {{pcm}}! {{yo}}—{{de}}. {{he}}; {{jam}}.`,
   `“And {{pcm}}; {{de}}. {{yo}}? I'd have filled you up with it. {{he}}; {{jam}}.”`,
 ];
 for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
