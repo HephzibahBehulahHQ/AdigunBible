@@ -8,22 +8,22 @@ const rows = [
   { text: `Zion—{{yo}}—is beauty at full volume. God shines out from there, highkey: {{pcm}}. {{de}}; {{he}}, {{ig}}.`, sw: [
     ['yo','látinú Síónì ẹwà pípé','from Zion, perfection of beauty'], ['he','mi Tziyon mikhlal yofi','from Zion, perfection of beauty'], ['pcm','God dey shine bright','God shines brightly'], ['de','Gott strahlt aus Zion','God shines from Zion'], ['ig','ìhè si na Zaịọn pụta','light comes out of Zion'],
   ] },
-  { text: `Our God {{pcm}}—{{he}}. Fire devours before him: {{yo}}; around him {{de}}. {{ha}}. Even the air shakes with the storm.`, sw: [
+  { text: `Our God is coming—no silent mode, for real: {{pcm}}, {{he}}. Before him, fire devours: {{yo}}, {{ha}}; around him, the storm rages: {{de}}.`, sw: [
     ['pcm','dey come no keep quiet','is coming and will not stay silent'], ['he','Eloheinu yavo ve lo yecherash','our God comes and will not be silent'], ['yo','iná ń jó kíkankíkan níwájú rẹ̀','fire burns fiercely before him'], ['de','Sturm tobt rings um ihn','storm rages all around him'], ['ha','wuta tana gabansa','fire is before him'],
   ] },
-  { text: `He calls up to heaven and down to earth—{{he}}, {{yo}}—so that {{de}}. {{pcm}}; {{jam}}. His own people face the judgment.`, sw: [
+  { text: `He calls heaven above and earth below—{{he}}, {{yo}}, {{pcm}}—and the judgment lands on his own people, for real: {{de}}, {{jam}}.`, sw: [
     ['he',"yikra el hashamayim me'al",'he calls to the heavens above'], ['pcm','call heaven and earth together','calls heaven and earth together'], ['yo','pe ọ̀run àti ayé','call heaven and earth'], ['de','er richtet sein Volk','he judges his people'], ['jam','Him judge him own people','he judges his own people'],
   ] },
-  { text: `God commands, “{{yo}}—{{he}}. You made covenant with me by sacrifice; {{pcm}}. {{de}}; {{fr}}.”`, sw: [
+  { text: `God calls, “Bring my faithful ones here—{{yo}}, {{he}}—the ones who locked in covenant with me by sacrifice. {{pcm}}; {{de}}; {{fr}}.”`, sw: [
     ['pcm','bring my people wey make covenant','gather my people who made covenant'], ['yo','kó àwọn ènìyàn májẹ̀mú mi jọ','gather my covenant people'], ['he','isfu li chasidai koretei briti','gather to me my faithful ones who made my covenant'], ['de','versammelt mein Bundesvolk zu mir','gather my covenant people to me'], ['fr','rassemble mon peuple lié par alliance','gather my people bound by covenant'],
   ] },
   { text: `Heaven speaks up: {{yo}}; it {{pcm}}—{{de}}. {{he}}: God himself is Judge. {{ig}}. Selah.`, sw: [
     ['yo','ọ̀run kéde òdodo rẹ̀','the heavens declare his righteousness'], ['pcm','dey announce say God just','announce that God is just'], ['he','ki Elohim shofet hu','for God himself is judge'], ['de','der Himmel verkündet seine Gerechtigkeit','the heavens proclaim his righteousness'], ['ig','Chineke bụ onye ikpe','God is judge'],
   ] },
-  { text: `God says, “My people, hear me—{{he}}, {{yo}}. Israel, {{pcm}}; {{de}}. I am God, your God. {{ha}}.”`, sw: [
-    ['he',"shim'ah ammi va'adabberah Yisrael",'hear, my people; I will speak, O Israel'], ['yo','gbọ́ mi ìwọ Ísírẹ́lì','hear me, O Israel'], ['pcm','make una hear my own testimony','hear my own testimony'], ['de','ich bezeuge gegen dich','I testify against you'], ['ha','Ku ji ya mutanena','hear, O my people'],
+  { text: `God says, “My people, listen up—{{he}}, {{yo}}, {{ha}}. Israel, I testify against you: {{pcm}}, {{de}}. I am God, your God.”`, sw: [
+    ['he',"shim'ah ammi va'adabberah Yisrael",'hear, my people; I will speak, O Israel'], ['yo','gbọ́ mi ìwọ Ísírẹ́lì','hear me, O Israel'], ['pcm','I go testify against una','I will testify against you'], ['de','ich bezeuge gegen dich','I testify against you'], ['ha','Ku ji ya mutanena','hear, O my people'],
   ] },
-  { text: `“Your burnt offerings have stayed before me; {{de}}. My charge is not that you failed to bring them—{{pcm}}, {{yo}}, {{he}}. {{jam}}.”`, sw: [
+  { text: `“Your burnt offerings keep showing up before me—{{de}}. Let's be clear: I'm not calling you out over those sacrifices—{{pcm}}, {{yo}}, {{he}}, {{jam}}.”`, sw: [
     ['pcm','no be your sacrifice I dey blame','I am not rebuking you for your sacrifices'], ['yo','èmi kì í bá ọ wí nítorí ẹbọ','I do not rebuke you because of sacrifices'], ['de','deine Opfer stehen stets vor mir','your offerings are continually before me'], ['he','lo al zevacheikha ochichekha','I do not rebuke you for your sacrifices'], ['jam','Mi nah call yuh out fi yuh sacrifice dem','I am not rebuking you for your sacrifices'],
   ] },
   { text: `“{{he}}—{{pcm}}, {{yo}}. Nor a goat from your fold: {{de}}, {{fr}}. I need none of them.”`, sw: [

@@ -39,3 +39,9 @@ This evidence does not mark Psalm 50 editorially complete.
 - Regenerated and compiled all 23 ordered verses; the local reader-candidate verifier matched all 115 hover glosses and the strict voice audit found zero hard flags. Its main-prose cue advisories fell from 23 to 22.
 - The rest of Psalm 50 still needs the natural-weaving pass. Native-language, theological, live hover, navigation, and rendering review remain **pending**; this is not final chapter approval.
 - Verse 2 now keeps Zion's beauty and God's shining in a more conversational narration. The saved source, all 23 verse positions, 115 hover glosses, four core switches per verse, and strict structural audit still pass. Main-prose cue advisories are 21; spoken voice and native-language approval remain pending.
+
+## Editorial continuation, 1 December 2026 (verses 3–7)
+
+- Reworked the storm and fire in verse 3, the heaven/earth summons and judgment in verse 4, the covenant-by-sacrifice summons in verse 5, and God's testimony against Israel in verse 7. Verse 7 Pidgin now explicitly says God testifies against the people. Verse 6 was reviewed without a wording change.
+- Regenerated 23 ordered verses and 115 reader-matched glosses; strict structural audit remains clear. Main-prose cue advisories are 18. Full independent meaning, native-language, whole-verse voice, hover/navigation, and visual rendering checks remain pending.
+- Opened the aggregate local reader candidate in Chrome from the project folder. Psalms 50 rendered from verse 1 through verse 23; the chapter selector showed Psalms 50 of 150, the Next control opened Psalm 51, and the accessibility tree exposed meanings for the first verse's gloss groups. This checks local display and forward navigation for these chapters. Mouse-hover interaction, other chapters, native-language accuracy, and final editorial approval remain pending.
