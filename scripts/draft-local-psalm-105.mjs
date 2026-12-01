@@ -91,7 +91,7 @@ const rows = [
   row(`He {{pcm}}; {{yo}}. {{de}}—{{he}}.`,
     ['give dem other nations lands','gave them other nations’ lands'], ['wọ́n jogún iṣẹ́ àwọn ènìyàn','they inherited the peoples’ labor'], ['sie erbten die Arbeit anderer Völker','they inherited the work of other peoples'], ['vayitten lahem artsot goyim vaamal leummim yirashu','he gave them the nations’ lands and they inherited peoples’ labor']),
   row(`All this so they {{pcm}}; {{yo}}. {{de}}—{{he}}. Praise the Lord! {{es}}; {{sw}}.`,
-    ['keep his statutes well','keep his statutes faithfully'], ['pa òfin rẹ̀ mọ́ nígbà gbogbo','keep his laws at all times'], ['seine Gebote sollten sie bewahren','they should keep his commands'], ['baavur yishmeru chuqqav vetorotav yintsoru halelu Yah','so they would keep his statutes and observe his laws; praise the LORD'], [['es','guarden sus leyes siempre','may they keep his laws always'],['sw','sifa kwa Bwana milele','praise the LORD forever']]),
+    ['keep his statutes well','keep his statutes faithfully'], ['pa òfin rẹ̀ mọ́ nígbà gbogbo','keep his laws at all times'], ['seine Gebote sollten sie bewahren','they should keep his commands'], ['baavur yishmeru chuqqav vetorotav yintsoru halelu Yah','so they would keep his statutes and observe his laws; praise the LORD'], [['es','para guardar sus leyes','to keep his laws'],['sw','Msifuni Bwana','praise the LORD']]),
 ];
 
 // Rework the main prose across every verse; the switches remain embedded in the story.
@@ -140,7 +140,7 @@ const voice = [
   `Why all that care? God remembered his holy promise: {{pcm}}. Abraham his servant remained in that promise, {{yo}}—{{de}}, {{he}}.`,
   `He led his people out with joy: {{pcm}}. His chosen ones came out singing gladness, {{yo}}—{{de}}, {{he}}.`,
   `He gave them the lands of other nations: {{pcm}}. They inherited the work those peoples had done, {{yo}}—{{de}}, {{he}}.`,
-  `Here is the purpose, fam: keep his statutes and actually do his laws, {{pcm}}; {{yo}}. {{de}}—{{he}}. Praise the LORD! {{es}}; {{sw}}.`,
+  `Here is the purpose, fam: keep his statutes and actually do his laws, {{pcm}}, {{yo}}, {{es}}. {{de}}—{{he}}. Praise the LORD, {{sw}}!`,
 ];
 // Keep the historical actors and sequence explicit; avoid detached slang tags.
 voice[0] = `Thank the Lord and call on his name—{{pcm}}. Tell every people what he has done, {{yo}}; {{de}}; {{fr}}; {{ig}}; {{ha}}; {{jam}}. {{he}}.`;

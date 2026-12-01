@@ -28,16 +28,16 @@ const rows = [
 ];
 
 const voice = [
-  `Praise the Lord! Blessed is the person who fears him and takes real delight in his commands—{{pcm}}, {{yo}}, {{de}}, {{fr}}, {{ig}}, {{es}}. {{he}}.`,
-  `Their descendants will be mighty on earth, {{pcm}}, {{yo}}; the upright generation will be blessed, {{de}}, {{fr}}, {{ig}}, {{sw}}. {{he}}.`,
-  `Wealth and riches will fill his house, {{pcm}}, {{yo}}, and his righteousness will endure forever, {{de}}, {{fr}}, {{ig}}. {{he}}.`,
-  `Light rises in the dark for the upright, {{pcm}}, {{yo}}; he is gracious, compassionate, and righteous, {{de}}, {{fr}}, {{ig}}. {{he}}.`,
-  `A good person shows favour and lends, {{pcm}}, {{yo}}; he handles his affairs with sound judgment, {{de}}, {{ha}}. {{he}}.`,
-  `The righteous will not be shaken forever, {{pcm}}, {{yo}}; their memory will endure, {{de}}, {{ha}}. {{he}}.`,
-  `Bad news will not frighten him, {{pcm}}; his heart stands steady because he trusts the Lord, {{yo}}, {{de}}, {{ha}}, {{jam}}. {{he}}.`,
-  `His heart stays firm and unafraid, {{pcm}}, {{yo}}, until he sees the outcome he seeks concerning his enemies, {{de}}, {{ha}}, {{jam}}. {{he}}.`,
-  `He gives freely to the poor, {{pcm}}, {{yo}}; his righteousness lasts forever, and his horn rises in honour, {{de}}, {{jam}}, {{ha}}. {{he}}.`,
-  `The wicked see it and grieve, {{pcm}}; they gnash their teeth, {{yo}}, and melt away; their desire comes to nothing, {{de}}, {{jam}}, {{ha}}. {{he}}.`,
+  `Praise the LORD! The person who reveres him is blessed, and his commands are their joy, big time—{{pcm}}, {{yo}}, {{de}}, {{fr}}, {{ig}}, {{es}}. {{he}}.`,
+  `Their children grow strong across the earth—{{pcm}}, {{yo}}—and the upright generation lives under blessing: {{de}}, {{fr}}, {{ig}}, {{sw}}. {{he}}.`,
+  `Wealth and riches fill their home—{{pcm}}, {{yo}}—and their righteousness is built to last forever: {{de}}, {{fr}}, {{ig}}. {{he}}.`,
+  `For the upright, light cuts through darkness—{{pcm}}, {{yo}}—and this person shows grace, compassion, and righteousness: {{de}}, {{fr}}, {{ig}}. {{he}}.`,
+  `A good person opens their hand and lends—{{pcm}}, {{yo}}—then handles every matter with sound judgment: {{de}}, {{ha}}. {{he}}.`,
+  `The righteous stand so firm they won't be shaken—{{pcm}}, {{yo}}—and their name lives in memory forever: {{de}}, {{ha}}. {{he}}.`,
+  `Bad news lands, but fear doesn't take over—{{pcm}}. Their heart stays steady, trusting the LORD: {{yo}}, {{de}}, {{ha}}, {{jam}}. {{he}}.`,
+  `That steady heart stays fearless—{{pcm}}, {{yo}}—while they wait to see the outcome they long for against their enemies: {{de}}, {{ha}}, {{jam}}. {{he}}.`,
+  `They scatter gifts to the poor—{{pcm}}, {{yo}}—and their righteousness endures; their horn rises in honour: {{de}}, {{jam}}, {{ha}}. {{he}}.`,
+  `The wicked see it and ache with grief—{{pcm}}; teeth grind, {{yo}}, they melt away, and even their desire evaporates: {{de}}, {{jam}}, {{ha}}. {{he}}.`,
 ];
 for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
 

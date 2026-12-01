@@ -5,7 +5,7 @@ const row = (text, pcm, yo, de, he, extra = []) => ({
   sw: [['pcm', ...pcm], ['yo', ...yo], ['de', ...de], ['he', ...he], ...extra],
 });
 const rows = [
-  row(`{{pcm}} toward {{yo}}—the hills fill my view. {{he}}; {{de}}? {{fr}}, {{ig}}—I search those hills for {{es}}.`,
+  row(`{{pcm}} toward {{yo}}—the hills fill my view. {{he}}; {{de}}? {{fr}}, {{ig}}—so where will {{es}} come from?`,
     ['I lift my eyes', 'I lift my eyes'], ['àwọn òkè tí mo rí', 'the hills that I see'], ['woher kommt meine Hilfe', 'where does my help come from'], ['esa einai el heharim meayin yavo ezri', 'I lift my eyes to the hills; where will my help come from'], [['fr', 'les montagnes', 'the hills'], ['ig', 'ugwu', 'hills'], ['es', 'ayuda', 'help']]),
   row(`{{pcm}}—my help has a name: the LORD, {{yo}}. {{he}}; {{de}}—he made heaven and earth. {{fr}}, {{ig}}, {{sw}}—he is the source.`,
     ['my help come from God', 'my help comes from God'], ['Olúwa tó ń ràn mí', 'the LORD who helps me'], ['Himmel und Erde geschaffen hat', 'made heaven and earth'], ['ezri meim Adonai oseh shamayim vaaretz', 'my help comes from the LORD, maker of heaven and earth'], [['fr', 'secours', 'help'], ['ig', 'enyemaka', 'help'], ['sw', 'msaada', 'help']]),

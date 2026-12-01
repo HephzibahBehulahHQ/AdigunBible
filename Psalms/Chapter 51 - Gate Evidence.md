@@ -27,3 +27,14 @@ Status: **provisional draft; editorial and visual gates pending**. Source: exist
 
 - Read all 19 source verses against emoji-stripped draft prose. Revised several repetitive English tails, kept the verse 13 promise to teach wrongdoers rather than merely having the ability, and retained the explicit bull offerings in verse 19. The prayer's repentance and request for mercy remain solemn.
 - Regenerated and compiled 19 ordered verses with 94 matched hover glosses; reader-candidate verifier and strict voice audit passed with zero hard flags and 19 voice-cue advisories. Repeated translated clauses still make full spoken voice **pending**. Bloodguilt, the willing spirit, native-language precision, contextual glosses, and current visual hover/rendering remain **pending**. This does not approve the chapter for final release.
+
+## Narration pass, 1 December 2026
+
+- Revised the English narration across all 19 verses against the saved source, keeping confession, divine judgment, cleansing, willing spirit, bloodguilt, broken heart, Zion, and the final bull offerings in order. The four core switches and their glosses remain in each verse; repeated multilingual restatement still needs an independent spoken-voice review.
+- Regenerated 19/19 verses and 94 glosses. The compiler, source-order/gloss matcher (94/94), and strict structural audit pass; the heuristic still flags 19 verses without an explicit main-prose voice cue. Native-language, full theological, current-reader, hover, and visual review remain pending. No final release approval.
+
+## Independent source and gloss pass, 1 December 2026
+
+- Compared all 19 saved source verses in order with the emoji-stripped draft and all 94 switched phrases/contextual glosses. Verse 4 now states the source's "against you alone" confession in the English narration; verse 8 restores a single clear plea for joy and the crushed bones' rejoicing; verse 16 says God does not desire sacrifice without implying that an offering would settle guilt. Its Pidgin phrase and gloss now omit the unsupported urgency. Verse 1's Yoruba phrase/gloss now express abundant mercy without comparing it to sin.
+- Regenerated and compiled 19/19 verses and 94/94 reader-matched glosses. The candidate verifier passed ordered-source, structural language quota, emoji/gloss matching and inline-script checks. Strict audit passed with zero hard flags but still reports 19 main-prose voice-cue advisories.
+- Final approval remains pending: independent native-language checks, deeper full-verse spoken Gen Z voice and bloodguilt/willing-spirit meaning review, and visual reader/navigation/hover rendering. No final release approval claimed.

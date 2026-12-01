@@ -51,7 +51,8 @@ for (const { code, book, chapter } of targets) {
   };
   const inputHash = createHash('sha256');
   for (const [index, file] of inputPaths.entries()) {
-    inputHash.update(file).update('\0').update(inputBytes[index]).update('\0');
+    inputHash.update(file).update('\0')
+      .update(inputBytes[index].toString('utf8').replace(/\r\n/gu, '\n')).update('\0');
   }
   const item = {
     book: code, chapter, verses: verses.length,
@@ -64,7 +65,8 @@ for (const { code, book, chapter } of targets) {
   else manifest.chapters[at] = item;
 }
 
-manifest.authorization += ' Owner directed an aggregate refresh of local Psalm revisions on 2026-11-29.';
+const refreshAuthorization = 'Owner directed an aggregate refresh of local Psalm revisions on 2026-11-29.';
+manifest.authorization = `${manifest.authorization.replaceAll(refreshAuthorization, '').replace(/\s+/gu, ' ').trim()} ${refreshAuthorization}`;
 const candidate = html.replace(match[0], `const ownerBatchChapters=${JSON.stringify(chapters)};`);
 const scriptTags = /<script\b([^>]*)>/giu;
 const lower = candidate.toLowerCase();

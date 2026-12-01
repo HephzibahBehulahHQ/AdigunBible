@@ -14,7 +14,10 @@ if (manifest.status !== 'provisional_owner_authorized' ||
   throw new Error('Owner-authorized provisional status and pending checks are required');
 }
 const start = reader.indexOf('const ownerBatchChapters=');
-const end = reader.indexOf(';\nconst johnChapters=', start);
+const end = [
+  reader.indexOf(';\nconst johnChapters=', start),
+  reader.indexOf(';\r\nconst johnChapters=', start),
+].find(index => index >= 0) ?? -1;
 if (start < 0 || end < 0) throw new Error('Owner batch chapter data is missing from reader');
 const chapters = JSON.parse(reader.slice(start + 'const ownerBatchChapters='.length, end));
 const folders = {
@@ -74,7 +77,8 @@ for (const item of manifest.chapters) {
   if (!readBaseline) {
     const inputHash = createHash('sha256');
     for (const file of inputPaths) {
-      inputHash.update(file).update('\0').update(readFileSync(file)).update('\0');
+      inputHash.update(file).update('\0')
+        .update(readFileSync(file, 'utf8').replace(/\r\n/gu, '\n')).update('\0');
     }
     if (inputHash.digest('hex') !== item.inputSha256) {
       throw new Error(`${id}: local draft changed after candidate build`);

@@ -8,7 +8,7 @@ const paint = (text) => text.replace(word, (token) => `${token}${emoji(token)}`)
 const entry = (lang, phrase, meaning) => ({ lang, phrase, meaning });
 const rows = [
   {
-    text: `Look, {{he}}—{{pcm}}! {{yo}}—you who {{de}}, bless the LORD as you stand in his house by night. {{fr}}, {{ig}}, {{ha}}, {{jam}}, {{es}}.`,
+    text: `Look, y'all serving and standing in the LORD's house through the night—{{yo}}, {{de}}, {{fr}}, {{ig}}, {{ha}}, {{jam}}—this call is for you: bless the LORD, {{he}}, {{pcm}}, {{es}}.`,
     switches: {
       he: entry('he', 'hinneh barakhu et Adonai', 'look, bless the LORD'),
       pcm: entry('pcm', 'all God servants praise am', 'all God’s servants praise him'),
@@ -22,7 +22,7 @@ const rows = [
     },
   },
   {
-    text: `In {{yo}}, {{pcm}}—{{de}}. {{he}}—bless the LORD there. {{fr1}}, {{ig1}}, {{ha1}}, {{jam1}}; {{fr2}}, {{ig2}}, {{ha2}}, {{jam2}}, {{sw}}.`,
+    text: `Hands up in God's holy place—{{yo}}, {{fr2}}, {{ig2}}, {{ha2}}, {{jam2}}. Lift them high, {{pcm}}, {{de}}, {{fr1}}, {{ig1}}, {{ha1}}, {{jam1}}; bless the LORD, {{he}}, {{sw}}.`,
     switches: {
       he: entry('he', 'seu yedeikhem kodesh uvarekhu et Adonai', 'lift your hands in the holy place and bless the LORD'),
       pcm: entry('pcm', 'raise una hands for worship', 'raise your hands in worship'),
@@ -40,7 +40,7 @@ const rows = [
     },
   },
   {
-    text: `May the LORD bless you from Zion, {{pcm}}; {{yo}}. {{he}}—he made heaven and earth, {{de}}. {{fr}}, {{ig}}, {{ha}}, {{jam}}.`,
+    text: `May the LORD bless you from Zion—{{pcm}}, {{yo}}, {{jam}}. He's the Maker of heaven and earth, for real: {{he}}, {{de}}, {{fr}}, {{ig}}, {{ha}}.`,
     switches: {
       he: entry('he', 'yevarekhekha Adonai miTziyon oseh shamayim vaaretz', 'may the LORD bless you from Zion, maker of heaven and earth'),
       pcm: entry('pcm', 'make God bless you well', 'may God bless you richly'),

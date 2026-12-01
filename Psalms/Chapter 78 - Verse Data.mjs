@@ -321,7 +321,7 @@ export default [
     ['àgọ́ rẹ̀ wà láàárín ènìyàn', 'his tent had been among people'],
     ['seine Wohnung wurde verlassen', 'his dwelling was abandoned'],
     ['vayitosh mishkan Shilo ohel', 'he forsook the tabernacle of Shiloh the tent']),
-  r(`He {{pcm}} into captivity; {{yo}}. {{de}}; {{he}}. No cap, the visible sign of his glory was seized.`,
+  r(`He {{pcm}} into captivity; {{yo}}. {{de}}; {{he}}. No cap, God let his glory fall into enemy hands.`,
     ['hand his strength over', 'handed his strength over'],
     ['ògo rẹ̀ dé ọwọ́ ọ̀tá', 'his glory reached enemy hands'],
     ['seine Herrlichkeit fiel Feinden zu', 'his glory fell to enemies'],

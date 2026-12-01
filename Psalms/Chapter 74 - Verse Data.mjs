@@ -99,7 +99,7 @@ export default [
   r(`The day {{pcm}}; {{yo}}. {{de}}; {{he}}. For real, you prepared the light and the sun.`,
     ['belong to you God', 'belongs to you God'],
     ['òru náà jẹ́ tirẹ̀', 'the night also belongs to you'],
-    ['du schufst Licht und Sonne', 'you made light and sun'],
+    ['du hast Licht und Sonne bereitet', 'you prepared light and sun'],
     ['lekha yom af lekha laylah', 'to you is day also to you is night']),
   r(`You {{pcm}} for the earth; {{yo}}. {{de}}; {{he}}. No cap, summer and winter are your making.`,
     ['set all di boundaries', 'set all the boundaries'],

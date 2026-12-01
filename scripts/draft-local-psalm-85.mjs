@@ -43,7 +43,7 @@ const voice = [
   `Look: {{pcm}} and {{yo}}. Even righteousness and peace meet like this—{{de}}, {{he}}, {{ha}}, {{jam}}.`,
   `{{pcm}} while righteousness {{yo}}. Earth below, heaven above—{{de}}, {{he}}, {{jam}}, {{sw}}.`,
   `Yes, {{pcm}} and our land {{yo}}. {{de}}; {{he}}, {{jam}}.`,
-  `Righteousness leads: {{pcm}}. It lays the road for his steps—{{yo}}, {{de}}, {{he}}, {{jam}}.`,
+  `Righteousness leads: {{pcm}}. It sets us on the path of his steps—{{yo}}, {{de}}, {{he}}, {{jam}}.`,
 ];
 for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
 

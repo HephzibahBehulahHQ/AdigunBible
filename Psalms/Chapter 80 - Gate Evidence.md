@@ -16,3 +16,9 @@ Status: **draft; editorial quality gate not passed**. Independent voice, meaning
 - Checked contextual Yoruba possessives. Verses 2, 3, 4, 7, and 19 use `rẹ` for “your”; third-person vine `rẹ̀` remains in verses 9–11, 15–16. Verse 17 was recast to “whom you strengthened.” Recompiled contextual hover glosses from verse data.
 - Regenerated 19/19 ordered verses and 94/94 reader-matched glosses. Reader-candidate verifier passes. Strict audit has no hard failures, but flags all 19 main clauses for lack of a fixed voice cue; this cue count is advisory and does not establish voice quality.
 - Final native-language, whole-verse voice, theological, hover interaction, navigation, and visual rendering checks remain pending. No release approval recorded.
+
+## Local follow-up, 1 December 2026
+
+- Verse 17's Pidgin now says the man is **at your right hand**, avoiding the modern “right hand man” expression. It retains the separate “son of man” phrase and asks that God's hand be on him, without imposing an interpretation.
+- Regenerated the working and compiled drafts from verse data. Verified 19/19 ordered verses, 94/94 reader-matched glosses, four core-language words in each verse, chapter language totals, and module syntax. Strict voice audit has no hard failures but advises review of all 19 verses for missing fixed main-prose cues. This is a heuristic, not a whole-verse voice judgment.
+- Native-language/meaning review and actual hover, navigation, and visual rendering checks remain pending. This remains a draft, not final chapter approval.

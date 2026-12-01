@@ -11,19 +11,19 @@
       "pcm"
     ],
     [
-      "láti ìlà oòrùn títí dé ìwọ̀ oòrùn",
-      "from sunrise to sunset",
+      "la terre entière",
+      "the whole earth",
+      "fr"
+    ],
+    [
+      "ibi tí oòrùn ti ń yọ",
+      "where the sun rises",
       "yo"
     ],
     [
-      "vom Sonnenaufgang bis zum Sonnenuntergang",
-      "from sunrise to sunset",
+      "bis die Sonne untergeht",
+      "until the sun sets",
       "de"
-    ],
-    [
-      "du levant au couchant",
-      "from sunrise to sunset",
-      "fr"
     ]
   ],
   "2": [
@@ -55,8 +55,8 @@
   ],
   "3": [
     [
-      "dey come no keep quiet",
-      "is coming and will not stay silent",
+      "E dey come, e no go keep quiet",
+      "he is coming and will not stay silent",
       "pcm"
     ],
     [
@@ -70,14 +70,14 @@
       "yo"
     ],
     [
-      "Sturm tobt rings um ihn",
-      "storm rages all around him",
-      "de"
-    ],
-    [
       "wuta tana gabansa",
       "fire is before him",
       "ha"
+    ],
+    [
+      "Sturm tobt rings um ihn",
+      "storm rages all around him",
+      "de"
     ]
   ],
   "4": [
@@ -92,14 +92,14 @@
       "yo"
     ],
     [
+      "e go call heaven and earth together",
+      "he will call heaven and earth together",
+      "pcm"
+    ],
+    [
       "er richtet sein Volk",
       "he judges his people",
       "de"
-    ],
-    [
-      "call heaven and earth together",
-      "calls heaven and earth together",
-      "pcm"
     ],
     [
       "Him judge him own people",
@@ -119,7 +119,7 @@
       "he"
     ],
     [
-      "bring my people wey make covenant",
+      "Bring my people wey make covenant",
       "gather my people who made covenant",
       "pcm"
     ],
@@ -173,19 +173,19 @@
       "yo"
     ],
     [
-      "make una hear my own testimony",
-      "hear my own testimony",
+      "Ku ji ya mutanena",
+      "hear, O my people",
+      "ha"
+    ],
+    [
+      "I go testify against una",
+      "I will testify against you",
       "pcm"
     ],
     [
       "ich bezeuge gegen dich",
       "I testify against you",
       "de"
-    ],
-    [
-      "Ku ji ya mutanena",
-      "hear, O my people",
-      "ha"
     ]
   ],
   "8": [
@@ -367,8 +367,8 @@
       "de"
     ],
     [
-      "bring thanks come fulfill your vow",
-      "bring thanksgiving and fulfill your vow",
+      "bring thanks come pay wetin you promise",
+      "bring thanksgiving and fulfill what you promised",
       "pcm"
     ],
     [
@@ -399,7 +399,7 @@
       "he"
     ],
     [
-      "ich rette dich dann ehrst du mich",
+      "ich rette dich, dann ehrst du mich",
       "I rescue you, then you honor me",
       "de"
     ]
@@ -443,8 +443,8 @@
       "yo"
     ],
     [
-      "you throw my words behind you",
-      "you cast my words behind you",
+      "you don throw my words for your back",
+      "you have cast my words behind you",
       "pcm"
     ],
     [
@@ -561,8 +561,8 @@
       "fr"
     ],
     [
-      "ich stelle dir alles vor Augen",
-      "I set everything before your eyes",
+      "ich lege dir deine Taten der Reihe nach vor Augen",
+      "I lay your deeds in order before your eyes",
       "de"
     ]
   ],
@@ -583,20 +583,20 @@
       "yo"
     ],
     [
-      "make una think well before I tear una",
+      "Make una think well before I tear una",
       "consider carefully before I tear you apart",
       "pcm"
     ],
     [
-      "niemand wird euch dann retten",
+      "Niemand wird euch dann retten",
       "no one will then rescue you",
       "de"
     ]
   ],
   "23": [
     [
-      "when you bring thanks you honor me",
-      "when you bring thanks you honor me",
+      "wen you bring thanks you dey honor me",
+      "when you bring thanks, you honor me",
       "pcm"
     ],
     [
@@ -610,8 +610,8 @@
       "ha"
     ],
     [
-      "wer seinen Weg ordnet sieht Rettung",
-      "whoever orders their way sees salvation",
+      "Wer seinen Weg ordnet, dem zeige ich Gottes Heil",
+      "whoever sets their way right, I will show them God’s salvation",
       "de"
     ],
     [

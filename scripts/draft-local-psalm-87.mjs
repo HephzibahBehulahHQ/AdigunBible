@@ -19,7 +19,7 @@ const rows = [
 ];
 
 const voice = [
-  `{{pcm}}; {{yo}}, {{de}}—{{he}}, {{fr}}, {{ig}}, {{ha}}.`,
+  `His foundation? {{pcm}}—{{yo}}. Those holy mountains are where it stands, for real: {{de}}, {{he}}, {{fr}}, {{ig}}, {{ha}}.`,
   `The LORD {{pcm}}—more than every dwelling of Jacob, {{yo}}. {{de}}—{{he}}, {{fr}}, {{ig}}, {{jam}}.`,
   `City of God, what people say of you is glorious: {{pcm}}, {{yo}}, {{de}}—{{he}}. Selah. {{fr}}, {{ha}}, {{jam}}, {{es}}.`,
   `{{pcm}} to those who know me; look: {{de}}. “This one was born there”—{{yo}}, {{he}}, {{fr}}, {{ig}}, {{ha}}, {{jam}}.`,

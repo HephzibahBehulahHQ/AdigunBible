@@ -3,7 +3,7 @@ const r = (text, pcm, yo, de, he, ...other) => [text,
   ['pcm', ...pcm], ['yo', ...yo], ['de', ...de], ['he', ...he], ...other];
 
 export default [
-  r(`God, foreign nations {{pcm}}. Hold up—their feet are in your inheritance, {{he}}, and {{yo}}. Jerusalem? {{de}}; the city is rubble. {{fr}}. {{ig}}.`,
+  r(`God, foreign nations {{pcm}}. Your inheritance is under their feet, {{he}}, and {{yo}}. Jerusalem? {{de}}; the city is rubble. {{fr}}. {{ig}}.`,
     ['enter land wey be yours', 'entered the land that is yours'],
     ['tẹ́ńpìlì mímọ́ rẹ ti bàjẹ́', 'your holy temple has been defiled'],
     ['Jerusalem liegt in Trümmern', 'Jerusalem lies in ruins'],
@@ -65,7 +65,7 @@ export default [
     ['deine Rettung komme zu uns', 'let your rescue come to us'],
     ['ozrenu Elohei yisheinu al devar', 'help us God of our salvation for the sake'],
     ['es', 'perdona nuestros pecados por tu nombre', 'forgive our sins for your name']),
-  r(`Why let the nations ask, “{{pcm}}?”—{{he}}? Let us see you answer the blood of your servants: {{yo}}, {{de}}. For real, make your justice visible among those nations. {{sw}}.`,
+  r(`Why let the nations ask, “{{pcm}}?”—{{he}}? Let us see you avenge your servants' shed blood: {{yo}}, {{de}}. Let those nations know it was you. {{sw}}.`,
     ['where their God dey', 'where is their God'],
     ['ìdájọ́ ẹ̀jẹ̀ hàn gbangba', 'judgment for bloodshed becomes visible'],
     ['die Vergeltung werde sichtbar', 'let the requital become visible'],

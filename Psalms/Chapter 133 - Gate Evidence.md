@@ -7,3 +7,8 @@ Source: saved local `Chapter 133.txt`, 3 ordered verses. The draft keeps the goo
 All three source verses were read against the emoji-stripped draft in order. The bespoke script was revised to remove metatext and fixed slang from the unity/oil/dew comparisons, and verse 2's oil switches now follow the source's head → Aaron's beard → garment hem order. `node --check`, generation, and compilation passed with 3 verses and 30 hover glosses. `verify-local-psalms-106-to-150.mjs 133` matched all verse numbers, glosses, per-verse core-language words, four chapter switches each in French, Igbo, Hausa, and Jamaican Patois, plus Spanish and Swahili. The strict voice heuristic found zero hard flags and three fixed-cue advisories.
 
 Switch density remains high and several translated image phrases echo each other. Full natural spoken voice, independent oil/dew contextual interpretation, native-language accuracy, gloss precision, and reader hover/rendering remain **pending**. Automated checks do not approve a release. No reader, Git, or deployment files were changed.
+
+## Editorial continuation, 1 December 2026
+
+- Rewove the three verses into a more conversational unity → Aaron's oil (head, beard, garment) → Hermon/Zion dew → enduring blessing sequence. All saved-source images and their order remain explicit.
+- Regenerated 3/3 ordered verses and 30/30 matched glosses; current reader verifier and strict structural audit pass. Two main-prose cue advisories remain. Repetition and native-language, complete voice/meaning, hover/navigation, and rendering checks are still pending; this is provisional.

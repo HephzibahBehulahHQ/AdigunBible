@@ -47,7 +47,7 @@ const voice = [
   `They say, “{{pcm}} as a nation, {{yo}}!” {{de}}—{{he}}, {{fr}}, {{ig}}, {{ha}}, {{jam}}.`,
   `{{pcm}}; they're joined in a pact against you—{{yo}}, {{de}}, {{he}}, {{es}}.`,
   `Their camps gather: {{pcm}}; {{yo}} with {{de}}—{{he}}.`,
-  `{{pcm}}; {{yo}}; {{de}}—{{he}}.`,
+  `Gebal is in; Ammon and Amalek are in; so are the Philistines with Tyre's people—{{pcm}}, {{yo}}, {{de}}, {{he}}.`,
   `{{pcm}}; Lot's children get help—{{yo}}, {{de}}, {{he}}. Selah.`,
   `God, {{pcm}}—{{yo}}; {{de}}. {{he}}; {{sw}}.`,
   `{{pcm}}; like dung across the ground they lay—{{yo}}, {{de}}, {{he}}.`,
