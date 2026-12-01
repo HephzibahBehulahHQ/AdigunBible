@@ -51,7 +51,8 @@ for (const { code, book, chapter } of targets) {
   };
   const inputHash = createHash('sha256');
   for (const [index, file] of inputPaths.entries()) {
-    inputHash.update(file).update('\0').update(inputBytes[index]).update('\0');
+    inputHash.update(file).update('\0')
+      .update(inputBytes[index].toString('utf8').replace(/\r\n/gu, '\n')).update('\0');
   }
   const item = {
     book: code, chapter, verses: verses.length,

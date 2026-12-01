@@ -2,10 +2,10 @@ import { writePsalmsDraft } from './draft-local-psalms-common.mjs';
 
 // Each row follows the saved Psalm 50 source. God speaks directly in verses 7–23.
 const rows = [
-  { text: `Hear the Mighty One: {{he}}. His voice reaches the whole earth—{{pcm}}—{{yo}}; {{de}}, {{fr}}.`, sw: [
-    ['he','El Elohim Adonai dibber','the Mighty One, God, the LORD has spoken'], ['pcm','don call di whole earth','has called the whole earth'], ['yo','láti ìlà oòrùn títí dé ìwọ̀ oòrùn','from sunrise to sunset'], ['de','vom Sonnenaufgang bis zum Sonnenuntergang','from sunrise to sunset'], ['fr','du levant au couchant','from sunrise to sunset'],
+  { text: `The Mighty One—God, the LORD—has spoken: {{he}}. His call goes global, for real: {{pcm}} across {{fr}}, from {{yo}} straight through {{de}}.`, sw: [
+    ['he','El Elohim Adonai dibber','the Mighty One, God, the LORD has spoken'], ['pcm','don call di whole earth','has called the whole earth'], ['yo','ibi tí oòrùn ti ń yọ','where the sun rises'], ['de','bis die Sonne untergeht','until the sun sets'], ['fr','la terre entière','the whole earth'],
   ] },
-  { text: `From Zion, {{yo}}, God shines out—{{pcm}}. {{de}}; {{he}}, {{ig}}. His light comes from that place of perfect beauty.`, sw: [
+  { text: `Zion—{{yo}}—is beauty at full volume. God shines out from there, highkey: {{pcm}}. {{de}}; {{he}}, {{ig}}.`, sw: [
     ['yo','látinú Síónì ẹwà pípé','from Zion, perfection of beauty'], ['he','mi Tziyon mikhlal yofi','from Zion, perfection of beauty'], ['pcm','God dey shine bright','God shines brightly'], ['de','Gott strahlt aus Zion','God shines from Zion'], ['ig','ìhè si na Zaịọn pụta','light comes out of Zion'],
   ] },
   { text: `Our God {{pcm}}—{{he}}. Fire devours before him: {{yo}}; around him {{de}}. {{ha}}. Even the air shakes with the storm.`, sw: [

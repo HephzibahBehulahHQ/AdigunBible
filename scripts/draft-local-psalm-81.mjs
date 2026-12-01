@@ -33,7 +33,7 @@ const rows = [
   row(`“If Israel had listened, the LORD's haters {{pcm}}; {{yo}}. {{de}}—{{he}}. Their time would last, {{jam}}.”`,
     ['dem wey hate LORD go cower','those who hate the LORD would cower'], ['ìtìjú wọn yóò pé títí láé','their disgrace would last forever'], ['ihre Demütigung wird ewig dauern','their humiliation would endure forever'], ['mesanei Adonai yekhachashu lo vihi itam leolam','the LORD’s haters would cower; their time of humiliation would endure'], [['jam','Dem shame go last forever','their shame would endure forever']]),
   row(`“And {{pcm}}—{{yo}}! {{de}}; {{he}}. I'd satisfy you fully; {{jam}}.”`,
-    ['I go feed una best wheat','I would feed you the finest wheat'], ['oyin láti inú àpáta','honey from the rock'], ['ich nähre euch mit bestem Weizen','I feed you with finest wheat'], ['vayaachilehu mechelev chittah umitzur devash asbi-ekha','I would feed them the finest wheat and satisfy you with honey from the rock'], [['jam','Honey come from di rock','honey comes from the rock']]),
+    ['He for don feed dem best wheat','He would have fed them the finest wheat'], ['oyin láti inú àpáta','honey from the rock'], ['er hätte sie mit bestem Weizen genährt','he would have fed them the finest wheat'], ['vayaachilehu mechelev chittah umitzur devash asbi-ekha','he would have fed them the finest wheat and I would have satisfied you with honey from the rock'], [['jam','Honey come from di rock','honey comes from the rock']]),
 ];
 
 const voice = [
@@ -52,7 +52,7 @@ const voice = [
   `“If only {{pcm}}! Israel, if only you had {{yo}}. {{de}}; {{he}}; {{jam}}.”`,
   `“Then {{pcm}}; my hand would turn on their adversaries: {{yo}}. {{de}}; {{he}}; {{jam}}.”`,
   `“The LORD's haters—{{pcm}}. {{yo}}; {{de}}. {{he}}; {{jam}}.”`,
-  `“And {{pcm}}; {{yo}} would satisfy you. {{de}}; {{he}}; {{jam}}.”`,
+  `“And {{pcm}}; {{de}}. {{yo}}? I'd have filled you up with it. {{he}}; {{jam}}.”`,
 ];
 for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
 

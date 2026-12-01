@@ -3,7 +3,7 @@ const r = (text, pcm, yo, de, he, ...other) => [text,
   ['pcm', ...pcm], ['yo', ...yo], ['de', ...de], ['he', ...he], ...other];
 
 export default [
-  r(`God, foreign nations {{pcm}}. Hold up—their feet are in your inheritance, {{he}}, and {{yo}}. Jerusalem? {{de}}; the city is rubble. {{fr}}. {{ig}}.`,
+  r(`God, foreign nations {{pcm}}. Your inheritance is under their feet, {{he}}, and {{yo}}. Jerusalem? {{de}}; the city is rubble. {{fr}}. {{ig}}.`,
     ['enter land wey be yours', 'entered the land that is yours'],
     ['tẹ́ńpìlì mímọ́ rẹ ti bàjẹ́', 'your holy temple has been defiled'],
     ['Jerusalem liegt in Trümmern', 'Jerusalem lies in ruins'],

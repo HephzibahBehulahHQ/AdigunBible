@@ -15,3 +15,9 @@ Status: **draft; editorial quality gate not passed**. Independent voice, meaning
 - Corrected contextual second-person Yoruba possessives in verses 1, 5, 6, 8, 11, and 13 from `rẹ̀` to `rẹ`; retained third-person verse 7 `rẹ̀` for Jacob. Recompiled hover glosses from verse data.
 - Regenerated 13/13 ordered verses and 70/70 reader-matched hover glosses. Reader-candidate verifier passes. Strict heuristic: no hard failures; main-prose cue advisories in verses 5 and 9. These advisories do not determine actual voice quality.
 - Final native-language, whole-verse voice, theological, hover interaction, navigation, and visual rendering checks remain pending. No release approval recorded.
+
+## Local follow-up, 1 December 2026
+
+- Verse 1 no longer opens the national lament's destruction with “Hold up.” The revised English join keeps the invasion and ruined sanctuary in the source order; native-language and full voice review remain open.
+- Regenerated the working and compiled drafts from verse data. Verified 13/13 ordered verses, 70/70 reader-matched glosses, four core-language words in each verse, chapter language totals, and module syntax. Strict voice audit has no hard failures and advises review of verses 1, 5, and 9 for missing fixed main-prose cues. That cue is only a heuristic.
+- No reader HTML candidate or live hover/navigation/rendering inspection was available for this local pass. This remains a draft, not final chapter approval.

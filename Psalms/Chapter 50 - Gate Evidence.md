@@ -32,3 +32,10 @@ This evidence does not mark Psalm 50 editorially complete.
 
 - Read all 23 saved source verses against the emoji-stripped draft. Revised the chapter-local script's narration and divine speech, removing unsupported witness language in verse 4, a flippant opener and closing aside, and several repetitive English tails. The devouring fire, covenant sacrifice, God's direct rebuke, and final salvation promise remain in place.
 - Recompiled 23 ordered verses and 115 hover glosses. Reader-candidate verifier passed all verse/gloss matches and language counts; strict voice audit has zero hard flags and 23 main-prose cue advisories. The spoken joins remain dense and often repeat the same claim across languages, so full natural voice approval is **pending**. Independent native-language/contextual gloss, theological, and live reader rendering checks are **pending**. This is a provisional editorial follow-up, not final approval.
+
+## Editorial continuation, 1 December 2026
+
+- Revised verse 1 against the saved source: the Mighty One/LORD speaks and calls the entire earth from sunrise to sunset. The Yoruba phrase now carries the sunrise boundary, German the sunset boundary, and French the extent of the earth, reducing repeated full-clause translations while keeping the four core languages and a spoken Gen Z narrator.
+- Regenerated and compiled all 23 ordered verses; the local reader-candidate verifier matched all 115 hover glosses and the strict voice audit found zero hard flags. Its main-prose cue advisories fell from 23 to 22.
+- The rest of Psalm 50 still needs the natural-weaving pass. Native-language, theological, live hover, navigation, and rendering review remain **pending**; this is not final chapter approval.
+- Verse 2 now keeps Zion's beauty and God's shining in a more conversational narration. The saved source, all 23 verse positions, 115 hover glosses, four core switches per verse, and strict structural audit still pass. Main-prose cue advisories are 21; spoken voice and native-language approval remain pending.
