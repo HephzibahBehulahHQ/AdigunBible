@@ -65,7 +65,8 @@ for (const { code, book, chapter } of targets) {
   else manifest.chapters[at] = item;
 }
 
-manifest.authorization += ' Owner directed an aggregate refresh of local Psalm revisions on 2026-11-29.';
+const refreshAuthorization = 'Owner directed an aggregate refresh of local Psalm revisions on 2026-11-29.';
+manifest.authorization = `${manifest.authorization.replaceAll(refreshAuthorization, '').replace(/\s+/gu, ' ').trim()} ${refreshAuthorization}`;
 const candidate = html.replace(match[0], `const ownerBatchChapters=${JSON.stringify(chapters)};`);
 const scriptTags = /<script\b([^>]*)>/giu;
 const lower = candidate.toLowerCase();
