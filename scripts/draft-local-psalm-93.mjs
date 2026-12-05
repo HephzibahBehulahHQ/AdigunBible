@@ -15,11 +15,11 @@ const rows = [
 ];
 
 const voice = [
-  `The Lord {{pcm}}, clothed in majesty. Strength wraps him like a robe—{{yo}}—and the world holds firm: {{de}}, {{ha}}, {{jam}}. {{fr}}; {{ig}}; {{he}}.`,
-  `Your throne {{pcm}}; you yourself are older than time, {{yo}}. {{de}}; {{fr}}; {{ig}}; {{ha}}; {{jam}}. {{he}}.`,
-  `Lord, the floods {{pcm}}—{{yo}}—and their waves keep lifting. {{de}}; {{fr}}; {{ig}}; {{ha}}; {{jam}}. {{he}}.`,
-  `The sea can roar and its waves can rise, but the Lord on high {{pcm}}. {{yo}}; {{de}}; {{fr}}; {{ig}}; {{ha}}; {{jam}}. {{he}}.`,
-  `Your testimonies {{pcm}}; what you've spoken stands firm. Lord, holiness belongs in your house for all time: {{yo}}; {{de}}; {{es}}; {{sw}}. {{he}}.`,
+  `The LORD reigns, {{pcm}}—majesty is what he wears. Strength is wrapped around him, {{yo}}, {{fr}}, {{ig}}; the whole world stays fixed where he set it, {{de}}, {{ha}}, {{jam}}. {{he}}.`,
+  `Your throne was already standing before our clocks began, {{pcm}}, {{de}}, {{fr}}. You have been God forever, {{yo}}, {{ig}}, {{ha}}, {{jam}}; {{he}}.`,
+  `LORD, hear the floods! They lift their voices, {{pcm}}, {{yo}}, {{de}}, {{fr}}. The waves rise and rise again, {{ig}}, {{ha}}, {{jam}}; {{he}}.`,
+  `The roar of many waters is loud, {{yo}}, {{de}}, {{fr}}, {{ig}}. The sea's waves are strong, {{ha}}, {{jam}}—but the LORD above them is stronger still, {{pcm}}; {{he}}.`,
+  `What you have testified stands sure, {{pcm}}, {{de}}, {{es}}. And your house, LORD, is marked by holiness forever, {{yo}}, {{sw}}; {{he}}.`,
 ];
 for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
 

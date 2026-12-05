@@ -6,6 +6,11 @@
       "pcm"
     ],
     [
+      "tu as favorisé ta terre",
+      "you favored your land",
+      "fr"
+    ],
+    [
       "mú ìgbèkùn Jakọbu padà",
       "restored Jacob from captivity",
       "yo"
@@ -19,11 +24,6 @@
       "ratzita Adonai artzekha shavta shevut Yaakov",
       "LORD you favored your land and restored Jacob’s captivity",
       "he"
-    ],
-    [
-      "tu as favorisé ta terre",
-      "you favored your land",
-      "fr"
     ]
   ],
   "2": [
@@ -33,24 +33,24 @@
       "pcm"
     ],
     [
-      "bo gbogbo ẹ̀ṣẹ̀ wọn mọ́lẹ̀",
-      "covered all their sin",
-      "yo"
-    ],
-    [
       "hast alle Schuld vergeben",
       "forgave all guilt",
       "de"
     ],
     [
-      "nasata avon amekha kissita kol chatatam",
-      "you forgave your people’s iniquity and covered all their sin",
-      "he"
+      "bo gbogbo ẹ̀ṣẹ̀ wọn mọ́lẹ̀",
+      "covered all their sin",
+      "yo"
     ],
     [
       "tu as couvert leurs péchés",
       "you covered their sins",
       "fr"
+    ],
+    [
+      "nasata avon amekha kissita kol chatatam",
+      "you forgave your people’s iniquity and covered all their sin",
+      "he"
     ]
   ],
   "3": [
@@ -58,6 +58,16 @@
       "You don comot all your vex",
       "you have taken away all your wrath",
       "pcm"
+    ],
+    [
+      "tu as retiré ta colère",
+      "you withdrew your anger",
+      "fr"
+    ],
+    [
+      "apartaste tu furor",
+      "you turned away your fury",
+      "es"
     ],
     [
       "yí padà kúrò nínú ìbínú",
@@ -73,16 +83,6 @@
       "asafta kol evratekha heshivota mecharon appekha",
       "you withdrew all wrath and turned from your fierce anger",
       "he"
-    ],
-    [
-      "tu as retiré ta colère",
-      "you withdrew your anger",
-      "fr"
-    ],
-    [
-      "apartaste tu furor",
-      "you turned away your fury",
-      "es"
     ]
   ],
   "4": [
@@ -90,6 +90,11 @@
       "God abeg turn us back to you",
       "God please restore us to you",
       "pcm"
+    ],
+    [
+      "ramène-nous vers toi",
+      "bring us back to you",
+      "fr"
     ],
     [
       "dá ìbínú rẹ dúró",
@@ -102,19 +107,14 @@
       "de"
     ],
     [
-      "shuveinu Elohei yisheinu vehafar kaas-kha imanu",
-      "restore us God of our salvation and end your anger toward us",
-      "he"
-    ],
-    [
-      "ramène-nous vers toi",
-      "bring us back to you",
-      "fr"
-    ],
-    [
       "mee ka iwe gị kwụsị",
       "let your anger cease",
       "ig"
+    ],
+    [
+      "shuveinu Elohei yisheinu vehafar kaas-kha imanu",
+      "restore us God of our salvation and end your anger toward us",
+      "he"
     ]
   ],
   "5": [
@@ -134,14 +134,14 @@
       "de"
     ],
     [
-      "haleolam teenaf banu timshokh apekha ledor vador",
-      "will you be angry with us forever and stretch your anger through every generation",
-      "he"
-    ],
-    [
       "iwe gị ọ ga-adị ruo mgbe ebighị ebi",
       "will your anger last forever",
       "ig"
+    ],
+    [
+      "haleolam teenaf banu timshokh apekha ledor vador",
+      "will you be angry with us forever and stretch your anger through every generation",
+      "he"
     ]
   ],
   "6": [
@@ -161,14 +161,14 @@
       "de"
     ],
     [
-      "halo atah tashuv techayeinu veammekha yismechu vakh",
-      "will you not revive us again so your people may rejoice in you",
-      "he"
-    ],
-    [
       "mee ka ndị gị ṅụrịa",
       "let your people rejoice",
       "ig"
+    ],
+    [
+      "halo atah tashuv techayeinu veammekha yismechu vakh",
+      "will you not revive us again so your people may rejoice in you",
+      "he"
     ]
   ],
   "7": [
@@ -178,19 +178,9 @@
       "pcm"
     ],
     [
-      "fún wa ní ìgbàlà rẹ",
-      "grant us your salvation",
-      "yo"
-    ],
-    [
       "zeige uns deine Gnade",
       "show us your mercy",
       "de"
-    ],
-    [
-      "hareinu Adonai chasdekha veyeshakha titen lanu",
-      "show us your mercy LORD and grant us your salvation",
-      "he"
     ],
     [
       "gosi anyị ebere gị",
@@ -198,9 +188,19 @@
       "ig"
     ],
     [
+      "fún wa ní ìgbàlà rẹ",
+      "grant us your salvation",
+      "yo"
+    ],
+    [
       "ka ba mu cetonka",
       "grant us your salvation",
       "ha"
+    ],
+    [
+      "hareinu Adonai chasdekha veyeshakha titen lanu",
+      "show us your mercy LORD and grant us your salvation",
+      "he"
     ]
   ],
   "8": [
@@ -220,14 +220,14 @@
       "de"
     ],
     [
-      "eshmeah mah yedaber haEl Adonai ki yedaber shalom el ammo ve-el chasidav",
-      "I will hear what the Lord God says; he speaks peace to his people and saints",
-      "he"
-    ],
-    [
       "kada su koma ga wauta",
       "let them not return to folly",
       "ha"
+    ],
+    [
+      "eshmeah mah yedaber haEl Adonai ki yedaber shalom el ammo ve-el chasidav",
+      "I will hear what the Lord God says; he speaks peace to his people and saints",
+      "he"
     ]
   ],
   "9": [
@@ -237,24 +237,24 @@
       "pcm"
     ],
     [
-      "ògo yóò gbé ilẹ̀ wa",
-      "glory will dwell in our land",
-      "yo"
-    ],
-    [
       "sein Heil ist nahe",
       "his salvation is near",
       "de"
     ],
     [
-      "akh karov lireav yisho lishkon kavod beartzeinu",
-      "surely his salvation is near those fearing him, so glory may dwell in our land",
-      "he"
+      "ògo yóò gbé ilẹ̀ wa",
+      "glory will dwell in our land",
+      "yo"
     ],
     [
       "ɗaukaka ta zauna a ƙasarmu",
       "glory dwells in our land",
       "ha"
+    ],
+    [
+      "akh karov lireav yisho lishkon kavod beartzeinu",
+      "surely his salvation is near those fearing him, so glory may dwell in our land",
+      "he"
     ]
   ],
   "10": [
@@ -262,6 +262,11 @@
       "Mercy don meet with truth",
       "mercy has met with truth",
       "pcm"
+    ],
+    [
+      "rahamma da gaskiya sun haɗu",
+      "mercy and truth have met",
+      "ha"
     ],
     [
       "òdodo ti fẹnuko àlàáfíà",
@@ -274,19 +279,14 @@
       "de"
     ],
     [
-      "chesed ve-emet nifgashu tzedek veshalom nashaku",
-      "mercy and truth meet; righteousness and peace kiss",
-      "he"
-    ],
-    [
-      "rahamma da gaskiya sun haɗu",
-      "mercy and truth have met",
-      "ha"
-    ],
-    [
       "Peace an justice kiss",
       "peace and justice kiss",
       "jam"
+    ],
+    [
+      "chesed ve-emet nifgashu tzedek veshalom nashaku",
+      "mercy and truth meet; righteousness and peace kiss",
+      "he"
     ]
   ],
   "11": [
@@ -296,19 +296,9 @@
       "pcm"
     ],
     [
-      "wo láti ọ̀run wá",
-      "looks down from heaven",
-      "yo"
-    ],
-    [
       "Wahrheit wächst aus Erde",
       "truth grows from earth",
       "de"
-    ],
-    [
-      "emet meeretz titzmach vetzedek mishamayim nishkaf",
-      "truth springs from earth and righteousness looks from heaven",
-      "he"
     ],
     [
       "Truth rise from di earth",
@@ -316,9 +306,19 @@
       "jam"
     ],
     [
+      "wo láti ọ̀run wá",
+      "looks down from heaven",
+      "yo"
+    ],
+    [
       "haki hutazama kutoka mbinguni",
       "righteousness looks from heaven",
       "sw"
+    ],
+    [
+      "emet meeretz titzmach vetzedek mishamayim nishkaf",
+      "truth springs from earth and righteousness looks from heaven",
+      "he"
     ]
   ],
   "12": [
@@ -338,14 +338,14 @@
       "de"
     ],
     [
-      "gam Adonai yiten hatov veartzeinu titen yevulah",
-      "yes, the LORD gives what is good and our land yields its increase",
-      "he"
-    ],
-    [
       "Di land bear good fruit",
       "the land bears good fruit",
       "jam"
+    ],
+    [
+      "gam Adonai yiten hatov veartzeinu titen yevulah",
+      "yes, the LORD gives what is good and our land yields its increase",
+      "he"
     ]
   ],
   "13": [
@@ -353,6 +353,11 @@
       "Righteousness go waka for im front",
       "righteousness will go before him",
       "pcm"
+    ],
+    [
+      "Justice go before him",
+      "righteousness goes before him",
+      "jam"
     ],
     [
       "ó fi wa sí ọ̀nà ìṣísẹ̀ rẹ̀",
@@ -368,11 +373,6 @@
       "tzedek lefanav yehalech veyasem lederekh peamav",
       "righteousness goes before him and sets the way for his steps",
       "he"
-    ],
-    [
-      "Justice go before him",
-      "righteousness goes before him",
-      "jam"
     ]
   ]
 }

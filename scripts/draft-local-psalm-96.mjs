@@ -30,19 +30,19 @@ const rows = [
 ];
 
 const voice = [
-  `Earth, bring the Lord a song you haven't sung before—{{pcm}}! {{yo}}; {{de}}; {{fr}}; {{es}}. {{he}}.`,
-  `Sing to him, bless his name, and pass on the news of his rescue every day: {{pcm}}; {{yo}}; {{de}}; {{ig}}. {{he}}.`,
-  `Tell the nations about his glory, and let every people hear about his wonders—{{pcm}}. {{yo}}; {{de}}; {{ha}}. {{he}}.`,
-  `The Lord is great enough for our highest praise, {{yo}}; awe belongs to him above every god, {{pcm}}. {{de}}; {{jam}}; {{ha}}. {{he}}.`,
-  `The nations' gods are idols, {{pcm}}; the Lord made the heavens. {{yo}}; {{de}}; {{fr}}. {{he}}.`,
-  `Honour and majesty stand before him, {{yo}}; strength and beauty fill his sanctuary, {{pcm}}. {{de}}; {{ig}}. {{he}}.`,
-  `Families of every nation, give the Lord the glory and strength that belong to him—{{pcm}}. {{yo}}; {{de}}; {{ha}}. {{he}}.`,
-  `Give his name the glory it's due; {{pcm}}. Come into his courts with a gift, {{yo}}; {{de}}; {{jam}}. {{he}}.`,
-  `Worship the Lord in holy splendour, {{yo}}; all the earth should tremble before him, {{pcm}}. {{de}}; {{fr}}. {{he}}.`,
-  `Tell the nations plainly: “The Lord reigns.” {{pcm}}; the world stands firm, and he judges peoples fairly, {{yo}}. {{de}}; {{ig}}; {{sw}}. {{he}}.`,
-  `Let the heavens celebrate and the earth be glad—{{pcm}}. Sea, let all that's in you roar, {{yo}}; {{de}}; {{ha}}; {{jam}}. {{he}}.`,
-  `Fields, let everything growing in you rejoice, {{pcm}}; then let the forest trees join in, {{yo}}. {{de}}; {{jam}}. {{he}}.`,
-  `Before the Lord, because he is coming—coming to judge the earth, {{pcm}}. He will judge the world with righteousness and its peoples with truth, {{yo}}; {{de}}; {{fr}}; {{ig}}. {{he}}.`,
+  `Earth, bring the LORD a fresh song—{{pcm}}, {{yo}}, {{de}}, {{fr}}, {{es}}. Every corner of the world, sing to him, {{he}}!`,
+  `Keep singing, keep blessing his name, {{pcm}}, {{yo}}. Day after day, let people hear that he saves, {{de}}, {{ig}}; {{he}}.`,
+  `Do not keep his glory to yourselves; tell the nations, {{pcm}}, {{yo}}, {{de}}. Let every people hear of his wonders, {{ha}}; {{he}}.`,
+  `The LORD's greatness calls for real praise, {{yo}}, {{de}}, {{jam}}. Every so-called god falls short of the awe due him, {{pcm}}, {{ha}}; {{he}}.`,
+  `The nations' gods are only idols, {{pcm}}, {{yo}}, {{fr}}. The LORD is the one who made the heavens, {{de}}; {{he}}.`,
+  `Honor and majesty go before him, {{yo}}, {{de}}. In his sanctuary, strength and beauty fill the space, {{pcm}}, {{ig}}; {{he}}.`,
+  `Families from every people, bring the LORD what is his: glory and strength, {{pcm}}, {{yo}}, {{de}}, {{ha}}; {{he}}.`,
+  `Give his name the glory it deserves, {{pcm}}, {{de}}. Bring an offering as you enter his courts, {{yo}}, {{jam}}; {{he}}.`,
+  `Come worship the LORD in the beauty of holiness, {{yo}}, {{de}}, {{fr}}. Whole earth, stand trembling before him, {{pcm}}; {{he}}.`,
+  `Tell the nations, “The LORD reigns,” {{pcm}}, {{de}}, {{ig}}. The world holds firm under his rule; he judges every people with what is right, {{yo}}, {{sw}}; {{he}}.`,
+  `Heavens, celebrate! Earth, answer with joy, {{pcm}}, {{de}}. Sea, let everything in you roar, {{yo}}, {{ha}}, {{jam}}; {{he}}.`,
+  `Fields, let every living thing in you rejoice, {{pcm}}, {{de}}. Forest trees, join the sound, {{yo}}, {{jam}}; {{he}}.`,
+  `Why all this joy? The LORD is coming to judge the earth, {{pcm}}, {{de}}, {{fr}}. He will judge the world with righteousness and its peoples with truth, {{yo}}, {{ig}}; {{he}}.`,
 ];
 for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
 writePsalmsDraft(96, rows, 'saved bible.zip Psalm 96 (13 verses)');

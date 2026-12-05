@@ -21,7 +21,7 @@ const rows = [
     ['yo','ọ̀run kéde òdodo rẹ̀','the heavens declare his righteousness'], ['pcm','dey announce say God just','announce that God is just'], ['he','ki Elohim shofet hu','for God himself is judge'], ['de','der Himmel verkündet seine Gerechtigkeit','the heavens proclaim his righteousness'], ['ig','Chineke bụ onye ikpe','God is judge'],
   ] },
   { text: `God says, “My people, listen up—{{he}}, {{yo}}, {{ha}}. Israel, I testify against you: {{pcm}}, {{de}}. I am God, your God.”`, sw: [
-    ['he',"shim'ah ammi va'adabberah Yisrael",'hear, my people; I will speak, O Israel'], ['yo','gbọ́ mi ìwọ Ísírẹ́lì','hear me, O Israel'], ['pcm','I go testify against una','I will testify against you'], ['de','ich bezeuge gegen dich','I testify against you'], ['ha','Ku ji ya mutanena','hear, O my people'],
+    ['he',"shim'ah ammi va'adabberah Yisrael",'hear, my people; I will speak, O Israel'], ['yo','gbọ́ mi ìwọ Ísírẹ́lì','hear me, O Israel'], ['pcm','I go testify against una','I will testify against you'], ['de','ich bezeuge gegen dich','I testify against you'], ['ha','Ku ji, ya mutanena','hear, O my people'],
   ] },
   { text: `“Your burnt offerings keep showing up before me—{{de}}. Let's be clear: I'm not calling you out over those sacrifices—{{pcm}}, {{yo}}, {{he}}, {{jam}}.”`, sw: [
     ['pcm','no be your sacrifice I dey blame','I am not rebuking you for your sacrifices'], ['yo','èmi kì í bá ọ wí nítorí ẹbọ','I do not rebuke you because of sacrifices'], ['de','deine Opfer stehen stets vor mir','your offerings are continually before me'], ['he','lo al zevacheikha ochichekha','I do not rebuke you for your sacrifices'], ['jam','Mi nah call yuh out fi yuh sacrifice dem','I am not rebuking you for your sacrifices'],

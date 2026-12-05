@@ -28,18 +28,18 @@ const rows = [
 ];
 
 const voice = [
-  `The Lord reigns—{{pcm}}! Let every island, even the far ones, share the earth's joy: {{yo}}; {{de}}; {{fr}}; {{es}}. {{he}}.`,
-  `Cloud and thick darkness gather around him, {{pcm}}; yet righteousness and justice hold up his throne, {{yo}}. {{de}}; {{ig}}; {{fr}}. {{he}}.`,
-  `Fire runs ahead of him and consumes his enemies all around—{{pcm}}. {{yo}}; {{de}}; {{ha}}; {{ig}}. {{he}}.`,
-  `His lightning lights the world—{{pcm}}—and the earth sees it and trembles, {{yo}}. {{de}}; {{jam}}; {{ha}}. {{he}}.`,
-  `Mountains melt like wax before the Lord of the whole earth—{{pcm}}. {{yo}}; {{de}}; {{fr}}; {{jam}}. {{he}}.`,
-  `The heavens make his righteousness known, {{yo}}; every people sees his glory, {{pcm}}. {{de}}; {{ig}}. {{he}}.`,
-  `Shame meets those who serve carved idols and brag about them—{{pcm}}, {{yo}}. All gods, bow before him: {{de}}; {{ha}}. {{he}}.`,
-  `Zion heard your judgments and rejoiced, Lord—{{pcm}}. Judah's daughters were glad too, {{yo}}; {{de}}; {{jam}}. {{he}}.`,
-  `Lord, you are high above all the earth, {{yo}}, exalted far beyond every god—{{pcm}}. {{de}}; {{fr}}. {{he}}.`,
-  `You who love the Lord, hate evil—{{pcm}}. He guards the lives of his faithful and rescues them from wicked hands, {{yo}}; {{de}}; {{ig}}; {{sw}}. {{he}}.`,
-  `Light is sown for the righteous, {{pcm}}; gladness is planted for upright hearts, {{yo}}. {{de}}; {{ha}}. {{he}}.`,
-  `Righteous ones, rejoice in the Lord—{{pcm}}—and thank him when you remember his holiness, {{yo}}. {{de}}; {{jam}}. {{he}}.`,
+  `The LORD reigns, {{pcm}}! Earth, let that news bring joy right out to the farthest islands, {{yo}}, {{de}}, {{fr}}, {{es}}; {{he}}.`,
+  `Cloud and deep darkness surround him, {{pcm}}, {{de}}, {{ig}}. But his throne rests on righteousness and justice, {{yo}}, {{fr}}; {{he}}.`,
+  `Fire moves ahead of him, {{pcm}}, {{yo}}, {{de}}. All around, his enemies are consumed, {{ha}}, {{ig}}; {{he}}.`,
+  `Lightning from him flashes across the world, {{pcm}}, {{de}}, {{jam}}. Earth sees it and shakes, {{yo}}, {{ha}}; {{he}}.`,
+  `Even mountains lose their shape like wax before him, {{pcm}}, {{yo}}, {{de}}, {{fr}}, {{jam}}. This is the LORD of the whole earth, {{he}}.`,
+  `The heavens tell everybody what is right about him, {{yo}}, {{de}}. His glory is there for all peoples to see, {{pcm}}, {{ig}}; {{he}}.`,
+  `If you boast about carved idols, shame is coming, {{pcm}}, {{yo}}, {{ha}}. Every god must bow before the LORD, {{de}}; {{he}}.`,
+  `Zion heard your judgments and broke into joy, LORD, {{pcm}}, {{de}}. Judah's daughters celebrated too, {{yo}}, {{jam}}; {{he}}.`,
+  `LORD, you stand higher than all the earth, {{yo}}, {{de}}. Every other god is far beneath you, {{pcm}}, {{fr}}; {{he}}.`,
+  `If you love the LORD, turn against evil, {{pcm}}. He protects the lives of his faithful and pulls them from wicked hands, {{yo}}, {{de}}, {{ig}}, {{sw}}; {{he}}.`,
+  `Light is being sown for the righteous, {{pcm}}, {{de}}. Joy is planted for people with upright hearts, {{yo}}, {{ha}}; {{he}}.`,
+  `Righteous ones, celebrate the LORD, {{pcm}}, {{de}}. Remember his holiness and give him thanks, {{yo}}, {{jam}}; {{he}}.`,
 ];
 for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
 writePsalmsDraft(97, rows, 'saved bible.zip Psalm 97 (12 verses)');

@@ -1,5 +1,7 @@
 # Psalm 117 — local draft evidence
 
+Verse-by-verse voice pass (2026-12-05): Compared both saved source verses with the emoji-stripped draft. Verse 1 now summons every nation and people in a spoken call; verse 2 gives the reason in a fresh image of mercy reaching us with strength and truth that does not expire. The two-verse chorus remains unusually dense because each required chapter language must recur four times. Regeneration, compilation, `verify-local-reader-candidate.mjs Psalms 117`, and strict voice audit pass: 2 ordered verses and 26 matching hover glosses, zero hard structural flags and one cue advisory. Independent native-language, full voice, Scripture-meaning, and rendered hover/navigation approval remain pending.
+
 Status: **structural draft only; editorial review required; not complete or release ready**.
 
 Source: saved local `Chapter 117.txt`, 2 ordered verses. The draft retains the call for all nations and peoples to praise the LORD, his strong mercy toward us, his enduring truth, and the final praise. Because the chapter has only two verses, meeting the required chapter-wide French, Igbo, Hausa, and Jamaican Patois switch counts placed two short phrases from each language in each verse. This creates a dense multilingual chorus that requires substantial naturalness and readability review.

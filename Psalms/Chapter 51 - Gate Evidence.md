@@ -63,3 +63,13 @@ Status: **provisional draft; editorial and visual gates pending**. Source: exist
 - This check covers the selected clauses, not independent full-chapter native fluency or final theological/visual approval.
 
 - Meaning check: verse 5's spoken frame now explicitly names the speaker's mother conceiving him in sin, alongside the Yoruba and Hebrew switches. Regenerated 19 ordered verses; 94/94 glosses match. Final editorial and rendering approval remains pending.
+
+## Igbo bloodguilt phrase check, 5 December 2026
+
+- Checked Psalm 51:14's Igbo `ikpe ọbara` against an [Igbo lexical entry](https://ozituma.com/word/igbo/ikpe-obara) and an [Igbo Psalm 51 reference](https://hallelujah.today/bible/igbo/psalms/51). It denotes bloodguilt in context; the short `zọpụta m` switch and hover gloss preserve the plea for deliverance.
+- This targeted lexical check does not establish full native-language fluency or close the visual/editorial gate.
+
+## Hausa hyssop term check, 5 December 2026
+
+- Checked the short Psalm 51:7 Hausa `hizzob` phrase against a [Hausa Psalm 51 reference](https://fathersheartbible.com/read/ha/psalms/51/), which uses the same plant term for the purification image. The contextual gloss remains “purify me with hyssop.”
+- This targeted term check does not establish full native-language fluency or close the final editorial/visual review.

@@ -14,11 +14,11 @@ const rows = [
 ];
 
 const voice = [
-  `Y'all across every land, make that joyful noise for the LORD—{{pcm}}! {{yo}}; {{de}}; {{fr}}; {{ig}}; {{ha}}; {{jam}}; {{es}}. {{he}}.`,
-  `Serve the Lord with real joy, {{pcm}}; walk into his presence singing, {{yo}}. {{de}}; {{fr}}; {{ig}}; {{ha}}; {{jam}}. {{he}}.`,
-  `Know this: the Lord is God. He made us; we didn't make ourselves—{{pcm}}. We are his people, the sheep in his pasture, {{yo}}. {{de}}; {{fr}}; {{ig}}; {{ha}}; {{jam}}. {{he}}.`,
-  `Come through his gates giving thanks, {{pcm}}; come into his courts praising him, {{yo}}. Thank him and bless his name: {{de}}; {{fr}}; {{ig}}; {{ha}}; {{jam}}. {{he}}.`,
-  `The Lord is good, {{pcm}}; his mercy lasts forever, {{yo}}, and his faithfulness reaches every generation. {{de}}; {{fr}}; {{ig}}; {{ha}}; {{jam}}; {{sw}}. {{he}}.`,
+  `Y'all, every land, let your joy sound out to the LORD, {{pcm}}, {{yo}}, {{de}}! Let the praise travel, {{fr}}, {{ig}}, {{ha}}, {{jam}}, {{es}}; {{he}}.`,
+  `Bring glad hearts into serving the LORD, {{pcm}}, {{yo}}, {{de}}. Come before him singing, {{fr}}, {{ig}}, {{ha}}, {{jam}}; {{he}}.`,
+  `Get this clear: the LORD is God, and he made us, {{pcm}}, {{de}}, {{fr}}. We did not make ourselves. We belong to him as the people and sheep of his pasture, {{yo}}, {{ig}}, {{ha}}, {{jam}}; {{he}}.`,
+  `Walk through his gates with thanks, {{pcm}}, {{de}}, {{fr}}. Keep praising as you enter his courts, {{yo}}, {{ig}}, {{ha}}, {{jam}}. Bless his name, {{he}}.`,
+  `Why keep singing? The LORD is good, {{pcm}}, {{de}}, {{fr}}. His mercy does not run out, {{yo}}, {{ig}}, {{ha}}, {{jam}}, {{sw}}, and his faithfulness reaches each new generation, {{he}}.`,
 ];
 for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
 writePsalmsDraft(100, rows, 'saved bible.zip Psalm 100 (5 verses)');

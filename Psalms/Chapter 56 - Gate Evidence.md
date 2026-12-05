@@ -27,3 +27,9 @@ Status: **provisional local draft**; no reader or Git edits. Source: existing `P
 - Regenerated with the corrected shared Psalm emoji mapper, then compiled: 13/13 source-ordered verses; 91/91 hover gloss entries matched by the local reader-candidate verifier. Core Pidgin, Yoruba, German, and Hebrew switches meet the automated per-verse minimum; chapter language mix and strict structural audit passed with zero hard failures.
 - No new source-wording correction was recorded in this pass; prior local editorial notes remain applicable.
 - Full original spoken-voice, theological meaning, native-language accuracy, actual reader hover/navigation, and visual rendering still need independent review. This remains a provisional local draft, not final release approval.
+
+## Verse-by-verse editorial revision — 5 December 2026
+
+- Compared all 13 saved source verses against the emoji-stripped draft in order. Rewrote each main verse frame as a spoken appeal and testimony: daily oppressors (1–2), trusting while afraid and praising God's word (3–4), distorted words and hidden surveillance (5–6), judgment petition (7), counted wanderings and tears (8), enemies turning back when called upon God (9), repeated praise and trust (10–11), vows (12), and deliverance from death so the singer can walk before God (13). Kept the questions and future commitments in their source roles.
+- Corrected Pidgin subject grammar in the trust lines and preserved verse 7’s question about escaping through wickedness. Regenerated 13/13 ordered verses; compiled and matched 91/91 contextual hover glosses. Strict audit: zero hard flags, 13 main-prose cue advisories.
+- Independent theological and native-language review, actual reader hover/navigation, and visual rendering remain pending; this is a provisional local draft.

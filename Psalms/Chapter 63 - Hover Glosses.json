@@ -6,6 +6,11 @@
       "pcm"
     ],
     [
+      "je te cherche dès aube",
+      "I seek you at dawn",
+      "fr"
+    ],
+    [
       "ẹ̀mí mi ń gbẹ́ fún ọ",
       "my soul thirsts for you",
       "yo"
@@ -16,27 +21,17 @@
       "de"
     ],
     [
-      "eretz tziyah beli mayim sham",
-      "a dry land without water there",
-      "he"
-    ],
-    [
-      "je te cherche dès aube",
-      "I seek you at dawn",
-      "fr"
-    ],
-    [
       "mkpụrụ obi m kpọrọ gị nkụ",
       "my soul thirsts for you",
       "ig"
+    ],
+    [
+      "eretz tziyah beli mayim sham",
+      "a dry land without water there",
+      "he"
     ]
   ],
   "2": [
-    [
-      "see you with my eyes",
-      "see you with my eyes",
-      "pcm"
-    ],
     [
       "agbára rẹ tó lágbára",
       "your mighty power",
@@ -48,19 +43,24 @@
       "de"
     ],
     [
-      "bakodesh chaziticha sham Adonai",
-      "in the sanctuary I beheld you there Lord",
-      "he"
-    ],
-    [
       "ta puissance et ta gloire",
       "your power and your glory",
       "fr"
     ],
     [
+      "bakodesh chaziticha sham Adonai",
+      "in the sanctuary I beheld you there Lord",
+      "he"
+    ],
+    [
       "ahụrụ m gị n ebe nsọ",
       "I saw you in the sanctuary",
       "ig"
+    ],
+    [
+      "I wan see you with my own eyes",
+      "I want to see you with my own eyes",
+      "pcm"
     ]
   ],
   "3": [
@@ -68,6 +68,11 @@
       "Your mercy better pass life",
       "your lovingkindness is better than life",
       "pcm"
+    ],
+    [
+      "chasdekha tov mechayim atah",
+      "your lovingkindness is better than life",
+      "he"
     ],
     [
       "ètè mi yóò kọrin",
@@ -78,11 +83,6 @@
       "dich mit Lob preisen",
       "praise you with worship",
       "de"
-    ],
-    [
-      "chasdekha tov mechayim atah",
-      "your lovingkindness is better than life",
-      "he"
     ],
     [
       "mes lèvres te loueront",
@@ -107,14 +107,14 @@
       "yo"
     ],
     [
+      "mi bless yuh while mi live",
+      "I bless you while I live",
+      "jam"
+    ],
+    [
       "heben sich zu dir",
       "lift toward you",
       "de"
-    ],
-    [
-      "esa kapai bishmekha tamid",
-      "I lift my hands in your name always",
-      "he"
     ],
     [
       "zan ɗaga hannuwana gare ka",
@@ -122,9 +122,9 @@
       "ha"
     ],
     [
-      "mi bless yuh while mi live",
-      "I bless you while I live",
-      "jam"
+      "esa kapai bishmekha tamid",
+      "I lift my hands in your name always",
+      "he"
     ]
   ],
   "5": [
@@ -132,6 +132,16 @@
       "go full up well well",
       "will be thoroughly satisfied",
       "pcm"
+    ],
+    [
+      "chelev vadeshen tisba nafshi",
+      "my soul is satisfied as with rich food",
+      "he"
+    ],
+    [
+      "mi soul full up good",
+      "my soul is richly satisfied",
+      "jam"
     ],
     [
       "yọ̀ pẹ̀lú ìdùnnú púpọ̀",
@@ -144,19 +154,9 @@
       "de"
     ],
     [
-      "chelev vadeshen tisba nafshi",
-      "my soul is satisfied as with rich food",
-      "he"
-    ],
-    [
       "bakina zai yi yabonka",
       "my mouth will praise you",
       "ha"
-    ],
-    [
-      "mi soul full up good",
-      "my soul is richly satisfied",
-      "jam"
     ]
   ],
   "6": [
@@ -164,6 +164,11 @@
       "I remember you there",
       "I remember you there",
       "pcm"
+    ],
+    [
+      "echeta m gị n abalị",
+      "I remember you at night",
+      "ig"
     ],
     [
       "ronú nípa rẹ lálẹ́",
@@ -176,26 +181,26 @@
       "de"
     ],
     [
-      "ashmurot laylah ehgeh bakh",
-      "through night watches I meditate on you",
-      "he"
-    ],
-    [
       "je pense à toi la nuit",
       "I think of you at night",
       "fr"
     ],
     [
-      "echeta m gị n abalị",
-      "I remember you at night",
-      "ig"
+      "ashmurot laylah ehgeh bakh",
+      "through night watches I meditate on you",
+      "he"
     ]
   ],
   "7": [
     [
-      "be my help before",
-      "have been my help before",
+      "you don help me before",
+      "you have helped me before",
       "pcm"
+    ],
+    [
+      "yuh help mi when trouble come",
+      "you helped me when trouble came",
+      "jam"
     ],
     [
       "òjìji ìyẹ́ apá rẹ",
@@ -208,19 +213,14 @@
       "de"
     ],
     [
-      "bezel kenafekha aranen atah",
-      "in the shadow of your wings I sing for joy",
-      "he"
-    ],
-    [
       "a ƙarƙashin fikafikanka zan yi murna",
       "beneath your wings I will rejoice",
       "ha"
     ],
     [
-      "yuh help mi when trouble come",
-      "you helped me when trouble came",
-      "jam"
+      "bezel kenafekha aranen atah",
+      "in the shadow of your wings I sing for joy",
+      "he"
     ]
   ],
   "8": [
@@ -240,11 +240,6 @@
       "de"
     ],
     [
-      "davkah nafshi achareikha bi tamkha yeminekha",
-      "my soul clings after you; your right hand upholds me",
-      "he"
-    ],
-    [
       "ta droite me soutient",
       "your right hand supports me",
       "fr"
@@ -253,6 +248,11 @@
       "aka nri gị jidere m",
       "your right hand holds me",
       "ig"
+    ],
+    [
+      "davkah nafshi achareikha bi tamkha yeminekha",
+      "my soul clings after you; your right hand upholds me",
+      "he"
     ]
   ],
   "9": [
@@ -272,14 +272,14 @@
       "de"
     ],
     [
-      "lemata beartzi yavo hem",
-      "they will go to the lower parts of the earth",
-      "he"
-    ],
-    [
       "descenderán a lo profundo",
       "they will descend to the depths",
       "es"
+    ],
+    [
+      "lemata beartzi yavo hem",
+      "they will go to the lower parts of the earth",
+      "he"
     ]
   ],
   "10": [
@@ -299,14 +299,14 @@
       "de"
     ],
     [
-      "menat shualim yihyu hem",
-      "they will be a portion for foxes",
-      "he"
-    ],
-    [
       "watakuwa chakula cha mbweha",
       "they will become food for foxes",
       "sw"
+    ],
+    [
+      "menat shualim yihyu hem",
+      "they will be a portion for foxes",
+      "he"
     ]
   ],
   "11": [

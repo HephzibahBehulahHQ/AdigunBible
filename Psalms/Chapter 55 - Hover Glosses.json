@@ -16,6 +16,11 @@
       "de"
     ],
     [
+      "nụrụ ekpere m ugbu a",
+      "hear my prayer now",
+      "ig"
+    ],
+    [
       "Elohim haazina el tefilati",
       "God give ear to my prayer",
       "he"
@@ -24,11 +29,6 @@
       "ne te cache pas",
       "do not hide yourself",
       "fr"
-    ],
-    [
-      "nụrụ ekpere m ugbu a",
-      "hear my prayer now",
-      "ig"
     ],
     [
       "kada ka ɓoye kanka",
@@ -53,16 +53,6 @@
       "de"
     ],
     [
-      "Elohim hakshiva li vaaneini",
-      "God attend to me and answer me",
-      "he"
-    ],
-    [
-      "j’agite ma plainte",
-      "I voice my complaint restlessly",
-      "fr"
-    ],
-    [
       "ana m eti mkpu",
       "I cry out",
       "ig"
@@ -71,6 +61,16 @@
       "Mi make noise wid grief",
       "I make noise with grief",
       "jam"
+    ],
+    [
+      "Elohim hakshiva li vaaneini",
+      "God attend to me and answer me",
+      "he"
+    ],
+    [
+      "j’agite ma plainte",
+      "I voice my complaint restlessly",
+      "fr"
     ]
   ],
   "3": [
@@ -90,11 +90,6 @@
       "de"
     ],
     [
-      "mipnei kol oyev mipnei akat rasha",
-      "because of the enemy’s voice and the wicked’s oppression",
-      "he"
-    ],
-    [
       "ils me haïssent avec colère",
       "they hate me with anger",
       "fr"
@@ -108,6 +103,11 @@
       "me oprimen los malvados",
       "the wicked oppress me",
       "es"
+    ],
+    [
+      "mipnei kol oyev mipnei akat rasha",
+      "because of the enemy’s voice and the wicked’s oppression",
+      "he"
     ]
   ],
   "4": [
@@ -117,19 +117,14 @@
       "pcm"
     ],
     [
-      "ìbẹ̀rù ikú ń bọ̀ lórí mi",
-      "the terror of death falls upon me",
-      "yo"
-    ],
-    [
       "mein Herz bebt in mir",
       "my heart trembles within me",
       "de"
     ],
     [
-      "libi yachil bekirbi v-eimot mavet",
-      "my heart is in anguish within me and the terrors of death fall on me",
-      "he"
+      "ìbẹ̀rù ikú ń bọ̀ lórí mi",
+      "the terror of death falls upon me",
+      "yo"
     ],
     [
       "egwu ọnwụ dakwasịrị m",
@@ -137,14 +132,19 @@
       "ig"
     ],
     [
-      "zuciyata tana ciwo a cikina",
-      "my heart aches within me",
-      "ha"
-    ],
-    [
       "Death fear drop pon mi",
       "terror of death falls on me",
       "jam"
+    ],
+    [
+      "libi yachil bekirbi v-eimot mavet",
+      "my heart is in anguish within me and the terrors of death fall on me",
+      "he"
+    ],
+    [
+      "zuciyata tana ciwo a cikina",
+      "my heart aches within me",
+      "ha"
     ]
   ],
   "5": [
@@ -164,14 +164,14 @@
       "de"
     ],
     [
-      "yirah varad yavo vi",
-      "fear and trembling come upon me",
-      "he"
-    ],
-    [
       "l’horreur me recouvre",
       "horror covers me",
       "fr"
+    ],
+    [
+      "hofu imenifunika kabisa",
+      "fear has covered me completely",
+      "sw"
     ],
     [
       "tsoro ya mamaye ni",
@@ -179,9 +179,9 @@
       "ha"
     ],
     [
-      "hofu imenifunika kabisa",
-      "fear has covered me completely",
-      "sw"
+      "yirah varad yavo vi",
+      "fear and trembling come upon me",
+      "he"
     ]
   ],
   "6": [
@@ -201,11 +201,6 @@
       "de"
     ],
     [
-      "mi yiten li ever kayonah",
-      "oh that I had wings like a dove",
-      "he"
-    ],
-    [
       "m ga-efepụ zuru ike",
       "I would fly away and rest",
       "ig"
@@ -219,6 +214,11 @@
       "Mi woulda fly far away",
       "I would fly far away",
       "jam"
+    ],
+    [
+      "mi yiten li ever kayonah",
+      "oh that I had wings like a dove",
+      "he"
     ]
   ],
   "7": [
@@ -238,11 +238,6 @@
       "de"
     ],
     [
-      "ar chik nafod alinu vamidbar",
-      "I would wander far and lodge in the wilderness",
-      "he"
-    ],
-    [
       "je resterais au désert",
       "I would stay in the desert",
       "fr"
@@ -256,6 +251,11 @@
       "Mi stay out inna wilderness",
       "I would stay in the wilderness",
       "jam"
+    ],
+    [
+      "ar chik nafod alinu vamidbar",
+      "I would wander far and lodge in the wilderness",
+      "he"
     ]
   ],
   "8": [
@@ -275,11 +275,6 @@
       "de"
     ],
     [
-      "achisha miflat li meruach soa",
-      "I would hasten my escape from the raging wind",
-      "he"
-    ],
-    [
       "loin de la tempête",
       "away from the storm",
       "fr"
@@ -293,6 +288,11 @@
       "escapar de la tormenta",
       "escape from the storm",
       "es"
+    ],
+    [
+      "achisha miflat li meruach soa",
+      "I would hasten my escape from the raging wind",
+      "he"
     ]
   ],
   "9": [
@@ -307,14 +307,14 @@
       "yo"
     ],
     [
-      "Gewalt und Streit gesehen",
-      "seen violence and strife",
-      "de"
-    ],
-    [
       "bala Adonai palag leshonam",
       "destroy, Lord, divide their tongues",
       "he"
+    ],
+    [
+      "Gewalt und Streit gesehen",
+      "seen violence and strife",
+      "de"
     ],
     [
       "ime ihe ike dị n’obodo",
@@ -339,6 +339,11 @@
       "pcm"
     ],
     [
+      "Dem circle di walls all night",
+      "they circle the walls all night",
+      "jam"
+    ],
+    [
       "ìbànújẹ́ wà ní àárín rẹ̀",
       "sorrow is within it",
       "yo"
@@ -349,6 +354,11 @@
       "de"
     ],
     [
+      "ihe ọjọọ nọ n’etiti ya",
+      "evil is in its midst",
+      "ig"
+    ],
+    [
       "yomam valailah yesovevuha al chomoteha",
       "day and night they go about it upon its walls",
       "he"
@@ -357,16 +367,6 @@
       "jour et nuit",
       "day and night",
       "fr"
-    ],
-    [
-      "ihe ọjọọ nọ n’etiti ya",
-      "evil is in its midst",
-      "ig"
-    ],
-    [
-      "Dem circle di walls all night",
-      "they circle the walls all night",
-      "jam"
     ]
   ],
   "11": [
@@ -374,6 +374,11 @@
       "dey live inside city",
       "dwells within the city",
       "pcm"
+    ],
+    [
+      "uovu umo katikati mwake",
+      "wickedness is in its midst",
+      "sw"
     ],
     [
       "ẹ̀tàn kì í kúrò ní ìta rẹ̀",
@@ -386,11 +391,6 @@
       "de"
     ],
     [
-      "havot bekirbah lo yamish merchovah toch",
-      "wickedness is within it and deceit does not leave its streets",
-      "he"
-    ],
-    [
       "la ruse reste dans ses rues",
       "guile remains in its streets",
       "fr"
@@ -401,9 +401,9 @@
       "ha"
     ],
     [
-      "uovu umo katikati mwake",
-      "wickedness is in its midst",
-      "sw"
+      "havot bekirbah lo yamish merchovah toch",
+      "wickedness is within it and deceit does not leave its streets",
+      "he"
     ]
   ],
   "12": [
@@ -411,6 +411,11 @@
       "come mock me openly",
       "openly reproached me",
       "pcm"
+    ],
+    [
+      "zan iya jurewa hakan",
+      "I could bear that",
+      "ha"
     ],
     [
       "gbé ara rẹ̀ ga sí mi",
@@ -423,24 +428,19 @@
       "de"
     ],
     [
-      "ki lo oyev yecharfeni vesa",
-      "for it was not an enemy reproaching me, which I could bear",
-      "he"
-    ],
-    [
       "m ga-ezo onwe m",
       "I would hide myself",
       "ig"
     ],
     [
-      "zan iya jurewa hakan",
-      "I could bear that",
-      "ha"
-    ],
-    [
       "Mi coulda hide from him",
       "I could have hidden from him",
       "jam"
+    ],
+    [
+      "ki lo oyev yecharfeni vesa",
+      "for it was not an enemy reproaching me, which I could bear",
+      "he"
     ]
   ],
   "13": [
@@ -460,11 +460,6 @@
       "de"
     ],
     [
-      "ve-attah enosh ke-erki allufi ume-yudai",
-      "but you, a man my equal, my companion and acquaintance",
-      "he"
-    ],
-    [
       "mon compagnon bien connu",
       "my well-known companion",
       "fr"
@@ -473,6 +468,11 @@
       "abokina na kusa",
       "my close friend",
       "ha"
+    ],
+    [
+      "ve-attah enosh ke-erki allufi ume-yudai",
+      "but you, a man my equal, my companion and acquaintance",
+      "he"
     ]
   ],
   "14": [
@@ -480,6 +480,11 @@
       "dey share sweet counsel",
       "shared sweet counsel",
       "pcm"
+    ],
+    [
+      "compartíamos dulce consejo",
+      "we shared sweet counsel",
+      "es"
     ],
     [
       "rìn lọ sí ilé Ọlọ́run pọ̀",
@@ -490,11 +495,6 @@
       "gingen gemeinsam zum Gotteshaus",
       "went together to God’s house",
       "de"
-    ],
-    [
-      "asher yachdav namtik sod",
-      "we sweetened counsel together",
-      "he"
     ],
     [
       "anyị jere n’ụlọ Chineke",
@@ -512,9 +512,9 @@
       "jam"
     ],
     [
-      "compartíamos dulce consejo",
-      "we shared sweet counsel",
-      "es"
+      "asher yachdav namtik sod",
+      "we sweetened counsel together",
+      "he"
     ]
   ],
   "15": [
@@ -524,14 +524,14 @@
       "pcm"
     ],
     [
+      "la mort les surprenne",
+      "may death surprise them",
+      "fr"
+    ],
+    [
       "sọ̀kalẹ̀ láàyè sínú ibojì",
       "go down alive into the grave",
       "yo"
-    ],
-    [
-      "Bosheit wohnt in ihren Häusern",
-      "wickedness dwells in their homes",
-      "de"
     ],
     [
       "yerdu sheol chayyim ki raot bim-guram",
@@ -539,9 +539,9 @@
       "he"
     ],
     [
-      "la mort les surprenne",
-      "may death surprise them",
-      "fr"
+      "Bosheit wohnt in ihren Häusern",
+      "wickedness dwells in their homes",
+      "de"
     ],
     [
       "ihe ọjọọ bi n’etiti ha",
@@ -561,6 +561,11 @@
       "pcm"
     ],
     [
+      "Mi call pon God",
+      "I call upon God",
+      "jam"
+    ],
+    [
       "yóò gbà mí là",
       "will save me",
       "yo"
@@ -569,11 +574,6 @@
       "der Herr wird mich retten",
       "the Lord will save me",
       "de"
-    ],
-    [
-      "ani el Elohim ekra va-Adonai yoshi-eni",
-      "I will call upon God and the Lord will save me",
-      "he"
     ],
     [
       "Onyenwe anyị ga-azọpụta m",
@@ -586,9 +586,9 @@
       "ha"
     ],
     [
-      "Mi call pon God",
-      "I call upon God",
-      "jam"
+      "ani el Elohim ekra va-Adonai yoshi-eni",
+      "I will call upon God and the Lord will save me",
+      "he"
     ]
   ],
   "17": [
@@ -608,11 +608,6 @@
       "de"
     ],
     [
-      "erev va-voker ve-tzohorayim asicha",
-      "evening, morning, and noon I complain",
-      "he"
-    ],
-    [
       "il entendra ma voix",
       "he will hear my voice",
       "fr"
@@ -626,28 +621,18 @@
       "atasikia sauti yangu",
       "he will hear my voice",
       "sw"
+    ],
+    [
+      "erev va-voker ve-tzohorayim asicha",
+      "evening, morning, and noon I complain",
+      "he"
     ]
   ],
   "18": [
     [
-      "don rescue my soul in peace",
-      "has rescued my soul in peace",
-      "pcm"
-    ],
-    [
-      "ogun ń bá mi jà",
-      "battle was against me",
-      "yo"
-    ],
-    [
       "viele standen gegen mich",
       "many stood against me",
       "de"
-    ],
-    [
-      "padah veshalom nafshi mikrav li",
-      "he redeemed my soul in peace from the battle against me",
-      "he"
     ],
     [
       "ọtụtụ mmadụ megidere m",
@@ -660,9 +645,24 @@
       "ha"
     ],
     [
+      "don rescue my soul in peace",
+      "has rescued my soul in peace",
+      "pcm"
+    ],
+    [
+      "ogun ń bá mi jà",
+      "battle was against me",
+      "yo"
+    ],
+    [
       "God bring mi peace from battle",
       "God brought me peace from battle",
       "jam"
+    ],
+    [
+      "padah veshalom nafshi mikrav li",
+      "he redeemed my soul in peace from the battle against me",
+      "he"
     ]
   ],
   "19": [
@@ -677,11 +677,6 @@
       "yo"
     ],
     [
-      "sie fürchten Gott nicht",
-      "they do not fear God",
-      "de"
-    ],
-    [
       "yishma El veya-anem yoshev kedem",
       "God who abides of old will hear and afflict them",
       "he"
@@ -690,6 +685,11 @@
       "ils ne subissent aucun revers",
       "they suffer no reversal",
       "fr"
+    ],
+    [
+      "sie fürchten Gott nicht",
+      "they do not fear God",
+      "de"
     ],
     [
       "ha adịghị atụ egwu Chineke",
@@ -719,11 +719,6 @@
       "de"
     ],
     [
-      "shalach yadav bishlomav chilel berito",
-      "he stretched out his hands against those at peace with him and broke his covenant",
-      "he"
-    ],
-    [
       "ọ mebiri ọgbụgba ndụ ya",
       "he broke his covenant",
       "ig"
@@ -737,18 +732,18 @@
       "Him break him own promise",
       "he broke his own promise",
       "jam"
+    ],
+    [
+      "shalach yadav bishlomav chilel berito",
+      "he stretched out his hands against those at peace with him and broke his covenant",
+      "he"
     ]
   ],
   "21": [
     [
-      "talk sweet sweet words",
-      "speaks very sweet words",
+      "im mouth dey talk sweet sweet",
+      "his mouth speaks very sweetly",
       "pcm"
-    ],
-    [
-      "ogun wà ní ọkàn rẹ̀",
-      "war is in his heart",
-      "yo"
     ],
     [
       "klingen sanfter als Öl",
@@ -756,9 +751,9 @@
       "de"
     ],
     [
-      "raku devarav mishemen vehema petichot",
-      "his words were softer than oil yet drawn swords",
-      "he"
+      "ogun wà ní ọkàn rẹ̀",
+      "war is in his heart",
+      "yo"
     ],
     [
       "la guerre dans son cœur",
@@ -771,6 +766,11 @@
       "ha"
     ],
     [
+      "raku devarav mishemen vehema petichot",
+      "his words were softer than oil yet drawn swords",
+      "he"
+    ],
+    [
       "sus palabras son espadas",
       "his words are swords",
       "es"
@@ -778,8 +778,8 @@
   ],
   "22": [
     [
-      "drop your wahala for God",
-      "cast your burden on God",
+      "put your wahala for God hand",
+      "put your burden in God’s hand",
       "pcm"
     ],
     [
@@ -788,14 +788,19 @@
       "yo"
     ],
     [
-      "lässt Gerechte niemals wanken",
-      "never lets the righteous totter",
-      "de"
-    ],
-    [
       "hashlekh al Adonai yehavkha ve-hu yekhalkalekha",
       "cast your burden upon the Lord and he will sustain you",
       "he"
+    ],
+    [
+      "God wi hold yuh steady",
+      "God will hold you steady",
+      "jam"
+    ],
+    [
+      "lässt Gerechte niemals wanken",
+      "never lets the righteous totter",
+      "de"
     ],
     [
       "ọ gaghị ekwe ka onye ezi omume daa",
@@ -806,11 +811,6 @@
       "ba zai bar adali ya faɗi ba",
       "he will not let the righteous fall",
       "ha"
-    ],
-    [
-      "God wi hold yuh steady",
-      "God will hold you steady",
-      "jam"
     ]
   ],
   "23": [
@@ -820,14 +820,14 @@
       "pcm"
     ],
     [
-      "apànìyàn àti àwọn ẹlẹ́tàn",
-      "murderers and deceivers",
-      "yo"
-    ],
-    [
       "in die Grube stürzen",
       "cast into the pit",
       "de"
+    ],
+    [
+      "apànìyàn àti àwọn ẹlẹ́tàn",
+      "murderers and deceivers",
+      "yo"
     ],
     [
       "anshei damim umirma lo yechetzu yemeihem",

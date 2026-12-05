@@ -6,19 +6,24 @@
       "yo"
     ],
     [
-      "Lord no dey our side",
-      "the LORD were not on our side",
+      "es jetzt laut sagen",
+      "say it aloud now",
+      "de"
+    ],
+    [
+      "dígalo ahora Israel",
+      "let Israel say it now",
+      "es"
+    ],
+    [
+      "if di LORD no bin dey our side",
+      "if the LORD had not been on our side",
       "pcm"
     ],
     [
       "lulei Adonai shehayah lanu yomar na Yisrael",
       "if the LORD had not been for us, let Israel say it",
       "he"
-    ],
-    [
-      "es jetzt laut sagen",
-      "say it aloud now",
-      "de"
     ],
     [
       "si Dieu n était pas avec nous",
@@ -29,17 +34,12 @@
       "ọ bụrụ na Chineke anọghị anyị",
       "if God had not been with us",
       "ig"
-    ],
-    [
-      "dígalo ahora Israel",
-      "let Israel say it now",
-      "es"
     ]
   ],
   "2": [
     [
-      "Lord no dey our side",
-      "the LORD were not on our side",
+      "if di LORD no bin dey our side",
+      "if the LORD had not been on our side",
       "pcm"
     ],
     [
@@ -80,11 +80,6 @@
       "pcm"
     ],
     [
-      "ìbínú wọn jó sí wa",
-      "their anger burned against us",
-      "yo"
-    ],
-    [
       "azai chayim belaunu bacharot apam banu",
       "then they would have swallowed us alive when anger burned against us",
       "he"
@@ -93,6 +88,11 @@
       "lebendig wären wir verschlungen",
       "we would have been swallowed alive",
       "de"
+    ],
+    [
+      "ìbínú wọn jó sí wa",
+      "their anger burned against us",
+      "yo"
     ],
     [
       "leur colère brûlait contre nous",
@@ -117,16 +117,6 @@
       "pcm"
     ],
     [
-      "azai hamayim shetafuni nachlah avar al nafsheinu",
-      "then waters would have swept us away and the stream crossed over our soul",
-      "he"
-    ],
-    [
-      "der Strom überflutete unsere Seele",
-      "the stream overwhelmed our soul",
-      "de"
-    ],
-    [
       "le torrent nous submergeait",
       "the torrent was overwhelming us",
       "fr"
@@ -135,6 +125,16 @@
       "mmiri ga ekpuchi anyị",
       "water would cover us",
       "ig"
+    ],
+    [
+      "azai hamayim shetafuni nachlah avar al nafsheinu",
+      "then waters would have swept us away and the stream crossed over our soul",
+      "he"
+    ],
+    [
+      "der Strom überflutete unsere Seele",
+      "the stream overwhelmed our soul",
+      "de"
     ]
   ],
   "5": [
@@ -144,8 +144,8 @@
       "yo"
     ],
     [
-      "proud water for cover us",
-      "proud waters would have covered us",
+      "di raging waters for cover our soul",
+      "the raging waters would have covered our soul",
       "pcm"
     ],
     [
@@ -171,7 +171,7 @@
   ],
   "6": [
     [
-      "make we bless the Lord",
+      "make we bless di LORD",
       "let us bless the LORD",
       "pcm"
     ],
@@ -203,7 +203,7 @@
   ],
   "7": [
     [
-      "our soul escape like bird",
+      "our soul don escape like bird",
       "our soul escaped like a bird",
       "pcm"
     ],
@@ -211,16 +211,6 @@
       "ẹyẹ kúrò nínú ìdẹkùn",
       "a bird out of the snare",
       "yo"
-    ],
-    [
-      "nafsheinu ketzipor nimletah mipach yokshim hapach nishbar",
-      "our soul escaped like a bird from the trap; the snare broke",
-      "he"
-    ],
-    [
-      "die Falle ist zerbrochen",
-      "the trap is broken",
-      "de"
     ],
     [
       "tsuntsu ya tsere daga tarko",
@@ -231,6 +221,16 @@
       "bird fly free from trap",
       "the bird flew free from the trap",
       "jam"
+    ],
+    [
+      "nafsheinu ketzipor nimletah mipach yokshim hapach nishbar",
+      "our soul escaped like a bird from the trap; the snare broke",
+      "he"
+    ],
+    [
+      "die Falle ist zerbrochen",
+      "the trap is broken",
+      "de"
     ]
   ],
   "8": [
@@ -250,11 +250,6 @@
       "he"
     ],
     [
-      "Himmel und Erde gemacht",
-      "made heaven and earth",
-      "de"
-    ],
-    [
       "taimakonmu cikin sunan Ubangiji",
       "our help is in the LORD’s name",
       "ha"
@@ -263,6 +258,11 @@
       "God name help wi",
       "God’s name helps us",
       "jam"
+    ],
+    [
+      "Himmel und Erde gemacht",
+      "made heaven and earth",
+      "de"
     ]
   ]
 }

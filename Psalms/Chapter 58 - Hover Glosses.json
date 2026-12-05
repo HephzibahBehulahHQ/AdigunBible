@@ -16,11 +16,6 @@
       "de"
     ],
     [
-      "haomnam elem tzedek tedaberun meisharim tishpetu",
-      "do you indeed speak righteousness and judge uprightly",
-      "he"
-    ],
-    [
       "jugez-vous avec droiture",
       "do you judge uprightly",
       "fr"
@@ -34,6 +29,11 @@
       "kuna yin hukunci da adalci",
       "do you judge with justice",
       "ha"
+    ],
+    [
+      "haomnam elem tzedek tedaberun meisharim tishpetu",
+      "do you indeed speak righteousness and judge uprightly",
+      "he"
     ]
   ],
   "2": [
@@ -41,6 +41,11 @@
       "dey plan wicked things",
       "plan wicked things",
       "pcm"
+    ],
+    [
+      "zukatanku suna aikata mugunta",
+      "your hearts work wickedness",
+      "ha"
     ],
     [
       "ń wọn ìwà ipá",
@@ -53,24 +58,19 @@
       "de"
     ],
     [
-      "af balev olot tifalun baaretz chamas yedeikhem",
-      "indeed in the heart you work wickedness; on earth your hands weigh violence",
-      "he"
-    ],
-    [
       "vos mains pèsent la violence",
       "your hands weigh violence",
       "fr"
     ],
     [
-      "zukatanku suna aikata mugunta",
-      "your hearts work wickedness",
-      "ha"
-    ],
-    [
       "Dem hand weigh out violence",
       "their hands weigh out violence",
       "jam"
+    ],
+    [
+      "af balev olot tifalun baaretz chamas yedeikhem",
+      "indeed in the heart you work wickedness; on earth your hands weigh violence",
+      "he"
     ]
   ],
   "3": [
@@ -90,11 +90,6 @@
       "de"
     ],
     [
-      "zoru reshaim merachem tau mibeten doverei khazav",
-      "the wicked are estranged from the womb and go astray speaking lies",
-      "he"
-    ],
-    [
       "ha na-ekwu okwu ụgha",
       "they speak lies",
       "ig"
@@ -108,6 +103,11 @@
       "hablan mentiras desde el vientre",
       "they speak lies from the womb",
       "es"
+    ],
+    [
+      "zoru reshaim merachem tau mibeten doverei khazav",
+      "the wicked are estranged from the womb and go astray speaking lies",
+      "he"
     ]
   ],
   "4": [
@@ -115,6 +115,11 @@
       "bad like snake poison",
       "is like a serpent’s venom",
       "pcm"
+    ],
+    [
+      "Snake venom inna dem mouth",
+      "snake venom is in their mouth",
+      "jam"
     ],
     [
       "ń di etí wọn",
@@ -127,11 +132,6 @@
       "de"
     ],
     [
-      "chamat lamo kidmut chamat nachash kemo peten cheresh",
-      "their venom resembles serpent venom, like a deaf adder",
-      "he"
-    ],
-    [
       "ferment leurs oreilles",
       "close their ears",
       "fr"
@@ -142,9 +142,9 @@
       "ig"
     ],
     [
-      "Snake venom inna dem mouth",
-      "snake venom is in their mouth",
-      "jam"
+      "chamat lamo kidmut chamat nachash kemo peten cheresh",
+      "their venom resembles serpent venom, like a deaf adder",
+      "he"
     ]
   ],
   "5": [
@@ -164,11 +164,6 @@
       "de"
     ],
     [
-      "asher lo yishma lekol melachashim chover chavarim",
-      "which will not listen to the voice of charmers, however skillful",
-      "he"
-    ],
-    [
       "n’écoutent pas les charmeurs",
       "do not listen to charmers",
       "fr"
@@ -182,6 +177,11 @@
       "hawasikilizi sauti ya mchawi",
       "they do not hear the charmer’s voice",
       "sw"
+    ],
+    [
+      "asher lo yishma lekol melachashim chover chavarim",
+      "which will not listen to the voice of charmers, however skillful",
+      "he"
     ]
   ],
   "6": [
@@ -189,21 +189,6 @@
       "break dem teeth inside mouth",
       "break their teeth in their mouths",
       "pcm"
-    ],
-    [
-      "fọ eyín àwọn kìnnìún ọ̀dọ́",
-      "break the teeth of young lions",
-      "yo"
-    ],
-    [
-      "zerbrich die Zähne der Löwen",
-      "break the lions’ teeth",
-      "de"
-    ],
-    [
-      "Elohim haros shinneimo befimo maltet kefirim netotz Adonai",
-      "God break their teeth in their mouths; Lord break young lions’ fangs",
-      "he"
     ],
     [
       "gbajie ezé ha n’ọnụ ha",
@@ -216,9 +201,24 @@
       "ha"
     ],
     [
+      "fọ eyín àwọn kìnnìún ọ̀dọ́",
+      "break the teeth of young lions",
+      "yo"
+    ],
+    [
+      "zerbrich die Zähne der Löwen",
+      "break the lions’ teeth",
+      "de"
+    ],
+    [
       "Break di young lion fang",
       "break the young lion’s fang",
       "jam"
+    ],
+    [
+      "Elohim haros shinneimo befimo maltet kefirim netotz Adonai",
+      "God break their teeth in their mouths; Lord break young lions’ fangs",
+      "he"
     ]
   ],
   "7": [
@@ -238,11 +238,6 @@
       "de"
     ],
     [
-      "yimmasu khemo mayim yithaleku yidrok chitzav",
-      "let them melt like running water; when he bends his bow",
-      "he"
-    ],
-    [
       "qu’ils se dissipent comme l’eau",
       "may they dissipate like water",
       "fr"
@@ -256,6 +251,11 @@
       "como flechas quebradas",
       "like broken arrows",
       "es"
+    ],
+    [
+      "yimmasu khemo mayim yithaleku yidrok chitzav",
+      "let them melt like running water; when he bends his bow",
+      "he"
     ]
   ],
   "8": [
@@ -275,11 +275,6 @@
       "de"
     ],
     [
-      "kemo shablul temas yahalo nefel eshet bal chazu shamesh",
-      "like a snail melting away, like a stillborn child that never saw the sun",
-      "he"
-    ],
-    [
       "ha agaghị ahụ anyanwụ",
       "they will not see the sun",
       "ig"
@@ -293,6 +288,11 @@
       "Dem never see di sun",
       "they never see the sun",
       "jam"
+    ],
+    [
+      "kemo shablul temas yahalo nefel eshet bal chazu shamesh",
+      "like a snail melting away, like a stillborn child that never saw the sun",
+      "he"
     ]
   ],
   "9": [
@@ -312,11 +312,6 @@
       "de"
     ],
     [
-      "beterem yavinu siroteikhem atad kemo chai kemo charon",
-      "before your pots feel thorns, he sweeps them away, living and in wrath",
-      "he"
-    ],
-    [
       "avant que brûlent les épines",
       "before the thorns burn",
       "fr"
@@ -330,6 +325,11 @@
       "upepo mkali utawachukua",
       "a strong wind will carry them away",
       "sw"
+    ],
+    [
+      "beterem yavinu siroteikhem atad kemo chai kemo charon",
+      "before your pots feel thorns, he sweeps them away, living and in wrath",
+      "he"
     ]
   ],
   "10": [
@@ -337,21 +337,6 @@
       "go rejoice when dem see God judge",
       "will rejoice on seeing judgment",
       "pcm"
-    ],
-    [
-      "yóò wẹ ẹsẹ̀ rẹ̀",
-      "will wash his feet",
-      "yo"
-    ],
-    [
-      "im Blut der Gottlosen",
-      "in the blood of the wicked",
-      "de"
-    ],
-    [
-      "yismach tzaddik ki chazah nakam peamav yirchatz bedam harasha",
-      "the righteous rejoices seeing vengeance; he washes his feet in the wicked’s blood",
-      "he"
     ],
     [
       "onye ezi omume ga-aṅụrị ọṅụ",
@@ -367,6 +352,21 @@
       "Di righteous see vengeance",
       "the righteous sees vengeance",
       "jam"
+    ],
+    [
+      "yóò wẹ ẹsẹ̀ rẹ̀",
+      "will wash his feet",
+      "yo"
+    ],
+    [
+      "im Blut der Gottlosen",
+      "in the blood of the wicked",
+      "de"
+    ],
+    [
+      "yismach tzaddik ki chazah nakam peamav yirchatz bedam harasha",
+      "the righteous rejoices seeing vengeance; he washes his feet in the wicked’s blood",
+      "he"
     ]
   ],
   "11": [
@@ -381,16 +381,6 @@
       "yo"
     ],
     [
-      "Gott richtet auf der Erde",
-      "God judges on the earth",
-      "de"
-    ],
-    [
-      "akh peri latzaddik akh yesh Elohim shoftim baaretz",
-      "surely the righteous have reward; surely God judges in the earth",
-      "he"
-    ],
-    [
       "il y a récompense pour le juste",
       "there is a reward for the righteous",
       "fr"
@@ -401,9 +391,19 @@
       "ha"
     ],
     [
+      "Gott richtet auf der Erde",
+      "God judges on the earth",
+      "de"
+    ],
+    [
       "Dios juzga en la tierra",
       "God judges on earth",
       "es"
+    ],
+    [
+      "akh peri latzaddik akh yesh Elohim shoftim baaretz",
+      "surely the righteous have reward; surely God judges in the earth",
+      "he"
     ]
   ]
 }

@@ -22,15 +22,15 @@ const rows = [
 ];
 
 const voice = [
-  `Sing the Lord a fresh song: his wonders deserve it, {{pcm}}. His own right hand and holy arm won the victory, {{yo}}; {{de}}; {{fr}}; {{ig}}; {{es}}. {{he}}.`,
-  `The Lord has made his salvation known—{{pcm}}—and shown the nations his righteousness, {{yo}}. {{de}}; {{ha}}; {{jam}}. {{he}}.`,
-  `He remembered his steadfast love and truth toward Israel, {{pcm}}; now the farthest places have seen our God's salvation. {{yo}}; {{de}}; {{fr}}; {{ig}}. {{he}}.`,
-  `Whole earth, break into loud, joyful song for the Lord—{{pcm}}! {{yo}}; {{de}}; {{ha}}; {{jam}}. {{he}}.`,
-  `Let the harp carry the song—{{pcm}}—and sing a psalm to the Lord, {{yo}}. {{de}}; {{fr}}; {{ig}}. {{he}}.`,
-  `Let trumpets and the horn ring out before the Lord, the King—{{pcm}}. {{yo}}; {{de}}; {{ha}}; {{jam}}. {{he}}.`,
-  `Sea, roar with everything in you; world, let all your people join—{{pcm}}. {{yo}}; {{de}}; {{fr}}; {{ig}}. {{he}}.`,
-  `Rivers, clap your hands; hills, sing together—{{pcm}}. {{yo}}; {{de}}; {{ha}}; {{jam}}. {{he}}.`,
-  `Sing before the Lord, because he is coming to judge the earth—{{pcm}}. He will judge the world in righteousness and its peoples with equity, {{yo}}; {{de}}; {{fr}}; {{ig}}; {{sw}}. {{he}}.`,
+  `A new song for the LORD—his wonders call for one, {{pcm}}, {{fr}}, {{ig}}, {{es}}! His own right hand and holy arm won the victory, {{yo}}, {{de}}; {{he}}.`,
+  `He made his saving power visible, {{pcm}}, {{de}}, {{ha}}. Nations could see his righteousness for themselves, {{yo}}, {{jam}}; {{he}}.`,
+  `He has not forgotten his faithful love and truth toward Israel, {{pcm}}, {{yo}}, {{de}}. Now even earth's far edge has seen our God's salvation, {{fr}}, {{ig}}; {{he}}.`,
+  `Whole earth, let joy break out loud before the LORD, {{pcm}}, {{yo}}, {{de}}! Sing until the praise carries, {{ha}}, {{jam}}; {{he}}.`,
+  `Bring out the harp, {{pcm}}, {{de}}, {{fr}}. Let its strings support a song of praise to the LORD, {{yo}}, {{ig}}; {{he}}.`,
+  `Sound the trumpets and the horn, {{pcm}}, {{yo}}, {{de}}! Let that joyful noise rise before the LORD, our King, {{ha}}, {{jam}}; {{he}}.`,
+  `Sea, roar with every creature in you, {{pcm}}, {{yo}}, {{de}}. World, let everyone living in you join the sound, {{fr}}, {{ig}}; {{he}}.`,
+  `Rivers, clap those hands of water, {{pcm}}, {{yo}}, {{de}}. Hills, sing together with them, {{ha}}, {{jam}}; {{he}}.`,
+  `All creation sings before the LORD because he is coming to judge the earth, {{pcm}}, {{de}}, {{fr}}. The world will receive righteous judgment; its peoples will be judged with fairness, {{yo}}, {{ig}}, {{sw}}; {{he}}.`,
 ];
 for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
 writePsalmsDraft(98, rows, 'saved bible.zip Psalm 98 (9 verses)');

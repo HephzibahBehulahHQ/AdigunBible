@@ -16,11 +16,6 @@
       "de"
     ],
     [
-      "Elohim zenachtanu peratztanu anaftah teshovev lanu",
-      "God you cast us off, scattered us, were angry; restore us",
-      "he"
-    ],
-    [
       "reviens vers nous",
       "return to us",
       "fr"
@@ -34,6 +29,11 @@
       "ka dawo gare mu",
       "return to us",
       "ha"
+    ],
+    [
+      "Elohim zenachtanu peratztanu anaftah teshovev lanu",
+      "God you cast us off, scattered us, were angry; restore us",
+      "he"
     ]
   ],
   "2": [
@@ -48,16 +48,6 @@
       "yo"
     ],
     [
-      "die Erde bebt noch",
-      "the earth still shakes",
-      "de"
-    ],
-    [
-      "hirash-ta eretz petzamtah refah shevareha ki matah",
-      "you made the earth tremble and split it; heal its breaches for it shakes",
-      "he"
-    ],
-    [
       "guéris ses brèches",
       "heal its breaches",
       "fr"
@@ -68,9 +58,19 @@
       "ig"
     ],
     [
+      "die Erde bebt noch",
+      "the earth still shakes",
+      "de"
+    ],
+    [
       "Di earth still shake",
       "the earth still shakes",
       "jam"
+    ],
+    [
+      "hirash-ta eretz petzamtah refah shevareha ki matah",
+      "you made the earth tremble and split it; heal its breaches for it shakes",
+      "he"
     ]
   ],
   "3": [
@@ -90,11 +90,6 @@
       "de"
     ],
     [
-      "hireita ammeka kashah hishkitanu yayin tarelah",
-      "you showed your people hardship and made us drink staggering wine",
-      "he"
-    ],
-    [
       "anyị ṅụrụ mmanya nke ụjọ",
       "we drank wine of bewilderment",
       "ig"
@@ -108,6 +103,11 @@
       "vino de aturdimiento",
       "wine of staggering",
       "es"
+    ],
+    [
+      "hireita ammeka kashah hishkitanu yayin tarelah",
+      "you showed your people hardship and made us drink staggering wine",
+      "he"
     ]
   ],
   "4": [
@@ -115,6 +115,11 @@
       "give your people banner",
       "give your people a banner",
       "pcm"
+    ],
+    [
+      "une bannière pour tes fidèles",
+      "a banner for your faithful ones",
+      "fr"
     ],
     [
       "gbé àsíá náà sókè",
@@ -127,16 +132,6 @@
       "de"
     ],
     [
-      "natata lireeikha nes lehitnoses mipnei koshet",
-      "you gave those fearing you a banner to display because of truth",
-      "he"
-    ],
-    [
-      "une bannière pour tes fidèles",
-      "a banner for your faithful ones",
-      "fr"
-    ],
-    [
       "tutar da za a nuna",
       "a banner to display",
       "ha"
@@ -145,6 +140,11 @@
       "Wave di banner fi truth",
       "wave the banner for truth",
       "jam"
+    ],
+    [
+      "natata lireeikha nes lehitnoses mipnei koshet",
+      "you gave those fearing you a banner to display because of truth",
+      "he"
     ]
   ],
   "5": [
@@ -152,21 +152,6 @@
       "fit find rescue now",
       "may find deliverance now",
       "pcm"
-    ],
-    [
-      "gbà wá là pẹ̀lú ọwọ́ ọ̀tún rẹ",
-      "save us with your right hand",
-      "yo"
-    ],
-    [
-      "erhöre mich und rette",
-      "answer me and save",
-      "de"
-    ],
-    [
-      "lemaan yechaltzun yedidekha hoshia yeminekha vaaneni",
-      "so your beloved may be delivered; save with your right hand and answer me",
-      "he"
     ],
     [
       "zọpụta ndị ị hụrụ n’anya",
@@ -182,6 +167,21 @@
       "waokoe wapendwa wako",
       "save your beloved",
       "sw"
+    ],
+    [
+      "gbà wá là pẹ̀lú ọwọ́ ọ̀tún rẹ",
+      "save us with your right hand",
+      "yo"
+    ],
+    [
+      "erhöre mich und rette",
+      "answer me and save",
+      "de"
+    ],
+    [
+      "lemaan yechaltzun yedidekha hoshia yeminekha vaaneni",
+      "so your beloved may be delivered; save with your right hand and answer me",
+      "he"
     ]
   ],
   "6": [
@@ -201,11 +201,6 @@
       "de"
     ],
     [
-      "Elohim diber beqodsho eelozah achalqah Shekhem",
-      "God has spoken in his holiness; I will rejoice and divide Shechem",
-      "he"
-    ],
-    [
       "je mesurerai la vallée de Soukkoth",
       "I will measure the valley of Succoth",
       "fr"
@@ -219,6 +214,11 @@
       "Mi measure Succoth valley",
       "I measure Succoth’s valley",
       "jam"
+    ],
+    [
+      "Elohim diber beqodsho eelozah achalqah Shekhem",
+      "God has spoken in his holiness; I will rejoice and divide Shechem",
+      "he"
     ]
   ],
   "7": [
@@ -238,9 +238,9 @@
       "de"
     ],
     [
-      "li Gilad veli Menashe ve-Efrayim maoz roshi Yehudah mechokeki",
-      "Gilead and Manasseh are mine, Ephraim my head’s strength, Judah my lawgiver",
-      "he"
+      "Efraín es mi fortaleza",
+      "Ephraim is my strength",
+      "es"
     ],
     [
       "Juda est mon législateur",
@@ -253,9 +253,9 @@
       "ha"
     ],
     [
-      "Efraín es mi fortaleza",
-      "Ephraim is my strength",
-      "es"
+      "li Gilad veli Menashe ve-Efrayim maoz roshi Yehudah mechokeki",
+      "Gilead and Manasseh are mine, Ephraim my head’s strength, Judah my lawgiver",
+      "he"
     ]
   ],
   "8": [
@@ -265,24 +265,14 @@
       "pcm"
     ],
     [
-      "èmi yóò ju bàtà mi",
-      "I will cast my shoe",
-      "yo"
-    ],
-    [
-      "juble laut wegen mir",
-      "triumph loudly because of me",
-      "de"
-    ],
-    [
-      "Moav sir rachtzi al Edom ashlikh naali alai Peleshet hitroai",
-      "Moab is my washpot; on Edom I cast my shoe; Philistia triumph because of me",
-      "he"
-    ],
-    [
       "Moab bụ ite ịsa m",
       "Moab is my washpot",
       "ig"
+    ],
+    [
+      "èmi yóò ju bàtà mi",
+      "I will cast my shoe",
+      "yo"
     ],
     [
       "zan jefa takalmata bisa Edom",
@@ -290,9 +280,19 @@
       "ha"
     ],
     [
+      "juble laut wegen mir",
+      "triumph loudly because of me",
+      "de"
+    ],
+    [
       "Philistia shout triumph bout mi",
       "Philistia shouts triumph because of me",
       "jam"
+    ],
+    [
+      "Moav sir rachtzi al Edom ashlikh naali alai Peleshet hitroai",
+      "Moab is my washpot; on Edom I cast my shoe; Philistia triumph because of me",
+      "he"
     ]
   ],
   "9": [
@@ -312,11 +312,6 @@
       "de"
     ],
     [
-      "mi yovileni ir matzor mi nachani ad Edom",
-      "who will bring me into the fortified city; who leads me to Edom",
-      "he"
-    ],
-    [
       "qui me conduira en Édom",
       "who will lead me to Edom",
       "fr"
@@ -330,6 +325,11 @@
       "nani atanifikisha Edomu",
       "who will bring me to Edom",
       "sw"
+    ],
+    [
+      "mi yovileni ir matzor mi nachani ad Edom",
+      "who will bring me into the fortified city; who leads me to Edom",
+      "he"
     ]
   ],
   "10": [
@@ -349,11 +349,6 @@
       "de"
     ],
     [
-      "halo atah Elohim zenachtanu velo tetze Elohim betzivoteinu",
-      "was it not you God who cast us off and did not go out with our armies",
-      "he"
-    ],
-    [
       "ị jereghị na ndị agha anyị",
       "you did not go with our armies",
       "ig"
@@ -367,6 +362,11 @@
       "God never march wid wi army",
       "God did not march with our army",
       "jam"
+    ],
+    [
+      "halo atah Elohim zenachtanu velo tetze Elohim betzivoteinu",
+      "was it not you God who cast us off and did not go out with our armies",
+      "he"
     ]
   ],
   "11": [
@@ -386,11 +386,6 @@
       "de"
     ],
     [
-      "havah lanu ezrat mitzareh veshav teshuat adam",
-      "give us help from trouble, for human deliverance is vain",
-      "he"
-    ],
-    [
       "l’aide humaine est vaine",
       "human help is vain",
       "fr"
@@ -404,6 +399,11 @@
       "vana es la ayuda humana",
       "human help is vain",
       "es"
+    ],
+    [
+      "havah lanu ezrat mitzareh veshav teshuat adam",
+      "give us help from trouble, for human deliverance is vain",
+      "he"
     ]
   ],
   "12": [
@@ -423,11 +423,6 @@
       "de"
     ],
     [
-      "be-Elohim naaseh chayil vehu yavus tzareinu",
-      "through God we shall do valiantly and he will tread down our foes",
-      "he"
-    ],
-    [
       "Chineke ga-azọda ndị iro anyị",
       "God will trample our enemies",
       "ig"
@@ -441,6 +436,11 @@
       "God trample wi enemies",
       "God tramples our enemies",
       "jam"
+    ],
+    [
+      "be-Elohim naaseh chayil vehu yavus tzareinu",
+      "through God we shall do valiantly and he will tread down our foes",
+      "he"
     ]
   ]
 }

@@ -1,5 +1,7 @@
 # Psalm 122 — local draft evidence
 
+Verse-by-verse voice pass (2026-12-05): Compared all nine saved source verses to the emoji-stripped draft, then rewrote each English frame around the joyful invitation, Jerusalem's gates and joined city, tribes giving thanks, Davidic judgment seats, peace prayer, and seeking the city's good for the LORD's house. Reworked Pidgin in verses 1, 3, 8–9 with matching gloss meanings. No external language source was used; native fluency is unverified. Regeneration, compile, reader verifier, and strict structural audit pass: 9 ordered verses and 54 hover glosses, zero hard flags and nine fixed-cue advisories. Independent full spoken voice, native-language, theological and rendered hover/navigation checks remain pending.
+
 Status: **provisional source-reviewed draft; full voice, native-language, and rendering gates pending; not complete or release ready**.
 
 Source: saved local `Chapter 122.txt`, 9 ordered verses. The draft keeps the joyful invitation to the LORD's house, standing in Jerusalem's gates, the joined city, the LORD's tribes going up to thank his name according to Israel's testimony, Davidic judgment thrones, and prayers for peace and prosperity inside Jerusalem for the sake of friends and God's house. Verses 4–5 need independent contextual review of the festival and throne language.

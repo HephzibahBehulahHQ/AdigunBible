@@ -16,11 +16,6 @@
       "de"
     ],
     [
-      "akh el Elohim dumiyah nafshi",
-      "my soul waits silently for God alone",
-      "he"
-    ],
-    [
       "mon salut vient de lui",
       "my salvation comes from him",
       "fr"
@@ -29,6 +24,11 @@
       "mkpụrụ obi m chere Chineke",
       "my soul waits for God",
       "ig"
+    ],
+    [
+      "akh el Elohim dumiyah nafshi",
+      "my soul waits silently for God alone",
+      "he"
     ]
   ],
   "2": [
@@ -48,11 +48,6 @@
       "de"
     ],
     [
-      "tsuri vishuati misgavi hu",
-      "he is my rock, salvation, and fortress",
-      "he"
-    ],
-    [
       "lui seul est mon rocher",
       "he alone is my rock",
       "fr"
@@ -61,6 +56,11 @@
       "ọ bụ ebe mgbaba m",
       "he is my refuge",
       "ig"
+    ],
+    [
+      "tsuri vishuati misgavi hu",
+      "he is my rock, salvation, and fortress",
+      "he"
     ]
   ],
   "3": [
@@ -68,11 +68,6 @@
       "una dey plot against one man",
       "you plot against one man",
       "pcm"
-    ],
-    [
-      "a ó pa gbogbo yín",
-      "all of you will be killed",
-      "yo"
     ],
     [
       "eine wankende Mauer sein",
@@ -85,14 +80,19 @@
       "he"
     ],
     [
-      "vous tomberez tous ensemble",
-      "you will all fall together",
-      "fr"
-    ],
-    [
       "mgbidi ahụ na ada ada",
       "that wall is falling over",
       "ig"
+    ],
+    [
+      "a ó pa gbogbo yín",
+      "all of you will be killed",
+      "yo"
+    ],
+    [
+      "vous tomberez tous ensemble",
+      "you will all fall together",
+      "fr"
     ]
   ],
   "4": [
@@ -112,14 +112,14 @@
       "de"
     ],
     [
-      "bekirbam yekalelu oto sham",
-      "inside themselves they curse him there",
-      "he"
-    ],
-    [
       "leur bouche bénit dehors",
       "their mouth blesses outwardly",
       "fr"
+    ],
+    [
+      "bekirbam yekalelu oto sham",
+      "inside themselves they curse him there",
+      "he"
     ],
     [
       "n obi ha na akọcha",
@@ -144,11 +144,6 @@
       "de"
     ],
     [
-      "ki mimenu tikvati hi",
-      "for my hope is from him",
-      "he"
-    ],
-    [
       "fatana tana daga gare shi",
       "my hope comes from him",
       "ha"
@@ -157,6 +152,11 @@
       "mi hope deh inna God",
       "my hope is in God",
       "jam"
+    ],
+    [
+      "ki mimenu tikvati hi",
+      "for my hope is from him",
+      "he"
     ]
   ],
   "6": [
@@ -171,14 +171,14 @@
       "yo"
     ],
     [
+      "God alone a mi rock",
+      "God alone is my rock",
+      "jam"
+    ],
+    [
       "ich werde nicht wanken",
       "I will not be shaken",
       "de"
-    ],
-    [
-      "tsuri vishuati misgavi hu",
-      "he is my rock, salvation, and fortress",
-      "he"
     ],
     [
       "ba zan girgiza ba",
@@ -186,9 +186,9 @@
       "ha"
     ],
     [
-      "God alone a mi rock",
-      "God alone is my rock",
-      "jam"
+      "tsuri vishuati misgavi hu",
+      "he is my rock, salvation, and fortress",
+      "he"
     ]
   ],
   "7": [
@@ -196,6 +196,11 @@
       "rescue and glory stay",
       "salvation and glory remain",
       "pcm"
+    ],
+    [
+      "all mi honour deh deh",
+      "all my honor is there",
+      "jam"
     ],
     [
       "ni àpáta agbára mi",
@@ -208,19 +213,14 @@
       "de"
     ],
     [
-      "tsur ozi machsi beElohim",
-      "the rock of my strength and refuge is in God",
-      "he"
-    ],
-    [
       "Allah ne mafakata mai ƙarfi",
       "God is my strong refuge",
       "ha"
     ],
     [
-      "all mi honour deh deh",
-      "all my honor is there",
-      "jam"
+      "tsur ozi machsi beElohim",
+      "the rock of my strength and refuge is in God",
+      "he"
     ]
   ],
   "8": [
@@ -235,16 +235,6 @@
       "yo"
     ],
     [
-      "er ist unsere Zuflucht",
-      "he is our refuge",
-      "de"
-    ],
-    [
-      "Elohim machseh lanu selah",
-      "God is a refuge for us; pause",
-      "he"
-    ],
-    [
       "ku zubar da zuciyarku gare shi",
       "pour out your hearts before him",
       "ha"
@@ -253,6 +243,16 @@
       "pour out yuh heart to God",
       "pour out your heart to God",
       "jam"
+    ],
+    [
+      "er ist unsere Zuflucht",
+      "he is our refuge",
+      "de"
+    ],
+    [
+      "Elohim machseh lanu selah",
+      "God is a refuge for us; pause",
+      "he"
     ]
   ],
   "9": [
@@ -272,20 +272,20 @@
       "de"
     ],
     [
-      "bemozenayim hevel hem kulam",
-      "on the scales they are altogether a breath",
-      "he"
-    ],
-    [
       "todos pesan menos que humo",
       "all weigh less than smoke",
       "es"
+    ],
+    [
+      "bemozenayim hevel hem kulam",
+      "on the scales they are altogether a breath",
+      "he"
     ]
   ],
   "10": [
     [
-      "trust power built on oppression",
-      "trust power built on oppression",
+      "No put your trust for oppression",
+      "do not trust in oppression",
       "pcm"
     ],
     [
@@ -299,20 +299,20 @@
       "de"
     ],
     [
-      "im osher yanuv al tashitu lev",
-      "if riches grow, do not set your heart on them",
-      "he"
-    ],
-    [
       "mali ikiongezeka usiweke moyo",
       "if wealth increases do not set your heart",
       "sw"
+    ],
+    [
+      "im osher yanuv al tashitu lev",
+      "if riches grow, do not set your heart on them",
+      "he"
     ]
   ],
   "11": [
     [
-      "talk this truth once",
-      "spoke this truth once",
+      "don talk am one time",
+      "has spoken it once",
       "pcm"
     ],
     [
@@ -333,7 +333,7 @@
   ],
   "12": [
     [
-      "mercy belong to you",
+      "na you get mercy",
       "mercy belongs to you",
       "pcm"
     ],

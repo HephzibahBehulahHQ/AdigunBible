@@ -26,17 +26,17 @@ const rows = [
 ];
 
 const voice = [
-  `Come on, let's sing to the Lord—{{pcm}}! {{yo}}; let the rock who saved us hear our joy, {{de}}, {{fr}}, {{es}}. {{he}}.`,
-  `Let's walk into his presence grateful, {{pcm}}; {{yo}}. Bring psalms and let the joy ring: {{de}}, {{ig}}, {{ha}}. {{he}}.`,
-  `The Lord is a great God, {{yo}}; a great King above every god, {{pcm}}. {{de}}; {{ha}}; {{ig}}. {{he}}.`,
-  `Go down to earth's deepest places or up to the mountain peaks: all of it is in his hand, {{pcm}}. {{yo}}; {{de}}; {{jam}}. {{he}}.`,
-  `The sea belongs to him because he made it—{{pcm}}—and his hands shaped dry land, {{yo}}. {{de}}; {{fr}}; {{jam}}. {{he}}.`,
-  `Come worship; bow low before the Lord who made us, {{pcm}}. {{yo}}; {{de}}; {{ig}}. {{he}}.`,
-  `He is our God, and {{pcm}}; we are the sheep he tends, {{yo}}. {{de}}; {{ha}}; {{fr}}. Today, if you hear his voice, listen: {{he}}.`,
-  `Don't harden your hearts like they did in the wilderness, {{pcm}}; {{yo}}. Remember that day of testing: {{de}}; {{jam}}. {{he}}.`,
-  `“Your ancestors tested me even after seeing what I did—{{pcm}}. {{yo}}; {{de}}; {{fr}}. {{he}}.”`,
-  `“For forty years that generation grieved me; {{pcm}}. I said, ‘Their hearts keep straying; they haven't learned my ways.’ {{yo}}; {{de}}; {{ig}}; {{sw}}. {{he}}.”`,
-  `“In my anger, {{pcm}}. That oath was final: they will not enter my rest—{{yo}}. {{de}}; {{ha}}; {{jam}}. {{he}}.”`,
+  `Come on, let's sing to the LORD, {{pcm}}, {{yo}}! Let joy break out for the rock who saves us, {{de}}, {{fr}}, {{es}}; {{he}}.`,
+  `Let's step into his presence carrying thanks, {{pcm}}, {{yo}}. Bring psalms; let the whole room hear that joy, {{de}}, {{ig}}, {{ha}}; {{he}}.`,
+  `The LORD is God in a big way, {{yo}}, {{de}}, {{ig}}—a King higher than every so-called god, {{pcm}}, {{ha}}; {{he}}.`,
+  `Reach down to earth's deepest places: they fit in his hand, {{pcm}}, {{yo}}. Look up to the mountain peaks: they belong to him too, {{de}}, {{jam}}; {{he}}.`,
+  `The sea is his; he made it, {{pcm}}, {{de}}, {{fr}}. Dry land came from the same hands, {{yo}}, {{jam}}; {{he}}.`,
+  `Come, bow down and worship, {{pcm}}, {{yo}}, {{de}}. Kneel before the LORD who made us, {{ig}}; {{he}}.`,
+  `He's our God, and we are his pasture people, {{pcm}}, {{de}}, {{ha}}—sheep cared for by his own hand, {{yo}}, {{fr}}. Today, if his voice reaches you, hear it, {{he}}.`,
+  `Do not lock your hearts shut, {{pcm}}. Remember the wilderness when they challenged and tested God, {{yo}}, {{de}}, {{jam}}; {{he}}.`,
+  `God says, “Your ancestors tested me, {{pcm}}, even with my work right in front of their eyes, {{yo}}, {{de}}, {{fr}}; {{he}}.”`,
+  `“For forty years I carried grief over that generation, {{pcm}}. Their hearts kept wandering, and they would not learn my ways, {{yo}}, {{de}}, {{ig}}, {{sw}}; {{he}}.”`,
+  `“So in my anger I swore an oath, {{pcm}}, {{de}}, {{ha}}. They will not enter my rest, {{yo}}, {{jam}}; {{he}}.”`,
 ];
 for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
 writePsalmsDraft(95, rows, 'saved bible.zip Psalm 95 (11 verses)');

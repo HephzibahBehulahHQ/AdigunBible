@@ -1,5 +1,7 @@
 # Psalm 120 — local draft evidence
 
+Verse-by-verse voice pass (2026-12-05): Checked the seven saved source verses against the emoji-stripped draft in order. Reworked the whole spoken sequence from distress and deceitful speech through the warrior arrows/juniper coals, Meshech and Kedar, and the speaker's peace against their war. Corrected five compressed Nigerian Pidgin switches and contextual hover meanings without making the grief or judgment playful. Regeneration, compile, reader verifier, and strict structural audit pass: 7 ordered verses, 46 matching hover glosses, zero hard flags. The fixed-cue heuristic flags seven lines; independent native-language, theological and full spoken-voice review and actual rendered hover/navigation remain pending.
+
 Status: **provisional source-reviewed draft; full voice, native-language, and rendering gates pending; not complete or release ready**.
 
 Source: saved local `Chapter 120.txt`, 7 ordered verses. The draft keeps the distress cry and answer, rescue plea against lying lips, the question to a deceitful tongue, sharp warrior arrows and juniper coals, Meshech and Kedar, long life beside peace-haters, and the final contrast between the speaker's peace and their war. Verses 3–5 need independent review of the judgment imagery and geographic allusion.

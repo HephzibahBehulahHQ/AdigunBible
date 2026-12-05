@@ -1,5 +1,7 @@
 # Psalm 124 — local draft evidence
 
+Verse-by-verse voice pass (2026-12-05): Compared all eight saved source verses with the emoji-stripped draft, then recast the repeated “if the LORD had not been for us” testimony as an escalating spoken account of attackers, swallowing rage, flooding waters, teeth, broken snare, and help in the Maker's name. Reworked Pidgin in verses 1–2 and 5–7 with matched hover meanings. No external language source was used; native fluency is unverified. Regeneration, compile, reader verifier, and strict structural audit pass: 8 ordered verses, 50 matched glosses, zero hard flags and eight fixed-cue advisories. Independent full spoken voice, native-language, theological and rendered hover/navigation checks remain pending.
+
 Status: **provisional source-reviewed draft; full voice, native-language, and rendering gates pending; not complete or release ready**.
 
 Source: saved local `Chapter 124.txt`, 8 ordered verses. The draft keeps Israel's repeated conditional testimony that the LORD was on its side, the threat of angry attackers swallowing them alive, floodwaters overwhelming them, the LORD refusing to make them prey, the bird escaping a broken snare, and help in the LORD's name as Maker of heaven and earth. Verses 1–5 need independent review of the repeated conditional and flood imagery.

@@ -1,5 +1,7 @@
 # Psalm 125 — local draft evidence
 
+Verse-by-verse voice pass (2026-12-05): Compared all five saved source verses to the emoji-stripped draft and rewrote every English frame around Zion's steadiness, the mountains around Jerusalem, the wicked rod and its moral danger, blessing for the upright, and peace for Israel. Revised Pidgin in each verse and matched the hover meanings. No external language source was used; native fluency is unverified. Regeneration, compile, reader verifier, and strict structural audit pass: 5 ordered verses, 38 matched glosses, zero hard flags and five fixed-cue advisories. Independent full spoken voice, native-language, theological and rendered hover/navigation checks remain pending.
+
 Status: **provisional source-reviewed draft; full voice, native-language, and rendering gates pending; not complete or release ready**.
 
 Source: saved local `Chapter 125.txt`, 5 ordered verses. The draft keeps the Zion image for those trusting the LORD, mountains around Jerusalem as his protection, the wicked rod not resting on the righteous inheritance lest they turn to wrong, the prayer for the good and upright, and the contrasting end of the crooked with peace on Israel. Verses 1–3 and 5 need independent contextual review of the promises and judgment.

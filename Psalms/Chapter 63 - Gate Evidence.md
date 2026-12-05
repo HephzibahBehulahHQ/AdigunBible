@@ -20,3 +20,9 @@ Status: **draft; do not mark editorially complete**. Independent voice, language
 - Regenerated with the corrected shared Psalm emoji mapper, then compiled: 11/11 source-ordered verses; 64/64 hover gloss entries matched by the local reader-candidate verifier. Core Pidgin, Yoruba, German, and Hebrew switches meet the automated per-verse minimum; chapter language mix and strict structural audit passed with zero hard failures.
 - No new source-wording correction was recorded in this pass; prior local editorial notes remain applicable.
 - Full original spoken-voice, theological meaning, native-language accuracy, actual reader hover/navigation, and visual rendering still need independent review. This remains a provisional local draft, not final release approval.
+
+## Verse-by-verse editorial revision — 5 December 2026
+
+- Compared all 11 saved source verses with the emoji-stripped draft in order. Rewrote each main verse frame while retaining “you are my God,” early seeking, soul and body thirst in a dry land (1); power and glory previously seen in the sanctuary (2); lovingkindness better than life (3); blessing while alive with raised hands (4); rich-food satisfaction and joyful lips (5); bed and night-watch meditation (6); past help and rejoicing under wings (7); close following and God’s sustaining right hand (8); the enemies’ descent, sword, and foxes (9–10); and the king’s joy, faithful oath, and silenced liars (11).
+- Replaced verse 1’s imprecise “you are mine” with the source’s direct confession “you are my God”; removed casual filler from serious worship and judgment. Regenerated 11/11 ordered verses; compiled and matched 64/64 contextual hover glosses. Strict audit: zero hard flags, 11 main-prose cue advisories.
+- Independent theological and native-language review, actual reader hover/navigation, and visual rendering remain pending; this is a provisional local draft.
