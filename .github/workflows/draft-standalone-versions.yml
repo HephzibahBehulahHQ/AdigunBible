@@ -53,6 +53,8 @@ jobs:
           CMAKE_ARGS: '-DGGML_NATIVE=OFF -DGGML_AVX2=ON -DGGML_CUDA=OFF'
           CMAKE_BUILD_PARALLEL_LEVEL: '2'
         run: python -m pip install --disable-pip-version-check -r scripts/open-model-requirements.txt
+      - name: Validate native structured-output grammars
+        run: python scripts/validate-open-model-grammar.py
       - name: Download and verify pinned open model
         run: python scripts/prepare-open-model.py --directory "$RUNNER_TEMP/adigun-open-model"
       - name: Generate bounded unreviewed local draft

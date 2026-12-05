@@ -129,14 +129,14 @@ def run_local(model, instruction, verses):
     token = {'type': 'object', 'required': ['word', 'emoji'], 'additionalProperties': False,
              'properties': {'word': {'type': 'string', 'pattern': "^[A-Za-z0-9’'-]+$"},
                             'emoji': {'type': 'string', 'enum': list(PALETTE)},
-                            'prefix': {'type': 'string', 'enum': ['', '“', '"', '(']},
+                            'prefix': {'type': 'string', 'enum': ['', '“', '(']},
                             'punctuation': {'type': 'string', 'enum': ['', ',', '.', '!', '?', ';', ':', '—', '…', '.”', '!”', '?”', ')']}}}
     schema = {'type': 'object', 'required': ['verses'], 'additionalProperties': False,
               'properties': {'verses': {'type': 'array', 'minItems': len(verses),
               'maxItems': len(verses), 'items': {'type': 'object',
               'required': ['number', 'words'], 'additionalProperties': False,
               'properties': {'number': {'type': 'integer', 'enum': [row['number'] for row in verses]},
-                             'words': {'type': 'array', 'minItems': 1, 'maxItems': 200, 'items': token}}}}}}
+                             'words': {'type': 'array', 'minItems': 1, 'items': token}}}}}}
     instruction = instruction.replace('Return JSON: {"verses":[{"number":1,"text":"..."}]}.',
         'Return the required JSON words arrays. Each word entry contains one rewritten word and its fitting emoji, with optional prefix and punctuation. Do not copy the source wording.')
     result = model.create_chat_completion(messages=[
@@ -150,7 +150,7 @@ def run_local(model, instruction, verses):
     rows = []
     for verse in document['verses']:
         words = verse.get('words')
-        if not isinstance(words, list) or not words:
+        if not isinstance(words, list) or not words or len(words) > 200:
             raise ValueError('Local model did not return structured word/emoji pairs')
         parts = []
         for entry in words:
