@@ -17,6 +17,8 @@ await cp(new URL('reader-language-views.js', repository), new URL('reader/reader
 await cp(new URL('reader-version-store.js', repository), new URL('reader/reader-version-store.js', output));
 await cp(new URL('reader-language-genesis-1.js', repository), new URL('reader/reader-language-genesis-1.js', output));
 await cp(new URL('data/books/', repository), new URL('reader/versions/', output), { recursive: true });
+await cp(new URL('data/ai-edition/', repository), new URL('reader/ai-edition/', output), { recursive: true });
+await cp(new URL('data/extra-editions/', repository), new URL('reader/extra-editions/', output), { recursive: true });
 
 const localScripts = new Set([...reader.matchAll(/<script src="([^"\/]+\/(?:chapter-\d+|render-verse)\.js)"><\/script>/g)].map(([, file]) => file));
 for (const file of localScripts) {

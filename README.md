@@ -7,12 +7,12 @@ AdigunBible is one original, contemporary Scripture edition and its reading webs
 | Part | Current implementation |
 | --- | --- |
 | Public studio | `studio/index.html`, `studio/studio.css`, and `studio/studio.js`; **3** sample verses and **3** canvas presets (Orbit, Focus, Constellation) |
-| Reader | `index.html` plus **609** referenced chapter and rendering scripts, **2** pilot language-view scripts, one reusable version store, and **66** lazy-loaded book files; book and chapter navigation, verse text, contextual language glosses, and a floating reading-language selector |
+| Reader | `index.html` plus **609** referenced chapter and rendering scripts, **2** pilot language-view scripts, one reusable version store, **66** base version files, **66** separate Adigun Edition files, and **528** files for eight additional named editions; book and chapter navigation, verse text, contextual language glosses, and a floating version selector |
 | Access | `worker/index.mjs`; a four minute guest trial, email registration and verification, password sign in, session cookies, and protected reader assets |
 | Hosting | Cloudflare Worker at `adigunbible.hephzibahbehulah.com`; the legacy GitHub Pages redirect runs only when Pages is enabled (currently disabled) |
 | Editorial records | Chapter source files, local drafts, gloss data, and `release-evidence/` are retained because the release audits use them |
 
-The UI has **2 HTML source pages**: the studio and the reader. It uses plain HTML, CSS, and JavaScript, with no component framework or package manifest. The Worker build copies the studio, reader, and per-book version files into `dist-worker/`; it does not publish editorial source files, the full master JSON, or source Bible archives as reader assets.
+The UI has **2 HTML source pages**: the studio and the reader. It uses plain HTML, CSS, and JavaScript, with no component framework or package manifest. The Worker build copies the studio, reader, and per-book edition files into `dist-worker/`; it does not publish editorial source files, the full master JSON, or source Bible archives as reader assets.
 
 ## Local commands
 
@@ -21,12 +21,13 @@ Use the existing Node.js installation. No dependency installation is required fo
 ```powershell
 node scripts/build-product.mjs
 node --test scripts/product-access.test.mjs scripts/reader-language-views.test.mjs scripts/reader-version-store.test.mjs
+node scripts/edition-coverage.mjs
 node scripts/build-legacy-redirect.mjs
 node scripts/release-gate.mjs --main
 node scripts/audit-provisional-batch.mjs
 ```
 
-The first command builds the Worker asset directory. The second tests access and authentication. The legacy redirect build writes `dist-legacy/`. The last two commands validate the published chapter evidence and provisional batch from the repository root; they do not replace independent editorial review.
+The first command builds the Worker asset directory. The second tests access and authentication. The edition coverage command verifies all imported book files and their verse-number alignment, then writes `data/edition-coverage.json`. The legacy redirect build writes `dist-legacy/`. The last two commands validate the published chapter evidence and provisional batch from the repository root; they do not replace independent editorial review.
 
 To rebuild language data after changing the mixed reader corpus or licensed source archives, run `node scripts/export-reader-corpus.mjs`, then `python merge_bible_versions.py` with Python 3.13 or another compatible Python 3 installation. The merger takes the local VPL archives in `data/raw/` by default; `--base`, `--yoruba`, `--german`, `--hebrew-ot`, `--hebrew-nt`, and `--output` accept other paths. Its output is `data/adigunbible_master.json`, `data/version-coverage.json`, and 66 `data/books/*.json` files. It imports only chapters whose numbered verse sets match the reader, recording mismatches for review. No UI source code contains generated translations.
 
@@ -36,4 +37,4 @@ Deployment is defined in `.github/workflows/pages.yml`: pull requests run the ed
 
 `AGENTS.md` and `adigun bibel global prompt.md` define the canonical voice and release process. `release-evidence/owner-provisional-batch.json` identifies the owner-authorized provisional chapters and the reviews still pending. `release-evidence/migrated-chapters.json` records the audited migrated chapter scripts. The chapter working drafts and gate notes are editorial records, not current release-status summaries.
 
-The saved `bible.zip` is a local English source reference cited by chapter records and drafting tools. It is not part of the Worker asset build. The floating selector offers the original AdigunBible mix and standalone Yoruba, German, Hebrew, Nigerian Pidgin, and Gen Z views. Yoruba (Biblica Open Yoruba Contemporary Bible, CC BY-SA 4.0) covers **30,514 / 31,102** reader verses; 16 chapters with differing verse-number sets remain mixed. German (Luther 1912) covers **31,102 / 31,102**. Hebrew (Westminster Leningrad Codex for the Old Testament and Salkinson for the New Testament) covers **28,014 / 31,102**; 140 chapters with differing verse-number sets remain mixed. The earlier authored Genesis 1:1 pilot supplies the other standalone views for that verse. No whole-corpus Pidgin or standalone Gen Z source has been imported, so those choices remain unavailable elsewhere. Any missing selected text safely falls back to the original mixed verse. Selecting several available languages displays their full texts in the same verse; the aligned Genesis pilot keeps its segment-level code-switching. The selector shows chapter coverage, and these views do not imply editorial approval of the mixed edition. See `data/SOURCES.md` and the reader's source-rights page for licenses and alignment limits.
+The saved `bible.zip` is a local English source reference cited by chapter records and drafting tools. It is not part of the Worker asset build. The floating selector offers **15 choices**: the original AdigunBible mix, its earlier Gen Z and Pidgin pilots, the distinct Adigun-AiBible Adigun Edition, Yoruba, Hebrew, three named German editions, and named French, Spanish, Hausa, Igbo, Arabic, and English editions. The Adigun Edition has text for **31,048 / 31,102** reader verses; Romans 14 and 16 have different verse-number sets and four other aligned verses have empty source text, so those references fall back to the mix. Yoruba covers **30,514 / 31,102**; German Luther 1912 covers **31,102 / 31,102**; Hebrew covers **28,014 / 31,102**. The Gen Z and Pidgin pilots still cover only Genesis 1:1. Other named editions are imported by their exact edition ID, so German editions and the two different Gen Z texts remain separate. Any missing selected text safely falls back to the original mixed verse. Selecting several available editions displays their full texts in the same verse; the aligned Genesis pilot keeps its segment-level code-switching. The selector shows chapter coverage. See `data/edition-coverage.json`, `data/SOURCES.md`, and the reader's source-rights page for exact coverage, licenses, and alignment limits.

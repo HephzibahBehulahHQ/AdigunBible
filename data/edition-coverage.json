@@ -1,0 +1,1778 @@
+{
+  "baseVerses": 31102,
+  "baseChapters": 1189,
+  "editions": {
+    "ai-edition": {
+      "sourceVerses": 31103,
+      "alignedVerses": 31048,
+      "alignedChapters": 1187,
+      "mismatchedChapters": [
+        {
+          "book": "ROM",
+          "chapter": 14,
+          "sourceVerses": 26,
+          "readerVerses": 23
+        },
+        {
+          "book": "ROM",
+          "chapter": 16,
+          "sourceVerses": 25,
+          "readerVerses": 27
+        }
+      ],
+      "extraChapters": [],
+      "emptyVerses": [
+        "ACT/8:37",
+        "ACT/15:34",
+        "ACT/24:7",
+        "LUK/17:36",
+        "ROM/16:25"
+      ]
+    },
+    "extra-editions/arb-vandyck": {
+      "sourceVerses": 31104,
+      "alignedVerses": 31067,
+      "alignedChapters": 1187,
+      "mismatchedChapters": [
+        {
+          "book": "1TI",
+          "chapter": 6,
+          "sourceVerses": 22,
+          "readerVerses": 21
+        },
+        {
+          "book": "3JN",
+          "chapter": 1,
+          "sourceVerses": 15,
+          "readerVerses": 14
+        }
+      ],
+      "extraChapters": [],
+      "emptyVerses": []
+    },
+    "extra-editions/deu-elberfelder1905": {
+      "sourceVerses": 31102,
+      "alignedVerses": 31102,
+      "alignedChapters": 1189,
+      "mismatchedChapters": [],
+      "extraChapters": [],
+      "emptyVerses": []
+    },
+    "extra-editions/deu-textbibel1906": {
+      "sourceVerses": 31157,
+      "alignedVerses": 27891,
+      "alignedChapters": 1040,
+      "mismatchedChapters": [
+        {
+          "book": "1CH",
+          "chapter": 5,
+          "sourceVerses": 41,
+          "readerVerses": 26
+        },
+        {
+          "book": "1CH",
+          "chapter": 6,
+          "sourceVerses": 66,
+          "readerVerses": 81
+        },
+        {
+          "book": "1CO",
+          "chapter": 14,
+          "sourceVerses": 39,
+          "readerVerses": 40
+        },
+        {
+          "book": "1KI",
+          "chapter": 4,
+          "sourceVerses": 20,
+          "readerVerses": 34
+        },
+        {
+          "book": "1KI",
+          "chapter": 5,
+          "sourceVerses": 32,
+          "readerVerses": 18
+        },
+        {
+          "book": "1KI",
+          "chapter": 22,
+          "sourceVerses": 54,
+          "readerVerses": 53
+        },
+        {
+          "book": "1SA",
+          "chapter": 21,
+          "sourceVerses": 16,
+          "readerVerses": 15
+        },
+        {
+          "book": "1SA",
+          "chapter": 23,
+          "sourceVerses": 28,
+          "readerVerses": 29
+        },
+        {
+          "book": "1SA",
+          "chapter": 24,
+          "sourceVerses": 23,
+          "readerVerses": 22
+        },
+        {
+          "book": "2CH",
+          "chapter": 1,
+          "sourceVerses": 18,
+          "readerVerses": 17
+        },
+        {
+          "book": "2CH",
+          "chapter": 2,
+          "sourceVerses": 17,
+          "readerVerses": 18
+        },
+        {
+          "book": "2CH",
+          "chapter": 13,
+          "sourceVerses": 23,
+          "readerVerses": 22
+        },
+        {
+          "book": "2CH",
+          "chapter": 14,
+          "sourceVerses": 14,
+          "readerVerses": 15
+        },
+        {
+          "book": "2CH",
+          "chapter": 21,
+          "sourceVerses": 19,
+          "readerVerses": 20
+        },
+        {
+          "book": "2CO",
+          "chapter": 13,
+          "sourceVerses": 13,
+          "readerVerses": 14
+        },
+        {
+          "book": "2KI",
+          "chapter": 11,
+          "sourceVerses": 20,
+          "readerVerses": 21
+        },
+        {
+          "book": "2KI",
+          "chapter": 12,
+          "sourceVerses": 22,
+          "readerVerses": 21
+        },
+        {
+          "book": "2SA",
+          "chapter": 18,
+          "sourceVerses": 32,
+          "readerVerses": 33
+        },
+        {
+          "book": "2SA",
+          "chapter": 19,
+          "sourceVerses": 44,
+          "readerVerses": 43
+        },
+        {
+          "book": "3JN",
+          "chapter": 1,
+          "sourceVerses": 15,
+          "readerVerses": 14
+        },
+        {
+          "book": "ACT",
+          "chapter": 19,
+          "sourceVerses": 40,
+          "readerVerses": 41
+        },
+        {
+          "book": "DAN",
+          "chapter": 3,
+          "sourceVerses": 33,
+          "readerVerses": 30
+        },
+        {
+          "book": "DAN",
+          "chapter": 4,
+          "sourceVerses": 34,
+          "readerVerses": 37
+        },
+        {
+          "book": "DAN",
+          "chapter": 5,
+          "sourceVerses": 30,
+          "readerVerses": 31
+        },
+        {
+          "book": "DAN",
+          "chapter": 6,
+          "sourceVerses": 29,
+          "readerVerses": 28
+        },
+        {
+          "book": "DEU",
+          "chapter": 5,
+          "sourceVerses": 30,
+          "readerVerses": 33
+        },
+        {
+          "book": "DEU",
+          "chapter": 12,
+          "sourceVerses": 31,
+          "readerVerses": 32
+        },
+        {
+          "book": "DEU",
+          "chapter": 13,
+          "sourceVerses": 19,
+          "readerVerses": 18
+        },
+        {
+          "book": "DEU",
+          "chapter": 22,
+          "sourceVerses": 29,
+          "readerVerses": 30
+        },
+        {
+          "book": "DEU",
+          "chapter": 23,
+          "sourceVerses": 26,
+          "readerVerses": 25
+        },
+        {
+          "book": "DEU",
+          "chapter": 28,
+          "sourceVerses": 69,
+          "readerVerses": 68
+        },
+        {
+          "book": "DEU",
+          "chapter": 29,
+          "sourceVerses": 28,
+          "readerVerses": 29
+        },
+        {
+          "book": "ECC",
+          "chapter": 4,
+          "sourceVerses": 17,
+          "readerVerses": 16
+        },
+        {
+          "book": "ECC",
+          "chapter": 5,
+          "sourceVerses": 19,
+          "readerVerses": 20
+        },
+        {
+          "book": "EXO",
+          "chapter": 5,
+          "sourceVerses": 22,
+          "readerVerses": 23
+        },
+        {
+          "book": "EXO",
+          "chapter": 7,
+          "sourceVerses": 29,
+          "readerVerses": 25
+        },
+        {
+          "book": "EXO",
+          "chapter": 8,
+          "sourceVerses": 28,
+          "readerVerses": 32
+        },
+        {
+          "book": "EXO",
+          "chapter": 21,
+          "sourceVerses": 37,
+          "readerVerses": 36
+        },
+        {
+          "book": "EXO",
+          "chapter": 22,
+          "sourceVerses": 30,
+          "readerVerses": 31
+        },
+        {
+          "book": "EZK",
+          "chapter": 20,
+          "sourceVerses": 44,
+          "readerVerses": 49
+        },
+        {
+          "book": "EZK",
+          "chapter": 21,
+          "sourceVerses": 37,
+          "readerVerses": 32
+        },
+        {
+          "book": "GEN",
+          "chapter": 31,
+          "sourceVerses": 54,
+          "readerVerses": 55
+        },
+        {
+          "book": "GEN",
+          "chapter": 32,
+          "sourceVerses": 33,
+          "readerVerses": 32
+        },
+        {
+          "book": "HOS",
+          "chapter": 1,
+          "sourceVerses": 9,
+          "readerVerses": 11
+        },
+        {
+          "book": "HOS",
+          "chapter": 2,
+          "sourceVerses": 25,
+          "readerVerses": 23
+        },
+        {
+          "book": "HOS",
+          "chapter": 11,
+          "sourceVerses": 11,
+          "readerVerses": 12
+        },
+        {
+          "book": "HOS",
+          "chapter": 12,
+          "sourceVerses": 15,
+          "readerVerses": 14
+        },
+        {
+          "book": "HOS",
+          "chapter": 13,
+          "sourceVerses": 15,
+          "readerVerses": 16
+        },
+        {
+          "book": "HOS",
+          "chapter": 14,
+          "sourceVerses": 10,
+          "readerVerses": 9
+        },
+        {
+          "book": "ISA",
+          "chapter": 8,
+          "sourceVerses": 23,
+          "readerVerses": 22
+        },
+        {
+          "book": "ISA",
+          "chapter": 9,
+          "sourceVerses": 20,
+          "readerVerses": 21
+        },
+        {
+          "book": "ISA",
+          "chapter": 31,
+          "sourceVerses": 8,
+          "readerVerses": 9
+        },
+        {
+          "book": "ISA",
+          "chapter": 38,
+          "sourceVerses": 21,
+          "readerVerses": 22
+        },
+        {
+          "book": "ISA",
+          "chapter": 64,
+          "sourceVerses": 11,
+          "readerVerses": 12
+        },
+        {
+          "book": "JER",
+          "chapter": 8,
+          "sourceVerses": 23,
+          "readerVerses": 22
+        },
+        {
+          "book": "JER",
+          "chapter": 9,
+          "sourceVerses": 25,
+          "readerVerses": 26
+        },
+        {
+          "book": "JHN",
+          "chapter": 10,
+          "sourceVerses": 41,
+          "readerVerses": 42
+        },
+        {
+          "book": "JHN",
+          "chapter": 15,
+          "sourceVerses": 25,
+          "readerVerses": 27
+        },
+        {
+          "book": "JOB",
+          "chapter": 40,
+          "sourceVerses": 32,
+          "readerVerses": 24
+        },
+        {
+          "book": "JOB",
+          "chapter": 41,
+          "sourceVerses": 26,
+          "readerVerses": 34
+        },
+        {
+          "book": "JOL",
+          "chapter": 2,
+          "sourceVerses": 27,
+          "readerVerses": 32
+        },
+        {
+          "book": "JOL",
+          "chapter": 3,
+          "sourceVerses": 5,
+          "readerVerses": 21
+        },
+        {
+          "book": "JON",
+          "chapter": 1,
+          "sourceVerses": 15,
+          "readerVerses": 17
+        },
+        {
+          "book": "JON",
+          "chapter": 2,
+          "sourceVerses": 11,
+          "readerVerses": 10
+        },
+        {
+          "book": "LEV",
+          "chapter": 5,
+          "sourceVerses": 26,
+          "readerVerses": 19
+        },
+        {
+          "book": "LEV",
+          "chapter": 6,
+          "sourceVerses": 23,
+          "readerVerses": 30
+        },
+        {
+          "book": "MAL",
+          "chapter": 3,
+          "sourceVerses": 24,
+          "readerVerses": 18
+        },
+        {
+          "book": "MAT",
+          "chapter": 14,
+          "sourceVerses": 35,
+          "readerVerses": 36
+        },
+        {
+          "book": "MIC",
+          "chapter": 4,
+          "sourceVerses": 14,
+          "readerVerses": 13
+        },
+        {
+          "book": "MIC",
+          "chapter": 5,
+          "sourceVerses": 14,
+          "readerVerses": 15
+        },
+        {
+          "book": "NAM",
+          "chapter": 1,
+          "sourceVerses": 14,
+          "readerVerses": 15
+        },
+        {
+          "book": "NAM",
+          "chapter": 2,
+          "sourceVerses": 14,
+          "readerVerses": 13
+        },
+        {
+          "book": "NEH",
+          "chapter": 3,
+          "sourceVerses": 38,
+          "readerVerses": 32
+        },
+        {
+          "book": "NEH",
+          "chapter": 4,
+          "sourceVerses": 17,
+          "readerVerses": 23
+        },
+        {
+          "book": "NEH",
+          "chapter": 9,
+          "sourceVerses": 37,
+          "readerVerses": 38
+        },
+        {
+          "book": "NEH",
+          "chapter": 10,
+          "sourceVerses": 40,
+          "readerVerses": 39
+        },
+        {
+          "book": "NUM",
+          "chapter": 16,
+          "sourceVerses": 35,
+          "readerVerses": 50
+        },
+        {
+          "book": "NUM",
+          "chapter": 17,
+          "sourceVerses": 28,
+          "readerVerses": 13
+        },
+        {
+          "book": "NUM",
+          "chapter": 29,
+          "sourceVerses": 39,
+          "readerVerses": 40
+        },
+        {
+          "book": "NUM",
+          "chapter": 30,
+          "sourceVerses": 17,
+          "readerVerses": 16
+        },
+        {
+          "book": "PSA",
+          "chapter": 2,
+          "sourceVerses": 13,
+          "readerVerses": 12
+        },
+        {
+          "book": "PSA",
+          "chapter": 3,
+          "sourceVerses": 9,
+          "readerVerses": 8
+        },
+        {
+          "book": "PSA",
+          "chapter": 4,
+          "sourceVerses": 9,
+          "readerVerses": 8
+        },
+        {
+          "book": "PSA",
+          "chapter": 5,
+          "sourceVerses": 13,
+          "readerVerses": 12
+        },
+        {
+          "book": "PSA",
+          "chapter": 6,
+          "sourceVerses": 11,
+          "readerVerses": 10
+        },
+        {
+          "book": "PSA",
+          "chapter": 7,
+          "sourceVerses": 18,
+          "readerVerses": 17
+        },
+        {
+          "book": "PSA",
+          "chapter": 8,
+          "sourceVerses": 10,
+          "readerVerses": 9
+        },
+        {
+          "book": "PSA",
+          "chapter": 9,
+          "sourceVerses": 21,
+          "readerVerses": 20
+        },
+        {
+          "book": "PSA",
+          "chapter": 12,
+          "sourceVerses": 9,
+          "readerVerses": 8
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "sourceVerses": 51,
+          "readerVerses": 50
+        },
+        {
+          "book": "PSA",
+          "chapter": 19,
+          "sourceVerses": 15,
+          "readerVerses": 14
+        },
+        {
+          "book": "PSA",
+          "chapter": 20,
+          "sourceVerses": 10,
+          "readerVerses": 9
+        },
+        {
+          "book": "PSA",
+          "chapter": 21,
+          "sourceVerses": 14,
+          "readerVerses": 13
+        },
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "sourceVerses": 32,
+          "readerVerses": 31
+        },
+        {
+          "book": "PSA",
+          "chapter": 30,
+          "sourceVerses": 13,
+          "readerVerses": 12
+        },
+        {
+          "book": "PSA",
+          "chapter": 31,
+          "sourceVerses": 25,
+          "readerVerses": 24
+        },
+        {
+          "book": "PSA",
+          "chapter": 34,
+          "sourceVerses": 23,
+          "readerVerses": 22
+        },
+        {
+          "book": "PSA",
+          "chapter": 36,
+          "sourceVerses": 13,
+          "readerVerses": 12
+        },
+        {
+          "book": "PSA",
+          "chapter": 38,
+          "sourceVerses": 23,
+          "readerVerses": 22
+        },
+        {
+          "book": "PSA",
+          "chapter": 39,
+          "sourceVerses": 14,
+          "readerVerses": 13
+        },
+        {
+          "book": "PSA",
+          "chapter": 40,
+          "sourceVerses": 18,
+          "readerVerses": 17
+        },
+        {
+          "book": "PSA",
+          "chapter": 41,
+          "sourceVerses": 14,
+          "readerVerses": 13
+        },
+        {
+          "book": "PSA",
+          "chapter": 42,
+          "sourceVerses": 12,
+          "readerVerses": 11
+        },
+        {
+          "book": "PSA",
+          "chapter": 44,
+          "sourceVerses": 27,
+          "readerVerses": 26
+        },
+        {
+          "book": "PSA",
+          "chapter": 45,
+          "sourceVerses": 18,
+          "readerVerses": 17
+        },
+        {
+          "book": "PSA",
+          "chapter": 46,
+          "sourceVerses": 12,
+          "readerVerses": 11
+        },
+        {
+          "book": "PSA",
+          "chapter": 47,
+          "sourceVerses": 10,
+          "readerVerses": 9
+        },
+        {
+          "book": "PSA",
+          "chapter": 48,
+          "sourceVerses": 15,
+          "readerVerses": 14
+        },
+        {
+          "book": "PSA",
+          "chapter": 49,
+          "sourceVerses": 21,
+          "readerVerses": 20
+        },
+        {
+          "book": "PSA",
+          "chapter": 51,
+          "sourceVerses": 21,
+          "readerVerses": 19
+        },
+        {
+          "book": "PSA",
+          "chapter": 52,
+          "sourceVerses": 11,
+          "readerVerses": 9
+        },
+        {
+          "book": "PSA",
+          "chapter": 53,
+          "sourceVerses": 7,
+          "readerVerses": 6
+        },
+        {
+          "book": "PSA",
+          "chapter": 54,
+          "sourceVerses": 8,
+          "readerVerses": 7
+        },
+        {
+          "book": "PSA",
+          "chapter": 55,
+          "sourceVerses": 24,
+          "readerVerses": 23
+        },
+        {
+          "book": "PSA",
+          "chapter": 56,
+          "sourceVerses": 14,
+          "readerVerses": 13
+        },
+        {
+          "book": "PSA",
+          "chapter": 57,
+          "sourceVerses": 12,
+          "readerVerses": 11
+        },
+        {
+          "book": "PSA",
+          "chapter": 58,
+          "sourceVerses": 12,
+          "readerVerses": 11
+        },
+        {
+          "book": "PSA",
+          "chapter": 59,
+          "sourceVerses": 18,
+          "readerVerses": 17
+        },
+        {
+          "book": "PSA",
+          "chapter": 60,
+          "sourceVerses": 14,
+          "readerVerses": 12
+        },
+        {
+          "book": "PSA",
+          "chapter": 61,
+          "sourceVerses": 9,
+          "readerVerses": 8
+        },
+        {
+          "book": "PSA",
+          "chapter": 62,
+          "sourceVerses": 13,
+          "readerVerses": 12
+        },
+        {
+          "book": "PSA",
+          "chapter": 63,
+          "sourceVerses": 12,
+          "readerVerses": 11
+        },
+        {
+          "book": "PSA",
+          "chapter": 64,
+          "sourceVerses": 12,
+          "readerVerses": 10
+        },
+        {
+          "book": "PSA",
+          "chapter": 65,
+          "sourceVerses": 14,
+          "readerVerses": 13
+        },
+        {
+          "book": "PSA",
+          "chapter": 67,
+          "sourceVerses": 8,
+          "readerVerses": 7
+        },
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "sourceVerses": 36,
+          "readerVerses": 35
+        },
+        {
+          "book": "PSA",
+          "chapter": 69,
+          "sourceVerses": 37,
+          "readerVerses": 36
+        },
+        {
+          "book": "PSA",
+          "chapter": 70,
+          "sourceVerses": 6,
+          "readerVerses": 5
+        },
+        {
+          "book": "PSA",
+          "chapter": 75,
+          "sourceVerses": 11,
+          "readerVerses": 10
+        },
+        {
+          "book": "PSA",
+          "chapter": 76,
+          "sourceVerses": 13,
+          "readerVerses": 12
+        },
+        {
+          "book": "PSA",
+          "chapter": 77,
+          "sourceVerses": 21,
+          "readerVerses": 20
+        },
+        {
+          "book": "PSA",
+          "chapter": 80,
+          "sourceVerses": 20,
+          "readerVerses": 19
+        },
+        {
+          "book": "PSA",
+          "chapter": 81,
+          "sourceVerses": 17,
+          "readerVerses": 16
+        },
+        {
+          "book": "PSA",
+          "chapter": 83,
+          "sourceVerses": 19,
+          "readerVerses": 18
+        },
+        {
+          "book": "PSA",
+          "chapter": 84,
+          "sourceVerses": 13,
+          "readerVerses": 12
+        },
+        {
+          "book": "PSA",
+          "chapter": 85,
+          "sourceVerses": 14,
+          "readerVerses": 13
+        },
+        {
+          "book": "PSA",
+          "chapter": 88,
+          "sourceVerses": 19,
+          "readerVerses": 18
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "sourceVerses": 53,
+          "readerVerses": 52
+        },
+        {
+          "book": "PSA",
+          "chapter": 92,
+          "sourceVerses": 16,
+          "readerVerses": 15
+        },
+        {
+          "book": "PSA",
+          "chapter": 102,
+          "sourceVerses": 29,
+          "readerVerses": 28
+        },
+        {
+          "book": "PSA",
+          "chapter": 108,
+          "sourceVerses": 14,
+          "readerVerses": 13
+        },
+        {
+          "book": "PSA",
+          "chapter": 127,
+          "sourceVerses": 6,
+          "readerVerses": 5
+        },
+        {
+          "book": "PSA",
+          "chapter": 140,
+          "sourceVerses": 14,
+          "readerVerses": 13
+        },
+        {
+          "book": "PSA",
+          "chapter": 142,
+          "sourceVerses": 8,
+          "readerVerses": 7
+        },
+        {
+          "book": "SNG",
+          "chapter": 6,
+          "sourceVerses": 12,
+          "readerVerses": 13
+        },
+        {
+          "book": "SNG",
+          "chapter": 7,
+          "sourceVerses": 14,
+          "readerVerses": 13
+        },
+        {
+          "book": "ZEC",
+          "chapter": 1,
+          "sourceVerses": 17,
+          "readerVerses": 21
+        },
+        {
+          "book": "ZEC",
+          "chapter": 2,
+          "sourceVerses": 17,
+          "readerVerses": 13
+        }
+      ],
+      "extraChapters": [
+        "JOL/4"
+      ],
+      "emptyVerses": []
+    },
+    "extra-editions/eng-asv": {
+      "sourceVerses": 31102,
+      "alignedVerses": 31086,
+      "alignedChapters": 1189,
+      "mismatchedChapters": [],
+      "extraChapters": [],
+      "emptyVerses": [
+        "ACT/8:37",
+        "ACT/15:34",
+        "ACT/24:7",
+        "ACT/28:29",
+        "JHN/5:4",
+        "LUK/17:36",
+        "LUK/23:17",
+        "MAT/17:21",
+        "MAT/18:11",
+        "MAT/23:14",
+        "MRK/7:16",
+        "MRK/9:44",
+        "MRK/9:46",
+        "MRK/11:26",
+        "MRK/15:28",
+        "ROM/16:24"
+      ]
+    },
+    "extra-editions/fra-lsg1910": {
+      "sourceVerses": 31170,
+      "alignedVerses": 29055,
+      "alignedChapters": 1083,
+      "mismatchedChapters": [
+        {
+          "book": "1KI",
+          "chapter": 22,
+          "sourceVerses": 54,
+          "readerVerses": 53
+        },
+        {
+          "book": "1SA",
+          "chapter": 20,
+          "sourceVerses": 43,
+          "readerVerses": 42
+        },
+        {
+          "book": "1SA",
+          "chapter": 23,
+          "sourceVerses": 28,
+          "readerVerses": 29
+        },
+        {
+          "book": "1SA",
+          "chapter": 24,
+          "sourceVerses": 23,
+          "readerVerses": 22
+        },
+        {
+          "book": "2CH",
+          "chapter": 13,
+          "sourceVerses": 23,
+          "readerVerses": 22
+        },
+        {
+          "book": "2CH",
+          "chapter": 14,
+          "sourceVerses": 14,
+          "readerVerses": 15
+        },
+        {
+          "book": "2CO",
+          "chapter": 13,
+          "sourceVerses": 13,
+          "readerVerses": 14
+        },
+        {
+          "book": "3JN",
+          "chapter": 1,
+          "sourceVerses": 15,
+          "readerVerses": 14
+        },
+        {
+          "book": "ACT",
+          "chapter": 19,
+          "sourceVerses": 40,
+          "readerVerses": 41
+        },
+        {
+          "book": "ECC",
+          "chapter": 4,
+          "sourceVerses": 17,
+          "readerVerses": 16
+        },
+        {
+          "book": "ECC",
+          "chapter": 5,
+          "sourceVerses": 19,
+          "readerVerses": 20
+        },
+        {
+          "book": "ECC",
+          "chapter": 11,
+          "sourceVerses": 8,
+          "readerVerses": 10
+        },
+        {
+          "book": "ECC",
+          "chapter": 12,
+          "sourceVerses": 16,
+          "readerVerses": 14
+        },
+        {
+          "book": "EXO",
+          "chapter": 7,
+          "sourceVerses": 29,
+          "readerVerses": 25
+        },
+        {
+          "book": "EXO",
+          "chapter": 8,
+          "sourceVerses": 28,
+          "readerVerses": 32
+        },
+        {
+          "book": "EZK",
+          "chapter": 20,
+          "sourceVerses": 44,
+          "readerVerses": 49
+        },
+        {
+          "book": "EZK",
+          "chapter": 21,
+          "sourceVerses": 37,
+          "readerVerses": 32
+        },
+        {
+          "book": "HOS",
+          "chapter": 1,
+          "sourceVerses": 9,
+          "readerVerses": 11
+        },
+        {
+          "book": "HOS",
+          "chapter": 2,
+          "sourceVerses": 25,
+          "readerVerses": 23
+        },
+        {
+          "book": "HOS",
+          "chapter": 11,
+          "sourceVerses": 11,
+          "readerVerses": 12
+        },
+        {
+          "book": "HOS",
+          "chapter": 12,
+          "sourceVerses": 15,
+          "readerVerses": 14
+        },
+        {
+          "book": "ISA",
+          "chapter": 8,
+          "sourceVerses": 23,
+          "readerVerses": 22
+        },
+        {
+          "book": "ISA",
+          "chapter": 9,
+          "sourceVerses": 20,
+          "readerVerses": 21
+        },
+        {
+          "book": "ISA",
+          "chapter": 64,
+          "sourceVerses": 11,
+          "readerVerses": 12
+        },
+        {
+          "book": "JOB",
+          "chapter": 34,
+          "sourceVerses": 36,
+          "readerVerses": 37
+        },
+        {
+          "book": "JOB",
+          "chapter": 38,
+          "sourceVerses": 38,
+          "readerVerses": 41
+        },
+        {
+          "book": "JOB",
+          "chapter": 39,
+          "sourceVerses": 38,
+          "readerVerses": 30
+        },
+        {
+          "book": "JOB",
+          "chapter": 40,
+          "sourceVerses": 28,
+          "readerVerses": 24
+        },
+        {
+          "book": "JOB",
+          "chapter": 41,
+          "sourceVerses": 25,
+          "readerVerses": 34
+        },
+        {
+          "book": "JON",
+          "chapter": 1,
+          "sourceVerses": 16,
+          "readerVerses": 17
+        },
+        {
+          "book": "JON",
+          "chapter": 2,
+          "sourceVerses": 11,
+          "readerVerses": 10
+        },
+        {
+          "book": "LEV",
+          "chapter": 5,
+          "sourceVerses": 26,
+          "readerVerses": 19
+        },
+        {
+          "book": "LEV",
+          "chapter": 6,
+          "sourceVerses": 23,
+          "readerVerses": 30
+        },
+        {
+          "book": "MIC",
+          "chapter": 4,
+          "sourceVerses": 14,
+          "readerVerses": 13
+        },
+        {
+          "book": "MIC",
+          "chapter": 5,
+          "sourceVerses": 14,
+          "readerVerses": 15
+        },
+        {
+          "book": "MRK",
+          "chapter": 9,
+          "sourceVerses": 51,
+          "readerVerses": 50
+        },
+        {
+          "book": "MRK",
+          "chapter": 10,
+          "sourceVerses": 53,
+          "readerVerses": 52
+        },
+        {
+          "book": "NAM",
+          "chapter": 1,
+          "sourceVerses": 14,
+          "readerVerses": 15
+        },
+        {
+          "book": "NAM",
+          "chapter": 2,
+          "sourceVerses": 14,
+          "readerVerses": 13
+        },
+        {
+          "book": "NUM",
+          "chapter": 29,
+          "sourceVerses": 39,
+          "readerVerses": 40
+        },
+        {
+          "book": "NUM",
+          "chapter": 30,
+          "sourceVerses": 17,
+          "readerVerses": 16
+        },
+        {
+          "book": "PSA",
+          "chapter": 3,
+          "sourceVerses": 9,
+          "readerVerses": 8
+        },
+        {
+          "book": "PSA",
+          "chapter": 4,
+          "sourceVerses": 9,
+          "readerVerses": 8
+        },
+        {
+          "book": "PSA",
+          "chapter": 5,
+          "sourceVerses": 13,
+          "readerVerses": 12
+        },
+        {
+          "book": "PSA",
+          "chapter": 6,
+          "sourceVerses": 11,
+          "readerVerses": 10
+        },
+        {
+          "book": "PSA",
+          "chapter": 7,
+          "sourceVerses": 18,
+          "readerVerses": 17
+        },
+        {
+          "book": "PSA",
+          "chapter": 8,
+          "sourceVerses": 10,
+          "readerVerses": 9
+        },
+        {
+          "book": "PSA",
+          "chapter": 9,
+          "sourceVerses": 21,
+          "readerVerses": 20
+        },
+        {
+          "book": "PSA",
+          "chapter": 12,
+          "sourceVerses": 9,
+          "readerVerses": 8
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "sourceVerses": 51,
+          "readerVerses": 50
+        },
+        {
+          "book": "PSA",
+          "chapter": 19,
+          "sourceVerses": 15,
+          "readerVerses": 14
+        },
+        {
+          "book": "PSA",
+          "chapter": 20,
+          "sourceVerses": 10,
+          "readerVerses": 9
+        },
+        {
+          "book": "PSA",
+          "chapter": 21,
+          "sourceVerses": 14,
+          "readerVerses": 13
+        },
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "sourceVerses": 32,
+          "readerVerses": 31
+        },
+        {
+          "book": "PSA",
+          "chapter": 30,
+          "sourceVerses": 13,
+          "readerVerses": 12
+        },
+        {
+          "book": "PSA",
+          "chapter": 31,
+          "sourceVerses": 25,
+          "readerVerses": 24
+        },
+        {
+          "book": "PSA",
+          "chapter": 34,
+          "sourceVerses": 23,
+          "readerVerses": 22
+        },
+        {
+          "book": "PSA",
+          "chapter": 36,
+          "sourceVerses": 13,
+          "readerVerses": 12
+        },
+        {
+          "book": "PSA",
+          "chapter": 38,
+          "sourceVerses": 23,
+          "readerVerses": 22
+        },
+        {
+          "book": "PSA",
+          "chapter": 39,
+          "sourceVerses": 14,
+          "readerVerses": 13
+        },
+        {
+          "book": "PSA",
+          "chapter": 40,
+          "sourceVerses": 18,
+          "readerVerses": 17
+        },
+        {
+          "book": "PSA",
+          "chapter": 41,
+          "sourceVerses": 14,
+          "readerVerses": 13
+        },
+        {
+          "book": "PSA",
+          "chapter": 42,
+          "sourceVerses": 12,
+          "readerVerses": 11
+        },
+        {
+          "book": "PSA",
+          "chapter": 44,
+          "sourceVerses": 27,
+          "readerVerses": 26
+        },
+        {
+          "book": "PSA",
+          "chapter": 45,
+          "sourceVerses": 18,
+          "readerVerses": 17
+        },
+        {
+          "book": "PSA",
+          "chapter": 46,
+          "sourceVerses": 12,
+          "readerVerses": 11
+        },
+        {
+          "book": "PSA",
+          "chapter": 47,
+          "sourceVerses": 10,
+          "readerVerses": 9
+        },
+        {
+          "book": "PSA",
+          "chapter": 48,
+          "sourceVerses": 15,
+          "readerVerses": 14
+        },
+        {
+          "book": "PSA",
+          "chapter": 49,
+          "sourceVerses": 21,
+          "readerVerses": 20
+        },
+        {
+          "book": "PSA",
+          "chapter": 51,
+          "sourceVerses": 21,
+          "readerVerses": 19
+        },
+        {
+          "book": "PSA",
+          "chapter": 52,
+          "sourceVerses": 11,
+          "readerVerses": 9
+        },
+        {
+          "book": "PSA",
+          "chapter": 53,
+          "sourceVerses": 7,
+          "readerVerses": 6
+        },
+        {
+          "book": "PSA",
+          "chapter": 54,
+          "sourceVerses": 9,
+          "readerVerses": 7
+        },
+        {
+          "book": "PSA",
+          "chapter": 55,
+          "sourceVerses": 24,
+          "readerVerses": 23
+        },
+        {
+          "book": "PSA",
+          "chapter": 56,
+          "sourceVerses": 14,
+          "readerVerses": 13
+        },
+        {
+          "book": "PSA",
+          "chapter": 57,
+          "sourceVerses": 12,
+          "readerVerses": 11
+        },
+        {
+          "book": "PSA",
+          "chapter": 58,
+          "sourceVerses": 12,
+          "readerVerses": 11
+        },
+        {
+          "book": "PSA",
+          "chapter": 59,
+          "sourceVerses": 18,
+          "readerVerses": 17
+        },
+        {
+          "book": "PSA",
+          "chapter": 60,
+          "sourceVerses": 14,
+          "readerVerses": 12
+        },
+        {
+          "book": "PSA",
+          "chapter": 61,
+          "sourceVerses": 9,
+          "readerVerses": 8
+        },
+        {
+          "book": "PSA",
+          "chapter": 62,
+          "sourceVerses": 13,
+          "readerVerses": 12
+        },
+        {
+          "book": "PSA",
+          "chapter": 63,
+          "sourceVerses": 12,
+          "readerVerses": 11
+        },
+        {
+          "book": "PSA",
+          "chapter": 64,
+          "sourceVerses": 11,
+          "readerVerses": 10
+        },
+        {
+          "book": "PSA",
+          "chapter": 65,
+          "sourceVerses": 14,
+          "readerVerses": 13
+        },
+        {
+          "book": "PSA",
+          "chapter": 67,
+          "sourceVerses": 8,
+          "readerVerses": 7
+        },
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "sourceVerses": 36,
+          "readerVerses": 35
+        },
+        {
+          "book": "PSA",
+          "chapter": 69,
+          "sourceVerses": 37,
+          "readerVerses": 36
+        },
+        {
+          "book": "PSA",
+          "chapter": 70,
+          "sourceVerses": 6,
+          "readerVerses": 5
+        },
+        {
+          "book": "PSA",
+          "chapter": 75,
+          "sourceVerses": 11,
+          "readerVerses": 10
+        },
+        {
+          "book": "PSA",
+          "chapter": 76,
+          "sourceVerses": 13,
+          "readerVerses": 12
+        },
+        {
+          "book": "PSA",
+          "chapter": 77,
+          "sourceVerses": 21,
+          "readerVerses": 20
+        },
+        {
+          "book": "PSA",
+          "chapter": 80,
+          "sourceVerses": 20,
+          "readerVerses": 19
+        },
+        {
+          "book": "PSA",
+          "chapter": 81,
+          "sourceVerses": 17,
+          "readerVerses": 16
+        },
+        {
+          "book": "PSA",
+          "chapter": 83,
+          "sourceVerses": 19,
+          "readerVerses": 18
+        },
+        {
+          "book": "PSA",
+          "chapter": 84,
+          "sourceVerses": 13,
+          "readerVerses": 12
+        },
+        {
+          "book": "PSA",
+          "chapter": 85,
+          "sourceVerses": 14,
+          "readerVerses": 13
+        },
+        {
+          "book": "PSA",
+          "chapter": 88,
+          "sourceVerses": 19,
+          "readerVerses": 18
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "sourceVerses": 53,
+          "readerVerses": 52
+        },
+        {
+          "book": "PSA",
+          "chapter": 92,
+          "sourceVerses": 16,
+          "readerVerses": 15
+        },
+        {
+          "book": "PSA",
+          "chapter": 102,
+          "sourceVerses": 29,
+          "readerVerses": 28
+        },
+        {
+          "book": "PSA",
+          "chapter": 108,
+          "sourceVerses": 14,
+          "readerVerses": 13
+        },
+        {
+          "book": "PSA",
+          "chapter": 140,
+          "sourceVerses": 14,
+          "readerVerses": 13
+        },
+        {
+          "book": "PSA",
+          "chapter": 142,
+          "sourceVerses": 8,
+          "readerVerses": 7
+        },
+        {
+          "book": "REV",
+          "chapter": 12,
+          "sourceVerses": 18,
+          "readerVerses": 17
+        },
+        {
+          "book": "SNG",
+          "chapter": 6,
+          "sourceVerses": 12,
+          "readerVerses": 13
+        },
+        {
+          "book": "SNG",
+          "chapter": 7,
+          "sourceVerses": 14,
+          "readerVerses": 13
+        }
+      ],
+      "extraChapters": [],
+      "emptyVerses": []
+    },
+    "extra-editions/hausa2020": {
+      "sourceVerses": 31087,
+      "alignedVerses": 30514,
+      "alignedChapters": 1173,
+      "mismatchedChapters": [
+        {
+          "book": "3JN",
+          "chapter": 1,
+          "sourceVerses": 15,
+          "readerVerses": 14
+        },
+        {
+          "book": "ACT",
+          "chapter": 8,
+          "sourceVerses": 39,
+          "readerVerses": 40
+        },
+        {
+          "book": "ACT",
+          "chapter": 15,
+          "sourceVerses": 40,
+          "readerVerses": 41
+        },
+        {
+          "book": "ACT",
+          "chapter": 24,
+          "sourceVerses": 26,
+          "readerVerses": 27
+        },
+        {
+          "book": "ACT",
+          "chapter": 28,
+          "sourceVerses": 30,
+          "readerVerses": 31
+        },
+        {
+          "book": "JHN",
+          "chapter": 5,
+          "sourceVerses": 46,
+          "readerVerses": 47
+        },
+        {
+          "book": "LUK",
+          "chapter": 17,
+          "sourceVerses": 36,
+          "readerVerses": 37
+        },
+        {
+          "book": "LUK",
+          "chapter": 23,
+          "sourceVerses": 55,
+          "readerVerses": 56
+        },
+        {
+          "book": "MAT",
+          "chapter": 17,
+          "sourceVerses": 26,
+          "readerVerses": 27
+        },
+        {
+          "book": "MAT",
+          "chapter": 18,
+          "sourceVerses": 34,
+          "readerVerses": 35
+        },
+        {
+          "book": "MAT",
+          "chapter": 23,
+          "sourceVerses": 38,
+          "readerVerses": 39
+        },
+        {
+          "book": "MRK",
+          "chapter": 7,
+          "sourceVerses": 36,
+          "readerVerses": 37
+        },
+        {
+          "book": "MRK",
+          "chapter": 9,
+          "sourceVerses": 48,
+          "readerVerses": 50
+        },
+        {
+          "book": "MRK",
+          "chapter": 11,
+          "sourceVerses": 32,
+          "readerVerses": 33
+        },
+        {
+          "book": "MRK",
+          "chapter": 15,
+          "sourceVerses": 46,
+          "readerVerses": 47
+        },
+        {
+          "book": "ROM",
+          "chapter": 16,
+          "sourceVerses": 26,
+          "readerVerses": 27
+        }
+      ],
+      "extraChapters": [],
+      "emptyVerses": []
+    },
+    "extra-editions/igbo2020": {
+      "sourceVerses": 31103,
+      "alignedVerses": 31088,
+      "alignedChapters": 1188,
+      "mismatchedChapters": [
+        {
+          "book": "3JN",
+          "chapter": 1,
+          "sourceVerses": 15,
+          "readerVerses": 14
+        }
+      ],
+      "extraChapters": [],
+      "emptyVerses": []
+    },
+    "extra-editions/spa-rv1909": {
+      "sourceVerses": 31102,
+      "alignedVerses": 31084,
+      "alignedChapters": 1189,
+      "mismatchedChapters": [],
+      "extraChapters": [],
+      "emptyVerses": [
+        "1SA/23:29",
+        "2CH/33:25",
+        "2CO/13:14",
+        "2SA/20:26",
+        "ACT/19:41",
+        "HOS/11:12",
+        "JOB/35:16",
+        "JOB/38:39",
+        "JOB/38:40",
+        "JOB/38:41",
+        "JOB/40:20",
+        "JOB/40:21",
+        "JOB/40:22",
+        "JOB/40:23",
+        "JOB/40:24",
+        "JON/1:17",
+        "NUM/12:16",
+        "NUM/29:40"
+      ]
+    }
+  }
+}
