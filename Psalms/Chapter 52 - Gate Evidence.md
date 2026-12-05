@@ -39,3 +39,8 @@ Reverse Yoruba possessive audit (2026-11-29): verse 7 addresses a man in the thi
 
 - Regenerated this chapter with the corrected word-aware emoji mapper. Previously, substring matches treated unrelated words such as “sing,” “toward,” “away,” and “taking” as sin, war, way, or king. The corrected palette mapping keeps the verse text and hover meanings intact.
 - Recompiled the ordered verses and hover glosses; strict structural voice audit passed with advisory cue flags. Full editorial, native-language, theological, and visual hover/rendering approval remains pending. The chapter remains provisional.
+
+## Spoken-voice and sequence review, 5 December 2026
+
+- Re-read all nine saved source verses against the emoji-stripped draft. Verse 4 now frames the love of destructive speech directly, without an extra claim about accidental slips. Verse 6 explicitly keeps the righteous seeing, fearing, and then laughing in source order.
+- Regenerated 9/9 verses and compiled 54 glosses. Strict structural audit passed with eight prose-cue advisories; reader token matching passed 54/54. Independent full voice, native-language, theological and visual hover/rendering approval remains pending; still provisional.

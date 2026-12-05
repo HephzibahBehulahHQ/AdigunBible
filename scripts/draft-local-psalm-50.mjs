@@ -68,7 +68,7 @@ const rows = [
   { text: `“You who have forgotten God, take this seriously—{{he}}, {{ig}}, {{yo}}. {{pcm}}—or I will tear you apart. {{de}}.”`, sw: [
     ['he','binu na zot shokhchei Eloah','consider this, you who forget God'], ['yo','ẹ ronú sí èyí ẹ̀yin tí ẹ ń gbàgbé Ọlọ́run','consider this, you who forget God'], ['pcm','Make una think well before I tear una','consider carefully before I tear you apart'], ['de','Niemand wird euch dann retten','no one will then rescue you'], ['ig','Tụgharịanụ uche na nke a unu ndị na-echefu Chineke','consider this, you who forget God'],
   ] },
-  { text: `“Who honors me? The one who brings thanksgiving—{{pcm}}, {{yo}}, {{ha}}. Whoever sets their path right—{{de}}, {{he}}—I will show them God's salvation, for real.”`, sw: [
+  { text: `“Who honors me? The one who brings thanksgiving—{{pcm}}, {{yo}}, {{ha}}. Whoever sets their path right—{{de}}, {{he}}—I'll show them what God's salvation looks like.”`, sw: [
     ['he','zoveach todah yekhabbedaneni vesam derekh','one who offers thanksgiving honors me; one who orders a way'], ['pcm','wen you bring thanks you dey honor me','when you bring thanks, you honor me'], ['yo','ẹni tí ń fi ọpẹ́ bọ mi','the one who offers me thanksgiving'], ['de','Wer seinen Weg ordnet, dem zeige ich Gottes Heil','whoever sets their way right, I will show them God’s salvation'], ['ha','mai miƙa godiya yana ɗaukaka ni','one who offers thanks glorifies me'],
   ] },
 ];

@@ -10,13 +10,13 @@ const rows = [
   { text: `Let's be real: {{pcm}}. You reach for lies before you speak right—{{yo}}, {{de}}. {{he}}. Selah. {{fr}}; {{es}}.`, sw: [
     ['pcm','you love bad pass good','you love evil more than good'], ['yo','o fẹ́ irọ́ ju òtítọ́ lọ','you prefer lies to truth'], ['de','du liebst Lügen mehr als Recht','you love lies more than righteousness'], ['he','ahavta ra mitov sheker midabber tzedek','you loved evil more than good, lying more than speaking righteousness'], ['fr','tu préfères le mal au bien','you prefer evil to good'], ['es','amas la mentira más que la justicia','you love lies more than righteousness'],
   ] },
-  { text: `You don't just slip up: {{pcm}}. Your tongue goes after people with words that devour—{{yo}}, {{de}}. {{he}}; {{ig}}, {{ha}}.`, sw: [
+  { text: `Your tongue keeps choosing words that swallow people whole—{{pcm}}, {{yo}}, {{de}}. {{he}}; {{ig}}, {{ha}}.`, sw: [
     ['pcm','you love words wey destroy','you love words that destroy'], ['yo','ahọ́n ẹ̀tàn ń jẹ ènìyàn run','a deceitful tongue ruins people'], ['de','du liebst alle vernichtenden Worte','you love all devouring words'], ['he','ahavta kol divrei vala leshon mirmat','you love all devouring words, a deceitful tongue'], ['ig','ị hụrụ okwu mbibi n’anya','you love destructive words'], ['ha','kana son kalmomi masu hallaka','you love destructive words'],
   ] },
   { text: `God will bring you down for good: {{pcm}}. He will pull you out of your own dwelling—{{yo}}—and uproot you from the land of the living: {{de}}, {{he}}. Selah. {{fr}}; {{jam}}.`, sw: [
     ['pcm','God go break you forever','God will destroy you forever'], ['yo','yóò fa ọ kúrò ní ilé rẹ','he will pull you from your dwelling'], ['de','er reißt dich aus dem Land','he uproots you from the land'], ['he','gam El yitatztzekha lanetzach yishachakha meohel','God will destroy you forever and pluck you from your tent'], ['fr','il te déracine des vivants','he uproots you from the living'], ['jam','Him pull yuh from yuh tent','he pulls you from your tent'],
   ] },
-  { text: `The righteous watch what happens: {{pcm}}, {{de}}. Then they laugh at him: {{yo}}, {{he}}. {{ig}}; {{sw}}.`, sw: [
+  { text: `The righteous see it and fear—{{pcm}}, {{de}}—then laugh at him: {{yo}}, {{he}}. {{ig}}; {{sw}}.`, sw: [
     ['pcm','di righteous go see am fear go grip dem','the righteous will see it and fear'], ['yo','wọ́n yóò rẹ́rìn-ín sí i','they will laugh at him'], ['de','die Gerechten sehen und erschrecken','the righteous see and fear'], ['he','veyiru tzadikim veyirau vealav yischaku','the righteous see, fear, and laugh at him'], ['ig','ndị ezi omume ga-ahụ ya','the righteous will see it'], ['sw','wenye haki watamcheka','the righteous will laugh at him'],
   ] },
   { text: `They say, “Look at that man: {{pcm}}. {{yo}}; {{de}}—wealth was his whole plan, and wickedness his strength. {{he}}.” {{fr}}; {{ha}}.`, sw: [

@@ -34,3 +34,8 @@ Status: **provisional local draft**; no reader or Git edits. Source: existing `P
 
 - Regenerated this chapter with the corrected word-aware emoji mapper. Previously, substring matches treated unrelated words such as “sing,” “toward,” “away,” and “taking” as sin, war, way, or king. The corrected palette mapping keeps the verse text and hover meanings intact.
 - Recompiled the ordered verses and hover glosses; strict structural voice audit passed with advisory cue flags. Full editorial, native-language, theological, and visual hover/rendering approval remains pending. The chapter remains provisional.
+
+## Spoken-voice review, 5 December 2026
+
+- Re-read all six saved source verses against the emoji-stripped draft. Recast verses 1–5 in spoken, contemporary rhythm while keeping the fool's denial, God's search, universal corruption, devouring workers, fear, scattered besieger bones, and Israel's shame of them in order. Verse 6 retains the wish for rescue from Zion and the return from captivity.
+- Regenerated 6/6 verses, compiled 42 glosses, passed strict structural audit (three remaining prose-cue advisories) and reader token matching 42/42. The chapter remains provisional while independent native-language, theological, full voice, and visual hover/rendering approval is pending.

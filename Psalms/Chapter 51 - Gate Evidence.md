@@ -51,3 +51,8 @@ Status: **provisional draft; editorial and visual gates pending**. Source: exist
 - Recompiled the ordered verses and hover glosses; strict structural voice audit passed with advisory cue flags. Full editorial, native-language, theological, and visual hover/rendering approval remains pending. The chapter remains provisional.
 
 - Independent source review corrected verse 8 Pidgin and hover meaning to ask for joy and gladness again after crushed bones, rather than a weak happy sound. Regenerated 19 verses and 94 glosses, with compiler, strict structural audit, and reader matcher passing. Final voice and visual approval remain pending.
+
+## Spoken-voice and meaning review, 5 December 2026
+
+- Compared all 19 saved source verses with the emoji-stripped draft. Recast verses 4, 7, and 11–19 into more spoken prayer without turning repentance into a joke. Removed the unsupported claim that the speaker could not force praise in verse 15; verse 14 now names guilt for bloodshed clearly. The joy, sacrifice, Zion, and Jerusalem claims remain in sequence.
+- Regenerated 19/19 verses and compiled 94 contextual glosses. Strict structural audit passed with 19 prose-cue advisories; reader token matching passed 94/94. Independent full voice, native-language, theological and visual hover/rendering approval remains pending; this is still provisional.
