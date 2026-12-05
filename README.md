@@ -7,7 +7,7 @@ AdigunBible is one original, contemporary Scripture edition and its reading webs
 | Part | Current implementation |
 | --- | --- |
 | Public studio | `studio/index.html`, `studio/studio.css`, and `studio/studio.js`; **3** sample verses and **3** canvas presets (Orbit, Focus, Constellation) |
-| Reader | `index.html` plus **609** referenced chapter and rendering scripts; book and chapter navigation, verse text, and contextual language glosses |
+| Reader | `index.html` plus **609** referenced chapter and rendering scripts and **2** language-view scripts; book and chapter navigation, verse text, contextual language glosses, and a draft reading-language selector |
 | Access | `worker/index.mjs`; a four minute guest trial, email registration and verification, password sign in, session cookies, and protected reader assets |
 | Hosting | Cloudflare Worker at `adigunbible.hephzibahbehulah.com`; the legacy GitHub Pages redirect runs only when Pages is enabled (currently disabled) |
 | Editorial records | Chapter source files, local drafts, gloss data, and `release-evidence/` are retained because the release audits use them |
@@ -20,7 +20,7 @@ Use the existing Node.js installation. No dependency installation is required fo
 
 ```powershell
 node scripts/build-product.mjs
-node --test scripts/product-access.test.mjs
+node --test scripts/product-access.test.mjs scripts/reader-language-views.test.mjs
 node scripts/build-legacy-redirect.mjs
 node scripts/release-gate.mjs --main
 node scripts/audit-provisional-batch.mjs
@@ -34,4 +34,4 @@ Deployment is defined in `.github/workflows/pages.yml`: pull requests run the ed
 
 `AGENTS.md` and `adigun bibel global prompt.md` define the canonical voice and release process. `release-evidence/owner-provisional-batch.json` identifies the owner-authorized provisional chapters and the reviews still pending. `release-evidence/migrated-chapters.json` records the audited migrated chapter scripts. The chapter working drafts and gate notes are editorial records, not current release-status summaries.
 
-The saved `bible.zip` is a local source reference cited by chapter records and drafting tools. It is not part of the Worker asset build. The product contains no separate Bible edition or translation selector.
+The saved `bible.zip` is a local English source reference cited by chapter records and drafting tools. It is not part of the Worker asset build. The floating selector starts at Genesis 1:1 with complete Gen Z English, Nigerian Pidgin, Yoruba, German, and Hebrew reading views for that verse. One selection shows that language throughout the verse; multiple selections code-switch only among those languages. Genesis 1:2–31 and other chapters retain the original mixed AdigunBible wording until complete reading views are authored and checked. The selector shows the covered verse count. These views belong to the one AdigunBible edition, not separate editions.
