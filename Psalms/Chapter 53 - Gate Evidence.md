@@ -49,3 +49,5 @@ Status: **provisional local draft**; no reader or Git edits. Source: existing `P
 
 - Compared Psalm 53:5's besieger clause with the [Yoruba verse](https://hallelujah.today/bible/yoruba/psalms/53/5) and a [translation note on the Hebrew](https://tips.translation.bible/tip_verse/ps-535/). Replaced the uncertain `olùdóko` with the natural clause `àwọn tó dó tì ọ́ ká` and updated its contextual gloss to identify those encamped against the hearer.
 - Regenerated 6/6 verses and matched 42/42 glosses. This targeted phrase check does not close native-language or full theological/visual review.
+
+- German clause grammar spot check: Psalm 53:6 now separates Jacob's rejoicing and Israel's gladness with a comma. Regenerated six verses and matched 42 glosses; wider native-language review remains pending.

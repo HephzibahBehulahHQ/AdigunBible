@@ -26,7 +26,7 @@ const rows = [
     ['pcm','I be like green olive tree','I am like a green olive tree'], ['yo','ní ilé Ọlọ́run ni mo wà','I am in the house of God'], ['de','ich vertraue ewig seiner Güte','I trust his goodness forever'], ['he','vaani kezayit raanan beveit Elohim batachti bechesed Elohim','but I am like a green olive tree in God’s house and trust his mercy'], ['ig','atụkwasịrị m obi n’ebere Chineke','I trust in God’s mercy'], ['jam','Mi trust God mercy fi eva','I trust God’s mercy forever'],
   ] },
   { text: `God, {{pcm}} for what you have done; {{yo}}. Your name is good among your faithful people—{{de}}, {{he}}. {{ha}}; {{jam}}.`, sw: [
-    ['pcm','I go dey praise you till time no end','I will praise you forever'], ['yo','mo ń dúró de orúkọ rẹ','I wait for your name'], ['de','dein Name ist vor Treuen gut','your name is good before the faithful'], ['he','odekha leolam ki asita vaakaveh shimkha ki tov','I will thank you forever for what you have done and wait for your good name'], ['ha','sunanka mai kyau ne a gabansu','your name is good before them'], ['jam','Mi wait pon yuh good name','I wait upon your good name'],
+    ['pcm','I go dey praise you till time no end','I will praise you forever'], ['yo','mo ń dúró de orúkọ rẹ','I wait for your name'], ['de','dein Name ist gut bei deinen Getreuen','your name is good among your faithful people'], ['he','odekha leolam ki asita vaakaveh shimkha ki tov','I will thank you forever for what you have done and wait for your good name'], ['ha','sunanka mai kyau ne a gabansu','your name is good before them'], ['jam','Mi wait pon yuh good name','I wait upon your good name'],
   ] },
 ];
 

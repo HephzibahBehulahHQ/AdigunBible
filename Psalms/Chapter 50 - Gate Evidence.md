@@ -76,3 +76,5 @@ This evidence does not mark Psalm 50 editorially complete.
 
 - Re-read God's speech in verses 7–23 against the saved source. Verse 23 now states the promise of showing God's salvation in spoken language without an informal tag that diminished its gravity. The thanksgiving, ordered way, and salvation claims remain intact.
 - Regenerated 23 ordered verses and 115 glosses. Strict structural audit passed with 18 prose-cue advisories; reader token matching passed 115/115. Final native-language, theological, full voice and actual visual hover/rendering approval remains pending; still provisional.
+
+- German grammar spot check: Psalm 50:14 now places the recipient before the vows ("erfülle dem Höchsten deine Gelübde"), preserving the command to pay vows to the Most High. Regenerated 23 verses; 115/115 hover glosses matched. Broader native-language approval remains pending.
