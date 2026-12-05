@@ -8,7 +8,7 @@ The reader registers all 66 books and 1,189 canonical chapters. This is a covera
 
 ## Canonical edition
 
-* AdigunBible is the product's one and only Bible edition.
+* AdigunBible is the product's one canonical authored Bible edition. The reader may show separately named, licensed source editions through its version selector; never conflate those texts with the canonical AdigunBible wording.
 * Write original AdigunBible Scripture wording. The Gen Z Bible reference is a style reference; do not copy its verse wording.
 * Use the user's supplied chapter drafts as the source when present.
 

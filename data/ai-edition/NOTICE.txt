@@ -1,0 +1,7 @@
+Adigun Edition · Gen Z (Adigun-AiBible)
+
+This is the original Adigun Edition wording from HephzibahBehulahHQ/Adigun-AiBible. It is a distinct Bible edition and is not the canonical mixed-language AdigunBible text or the earlier AdigunBible Gen Z pilot.
+
+The source edition is based on the public-domain World English Bible. Source: https://github.com/HephzibahBehulahHQ/Adigun-AiBible/tree/main/data/editions/adigun-edition . WEB notice: https://ebible.org/engwebp/copyright.htm . The source manifest lists all 66 canonical books and 31,103 verse records. This reader imports matching chapters only; Romans 14 and Romans 16 have different verse-number sets and use the AdigunBible mixed-text fallback.
+
+Project owner authorization covers public display and redistribution of the Adigun Edition. No third-party commentary, notes, audio, or images are included.
