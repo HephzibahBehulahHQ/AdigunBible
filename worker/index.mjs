@@ -52,7 +52,7 @@ export default {
 
     if (
       ['GET', 'HEAD'].includes(request.method) &&
-      /^\/reader\/(?:index\.html|(?:Joshua|Judges|Ruth|1%20Samuel|2%20Samuel|1%20Kings|Isaiah|Jeremiah|Lamentations|Ezekiel|Daniel|Hosea|Joel|Amos|Obadiah|Jonah|Micah|Nahum|Habakkuk|Zephaniah|Haggai|Zechariah|Malachi|Matthew|Mark|Luke|John|Acts|Romans|1%20Corinthians|2%20Corinthians|Galatians|Ephesians|Philippians|Colossians|1%20Thessalonians|2%20Thessalonians|1%20Timothy|2%20Timothy|Titus|Philemon|Hebrews|James|1%20Peter|2%20Peter|1%20John|2%20John|3%20John|Jude|Revelation)\/(?:chapter-\d+|render-verse)\.js)?$/.test(url.pathname)
+      /^\/reader\/(?:index\.html|reader-language-(?:views|psalm-117)\.js|(?:Joshua|Judges|Ruth|1%20Samuel|2%20Samuel|1%20Kings|Isaiah|Jeremiah|Lamentations|Ezekiel|Daniel|Hosea|Joel|Amos|Obadiah|Jonah|Micah|Nahum|Habakkuk|Zephaniah|Haggai|Zechariah|Malachi|Matthew|Mark|Luke|John|Acts|Romans|1%20Corinthians|2%20Corinthians|Galatians|Ephesians|Philippians|Colossians|1%20Thessalonians|2%20Thessalonians|1%20Timothy|2%20Timothy|Titus|Philemon|Hebrews|James|1%20Peter|2%20Peter|1%20John|2%20John|3%20John|Jude|Revelation)\/(?:chapter-\d+|render-verse)\.js)?$/.test(url.pathname)
     ) {
       const signedIn = await hasSession(request, env);
       const expires = signedIn ? null : await guestExpiry(request, env);
