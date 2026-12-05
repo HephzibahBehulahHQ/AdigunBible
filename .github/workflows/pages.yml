@@ -31,7 +31,7 @@ jobs:
             git diff --no-ext-diff --no-renames --name-only -z "origin/$GITHUB_BASE_REF...HEAD" > "$RUNNER_TEMP/adigunbible-pr-files"
             while IFS= read -r -d '' changed; do
               case "$changed" in
-                .github/workflows/pages.yml|.gitignore|README.md|AGENTS.md|adigun\ bibel\ global\ prompt.md|NEXT_AGENT_HANDOFF.md|download.png|gen\ 6|gen\ 7|gen\ 8\ to\ 12|index.html|reader-language-views.js|reader-language-genesis-1.js|scripts/build-legacy-redirect.mjs|scripts/build-product.mjs|scripts/product-access.test.mjs|scripts/reader-language-views.test.mjs|studio/index.html|studio/studio.css|studio/studio.js|worker/index.mjs|wrangler.toml|supabase/migrations/??????????????_adigunbible*.sql)
+                .github/workflows/pages.yml|.gitignore|README.md|AGENTS.md|adigun\ bibel\ global\ prompt.md|NEXT_AGENT_HANDOFF.md|download.png|gen\ 6|gen\ 7|gen\ 8\ to\ 12|index.html|source-rights.html|reader-language-views.js|reader-language-genesis-1.js|reader-version-store.js|merge_bible_versions.py|data/*|scripts/build-legacy-redirect.mjs|scripts/build-product.mjs|scripts/export-reader-corpus.mjs|scripts/product-access.test.mjs|scripts/reader-language-views.test.mjs|scripts/reader-version-store.test.mjs|studio/index.html|studio/studio.css|studio/studio.js|worker/index.mjs|wrangler.toml|supabase/migrations/??????????????_adigunbible*.sql)
                   ;;
                 *)
                   mode=--pr
@@ -57,7 +57,7 @@ jobs:
         with:
           node-version: '24'
       - run: node scripts/build-product.mjs
-      - run: node --test scripts/product-access.test.mjs scripts/reader-language-views.test.mjs
+      - run: node --test scripts/product-access.test.mjs scripts/reader-language-views.test.mjs scripts/reader-version-store.test.mjs
       - run: node scripts/build-legacy-redirect.mjs
 
   package-pages:

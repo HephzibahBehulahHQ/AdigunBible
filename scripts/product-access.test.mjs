@@ -5,7 +5,7 @@ import worker from '../worker/index.mjs';
 
 const origin = 'https://adigunbible.hephzibahbehulah.com';
 const chapter = '/reader/Matthew/chapter-1.js';
-const protectedReaderAssets = ['/reader/Acts/chapter-8.js', '/reader/1%20Corinthians/chapter-1.js', '/reader/Revelation/chapter-22.js', '/reader/reader-language-views.js', '/reader/reader-language-genesis-1.js'];
+const protectedReaderAssets = ['/reader/Acts/chapter-8.js', '/reader/1%20Corinthians/chapter-1.js', '/reader/Revelation/chapter-22.js', '/reader/reader-language-views.js', '/reader/reader-language-genesis-1.js', '/reader/reader-version-store.js', '/reader/source-rights.html', '/reader/versions/GEN.json', '/reader/versions/JHN.json'];
 const env = {
   SUPABASE_URL: 'https://example.supabase.co',
   SUPABASE_PUBLISHABLE_KEY: 'test-publishable',
@@ -139,11 +139,17 @@ test('the packaged reader includes sign-out and every chapter script it referenc
   const scripts = [...reader.matchAll(/<script[^>]*src=["']((?:Matthew|Mark|Luke|John)\/[^"']+)["']/g)];
   assert.ok(scripts.length > 0);
   await Promise.all(scripts.map(([, path]) => readFile('dist-worker/reader/' + path)));
-  for (const file of ['reader-language-views.js', 'reader-language-genesis-1.js']) {
+  for (const file of ['reader-language-views.js', 'reader-language-genesis-1.js', 'reader-version-store.js']) {
     assert.match(reader, new RegExp(`<script src="${file}"></script>`));
     await readFile('dist-worker/reader/' + file);
   }
+  for (const book of ['GEN', 'PSA', 'JHN']) {
+    const data = JSON.parse(await readFile(`dist-worker/reader/versions/${book}.json`, 'utf8'));
+    assert.ok(data['1']['1'].german);
+  }
   assert.ok(reader.indexOf('class="language-rail"') > reader.indexOf('</article>'));
+  assert.match(reader, /href="source-rights\.html"/);
+  assert.match(await readFile('dist-worker/reader/source-rights.html', 'utf8'), /Copyright © 2009, 2017 by Biblica/);
 });
 
 test('a guest can read through 3:59 and cannot restart the trial at 4:00', async () => {

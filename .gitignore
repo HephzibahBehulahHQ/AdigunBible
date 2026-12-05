@@ -17,6 +17,9 @@
 
 # Local tooling and temporary files
 /node_modules/
+/.tools/
+__pycache__/
+*.pyc
 /.cache/
 *.log
 *.tmp
