@@ -28,3 +28,9 @@ Reverse Yoruba possessive audit (2026-11-29): verse 7 addresses a man in the thi
 
 - Compared all nine source verses with emoji-stripped prose. Revised the boast, deceptive tongue, divine uprooting, righteous response, olive-tree trust, and closing praise for spoken flow. Removed an added root metaphor from verse 8. The wicked man's reliance on riches remains distinct from the psalmist's trust in God's mercy.
 - Regenerated/compiled 9 ordered verses and 54 matched glosses; reader-candidate verifier and strict audit pass with zero hard failures and eight advisory voice-cue flags. Some switched clauses still echo one another. Full natural voice, independent native-language/contextual gloss and theological review, and current reader hover/rendering are **pending**; this is not final release approval.
+
+## Pidgin voice follow-up, 5 December 2026
+
+- Compared all nine saved source verses with the emoji-stripped draft, then revised the plain or awkward Nigerian Pidgin switches in verses 2, 6, 8, and 9. The tongue still plots harm, the righteous still see and fear, the speaker remains a green olive tree in God's house, and his praise endures. The [Nigerian Pidgin Psalm 52](https://ebible.org/pcm/PSA052.htm) informed register; no verse wording was copied.
+- Regenerated nine ordered verses and 54 contextual glosses. The compiler and reader matcher passed 54/54 phrases, with Pidgin, Yoruba, German, and Hebrew in every verse. The strict structural audit passed with eight main-prose voice-cue advisories.
+- Native Pidgin fluency, full Gen Z voice, theological meaning, and visual hover/rendering approval remain pending. The chapter remains provisional.
