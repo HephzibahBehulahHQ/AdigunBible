@@ -3,7 +3,7 @@ import { copyFile, mkdir, writeFile } from 'node:fs/promises';
 const output = new URL('../dist-legacy/', import.meta.url);
 const destination = 'https://adigunbible.hephzibahbehulah.com/';
 
-await mkdir(output);
+await mkdir(output, { recursive: true });
 await copyFile(new URL('../CNAME', import.meta.url), new URL('CNAME', output));
 await writeFile(new URL('index.html', output), `<!doctype html>
 <html lang="en">
