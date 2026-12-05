@@ -2,7 +2,8 @@
 
 Uses the owner's local KJV reference in bible.zip. Drafts are never imported into
 the reader by this command; meaning and voice review must approve them first.
-Cloudflare credentials are read from the environment, never written to disk.
+The default provider is a local, open-source, OpenAI-compatible model server.
+Cloudflare remains optional; its credentials are never written to disk.
 """
 
 import argparse
@@ -12,6 +13,7 @@ import os
 import re
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 import zipfile
 from collections import defaultdict
@@ -19,11 +21,22 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 MODEL = '@cf/meta/llama-3.3-70b-instruct-fp8-fast'
+LOCAL_MODELS = {'pidgin': 'naija-pidgin-4b', 'genz': 'qwen3-8b'}
+LOCAL_URL = 'http://127.0.0.1:8080/v1/chat/completions'
 MODES = ('pidgin', 'genz')
+CANONICAL_BOOKS = (
+    'GEN EXO LEV NUM DEU JOS JDG RUT 1SA 2SA 1KI 2KI 1CH 2CH '
+    'EZR NEH EST JOB PSA PRO ECC SNG ISA JER LAM EZK DAN HOS JOL AMO '
+    'OBA JON MIC NAM HAB ZEP HAG ZEC MAL MAT MRK LUK JHN ACT ROM '
+    '1CO 2CO GAL EPH PHP COL 1TH 2TH 1TI 2TI TIT PHM HEB JAS '
+    '1PE 2PE 1JN 2JN 3JN JUD REV'
+).split()
+CANONICAL_INDEX = {book: index for index, book in enumerate(CANONICAL_BOOKS)}
 PALETTE = ('❤️', '🙏', '✨', '🔥', '🫶', '🌍', '😭', '👀', '💯', '🕊️')
 WORD = re.compile(r"[^\W_]+(?:['’\-][^\W_]+)*", re.UNICODE)
 LINE = re.compile(r'^(.+?) (\d+):(\d+) --> (.+)$')
 ENTRY = re.compile(r'^bible/(.+)/Chapter (\d+)\.txt$')
+DAY_MARKER = re.compile(r'^And the evening and the morning were the (first|second|third|fourth|fifth|sixth) day\.$')
 
 
 def load_source(base_path=ROOT / 'data/base/adigunbible_mix.json', zip_path=ROOT / 'bible.zip'):
@@ -63,12 +76,55 @@ def load_source(base_path=ROOT / 'data/base/adigunbible_mix.json', zip_path=ROOT
             raise ValueError(f'Verse numbers differ at {key}')
     if len(base) != 31102 or len(source) != 1189:
         raise ValueError(f'Unexpected corpus size: {len(base)} verses, {len(source)} chapters')
-    return source
+    if {book for book, _ in source} != set(CANONICAL_BOOKS):
+        raise ValueError('Source books differ from the 66-book canonical order')
+    return {key: source[key] for key in expected}
 
 
 def source_hash(verses):
     canonical = json.dumps(verses, sort_keys=True, ensure_ascii=False, separators=(',', ':'))
     return hashlib.sha256(canonical.encode('utf-8')).hexdigest()
+
+
+def load_mixed_verses(path=ROOT / 'data/base/adigunbible_mix.json'):
+    rows = json.loads(path.read_text(encoding='utf-8'))
+    return {(row['bookCode'], row['chapter'], row['verse']): row['versions']['mix']
+            for row in rows}
+
+
+def select_targets(source, book=None, chapter=None):
+    return sorted((key for key in source if
+                   (not book or key[0] == book) and (not chapter or key[1] == chapter)),
+                  key=lambda key: (CANONICAL_INDEX[key[0]], key[1]))
+
+
+def emojify_draft(text):
+    """Apply provisional palette markers; editors must check contextual fit."""
+    def marker(word):
+        value = word.casefold()
+        if value.startswith(('god', 'lord', 'jesus', 'christ', 'olúwa')):
+            return '🙏'
+        if value.startswith(('spirit', 'holy', 'breath')):
+            return '🕊️'
+        if value.startswith(('earth', 'heaven', 'sky', 'water', 'land', 'sea')):
+            return '🌍'
+        if value.startswith(('light', 'fire', 'sun', 'star')):
+            return '🔥'
+        if value.startswith(('dark', 'see', 'look', 'eye')):
+            return '👀'
+        if value.startswith(('love', 'heart', 'friend', 'family')):
+            return '❤️'
+        if value.startswith(('death', 'die', 'weep', 'cry', 'sorrow')):
+            return '😭'
+        return '✨'
+
+    return WORD.sub(lambda match: match.group() if text[match.end():].startswith(PALETTE)
+                    else match.group() + marker(match.group()), text)
+
+
+def pidgin_day_marker(original):
+    match = DAY_MARKER.fullmatch(original)
+    return emojify_draft(f'Evening come, morning follow; na di {match.group(1)} day.') if match else None
 
 
 def prompt_for(mode):
@@ -97,13 +153,16 @@ def validate_rows(rows, wanted, originals, mode):
         if not isinstance(text, str) or not text.strip() or len(text) > 4000:
             raise ValueError(f'Empty or oversized generated verse {number}')
         text = text.strip()
-        if text.casefold() == originals[number].casefold():
+        plain = text
+        for emoji in PALETTE:
+            plain = plain.replace(emoji, '')
+        if plain.casefold() == originals[number].casefold():
             raise ValueError(f'Source text copied at verse {number}')
         words = list(WORD.finditer(text))
         if not words or any(not text[match.end():].startswith(PALETTE) for match in words):
             raise ValueError(f'Word-level emoji coverage failed at verse {number}')
-        if mode == 'genz' and re.search(r'[\u0590-\u05ff\u0600-\u06ff]', text):
-            raise ValueError(f'Non-English script in Gen Z verse {number}')
+        if re.search(r'[\u0590-\u05ff\u0600-\u06ff]', text):
+            raise ValueError(f'Unexpected foreign script in standalone verse {number}')
         cleaned.append({'number': number, 'text': text})
     return cleaned
 
@@ -132,9 +191,54 @@ def run_cloudflare(account, token, model, instruction, verses):
     if not payload.get('success'):
         raise RuntimeError(f'Cloudflare AI failed: {payload.get("errors", [])}')
     output = payload.get('result', {}).get('response')
+    return parse_model_output(output)
+
+
+def parse_model_output(output):
     if isinstance(output, str):
         output = json.loads(output.removeprefix('```json').removeprefix('```').removesuffix('```').strip())
     return output.get('verses') if isinstance(output, dict) else output
+
+
+def run_local(url, model, mode, number, original, mix='', feedback=''):
+    parsed = urllib.parse.urlparse(url)
+    if parsed.scheme != 'http' or parsed.hostname not in ('127.0.0.1', 'localhost'):
+        raise ValueError('Local model URL must use loopback HTTP')
+    if mode == 'pidgin':
+        instruction = ('You are a fluent Nigerian Pidgin Bible editor. Preserve Scripture meaning, '
+                       'speaker, negations, and every action. Use natural Pidgin grammar throughout, '
+                       'including quoted speech. Rewrite formal English phrases; for example, '
+                       '"the evening came" becomes "evening come". '
+                       'Return only the verse without a label or explanation.')
+        task = f'Translate this source verse into original Nigerian Pidgin: {original}'
+    else:
+        instruction = ('You write original AdigunBible Gen Z English with vivid rhythm and reverence. '
+                       'Keep every Scripture fact. Do not invent speech, jokes, or casualize divine action. '
+                       'Use English only; return the verse without a label or explanation.')
+        clean_mix = mix
+        for emoji in PALETTE:
+            clean_mix = clean_mix.replace(emoji, '')
+        task = (f'Source verse for meaning: {original}\nExisting AdigunBible mixed draft for style: '
+                f'{clean_mix}\nRewrite the entire verse in fresh Gen Z English.')
+    if feedback:
+        task += f'\nYour previous answer failed validation: {feedback}. Write the whole verse again; obey the language and format requirements.'
+    body = json.dumps({
+        'model': model,
+        'messages': [
+            {'role': 'system', 'content': instruction},
+            {'role': 'user', 'content': task},
+        ],
+        'max_tokens': min(1200, max(160, 80 + 4 * len(original.split()))),
+        'temperature': 0.3,
+        'chat_template_kwargs': {'enable_thinking': False},
+    }).encode('utf-8')
+    request = urllib.request.Request(url, data=body, headers={'Content-Type': 'application/json'})
+    with urllib.request.urlopen(request, timeout=360) as response:
+        payload = json.load(response)
+    output = payload['choices'][0]['message']['content'].strip()
+    if not output:
+        raise ValueError(f'Local model returned no verse {number}')
+    return {'number': number, 'text': emojify_draft(output)}
 
 
 def save_draft(path, document):
@@ -149,30 +253,36 @@ def main(argv=None):
     parser.add_argument('--mode', choices=MODES, required=True)
     parser.add_argument('--book', help='Three-character reader book code, e.g. GEN')
     parser.add_argument('--chapter', type=int)
-    parser.add_argument('--max-requests', type=int, default=1, help='Explicit billing cap per run (default: 1)')
-    parser.add_argument('--chunk-size', type=int, default=6)
+    parser.add_argument('--max-requests', type=int, default=1, help='Request cap per run (default: 1)')
+    parser.add_argument('--chunk-size', type=int, help='Verses per request (default: 1 local, 6 Cloudflare)')
     parser.add_argument('--dry-run', action='store_true')
-    parser.add_argument('--model', default=MODEL)
+    parser.add_argument('--provider', choices=('local', 'cloudflare'), default='local')
+    parser.add_argument('--local-url', default=LOCAL_URL)
+    parser.add_argument('--model', help='Model ID; local default depends on mode')
     args = parser.parse_args(argv)
+    if args.chunk_size is None:
+        args.chunk_size = 1 if args.provider == 'local' else 6
     if args.max_requests < 1 or not 1 <= args.chunk_size <= 8:
         parser.error('max-requests must be positive and chunk-size must be 1..8')
+    if args.provider == 'local' and args.chunk_size != 1:
+        parser.error('local drafting requires one verse per request')
     if args.chapter and not args.book:
         parser.error('--chapter requires --book')
     source = load_source()
+    model = args.model or (MODEL if args.provider == 'cloudflare' else LOCAL_MODELS[args.mode])
+    mixed = load_mixed_verses() if args.provider == 'local' else None
     book_filter = args.book.upper() if args.book else None
-    targets = sorted(key for key in source if
-                     (not book_filter or key[0] == book_filter) and
-                     (not args.chapter or key[1] == args.chapter))
+    targets = select_targets(source, book_filter, args.chapter)
     if not targets:
         parser.error('No matching source chapters')
-    print(json.dumps({'mode': args.mode, 'chapters': len(targets),
+    print(json.dumps({'mode': args.mode, 'provider': args.provider, 'model': model, 'chapters': len(targets),
                       'source_verses': sum(len(source[key]) for key in targets),
                       'request_cap': args.max_requests, 'dry_run': args.dry_run}))
     if args.dry_run:
         return 0
-    token = os.environ.get('CLOUDFLARE_API_TOKEN')
-    account = os.environ.get('CLOUDFLARE_ACCOUNT_ID')
-    if not token or not account:
+    token = os.environ.get('CLOUDFLARE_API_TOKEN') if args.provider == 'cloudflare' else None
+    account = os.environ.get('CLOUDFLARE_ACCOUNT_ID') if args.provider == 'cloudflare' else None
+    if args.provider == 'cloudflare' and (not token or not account):
         raise RuntimeError('Cloudflare AI credentials are not available in the environment')
     requests = 0
     for book, chapter in targets:
@@ -181,12 +291,16 @@ def main(argv=None):
         document = (json.loads(path.read_text(encoding='utf-8')) if path.exists() else {
             'schemaVersion': 1, 'book': book, 'chapter': chapter, 'mode': args.mode,
             'source': 'local bible.zip', 'sourceSha256': source_hash(originals),
-            'model': args.model, 'reviewStatus': 'pending', 'verses': [],
+            'model': model, 'provider': args.provider, 'reviewStatus': 'pending',
+            'emojiMethod': 'automatic-pending-review' if args.provider == 'local' else 'model',
+            'verses': [],
         })
         if (document.get('sourceSha256') != source_hash(originals)
                 or document.get('mode') != args.mode
                 or document.get('book') != book
                 or document.get('chapter') != chapter
+                or document.get('model') != model
+                or document.get('provider') != args.provider
                 or document.get('reviewStatus') != 'pending'):
             raise ValueError(f'Stale or wrong-mode draft: {path}')
         existing = document.get('verses', [])
@@ -197,16 +311,42 @@ def main(argv=None):
         validate_rows(existing, completed, originals, args.mode)
         missing = [number for number in sorted(originals) if number not in completed]
         for offset in range(0, len(missing), args.chunk_size):
-            if requests >= args.max_requests:
-                print(json.dumps({'requests_used': requests, 'next': f'{book} {chapter}', 'status': 'request cap reached'}))
-                return 0
             batch = missing[offset:offset + args.chunk_size]
             payload = [{'number': number, 'text': originals[number]} for number in batch]
-            generated = run_cloudflare(account, token, args.model, prompt_for(args.mode), payload)
-            document['verses'].extend(validate_rows(generated, batch, originals, args.mode))
+            template = (pidgin_day_marker(originals[batch[0]])
+                        if args.provider == 'local' and args.mode == 'pidgin' else None)
+            if args.provider == 'local':
+                number = batch[0]
+                if template:
+                    cleaned = validate_rows([{'number': number, 'text': template}], batch, originals, args.mode)
+                else:
+                    feedback = ''
+                    for attempt in range(3):
+                        if requests >= args.max_requests:
+                            print(json.dumps({'requests_used': requests, 'next': f'{book} {chapter}:{number}',
+                                              'status': 'request cap reached'}))
+                            return 0
+                        generated = [run_local(args.local_url, model, args.mode, number,
+                                               originals[number], mixed[(book, chapter, number)], feedback)]
+                        requests += 1
+                        try:
+                            cleaned = validate_rows(generated, batch, originals, args.mode)
+                            break
+                        except ValueError as error:
+                            feedback = str(error)
+                            if attempt == 2:
+                                raise ValueError(f'Local model failed {book} {chapter}:{number} after 3 tries: {feedback}') from error
+            else:
+                if requests >= args.max_requests:
+                    print(json.dumps({'requests_used': requests, 'next': f'{book} {chapter}',
+                                      'status': 'request cap reached'}))
+                    return 0
+                generated = run_cloudflare(account, token, model, prompt_for(args.mode), payload)
+                requests += 1
+                cleaned = validate_rows(generated, batch, originals, args.mode)
+            document['verses'].extend(cleaned)
             document['verses'].sort(key=lambda row: row['number'])
             save_draft(path, document)
-            requests += 1
         print(json.dumps({'book': book, 'chapter': chapter, 'generated_verses': len(document['verses']),
                           'source_verses': len(originals), 'reviewStatus': 'pending'}))
     print(json.dumps({'requests_used': requests, 'status': 'draft generation complete'}))

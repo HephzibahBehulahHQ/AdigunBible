@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 1,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "902171f948a34a3469e275a650f32c002e22e6962944fca642fbf99548e16100",
+  "model": "naija-pidgin-4b",
+  "provider": "local",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-pending-review",
+  "reviewIssues": [
+    "Verse 3 retains the formal English quotation; the whole verse needs idiomatic Pidgin voice.",
+    "Verse 1 and other sampled lines retain substantial English; review all 31 verses for idiomatic Pidgin and contextual emoji fit."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "God🙏 don✨ create✨ heaven🌍 and✨ earth🌍 from✨ the✨ beginning✨."
+    },
+    {
+      "number": 2,
+      "text": "And✨ di✨ earth🌍 na✨ like✨ no✨ shape✨, no✨ form✨, and✨ e✨ dey✨ empty✨; and✨ di✨ darkness👀 dey✨ cover✨ di✨ face✨ of✨ di✨ deep✨. And✨ di✨ Spirit🕊️ of✨ God🙏 dey✨ move✨ upon✨ di✨ face✨ of✨ di✨ waters🌍."
+    },
+    {
+      "number": 3,
+      "text": "God🙏 talk✨ say✨, \"Let✨ there✨ be✨ light🔥,\" and✨ there✨ be✨ light🔥."
+    },
+    {
+      "number": 4,
+      "text": "And✨ God🙏 see👀 the✨ light🔥, na✨ good✨ thing✨: God🙏 separate✨ the✨ light🔥 from✨ the✨ darkness👀."
+    },
+    {
+      "number": 5,
+      "text": "God🙏 call✨ the✨ light🔥 Day✨, and✨ the✨ darkness👀 him✨ call✨ Night✨. And✨ the✨ evening✨ and✨ morning✨ be✨ first✨ day✨."
+    },
+    {
+      "number": 6,
+      "text": "And✨ God🙏 talk✨ say✨, \"Make✨ something✨ like✨ sky🌍 for✨ the✨ middle✨ of✨ the✨ water🌍, so✨ e✨ go✨ separate✨ the✨ water🌍 from✨ the✨ water🌍.\""
+    },
+    {
+      "number": 7,
+      "text": "And✨ God🙏 make✨ the✨ sky🌍, and✨ separate✨ the✨ waters🌍 wey✨ dey✨ under✨ the✨ sky🌍 from✨ the✨ waters🌍 wey✨ dey✨ above✨ the✨ sky🌍: and✨ e✨ be✨ so✨."
+    },
+    {
+      "number": 8,
+      "text": "And✨ God🙏 don✨ name✨ di✨ sky🌍 as✨ Heaven🌍. And✨ di✨ evening✨ and✨ di✨ morning✨ don✨ be✨ di✨ second✨ day✨."
+    },
+    {
+      "number": 9,
+      "text": "And✨ God🙏 talk✨ say✨, \"Let✨ the✨ water🌍 wey✨ dey✨ under✨ the✨ sky🌍 gather✨ together✨ to✨ one✨ place✨, and✨ let✨ the✨ dry✨ ground✨ show✨ itself✨.\" And✨ e✨ don✨ happen✨ so✨."
+    },
+    {
+      "number": 10,
+      "text": "And✨ God🙏 don✨ name✨ the✨ dry✨ land🌍 as✨ Earth🌍; and✨ the✨ gathering✨ of✨ waters🌍 don✨ name✨ as✨ Seas🌍: and✨ God🙏 see👀 say✨ e✨ good✨."
+    },
+    {
+      "number": 11,
+      "text": "And✨ God🙏 talk✨ say✨, \"Let✨ di✨ ground✨ produce✨ grass✨, di✨ herb✨ dey✨ grow✨ seed👀, and✨ di✨ fruit✨ tree✨ dey✨ grow✨ fruit✨ according✨ to✨ di✨ kind✨, and✨ di✨ seed👀 dey✨ inside✨ itself✨, for✨ di✨ ground✨.\" Na✨ so✨ e✨ be✨."
+    },
+    {
+      "number": 12,
+      "text": "And✨ di✨ earth🌍 don✨ produce✨ grass✨, and✨ herb✨ wey✨ don✨ give✨ seed👀 for✨ di✨ kind✨ of✨ am✨, and✨ di✨ tree✨ wey✨ don✨ give✨ fruit✨, and✨ di✨ seed👀 of✨ di✨ fruit✨ don✨ come✨ from✨ di✨ tree✨ itself✨, for✨ di✨ kind✨ of✨ am✨: and✨ God🙏 see👀 say✨ e✨ good✨."
+    },
+    {
+      "number": 13,
+      "text": "Evening✨ come✨, morning✨ follow✨; na✨ di✨ third✨ day✨."
+    },
+    {
+      "number": 14,
+      "text": "God🙏 talk✨ say✨: \"Let✨ there✨ be✨ lights🔥 for✨ the✨ sky🌍 to✨ separate✨ day✨ from✨ night✨; and✨ let✨ them✨ be✨ for✨ signs✨, seasons🌍, days✨, and✨ years✨.\""
+    },
+    {
+      "number": 15,
+      "text": "And✨ make✨ dem✨ be✨ lights🔥 for✨ the✨ sky🌍 to✨ give✨ light🔥 on✨ di✨ ground✨: and✨ e✨ be✨ so✨."
+    },
+    {
+      "number": 16,
+      "text": "God🙏 make✨ two✨ big✨ lights🔥, the✨ big✨ one✨ to✨ rule✨ day✨, and✨ the✨ small✨ one✨ to✨ rule✨ night✨; e✨ also✨ make✨ the✨ stars🔥."
+    },
+    {
+      "number": 17,
+      "text": "And✨ God🙏 put✨ dem✨ for✨ the✨ sky🌍 to✨ give✨ light🔥 for✨ di✨ ground✨."
+    },
+    {
+      "number": 18,
+      "text": "And✨ to✨ rule✨ over✨ the✨ day✨ and✨ over✨ the✨ night✨, and✨ to✨ divide✨ the✨ light🔥 from✨ the✨ darkness👀: and✨ God🙏 see👀 am✨ well✨."
+    },
+    {
+      "number": 19,
+      "text": "Evening✨ come✨, morning✨ follow✨; na✨ di✨ fourth✨ day✨."
+    },
+    {
+      "number": 20,
+      "text": "And✨ God🙏 talk✨ say✨, Let✨ water🌍 produce✨ plenty✨ creatures✨ wey✨ dey✨ move✨ and✨ get✨ life✨, and✨ birds✨ wey✨ fit✨ fly✨ above✨ ground✨ for✨ open✨ sky🌍 of✨ heaven🌍."
+    },
+    {
+      "number": 21,
+      "text": "God🙏 create✨ big✨ whales✨, and✨ every✨ living✨ creature✨ wey✨ dey✨ move✨, wey✨ di✨ waters🌍 bring✨ out✨ plenty✨, after✨ diir✨ kind✨, and✨ every✨ bird✨ wey✨ dey✨ fly✨, after✨ diir✨ kind✨: and✨ God🙏 see👀 say✨ e✨ good✨."
+    },
+    {
+      "number": 22,
+      "text": "And✨ God🙏 bless✨ dem✨, say✨: \"Be✨ fruitful✨, multiply✨, and✨ fill✨ di✨ waters🌍 for✨ di✨ seas🌍, and✨ let✨ fowl✨ multiply✨ for✨ di✨ earth🌍.\""
+    },
+    {
+      "number": 23,
+      "text": "Evening✨ come✨, morning✨ follow✨; na✨ di✨ fifth✨ day✨."
+    },
+    {
+      "number": 24,
+      "text": "God🙏 talk✨ say✨: \"Make✨ the✨ ground✨ produce✨ living✨ creatures✨ according✨ to✨ their✨ kinds✨, cattle✨, and✨ crawling✨ things✨, and✨ beasts✨ of✨ the✨ earth🌍 according✨ to✨ their✨ kinds✨; and✨ it✨ was✨ so✨.\""
+    },
+    {
+      "number": 25,
+      "text": "God🙏 make✨ the✨ beast✨ of✨ the✨ earth🌍 according✨ to✨ its✨ kind✨, and✨ cattle✨ according✨ to✨ their✨ kind✨, and✨ every✨ thing✨ wey✨ dey✨ crawl✨ on✨ the✨ ground✨ according✨ to✨ its✨ kind✨; and✨ God🙏 see👀 say✨ e✨ good✨."
+    },
+    {
+      "number": 26,
+      "text": "And✨ God🙏 talk✨ say✨: \"Abeg✨, make✨ man✨ according✨ to✨ our✨ image✨, like✨ ourselves✨: and✨ make✨ dem✨ to✨ rule✨ over✨ the✨ fish✨ of✨ sea🌍, and✨ over✨ the✨ birds✨ of✨ sky🌍, and✨ over✨ the✨ cattle✨, and✨ over✨ all✨ the✨ ground✨, and✨ over✨ every✨ creature✨ wey✨ dey✨ creep✨ on✨ ground✨.\""
+    },
+    {
+      "number": 27,
+      "text": "God🙏 don✨ create✨ man✨ for✨ im✨ own✨ image✨, God🙏 don✨ create✨ im✨ for✨ im✨ image✨; God🙏 don✨ create✨ male✨ and✨ female✨."
+    },
+    {
+      "number": 28,
+      "text": "God🙏 bless✨ dem✨, and✨ God🙏 talk✨ say✨: \"Make✨ plenty✨, multiply✨, and✨ fill✨ di✨ world✨, and✨ control✨ am✨. Make✨ you✨ be✨ master✨ of✨ di✨ fish✨ of✨ di✨ sea🌍, and✨ di✨ birds✨ of✨ di✨ air✨, and✨ of✨ every✨ living✨ thing✨ wey✨ dey✨ move✨ on✨ di✨ ground✨.\""
+    },
+    {
+      "number": 29,
+      "text": "And✨ God🙏 talk✨ say✨: \"Look👀, I✨ give✨ you✨ every✨ plant✨ wey✨ get✨ seed👀, wey✨ dey✨ on✨ di✨ face✨ of✨ di✨ whole✨ land🌍, and✨ every✨ tree✨, wey✨ get✨ fruit✨ wey✨ dey✨ seed👀; you✨ fit✨ use✨ am✨ for✨ food✨.\""
+    },
+    {
+      "number": 30,
+      "text": "And✨ to✨ every✨ beast✨ of✨ di✨ ground✨, and✨ to✨ every✨ bird✨ of✨ di✨ sky🌍, and✨ to✨ every✨ thing✨ wey✨ dey✨ crawl✨ for✨ di✨ ground✨, wey✨ get✨ life✨, I✨ give✨ every✨ green✨ plant✨ as✨ food✨: and✨ e✨ be✨ so✨."
+    },
+    {
+      "number": 31,
+      "text": "And✨ God🙏 see👀 every✨ thing✨ wey✨ he✨ don✨ make✨, and✨, behold✨, e✨ don✨ very✨ good✨. And✨ evening✨ and✨ morning✨ be✨ the✨ sixth✨ day✨."
+    }
+  ]
+}

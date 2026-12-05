@@ -67,6 +67,8 @@ def import_reviewed_standalone(base_chapters, draft_root):
                 raise ValueError(f'Unknown or wrong-mode draft: {path}')
             if document.get('reviewStatus') != 'approved':
                 continue
+            if document.get('reviewIssues'):
+                raise ValueError(f'Unresolved editorial review issues: {path}')
             if not document.get('reviewedBy') or not document.get('reviewedAt'):
                 raise ValueError(f'Missing reviewer identity/date: {path}')
             checks = document.get('reviewChecks', {})

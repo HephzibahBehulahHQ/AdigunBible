@@ -46,7 +46,7 @@ jobs:
           DRAFT_MAX_REQUESTS: ${{ inputs.max_requests }}
         run: |
           python scripts/standalone-versions.py \
-            --mode "$DRAFT_MODE" --book "$DRAFT_BOOK" \
+            --provider cloudflare --mode "$DRAFT_MODE" --book "$DRAFT_BOOK" \
             --chapter "$DRAFT_CHAPTER" --max-requests "$DRAFT_MAX_REQUESTS"
       - name: Save draft for editorial review
         uses: actions/upload-artifact@v4
