@@ -126,6 +126,8 @@ def run_cloudflare(account, token, model, instruction, verses):
         with urllib.request.urlopen(request, timeout=120) as response:
             payload = json.load(response)
     except urllib.error.HTTPError as error:
+        if error.code == 401:
+            raise RuntimeError('Cloudflare AI returned HTTP 401; the token needs account-scoped Workers AI Read or Write permission') from error
         raise RuntimeError(f'Cloudflare AI returned HTTP {error.code}') from error
     if not payload.get('success'):
         raise RuntimeError(f'Cloudflare AI failed: {payload.get("errors", [])}')
