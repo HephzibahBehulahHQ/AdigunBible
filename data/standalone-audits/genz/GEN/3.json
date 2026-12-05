@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 3,
+  "mode": "genz",
+  "sourceSha256": "8e09f0ccb55dca3d99763a17767338c0a10d000a5a6a5b728b460d7ba5ff3812",
+  "model": "qwen3-14b",
+  "reviewStatus": "ai-triage-only",
+  "note": "Model output is not editorial approval.",
+  "results": [
+    {
+      "number": 9,
+      "draftSha256": "9d18bf09779e4ba3d3c9ca8344392909707299b6db09713096b778f1660d17c9",
+      "modelClaimsFaithful": true,
+      "issues": [
+        "Changed speaker: 'the LORD God' becomes 'the Lord God' (minor stylistic difference, not a change in referent)",
+        "Paraphrase of 'called unto Adam' as 'called out to Adam' is acceptable",
+        "Invented Gen Z slang 'Yo, where are you at?' is a paraphrase, not a direct quote",
+        "No missing or invented claims, commands, negations, or promises"
+      ],
+      "auditPromptVersion": 2,
+      "auditedAt": "2026-12-05T23:24:37.011193+00:00",
+      "flagged": true
+    }
+  ]
+}

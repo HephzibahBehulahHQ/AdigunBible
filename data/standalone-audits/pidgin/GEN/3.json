@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 3,
+  "mode": "pidgin",
+  "sourceSha256": "8e09f0ccb55dca3d99763a17767338c0a10d000a5a6a5b728b460d7ba5ff3812",
+  "model": "qwen3-14b",
+  "reviewStatus": "ai-triage-only",
+  "note": "Model output is not editorial approval.",
+  "results": [
+    {
+      "number": 19,
+      "draftSha256": "67ded82b38963eff256aea17b1d819e94945b7b9599f9bb750a82b19c45339b3",
+      "modelClaimsFaithful": false,
+      "issues": [
+        "Changed speaker: Original verse uses 'thou' (formal second person), while the draft uses 'I' (first person).",
+        "Invented claim: The draft adds 'I go be dust' which is not present in the original verse.",
+        "Redundant phrasing: 'I come from the ground' and 'I go return to dust' are paraphrased but not directly stated in the original.",
+        "Missing command: The original verse does not include a command, but the draft implies a personal action ('I go dey eat bread')."
+      ],
+      "auditPromptVersion": 2,
+      "auditedAt": "2026-12-05T23:21:51.715482+00:00",
+      "flagged": true
+    }
+  ]
+}

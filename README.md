@@ -8,6 +8,8 @@ Free local drafting uses [NaijaPidgin-Qwen3-4B](https://huggingface.co/ahmadabdu
 
 After a whole chapter passes independent meaning, voice, word-emoji, completeness, and rendering review, record `reviewStatus: "approved"`, `reviewedBy`, `reviewedAt`, and true values for those five `reviewChecks`. `python merge_bible_versions.py` imports only approved whole chapters into static per-book reader files. Rebuild and verify coverage before release. The current website has no offline cache, so offline reader behavior still needs implementation and testing.
 
+Optional local AI meaning triage uses [Qwen3-14B-GGUF](https://huggingface.co/Qwen/Qwen3-14B-GGUF): `powershell -File scripts/run-standalone-local.ps1 -Audit -Mode pidgin -Book GEN -Chapter 1 -Verses 18 -MaxRequests 1`. It saves resumable flags under `data/standalone-audits/` with `reviewStatus: "ai-triage-only"`. A model claim that a verse is faithful never approves it; a human editor must resolve all recorded issues and complete the chapter checks.
+
 AdigunBible is one original, contemporary Scripture edition and its reading website. The production reader currently registers **66 books and all 1,189 canonical chapters**. Some chapters are explicitly marked **provisional** in the reader; their independent editorial, language accuracy, meaning, and visual reviews remain open. Chapter presence is not a claim of final editorial approval.
 
 ## What is in this repository

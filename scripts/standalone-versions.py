@@ -235,21 +235,27 @@ def run_local(url, model, mode, number, original, feedback='', previous='', foll
                 f'Source: {original}')
     else:
         instruction = ('You write original AdigunBible Gen Z English with vivid rhythm and reverence. '
-                       'Keep every Scripture fact. Do not invent speech, jokes, or casualize divine action. '
-                       'Rewrite plain formal phrases into vivid conversational storytelling, '
-                       'using fitting Gen Z rhythm and expressions without changing the claim. '
+                       'Keep every Scripture fact, speaker, command, and promise. Quoted speech must '
+                       'contain only the source speaker’s actual claims; never add slang, addresses, '
+                       'interjections, or extra commands inside a quotation. God’s speech stays authoritative. '
+                       'Render death as death, not as “done” or “game over”. Preserve serious emotion. '
+                       'Use vivid contemporary Gen Z rhythm outside quotations, without filler or jokes. '
                        'Use English only, never Nigerian Pidgin or wording from another edition. '
                        'Return the verse without a label or explanation.')
-        task = (f'Source verse for meaning: {original}\nRewrite the entire verse in fresh '
-                'Gen Z English with no formal Bible phrasing.')
-    if previous:
+        task = (f'Rewrite this source verse only in fresh Gen Z English; preserve every claim '
+                f'and its verse boundary: {original}')
+    if previous and mode == 'pidgin':
         task += f'\nPrevious source verse for context only; do not repeat it: {previous}'
-    if following:
+    if following and mode == 'pidgin':
         task += f'\nNext source verse for context only; do not repeat it: {following}'
     if revision_hint:
         task += f'\nEditorial correction to preserve meaning: {revision_hint}'
     if feedback:
         task += f'\nYour previous answer failed validation: {feedback}. Write the whole verse again; obey the language and format requirements.'
+        if feedback.startswith('Source text') or feedback.startswith('Source wording'):
+            task += (' Recast each formal phrase in your own contemporary words while keeping its '
+                     'exact meaning. For example, “thou shalt surely die” means “you will die for sure”. '
+                     'Keep the speaker and every source claim; do not copy the source sentence.')
     body = json.dumps({
         'model': model,
         'messages': [

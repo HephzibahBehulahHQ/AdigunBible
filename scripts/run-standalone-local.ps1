@@ -6,6 +6,8 @@ param(
     [switch]$RepairInvalid,
     [string]$ReviseVerses = '',
     [string]$RevisionHint = '',
+    [switch]$Audit,
+    [string]$Verses = '',
     [string]$ModelFile = '',
     [string]$ModelName = ''
 )
@@ -18,15 +20,21 @@ if ($ReviseVerses -and (-not $Book -or $Chapter -lt 1)) {
 if ($RevisionHint -and (-not $ReviseVerses -or $ReviseVerses.Contains(','))) {
     throw 'A revision hint requires exactly one revised verse.'
 }
+if ($Audit -and (-not $Book -or $Chapter -lt 1 -or $RepairInvalid -or $ReviseVerses -or $RevisionHint)) {
+    throw 'AI audit requires one book and chapter and cannot revise draft text.'
+}
+if ($Verses -and -not $Audit) { throw 'Selecting audit verses requires -Audit.' }
 $root = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
 Set-Location $root
 if (-not $ModelFile) {
-    $ModelFile = if ($Mode -eq 'pidgin') {
+    $ModelFile = if ($Audit) { '.tools/models/Qwen3-14B-Q4_K_M.gguf' }
+    elseif ($Mode -eq 'pidgin') {
         '.tools/models/NaijaPidgin-Qwen3-4B-Q4_K_M.gguf'
     } else { '.tools/models/Qwen3-8B-Q4_K_M.gguf' }
 }
 if (-not $ModelName) {
-    $ModelName = if ($Mode -eq 'pidgin') { 'naija-pidgin-4b' } else { 'qwen3-8b' }
+    $ModelName = if ($Audit) { 'qwen3-14b' }
+    elseif ($Mode -eq 'pidgin') { 'naija-pidgin-4b' } else { 'qwen3-8b' }
 }
 $server = (Resolve-Path '.tools/llama.cpp/bin/llama-server.exe').Path
 $model = (Resolve-Path $ModelFile).Path
@@ -52,14 +60,20 @@ try {
         } catch { Start-Sleep -Seconds 1 }
     }
     if (-not $ready) { throw 'The local model server did not become ready.' }
-    $generatorArgs = @('scripts/standalone-versions.py', '--provider', 'local', '--mode', $Mode,
-                       '--max-requests', [string]$MaxRequests,
-                       '--model', $ModelName)
-    if ($Book) { $generatorArgs += @('--book', $Book.ToUpperInvariant()) }
-    if ($Chapter -gt 0) { $generatorArgs += @('--chapter', [string]$Chapter) }
-    if ($RepairInvalid) { $generatorArgs += '--repair-invalid' }
-    if ($ReviseVerses) { $generatorArgs += @('--revise-verses', $ReviseVerses) }
-    if ($RevisionHint) { $generatorArgs += @('--revision-hint', $RevisionHint) }
+    if ($Audit) {
+        $generatorArgs = @('scripts/audit-standalone-drafts.py', '--mode', $Mode,
+                           '--book', $Book.ToUpperInvariant(), '--chapter', [string]$Chapter,
+                           '--max-requests', [string]$MaxRequests, '--model', $ModelName)
+        if ($Verses) { $generatorArgs += @('--verses', $Verses) }
+    } else {
+        $generatorArgs = @('scripts/standalone-versions.py', '--provider', 'local', '--mode', $Mode,
+                           '--max-requests', [string]$MaxRequests, '--model', $ModelName)
+        if ($Book) { $generatorArgs += @('--book', $Book.ToUpperInvariant()) }
+        if ($Chapter -gt 0) { $generatorArgs += @('--chapter', [string]$Chapter) }
+        if ($RepairInvalid) { $generatorArgs += '--repair-invalid' }
+        if ($ReviseVerses) { $generatorArgs += @('--revise-verses', $ReviseVerses) }
+        if ($RevisionHint) { $generatorArgs += @('--revision-hint', $RevisionHint) }
+    }
     & $python @generatorArgs
     $result = $LASTEXITCODE
 } finally {
