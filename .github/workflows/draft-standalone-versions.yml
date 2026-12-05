@@ -38,7 +38,7 @@ jobs:
         run: python scripts/standalone-versions.test.py
       - name: Generate bounded unreviewed draft
         env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN || secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
           DRAFT_MODE: ${{ inputs.mode }}
           DRAFT_BOOK: ${{ inputs.book }}
