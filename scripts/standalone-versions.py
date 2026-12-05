@@ -17,6 +17,7 @@ import urllib.parse
 import urllib.request
 import zipfile
 from collections import defaultdict
+from difflib import SequenceMatcher
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -86,12 +87,6 @@ def source_hash(verses):
     return hashlib.sha256(canonical.encode('utf-8')).hexdigest()
 
 
-def load_mixed_verses(path=ROOT / 'data/base/adigunbible_mix.json'):
-    rows = json.loads(path.read_text(encoding='utf-8'))
-    return {(row['bookCode'], row['chapter'], row['verse']): row['versions']['mix']
-            for row in rows}
-
-
 def select_targets(source, book=None, chapter=None):
     return sorted((key for key in source if
                    (not book or key[0] == book) and (not chapter or key[1] == chapter)),
@@ -158,6 +153,10 @@ def validate_rows(rows, wanted, originals, mode):
             plain = plain.replace(emoji, '')
         if plain.casefold() == originals[number].casefold():
             raise ValueError(f'Source text copied at verse {number}')
+        if SequenceMatcher(None, plain.casefold(), originals[number].casefold()).ratio() >= 0.88:
+            raise ValueError(f'Source wording too closely copied at verse {number}')
+        if mode == 'genz' and re.search(r'\b(?:na so|dey|wey|wahala)\b', plain, re.IGNORECASE):
+            raise ValueError(f'Pidgin wording in English-only Gen Z verse {number}')
         words = list(WORD.finditer(text))
         if not words or any(not text[match.end():].startswith(PALETTE) for match in words):
             raise ValueError(f'Word-level emoji coverage failed at verse {number}')
@@ -165,6 +164,26 @@ def validate_rows(rows, wanted, originals, mode):
             raise ValueError(f'Unexpected foreign script in standalone verse {number}')
         cleaned.append({'number': number, 'text': text})
     return cleaned
+
+
+def retain_valid_drafts(rows, originals, mode, repair=False):
+    if not isinstance(rows, list) or any(not isinstance(row, dict) or not isinstance(row.get('number'), int)
+                                         for row in rows):
+        raise ValueError('Malformed existing draft rows')
+    numbers = [row['number'] for row in rows]
+    if len(set(numbers)) != len(numbers) or not set(numbers) <= set(originals):
+        raise ValueError('Invalid existing verse numbers')
+    if not repair:
+        validate_rows(rows, numbers, originals, mode)
+        return rows, []
+    kept, rejected = [], []
+    for row in rows:
+        try:
+            validate_rows([row], [row['number']], originals, mode)
+            kept.append(row)
+        except ValueError as error:
+            rejected.append((row['number'], str(error)))
+    return kept, rejected
 
 
 def run_cloudflare(account, token, model, instruction, verses):
@@ -200,7 +219,7 @@ def parse_model_output(output):
     return output.get('verses') if isinstance(output, dict) else output
 
 
-def run_local(url, model, mode, number, original, mix='', feedback=''):
+def run_local(url, model, mode, number, original, feedback='', previous='', following='', revision_hint=''):
     parsed = urllib.parse.urlparse(url)
     if parsed.scheme != 'http' or parsed.hostname not in ('127.0.0.1', 'localhost'):
         raise ValueError('Local model URL must use loopback HTTP')
@@ -208,18 +227,27 @@ def run_local(url, model, mode, number, original, mix='', feedback=''):
         instruction = ('You are a fluent Nigerian Pidgin Bible editor. Preserve Scripture meaning, '
                        'speaker, negations, and every action. Use natural Pidgin grammar throughout, '
                        'including quoted speech. Rewrite formal English phrases; for example, '
-                       '"the evening came" becomes "evening come". '
+                       '"the evening came" becomes "evening come". For a long source verse, '
+                       'use several short Pidgin clauses in the same verse, keeping every claim. '
                        'Return only the verse without a label or explanation.')
-        task = f'Translate this source verse into original Nigerian Pidgin: {original}'
+        task = (f'Write the whole source verse in your own idiomatic Nigerian Pidgin wording. '
+                f'Keep every clause, but never repeat the formal English sentence unchanged. '
+                f'Source: {original}')
     else:
         instruction = ('You write original AdigunBible Gen Z English with vivid rhythm and reverence. '
                        'Keep every Scripture fact. Do not invent speech, jokes, or casualize divine action. '
-                       'Use English only; return the verse without a label or explanation.')
-        clean_mix = mix
-        for emoji in PALETTE:
-            clean_mix = clean_mix.replace(emoji, '')
-        task = (f'Source verse for meaning: {original}\nExisting AdigunBible mixed draft for style: '
-                f'{clean_mix}\nRewrite the entire verse in fresh Gen Z English.')
+                       'Rewrite plain formal phrases into vivid conversational storytelling, '
+                       'using fitting Gen Z rhythm and expressions without changing the claim. '
+                       'Use English only, never Nigerian Pidgin or wording from another edition. '
+                       'Return the verse without a label or explanation.')
+        task = (f'Source verse for meaning: {original}\nRewrite the entire verse in fresh '
+                'Gen Z English with no formal Bible phrasing.')
+    if previous:
+        task += f'\nPrevious source verse for context only; do not repeat it: {previous}'
+    if following:
+        task += f'\nNext source verse for context only; do not repeat it: {following}'
+    if revision_hint:
+        task += f'\nEditorial correction to preserve meaning: {revision_hint}'
     if feedback:
         task += f'\nYour previous answer failed validation: {feedback}. Write the whole verse again; obey the language and format requirements.'
     body = json.dumps({
@@ -256,6 +284,10 @@ def main(argv=None):
     parser.add_argument('--max-requests', type=int, default=1, help='Request cap per run (default: 1)')
     parser.add_argument('--chunk-size', type=int, help='Verses per request (default: 1 local, 6 Cloudflare)')
     parser.add_argument('--dry-run', action='store_true')
+    parser.add_argument('--repair-invalid', action='store_true',
+                        help='Regenerate pending draft rows that fail structural validation')
+    parser.add_argument('--revise-verses', help='Comma-separated verse numbers to regenerate in one selected chapter')
+    parser.add_argument('--revision-hint', help='Meaning correction for one revised verse')
     parser.add_argument('--provider', choices=('local', 'cloudflare'), default='local')
     parser.add_argument('--local-url', default=LOCAL_URL)
     parser.add_argument('--model', help='Model ID; local default depends on mode')
@@ -268,9 +300,14 @@ def main(argv=None):
         parser.error('local drafting requires one verse per request')
     if args.chapter and not args.book:
         parser.error('--chapter requires --book')
+    if args.revise_verses and (not args.book or not args.chapter or
+                              not re.fullmatch(r'\d+(,\d+)*', args.revise_verses)):
+        parser.error('--revise-verses requires --book, --chapter, and comma-separated numbers')
+    if args.revision_hint and (not args.revise_verses or ',' in args.revise_verses or
+                               len(args.revision_hint) > 300):
+        parser.error('--revision-hint requires exactly one revised verse and at most 300 characters')
     source = load_source()
     model = args.model or (MODEL if args.provider == 'cloudflare' else LOCAL_MODELS[args.mode])
-    mixed = load_mixed_verses() if args.provider == 'local' else None
     book_filter = args.book.upper() if args.book else None
     targets = select_targets(source, book_filter, args.chapter)
     if not targets:
@@ -303,12 +340,23 @@ def main(argv=None):
                 or document.get('provider') != args.provider
                 or document.get('reviewStatus') != 'pending'):
             raise ValueError(f'Stale or wrong-mode draft: {path}')
-        existing = document.get('verses', [])
-        completed = [row['number'] for row in existing if isinstance(row, dict) and 'number' in row]
-        if (len(completed) != len(existing) or len(set(completed)) != len(completed)
-                or not set(completed) <= set(originals)):
-            raise ValueError(f'Invalid existing verse numbers: {path}')
-        validate_rows(existing, completed, originals, args.mode)
+        existing, rejected = retain_valid_drafts(document.get('verses', []), originals,
+                                                 args.mode, args.repair_invalid)
+        revisions = {int(number) for number in args.revise_verses.split(',')} if args.revise_verses else set()
+        if not revisions <= set(originals):
+            parser.error('A revision verse number is outside the selected chapter')
+        existing = [row for row in existing if row['number'] not in revisions]
+        if rejected or revisions:
+            document['verses'] = existing
+            document.setdefault('reviewIssues', []).extend(
+                f'Verse {number} regenerated after {reason}; review the replacement.'
+                for number, reason in rejected)
+            document['reviewIssues'].extend(
+                f'Verse {number} regenerated by request; review the replacement.'
+                for number in sorted(revisions))
+            save_draft(path, document)
+            print(json.dumps({'book': book, 'chapter': chapter, 'rejected_draft_rows': rejected}))
+        completed = [row['number'] for row in existing]
         missing = [number for number in sorted(originals) if number not in completed]
         for offset in range(0, len(missing), args.chunk_size):
             batch = missing[offset:offset + args.chunk_size]
@@ -327,7 +375,9 @@ def main(argv=None):
                                               'status': 'request cap reached'}))
                             return 0
                         generated = [run_local(args.local_url, model, args.mode, number,
-                                               originals[number], mixed[(book, chapter, number)], feedback)]
+                                               originals[number], feedback,
+                                               originals.get(number - 1, ''), originals.get(number + 1, ''),
+                                               args.revision_hint or '')]
                         requests += 1
                         try:
                             cleaned = validate_rows(generated, batch, originals, args.mode)

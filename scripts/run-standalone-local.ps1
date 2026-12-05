@@ -3,12 +3,21 @@ param(
     [ValidatePattern('^[A-Za-z0-9]{3}$')][string]$Book,
     [int]$Chapter,
     [ValidateRange(1, 100000)][int]$MaxRequests = 1,
+    [switch]$RepairInvalid,
+    [string]$ReviseVerses = '',
+    [string]$RevisionHint = '',
     [string]$ModelFile = '',
     [string]$ModelName = ''
 )
 
 $ErrorActionPreference = 'Stop'
 if ($Chapter -gt 0 -and -not $Book) { throw 'A chapter requires a book code.' }
+if ($ReviseVerses -and (-not $Book -or $Chapter -lt 1)) {
+    throw 'Revising verses requires a book and chapter.'
+}
+if ($RevisionHint -and (-not $ReviseVerses -or $ReviseVerses.Contains(','))) {
+    throw 'A revision hint requires exactly one revised verse.'
+}
 $root = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
 Set-Location $root
 if (-not $ModelFile) {
@@ -48,6 +57,9 @@ try {
                        '--model', $ModelName)
     if ($Book) { $generatorArgs += @('--book', $Book.ToUpperInvariant()) }
     if ($Chapter -gt 0) { $generatorArgs += @('--chapter', [string]$Chapter) }
+    if ($RepairInvalid) { $generatorArgs += '--repair-invalid' }
+    if ($ReviseVerses) { $generatorArgs += @('--revise-verses', $ReviseVerses) }
+    if ($RevisionHint) { $generatorArgs += @('--revision-hint', $RevisionHint) }
     & $python @generatorArgs
     $result = $LASTEXITCODE
 } finally {
