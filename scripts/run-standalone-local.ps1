@@ -54,7 +54,7 @@ try {
     for ($attempt = 0; $attempt -lt 120; $attempt++) {
         if ($process.HasExited) { throw 'The local model server exited during startup.' }
         try {
-            $null = Invoke-WebRequest -Uri 'http://127.0.0.1:8080/health' -TimeoutSec 2
+            $null = Invoke-WebRequest -UseBasicParsing -Uri 'http://127.0.0.1:8080/health' -TimeoutSec 2
             $ready = $true
             break
         } catch { Start-Sleep -Seconds 1 }
