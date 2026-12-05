@@ -29,3 +29,8 @@ Status: **provisional local draft**; no reader or Git edits. Source: existing `P
 - Compared all six saved source verses with the emoji-stripped draft. Verse 6's Pidgin switch now expresses the source's wish for rescue to come from Zion rather than sounding like rescue has already arrived. The English narration now carries the longing and Jacob and Israel's promised joy in a more spoken rhythm.
 - Regenerated six ordered verses and 42 contextual glosses. The compiler and reader matcher passed 42/42 phrases, including Pidgin, Yoruba, German, and Hebrew in every verse. The strict structural audit passed with six main-prose voice-cue advisories.
 - Independent native-language, theological and full Gen Z voice review, plus visual hover/rendering approval, remain pending. The chapter remains provisional.
+
+## Shared emoji-token correction, 5 December 2026
+
+- Regenerated this chapter with the corrected word-aware emoji mapper. Previously, substring matches treated unrelated words such as “sing,” “toward,” “away,” and “taking” as sin, war, way, or king. The corrected palette mapping keeps the verse text and hover meanings intact.
+- Recompiled the ordered verses and hover glosses; strict structural voice audit passed with advisory cue flags. Full editorial, native-language, theological, and visual hover/rendering approval remains pending. The chapter remains provisional.
