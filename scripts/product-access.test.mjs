@@ -5,7 +5,7 @@ import worker from '../worker/index.mjs';
 
 const origin = 'https://adigunbible.hephzibahbehulah.com';
 const chapter = '/reader/Matthew/chapter-1.js';
-const protectedReaderAssets = ['/reader/Acts/chapter-8.js', '/reader/1%20Corinthians/chapter-1.js', '/reader/Revelation/chapter-22.js', '/reader/reader-language-views.js', '/reader/reader-language-genesis-1.js', '/reader/reader-version-store.js', '/reader/source-rights.html', '/reader/source-rights', '/reader/versions/GEN.json', '/reader/versions/JHN.json'];
+const protectedReaderAssets = ['/reader/Acts/chapter-8.js', '/reader/1%20Corinthians/chapter-1.js', '/reader/Revelation/chapter-22.js', '/reader/reader-language-views.js', '/reader/reader-language-genesis-1.js', '/reader/reader-version-store.js', '/reader/source-rights.html', '/reader/source-rights', '/reader/versions/GEN.json', '/reader/versions/JHN.json', '/reader/ai-edition/GEN.json', '/reader/ai-edition/JHN.json', '/reader/ai-edition/NOTICE.txt', '/reader/extra-editions/deu-elberfelder1905/GEN.json', '/reader/extra-editions/hausa2020/NOTICE.txt'];
 const env = {
   SUPABASE_URL: 'https://example.supabase.co',
   SUPABASE_PUBLISHABLE_KEY: 'test-publishable',
@@ -143,6 +143,12 @@ test('the packaged reader includes sign-out and every chapter script it referenc
     assert.match(reader, new RegExp(`<script src="${file}"></script>`));
     await readFile('dist-worker/reader/' + file);
   }
+  for (const book of ['GEN', 'JHN', 'ROM']) {
+    const data = JSON.parse(await readFile(`dist-worker/reader/ai-edition/${book}.json`, 'utf8'));
+    assert.ok(data['1']['1']);
+  }
+  const elberfelder = JSON.parse(await readFile('dist-worker/reader/extra-editions/deu-elberfelder1905/GEN.json', 'utf8'));
+  assert.match(elberfelder['1']['1'], /^Im Anfang/u);
   for (const book of ['GEN', 'PSA', 'JHN']) {
     const data = JSON.parse(await readFile(`dist-worker/reader/versions/${book}.json`, 'utf8'));
     assert.ok(data['1']['1'].german);
