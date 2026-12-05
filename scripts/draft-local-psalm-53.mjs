@@ -16,8 +16,8 @@ const rows = [
   { text: `There, {{pcm}}. God {{yo}}; {{de}}. {{he}}—you put them to shame because God despised them. {{ig}}; {{ha}}; {{jam}}.`, sw: [
     ['pcm','dem fear where fear no dey','they fear where there is no fear'], ['yo','tú egungun olùdóko ká','scattered the bones of the besieger'], ['de','Gott hat sie verachtet','God despised them'], ['he','sham pachadu pachad lo hayah pachad','there they feared a fear where no fear existed'], ['ig','Chineke gbasasịrị ọkpụkpụ onye iro','God scattered the enemy’s bones'], ['ha','Kun kunyata su','you put them to shame'], ['jam','Dem shame because God reject dem','they are shamed because God rejected them'],
   ] },
-  { text: `If only Israel's rescue would come out of Zion—{{pcm}}! When God {{yo}}, {{de}}. {{he}}. Jacob and Israel will have every reason to rejoice: {{ig}}, {{ha}}; {{jam}}.`, sw: [
-    ['pcm','salvation come from Zion now','may salvation come from Zion now'], ['yo','mú àwọn ènìyàn rẹ̀ padà láti ìgbèkùn','brings his people back from captivity'], ['de','Jakob jubelt Israel freut sich','Jacob rejoices and Israel is glad'], ['he','mi yiten mitziyon yeshuot Yisrael','oh that salvation of Israel would come from Zion'], ['ig','Jekọb ga-aṅụrị ọṅụ','Jacob will rejoice'], ['ha','Isra’ila za ta yi farin ciki','Israel will be glad'], ['jam','God bring him people back from captivity','God brings his people back from captivity'],
+  { text: `Oh, let Israel's rescue burst out of Zion—{{pcm}}! When God {{yo}}, {{de}}. {{he}}. Jacob will burst into joy; Israel will celebrate: {{ig}}, {{ha}}; {{jam}}.`, sw: [
+    ['pcm','make rescue for Israel come from Zion','may rescue for Israel come from Zion'], ['yo','mú àwọn ènìyàn rẹ̀ padà láti ìgbèkùn','brings his people back from captivity'], ['de','Jakob jubelt Israel freut sich','Jacob rejoices and Israel is glad'], ['he','mi yiten mitziyon yeshuot Yisrael','oh that salvation of Israel would come from Zion'], ['ig','Jekọb ga-aṅụrị ọṅụ','Jacob will rejoice'], ['ha','Isra’ila za ta yi farin ciki','Israel will be glad'], ['jam','God bring him people back from captivity','God brings his people back from captivity'],
   ] },
 ];
 

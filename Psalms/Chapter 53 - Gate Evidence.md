@@ -23,3 +23,9 @@ Status: **provisional local draft**; no reader or Git edits. Source: existing `P
 
 - Read all six source verses against emoji-stripped draft prose. Revised the fool's denial, God's past-tense search from heaven, the repeated universal-corruption line, and the workers' failure to call on God. Verse 4 no longer asserts an unspoken refusal motive; verse 6 retains Israel's return from captivity and Jacob's joy.
 - Regenerated and compiled 6 ordered verses and 42 matched glosses; reader-candidate verifier and strict audit pass with zero hard failures and six advisory voice-cue flags. Full spoken voice still has crowded translated claims; independent native-language/contextual gloss, theological, and live reader rendering checks remain **pending**. No final approval is claimed.
+
+## Source and voice follow-up, 5 December 2026
+
+- Compared all six saved source verses with the emoji-stripped draft. Verse 6's Pidgin switch now expresses the source's wish for rescue to come from Zion rather than sounding like rescue has already arrived. The English narration now carries the longing and Jacob and Israel's promised joy in a more spoken rhythm.
+- Regenerated six ordered verses and 42 contextual glosses. The compiler and reader matcher passed 42/42 phrases, including Pidgin, Yoruba, German, and Hebrew in every verse. The strict structural audit passed with six main-prose voice-cue advisories.
+- Independent native-language, theological and full Gen Z voice review, plus visual hover/rendering approval, remain pending. The chapter remains provisional.
