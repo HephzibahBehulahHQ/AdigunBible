@@ -3,6 +3,11 @@ name: Draft standalone Bible versions
 on:
   workflow_dispatch:
     inputs:
+      provider:
+        description: Local open-source model needs no AI API token
+        type: choice
+        options: [local, cloudflare]
+        default: local
       mode:
         description: Standalone version to draft
         required: true
@@ -17,26 +22,71 @@ on:
         required: true
         type: number
       max_requests:
-        description: Maximum paid AI requests for this run
+        description: Maximum generation batches for this run
         required: true
         default: '1'
         type: string
+      chunk_size:
+        description: Verses per batch
+        type: choice
+        options: ['1', '2', '4', '6']
+        default: '2'
 
 permissions:
   contents: read
 
 jobs:
-  draft:
-    runs-on: ubuntu-latest
-    environment: cloudflare-production
+  local:
+    name: Open-source CPU draft
+    if: (inputs.provider || 'local') == 'local'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.13'
+          python-version: '3.11'
+      - name: Validate source and provider guards
+        run: python scripts/standalone-versions.test.py
+      - name: Install pinned CPU inference runtime
+        env:
+          CMAKE_ARGS: '-DGGML_NATIVE=OFF -DGGML_AVX2=ON -DGGML_CUDA=OFF'
+          CMAKE_BUILD_PARALLEL_LEVEL: '2'
+        run: python -m pip install --disable-pip-version-check -r scripts/open-model-requirements.txt
+      - name: Download and verify pinned open model
+        run: python scripts/prepare-open-model.py --directory "$RUNNER_TEMP/adigun-open-model"
+      - name: Generate bounded unreviewed local draft
+        env:
+          DRAFT_MODE: ${{ inputs.mode }}
+          DRAFT_BOOK: ${{ inputs.book }}
+          DRAFT_CHAPTER: ${{ inputs.chapter }}
+          DRAFT_MAX_REQUESTS: ${{ inputs.max_requests }}
+          DRAFT_CHUNK_SIZE: ${{ inputs.chunk_size || '2' }}
+        run: |
+          python scripts/standalone-versions.py --provider local \
+            --model-path "$RUNNER_TEMP/adigun-open-model/Qwen_Qwen3-4B-Instruct-2507-Q4_K_M.gguf" \
+            --mode "$DRAFT_MODE" --book "$DRAFT_BOOK" --chapter "$DRAFT_CHAPTER" \
+            --chunk-size "$DRAFT_CHUNK_SIZE" --max-requests "$DRAFT_MAX_REQUESTS"
+      - name: Save local draft for editorial review
+        uses: actions/upload-artifact@v4
+        with:
+          name: standalone-local-${{ inputs.mode }}-${{ inputs.book }}-${{ inputs.chapter }}
+          path: data/standalone-drafts/
+          if-no-files-found: error
+  cloudflare:
+    name: Optional Cloudflare draft
+    if: inputs.provider == 'cloudflare'
+    runs-on: ubuntu-latest
+    environment: cloudflare-production
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
       - name: Validate source and generator
         run: python scripts/standalone-versions.test.py
-      - name: Generate bounded unreviewed draft
+      - name: Generate bounded unreviewed Cloudflare draft
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN || secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
@@ -44,13 +94,14 @@ jobs:
           DRAFT_BOOK: ${{ inputs.book }}
           DRAFT_CHAPTER: ${{ inputs.chapter }}
           DRAFT_MAX_REQUESTS: ${{ inputs.max_requests }}
+          DRAFT_CHUNK_SIZE: ${{ inputs.chunk_size || '2' }}
         run: |
-          python scripts/standalone-versions.py \
-            --mode "$DRAFT_MODE" --book "$DRAFT_BOOK" \
-            --chapter "$DRAFT_CHAPTER" --max-requests "$DRAFT_MAX_REQUESTS"
-      - name: Save draft for editorial review
+          python scripts/standalone-versions.py --provider cloudflare \
+            --mode "$DRAFT_MODE" --book "$DRAFT_BOOK" --chapter "$DRAFT_CHAPTER" \
+            --chunk-size "$DRAFT_CHUNK_SIZE" --max-requests "$DRAFT_MAX_REQUESTS"
+      - name: Save Cloudflare draft for editorial review
         uses: actions/upload-artifact@v4
         with:
-          name: standalone-${{ inputs.mode }}-${{ inputs.book }}-${{ inputs.chapter }}
+          name: standalone-cloudflare-${{ inputs.mode }}-${{ inputs.book }}-${{ inputs.chapter }}
           path: data/standalone-drafts/
           if-no-files-found: error

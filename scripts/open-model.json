@@ -1,0 +1,10 @@
+{
+  "id": "Qwen3-4B-Instruct-2507-Q4_K_M",
+  "repository": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF",
+  "revision": "ae44f08e1392f39c0e474af10c3ff8355c8b6688",
+  "filename": "Qwen_Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "sha256": "2fde00ce69dd4899c70d020845e2638353015bba0fdf161b3eb965f2bca4464e",
+  "size": 2497280736,
+  "license": "Apache-2.0",
+  "upstream": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507"
+}

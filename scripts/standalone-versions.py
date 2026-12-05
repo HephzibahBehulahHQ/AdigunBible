@@ -2,7 +2,8 @@
 
 Uses the owner's local KJV reference in bible.zip. Drafts are never imported into
 the reader by this command; meaning and voice review must approve them first.
-Cloudflare credentials are read from the environment, never written to disk.
+The default provider runs a pinned open model locally without an AI API key.
+Cloudflare is optional; its credentials are never written to disk.
 """
 
 import argparse
@@ -18,6 +19,7 @@ from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+LOCAL_MODEL = json.loads((ROOT / 'scripts/open-model.json').read_text())
 MODEL = '@cf/meta/llama-3.3-70b-instruct-fp8-fast'
 MODES = ('pidgin', 'genz')
 PALETTE = ('❤️', '🙏', '✨', '🔥', '🫶', '🌍', '😭', '👀', '💯', '🕊️')
@@ -108,6 +110,38 @@ def validate_rows(rows, wanted, originals, mode):
     return cleaned
 
 
+def load_local_model(path):
+    path = Path(path)
+    if not path.is_file() or path.stat().st_size != LOCAL_MODEL['size']:
+        raise ValueError('Run scripts/prepare-open-model.py to fetch the pinned local model first')
+    with path.open('rb') as handle:
+        if hashlib.file_digest(handle, 'sha256').hexdigest() != LOCAL_MODEL['sha256']:
+            raise ValueError('The local model does not match its pinned SHA-256')
+    from llama_cpp import Llama
+    return Llama(model_path=str(path), n_ctx=8192, n_batch=128,
+                 n_threads=min(4, os.cpu_count() or 2), n_gpu_layers=0,
+                 seed=42, verbose=False)
+
+
+def run_local(model, instruction, verses):
+    schema = {'type': 'object', 'required': ['verses'], 'additionalProperties': False,
+              'properties': {'verses': {'type': 'array', 'minItems': len(verses),
+              'maxItems': len(verses), 'items': {'type': 'object',
+              'required': ['number', 'text'], 'additionalProperties': False,
+              'properties': {'number': {'type': 'integer', 'enum': [row['number'] for row in verses]},
+                             'text': {'type': 'string', 'minLength': 1}}}}}}
+    result = model.create_chat_completion(messages=[
+        {'role': 'system', 'content': instruction},
+        {'role': 'user', 'content': json.dumps(verses, ensure_ascii=False)},
+    ], temperature=0.2, max_tokens=2600,
+       response_format={'type': 'json_object', 'schema': schema})
+    content = result['choices'][0]['message']['content']
+    document = json.loads(content)
+    if not isinstance(document, dict) or not isinstance(document.get('verses'), list):
+        raise ValueError('Local model did not return verse rows')
+    return document['verses']
+
+
 def run_cloudflare(account, token, model, instruction, verses):
     body = json.dumps({
         'messages': [
@@ -149,10 +183,12 @@ def main(argv=None):
     parser.add_argument('--mode', choices=MODES, required=True)
     parser.add_argument('--book', help='Three-character reader book code, e.g. GEN')
     parser.add_argument('--chapter', type=int)
-    parser.add_argument('--max-requests', type=int, default=1, help='Explicit billing cap per run (default: 1)')
+    parser.add_argument('--max-requests', type=int, default=1, help='Explicit generation batch cap per run (default: 1)')
     parser.add_argument('--chunk-size', type=int, default=6)
     parser.add_argument('--dry-run', action='store_true')
     parser.add_argument('--model', default=MODEL)
+    parser.add_argument('--provider', choices=('local', 'cloudflare'), default='local')
+    parser.add_argument('--model-path', type=Path, default=ROOT / 'work/open-model' / LOCAL_MODEL['filename'])
     args = parser.parse_args(argv)
     if args.max_requests < 1 or not 1 <= args.chunk_size <= 8:
         parser.error('max-requests must be positive and chunk-size must be 1..8')
@@ -167,13 +203,15 @@ def main(argv=None):
         parser.error('No matching source chapters')
     print(json.dumps({'mode': args.mode, 'chapters': len(targets),
                       'source_verses': sum(len(source[key]) for key in targets),
-                      'request_cap': args.max_requests, 'dry_run': args.dry_run}))
+                      'request_cap': args.max_requests, 'provider': args.provider, 'dry_run': args.dry_run}))
     if args.dry_run:
         return 0
     token = os.environ.get('CLOUDFLARE_API_TOKEN')
     account = os.environ.get('CLOUDFLARE_ACCOUNT_ID')
-    if not token or not account:
+    if args.provider == 'cloudflare' and (not token or not account):
         raise RuntimeError('Cloudflare AI credentials are not available in the environment')
+    local = load_local_model(args.model_path) if args.provider == 'local' else None
+    model_id = LOCAL_MODEL['id'] if args.provider == 'local' else args.model
     requests = 0
     for book, chapter in targets:
         originals = source[(book, chapter)]
@@ -181,13 +219,18 @@ def main(argv=None):
         document = (json.loads(path.read_text(encoding='utf-8')) if path.exists() else {
             'schemaVersion': 1, 'book': book, 'chapter': chapter, 'mode': args.mode,
             'source': 'local bible.zip', 'sourceSha256': source_hash(originals),
-            'model': args.model, 'reviewStatus': 'pending', 'verses': [],
+            'model': model_id, 'provider': args.provider,
+            'modelSha256': LOCAL_MODEL['sha256'] if args.provider == 'local' else None,
+            'modelRevision': LOCAL_MODEL['revision'] if args.provider == 'local' else None,
+            'reviewStatus': 'pending', 'verses': [],
         })
         if (document.get('sourceSha256') != source_hash(originals)
                 or document.get('mode') != args.mode
                 or document.get('book') != book
                 or document.get('chapter') != chapter
-                or document.get('reviewStatus') != 'pending'):
+                or document.get('reviewStatus') != 'pending'
+                or document.get('provider', 'cloudflare') != args.provider
+                or document.get('model') != model_id):
             raise ValueError(f'Stale or wrong-mode draft: {path}')
         existing = document.get('verses', [])
         completed = [row['number'] for row in existing if isinstance(row, dict) and 'number' in row]
@@ -202,7 +245,8 @@ def main(argv=None):
                 return 0
             batch = missing[offset:offset + args.chunk_size]
             payload = [{'number': number, 'text': originals[number]} for number in batch]
-            generated = run_cloudflare(account, token, args.model, prompt_for(args.mode), payload)
+            generated = (run_local(local, prompt_for(args.mode), payload) if local is not None
+                         else run_cloudflare(account, token, args.model, prompt_for(args.mode), payload))
             document['verses'].extend(validate_rows(generated, batch, originals, args.mode))
             document['verses'].sort(key=lambda row: row['number'])
             save_draft(path, document)
