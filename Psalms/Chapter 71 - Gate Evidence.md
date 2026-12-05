@@ -15,3 +15,9 @@ Status: **draft; editorial quality gate not passed**. Independent voice, meaning
 - Read all 24 saved source verses against the emoji-stripped draft. Corrected the older speaker's verse 21 request to **increase my greatness** rather than the unsupported “raise my honor again”; removed casual tags from the gray-haired witness request and comfort. Contextual Yoruba second-person `rẹ` now matches “your” in verses 8, 15–19, 21, and 22.
 - Regenerated and compiled: 24/24 ordered verses and 114/114 hover gloss matches. Strict audit has no hard structural failures but flags verses 18 and 21 for no main-prose cue. Sustained older-speaker voice and multilingual joins need deeper editorial/native review.
 - Independent theological review, current reader rendering and actual mouse-hover inspection remain **pending**. This is not release approval.
+
+## Post-mapper local validation — 5 December 2026
+
+- Regenerated with the corrected shared Psalm emoji mapper, then compiled: 24/24 source-ordered verses; 114/114 hover gloss entries matched by the local reader-candidate verifier. Core Pidgin, Yoruba, German, and Hebrew switches meet the automated per-verse minimum; chapter language mix and strict structural audit passed with zero hard failures.
+- No new source-wording correction was recorded in this pass; prior local editorial notes remain applicable.
+- Full original spoken-voice, theological meaning, native-language accuracy, actual reader hover/navigation, and visual rendering still need independent review. This remains a provisional local draft, not final release approval.

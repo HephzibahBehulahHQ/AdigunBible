@@ -3251,26 +3251,26 @@
       "chapter": 50,
       "verses": 23,
       "glosses": 115,
-      "sha256": "91f169d690c6d4a2fac816af5984541b96f06e7eff3e91ea6cbbcc7c5a6acdb5",
+      "sha256": "3c774a15fa0cecc1ad436e56d0248b106b643309a85bf83a3d68c8495721fb8c",
       "inputPaths": [
         "Psalms/Chapter 50.txt",
         "Psalms/Chapter 50 - AdigunBible local draft.txt",
         "Psalms/Chapter 50 - Hover Glosses.json"
       ],
-      "inputSha256": "f32d2541f5ad0666ca55afd684acdc2fd839edbb048d353d658e56ce373f9fcf"
+      "inputSha256": "23a1c1e123ab449121f0b6b2b504a8f1ab2e97709266aa851a347bcffe32249e"
     },
     {
       "book": "PSA",
       "chapter": 51,
       "verses": 19,
       "glosses": 94,
-      "sha256": "8119f41c48772e9f174f66bc2eb3be2a6cc8b3b0e1c32fd73cfce00502f4c079",
+      "sha256": "3f0e7003ce324cb7c5ce64b6103a19dc55bbbc19f2517d7c12b5b6ce5348f9ce",
       "inputPaths": [
         "Psalms/Chapter 51.txt",
         "Psalms/Chapter 51 - AdigunBible local draft.txt",
         "Psalms/Chapter 51 - Hover Glosses.json"
       ],
-      "inputSha256": "1e82292351d5296e9f87d6b0d8d641d0358c076cb235032949005d6a90f399b7"
+      "inputSha256": "c4a504e407c1d7d65e2a1ff49e58767d73033da960321fdea97b291d85a948ab"
     },
     {
       "book": "PSA",
@@ -3290,390 +3290,390 @@
       "chapter": 53,
       "verses": 6,
       "glosses": 42,
-      "sha256": "497e6458f9092addb0a4c6d5419beebbbea49fcb434d3a0edc2f2968ce42769f",
+      "sha256": "363cd8900e323184847c62a1f400ce030acc50aef6238693a085e5fcd269060e",
       "inputPaths": [
         "Psalms/Chapter 53.txt",
         "Psalms/Chapter 53 - AdigunBible local draft.txt",
         "Psalms/Chapter 53 - Hover Glosses.json"
       ],
-      "inputSha256": "07e2bbb320e701b61f947f3f6ae6c15b0436ed475464a2f8e6380fb5a4575604"
+      "inputSha256": "af8e11f5e33590463110863014892c0b733780f519c8e3e802f2d3acac23705f"
     },
     {
       "book": "PSA",
       "chapter": 54,
       "verses": 7,
       "glosses": 49,
-      "sha256": "639f77e061168bbca7a8312ca6818e0acb1cdcb7cf18923c1ddd22ec621593e8",
+      "sha256": "94dd2ded5609e60295b4ff799864af05a958f5b2dcfd83ccb9c1fb55c885d7bd",
       "inputPaths": [
         "Psalms/Chapter 54.txt",
         "Psalms/Chapter 54 - AdigunBible local draft.txt",
         "Psalms/Chapter 54 - Hover Glosses.json"
       ],
-      "inputSha256": "110b979665b89fee31f9637403e14c3a1fbce4e55e847ab9c3087cd6a226a4a8"
+      "inputSha256": "fb687597d4febaa6972d9aa5708984eaa884cb7ce4e839bbfe6501b5259d011e"
     },
     {
       "book": "PSA",
       "chapter": 55,
       "verses": 23,
       "glosses": 161,
-      "sha256": "0fd28bb86d14790143625d460a3e7697fa8caca378f0e244d21f63637aad48fc",
+      "sha256": "a92e4b5fa45fa28b92aa75d759cc9ba181542d2ce299e756e2e22d359d8e119c",
       "inputPaths": [
         "Psalms/Chapter 55.txt",
         "Psalms/Chapter 55 - AdigunBible local draft.txt",
         "Psalms/Chapter 55 - Hover Glosses.json"
       ],
-      "inputSha256": "3850336b1f8dd55e011304c102a189e9a519e28e57b13036a3db80a85d81c6c1"
+      "inputSha256": "7896c303d565cdf8b35cfb3e63e00bf14977389053833999638d06da7ccd3a26"
     },
     {
       "book": "PSA",
       "chapter": 56,
       "verses": 13,
       "glosses": 91,
-      "sha256": "ca369d6da97061e26b26cf1cba47c484de3579ce7594dbc9ae8f0a3ea9c91159",
+      "sha256": "88fdb8af27f2aa5ca0d6019b5dc1e1c3b194522989692d85aef3894ab65f2f5f",
       "inputPaths": [
         "Psalms/Chapter 56.txt",
         "Psalms/Chapter 56 - AdigunBible local draft.txt",
         "Psalms/Chapter 56 - Hover Glosses.json"
       ],
-      "inputSha256": "1dbc1c058071d8f83aaf097de5189ca4484fea17049058474d1e4aa65da59f9b"
+      "inputSha256": "571f77a4c4c6273c8e9c89aadb6fc3ffb1619bc5c3fab58b16a5a1541646607d"
     },
     {
       "book": "PSA",
       "chapter": 57,
       "verses": 11,
       "glosses": 77,
-      "sha256": "581b41eda0f96a105e3cb30bef2312deb88693dcd0f08642a71456f7a4907beb",
+      "sha256": "c22ab8f21cfe98feaa8dc98eacf8893b8e9b0e10cbc53d6c1e0f664eb1346060",
       "inputPaths": [
         "Psalms/Chapter 57.txt",
         "Psalms/Chapter 57 - AdigunBible local draft.txt",
         "Psalms/Chapter 57 - Hover Glosses.json"
       ],
-      "inputSha256": "c72a0addc350d10a9efcca2817d1257ba3482d0e494f1a4f71ccdd8ed8104f35"
+      "inputSha256": "bf39b98525460f9a9081233bc5809ac882ac27fca8c8b89fdc40df10be989682"
     },
     {
       "book": "PSA",
       "chapter": 58,
       "verses": 11,
       "glosses": 77,
-      "sha256": "476aa5816b7e311b556cd58ebe80c963d2fc0c6ab886eff637651c1c5cd0b984",
+      "sha256": "007550e4b0c1a1dd6b74243cc2e964985989e7251ac3a336a493ae0d55e8c5d1",
       "inputPaths": [
         "Psalms/Chapter 58.txt",
         "Psalms/Chapter 58 - AdigunBible local draft.txt",
         "Psalms/Chapter 58 - Hover Glosses.json"
       ],
-      "inputSha256": "a2c89f85a80e4b4a1bb9f8b311e8ae723da78378459dbfbd03029b04e45bbc69"
+      "inputSha256": "57be66388fbc6eaf0bc0366d9ab9bcf9b5615167be59bc09a8f5a5dfd3232817"
     },
     {
       "book": "PSA",
       "chapter": 59,
       "verses": 17,
       "glosses": 119,
-      "sha256": "70c8d811021e35e9db46374d4e51b0ce605cdd00b033f9130abba53d3b821073",
+      "sha256": "14cb0c6f1375fc49143940c4cf91512493bd91edccaa1509ce82f2208f845cad",
       "inputPaths": [
         "Psalms/Chapter 59.txt",
         "Psalms/Chapter 59 - AdigunBible local draft.txt",
         "Psalms/Chapter 59 - Hover Glosses.json"
       ],
-      "inputSha256": "6628576ca460df8b21524cfdc55460ffb70f84889778b69547afc3bad2a5c7ab"
+      "inputSha256": "3c8325bffe3bae57d1263d48c3457c86b282737fdcfa4b5f7ce1877e89141ddf"
     },
     {
       "book": "PSA",
       "chapter": 60,
       "verses": 12,
       "glosses": 84,
-      "sha256": "c9de4dfced066639e15efa242c71828872cbe8ab006111100c3e30e260553067",
+      "sha256": "435a2a36a90f03021f4ba33a3fa190bcdccf082fbd6d7d931c7af7de20ae6048",
       "inputPaths": [
         "Psalms/Chapter 60.txt",
         "Psalms/Chapter 60 - AdigunBible local draft.txt",
         "Psalms/Chapter 60 - Hover Glosses.json"
       ],
-      "inputSha256": "a4211726bf121d64c18b67ede4b1118963e41888222cd6d01fe1abaac34c9fe5"
+      "inputSha256": "a5136d5c450336da309b04de58602c513da071589f7d0bb13e558d1756c38d71"
     },
     {
       "book": "PSA",
       "chapter": 61,
       "verses": 8,
       "glosses": 50,
-      "sha256": "c97cfcd524292a005f58e14eea7aafda0303cf272bf6af87884efd134ff39ac5",
+      "sha256": "ddd7c144b4186947553d9ab4f59a86a3648f4d6ff85617ebcd31899bf9cdd7b6",
       "inputPaths": [
         "Psalms/Chapter 61.txt",
         "Psalms/Chapter 61 - AdigunBible local draft.txt",
         "Psalms/Chapter 61 - Hover Glosses.json"
       ],
-      "inputSha256": "2a7778d6277b48efb9e15cb0cd909ff544cf1d8927bf700635cdbaa710f3f4f3"
+      "inputSha256": "d3588efe90f61761ac8b1807a3b41e072197125503cc11f77570c0bedc8f30e5"
     },
     {
       "book": "PSA",
       "chapter": 62,
       "verses": 12,
       "glosses": 66,
-      "sha256": "af8c0cf72c26365ea00c4a5b676c2773b192ec2c96c1d6b306482c03cd09e724",
+      "sha256": "8fc8ae1c7e3413ed581d246080d896a9a0e71ce286ffabf6c41d5f1bcc138a3e",
       "inputPaths": [
         "Psalms/Chapter 62.txt",
         "Psalms/Chapter 62 - AdigunBible local draft.txt",
         "Psalms/Chapter 62 - Hover Glosses.json"
       ],
-      "inputSha256": "93714d185e0ec25ab4f6af491dec5f49b98aa111be698d513b7b6c1bc8dd69eb"
+      "inputSha256": "9f3d1a80b3423161096d385dc0219aa2f882442f459d375cce440b8694fdbd0b"
     },
     {
       "book": "PSA",
       "chapter": 63,
       "verses": 11,
       "glosses": 64,
-      "sha256": "8a3fdb698ee8a24ffae480dd05b23bf6850634e5d800c5f69092665d5415a086",
+      "sha256": "73426c3c6151f5fd52a33e8d20626b8843a3421f6cc926e435d14d4c476adf45",
       "inputPaths": [
         "Psalms/Chapter 63.txt",
         "Psalms/Chapter 63 - AdigunBible local draft.txt",
         "Psalms/Chapter 63 - Hover Glosses.json"
       ],
-      "inputSha256": "44fa9fed9e0d3fb9cb48e97ec5f4b73fa607b99a3ff31ad94e1dacfdc1a75c93"
+      "inputSha256": "1c7ebbb7a4a044b4c81aafb6ff89547169b41f06e19a1860f1f20278e8f3af36"
     },
     {
       "book": "PSA",
       "chapter": 64,
       "verses": 10,
       "glosses": 58,
-      "sha256": "3c8c82041dd16969a2399fd8f90f53e8b023080ed45f90589c4f00297264e863",
+      "sha256": "f861e1f74e08b5dedd72878137f3a4be2f57f3d6b64c713267d3e382bf3d13d3",
       "inputPaths": [
         "Psalms/Chapter 64.txt",
         "Psalms/Chapter 64 - AdigunBible local draft.txt",
         "Psalms/Chapter 64 - Hover Glosses.json"
       ],
-      "inputSha256": "0d4301509de3c2aea3c7a44668e6595eb5f1e868f8c4d76786fd2fe9b2d50646"
+      "inputSha256": "a2545143aeeac53c84054001d2fbaaf67b43e886cccff9b7852d0fd11ebcd40c"
     },
     {
       "book": "PSA",
       "chapter": 65,
       "verses": 13,
       "glosses": 70,
-      "sha256": "257e13e65937c0cd99f1497565d4af35776488e57ef7efc07783094cea68e9ec",
+      "sha256": "989abc84aca6ee4b2f9046f41c9427f05442aab343463f9951ae69409043e13e",
       "inputPaths": [
         "Psalms/Chapter 65.txt",
         "Psalms/Chapter 65 - AdigunBible local draft.txt",
         "Psalms/Chapter 65 - Hover Glosses.json"
       ],
-      "inputSha256": "befd1e95d428fdce3c8d8745b8a797262bced95fe0bc81a815cd348f2ea67d1e"
+      "inputSha256": "b26ec1c289db89470edc6120487f07ceb68efa7d3df79bb911cfc433aea0e91e"
     },
     {
       "book": "PSA",
       "chapter": 66,
       "verses": 20,
       "glosses": 98,
-      "sha256": "d45b0f477516b035029b0302f369454c74f7b38982a25dba4473222bbd6b22c3",
+      "sha256": "78c37032583cda59ed6c71734dd79ce5c8274e31ca053f7d01063041d224743b",
       "inputPaths": [
         "Psalms/Chapter 66.txt",
         "Psalms/Chapter 66 - AdigunBible local draft.txt",
         "Psalms/Chapter 66 - Hover Glosses.json"
       ],
-      "inputSha256": "bfc4de8ce4452cef36da70bd6cbb3eaaec9b3d307e29f66facce8f27d309148a"
+      "inputSha256": "fdaec026b8de4ec66ec61e21f08286a9d90d32f1cf7499ad9ea8dd5f14065aab"
     },
     {
       "book": "PSA",
       "chapter": 67,
       "verses": 7,
       "glosses": 46,
-      "sha256": "9ff585172e7c7ee03058ae2dd127239c16cf9e7f900bee1d54fe59e8d02bc287",
+      "sha256": "17458a27ad4a3a8f1d583da6d1624d7ad2e0bd4e5d7cb982eeb417fc646c65ed",
       "inputPaths": [
         "Psalms/Chapter 67.txt",
         "Psalms/Chapter 67 - AdigunBible local draft.txt",
         "Psalms/Chapter 67 - Hover Glosses.json"
       ],
-      "inputSha256": "58dc27e2c74e75bb1a6be761dc4d8bbb46f90870bde906968dd1f61fd89ad66a"
+      "inputSha256": "7595796f69ce1f30e5d988169e3d63ef3f598787278d5e0c793fa2b35d11cce5"
     },
     {
       "book": "PSA",
       "chapter": 68,
       "verses": 35,
       "glosses": 158,
-      "sha256": "1b3e3bee6f555d9e8aa06490bc9243f5db5f78ce62ccecf4ffafbfd76c05356b",
+      "sha256": "47574145e86e266cd4471ce6f4200117cb05ab6919a2c84db4db0229a35c8d8b",
       "inputPaths": [
         "Psalms/Chapter 68.txt",
         "Psalms/Chapter 68 - AdigunBible local draft.txt",
         "Psalms/Chapter 68 - Hover Glosses.json"
       ],
-      "inputSha256": "9bbcd3d4a78b13f75ea2962d9c631c37d719bce1d707f15b33723a002bb89418"
+      "inputSha256": "ef851a3e63e21e28d854cfe5fbbe426214497af0e877ec237a1874c6c6d4ebb5"
     },
     {
       "book": "PSA",
       "chapter": 69,
       "verses": 36,
       "glosses": 162,
-      "sha256": "bfd62d99f57460b504753aae794ae2eac2255c41e6cff6017eed8b325fbbe489",
+      "sha256": "e827a361acdafcfdeddca131d23c4995b39c03ba413bdf14c5b59b54b3649397",
       "inputPaths": [
         "Psalms/Chapter 69.txt",
         "Psalms/Chapter 69 - AdigunBible local draft.txt",
         "Psalms/Chapter 69 - Hover Glosses.json"
       ],
-      "inputSha256": "52b1836407f9351d63436e619754065c68757b6944e8ce946ddafa9c774003a4"
+      "inputSha256": "455230fe401d9a30a175a8ee64187ff9f331e5a4435ee8c8b78d87f850365e0b"
     },
     {
       "book": "PSA",
       "chapter": 70,
       "verses": 5,
       "glosses": 38,
-      "sha256": "d3621818ba31919370a6fdc91115447b10e60d410c83862b1a66652d830c3da0",
+      "sha256": "83a1afa74b071627dd3d48a9a9153cb30c7311d382498848838170973f14e917",
       "inputPaths": [
         "Psalms/Chapter 70.txt",
         "Psalms/Chapter 70 - AdigunBible local draft.txt",
         "Psalms/Chapter 70 - Hover Glosses.json"
       ],
-      "inputSha256": "0a887a86fca2e7b63c95dc9b5a7a182c2e6f83f5338eb3a20e13778948b3e8f9"
+      "inputSha256": "21362481a221e5526bc4c0a7a2208ab036c00676f223d846b86e5a29406442cc"
     },
     {
       "book": "PSA",
       "chapter": 71,
       "verses": 24,
       "glosses": 114,
-      "sha256": "e3d62fe54431fb294b5bb048511fe28b1cddc9fec68b88f047404d3263434ca6",
+      "sha256": "da9e847c6c3af72f570244675a23fe30f41f5e6226022d95208686e1bf464172",
       "inputPaths": [
         "Psalms/Chapter 71.txt",
         "Psalms/Chapter 71 - AdigunBible local draft.txt",
         "Psalms/Chapter 71 - Hover Glosses.json"
       ],
-      "inputSha256": "03143fc8a281b23aea9eeb151ecce17b7549bcb017dc86388fc0b236ce3c67c0"
+      "inputSha256": "d9c19e2729cb7566fb98dc71b6b4574299d357dda5d72b318149fd10b0215ce6"
     },
     {
       "book": "PSA",
       "chapter": 72,
       "verses": 20,
       "glosses": 98,
-      "sha256": "67e1c1a24e0f136b672119e3f7c9e797c788d561ac4a7c9277f202900cb9d53a",
+      "sha256": "635503ee6ddba7bf1cb7db3fbd34ca6b1b7fdefbdaf02650a4395e621092b164",
       "inputPaths": [
         "Psalms/Chapter 72.txt",
         "Psalms/Chapter 72 - AdigunBible local draft.txt",
         "Psalms/Chapter 72 - Hover Glosses.json"
       ],
-      "inputSha256": "8e8b6ae08ab704d4fc7d727e6a0e6a7dbbd41be589e47615cf2292b1d829caf4"
+      "inputSha256": "770cdf53653798cdcb96d3666de3dca5a11dced482d296b8b8b0e8c18e1f2cec"
     },
     {
       "book": "PSA",
       "chapter": 73,
       "verses": 28,
       "glosses": 130,
-      "sha256": "d39e1c8fa484334242cf2608eb7b8579f4a479c299ab8db3efd7582089560818",
+      "sha256": "6a0b950e560070a5f31ebf8cfac7822af6f1cabe82d3a82362912adf75c58fc9",
       "inputPaths": [
         "Psalms/Chapter 73.txt",
         "Psalms/Chapter 73 - AdigunBible local draft.txt",
         "Psalms/Chapter 73 - Hover Glosses.json"
       ],
-      "inputSha256": "6c656c5c50b0b657ba9aa0de6d1811a1429f51d53c1c5172cbf7b73831aa8467"
+      "inputSha256": "227155f83b7758b346f9b8dfcaa34a37d249888ced5f181bd5db9112d5ed6d1c"
     },
     {
       "book": "PSA",
       "chapter": 74,
       "verses": 23,
       "glosses": 110,
-      "sha256": "03cd4ecf9754f929a1bcc98cc2db6326059de6d06911bf57c8d141d3d3800b74",
+      "sha256": "9a2bc2f29fb2e5ef8f9657f8f7ee21f9d0a59f55c8a5d9832bbbb9b8be803603",
       "inputPaths": [
         "Psalms/Chapter 74.txt",
         "Psalms/Chapter 74 - AdigunBible local draft.txt",
         "Psalms/Chapter 74 - Hover Glosses.json"
       ],
-      "inputSha256": "2cbe36b5332aec2661e5dfd737f750accc3bb8fe033726991e6dff459a1ecfb2"
+      "inputSha256": "9bef9500c0dfdb5052af6bd76242893bcbfa2040c3966cc92a09d49dbee47617"
     },
     {
       "book": "PSA",
       "chapter": 75,
       "verses": 10,
       "glosses": 58,
-      "sha256": "96efec824b42ee5c14856adc84a4432b9501415ba9eb8c710e529ac09ae67b4a",
+      "sha256": "288985ba7a435e908f7932f5297929b37fbad5f35008ca96ec3b8c25396b70fb",
       "inputPaths": [
         "Psalms/Chapter 75.txt",
         "Psalms/Chapter 75 - AdigunBible local draft.txt",
         "Psalms/Chapter 75 - Hover Glosses.json"
       ],
-      "inputSha256": "001b987cad960e1423be51c1dbc5e03c491842b370358e3aeee3134f297f481e"
+      "inputSha256": "2fe2b8039eaa09eb5d5361d6fe5855305b0b7cbb4c55c1ff4fbdba1fe35d822e"
     },
     {
       "book": "PSA",
       "chapter": 76,
       "verses": 12,
       "glosses": 66,
-      "sha256": "8b5a3dbbe8ec5caeea82bd704badf3206733c2e032f0bd017841b5a67a36bce5",
+      "sha256": "f6dde7f5d238cfeae4ce0a4faa5dbcf870073a5b110b4f6f6320b7b07296dd0f",
       "inputPaths": [
         "Psalms/Chapter 76.txt",
         "Psalms/Chapter 76 - AdigunBible local draft.txt",
         "Psalms/Chapter 76 - Hover Glosses.json"
       ],
-      "inputSha256": "b49316a6317036dfdeb8aa2d3c9d08631bb820babb8a5daf3e07fcb5295662df"
+      "inputSha256": "c7b7f5fa6a165539f9f848ed842cabf5ed2635fa3e6590460506dcae9e695f37"
     },
     {
       "book": "PSA",
       "chapter": 77,
       "verses": 20,
       "glosses": 98,
-      "sha256": "b68cf606fe50e6c3e790734a8f84ec10553d7975f4d881cb77d753c105fa3144",
+      "sha256": "eebf2b0ed8f4fdbd572156f45b8d39b96501b074e8daebde492f603b65f8d812",
       "inputPaths": [
         "Psalms/Chapter 77.txt",
         "Psalms/Chapter 77 - AdigunBible local draft.txt",
         "Psalms/Chapter 77 - Hover Glosses.json"
       ],
-      "inputSha256": "8b66456686212573d022a9099a9c0341df6db0b2dafdb04dbe6dd28a7d94f70b"
+      "inputSha256": "a1aa875583f92f3224703ca299f0053ba73dd0df5f5313b81fe9153e449266a1"
     },
     {
       "book": "PSA",
       "chapter": 78,
       "verses": 72,
       "glosses": 306,
-      "sha256": "0a12c5ca5bba5b15775738b77832a392885638e5c30c2febc7a5d7c2c965bd0c",
+      "sha256": "05a0e935c0bbabf4bff7b5f51aa75306c3b6438652c7c6628be85e73a1c3f921",
       "inputPaths": [
         "Psalms/Chapter 78.txt",
         "Psalms/Chapter 78 - AdigunBible local draft.txt",
         "Psalms/Chapter 78 - Hover Glosses.json"
       ],
-      "inputSha256": "039eb3d5ca25fd49a791d1e06c44e185679e90775b84076e42cac7d5fc4ea2e6"
+      "inputSha256": "d82985424e0d91de0f1d4f01572483c6f014d28dca303524b3ace33ed7805e14"
     },
     {
       "book": "PSA",
       "chapter": 79,
       "verses": 13,
       "glosses": 70,
-      "sha256": "614754408a01cb8fa345e8dd720e1e5034551dd910c61f4b611dbdd9682ae4a4",
+      "sha256": "e600959028eeb953eaf6c5e71eaf9be1c3947fe616b5cc0461854e511de7b8b0",
       "inputPaths": [
         "Psalms/Chapter 79.txt",
         "Psalms/Chapter 79 - AdigunBible local draft.txt",
         "Psalms/Chapter 79 - Hover Glosses.json"
       ],
-      "inputSha256": "8ee7a4bc35dd7523b1ae97d17abd4fafde0288eb0ba8a9b8e1ec6f4bbb944c50"
+      "inputSha256": "d082257806d5bed141e4570c675a080c22192d87b07e67a0c8717bd0f40f6d9e"
     },
     {
       "book": "PSA",
       "chapter": 80,
       "verses": 19,
       "glosses": 94,
-      "sha256": "6afc33f4af0475e02245f535cb02b6b3bb75d526f811587b06d3f1430070c7cc",
+      "sha256": "ba707d9889b4fd774aab4551c961fea09a255cad5b5364b129b22da231ddd77f",
       "inputPaths": [
         "Psalms/Chapter 80.txt",
         "Psalms/Chapter 80 - AdigunBible local draft.txt",
         "Psalms/Chapter 80 - Hover Glosses.json"
       ],
-      "inputSha256": "53ab997f96a8aca0026bf8f9783c946d20eeb44a2fc88ee1c4c9e0eecd11b369"
+      "inputSha256": "551c2b60229ab189df5c6e71f80f54c4566ba19314aab13257406510753628a5"
     },
     {
       "book": "PSA",
       "chapter": 81,
       "verses": 16,
       "glosses": 82,
-      "sha256": "78db2d5de2b709526034111baac7b9405b12871223109650d5136e0a94703811",
+      "sha256": "7d1b66dd36230bdf88354d8494235704202f674591365a4ba52d7e6b8d893cd4",
       "inputPaths": [
         "Psalms/Chapter 81.txt",
         "Psalms/Chapter 81 - AdigunBible local draft.txt",
         "Psalms/Chapter 81 - Hover Glosses.json"
       ],
-      "inputSha256": "3c471674b70726db8c21e39bc8d29748dad67ca8221cdb7c6ec25704ade95598"
+      "inputSha256": "d7fbbd1aa536eb43c6b6300acea37d6b5c040516f9aaee69d8e1f26be62afc55"
     },
     {
       "book": "PSA",
       "chapter": 82,
       "verses": 8,
       "glosses": 50,
-      "sha256": "8d1bc3920e4506f2ff791bf9c4dd0bdc03848cc604e0fa0cb8626504fde71511",
+      "sha256": "7965cdbd0b7d6b688e29279098b363797a2f259deb0c67b869c8b40b1856f621",
       "inputPaths": [
         "Psalms/Chapter 82.txt",
         "Psalms/Chapter 82 - AdigunBible local draft.txt",
         "Psalms/Chapter 82 - Hover Glosses.json"
       ],
-      "inputSha256": "c2eed39c832db9d9933a8def04d25d287da8cc7a6a0d27453ec46faab0d73ce8"
+      "inputSha256": "6929ed2d62a00eb185ee6bcd29a8f436b9285aaa074629ae34a5de0d27348961"
     },
     {
       "book": "PSA",
@@ -3693,195 +3693,195 @@
       "chapter": 84,
       "verses": 12,
       "glosses": 66,
-      "sha256": "91f2989113a2b73927873ea8f5945f6c7dba1c96db762fe07b7d212260484e03",
+      "sha256": "45c364d7ddc32de32cab16b15330b67a4b62119a9bbbe21463b5497179c13c15",
       "inputPaths": [
         "Psalms/Chapter 84.txt",
         "Psalms/Chapter 84 - AdigunBible local draft.txt",
         "Psalms/Chapter 84 - Hover Glosses.json"
       ],
-      "inputSha256": "0b13bf6ccf26c5701401b97a144637883efe76d5b05af8cba5d4293cb8cb5784"
+      "inputSha256": "8675c0af6d551938dc0e4cbefd7070baabcfbaaef51f5e6c90b100c178d2aa5c"
     },
     {
       "book": "PSA",
       "chapter": 85,
       "verses": 13,
       "glosses": 70,
-      "sha256": "8ef0078b5620e932484478d0ae01bd4e8110ac53f713b89e904d52ccfc7f8224",
+      "sha256": "f3b4e4cab7c980952d1ea42f2f80a751b810c4610d034a58921481740b184c76",
       "inputPaths": [
         "Psalms/Chapter 85.txt",
         "Psalms/Chapter 85 - AdigunBible local draft.txt",
         "Psalms/Chapter 85 - Hover Glosses.json"
       ],
-      "inputSha256": "fa67dd9612f5145686a72bbca92dae59ad793359bdb4edc4459f7d77b1535e95"
+      "inputSha256": "293c2613f9ce36816729cc356073fda01134caf946c0d30c592764fc4422a4e9"
     },
     {
       "book": "PSA",
       "chapter": 86,
       "verses": 17,
       "glosses": 86,
-      "sha256": "5af0653ba1c969aaadb04629f918bd65201b8504f6f76e26c3fafe97c6ee4be3",
+      "sha256": "93c59a17cdaa295ed34c4f50817cfd0e7a02c90a98e6d9aa1851855b89753297",
       "inputPaths": [
         "Psalms/Chapter 86.txt",
         "Psalms/Chapter 86 - AdigunBible local draft.txt",
         "Psalms/Chapter 86 - Hover Glosses.json"
       ],
-      "inputSha256": "a54fa4dde64954d623e4d489de854f72c10352e3115cfa09a60d90c2e21a9080"
+      "inputSha256": "85d1394ee248ff820db52717cade97338e67342c553256e7db3271f988b7857b"
     },
     {
       "book": "PSA",
       "chapter": 87,
       "verses": 7,
       "glosses": 49,
-      "sha256": "a7b058369925c910894252e2fe0b78dcdb2aa330d70a51f58991b72bcc34cce8",
+      "sha256": "98e9c9650becf3e33b433f2f9c01e0de3de39a9371bf330c3a0ea78561fc516a",
       "inputPaths": [
         "Psalms/Chapter 87.txt",
         "Psalms/Chapter 87 - AdigunBible local draft.txt",
         "Psalms/Chapter 87 - Hover Glosses.json"
       ],
-      "inputSha256": "ef787b4d82693b4e497cae41aed0701de035531a75d4451fe81ca68ebed2d529"
+      "inputSha256": "2e74233dea0dcc2735272ebb7b5ca82443be3211ccce569ee13290c898221797"
     },
     {
       "book": "PSA",
       "chapter": 88,
       "verses": 18,
       "glosses": 90,
-      "sha256": "e9c4b3c2ab43c1aa86ae7a122c2c49ee59dde9657f5410d2355717d0fc8e46e5",
+      "sha256": "ababdfb2d978a2032a2033442240b6d49b0c078286a93a4e48aeee29f52fceca",
       "inputPaths": [
         "Psalms/Chapter 88.txt",
         "Psalms/Chapter 88 - AdigunBible local draft.txt",
         "Psalms/Chapter 88 - Hover Glosses.json"
       ],
-      "inputSha256": "10a4060db0fd63268a2d94449728d702aee86fa779f5808966830d00e5b4a13f"
+      "inputSha256": "b379bf34c2149568f9a43bdc1a06dd8ad87ac715e7e55a2b5f6de62446227ada"
     },
     {
       "book": "PSA",
       "chapter": 89,
       "verses": 52,
       "glosses": 226,
-      "sha256": "f0b86b1091501fdeec9e3e331160e55a4165c1869934075a4712aac0188ad029",
+      "sha256": "24bfc7897031c9d05fc2127b1cc3e8333926c456e8b2ebb53840b29746100f19",
       "inputPaths": [
         "Psalms/Chapter 89.txt",
         "Psalms/Chapter 89 - AdigunBible local draft.txt",
         "Psalms/Chapter 89 - Hover Glosses.json"
       ],
-      "inputSha256": "b7fbc04cb60ed39344994cfd67aa0d00ed08f223bc923d4ae4fc0d2cde332802"
+      "inputSha256": "3b69a10e5a4fd4bf70e1b4c1c26fa2e42071eccdcf88ea30e27f2bda238f882c"
     },
     {
       "book": "PSA",
       "chapter": 90,
       "verses": 17,
       "glosses": 86,
-      "sha256": "00f6e7032ca88c8d5bc0281d849e30eb85a61fedc8e91ad564b093fa9bac7114",
+      "sha256": "9750d08f981b5cf4f01e0ad129655f24ccd9efd52013e76f3c7ea8288a966fee",
       "inputPaths": [
         "Psalms/Chapter 90.txt",
         "Psalms/Chapter 90 - AdigunBible local draft.txt",
         "Psalms/Chapter 90 - Hover Glosses.json"
       ],
-      "inputSha256": "fee523460910097f7bef7f5d75a97ad878c540232eb2dcbc853e482cb94578ef"
+      "inputSha256": "8ad897e34d3405bfb70b8e5d5bc2d52d4b4795236c3a420ee9754f8bbc8b2c06"
     },
     {
       "book": "PSA",
       "chapter": 91,
       "verses": 16,
       "glosses": 82,
-      "sha256": "cbd613f47800653910419f54eb997beb86704a6ffb85390de3535c21ca2ae6e5",
+      "sha256": "5e402dfe822a41995a49e055a4769b3db311fff55f78f7ae5fafff0da4326aec",
       "inputPaths": [
         "Psalms/Chapter 91.txt",
         "Psalms/Chapter 91 - AdigunBible local draft.txt",
         "Psalms/Chapter 91 - Hover Glosses.json"
       ],
-      "inputSha256": "bf1f08e36e259aa16bc87212e2ca6a6d31120d4ecdbddf64ab82fed96f1fbe5e"
+      "inputSha256": "4900430d2297334bbb2345fab2bfda1e107477eaec8b219585a46018eaa44db9"
     },
     {
       "book": "PSA",
       "chapter": 92,
       "verses": 15,
       "glosses": 78,
-      "sha256": "36908edfae13dcb66bc90e7aa2106e2561bfeb1028d03046cb766b90000a2106",
+      "sha256": "7a612986359bc454ee2952985f1c0d1d5403a01cd8104f6a218b11e8c2d33e53",
       "inputPaths": [
         "Psalms/Chapter 92.txt",
         "Psalms/Chapter 92 - AdigunBible local draft.txt",
         "Psalms/Chapter 92 - Hover Glosses.json"
       ],
-      "inputSha256": "215fbc36601f164613d93f76552977c73a1e88a475681fc65467db1b9823bf26"
+      "inputSha256": "0a4c0a058717a357a8bcb2b7067feca000f38f0ab426c77fe36207fc044a538b"
     },
     {
       "book": "PSA",
       "chapter": 93,
       "verses": 5,
       "glosses": 38,
-      "sha256": "6033bc7d92a9e205e3efe6925727373a55c50be86b67b9081da374823093f2ea",
+      "sha256": "9dbbb03012af3d213a31d9384a4b009218d2c70742c014d0ab66998b7cc34d8b",
       "inputPaths": [
         "Psalms/Chapter 93.txt",
         "Psalms/Chapter 93 - AdigunBible local draft.txt",
         "Psalms/Chapter 93 - Hover Glosses.json"
       ],
-      "inputSha256": "e4c3540287d6fb3a90da9a729ca7a7bad834af3ce7209bca48be288ea50ea052"
+      "inputSha256": "88cf4cb38b4d60095a1e24964f1413a69f179ca66f60430b0379149659e8fd29"
     },
     {
       "book": "PSA",
       "chapter": 94,
       "verses": 23,
       "glosses": 122,
-      "sha256": "f3abb28fddba51841b807b9f9de0010dd48a634d11a9c9b7bf0592042e85a3ca",
+      "sha256": "2452e98bd27ee632bc7fafeda032fb62706d4f2957de80d97730203f03ccec6a",
       "inputPaths": [
         "Psalms/Chapter 94.txt",
         "Psalms/Chapter 94 - AdigunBible local draft.txt",
         "Psalms/Chapter 94 - Hover Glosses.json"
       ],
-      "inputSha256": "c5874024b05f2060e9afb20c563a4d577697aaab4ba2965fd78adcd88c5ea7be"
+      "inputSha256": "f916ca862efda61a20bdaeb161756b3f0f5a90dd8bfb5b06de7cd6bd6e7c07bb"
     },
     {
       "book": "PSA",
       "chapter": 95,
       "verses": 11,
       "glosses": 62,
-      "sha256": "849539e07797e17f94423067449b42a9f8745c0b2e9ed342d06c67ecfb35204f",
+      "sha256": "7a228080c9e27472fa1cffd0c4a0f94eaea9403a6b79c9720198deb22c7ece2c",
       "inputPaths": [
         "Psalms/Chapter 95.txt",
         "Psalms/Chapter 95 - AdigunBible local draft.txt",
         "Psalms/Chapter 95 - Hover Glosses.json"
       ],
-      "inputSha256": "a61382c0d91134b69224ab923ea90105fa88bc650c1cfb95deb1858ccca82bbd"
+      "inputSha256": "61088c55670f57ee7e08b435ee8177f1481851b73a9aa49028edb0f063bb97be"
     },
     {
       "book": "PSA",
       "chapter": 96,
       "verses": 13,
       "glosses": 70,
-      "sha256": "edbf79feb50fa813ca36c23ba2754b3eeb38e206f24dbdfbbbb0f3cde3f0f0b9",
+      "sha256": "be538e039f54b80e6bdbd7b31cf98ffd95020b86b3718a35ef4d070ffb963494",
       "inputPaths": [
         "Psalms/Chapter 96.txt",
         "Psalms/Chapter 96 - AdigunBible local draft.txt",
         "Psalms/Chapter 96 - Hover Glosses.json"
       ],
-      "inputSha256": "4efa347df885adaddeb9e47ae5f4c1efbf11f8b690621888cb42b69dc0e4cf6d"
+      "inputSha256": "b59b8569637849c0ddbcee3f5d2022b6c08b0a80deb2c49339343602715808ed"
     },
     {
       "book": "PSA",
       "chapter": 97,
       "verses": 12,
       "glosses": 66,
-      "sha256": "b838acddf847b5933538d2ffed69244ccd9c89643f3f570cca6ef44be76b0519",
+      "sha256": "b9d79ada31fdd7dfe1d2cb7242c36c46d4fed38affab09e3f2e0d459b160f67c",
       "inputPaths": [
         "Psalms/Chapter 97.txt",
         "Psalms/Chapter 97 - AdigunBible local draft.txt",
         "Psalms/Chapter 97 - Hover Glosses.json"
       ],
-      "inputSha256": "dd73cf6e7689983273140232b40a01a841d858dc04f72821cdd0b5f1e38f8d3f"
+      "inputSha256": "2d69a89f7f3d61f609a232dfb974b6f206c646f657ff9035dead9574abf890be"
     },
     {
       "book": "PSA",
       "chapter": 98,
       "verses": 9,
       "glosses": 56,
-      "sha256": "d83a6992488392e006696286c229f45c76cabe073760c8f297a4c93143da9e42",
+      "sha256": "4a6299d10d56c825256ea90a2b014d2d6377af3f140d72badf4f29e0a850973b",
       "inputPaths": [
         "Psalms/Chapter 98.txt",
         "Psalms/Chapter 98 - AdigunBible local draft.txt",
         "Psalms/Chapter 98 - Hover Glosses.json"
       ],
-      "inputSha256": "282b11acbad28b9801fa80a4d55725665630a583636e3274ddaed8726a73e712"
+      "inputSha256": "a32a7fc73a5c7ce5993c9087959b4d4aec045ea4403cc5d6b34472de992f52a5"
     },
     {
       "book": "PSA",
@@ -3901,169 +3901,169 @@
       "chapter": 100,
       "verses": 5,
       "glosses": 42,
-      "sha256": "0f80156365343168ae60e0add9081828043ae3a282a5711bb371afb0e24f5e11",
+      "sha256": "ddcf1a71917eebd32248e7bcfb06fbb8998d863a7aa7dd48ef5adee92adc6e51",
       "inputPaths": [
         "Psalms/Chapter 100.txt",
         "Psalms/Chapter 100 - AdigunBible local draft.txt",
         "Psalms/Chapter 100 - Hover Glosses.json"
       ],
-      "inputSha256": "f15fb3ed3008c535b018dc0e1efdb2e71a280763540abbe27bf4f315ab026a8b"
+      "inputSha256": "5983193d887ac7395d373d1578eec1059cc7d86db6c54a17b42be12c6e19d19d"
     },
     {
       "book": "PSA",
       "chapter": 101,
       "verses": 8,
       "glosses": 50,
-      "sha256": "a9682e757b0d934e332b8603aa3822255b3345c08d2a77eb665e149a0a345264",
+      "sha256": "a018e406f5bdb69fb0eabaeeebe5e3c161218cc0793a60be2536b0554d5457d8",
       "inputPaths": [
         "Psalms/Chapter 101.txt",
         "Psalms/Chapter 101 - AdigunBible local draft.txt",
         "Psalms/Chapter 101 - Hover Glosses.json"
       ],
-      "inputSha256": "5f52f1f1a0cd6f8dd890ccc25b4d9164038953dd6f96b998256d5b230bb1a6f3"
+      "inputSha256": "281323894382cfd7b704ea517dd8e474c2d870818f7003084c6c7d4ece2d40db"
     },
     {
       "book": "PSA",
       "chapter": 102,
       "verses": 28,
       "glosses": 142,
-      "sha256": "72948eadac38f6d3891a77b0e2b5df610c5f3051ce7c32f0051baedc4cec8469",
+      "sha256": "343305303146bd728abf189750841421011d4875e642d755a2dfd107a074d416",
       "inputPaths": [
         "Psalms/Chapter 102.txt",
         "Psalms/Chapter 102 - AdigunBible local draft.txt",
         "Psalms/Chapter 102 - Hover Glosses.json"
       ],
-      "inputSha256": "f60863d8d2492a07133bdb90d9f16ed7c14ca7580886f48e21060057e39c6f9c"
+      "inputSha256": "565c4120dfa8aa677fea7e21695135b38cebde8f13ebc40a3a11aa3b9dd7ea56"
     },
     {
       "book": "PSA",
       "chapter": 103,
       "verses": 22,
       "glosses": 112,
-      "sha256": "f475b388cd0578f5a50d17cd5d2d74c8f0b059b459108bf059ec7011819cbe12",
+      "sha256": "d3ef26d7999d2e4413e95c68aa3c94809eaa55796c6b96652e0675bc06f18926",
       "inputPaths": [
         "Psalms/Chapter 103.txt",
         "Psalms/Chapter 103 - AdigunBible local draft.txt",
         "Psalms/Chapter 103 - Hover Glosses.json"
       ],
-      "inputSha256": "6fe5ca284c57dd57a5546a0f527491ddfced926428243c6f2e64762f4090c05a"
+      "inputSha256": "693cd43069de8ccd5314725bb91b40a01339915c5e575076e8ddb52c875b8f9e"
     },
     {
       "book": "PSA",
       "chapter": 104,
       "verses": 35,
       "glosses": 178,
-      "sha256": "0e76633afd881c29c80fd9df634825dfea241e2b472c5b99732371974cb1f22e",
+      "sha256": "3e3277f7e59f23719ece57f81c55607fdad77f2bba5f9799325ac28a7054ef33",
       "inputPaths": [
         "Psalms/Chapter 104.txt",
         "Psalms/Chapter 104 - AdigunBible local draft.txt",
         "Psalms/Chapter 104 - Hover Glosses.json"
       ],
-      "inputSha256": "f1d42106c931a93b7beae175c1adf62aff159ab37e798ef0b24a0bdb24343d88"
+      "inputSha256": "0a4b48feb07ea89f7fa26dac479a4c74586f4e4f235372c37c3d345ca3c5a3a8"
     },
     {
       "book": "PSA",
       "chapter": 105,
       "verses": 45,
       "glosses": 198,
-      "sha256": "1096c3e82f6a11cd2c21fcd1482684d9670a39a8baf8288277540c64145ebe78",
+      "sha256": "7409254455b6b9e3d8f9632279aabe313436a55ddbcf7d1901fa8abdcad1f650",
       "inputPaths": [
         "Psalms/Chapter 105.txt",
         "Psalms/Chapter 105 - AdigunBible local draft.txt",
         "Psalms/Chapter 105 - Hover Glosses.json"
       ],
-      "inputSha256": "d57110b750ca46c8f40d846a32da4a8712a182bb8b95be7e3f32f97ba0a6ea22"
+      "inputSha256": "0cb342478ef48b425eb3b57f92274570805e1ca5337df06cf0f17efb1c5098e1"
     },
     {
       "book": "PSA",
       "chapter": 106,
       "verses": 48,
       "glosses": 210,
-      "sha256": "167901f81bc30b64bc2f7038fe04a806af1a080819b6e8eb820ffebb752c4fd2",
+      "sha256": "471f38b1538ab3c14e265b431c98fdc68d8554576ebe8c155b560788e8758054",
       "inputPaths": [
         "Psalms/Chapter 106.txt",
         "Psalms/Chapter 106 - AdigunBible local draft.txt",
         "Psalms/Chapter 106 - Hover Glosses.json"
       ],
-      "inputSha256": "1108a2072305eaf0c73b3aa4cb8fc6fe779ea286c0acf4409e76105ac067df2f"
+      "inputSha256": "3f47e7c21b6e35ba26958b7cb653ff2b686b07ff9a40d378f3d906c904500404"
     },
     {
       "book": "PSA",
       "chapter": 107,
       "verses": 43,
       "glosses": 190,
-      "sha256": "f4598e3c7d9951d119f0c091d980da382066d7346d9f1ff517924d4272c0dc80",
+      "sha256": "8d25d85e92915cfbe32f5be0c24760cbe905060037dfd15ad3b66208f7808aa0",
       "inputPaths": [
         "Psalms/Chapter 107.txt",
         "Psalms/Chapter 107 - AdigunBible local draft.txt",
         "Psalms/Chapter 107 - Hover Glosses.json"
       ],
-      "inputSha256": "ecd997c1bf2a7383a38d6c0d845c5a64cbc8eeda836c583d5561468e04678489"
+      "inputSha256": "8403aa92e41013cae497bc648273b3d25d41603d85adb401cd4b2b7965d05274"
     },
     {
       "book": "PSA",
       "chapter": 108,
       "verses": 13,
       "glosses": 70,
-      "sha256": "ffa6398f6f09d90410250eac87d9675c2c4cb1a1153243618e8f6056964de1c6",
+      "sha256": "738702f17c84f16f6390bc1b197c3ba3a763ea2e1113fd410962c40e33a571c8",
       "inputPaths": [
         "Psalms/Chapter 108.txt",
         "Psalms/Chapter 108 - AdigunBible local draft.txt",
         "Psalms/Chapter 108 - Hover Glosses.json"
       ],
-      "inputSha256": "fc235ac75f556ad945601798cb4a261bc973abb5fc211c0aaaf1bf281cd6ca06"
+      "inputSha256": "1b4a93782ea9da94ad6464f98c59f4958fe0747fcde96f1f3ea0e18f9f2172e8"
     },
     {
       "book": "PSA",
       "chapter": 109,
       "verses": 31,
       "glosses": 142,
-      "sha256": "c1f815afcf7a2d3ab7e2109d6a520588212c85717220dd56f2b8278df0eeaabe",
+      "sha256": "6cb3264f59a78d4e0359b070448562a0190db50df7efd6f3a6c7d6ce8bda62fd",
       "inputPaths": [
         "Psalms/Chapter 109.txt",
         "Psalms/Chapter 109 - AdigunBible local draft.txt",
         "Psalms/Chapter 109 - Hover Glosses.json"
       ],
-      "inputSha256": "155d1ca20f3e85f2a74a8d95d4f73f78e569aa3660eadd00ea44c2ad27fdd619"
+      "inputSha256": "c36916a5e160b5f860c38a1509dd311a845e0ae7adc34bbe1a39daf77fd6ae6a"
     },
     {
       "book": "PSA",
       "chapter": 110,
       "verses": 7,
       "glosses": 46,
-      "sha256": "aced06174bb48adc1d7b3175da0312ae8c0256ef6ff5c1b67e71f97eb493422f",
+      "sha256": "2ce522c9f873d4edc309b2bbbb3414dcb50fef1b9617817825a91db651dbe4bd",
       "inputPaths": [
         "Psalms/Chapter 110.txt",
         "Psalms/Chapter 110 - AdigunBible local draft.txt",
         "Psalms/Chapter 110 - Hover Glosses.json"
       ],
-      "inputSha256": "b64fae05cd33a12851fea2d6fadbf469edb1ad40a6b14eda9f26a006e350e9ab"
+      "inputSha256": "17f20c477f892d2608c22e8598e1d50d192c66e196fd40f90ab35cfbdb4ec4c4"
     },
     {
       "book": "PSA",
       "chapter": 111,
       "verses": 10,
       "glosses": 60,
-      "sha256": "05a87ac0f4b819f4f12e205239b0b4d8f623f9576eadd6c1c12f95e95439cbe4",
+      "sha256": "aac5907a998fbee1a7b2312d5c5c5ee3b865d9dc3e28a112e0502c23b34f6452",
       "inputPaths": [
         "Psalms/Chapter 111.txt",
         "Psalms/Chapter 111 - AdigunBible local draft.txt",
         "Psalms/Chapter 111 - Hover Glosses.json"
       ],
-      "inputSha256": "02ad51550849aa52a68eb03e9dca0359e21fa38da87d1cae9f0013e9846fd74f"
+      "inputSha256": "559d1fa42d596a319beb26254f39546880fb4039775fab8da5d5c3a83850218c"
     },
     {
       "book": "PSA",
       "chapter": 112,
       "verses": 10,
       "glosses": 60,
-      "sha256": "12cd6f3120b9d8fb5c891e50a4f8b31cf3aa584e280b9a0d278759a237fdbc76",
+      "sha256": "d784264896992af40ef8e4ce41e2c3f7f7cae19256d153e769e1ef11af3b2514",
       "inputPaths": [
         "Psalms/Chapter 112.txt",
         "Psalms/Chapter 112 - AdigunBible local draft.txt",
         "Psalms/Chapter 112 - Hover Glosses.json"
       ],
-      "inputSha256": "32888168ef044e86f12972a37de16f4cc0ca40b65eb3c46186b38dc9dd917c97"
+      "inputSha256": "39d6f4a3a1fccb3d0a1a8baf4583334f4d600c9ada611c8354189b5431384953"
     },
     {
       "book": "PSA",
@@ -4083,39 +4083,39 @@
       "chapter": 114,
       "verses": 8,
       "glosses": 50,
-      "sha256": "7e2dd63183ba771fc80bd966a51c1219b0b3a401440508318e7fbbc0f84476fb",
+      "sha256": "76d3047ec827c1818ecb3ac8d6d0f492304b38540ac580ad387c436f445d137c",
       "inputPaths": [
         "Psalms/Chapter 114.txt",
         "Psalms/Chapter 114 - AdigunBible local draft.txt",
         "Psalms/Chapter 114 - Hover Glosses.json"
       ],
-      "inputSha256": "4ca07773bd5d3bf1a428b4bb8787a604c5beec58b2c3a14fd5197e8889f6f7bd"
+      "inputSha256": "90da3e690981e2efead8c6ade84203003874378ef677d517fdcb5122f4f4734c"
     },
     {
       "book": "PSA",
       "chapter": 115,
       "verses": 18,
       "glosses": 90,
-      "sha256": "326a36c84b3b0d3e405d02465ef89b7adcbcf80e6777a68315fca6201ef19560",
+      "sha256": "08ad69a2c7a335b8c94cec7be393945e094ef75df61c083bd9916c2bffc89584",
       "inputPaths": [
         "Psalms/Chapter 115.txt",
         "Psalms/Chapter 115 - AdigunBible local draft.txt",
         "Psalms/Chapter 115 - Hover Glosses.json"
       ],
-      "inputSha256": "ba15496a9663666d3d41e1264f87bb6c2df5ce1bb8d18563b6b16302c62c8bbd"
+      "inputSha256": "530eae2705338cc25d5573a32b683cd7d94a7ff117a84ac29dd73032cead6507"
     },
     {
       "book": "PSA",
       "chapter": 116,
       "verses": 19,
       "glosses": 95,
-      "sha256": "0c51208f7387cca7ecf29b1fa8b8bb76604dca5d2c55245be1b4221c743aac58",
+      "sha256": "03253e9daa87b12e05bbd3cc06755593348ca6e2688073caec9c10dfec59439c",
       "inputPaths": [
         "Psalms/Chapter 116.txt",
         "Psalms/Chapter 116 - AdigunBible local draft.txt",
         "Psalms/Chapter 116 - Hover Glosses.json"
       ],
-      "inputSha256": "45a919437618e60ab78f2288fb20672e862671ceae64b4377331ecab0843342e"
+      "inputSha256": "6e6b5733926f00ad8765119656d370475849dc84a38cf96f1d9e7edbd06070f8"
     },
     {
       "book": "PSA",
@@ -4135,169 +4135,169 @@
       "chapter": 118,
       "verses": 29,
       "glosses": 134,
-      "sha256": "e6ea0f07f5de949f9d56cf6ab6eb9d8f43f4aa2acc89eeb75d3fdc4ef30f59fe",
+      "sha256": "d952d697027d4cd5bb58a06908a4e19e3a61c3c3023905a98764f4c53b2832ce",
       "inputPaths": [
         "Psalms/Chapter 118.txt",
         "Psalms/Chapter 118 - AdigunBible local draft.txt",
         "Psalms/Chapter 118 - Hover Glosses.json"
       ],
-      "inputSha256": "26585da1047c9ae26551b8e27b42b4013769a86e015b15f99ed6ea81bf00d9c1"
+      "inputSha256": "a0071868f3d671f92c71eb9ac2fb4ae42d5f8eb38012fef6885ca9c82268f2de"
     },
     {
       "book": "PSA",
       "chapter": 119,
       "verses": 176,
       "glosses": 882,
-      "sha256": "1a81e2ac66c4721d07b38a36981b8fb2c1ae656f6adf0d189378dd25b2bdd447",
+      "sha256": "5f3a9ee74c14b51b427bdc31fbbc44f52dd2f2fcb0d0a8c9e81a2dda45c687ef",
       "inputPaths": [
         "Psalms/Chapter 119.txt",
         "Psalms/Chapter 119 - AdigunBible local draft.txt",
         "Psalms/Chapter 119 - Hover Glosses.json"
       ],
-      "inputSha256": "d8408d4bdb02a09d3654db5cd6202c6745a816bfc5f2a63774b869f956464f6a"
+      "inputSha256": "ec757cd3d216cf823fdcbf48b09d7c6db38bba4735d5a82960d22a5b69bdd18e"
     },
     {
       "book": "PSA",
       "chapter": 120,
       "verses": 7,
       "glosses": 46,
-      "sha256": "f554e8e8e64efc05462a6de66695ea9001cca948c54374d9dae77c00035fbf4c",
+      "sha256": "2a5a73a02d4853a7848ede24b8f72e273342aae1f980d3122f2839457a705881",
       "inputPaths": [
         "Psalms/Chapter 120.txt",
         "Psalms/Chapter 120 - AdigunBible local draft.txt",
         "Psalms/Chapter 120 - Hover Glosses.json"
       ],
-      "inputSha256": "4d7fe8ec0a0fb2a264bc7549655bf6f92cbab207d23d8e6f044d8954430f241c"
+      "inputSha256": "eec7aa31f0d8d7a88fd17e9fd599435a713536e76fefb7ecea9cddad179561ea"
     },
     {
       "book": "PSA",
       "chapter": 121,
       "verses": 8,
       "glosses": 50,
-      "sha256": "cffde156e64a33a9a7b010fab24fcb06a7a1807d32c200cb4039cc7f74c75c3e",
+      "sha256": "141c76dd8f2ce3d2f1c136f9402ee18585c224750b82dbf97d94c84fc24f08e1",
       "inputPaths": [
         "Psalms/Chapter 121.txt",
         "Psalms/Chapter 121 - AdigunBible local draft.txt",
         "Psalms/Chapter 121 - Hover Glosses.json"
       ],
-      "inputSha256": "20a24dc05547407bf86d2b72076798e516d8e9cf842f9d872f9bd096094cdfc4"
+      "inputSha256": "c79d3c5b3976a4ff65e3c00d3af484fea7fd2508d358f4ca729fec3de58c9ed6"
     },
     {
       "book": "PSA",
       "chapter": 122,
       "verses": 9,
       "glosses": 54,
-      "sha256": "1adb6958dca54135d92f14b9728a26620360fe1b476a42c58fff8734ac419b80",
+      "sha256": "bd82b47134c8dc7b38d793cb7cd47157ea4ab8e654ee8f41f78afb490c9e2e3b",
       "inputPaths": [
         "Psalms/Chapter 122.txt",
         "Psalms/Chapter 122 - AdigunBible local draft.txt",
         "Psalms/Chapter 122 - Hover Glosses.json"
       ],
-      "inputSha256": "3330c87fe05474a7e5041ecb403a10bf499a59f5f33a63b4adcb6c371a766157"
+      "inputSha256": "f51ef1dfcc321299962e300afd6963f49ceab1dc638ad5d4b81090380e2ba684"
     },
     {
       "book": "PSA",
       "chapter": 123,
       "verses": 4,
       "glosses": 34,
-      "sha256": "f93fd3fb4dd3428ad10f154930cf72655c064acc53ab11705dbca70a7237bd65",
+      "sha256": "032923318674c37df2564c7537b8381401fd4de7681666ea0f55cc1f3647ff17",
       "inputPaths": [
         "Psalms/Chapter 123.txt",
         "Psalms/Chapter 123 - AdigunBible local draft.txt",
         "Psalms/Chapter 123 - Hover Glosses.json"
       ],
-      "inputSha256": "69a7847d9c0aabb85dcc8c7e985780fbef82893940db2c2a966fdb8d6523436f"
+      "inputSha256": "13840cf2a00547f581a02acbd5f40881b868415957006d92461449dcfcbbda51"
     },
     {
       "book": "PSA",
       "chapter": 124,
       "verses": 8,
       "glosses": 50,
-      "sha256": "f4cd8d736c72766a1e614774ad9f84668de75cbefe61d44a29faabad99f14234",
+      "sha256": "3c85d8019fb08c8d6cae1ca411a30223166b43065f6833de02adfd19d5b2bd69",
       "inputPaths": [
         "Psalms/Chapter 124.txt",
         "Psalms/Chapter 124 - AdigunBible local draft.txt",
         "Psalms/Chapter 124 - Hover Glosses.json"
       ],
-      "inputSha256": "dd1e6f46b40fd07fdf422870802883612f691138cb5c8db51f5f8ee5a13af51b"
+      "inputSha256": "c180ad8b49128bbe4fe8e0bdd4a8d58d8a1898f3870a6304fb2a67e9d1750308"
     },
     {
       "book": "PSA",
       "chapter": 125,
       "verses": 5,
       "glosses": 38,
-      "sha256": "65b91bc44a2646425119b874ef1df518c66bc7bdc5371e6ea5261597428b6be4",
+      "sha256": "9abb1cd62bb6e69b1d17b93dd43c26eca735250291a419afe9da7740381248b6",
       "inputPaths": [
         "Psalms/Chapter 125.txt",
         "Psalms/Chapter 125 - AdigunBible local draft.txt",
         "Psalms/Chapter 125 - Hover Glosses.json"
       ],
-      "inputSha256": "f4294d4fe738dbb5724c64cd417d5d66136f4526ed44e4d683ef42c60b7e0ade"
+      "inputSha256": "cc09a04fdf5b892edbe7d1bfde04d65dfc70781715ad8113953154752d51d75a"
     },
     {
       "book": "PSA",
       "chapter": 126,
       "verses": 6,
       "glosses": 42,
-      "sha256": "3f9125ac87da80e810b81e50feb5a6e57aaa0b2cf1d5073609c8e287f73aa6da",
+      "sha256": "74cc292b3192edd91939d2ebafb2a3775c56c1fac8fcc94dd7479f05d8b705d7",
       "inputPaths": [
         "Psalms/Chapter 126.txt",
         "Psalms/Chapter 126 - AdigunBible local draft.txt",
         "Psalms/Chapter 126 - Hover Glosses.json"
       ],
-      "inputSha256": "0c6606a6999b1a1cf85dec6006742ffa82d0b9004c46b30b4427562b1ba13720"
+      "inputSha256": "1649087aba76220c919987931d531b842b001d8fc585bc4eca96c8fccddda57e"
     },
     {
       "book": "PSA",
       "chapter": 127,
       "verses": 5,
       "glosses": 38,
-      "sha256": "97d20686c89defcdc10847584bb56bc56081206d38f41488f4f9e25782e2c194",
+      "sha256": "0bda403dba09be5be44d2c1d8537b94d790d293434ae7c4f513a172d741b6119",
       "inputPaths": [
         "Psalms/Chapter 127.txt",
         "Psalms/Chapter 127 - AdigunBible local draft.txt",
         "Psalms/Chapter 127 - Hover Glosses.json"
       ],
-      "inputSha256": "1200aab849261bf6ada408397063de3398ad075bda25368f91541d12a17895a1"
+      "inputSha256": "7bce98c2511d34a958f84a513cb1faf50adf5ab1c0240f034c31e79300372f8c"
     },
     {
       "book": "PSA",
       "chapter": 128,
       "verses": 6,
       "glosses": 42,
-      "sha256": "9be896b7d33e213ff06fce1d185323934fa2effba8cab8eee7a72f548000259a",
+      "sha256": "458f548f1fed321662ebfea775d569bc9eb578531a6ba4ca9a9594d84813d248",
       "inputPaths": [
         "Psalms/Chapter 128.txt",
         "Psalms/Chapter 128 - AdigunBible local draft.txt",
         "Psalms/Chapter 128 - Hover Glosses.json"
       ],
-      "inputSha256": "6617c71e41c9855aac8a92d4aeb7e38a04bd261e9446d051de1fd438a8e2e522"
+      "inputSha256": "c9f00771f3b0a793c1648e19cf881670077a8d0add0ffc7345cfd1eb4fc32a09"
     },
     {
       "book": "PSA",
       "chapter": 129,
       "verses": 8,
       "glosses": 50,
-      "sha256": "6ea63ff7ac8396c9d2e35397e594c10e21ffd8ca2f8dcd9344412b7ff62ea52a",
+      "sha256": "014833e2c87583cc2ad9cb4bb3c8141971182c66d33b829e4b38c27e3a405207",
       "inputPaths": [
         "Psalms/Chapter 129.txt",
         "Psalms/Chapter 129 - AdigunBible local draft.txt",
         "Psalms/Chapter 129 - Hover Glosses.json"
       ],
-      "inputSha256": "ee6a989c9b47300c3b9131b74c1759474e2d22d4f9edb07caca50e3f1af7fe34"
+      "inputSha256": "7bc2b607d125198a7e549f4a7b8cc2e4e4ae6175424df7c8c80ef5e584aca61b"
     },
     {
       "book": "PSA",
       "chapter": 130,
       "verses": 8,
       "glosses": 50,
-      "sha256": "9ca4c59d9654d54895c7261371a98a39859ee059566550eedbb0a510298ff475",
+      "sha256": "e57826f68765a0653b90adf92590913b1db3c92c3a113f1c8e917abe5f6544e8",
       "inputPaths": [
         "Psalms/Chapter 130.txt",
         "Psalms/Chapter 130 - AdigunBible local draft.txt",
         "Psalms/Chapter 130 - Hover Glosses.json"
       ],
-      "inputSha256": "71ff5c80b168e7e92308ea92d3904a6a47d52c36c9b6584dc8c3cee504c6f857"
+      "inputSha256": "2632dc2117083ee1fa8e3dac1817e78d4d460b039b8df922a2c674388c089911"
     },
     {
       "book": "PSA",
@@ -4317,13 +4317,13 @@
       "chapter": 132,
       "verses": 18,
       "glosses": 90,
-      "sha256": "43d2ca26a8d51f9c358ca462aaf2daa49ccb4b2d57bf77dd6e259ce9604afbc7",
+      "sha256": "d28731302b9b8401b20f514d3c426ea3ced5f0ee567c963d0d593310ff169269",
       "inputPaths": [
         "Psalms/Chapter 132.txt",
         "Psalms/Chapter 132 - AdigunBible local draft.txt",
         "Psalms/Chapter 132 - Hover Glosses.json"
       ],
-      "inputSha256": "ed98b6dd333b44c7df59c9d90443502f0c9f4ea242b40c8df37bf70e573e0aa7"
+      "inputSha256": "ec3a1feaf2aff8958ce71afdac5a57a43e55c2970fd0cdec440fe9577a28f608"
     },
     {
       "book": "PSA",
@@ -4356,195 +4356,195 @@
       "chapter": 135,
       "verses": 21,
       "glosses": 102,
-      "sha256": "c46b98051522b19b8521fd0dc8c8453db4deaf9a99418122b1119cedfa6e038c",
+      "sha256": "2d12ffd11c374b2e7a6d1efb3db7568231b5252735cb5b78eed2c189b0508154",
       "inputPaths": [
         "Psalms/Chapter 135.txt",
         "Psalms/Chapter 135 - AdigunBible local draft.txt",
         "Psalms/Chapter 135 - Hover Glosses.json"
       ],
-      "inputSha256": "93c417ae8f872e5b980bdc1299a2536f92a5f06b34f6dbc3f1e45a32eceac5cb"
+      "inputSha256": "9c14e61635c46d812c85460b9fcfd6cd838d15f5d3bc135bc3ef1f4bc166c7f0"
     },
     {
       "book": "PSA",
       "chapter": 136,
       "verses": 26,
       "glosses": 122,
-      "sha256": "9b2a88b9c747b45f577319c2d22fc76bbcfd4ac5efd25b7fafc1b4d37ae756b3",
+      "sha256": "2f9f20ef547a9a05d8ff731fed70293d160f06f743f812a8c2ce66309bb47e0f",
       "inputPaths": [
         "Psalms/Chapter 136.txt",
         "Psalms/Chapter 136 - AdigunBible local draft.txt",
         "Psalms/Chapter 136 - Hover Glosses.json"
       ],
-      "inputSha256": "15a257deb03aec73fb3b6cfb16420f1c0fc31598c7a4a8c964a65cc09a9e991b"
+      "inputSha256": "73247470bb58ab7be311eb03ed88fbbfae78bb8b3ea00d1bbb3d42c4f5ac4927"
     },
     {
       "book": "PSA",
       "chapter": 137,
       "verses": 9,
       "glosses": 54,
-      "sha256": "cfda0db91308d51c7c59a4b37be586b43225190d48502d55d07420c340cd61bb",
+      "sha256": "25fa57c1262c217e3de339e06e52957d0207789595ad8f66a5b06dc72df4a5ad",
       "inputPaths": [
         "Psalms/Chapter 137.txt",
         "Psalms/Chapter 137 - AdigunBible local draft.txt",
         "Psalms/Chapter 137 - Hover Glosses.json"
       ],
-      "inputSha256": "062340730ff650d2dfc190d9bd45ef251876c1eb78ac0de9fd4fd96889939ec7"
+      "inputSha256": "88648e7d3a6cd9d77a12f7a0a995e758344a131bbdb3ec34afb039a818d60c71"
     },
     {
       "book": "PSA",
       "chapter": 138,
       "verses": 8,
       "glosses": 50,
-      "sha256": "6f0e1ca0a8935e807b1ccaf17717da9fe9faa96387c13a4a508a94ba5dea648f",
+      "sha256": "aebbb253129dea186337b26d680006a6d3208a52f921b6c61df53bf5c673d8f0",
       "inputPaths": [
         "Psalms/Chapter 138.txt",
         "Psalms/Chapter 138 - AdigunBible local draft.txt",
         "Psalms/Chapter 138 - Hover Glosses.json"
       ],
-      "inputSha256": "8dca2d5474956e62ad2687c2285ea193faaf90d7ecbad28293354edbb066db19"
+      "inputSha256": "87a019cf54d1f6aa98076777b70610c33fcf407d4b4958d18300bb0f5be6dd75"
     },
     {
       "book": "PSA",
       "chapter": 139,
       "verses": 24,
       "glosses": 114,
-      "sha256": "b8a9ab03112fe7df2c600f452ca882a9833d4e857b6319f6cd852f49ef201789",
+      "sha256": "6eeaf7066b0fe80ac2ac17577d25174ecae64f66f90880abc8c441721a4fc4e0",
       "inputPaths": [
         "Psalms/Chapter 139.txt",
         "Psalms/Chapter 139 - AdigunBible local draft.txt",
         "Psalms/Chapter 139 - Hover Glosses.json"
       ],
-      "inputSha256": "69ace69358be613765cefe2c1f2e86163f25dcab61ede36bacae452df36f514f"
+      "inputSha256": "9c053530d5d5a8601998512a6a1d3d367c11454475f6cfd2bc750359ee526948"
     },
     {
       "book": "PSA",
       "chapter": 140,
       "verses": 13,
       "glosses": 70,
-      "sha256": "80b7372a5e0915c2950d46431095068cd85cfe53a230295d0dd5d702f2ccd43c",
+      "sha256": "ccb28a80321afe6f0caa8703de7e799b2093c4d21ba9cca30dfcf647fa167d20",
       "inputPaths": [
         "Psalms/Chapter 140.txt",
         "Psalms/Chapter 140 - AdigunBible local draft.txt",
         "Psalms/Chapter 140 - Hover Glosses.json"
       ],
-      "inputSha256": "963b2d4648b2f82a7e2e7c1faebc1b67694e99d314b7ee1084ab218e578734d7"
+      "inputSha256": "1caf80717cc3ebc28d98515dfa3c10da3d2ed40d1321d9fb36da95abc105fdab"
     },
     {
       "book": "PSA",
       "chapter": 141,
       "verses": 10,
       "glosses": 58,
-      "sha256": "a8ef5375e509d5271e736b4e4b2f2011f30dc14931f700edc7bfd2830a65463d",
+      "sha256": "097fc40f25d3c329354695f473af11af7b57f3a3f5c594500b55948c5bcc7cbe",
       "inputPaths": [
         "Psalms/Chapter 141.txt",
         "Psalms/Chapter 141 - AdigunBible local draft.txt",
         "Psalms/Chapter 141 - Hover Glosses.json"
       ],
-      "inputSha256": "0b53b29aaa7cf2cd2f57d19863aff901be737ee07dcc2d9ce92c565ffbd3778c"
+      "inputSha256": "ee78102dc2570a486ab394bc7ffe09a3e95fba250bb0d3fa0d858e464a500c5e"
     },
     {
       "book": "PSA",
       "chapter": 142,
       "verses": 7,
       "glosses": 46,
-      "sha256": "086f66e915e0f264d312bee152ae613d1769711bcdfe15ffea7b7ad2b305eef3",
+      "sha256": "9a74e6bfb9e68f0c58128f692fee1639ac397683bb81bf362af21edfdc24c806",
       "inputPaths": [
         "Psalms/Chapter 142.txt",
         "Psalms/Chapter 142 - AdigunBible local draft.txt",
         "Psalms/Chapter 142 - Hover Glosses.json"
       ],
-      "inputSha256": "54555dd2703a866c1a421c9aa3cf03de491d3a2e0f7f0de9e1ef7d817305e7d9"
+      "inputSha256": "c90946473734147d1790974abcc06b4205c83943869f5821d3789c8b025783b8"
     },
     {
       "book": "PSA",
       "chapter": 143,
       "verses": 12,
       "glosses": 66,
-      "sha256": "991bab674d3fe435ad964865723fd3bcd3a5de47913ae92463f4165173ff886e",
+      "sha256": "f983e7eb47a9f6df1266a838caf5e976e133b17f8e92c62ff991228e2ecf0b35",
       "inputPaths": [
         "Psalms/Chapter 143.txt",
         "Psalms/Chapter 143 - AdigunBible local draft.txt",
         "Psalms/Chapter 143 - Hover Glosses.json"
       ],
-      "inputSha256": "cf9248f4f996963026178d575ddd92214ed071415ac24a4d2891fa8547ef3c6c"
+      "inputSha256": "8da0bae7d52bf9b2055f0e86ce06049898f9fd47de79c36d1cf7d7a9aebe97ea"
     },
     {
       "book": "PSA",
       "chapter": 144,
       "verses": 15,
       "glosses": 78,
-      "sha256": "05a5d7a0fe59ca3a7123596fb9f2cb058f7b911a2006c5fae123bb481247a279",
+      "sha256": "eeb5bc79156832c907cfaa230cca905355303578b5270ccd920b24fdb2787c58",
       "inputPaths": [
         "Psalms/Chapter 144.txt",
         "Psalms/Chapter 144 - AdigunBible local draft.txt",
         "Psalms/Chapter 144 - Hover Glosses.json"
       ],
-      "inputSha256": "afd75f414779ad885669cadee071ae37edcbcc0a92cdac737356dc83b1a7318b"
+      "inputSha256": "c6fd22530ecf99955f70ed4e648e69e999fa0347da186d42bd9971db4c7fa868"
     },
     {
       "book": "PSA",
       "chapter": 145,
       "verses": 21,
       "glosses": 107,
-      "sha256": "a2dfe9af7a7c095b563de6f4bcef524ee26f6c415e3c8330f09b97bb223e846e",
+      "sha256": "971004913315295c41c472ffb2de237a0355262478d78e29817cb7194b6ddbb3",
       "inputPaths": [
         "Psalms/Chapter 145.txt",
         "Psalms/Chapter 145 - AdigunBible local draft.txt",
         "Psalms/Chapter 145 - Hover Glosses.json"
       ],
-      "inputSha256": "d5f00d4cfb120c88fa35c27f3f3376303565b52f8ae75922cd66c7ada3e4d9c8"
+      "inputSha256": "591f691ad3f6e299263749d10e0e1548428d3bfea5227ecc3dce61ab08212a5f"
     },
     {
       "book": "PSA",
       "chapter": 146,
       "verses": 10,
       "glosses": 58,
-      "sha256": "c6b12b1cfac34eb356d10d90f50eba974a167d06527f072d51374f944c4727af",
+      "sha256": "2ee53c7d55973bff90d640d7f1dbabeb6cf4587013b141bfa1ad46166053b769",
       "inputPaths": [
         "Psalms/Chapter 146.txt",
         "Psalms/Chapter 146 - AdigunBible local draft.txt",
         "Psalms/Chapter 146 - Hover Glosses.json"
       ],
-      "inputSha256": "1228fdd45715b30a9d808f8fa933eb7a15b8db779becf26fa49ae41e19399f4f"
+      "inputSha256": "d5f5ba8be6daf31602645efd9c6852e2b0f70963c8ce95389dc97d5bc70bdf0e"
     },
     {
       "book": "PSA",
       "chapter": 147,
       "verses": 20,
       "glosses": 103,
-      "sha256": "589b8e4bfe4b449851bb3206f3f01d00a4c182be30009cbae704c88e147492a9",
+      "sha256": "0ed5dd5ba057d710ea11ff0bff9e5c07da2b661d62537327c826615d4a423a36",
       "inputPaths": [
         "Psalms/Chapter 147.txt",
         "Psalms/Chapter 147 - AdigunBible local draft.txt",
         "Psalms/Chapter 147 - Hover Glosses.json"
       ],
-      "inputSha256": "327b8fae4c0109187e700c2c51cc423ceb8611d9f1da5cf14a9f051264041174"
+      "inputSha256": "c70764b18a9d369fe1fc5c78be6d6cbee3961782337e6464a5b5764d8d960988"
     },
     {
       "book": "PSA",
       "chapter": 148,
       "verses": 14,
       "glosses": 74,
-      "sha256": "e416778f1248e30c7d86d0fcf8c54073814659578d9ed53669dacc44e2126b86",
+      "sha256": "96c862e1ce5eb5ecf69e5b3771b552b894f90fa912ad701d215720a735566ce9",
       "inputPaths": [
         "Psalms/Chapter 148.txt",
         "Psalms/Chapter 148 - AdigunBible local draft.txt",
         "Psalms/Chapter 148 - Hover Glosses.json"
       ],
-      "inputSha256": "29675f24fcf845b510d2a1c46df2114b0fde6d41d32c665443834dd2f6b9044f"
+      "inputSha256": "31dc6fd9df8eb99836475d18add43b9aa32d31b37da38cc35c7c6f4c510c744e"
     },
     {
       "book": "PSA",
       "chapter": 149,
       "verses": 9,
       "glosses": 56,
-      "sha256": "33f0e255f2e918d674ba6287f93b5b6e272bf763e64cfe9aa821d40adb24265d",
+      "sha256": "378f104f824e5f5ad037a093c3f89a008676d78889b5da4da9ceedbc313bc273",
       "inputPaths": [
         "Psalms/Chapter 149.txt",
         "Psalms/Chapter 149 - AdigunBible local draft.txt",
         "Psalms/Chapter 149 - Hover Glosses.json"
       ],
-      "inputSha256": "aa9af902847f00eadfc5a33e730277da6088b887c17e5921c0b455e5507e63a4"
+      "inputSha256": "7f98026784dd7cee43a7bfb7da0a7cb8d819ea6ccc179ca7aeafbebf6729727e"
     },
     {
       "book": "PSA",

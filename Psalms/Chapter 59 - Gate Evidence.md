@@ -16,3 +16,9 @@ Status: **provisional local draft**; no reader or Git edits. Source: existing `P
 - Compared all 17 saved source verses with the emoji-stripped draft. Verse 5's Pidgin and Swahili now say **visit** the nations, matching the saved source rather than asserting punishment of all nations. The verse's separate no-mercy petition against wicked transgressors stays intact.
 - Regenerated and compiled: 17/17 ordered verses and 119/119 reader-matched glosses. Strict audit has no hard structural failures but flags all 17 verses for no main-prose cue. The verse 9 strength reference, verse 10 enemy outcome, verse 11/13 tension and repeated multilingual restatements remain open for editorial/theological review.
 - Native-language review, full spoken-voice approval, current reader rendering and actual hover inspection remain **pending**. This is not release approved.
+
+## Post-mapper local validation — 5 December 2026
+
+- Regenerated with the corrected shared Psalm emoji mapper, then compiled: 17/17 source-ordered verses; 119/119 hover gloss entries matched by the local reader-candidate verifier. Core Pidgin, Yoruba, German, and Hebrew switches meet the automated per-verse minimum; chapter language mix and strict structural audit passed with zero hard failures.
+- Pidgin petitions, waiting, and evening return in verses 2, 9, and 14 were reworded without changing the saved source actions.
+- Full original spoken-voice, theological meaning, native-language accuracy, actual reader hover/navigation, and visual rendering still need independent review. This remains a provisional local draft, not final release approval.

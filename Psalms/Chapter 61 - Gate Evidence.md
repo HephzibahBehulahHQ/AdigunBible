@@ -15,3 +15,9 @@ Status: **draft; do not mark editorially complete**. Independent voice, language
 - Checked Yoruba `rẹ̀` by context: verse 4's “your wings” and verse 8's “your name” now use second-person `rẹ`; verse 6's “his years” keeps third-person `rẹ̀`. The `rẹ̀` in verse 2 is part of a verb phrase, not a possessive.
 - Regenerated and compiled: 8/8 verses and 50/50 hover gloss matches. Strict audit has no hard structural failures but flags all eight verses for no main-prose cue. The removed tags expose remaining formulaic multilingual restatement; full original spoken-voice approval remains **pending**.
 - Independent native-language/theological review, current reader rendering and mouse-hover inspection remain **pending**. This is not release approval.
+
+## Post-mapper local validation — 5 December 2026
+
+- Regenerated with the corrected shared Psalm emoji mapper, then compiled: 8/8 source-ordered verses; 50/50 hover gloss entries matched by the local reader-candidate verifier. Core Pidgin, Yoruba, German, and Hebrew switches meet the automated per-verse minimum; chapter language mix and strict structural audit passed with zero hard failures.
+- No new source-wording correction was recorded in this pass; prior local editorial notes remain applicable.
+- Full original spoken-voice, theological meaning, native-language accuracy, actual reader hover/navigation, and visual rendering still need independent review. This remains a provisional local draft, not final release approval.

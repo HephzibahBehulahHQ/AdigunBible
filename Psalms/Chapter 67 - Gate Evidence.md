@@ -15,3 +15,9 @@ Status: **draft; editorial quality gate not passed**. Independent voice, meaning
 - Read all seven saved source verses against the emoji-stripped draft. Corrected second-person Yoruba `rẹ` in verses 1, 2, and 4 (“your blessing/salvation/judgment”), and corrected the English hover gloss for verse 2's Pidgin. Verse 7's `rẹ̀` refers to **him** and remains third-person.
 - Regenerated and compiled: 7/7 ordered verses and 46/46 hover gloss matches. Strict audit has no hard structural failures but flags verses 1, 2, and 4 for no main-prose cue. These very short and source-repeated verses still carry parallel translated clauses; this remains an **open voice gate**, not a resolved stylistic issue.
 - Independent native-language/theological review, current reader rendering and actual mouse-hover inspection remain **pending**. This is not release approval.
+
+## Post-mapper local validation — 5 December 2026
+
+- Regenerated with the corrected shared Psalm emoji mapper, then compiled: 7/7 source-ordered verses; 46/46 hover gloss entries matched by the local reader-candidate verifier. Core Pidgin, Yoruba, German, and Hebrew switches meet the automated per-verse minimum; chapter language mix and strict structural audit passed with zero hard failures.
+- No new source-wording correction was recorded in this pass; prior local editorial notes remain applicable.
+- Full original spoken-voice, theological meaning, native-language accuracy, actual reader hover/navigation, and visual rendering still need independent review. This remains a provisional local draft, not final release approval.

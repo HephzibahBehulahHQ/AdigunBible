@@ -20,3 +20,9 @@ Status: **draft; do not mark editorially complete**. Independent voice, meaning,
 - Verse 5 now speaks of people far out at sea rather than shores that “trust,” matching the saved source's distant people at sea. The German switch now says God is hope **for** those people; its prior `deine Hoffnung` could read as God's own hope and did not match its hover gloss.
 - Updated the verse-data input and bracketed working draft, then recompiled 13/13 ordered verses and 70/70 matched glosses. Current reader verifier and strict structural audit pass, with two main-prose cue advisories.
 - The old verse-data generator is absent from this checkout, so this correction was made in the chapter input and working draft directly. Native-language review beyond this high-confidence German correction, full voice and meaning, live hover/navigation, and rendering remain pending.
+
+## Post-mapper local validation — 5 December 2026
+
+- Regenerated with the corrected shared Psalm emoji mapper, then compiled: 13/13 source-ordered verses; 70/70 hover gloss entries matched by the local reader-candidate verifier. Core Pidgin, Yoruba, German, and Hebrew switches meet the automated per-verse minimum; chapter language mix and strict structural audit passed with zero hard failures.
+- No new source-wording correction was recorded in this pass; prior local editorial notes remain applicable.
+- Full original spoken-voice, theological meaning, native-language accuracy, actual reader hover/navigation, and visual rendering still need independent review. This remains a provisional local draft, not final release approval.

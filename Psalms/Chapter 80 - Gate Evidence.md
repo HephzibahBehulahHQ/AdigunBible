@@ -22,3 +22,9 @@ Status: **draft; editorial quality gate not passed**. Independent voice, meaning
 - Verse 17's Pidgin now says the man is **at your right hand**, avoiding the modern “right hand man” expression. It retains the separate “son of man” phrase and asks that God's hand be on him, without imposing an interpretation.
 - Regenerated the working and compiled drafts from verse data. Verified 19/19 ordered verses, 94/94 reader-matched glosses, four core-language words in each verse, chapter language totals, and module syntax. Strict voice audit has no hard failures but advises review of all 19 verses for missing fixed main-prose cues. This is a heuristic, not a whole-verse voice judgment.
 - Native-language/meaning review and actual hover, navigation, and visual rendering checks remain pending. This remains a draft, not final chapter approval.
+
+## Post-mapper local validation — 5 December 2026
+
+- Regenerated with the corrected shared Psalm emoji mapper, then compiled: 19/19 source-ordered verses; 94/94 hover gloss entries matched by the local reader-candidate verifier. Core Pidgin, Yoruba, German, and Hebrew switches meet the automated per-verse minimum; chapter language mix and strict structural audit passed with zero hard failures.
+- Verse 17 Pidgin no longer contains Jamaican “pon”; its prayer for the man at God’s right hand remains intact.
+- Full original spoken-voice, theological meaning, native-language accuracy, actual reader hover/navigation, and visual rendering still need independent review. This remains a provisional local draft, not final release approval.

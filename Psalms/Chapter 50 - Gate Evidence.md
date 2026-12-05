@@ -64,3 +64,10 @@ This evidence does not mark Psalm 50 editorially complete.
 - Compared the Psalm 50:18 and 50:22 Hebrew switches with the [MAM Hebrew text and transliteration](https://freely-given.org/BibleOriginals/Hebrew/AccentsPhrasing/Files/Psalm50Tr.html). Corrected `vatiretzu` to `vatirets` (verse 18) and `shocheche` to `shokhchei` (verse 22). The English hover meanings are unchanged.
 - Regenerated and compiled 23 ordered verses and 115 glosses. The reader-candidate verifier matched all 115 glosses; the strict voice audit had no structural failures and 16 main-prose cue advisories.
 - Full native-language, theological and Gen Z voice review, plus current-reader visual and mouse-hover verification, remain pending. This is not final chapter approval.
+
+## Shared emoji-token correction, 5 December 2026
+
+- Regenerated this chapter with the corrected word-aware emoji mapper. Previously, substring matches treated unrelated words such as “sing,” “toward,” “away,” and “taking” as sin, war, way, or king. The corrected palette mapping keeps the verse text and hover meanings intact.
+- Recompiled the ordered verses and hover glosses; strict structural voice audit passed with advisory cue flags. Full editorial, native-language, theological, and visual hover/rendering approval remains pending. The chapter remains provisional.
+
+- Independent source/tone review corrected verse 3: God's fiery, storm-wrapped arrival now says he will not keep quiet; the device joke was removed. Regenerated 23 verses and 115 glosses, with compiler, strict structural audit, and reader matcher passing. Final voice and visual approval remain pending.

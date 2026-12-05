@@ -44,3 +44,10 @@ Status: **provisional draft; editorial and visual gates pending**. Source: exist
 - Compared all 19 saved source verses with the current emoji-stripped draft, then revised the plain-English-looking Nigerian Pidgin switches in verses 2, 7, 9, 10, 14, 15, 18, and 19. The revised wording keeps thorough cleansing, hyssop, sins hidden from view, a created clean heart, bloodguilt, lips opened for praise, favor to Zion, and pleasing righteous sacrifices in their source verses. The [Nigerian Pidgin Psalm 51](https://ebible.org/pcm/PSA051.htm) informed register and meaning; no verse wording was copied.
 - Regenerated 19 ordered verses and 94 contextual glosses. The compiler and reader matcher passed 94/94 phrases, with Pidgin, Yoruba, German, and Hebrew in every verse. The strict structural audit passed with 19 main-prose voice-cue advisories.
 - Native Pidgin fluency, full Gen Z voice, theological meaning, and visual hover/rendering approval remain pending. The chapter remains provisional.
+
+## Shared emoji-token correction, 5 December 2026
+
+- Regenerated this chapter with the corrected word-aware emoji mapper. Previously, substring matches treated unrelated words such as “sing,” “toward,” “away,” and “taking” as sin, war, way, or king. The corrected palette mapping keeps the verse text and hover meanings intact.
+- Recompiled the ordered verses and hover glosses; strict structural voice audit passed with advisory cue flags. Full editorial, native-language, theological, and visual hover/rendering approval remains pending. The chapter remains provisional.
+
+- Independent source review corrected verse 8 Pidgin and hover meaning to ask for joy and gladness again after crushed bones, rather than a weak happy sound. Regenerated 19 verses and 94 glosses, with compiler, strict structural audit, and reader matcher passing. Final voice and visual approval remain pending.

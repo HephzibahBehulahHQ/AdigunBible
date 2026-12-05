@@ -17,3 +17,9 @@ Status: **draft; editorial quality gate not passed**. Independent voice, meaning
 - Independent native-language/theological review, actual rendering and mouse-hover inspection remain **pending**. This is not release approval.
 
 Second-pass correction (2026-12-01): Verse 16's German now says God **prepared** light and sun, matching the saved source's verb rather than changing it to “created.” Regenerated from chapter verse data and compiled 23 ordered verses/110 glosses; current reader-token verifier and strict structural audit pass. Independent native-language, whole-verse voice and meaning, and actual reader rendering remain pending.
+
+## Post-mapper local validation — 5 December 2026
+
+- Regenerated with the corrected shared Psalm emoji mapper, then compiled: 23/23 source-ordered verses; 110/110 hover gloss entries matched by the local reader-candidate verifier. Core Pidgin, Yoruba, German, and Hebrew switches meet the automated per-verse minimum; chapter language mix and strict structural audit passed with zero hard failures.
+- No new source-wording correction was recorded in this pass; prior local editorial notes remain applicable.
+- Full original spoken-voice, theological meaning, native-language accuracy, actual reader hover/navigation, and visual rendering still need independent review. This remains a provisional local draft, not final release approval.

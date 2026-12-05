@@ -14,3 +14,9 @@ Status: **draft; do not mark editorially complete**. Independent voice, language
 - Read all 12 saved source verses against the emoji-stripped draft. Verse 3's awkward repeated “this man/one man” became a direct address with a matching Pidgin gloss. Removed an invented smile in verse 4, the unsupported worth claim in verse 9, and a human-voice contrast not in verse 11.
 - Regenerated and compiled: 12/12 ordered verses and 66/66 hover gloss matches. Strict audit has no hard structural failures and flags four verses for no main-prose cue; its cue count is not final whole-verse voice approval. Multilingual restatement remains visible.
 - Independent native-language and theological review, current reader rendering and actual mouse-hover inspection remain **pending**. This local draft is not release approved.
+
+## Post-mapper local validation — 5 December 2026
+
+- Regenerated with the corrected shared Psalm emoji mapper, then compiled: 12/12 source-ordered verses; 66/66 hover gloss entries matched by the local reader-candidate verifier. Core Pidgin, Yoruba, German, and Hebrew switches meet the automated per-verse minimum; chapter language mix and strict structural audit passed with zero hard failures.
+- No new source-wording correction was recorded in this pass; prior local editorial notes remain applicable.
+- Full original spoken-voice, theological meaning, native-language accuracy, actual reader hover/navigation, and visual rendering still need independent review. This remains a provisional local draft, not final release approval.

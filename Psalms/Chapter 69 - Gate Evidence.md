@@ -18,3 +18,9 @@ Status: **draft; editorial quality gate not passed**. Independent voice, meaning
 2026-11-29 cross-chapter Yoruba gloss check: verse 9 directly addresses God as "your house"; changed low-tone `rẹ̀` (his/her) to `rẹ` (your) in the Yoruba phrase. Regenerated, compiled, and verified 36 verses/162 matched glosses; strict audit has no hard failures and three voice-cue advisories. Other editorial/native/visual gates remain open.
 
 Second-pass correction (2026-12-01): Verse 18 asks God to draw near and rescue the speaker **because of his enemies**. The previous German and English asserted that they were pursuing him “now” or “near,” details this source verse does not give. Regenerated from chapter verse data and compiled 36 ordered verses/162 glosses; current reader-token verifier and strict structural audit pass. Independent native-language, whole-verse voice and meaning, and actual reader rendering remain pending.
+
+## Post-mapper local validation — 5 December 2026
+
+- Regenerated with the corrected shared Psalm emoji mapper, then compiled: 36/36 source-ordered verses; 162/162 hover gloss entries matched by the local reader-candidate verifier. Core Pidgin, Yoruba, German, and Hebrew switches meet the automated per-verse minimum; chapter language mix and strict structural audit passed with zero hard failures.
+- Verse 18 Hebrew now includes the source request to draw near, redeem the soul, and deliver because of enemies; its contextual hover gloss was corrected.
+- Full original spoken-voice, theological meaning, native-language accuracy, actual reader hover/navigation, and visual rendering still need independent review. This remains a provisional local draft, not final release approval.

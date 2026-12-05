@@ -14,3 +14,9 @@ Status: **draft; do not mark editorially complete**. Independent voice, language
 - Read all 11 saved source verses against the emoji-stripped draft. Removed repetitive or metacommentary tags from verses 1–3, 7, and 10; changed verse 3's Pidgin to say God's mercy is better than life. Checked Yoruba context: second-person “your” in verses 2, 6, 7, and 8 now uses `rẹ`; verse 11's “his name” correctly keeps `rẹ̀`.
 - Regenerated and compiled: 11/11 ordered verses and 64/64 hover gloss matches. Strict audit has no hard structural failures and flags five verses for no main-prose cue. Repeated multilingual clauses still require full spoken-voice and native review.
 - The exact prayer and judgment tone, current reader rendering, and actual mouse-hover inspection remain **pending**. This local draft is not release approved.
+
+## Post-mapper local validation — 5 December 2026
+
+- Regenerated with the corrected shared Psalm emoji mapper, then compiled: 11/11 source-ordered verses; 64/64 hover gloss entries matched by the local reader-candidate verifier. Core Pidgin, Yoruba, German, and Hebrew switches meet the automated per-verse minimum; chapter language mix and strict structural audit passed with zero hard failures.
+- No new source-wording correction was recorded in this pass; prior local editorial notes remain applicable.
+- Full original spoken-voice, theological meaning, native-language accuracy, actual reader hover/navigation, and visual rendering still need independent review. This remains a provisional local draft, not final release approval.

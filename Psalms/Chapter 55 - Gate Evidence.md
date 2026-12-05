@@ -19,3 +19,15 @@ Status: **provisional local draft**; no reader or Git edits. Source: existing `P
 Release checkpoint, 29 November 2026: verse 18's saved KJV source says many were "with me," while the current draft voices them as opponents. The Hebrew phrase is interpretively disputed: NET Bible's translator note reads it as many against the speaker (https://classic.net.bible.org/verse.php?book=Psa&chapter=55&theme=false&verse=18), while Sefaria presents the alternative of many on his side and marks the Hebrew uncertain (https://www.sefaria.org/Psalms.55.18). The draft remains provisional; independent meaning review of this verse is still open. No silent factual correction was made at this checkpoint.
 
 Editorial decision, 1 December 2026: retain the draft's “against me” reading for verse 18. The NET Bible's translator note explicitly allows the Hebrew preposition to mean “at/against” in this context; the Sefaria reading “on my side” remains a documented alternative. This records an interpretive choice, not certainty about the Hebrew. No verse wording changed at this checkpoint; the chapter's full voice, native-language, hover, and rendering checks remain pending.
+
+## Source and Pidgin follow-up, 5 December 2026
+
+- Compared all 23 saved source verses with the emoji-stripped draft. Verse 6's Pidgin now expresses the wish for dove wings. Verse 15 now states the [Hebrew text's](https://biblehub.com/text/psalms/55-15.htm) descent to Sheol **alive**, instead of making the second clause a second claim of suddenness; its Pidgin death petition is also more natural.
+- Regenerated 23 ordered verses and 161 glosses. The compiler and reader matcher passed 161/161 phrases; the strict structural voice audit passed with 22 main-prose cue advisories.
+- Native-language, full voice and meaning, and visual hover/rendering approval remain pending. The chapter remains provisional.
+
+## Post-mapper local validation — 5 December 2026
+
+- Regenerated with the corrected shared Psalm emoji mapper, then compiled: 23/23 source-ordered verses; 161/161 hover gloss entries matched by the local reader-candidate verifier. Core Pidgin, Yoruba, German, and Hebrew switches meet the automated per-verse minimum; chapter language mix and strict structural audit passed with zero hard failures.
+- No new source-wording correction was recorded in this pass; prior local editorial notes remain applicable.
+- Full original spoken-voice, theological meaning, native-language accuracy, actual reader hover/navigation, and visual rendering still need independent review. This remains a provisional local draft, not final release approval.

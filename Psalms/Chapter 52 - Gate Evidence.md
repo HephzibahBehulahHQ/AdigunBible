@@ -34,3 +34,8 @@ Reverse Yoruba possessive audit (2026-11-29): verse 7 addresses a man in the thi
 - Compared all nine saved source verses with the emoji-stripped draft, then revised the plain or awkward Nigerian Pidgin switches in verses 2, 6, 8, and 9. The tongue still plots harm, the righteous still see and fear, the speaker remains a green olive tree in God's house, and his praise endures. The [Nigerian Pidgin Psalm 52](https://ebible.org/pcm/PSA052.htm) informed register; no verse wording was copied.
 - Regenerated nine ordered verses and 54 contextual glosses. The compiler and reader matcher passed 54/54 phrases, with Pidgin, Yoruba, German, and Hebrew in every verse. The strict structural audit passed with eight main-prose voice-cue advisories.
 - Native Pidgin fluency, full Gen Z voice, theological meaning, and visual hover/rendering approval remain pending. The chapter remains provisional.
+
+## Shared emoji-token correction, 5 December 2026
+
+- Regenerated this chapter with the corrected word-aware emoji mapper. Previously, substring matches treated unrelated words such as “sing,” “toward,” “away,” and “taking” as sin, war, way, or king. The corrected palette mapping keeps the verse text and hover meanings intact.
+- Recompiled the ordered verses and hover glosses; strict structural voice audit passed with advisory cue flags. Full editorial, native-language, theological, and visual hover/rendering approval remains pending. The chapter remains provisional.

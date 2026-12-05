@@ -8,7 +8,7 @@ const rows = [
   { text: `From Zion, beauty at its peak—{{yo}}—God's light breaks out, highkey: {{pcm}}, {{de}}, {{he}}, {{ig}}.`, sw: [
     ['yo','látinú Síónì ẹwà pípé','from Zion, perfection of beauty'], ['he','mi Tziyon mikhlal yofi','from Zion, perfection of beauty'], ['pcm','God dey shine bright','God shines brightly'], ['de','Gott strahlt aus Zion','God shines from Zion'], ['ig','ìhè si na Zaịọn pụta','light comes out of Zion'],
   ] },
-  { text: `Our God is coming—no silent mode, for real: {{pcm}}, {{he}}. Before him, fire devours: {{yo}}, {{ha}}; around him, the storm rages: {{de}}.`, sw: [
+  { text: `Our God is coming—he won't keep quiet: {{pcm}}, {{he}}. Before him, fire devours: {{yo}}, {{ha}}; around him, the storm rages: {{de}}.`, sw: [
     ['pcm','E dey come, e no go keep quiet','he is coming and will not stay silent'], ['he','Eloheinu yavo ve lo yecherash','our God comes and will not be silent'], ['yo','iná ń jó kíkankíkan níwájú rẹ̀','fire burns fiercely before him'], ['de','Sturm tobt rings um ihn','storm rages all around him'], ['ha','wuta tana gabansa','fire is before him'],
   ] },
   { text: `He calls heaven above and earth below—{{he}}, {{yo}}, {{pcm}}—and the judgment lands on his own people, for real: {{de}}, {{jam}}.`, sw: [

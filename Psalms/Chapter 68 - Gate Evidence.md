@@ -18,3 +18,9 @@ Status: **draft; editorial quality gate not passed**. Independent voice, meaning
 2026-11-29 cross-chapter Yoruba gloss check: verse 24 directly addresses God as "your procession"; changed low-tone `rẹ̀` (his/her) to `rẹ` (your) in the Yoruba phrase. Regenerated, compiled, and verified 35 verses/158 matched glosses; strict audit has no hard failures and two voice-cue advisories. Other editorial/native/visual gates remain open.
 
 Second-pass correction (2026-12-01): Verse 25 now keeps the source's sequence explicit: singers led, instrumental players followed, and young women played tambourines. The previous tail said only that “the music led the procession,” which could blur the order. Regenerated from chapter verse data and compiled 35 ordered verses/158 glosses; current reader-token verifier and strict structural audit pass. Independent native-language, whole-verse voice and meaning, and actual reader rendering remain pending.
+
+## Post-mapper local validation — 5 December 2026
+
+- Regenerated with the corrected shared Psalm emoji mapper, then compiled: 35/35 source-ordered verses; 158/158 hover gloss entries matched by the local reader-candidate verifier. Core Pidgin, Yoruba, German, and Hebrew switches meet the automated per-verse minimum; chapter language mix and strict structural audit passed with zero hard failures.
+- No new source-wording correction was recorded in this pass; prior local editorial notes remain applicable.
+- Full original spoken-voice, theological meaning, native-language accuracy, actual reader hover/navigation, and visual rendering still need independent review. This remains a provisional local draft, not final release approval.

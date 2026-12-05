@@ -1,7 +1,7 @@
 {
   "1": [
     [
-      "God foundation dey holy hills",
+      "God im foundation dey for holy hills",
       "God’s foundation is on holy hills",
       "pcm"
     ],
@@ -14,11 +14,6 @@
       "sein Grund liegt auf heiligen Bergen",
       "his foundation lies on holy mountains",
       "de"
-    ],
-    [
-      "yesudato nitzav beharerei kodesh",
-      "his foundation stands on holy mountains",
-      "he"
     ],
     [
       "sur les montagnes saintes",
@@ -34,12 +29,17 @@
       "tushensa yana duwatsu masu tsarki",
       "his foundation is on holy mountains",
       "ha"
+    ],
+    [
+      "yesudato nitzav beharerei kodesh",
+      "his foundation stands on holy mountains",
+      "he"
     ]
   ],
   "2": [
     [
-      "love Zion gate pass others",
-      "loves Zion’s gates more than others",
+      "e love Zion gate pass Jacob houses",
+      "he loves Zion’s gates more than Jacob’s homes",
       "pcm"
     ],
     [
@@ -51,11 +51,6 @@
       "liebt Zions Tore mehr als Jakobs Wohnungen",
       "loves Zion’s gates more than Jacob’s homes",
       "de"
-    ],
-    [
-      "ohev Adonai shaarei Tziyon mikol mishkenot Yaakov",
-      "the LORD loves Zion’s gates more than all dwellings of Jacob",
-      "he"
     ],
     [
       "les portes de Sion",
@@ -71,6 +66,11 @@
       "Lord love Zion gate most",
       "the LORD loves Zion’s gates most",
       "jam"
+    ],
+    [
+      "ohev Adonai shaarei Tziyon mikol mishkenot Yaakov",
+      "the LORD loves Zion’s gates more than all dwellings of Jacob",
+      "he"
     ]
   ],
   "3": [
@@ -88,11 +88,6 @@
       "herrliche Dinge hört man von dir",
       "people hear glorious things about you",
       "de"
-    ],
-    [
-      "nikhbadot medubar bakh ir haElohim",
-      "glorious things are spoken of you, city of God",
-      "he"
     ],
     [
       "des choses glorieuses de toi",
@@ -113,6 +108,11 @@
       "ciudad de Dios gloriosa",
       "glorious city of God",
       "es"
+    ],
+    [
+      "nikhbadot medubar bakh ir haElohim",
+      "glorious things are spoken of you, city of God",
+      "he"
     ]
   ],
   "4": [
@@ -130,11 +130,6 @@
       "a bí ọkùnrin yìí níbẹ̀",
       "this man was born there",
       "yo"
-    ],
-    [
-      "azkir Rahav uVavel leyodai hinneh Peleshet veTzor im Kush",
-      "I mention Rahab and Babylon to those knowing me; behold Philistia, Tyre, and Cush",
-      "he"
     ],
     [
       "cet homme est né là",
@@ -155,18 +150,18 @@
       "Dis man born right deh",
       "this man was born there",
       "jam"
+    ],
+    [
+      "azkir Rahav uVavel leyodai hinneh Peleshet veTzor im Kush",
+      "I mention Rahab and Babylon to those knowing me; behold Philistia, Tyre, and Cush",
+      "he"
     ]
   ],
   "5": [
     [
-      "people go say for Zion",
+      "pipol go talk say for Zion",
       "people will say of Zion",
       "pcm"
-    ],
-    [
-      "Ẹni Gíga Jù Lọ yóò fi í múlẹ̀",
-      "the Most High will establish her",
-      "yo"
     ],
     [
       "beide wurden in ihr geboren",
@@ -174,9 +169,9 @@
       "de"
     ],
     [
-      "uleTziyon yeamar ish veish yulad bah vehu yekhoneneha Elyon",
-      "of Zion it is said this and that person were born in her and the Most High establishes her",
-      "he"
+      "Ẹni Gíga Jù Lọ yóò fi í múlẹ̀",
+      "the Most High will establish her",
+      "yo"
     ],
     [
       "Onye Kasị Elu ga-eme ka o sie ike",
@@ -187,9 +182,19 @@
       "Maɗaukaki zai tabbatar da ita",
       "the Most High will establish her",
       "ha"
+    ],
+    [
+      "uleTziyon yeamar ish veish yulad bah vehu yekhoneneha Elyon",
+      "of Zion it is said this and that person were born in her and the Most High establishes her",
+      "he"
     ]
   ],
   "6": [
+    [
+      "schreibt die Völker einzeln auf",
+      "writes the peoples down individually",
+      "de"
+    ],
     [
       "go count dem one by one",
       "will count them one by one",
@@ -201,16 +206,6 @@
       "yo"
     ],
     [
-      "schreibt die Völker einzeln auf",
-      "writes the peoples down individually",
-      "de"
-    ],
-    [
-      "Adonai yispor bichtov amim zeh yulad sham",
-      "the LORD counts while recording the peoples: this one was born there",
-      "he"
-    ],
-    [
       "an haifi wannan a can",
       "this one was born there",
       "ha"
@@ -219,6 +214,11 @@
       "Dis one born right deh",
       "this one was born there",
       "jam"
+    ],
+    [
+      "Adonai yispor bichtov amim zeh yulad sham",
+      "the LORD counts while recording the peoples: this one was born there",
+      "he"
     ]
   ],
   "7": [
@@ -228,19 +228,14 @@
       "pcm"
     ],
     [
-      "gbogbo ìsun mi wà nínú rẹ",
-      "all my springs are in you",
-      "yo"
-    ],
-    [
       "Sänger und Spieler sind dort",
       "singers and players are there",
       "de"
     ],
     [
-      "vesharim kecholelim kol maayanai bakh",
-      "singers and players say all my springs are in you",
-      "he"
+      "gbogbo ìsun mi wà nínú rẹ",
+      "all my springs are in you",
+      "yo"
     ],
     [
       "isi iyi m niile dị n’ime gị",
@@ -256,6 +251,11 @@
       "chemchemi zangu zote zimo kwako",
       "all my springs are in you",
       "sw"
+    ],
+    [
+      "vesharim kecholelim kol maayanai bakh",
+      "singers and players say all my springs are in you",
+      "he"
     ]
   ]
 }

@@ -17,3 +17,9 @@ Status: **draft; editorial quality gate not passed**. Independent voice, meaning
 - Current reader rendering and actual mouse-hover inspection remain **pending**. This chapter is not release approved.
 
 Second-pass correction (2026-12-01): Verse 61 no longer calls God's glory a “visible sign,” an identification this verse does not make; it now says God let his glory fall into enemy hands. Regenerated from chapter verse data and compiled 72 ordered verses/306 glosses; current reader-token verifier and strict structural audit pass. Independent native-language, whole-verse voice and meaning, and actual reader rendering remain pending.
+
+## Post-mapper local validation — 5 December 2026
+
+- Regenerated with the corrected shared Psalm emoji mapper, then compiled: 72/72 source-ordered verses; 306/306 hover gloss entries matched by the local reader-candidate verifier. Core Pidgin, Yoruba, German, and Hebrew switches meet the automated per-verse minimum; chapter language mix and strict structural audit passed with zero hard failures.
+- Verse 50 now explicitly says God did not spare their lives from pestilence, matching the saved source.
+- Full original spoken-voice, theological meaning, native-language accuracy, actual reader hover/navigation, and visual rendering still need independent review. This remains a provisional local draft, not final release approval.
