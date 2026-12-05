@@ -7,6 +7,7 @@ const html = readFileSync(join(root, 'index.html'), 'utf8');
 const context = createContext(Object.create(null));
 
 for (const [, source] of html.matchAll(/<script\s+src="([^"?]+)"\s*><\/script>/gu)) {
+  if (source === 'reader-version-store.js' || source === 'reader-copilot.js') continue;
   if (!/^(?:[\w -]+\/(?:chapter-\d+|render-verse)\.js|reader-language-[\w-]+\.js)$/u.test(source)) {
     throw new Error(`Unexpected reader script: ${source}`);
   }
@@ -24,6 +25,7 @@ runInContext(`${inline.slice(0, cutoff)}\nglobalThis.exportedBooks=books;`, cont
 
 const books = context.exportedBooks;
 const rows = [];
+const glosses = {};
 let chapters = 0;
 for (const [bookCode, book] of Object.entries(books)) {
   for (const [chapterNumber, chapter] of Object.entries(book.chapters ?? {})) {
@@ -33,6 +35,12 @@ for (const [bookCode, book] of Object.entries(books)) {
     }
     for (const [index, mix] of chapter.verses.entries()) {
       if (typeof mix !== 'string' || !mix.trim()) throw new Error(`${bookCode} ${chapterNumber}:${index + 1} is blank`);
+      const verseGlosses = book.glosses?.[chapterNumber]?.[index + 1] ?? [];
+      if (!Array.isArray(verseGlosses) || verseGlosses.some(entry =>
+        !Array.isArray(entry) || entry.length !== 3 || entry.some(value => typeof value !== 'string'))) {
+        throw new Error(`Invalid glosses at ${bookCode} ${chapterNumber}:${index + 1}`);
+      }
+      if (verseGlosses.length) glosses[`${bookCode}:${chapterNumber}:${index + 1}`] = verseGlosses;
       rows.push({
         book: book.name,
         bookCode,
@@ -50,4 +58,5 @@ if (Object.keys(books).length !== 66 || chapters !== 1189) {
 const output = resolve(root, 'data/base/adigunbible_mix.json');
 mkdirSync(dirname(output), { recursive: true });
 writeFileSync(output, `${JSON.stringify(rows)}\n`);
-console.log(`Exported ${Object.keys(books).length} books, ${chapters} chapters, ${rows.length} mixed verses to data/base/adigunbible_mix.json`);
+writeFileSync(resolve(root, 'data/base/adigunbible_glosses.json'), `${JSON.stringify(glosses)}\n`);
+console.log(`Exported ${Object.keys(books).length} books, ${chapters} chapters, ${rows.length} mixed verses and ${Object.keys(glosses).length} glossed verses`);

@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 5,
+  "mode": "genz",
+  "source": "owned AdigunBible mix and contextual glosses",
+  "sourceMixSha256": "ce7cf0bc2a5153f23e30671419a63b0f04926d24c2799c9e5211f7ccbb8cb440",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-pending-review",
+  "reviewIssues": [
+    "Check Scripture meaning against bible.zip, single-language voice, unmatched glosses, and every emoji before approval."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "This✨ is✨ the✨ book✨ of✨ Adam’s✨ family✨ line✨. When✨ God🙏 made✨ humans✨, He✨ made✨ them✨ in✨ His✨ own✨ likeness✨."
+    },
+    {
+      "number": 2,
+      "text": "He✨ made✨ them✨ male✨ and✨ female✨. It✨ was✨ that✨ day✨ He✨ blessed✨ them✨ and✨ gave✨ them✨ the✨ name✨ humanity✨, the✨ day✨ He✨ made✨ them✨."
+    },
+    {
+      "number": 3,
+      "text": "Adam✨ had✨ a✨ son✨ when✨ he✨ was✨ 130✨ years✨ old✨. The✨ child✨ looked✨ like✨ him✨ and✨ bore✨ his✨ image✨. Adam✨ named✨ him✨ Seth✨."
+    },
+    {
+      "number": 4,
+      "text": "After✨ Seth✨ was✨ born✨, Adam✨ went✨ on✨ to✨ live✨ 800✨ more✨ years✨ and✨ had✨ more✨ children✨, sons✨ and✨ daughters✨."
+    },
+    {
+      "number": 5,
+      "text": "Adam✨ clocked✨ 930✨ years✨ of✨ life✨ in✨ all✨. Then✨ he✨ died✨."
+    },
+    {
+      "number": 6,
+      "text": "Seth✨ was✨ 105✨ years✨ old✨ when✨ he✨ became✨ the✨ father✨ of✨ Enosh✨, his✨ son✨."
+    },
+    {
+      "number": 7,
+      "text": "After✨ Enosh✨ was✨ born✨, Seth✨ went✨ on✨ to✨ live✨ 807✨ more✨ years✨ and✨ had✨ more✨ children✨, sons✨ and✨ daughters✨."
+    },
+    {
+      "number": 8,
+      "text": "Seth’s✨ life✨ adds✨ up✨ to✨ 912✨ years✨ in✨ all✨. Then✨ he✨ died✨."
+    },
+    {
+      "number": 9,
+      "text": "At✨ 90✨ years✨ old✨, Enosh✨ went✨ on✨ to✨ be✨ the✨ father✨ of✨ child✨ Kenan✨."
+    },
+    {
+      "number": 10,
+      "text": "After✨ Kenan✨ was✨ born✨, Enosh✨ went✨ on✨ to✨ live✨ 815✨ more✨ years✨ and✨ had✨ more✨ children✨, sons✨ and✨ daughters✨."
+    },
+    {
+      "number": 11,
+      "text": "Enosh✨ clocked✨ 905✨ years✨ of✨ life✨ in✨ all✨. Then✨ he✨ died✨."
+    },
+    {
+      "number": 12,
+      "text": "Kenan✨ was✨ 70✨ years✨ old✨ when✨ he✨ had✨ his✨ child✨ Mahalalel✨."
+    },
+    {
+      "number": 13,
+      "text": "After✨ Mahalalel✨ was✨ born✨, Kenan✨ went✨ on✨ to✨ live✨ another✨ 840✨ years✨ and✨ had✨ more✨ children✨, sons✨ and✨ daughters✨."
+    },
+    {
+      "number": 14,
+      "text": "Kenan’s✨ life✨ adds✨ up✨ to✨ 910✨ years✨ in✨ all✨. Then✨ he✨ died✨."
+    },
+    {
+      "number": 15,
+      "text": "At✨ 65✨ years✨ old✨, Mahalalel✨ went✨ on✨ to✨ have✨ his✨ child✨ Jared✨."
+    },
+    {
+      "number": 16,
+      "text": "After✨ Jared✨ was✨ born✨, Mahalalel✨ went✨ on✨ to✨ live✨ 830✨ more✨ years✨ and✨ had✨ more✨ children✨, sons✨ and✨ daughters✨."
+    },
+    {
+      "number": 17,
+      "text": "Mahalalel✨ clocked✨ 895✨ years✨ of✨ life✨ in✨ all✨. Then✨ he✨ died✨."
+    },
+    {
+      "number": 18,
+      "text": "Jared✨ was✨ 162✨ years✨ old✨ when✨ he✨ became✨ the✨ father✨ of✨ Enoch✨."
+    },
+    {
+      "number": 19,
+      "text": "After✨ Enoch✨ was✨ born✨, Jared✨ went✨ on✨ to✨ live✨ 800✨ more✨ years✨ and✨ had✨ more✨ children✨, sons✨ and✨ daughters✨."
+    },
+    {
+      "number": 20,
+      "text": "Jared’s✨ life✨ adds✨ up✨ to✨ 962✨ years✨ in✨ all✨. Then✨ he✨ died✨."
+    },
+    {
+      "number": 21,
+      "text": "Enoch✨ was✨ 65✨ years✨ old✨ when✨ he✨ had✨ his✨ child✨ Methuselah✨."
+    },
+    {
+      "number": 22,
+      "text": "After✨ Methuselah✨ was✨ born✨, Enoch✨ walked✨ with✨ God🙏 another✨ 300✨ years✨ and✨ had✨ more✨ children✨, sons✨ and✨ daughters✨."
+    },
+    {
+      "number": 23,
+      "text": "Enoch’s✨ life✨? It✨ was✨ 365✨ years✨ in✨ all✨."
+    },
+    {
+      "number": 24,
+      "text": "Enoch✨ walked✨ with✨ God🙏. Then✨ he✨ was✨ gone✨ from✨ the✨ earth✨, because✨ God🙏 took✨ him✨."
+    },
+    {
+      "number": 25,
+      "text": "At✨ 187✨ years✨ old✨, Methuselah✨ went✨ on✨ to✨ have✨ his✨ child✨ Lamech✨."
+    },
+    {
+      "number": 26,
+      "text": "After✨ Lamech✨ was✨ born✨, Methuselah✨ went✨ on✨ to✨ live✨ 782✨ more✨ years✨ and✨ had✨ more✨ children✨, sons✨ and✨ daughters✨."
+    },
+    {
+      "number": 27,
+      "text": "Methuselah✨ clocked✨ 969✨ years✨ of✨ life✨ in✨ all✨. Then✨ he✨ died✨."
+    },
+    {
+      "number": 28,
+      "text": "Lamech✨ was✨ 182✨ years✨ old✨ when✨ he✨ had✨ a✨ child✨, a✨ son✨."
+    },
+    {
+      "number": 29,
+      "text": "He✨ named✨ him✨ Noah✨ and✨ said✨, “It✨ was✨ dis✨ boy✨ go✨ bring✨ us✨ comfort✨ from✨ our✨ work✨ and✨ the✨ grind✨ of✨ our✨ hands✨ on✨ the✨ land✨ the✨ LORD🙏 cursed✨.”"
+    },
+    {
+      "number": 30,
+      "text": "After✨ Noah✨ was✨ born✨, Lamech✨ went✨ on✨ to✨ live✨ 595✨ more✨ years✨ and✨ had✨ more✨ children✨, sons✨ and✨ daughters✨."
+    },
+    {
+      "number": 31,
+      "text": "Lamech’s✨ life✨ adds✨ up✨ to✨ 777✨ years✨ in✨ all✨. Then✨ he✨ died✨."
+    },
+    {
+      "number": 32,
+      "text": "Noah✨ reached✨ 500✨ years✨ old✨. He✨ went✨ on✨ to✨ be✨ the✨ father✨ of✨ these✨ children✨, Shem✨, Ham✨, and✨ Japheth✨."
+    }
+  ]
+}

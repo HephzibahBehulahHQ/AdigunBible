@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 21,
+  "mode": "genz",
+  "source": "owned AdigunBible mix and contextual glosses",
+  "sourceMixSha256": "12bd747877e11fbdcefb76218a7209c89a0230ee1206aacd52e76512ce062e52",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-pending-review",
+  "reviewIssues": [
+    "Check Scripture meaning against bible.zip, single-language voice, unmatched glosses, and every emoji before approval."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "“These✨ judgments✨, these✨ rulings✨, set✨ dem✨ before✨ them✨—right✨ before✨ the✨ people✨. you✨ shall✨ set✨ them✨ before✨ the✨ people✨, every✨ judgment✨ clear✨. these✨ are✨ the✨ laws✨ you✨ shall✨ set✨ before✨ them✨; you✨ shall✨ present✨ these✨ legal✨ rulings✨ to✨ them✨; these✨ laws✨ before✨ them✨.”"
+    },
+    {
+      "number": 2,
+      "text": "“If✨ you✨ buy✨ an✨ male✨ servant✨ Hebrew✨ man✨, a✨ Hebrew✨ servant✨, let✨ him✨ serve✨ six✨ years✨—six✨ years✨. But✨ on✨ the✨ the✨ seventh✨, seventh✨ year✨, he✨ will✨ leave✨ free✨, free✨, and✨ pay✨ nothing✨ money✨; silver✨ to✨ leave✨. if✨ you✨ hire✨ a✨ Hebrew✨ man✨ as✨ a✨ servant✨, he✨ shall✨ serve✨ six✨ years✨; in✨ the✨ seventh✨ year✨ he✨ shall✨ be✨ freed✨ without✨ ransom✨.”"
+    },
+    {
+      "number": 3,
+      "text": "“If✨ the✨ male✨ servant✨ came✨ in✨ alone✨, on✨ his✨ own✨, he✨ will✨ go✨ out✨ alone✨. If✨ e✨ came✨ with✨ woman✨; wife✨, his✨ wife✨, she✨ will✨ leave✨ with✨ him✨ too✨. if✨ he✨ came✨ alone✨, he✨ alone✨ shall✨ leave✨; if✨ he✨ came✨ with✨ his✨ wife✨, she✨ shall✨ leave✨ with✨ him✨.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "levado",
+          "language": "he"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "text": "“If✨ the✨ master✨ give✨ that✨ male✨ servant✨ an✨ woman✨; wife✨ and✨ she✨ bear✨ sons✨ or✨ daughters✨, the✨ wife✨ and✨ children✨ stay✨ with✨ her✨ master✨; the✨ man✨ go✨ out✨ by✨ himself✨. if✨ the✨ master✨ gave✨ him✨ a✨ wife✨, they✨ shall✨ not✨ leave✨ together✨. if✨ his✨ master✨ gave✨ him✨ a✨ wife✨, the✨ wife✨ and✨ children✨ shall✨ belong✨ to✨ his✨ master✨; wife✨ and✨ children✨ belong✨ to✨ the✨ master✨, he✨ leaves✨ alone✨.”"
+    },
+    {
+      "number": 5,
+      "text": "“But✨ if✨ that✨ male✨ servant✨ speaks✨ plain✨: ‘I✨ love✨ my✨ my✨ master✨, my✨ my✨ wife✨, and✨ my✨ my✨ children✨; I✨ do✨ not✨ want✨ to✨ leave✨ free✨.’ hear✨ it✨ plainly✨—he✨ chooses✨ to✨ stay✨. if✨ the✨ servant✨ plainly✨ says✨ I✨ love✨ my✨ master✨, my✨ wife✨ and✨ my✨ children✨; I✨ love✨ my✨ master✨, my✨ wife✨ and✨ my✨ children✨, I✨ do✨ not✨ want✨ to✨ become✨ free✨.”"
+    },
+    {
+      "number": 6,
+      "text": "“Then✨ the✨ master✨ go✨ bring✨ that✨ male✨ servant✨ before✨ the✨ judges✨ before✨ God🙏, the✨ judges✨; bring✨ am✨ to✨ the✨ door✨ or✨ doorpost✨, the✨ doorpost✨. With✨ a✨ awl✨, an✨ awl✨, he✨ pierces✨ the✨ his✨ ear✨, and✨ the✨ servant✨ serves✨ forever✨, for✨ life✨. let✨ the✨ master✨ take✨ him✨ before✨ the✨ judges✨; they✨ bring✨ him✨ to✨ the✨ door✨ or✨ post✨, they✨ pierce✨ his✨ ear✨ with✨ an✨ awl✨; before✨ the✨ judges✨, to✨ the✨ door✨ or✨ post✨, pierce✨ the✨ ear✨, serve✨ forever✨.”"
+    },
+    {
+      "number": 7,
+      "text": "“If✨ an✨ man✨ sells✨ his✨ his✨ daughter✨, daughter✨, as✨ an✨ female✨ servant✨, she✨ no✨ go✨ go✨ out✨ by✨ the✨ same✨ rule✨ as✨ male✨ male✨ servants✨. if✨ a✨ man✨ sells✨ his✨ daughter✨, her✨ release✨ does✨ not✨ follow✨ the✨ men’s✨ rule✨. if✨ a✨ man✨ sells✨ his✨ daughter✨ as✨ a✨ servant✨, she✨ shall✨ not✨ leave✨ as✨ male✨ servants✨ do✨; if✨ someone✨ sells✨ his✨ daughter✨ as✨ a✨ servant✨, the✨ same✨ release✨ as✨ for✨ men✨ does✨ not✨ apply✨.”"
+    },
+    {
+      "number": 8,
+      "text": "“If✨ that✨ master✨ no✨ accept✨ the✨ girl✨ he✨ he✨ betrothed✨ her✨, betrothed✨ for✨ himself✨, he✨ must✨ allow✨ her✨ redeem✨, redemption✨. he✨ cannot✨ sell✨ her✨ to✨ a✨ foreign✨, a✨ foreign✨ people✨; he✨ act✨ unfaithfully✨, dealt✨ unfaithfully✨ with✨ her✨. if✨ he✨ does✨ not✨ keep✨ that✨ promise✨, let✨ them✨ redeem✨ her✨. if✨ her✨ master✨ does✨ not✨ want✨ her✨, let✨ them✨ redeem✨ her✨; he✨ must✨ allow✨ her✨ redemption✨ and✨ may✨ not✨ sell✨ her✨ to✨ foreigners✨.”"
+    },
+    {
+      "number": 9,
+      "text": "“If✨ he✨ he✨ betroths✨ her✨, betroths✨ her✨ to✨ his✨ son✨, his✨ son✨, then✨ treat✨ her✨ by✨ the✨ customary✨ rule✨ of✨ daughters✨, like✨ a✨ daughter✨. let✨ him✨ treat✨ her✨ as✨ his✨ own✨ daughter✨, do✨ not✨ reduce✨ her✨ standing✨. if✨ he✨ betroths✨ her✨ to✨ his✨ son✨, he✨ must✨ treat✨ her✨ as✨ a✨ daughter✨; assigned✨ to✨ his✨ son✨, he✨ shall✨ treat✨ her✨ like✨ a✨ daughter✨.”"
+    },
+    {
+      "number": 10,
+      "text": "“If✨ he✨ take✨ an✨ another✨ woman✨, another✨ wife✨, he✨ shall✨ not✨ reduce✨ her✨ her✨ food✨, food✨, her✨ clothing✨, clothing✨, or✨ her✨ marital✨ rights✨, marital✨ rights✨. No✨ cut✨ any✨ one✨ of✨ the✨ three✨. if✨ he✨ takes✨ another✨ woman✨, he✨ must✨ not✨ reduce✨ food✨, clothing✨ or✨ marital✨ duties✨; if✨ he✨ takes✨ another✨ wife✨, he✨ may✨ not✨ diminish✨ food✨, not✨ reduce✨ clothing✨ and✨ marital✨ rights✨.”"
+    },
+    {
+      "number": 11,
+      "text": "“If✨ he✨ no✨ provide✨ those✨ three✨—all✨ three✨—she✨ go✨ go✨ out✨ without✨ payment✨, walk✨ free✨ with✨ no✨ money✨; silver✨, no✨ payment✨ due✨. they✨ may✨ not✨ charge✨ her✨ for✨ her✨ release✨. if✨ he✨ fails✨ in✨ these✨ three✨ things✨, she✨ leaves✨ free✨ without✨ paying✨; if✨ he✨ does✨ not✨ fulfill✨ the✨ three✨ duties✨, she✨ becomes✨ free✨ without✨ ransom✨.”"
+    },
+    {
+      "number": 12,
+      "text": "“If✨ a✨ one✨ who✨ strikes✨ strikes✨ an✨ man✨ and✨ the✨ person✨ dies✨, dies✨, the✨ one✨ who✨ struck✨ faces✨ death✨ shall✨ be✨ put✨ to✨ death✨—surely✨ put✨ to✨ death✨. if✨ he✨ strikes✨ someone✨ until✨ they✨ die✨, he✨ shall✨ be✨ put✨ to✨ death✨. whoever✨ strikes✨ a✨ person✨ dead✨, he✨ shall✨ be✨ put✨ to✨ death✨; whoever✨ strikes✨ a✨ person✨, so✨ that✨ he✨ dies✨, shall✨ die✨.”"
+    },
+    {
+      "number": 13,
+      "text": "“But✨ if✨ he✨ did✨ not✨ lie✨ in✨ wait✨, lie✨ in✨ wait✨, and✨ God🙏 let✨ it✨ happen✨ into✨ his✨ hand✨, I✨ will✨ set✨ a✨ place✨ for✨ him✨ to✨ he✨ may✨ flee✨, flee✨. if✨ he✨ did✨ not✨ plan✨ it✨, I✨ will✨ provide✨ a✨ place✨ to✨ flee✨. if✨ he✨ did✨ not✨ kill✨ intentionally✨, I✨ will✨ appoint✨ a✨ place✨ for✨ him✨; he✨ did✨ not✨ lie✨ in✨ wait✨, I✨ appoint✨ him✨ a✨ place✨ to✨ flee✨.”"
+    },
+    {
+      "number": 14,
+      "text": "“But✨ if✨ a✨ man✨ acts✨ act✨ deliberately✨, on✨ purpose✨, against✨ his✨ neighbor✨, his✨ neighbor✨, killing✨ him✨ with✨ deceit✨, deceit✨, take✨ him✨ even✨ from✨ My✨ my✨ altar✨, altar✨, to✨ face✨ death✨. if✨ he✨ planned✨ the✨ killing✨, My✨ altar✨ will✨ not✨ shield✨ him✨. if✨ he✨ kills✨ his✨ neighbor✨ with✨ guile✨, take✨ him✨ from✨ my✨ altar✨; who✨ kills✨ his✨ neighbor✨ by✨ deceit✨, take✨ him✨ from✨ the✨ altar✨.”"
+    },
+    {
+      "number": 15,
+      "text": "“Whoever✨ one✨ who✨ strikes✨, strikes✨ his✨ father✨ or✨ his✨ mother✨—father✨ or✨ mother✨—faces✨ death✨ shall✨ be✨ put✨ to✨ death✨, surely✨ put✨ to✨ death✨. if✨ someone✨ strikes✨ father✨ or✨ mother✨, the✨ sentence✨ is✨ death✨. whoever✨ strikes✨ father✨ or✨ mother✨, shall✨ be✨ put✨ to✨ death✨; who✨ strikes✨ father✨ or✨ mother✨, shall✨ die✨.”"
+    },
+    {
+      "number": 16,
+      "text": "“Whoever✨ one✨ who✨ steals✨, steals✨ an✨ man✨, a✨ person✨, then✨ sells✨ him✨, sells✨ him✨, or✨ is✨ found✨, found✨ holding✨ him✨, faces✨ death✨ shall✨ be✨ put✨ to✨ death✨. kidnap✨ a✨ person✨ and✨ sell✨ him✨, or✨ still✨ hold✨ him✨—the✨ sentence✨ is✨ death✨. whoever✨ kidnaps✨ and✨ sells✨ a✨ person✨, or✨ the✨ person✨ is✨ found✨ in✨ his✨ possession✨, shall✨ be✨ put✨ to✨ death✨; who✨ kidnaps✨ and✨ sells✨ or✨ holds✨ a✨ person✨, shall✨ die✨; one✨ who✨ abducts✨ another✨ person✨.”"
+    },
+    {
+      "number": 17,
+      "text": "“Whoever✨ one✨ who✨ curses✨, curses✨ his✨ father✨ or✨ his✨ mother✨—father✨ or✨ mother✨—faces✨ death✨ shall✨ be✨ put✨ to✨ death✨, surely✨ put✨ to✨ death✨. if✨ someone✨ curses✨ father✨ or✨ mother✨, the✨ judgment✨ is✨ death✨. whoever✨ curses✨ father✨ or✨ mother✨, shall✨ be✨ put✨ to✨ death✨; who✨ curses✨ father✨ or✨ mother✨, shall✨ die✨.”"
+    },
+    {
+      "number": 18,
+      "text": "“If✨ men✨, men✨, they✨ quarrel✨ and✨ one✨ strikes✨ another✨ with✨ an✨ stone✨, stone✨, or✨ fist✨, fist✨, and✨ the✨ hurt✨ one✨ no✨ dies✨, does✨ not✨ die✨, but✨ lies✨ on✨ bed✨, his✨ bed✨; if✨ two✨ men✨ fight✨, one✨ strikes✨ the✨ other✨ with✨ stone✨ or✨ fist✨, he✨ becomes✨ bedridden✨; men✨ fight✨ and✨ one✨ hits✨ the✨ other✨ with✨ a✨ stone✨ or✨ fist✨, so✨ that✨ he✨ is✨ bedridden✨.”"
+    },
+    {
+      "number": 19,
+      "text": "“If✨ the✨ hurt✨ one✨ he✨ rises✨, rises✨, and✨ walks✨ outside✨ leaning✨ on✨ his✨ his✨ staff✨, staff✨, the✨ striker✨ is✨ cleared✨, is✨ cleared✨. But✨ e✨ still✨ must✨ pay✨ for✨ lost✨ time✨, lost✨ work✨, and✨ healing✨, full✨ healing✨. if✨ he✨ can✨ stand✨ and✨ walk✨ again✨, let✨ the✨ hitter✨ pay✨ for✨ lost✨ time✨ and✨ treatment✨. if✨ the✨ injured✨ one✨ rises✨ and✨ walks✨ with✨ a✨ staff✨, the✨ striker✨ pays✨ medical✨ costs✨ and✨ lost✨ time✨; he✨ rises✨ again✨ and✨ walks✨ with✨ a✨ staff✨, the✨ offender✨ pays✨ lost✨ earnings✨ and✨ medical✨ bills✨.”"
+    },
+    {
+      "number": 20,
+      "text": "“If✨ an✨ master✨ strikes✨ his✨ male✨ servant✨ or✨ female✨ servant✨ with✨ a✨ rod✨, rod✨, and✨ the✨ servant✨ dies✨, dies✨ under✨ his✨ hand✨, he✨ must✨ face✨ punishment✨, punishment✨. if✨ a✨ master✨ beats✨ a✨ male✨ or✨ female✨ servant✨ who✨ dies✨ then✨, they✨ must✨ punish✨ him✨. if✨ a✨ master✨ strikes✨ a✨ male✨ or✨ female✨ servant✨ with✨ a✨ rod✨ and✨ the✨ servant✨ dies✨, he✨ shall✨ be✨ punished✨; if✨ a✨ master✨ beats✨ a✨ male✨ or✨ female✨ servant✨ to✨ death✨ with✨ a✨ rod✨, he✨ must✨ be✨ punished✨; he✨ must✨ be✨ punished✨.”"
+    },
+    {
+      "number": 21,
+      "text": "“But✨ if✨ that✨ male✨ servant✨ or✨ female✨ servant✨ survives✨ day✨ or✨ two✨ days✨, one✨ day✨ or✨ two✨, the✨ master✨ not✨ punished✨, is✨ not✨ punished✨; the✨ law✨ says✨ his✨ money✨, the✨ servant✨ is✨ his✨ money✨. if✨ they✨ survive✨ one✨ or✨ two✨ days✨, the✨ owner✨ will✨ not✨ be✨ punished✨, because✨ the✨ person✨ counts✨ as✨ his✨ property✨. if✨ the✨ servant✨ lives✨ a✨ day✨ or✨ two✨, the✨ master✨ is✨ not✨ punished✨ because✨ the✨ servant✨ is✨ his✨ property✨; the✨ servant✨ remains✨ alive✨ one✨ or✨ two✨ days✨, the✨ master✨ is✨ not✨ punished✨, because✨ the✨ servant✨ is✨ his✨ money✨.”"
+    },
+    {
+      "number": 22,
+      "text": "“If✨ men✨, men✨, dey✨ fight✨ and✨ strike✨ an✨ woman✨; wife✨ pregnant✨, pregnant✨ woman✨, so✨ her✨ children✨, her✨ child✨, comes✨ out✨ before✨ time✨, yet✨ no✨ harm✨, further✨ harm✨, follows✨, the✨ offender✨ must✨ pay✨ a✨ penalty✨. The✨ husband✨, husband✨, sets✨ the✨ claim✨, and✨ judges✨, judges✨, decide✨ the✨ payment✨. if✨ the✨ fight✨ strikes✨ a✨ pregnant✨ woman✨, the✨ child✨ comes✨ out✨ early✨; if✨ no✨ further✨ harm✨ follows✨, the✨ court✨ determines✨ the✨ fine✨. if✨ men✨ fight✨ and✨ strike✨ a✨ pregnant✨ woman✨, her✨ child✨ comes✨ out✨ before✨ time✨, her✨ husband✨ and✨ the✨ judges✨ determine✨ the✨ penalty✨; men✨ fight✨ and✨ injure✨ a✨ pregnant✨ woman✨, her✨ child✨ comes✨ out✨ early✨, husband✨ and✨ judges✨ determine✨ the✨ fine✨.”"
+    },
+    {
+      "number": 23,
+      "text": "“But✨ if✨ harm✨, serious✨ harm✨, follows✨, then✨ give✨ life✨ in✨ place✨ of✨ life✨—life✨ for✨ life✨. if✨ serious✨ harm✨ follows✨, the✨ judgment✨ answers✨ life✨ with✨ life✨. if✨ harm✨ follows✨, give✨ life✨ for✨ life✨; if✨ harm✨ follows✨, life✨ for✨ life✨ applies✨.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "nefesh",
+          "language": "he"
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "text": "“eye✨ in✨ place✨ of✨ eye✨, eye✨ for✨ eye✨; tooth✨ in✨ place✨ of✨ tooth✨, tooth✨ for✨ tooth✨; hand✨ in✨ place✨ of✨ hand✨, hand✨ for✨ hand✨; foot✨ in✨ place✨ of✨ foot✨, foot✨ for✨ foot✨. the✨ measure✨ is✨ proportionate✨ to✨ each✨ injury✨. eye✨ for✨ eye✨, tooth✨ for✨ tooth✨, hand✨ for✨ hand✨, foot✨ for✨ foot✨; eye✨ for✨ eye✨, tooth✨ for✨ tooth✨, hand✨ for✨ hand✨, foot✨ for✨ foot✨; eye✨ for✨ eye✨, tooth✨ for✨ tooth✨.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "tachat",
+          "language": "he"
+        },
+        {
+          "phrase": "tachat",
+          "language": "he"
+        },
+        {
+          "phrase": "tachat",
+          "language": "he"
+        },
+        {
+          "phrase": "regel",
+          "language": "he"
+        },
+        {
+          "phrase": "ayin",
+          "language": "he"
+        },
+        {
+          "phrase": "shen",
+          "language": "he"
+        },
+        {
+          "phrase": "yad",
+          "language": "he"
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "text": "“burn✨ in✨ place✨ of✨ burn✨—burn✨ for✨ burn✨; wound✨ in✨ place✨ of✨ wound✨—wound✨ for✨ wound✨; bruise✨ in✨ place✨ of✨ bruise✨—stripe✨ for✨ stripe✨. the✨ matching✨ measure✨ applies✨ to✨ every✨ injury✨. burn✨ for✨ burn✨, wound✨ for✨ wound✨, stripe✨ for✨ stripe✨; burn✨ for✨ burn✨, wound✨ for✨ wound✨, bruise✨ for✨ bruise✨.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "chabura",
+          "language": "he"
+        },
+        {
+          "phrase": "tachat",
+          "language": "he"
+        },
+        {
+          "phrase": "tachat",
+          "language": "he"
+        },
+        {
+          "phrase": "kviya",
+          "language": "he"
+        },
+        {
+          "phrase": "petza",
+          "language": "he"
+        }
+      ]
+    },
+    {
+      "number": 26,
+      "text": "“If✨ an✨ master✨ strikes✨ the✨ eye✨, eye✨, of✨ an✨ male✨ servant✨ or✨ female✨ servant✨ and✨ destroy✨, destroys✨ it✨, he✨ must✨ let✨ that✨ servant✨ go✨ free✨, free✨, for✨ the✨ eye✨. if✨ the✨ master✨ damages✨ the✨ servant’s✨ eye✨, let✨ him✨ free✨ the✨ servant✨, without✨ bargaining✨. if✨ a✨ master✨ strikes✨ a✨ servant’s✨ eye✨ and✨ destroys✨ it✨, he✨ lets✨ the✨ servant✨ leave✨ free✨; if✨ he✨ destroys✨ a✨ servant’s✨ eye✨, he✨ must✨ free✨ the✨ servant✨.”"
+    },
+    {
+      "number": 27,
+      "text": "“If✨ he✨ knocks✨ out✨ the✨ tooth✨, tooth✨, of✨ an✨ male✨ servant✨ or✨ female✨ servant✨, that✨ servant✨ must✨ go✨ out✨ free✨, walk✨ free✨ for✨ the✨ tooth✨. if✨ the✨ master✨ knocks✨ out✨ a✨ servant’s✨ tooth✨, he✨ must✨ free✨ the✨ servant✨. if✨ the✨ master✨ knocks✨ out✨ the✨ servant’s✨ tooth✨, he✨ lets✨ the✨ servant✨ leave✨ free✨; if✨ he✨ knocks✨ out✨ a✨ servant’s✨ tooth✨, he✨ must✨ free✨ the✨ servant✨.”"
+    },
+    {
+      "number": 28,
+      "text": "“If✨ a✨ ox✨, ox✨, gores✨ an✨ man✨ or✨ woman✨; wife✨ and✨ the✨ person✨ dies✨, stone✨, stone✨ the✨ ox✨; its✨ flesh✨, flesh✨, no✨ be✨ for✨ eating✨. The✨ owner✨, owner✨, stays✨ innocent✨, clear✨ of✨ blame✨. if✨ an✨ ox✨ gores✨ someone✨ to✨ death✨, they✨ stone✨ it✨, no✨ one✨ eats✨ the✨ meat✨, and✨ the✨ owner✨ is✨ not✨ held✨ liable✨. if✨ an✨ ox✨ gores✨ a✨ man✨ or✨ woman✨ to✨ death✨, it✨ is✨ stoned✨ to✨ death✨, its✨ meat✨ is✨ not✨ eaten✨; if✨ an✨ ox✨ gores✨ a✨ man✨ or✨ woman✨ to✨ death✨, it✨ is✨ stoned✨ and✨ not✨ eaten✨.”"
+    },
+    {
+      "number": 29,
+      "text": "“But✨ if✨ that✨ ox✨ don✨ gore✨, gore✨ before✨, and✨ its✨ owner✨ was✨ warned✨ yet✨ failed✨ to✨ restrain✨, restrain✨ it✨, and✨ it✨ kills✨ an✨ man✨ or✨ woman✨; wife✨, stone✨ the✨ ox✨; its✨ owner✨ also✨ faces✨ death✨ shall✨ be✨ put✨ to✨ death✨. they✨ warned✨ the✨ owner✨, but✨ he✨ did✨ not✨ restrain✨ the✨ ox✨; now✨ someone✨ died✨, so✨ both✨ ox✨ and✨ owner✨ face✨ death✨. if✨ the✨ ox✨ had✨ gored✨ before✨ and✨ its✨ owner✨ was✨ warned✨, the✨ ox✨ and✨ its✨ owner✨ are✨ put✨ to✨ death✨; if✨ the✨ ox✨ was✨ known✨ to✨ gore✨ and✨ its✨ owner✨ warned✨, the✨ ox✨ and✨ owner✨ die✨.”"
+    },
+    {
+      "number": 30,
+      "text": "“If✨ a✨ ransom✨, ransom✨, gets✨ laid✨ on✨ the✨ owner✨, owner✨, he✨ must✨ give✨, pay✨ every✨ money✨; silver✨ required✨ for✨ the✨ redemption✨, redemption✨, of✨ his✨ life✨, life✨. if✨ a✨ ransom✨ is✨ imposed✨ on✨ him✨, he✨ must✨ pay✨ the✨ full✨ amount✨ for✨ his✨ life✨. if✨ a✨ ransom✨ is✨ laid✨ on✨ him✨, he✨ pays✨ the✨ whole✨ amount✨ asked✨; if✨ a✨ ransom✨ is✨ imposed✨, he✨ must✨ pay✨ it✨ all✨, to✨ redeem✨ his✨ life✨; ransom✨ for✨ his✨ life✨.”"
+    },
+    {
+      "number": 31,
+      "text": "“If✨ that✨ ox✨ gore✨, gores✨ a✨ son✨, son✨, or✨ daughter✨, daughter✨, the✨ same✨ customary✨ rule✨, judgment✨, applies✨ to✨ the✨ owner✨, owner✨. if✨ an✨ ox✨ gores✨ a✨ son✨ or✨ daughter✨, the✨ owner✨ is✨ judged✨ by✨ the✨ same✨ rule✨. if✨ an✨ ox✨ gores✨ a✨ son✨ or✨ daughter✨, this✨ same✨ law✨ applies✨; if✨ an✨ ox✨ gores✨ a✨ son✨ or✨ daughter✨, the✨ same✨ law✨ applies✨.”"
+    },
+    {
+      "number": 32,
+      "text": "“If✨ the✨ ox✨ gores✨ an✨ male✨ servant✨ or✨ female✨ servant✨, the✨ owner✨ pays✨ their✨ master✨ thirty✨ shekels✨ money✨; silver✨—thirty✨ shekels✨ of✨ silver✨—and✨ the✨ ox✨ gets✨ stone✨, stoned✨. if✨ an✨ ox✨ gores✨ a✨ servant✨, the✨ owner✨ pays✨ thirty✨ silver✨ shekels✨ to✨ the✨ master✨, then✨ the✨ ox✨ is✨ stoned✨. if✨ an✨ ox✨ gores✨ a✨ servant✨, its✨ owner✨ pays✨ thirty✨ silver✨ shekels✨ to✨ the✨ servant’s✨ master✨, the✨ ox✨ is✨ stoned✨; if✨ an✨ ox✨ gores✨ a✨ servant✨, the✨ owner✨ pays✨ thirty✨ shekels✨ of✨ silver✨, the✨ ox✨ is✨ stoned✨.”"
+    },
+    {
+      "number": 33,
+      "text": "“If✨ someone✨ open✨, opens✨ a✨ pit✨, pit✨, or✨ dig✨, digs✨ one✨, and✨ not✨ cover✨, leaves✨ it✨ uncovered✨, then✨ a✨ ox✨ or✨ donkey✨, ox✨ or✨ donkey✨, falls✨ inside✨. if✨ someone✨ opens✨ or✨ digs✨ a✨ pit✨ and✨ leaves✨ it✨ uncovered✨, an✨ ox✨ or✨ donkey✨ falls✨ in✨. if✨ someone✨ opens✨ or✨ digs✨ a✨ pit✨ and✨ does✨ not✨ cover✨ it✨, an✨ ox✨ or✨ donkey✨ falls✨ in✨; if✨ someone✨ opens✨ or✨ digs✨ a✨ pit✨ and✨ leaves✨ it✨ uncovered✨, an✨ ox✨ or✨ donkey✨ falls✨ in✨.”"
+    },
+    {
+      "number": 34,
+      "text": "“The✨ owner✨ of✨ that✨ pit✨, pit✨, must✨ pay✨ compensation✨, pay✨ the✨ money✨; silver✨ owed✨ to✨ the✨ its✨ owner✨, owner✨ of✨ the✨ animal✨; the✨ dies✨, dead✨ animal✨, then✨ becomes✨ his✨. the✨ pit✨ owner✨ pays✨ the✨ animal✨ owner✨ for✨ the✨ loss✨, then✨ the✨ dead✨ animal✨ belongs✨ to✨ him✨. the✨ pit✨ owner✨ pays✨ the✨ animal✨ owner✨, the✨ dead✨ animal✨ becomes✨ his✨; the✨ pit✨ owner✨ pays✨ compensation✨, the✨ dead✨ animal✨ then✨ belongs✨ to✨ him✨.”"
+    },
+    {
+      "number": 35,
+      "text": "“If✨ one✨ ox✨ gore✨, gores✨ another✨ ox✨ and✨ it✨ dies✨, dies✨, sell✨, sell✨ the✨ living✨ ox✨ and✨ divide✨, divide✨ its✨ money✨; silver✨, proceeds✨; divide✨ the✨ dead✨ ox✨ too✨. if✨ one✨ ox✨ kills✨ another✨, they✨ sell✨ the✨ living✨ ox✨, divide✨ the✨ money✨ and✨ the✨ dead✨ ox✨. if✨ one✨ ox✨ kills✨ another✨, they✨ sell✨ the✨ living✨ one✨, divide✨ the✨ money✨ and✨ dead✨ animal✨; if✨ an✨ ox✨ gores✨ another✨ to✨ death✨, they✨ sell✨ the✨ living✨ ox✨ and✨ divide✨ money✨ and✨ dead✨ animal✨; they✨ must✨ share✨ the✨ money✨.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "chatzu",
+          "language": "he"
+        },
+        {
+          "phrase": "shor",
+          "language": "he"
+        }
+      ]
+    },
+    {
+      "number": 36,
+      "text": "“But✨ if✨ the✨ ox✨ was✨ known✨ to✨ gore✨, gore✨ before✨, and✨ its✨ owner✨ did✨ not✨ restrain✨, keep✨ it✨ in✨, he✨ must✨ pay✨ compensation✨ ox✨ in✨ place✨ of✨ ox✨—ox✨ for✨ ox✨—and✨ take✨ the✨ dies✨, dead✨ one✨. if✨ the✨ owner✨ knew✨ the✨ ox✨ gored✨ and✨ did✨ not✨ restrain✨ it✨, he✨ pays✨ ox✨ for✨ ox✨; the✨ dead✨ one✨ becomes✨ his✨. if✨ the✨ owner✨ knew✨ the✨ ox✨ gored✨ and✨ did✨ not✨ restrain✨ it✨, he✨ pays✨ animal✨ for✨ animal✨, the✨ dead✨ one✨ becomes✨ his✨; if✨ the✨ ox✨ was✨ known✨ to✨ gore✨ and✨ unrestrained✨, the✨ owner✨ replaces✨ ox✨ for✨ ox✨ and✨ receives✨ the✨ dead✨ one✨.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "shor",
+          "language": "he"
+        },
+        {
+          "phrase": "shor",
+          "language": "he"
+        }
+      ]
+    }
+  ]
+}

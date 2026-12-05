@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 13,
+  "mode": "genz",
+  "source": "owned AdigunBible mix and contextual glosses",
+  "sourceMixSha256": "54b8b698d8415619496e7e0c68faf4bcf86d7cb4a5a39581836da14e998d387c",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-pending-review",
+  "reviewIssues": [
+    "Check Scripture meaning against bible.zip, single-language voice, unmatched glosses, and every emoji before approval."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "the✨ LORD🙏 then✨ spoke✨ to✨ Moses✨. This✨ is✨ how✨ he✨ spoke✨, namely✨ like✨ this✨. Listen✨ now✨ to✨ the✨ words✨ of✨ his✨, as✨ he✨ said✨:"
+    },
+    {
+      "number": 2,
+      "text": "“You✨ must✨ set✨ apart✨ for✨ me✨ every✨ firstborn✨, each✨ one✨ that✨ first✨ opens✨ the✨ womb✨ among✨ the✨ children✨ of✨ Israel✨. This✨ applies✨ to✨ people✨ and✨ animals✨. It✨ belongs✨ to✨ me✨ alone✨ indeed✨.”"
+    },
+    {
+      "number": 3,
+      "text": "Moses✨ then✨ told✨ the✨ people✨, “You✨ must✨ remember✨ this✨ day✨, on✨ which✨ una✨ left✨ out✨ of✨ Egypt✨, the✨ house✨ of✨ slavery✨. It✨ was✨ by✨ a✨ hand✨ of✨ strength✨ that✨ the✨ LORD🙏 took✨ una✨ out✨ of✨ here✨. Do✨ not✨ eat✨ anything✨ containing✨ leaven✨.”"
+    },
+    {
+      "number": 4,
+      "text": "“It✨ is✨ today✨, this✨ day✨, that✨ you✨ all✨ are✨ leaving✨ from✨ here✨. It✨ is✨ in✨ the✨ month✨ named✨ Abib✨, at✨ this✨ time✨ of✨ year✨ now✨ indeed✨.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "Na",
+          "language": "pcm"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "text": "“When✨ the✨ time✨ comes✨ when✨ the✨ LORD🙏 brings✨ you✨ into✨ the✨ land✨ of✨ the✨ Canaanites✨, Hittites✨, Amorites✨, Hivites✨ and✨ Jebusites✨, it✨ is✨ the✨ land✨ that✨ he✨ swore✨ to✨ your✨ ancestors✨ to✨ give✨ you✨. the✨ land✨ flows✨ with✨ milk✨ and✨ honey✨. Observe✨ this✨ observance✨ in✨ this✨ month✨.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "àti",
+          "language": "yo"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "text": "“Seven✨ days✨ you✨ shall✨ eat✨ unleavened✨ bread✨. On✨ the✨ seventh✨ day✨, you✨ must✨ keep✨ a✨ feast✨ for✨ the✨ LORD🙏. It✨ is✨ that✨ day✨ itself✨ when✨ the✨ feast✨ takes✨ place✨, exactly✨ on✨ day✨ seven✨ then✨.”"
+    },
+    {
+      "number": 7,
+      "text": "“Eat✨ unleavened✨ bread✨ seven✨ days✨. Let✨ no✨ one✨ see✨ leavened✨ bread✨ with✨ you✨, and✨ let✨ no✨ leaven✨ show✨ up✨ in✨ all✨ your✨ territory✨, nowhere✨ at✨ all✨, nowhere✨.”"
+    },
+    {
+      "number": 8,
+      "text": "“Tell✨ your✨ son✨ on✨ that✨ day✨ in✨ these✨ words✨: ‘It✨ is✨ because✨ of✨ what✨ the✨ LORD🙏 did✨ for✨ me✨ when✨ I✨ came✨ out✨ out✨ of✨ Egypt✨ back✨ then✨ at✨ that✨ time✨ that✨ I✨ do✨ this✨.’”"
+    },
+    {
+      "number": 9,
+      "text": "“It✨ will✨ be✨ on✨ sign✨ for✨ you✨ on✨ your✨ hand✨, and✨ it✨ will✨ be✨ a✨ reminder✨ between✨ your✨ eyes✨, so✨ that✨ you✨ may✨ keep✨ the✨ teaching✨ of✨ the✨ LORD🙏 in✨ your✨ mouth✨. It✨ was✨ with✨ a✨ strong✨ hand✨ that✨ the✨ LORD🙏 brought✨ you✨ out✨ of✨ Egypt✨.”"
+    },
+    {
+      "number": 10,
+      "text": "“So✨ you✨ must✨ keep✨ this✨ ordinance✨ at✨ the✨ appointed✨ time✨, in✨ its✨ season✨. It✨ is✨ every✨ year✨ that✨ you✨ will✨ again✨ keep✨ it✨, from✨ one✨ year✨ until✨ the✨ next✨ year✨, as✨ it✨ comes✨ year✨ after✨ year✨.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "shanah",
+          "language": "he"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "text": "“When✨ the✨ time✨ comes✨ when✨ the✨ LORD🙏 brings✨ you✨ into✨ the✨ land✨ of✨ the✨ Canaanites✨, exactly✨ as✨ he✨ swore✨ to✨ you✨ and✨ to✨ your✨ ancestors✨, and✨ he✨ will✨ give✨ you✨ the✨ land✨ there✨ in✨ that✨ place✨.”"
+    },
+    {
+      "number": 12,
+      "text": "“Set✨ apart✨ for✨ the✨ LORD🙏 all✨ that✨ does✨ first✨ open✨ the✨ womb✨. Also✨ set✨ apart✨ each✨ firstborn✨ of✨ the✨ animals✨ that✨ you✨ own✨. They✨ are✨ the✨ males✨ alone✨ that✨ they✨ belong✨ they✨ LORD🙏.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "dem",
+          "language": "de"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "text": "“Redeem✨ every✨ firstborn✨ of✨ a✨ donkey✨ with✨ a✨ lamb✨. If✨ you✨ choose✨ not✨ to✨ redeem✨ it✨, then✨ you✨ must✨ break✨ its✨ neck✨. And✨ you✨ must✨ redeem✨ every✨ one✨ of✨ your✨ firstborn✨ sons✨.”"
+    },
+    {
+      "number": 14,
+      "text": "“When✨ your✨ child✨ asks✨ you✨ later✨ in✨ the✨ days✨ to✨ come✨, ‘What✨ is✨ this✨?’ you✨ must✨ say✨ to✨ him✨, ‘With✨ a✨ strong✨ hand✨, the✨ LORD🙏 brought✨ us✨ out✨ out✨ of✨ Egypt✨, from✨ the✨ house✨ of✨ slavery✨.’”"
+    },
+    {
+      "number": 15,
+      "text": "“When✨ it✨ happened✨ that✨ Pharaoh✨ would✨ not✨ let✨ us✨ go✨, the✨ LORD🙏 struck✨ all✨ the✨ firstborn✨ in✨ Egypt✨, both✨ the✨ human✨ firstborn✨ and✨ the✨ firstborn✨ of✨ animals✨. That✨ is✨ why✨ I✨ sacrifice✨ to✨ the✨ LORD🙏 every✨ male✨ firstborn✨. But✨ I✨ redeem✨ every✨ firstborn✨ son✨ of✨ mine✨.”"
+    },
+    {
+      "number": 16,
+      "text": "“It✨ will✨ be✨ on✨ sign✨ on✨ your✨ hand✨ and✨ It✨ will✨ be✨ frontlets✨ between✨ your✨ eyes✨. It✨ was✨ with✨ a✨ strong✨ hand✨ that✨ the✨ LORD🙏 brought✨ us✨ out✨ away✨ from✨ Egypt✨.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "e go be",
+          "language": "pcm"
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "text": "When✨ Pharaoh✨ let✨ the✨ people✨ out✨, God🙏 did✨ not✨ lead✨ them✨ through✨ the✨ road✨ of✨ the✨ Philistines✨’ land✨, although✨ it✨ was✨ near✨. God🙏 said✨, “If✨ they✨ see✨ war✨, they✨ could✨ change✨ their✨ mind✨ then✨ and✨ return✨ to✨ Egypt✨.”"
+    },
+    {
+      "number": 18,
+      "text": "Instead✨ God🙏 led✨ them✨ around✨ along✨ the✨ way✨ of✨ the✨ wilderness✨ toward✨ the✨ Red✨ Sea✨. And✨ so✨ the✨ children✨ of✨ Israel✨ went✨ out✨ away✨ from✨ Egypt✨, equipped✨ for✨ battle✨ in✨ formation✨."
+    },
+    {
+      "number": 19,
+      "text": "Moses✨ took✨ the✨ bones✨ of✨ Joseph✨ along✨ with✨ him✨. Joseph✨ had✨ made✨ them✨ swear✨, the✨ children✨ of✨ Israel✨. He✨ said✨, “God🙏 will✨ surely✨ visit✨ you✨. Then✨ you✨ must✨ carry✨ my✨ bones✨ out✨ from✨ here✨ as✨ you✨ go✨ away✨ with✨ you✨.”"
+    },
+    {
+      "number": 20,
+      "text": "They✨ set✨ out✨ from✨ Succoth✨ and✨ made✨ camp✨ in✨ Etham✨, at✨ the✨ edge✨ of✨ the✨ wilderness✨. It✨ is✨ there✨ that✨ they✨ pitched✨ camp✨ at✨ the✨ edge✨, there✨ out✨ there✨ there✨."
+    },
+    {
+      "number": 21,
+      "text": "The✨ LORD🙏 went✨ in✨ front✨ of✨ them✨ by✨ day✨ in✨ a✨ pillar✨ of✨ cloud✨, to✨ show✨ them✨ the✨ way✨. By✨ night✨ he✨ went✨ in✨ a✨ pillar✨ of✨ fire✨ so✨ that✨ they✨ could✨ see✨ and✨ travel✨ by✨ day✨ and✨ night✨."
+    },
+    {
+      "number": 22,
+      "text": "He✨ did✨ not✨ take✨ the✨ pillar✨ of✨ cloud✨ away✨ by✨ day✨, nor✨ the✨ pillar✨ of✨ fire✨ at✨ night✨, from✨ in✨ front✨ of✨ the✨ people✨. They✨ stayed✨ ahead✨ of✨ them✨ still✨, as✨ they✨ went✨ day✨ and✨ night✨."
+    }
+  ]
+}

@@ -10,6 +10,8 @@ After a whole chapter passes independent meaning, voice, word-emoji, completenes
 
 Optional local AI meaning triage uses [Qwen3-14B-GGUF](https://huggingface.co/Qwen/Qwen3-14B-GGUF): `powershell -File scripts/run-standalone-local.ps1 -Audit -Mode pidgin -Book GEN -Chapter 1 -Verses 18 -MaxRequests 1`. It saves resumable flags under `data/standalone-audits/` with `reviewStatus: "ai-triage-only"`. A model claim that a verse is faithful never approves it; a human editor must resolve all recorded issues and complete the chapter checks.
 
+For a faster original Gen Z starting point, `node scripts/export-reader-corpus.mjs` also exports the reader's contextual glosses, then `python scripts/derive-genz-from-mix.py` prepares pending English candidates from the owned AdigunBible mix. The current export yields 5,343 candidates across 168 chapters in `data/standalone-candidates/genz/`; 125 candidates contain at least one unmatched gloss and are marked in their verse rows. These files are editorial aids, not approved version data or toggle coverage. Compare each verse with its source and check natural Gen Z voice before importing it. This route uses existing project text and glosses; the local open models remain available for the other verses and for revisions.
+
 AdigunBible is one original, contemporary Scripture edition and its reading website. The production reader currently registers **66 books and all 1,189 canonical chapters**. Some chapters are explicitly marked **provisional** in the reader; their independent editorial, language accuracy, meaning, and visual reviews remain open. Chapter presence is not a claim of final editorial approval.
 
 ## What is in this repository

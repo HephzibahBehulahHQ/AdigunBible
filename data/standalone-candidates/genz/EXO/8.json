@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 8,
+  "mode": "genz",
+  "source": "owned AdigunBible mix and contextual glosses",
+  "sourceMixSha256": "1e1b6b3b94b4516da5420afa8406bd1337a0c004c2e91fac19b4d822c2d0fbbc",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-pending-review",
+  "reviewIssues": [
+    "Check Scripture meaning against bible.zip, single-language voice, unmatched glosses, and every emoji before approval."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "the✨ LORD🙏 then✨ spoke✨ to✨ Moses✨: “Go✨ to✨ Pharaoh✨ and✨ say✨ to✨ him✨, ‘This✨ is✨ how✨ the✨ LORD🙏 dey✨ talk✨: Let✨ my✨ people✨ go✨ so✨ that✨ they✨ fit✨ serve✨ me✨.’”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "Adonai",
+          "language": "he"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "text": "“‘If✨ you✨ refuse✨ to✨ let✨ my✨ people✨ go✨, look✨ toward✨ it✨: I✨ will✨ strike✨ all✨ your✨ borders✨ with✨ frogs✨, everywhere✨ in✨ your✨ territory✨.’”"
+    },
+    {
+      "number": 3,
+      "text": "“‘The✨ Nile✨ will✨ swarm✨ with✨ frogs✨, and✨ they✨ will✨ crawl✨ into✨ your✨ house✨. Into✨ the✨ bedroom✨, on✨ your✨ bed✨. They✨ will✨ get✨ into✨ the✨ houses✨ of✨ your✨ servants✨, get✨ onto✨ your✨ people✨, and✨ keep✨ going✨ as✨ far✨ as✨ your✨ ovens✨ and✨ dough✨ bowls✨.’”"
+    },
+    {
+      "number": 4,
+      "text": "“‘The✨ frogs✨ will✨ climb✨ onto✨ you✨, also✨ onto✨ your✨ people✨ as✨ well✨, and✨ they✨ will✨ get✨ onto✨ all✨ your✨ servants✨ too✨, every✨ one✨ of✨ them✨.’”"
+    },
+    {
+      "number": 5,
+      "text": "the✨ LORD🙏 then✨ told✨ Moses✨, “speak✨ to✨ Aaron✨ that✨: ‘Stretch✨ your✨ hand✨ out✨ with✨ your✨ staff✨, over✨ the✨ streams✨, over✨ the✨ rivers✨, and✨ over✨ the✨ ponds✨. Cause✨ the✨ frogs✨ to✨ come✨ up✨ onto✨ Egypt’s✨ land✨.’”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "über",
+          "language": "de"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "text": "Aaron✨ stretched✨ his✨ hand✨ out✨ over✨ the✨ waters✨ of✨ Egypt✨. Then✨ the✨ frogs✨ came✨ up✨ from✨ the✨ water✨, and✨ they✨ covered✨ the✨ land✨ of✨ Egypt✨."
+    },
+    {
+      "number": 7,
+      "text": "The✨ magicians✨ then✨ did✨ the✨ same✨ thing✨ with✨ their✨ secret✨ arts✨. And✨ so✨ they✨ brought✨ frogs✨ up✨ onto✨ the✨ land✨ of✨ Egypt✨, in✨ the✨ land✨ there✨ in✨ that✨ place✨."
+    },
+    {
+      "number": 8,
+      "text": "Pharaoh✨ then✨ summoned✨ Moses✨ and✨ Aaron✨. He✨ told✨ them✨, “Plead✨ with✨ the✨ LORD🙏 so✨ that✨ he✨ will✨ take✨ the✨ frogs✨ away✨ from✨ me✨ and✨ from✨ my✨ people✨. I✨ will✨ let✨ the✨ people✨ go✨ out✨, so✨ that✨ dem✨ fit✨ sacrifice✨ to✨ the✨ LORD🙏.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "àti",
+          "language": "yo"
+        },
+        {
+          "phrase": "von",
+          "language": "de"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "text": "Moses✨ then✨ told✨ Pharaoh✨, “You✨ are✨ the✨ one✨ who✨ may✨ pick✨ the✨ time✨. When✨ shall✨ I✨ plead✨ in✨ you✨, and✨ your✨ servants✨, also✨ in✨ your✨ people✨? Make✨ the✨ frogs✨ clear✨ away✨ from✨ you✨ and✨ your✨ houses✨, only✨ stay✨ in✨ the✨ river✨.”"
+    },
+    {
+      "number": 10,
+      "text": "Pharaoh✨ said✨, “Tomorrow✨.” Moses✨ told✨ him✨, “Let✨ it✨ happen✨ according✨ to✨ your✨ word✨, so✨ that✨ you✨ will✨ know✨ that✨ there✨ is✨ nobody✨ like✨ the✨ LORD🙏, our✨ God🙏.”"
+    },
+    {
+      "number": 11,
+      "text": "“The✨ frogs✨ will✨ leave✨ from✨ you✨, away✨ out✨ of✨ your✨ houses✨, and✨ they✨ will✨ clear✨ out✨ from✨ your✨ servants✨ and✨ the✨ people✨ of✨ yours✨. It✨ is✨ only✨ inside✨ the✨ Nile✨ that✨ they✨ will✨ stay✨.”"
+    },
+    {
+      "number": 12,
+      "text": "Moses✨ and✨ Aaron✨ then✨ went✨ out✨ from✨ Pharaoh✨. Moses✨ cried✨ out✨ to✨ the✨ LORD🙏 because✨ of✨ the✨ frogs✨ his✨ that✨ God🙏 had✨ brought✨ upon✨ the✨ land✨, against✨ Pharaoh✨."
+    },
+    {
+      "number": 13,
+      "text": "the✨ LORD🙏 did✨ exactly✨ the✨ thing✨ that✨ Moses✨ said✨. The✨ frogs✨ then✨ died✨ in✨ the✨ houses✨, also✨ in✨ the✨ villages✨, and✨ out✨ in✨ the✨ fields✨."
+    },
+    {
+      "number": 14,
+      "text": "Then✨ they✨ piled✨ the✨ frogs✨ together✨, pile✨ on✨ pile✨, heaps✨ on✨ top✨ of✨ each✨ other✨. That✨ is✨ how✨ the✨ land✨ then✨ stank✨ indeed✨, in✨ the✨ land✨ of✨ Egypt✨ there✨."
+    },
+    {
+      "number": 15,
+      "text": "But✨ when✨ Pharaoh✨ saw✨ that✨ relief✨ had✨ come✨, he✨ made✨ heavy✨ his✨ heart✨. He✨ did✨ not✨ listen✨ to✨ them✨, just✨ as✨ the✨ LORD🙏 it✨ had✨ beforehand✨ said✨."
+    },
+    {
+      "number": 16,
+      "text": "the✨ LORD🙏 then✨ told✨ Moses✨, “speak✨ to✨ Aaron✨ that✨: ‘Stretch✨ your✨ staff✨ out✨ and✨ strike✨ upon✨ the✨ dust✨ of✨ the✨ ground✨. Let✨ it✨ turn✨ into✨ lice✨ everywhere✨ in✨ Egypt✨.’”"
+    },
+    {
+      "number": 17,
+      "text": "They✨ did✨ it✨ just✨ so✨. Aaron✨ then✨ stretched✨ his✨ hand✨ out✨ with✨ his✨ staff✨ and✨ hit✨ the✨ dust✨ of✨ the✨ ground✨. That✨ is✨ how✨ lice✨ appeared✨ on✨ people✨ and✨ animals✨. All✨ the✨ dust✨ turn✨ into✨ lice✨ everywhere✨ in✨ Egypt✨."
+    },
+    {
+      "number": 18,
+      "text": "The✨ magicians✨ then✨ tried✨ the✨ same✨ thing✨ with✨ their✨ secret✨ arts✨. They✨ wanted✨ to✨ bring✨ up✨ lice✨, but✨ they✨ could✨ not✨. And✨ so✨ lice✨ were✨ on✨ people✨ and✨ also✨ upon✨ the✨ animals✨."
+    },
+    {
+      "number": 19,
+      "text": "The✨ magicians✨ then✨ told✨ Pharaoh✨, “here✨, It✨ is✨ the✨ finger✨ of✨ God🙏.” But✨ Pharaoh✨ then✨ got✨ a✨ hard✨ heart✨. He✨ did✨ not✨ listen✨ to✨ them✨, just✨ as✨ the✨ LORD🙏 beforehand✨ said✨."
+    },
+    {
+      "number": 20,
+      "text": "the✨ LORD🙏 then✨ told✨ Moses✨, “Rise✨ early✨ in✨ the✨ morning✨ and✨ stand✨ before✨ Pharaoh✨. Watch✨, he✨ is✨ coming✨ out✨ to✨ the✨ water✨. Say✨ to✨ him✨, ‘This✨ is✨ what✨ the✨ LORD🙏 says✨. Let✨ my✨ people✨ go✨ so✨ they✨ fit✨ serve✨ me✨.’”"
+    },
+    {
+      "number": 21,
+      "text": "“‘If✨ you✨ refuse✨ to✨ let✨ my✨ people✨ leave✨, look✨, I✨ will✨ send✨ swarms✨ upon✨ you✨ and✨ your✨ servants✨ and✨ people✨, as✨ far✨ as✨ inside✨ your✨ houses✨. The✨ houses✨ of✨ the✨ Egyptians✨ will✨ fill✨ with✨ swarms✨ of✨ flies✨, and✨ so✨ will✨ the✨ ground✨ where✨ they✨ stand✨.’”"
+    },
+    {
+      "number": 22,
+      "text": "“‘But✨ I✨ will✨ set✨ apart✨ the✨ land✨ of✨ Goshen✨, right✨ on✨ that✨ day✨. That✨ is✨ where✨ my✨ people✨ live✨. There✨ there✨ will✨ be✨ no✨ swarms✨ of✨ flies✨, so✨ that✨ you✨ will✨ know✨ I✨ am✨ the✨ LORD🙏 in✨ the✨ midst✨ of✨ the✨ earth✨.’”"
+    },
+    {
+      "number": 23,
+      "text": "“‘I✨ will✨ put✨ a✨ distinction✨ between✨ my✨ people✨ and✨ your✨ people✨. Tomorrow✨, on✨ that✨ day✨, you✨ will✨ see✨ this✨ sign✨ happen✨ there✨, as✨ I✨ have✨ said✨.’”"
+    },
+    {
+      "number": 24,
+      "text": "the✨ LORD🙏 did✨ exactly✨ so✨. Swarms✨ of✨ flies✨ poured✨ inside✨ into✨ the✨ house✨ of✨ Pharaoh✨, also✨ into✨ his✨ servants✨’ houses✨ and✨ throughout✨ Egypt✨. The✨ land✨ was✨ ruined✨ because✨ of✨ those✨ swarms✨ of✨ flies✨ indeed✨.",
+      "unmatchedGlosses": [
+        {
+          "phrase": "sí",
+          "language": "yo"
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "text": "Pharaoh✨ then✨ called✨ Moses✨ and✨ Aaron✨ to✨ himself✨. He✨ told✨ them✨, “Go✨, all✨ of✨ you✨ now✨. Sacrifice✨ to✨ your✨ God🙏, here✨ in✨ the✨ land✨ this✨, here✨ in✨ the✨ land✨.”"
+    },
+    {
+      "number": 26,
+      "text": "Moses✨ then✨ said✨, “Like✨ that✨, it✨ won’t✨ do✨. We✨ go✨ sacrifice✨ to✨ the✨ LORD🙏 our✨ God🙏 what✨ the✨ Egyptians✨ find✨ detestable✨. Think✨ about✨ it✨: if✨ we✨ sacrifice✨ that✨ thing✨ in✨ front✨ of✨ the✨ eyes✨ of✨ them✨, won’t✨ they✨ throw✨ stones✨ at✨ us✨ then✨ there✨?”"
+    },
+    {
+      "number": 27,
+      "text": "“We✨ will✨ go✨ three✨ days✨ far✨ into✨ the✨ wilderness✨. It✨ is✨ there✨ where✨ We✨ will✨ sacrifice✨ to✨ the✨ LORD🙏, our✨ God🙏, exactly✨ as✨ he✨ will✨ tell✨ us✨ to✨ do✨.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "we go",
+          "language": "pcm"
+        }
+      ]
+    },
+    {
+      "number": 28,
+      "text": "Pharaoh✨ then✨ said✨, “I✨ will✨ let✨ you✨ all✨ leave✨ so✨ that✨ una✨ fit✨ sacrifice✨ to✨ the✨ LORD🙏, your✨ God🙏, out✨ in✨ the✨ wilderness✨. Only✨ do✨ not✨ go✨ far✨ away✨. please✨, pray✨ for✨ me✨.”"
+    },
+    {
+      "number": 29,
+      "text": "Moses✨ then✨ said✨, “Look✨, I✨ am✨ leaving✨ from✨ you✨. I✨ go✨ plead✨ to✨ the✨ LORD🙏 so✨ that✨ the✨ swarms✨ will✨ clear✨ out✨ away✨ from✨ around✨ Pharaoh✨, his✨ servants✨, and✨ his✨ people✨, tomorrow✨. But✨ Pharaoh✨, do✨ not✨ act✨ deceitfully✨ again✨ by✨ holding✨ the✨ people✨ back✨ from✨ sacrificing✨ to✨ the✨ LORD🙏.”"
+    },
+    {
+      "number": 30,
+      "text": "Moses✨ then✨ went✨ out✨ away✨ from✨ Pharaoh✨, left✨ from✨ there✨. Then✨ he✨ pleaded✨ directly✨ to✨ the✨ LORD🙏, as✨ he✨ prayed✨ to✨ the✨ LORD🙏."
+    },
+    {
+      "number": 31,
+      "text": "the✨ LORD🙏 then✨ did✨ exactly✨ what✨ Moses✨ said✨. E✨ removed✨ the✨ swarms✨ away✨ from✨ Pharaoh✨, and✨ from✨ his✨ servants✨, along✨ with✨ his✨ people✨. Not✨ even✨ one✨ remained✨ there✨.",
+      "unmatchedGlosses": [
+        {
+          "phrase": "von",
+          "language": "de"
+        }
+      ]
+    },
+    {
+      "number": 32,
+      "text": "Pharaoh✨ then✨ hardened✨ his✨ heart✨ also✨ at✨ this✨ time✨. And✨ so✨ he✨ refused✨ again✨ to✨ let✨ the✨ people✨ go✨ out✨, leave✨ from✨ there✨."
+    }
+  ]
+}

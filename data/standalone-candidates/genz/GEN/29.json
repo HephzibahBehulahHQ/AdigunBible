@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 29,
+  "mode": "genz",
+  "source": "owned AdigunBible mix and contextual glosses",
+  "sourceMixSha256": "329a53b220f66e79287afcf001202457661cbb11d7f74a3202ccadc3179242f2",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-pending-review",
+  "reviewIssues": [
+    "Check Scripture meaning against bible.zip, single-language voice, unmatched glosses, and every emoji before approval."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Jacob✨ then✨ moved✨ on✨ on✨ the✨ the✨ road✨, onward✨ on✨ his✨ journey✨, on✨ his✨ way✨. He✨ traveled✨ on✨ until✨ he✨ arrived✨, arrived✨, he✨ arrived✨ in✨ the✨ land✨ of✨ the✨ people✨ of✨ the✨ east✨, the✨ people✨ of✨ the✨ east✨, the✨ people✨ in✨ the✨ east✨. That✨ place✨ was✨ where✨ he✨ arrived✨, in✨ the✨ east✨."
+    },
+    {
+      "number": 2,
+      "text": "Jacob✨ then✨ looked✨ and✨ there✨ it✨ was✨, a✨ well✨, a✨ well✨ in✨ the✨ field✨. Look✨, three✨ flocks✨ of✨ sheep✨ were✨ lying✨ beside✨ it✨. That✨ well✨ was✨ where✨ they✨ watered✨ them✨, where✨ those✨ flocks✨ drank✨ from✨ that✨ well✨. A✨ large✨ stone✨, a✨ large✨ stone✨, covered✨ the✨ mouth✨ of✨ the✨ well✨.",
+      "unmatchedGlosses": [
+        {
+          "phrase": "be’er",
+          "language": "he"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "text": "All✨ the✨ flocks✨ used✨ to✨ gather✨ there✨. Then✨ they✨ would✨ roll✨ it✨ away✨, the✨ stone✨, from✨ the✨ mouth✨ of✨ the✨ well✨, from✨ the✨ well✨ opening✨, away✨ from✨ the✨ well✨ opening✨. They✨ would✨ water✨ them✨, give✨ the✨ sheep✨ water✨ to✨ drink✨. After✨ that✨ they✨ would✨ put✨ it✨ back✨, the✨ stone✨, in✨ its✨ place✨, where✨ it✨ belonged✨ over✨ the✨ well✨, in✨ its✨ place✨."
+    },
+    {
+      "number": 4,
+      "text": "Jacob✨ asked✨ them✨, “My✨ brothers✨, my✨ brothers✨, where✨ are✨ you✨ from✨? Where✨ are✨ you✨ from✨, where✨ have✨ you✨ come✨ from✨?” They✨ then✨ answered✨, “We’re✨ from✨ Haran✨, from✨ Haran✨.” That✨ was✨ their✨ answer✨, their✨ answer✨: from✨ Haran✨. They✨ were✨ from✨ Haran✨, from✨ there✨, from✨ there✨."
+    },
+    {
+      "number": 5,
+      "text": "Jacob✨ asked✨ them✨, “Do✨ you✨ know✨ Laban✨, son✨ of✨ Nahor✨?” Did✨ they✨ know✨ him✨ know✨ him✨ know✨ him✨? Laban✨ was✨ Nahor’s✨ son✨, Nahor’s✨ child✨. They✨ then✨ answered✨, “We✨ know✨ him✨. We✨ know✨ him✨, we✨ know✨ him✨, we✨ know✨ him✨.” That✨ reply✨, their✨ answer✨, was✨ yes✨ to✨ his✨ question✨."
+    },
+    {
+      "number": 6,
+      "text": "Jacob✨ asked✨ them✨, “Is✨ he✨ doing✨ well✨? Is✨ he✨ well✨, Is✨ he✨ doing✨ well✨?” They✨ told✨ him✨, “He✨ is✨ well✨. He’s✨ doing✨ well✨, he’s✨ doing✨ fine✨. And✨ look✨, Rachel✨, his✨ daughter✨, his✨ daughter✨, his✨ daughter✨, is✨ coming✨ with✨ the✨ sheep✨. She’s✨ coming✨ with✨ the✨ flock✨, the✨ sheep✨, with✨ them✨.”"
+    },
+    {
+      "number": 7,
+      "text": "Jacob✨ then✨ said✨, “Look✨, it’s✨ still✨ broad✨ daylight✨, bright✨ daytime✨, the✨ day✨ is✨ still✨ going✨. It’s✨ not✨ yet✨ time✨ to✨ gather✨ the✨ flock✨, to✨ gather✨ the✨ livestock✨, the✨ livestock✨. Water✨ them✨, the✨ sheep✨, the✨ sheep✨, let✨ them✨ drink✨ water✨. Then✨ go✨ on✨ and✨ let✨ them✨ graze✨, let✨ them✨ eat✨ grass✨.”"
+    },
+    {
+      "number": 8,
+      "text": "They✨ answered✨ him✨, “We✨ can’t✨ until✨ all✨ the✨ flocks✨, all✨ the✨ flocks✨, have✨ gathered✨, are✨ gathered✨. Then✨ they✨ will✨ roll✨ it✨ away✨, the✨ stone✨, from✨ the✨ well✨ opening✨, away✨ from✨ the✨ well✨ opening✨. Once✨ the✨ mouth✨ of✨ the✨ well✨ is✨ open✨, only✨ then✨ can✨ we✨ water✨ the✨ sheep✨, give✨ the✨ sheep✨, the✨ sheep✨, water✨.”"
+    },
+    {
+      "number": 9,
+      "text": "Jacob✨ was✨ still✨ talking✨ with✨ them✨, with✨ them✨. In✨ the✨ middle✨ of✨ those✨ words✨, Rachel✨ arrived✨, arrived✨, she✨ arrived✨ with✨ her✨ flock✨ from✨ her✨ father✨. Those✨ sheep✨, the✨ sheep✨ of✨ her✨ father✨, the✨ sheep✨ of✨ her✨ father✨, were✨ the✨ ones✨ she✨ looked✨ after✨. She✨ was✨ their✨ shepherd✨, a✨ shepherdess✨, the✨ shepherdess✨ shepherdess✨."
+    },
+    {
+      "number": 10,
+      "text": "Jacob✨ then✨ saw✨ Rachel✨, the✨ daughter✨ of✨ Laban✨, the✨ brother✨ of✨ his✨ mother✨. He✨ saw✨ Laban’s✨ sheep✨ too✨, the✨ sheep✨ of✨ his✨ mother’s✨ brother✨. Jacob✨ stepped✨ closer✨, approached✨, and✨ rolled✨ it✨ away✨, that✨ stone✨ from✨ the✨ well✨ opening✨, away✨ from✨ the✨ mouth✨ of✨ the✨ well✨. He✨ watered✨ them✨, watered✨ the✨ flock✨, that✨ flock✨ of✨ his✨ uncle✨ Laban✨."
+    },
+    {
+      "number": 11,
+      "text": "Jacob✨ then✨ kissed✨ Rachel✨, gave✨ her✨ a✨ kiss✨, a✨ kiss✨, an✨ kiss✨. Then✨ he✨ raised✨ his✨ voice✨, his✨ voice✨, his✨ voice✨, aloud✨. He✨ then✨ cried✨, he✨ wept✨, wept✨, he✨ wept✨. Jacob✨ cried✨ out✨, with✨ his✨ voice✨ lifted✨, aloud✨, with✨ weeping✨."
+    },
+    {
+      "number": 12,
+      "text": "Jacob✨ then✨ told✨ Rachel✨ he✨ was✨ related✨ to✨ her✨ father✨, related✨ to✨ her✨ father✨, a✨ relative✨ of✨ her✨ father✨, her✨ father✨. He✨ told✨ her✨ he✨ was✨ Rebekah’s✨ child✨, Rebekah’s✨ son✨, the✨ son✨ of✨ Rebekah✨, her✨ child✨. Rachel✨ ran✨ and✨ told✨ him✨, ran✨, ran✨ to✨ her✨ father✨, and✨ said✨ it✨ to✨ her✨ father✨, to✨ her✨ father✨."
+    },
+    {
+      "number": 13,
+      "text": "Laban✨ heard✨ the✨ news✨ about✨ Jacob✨, the✨ son✨ of✨ his✨ sister✨. When✨ that✨ news✨ reached✨ him✨, he✨ ran✨ to✨ meet✨ him✨, sprinted✨ over✨. He✨ hugged✨ him✨, embraced✨ him✨, that✨ embrace✨, then✨ kissed✨ him✨, kissed✨ him✨, with✨ a✨ kiss✨. Laban✨ brought✨ him✨ home✨, into✨ his✨ house✨, his✨ home✨. Jacob✨ told✨ Laban✨ the✨ whole✨ story✨, all✨ these✨ things✨."
+    },
+    {
+      "number": 14,
+      "text": "Laban✨ then✨ told✨ him✨, “It’s✨ true✨. You’re✨ my✨ bone✨ and✨ my✨ flesh✨, my✨ bone✨, my✨ flesh✨, my✨ own✨ flesh✨ and✨ blood✨.” Jacob✨ then✨ stayed✨ with✨ him✨, with✨ him✨, a✨ whole✨ month✨, one✨ month✨. He✨ lived✨ there✨ with✨ Laban✨ for✨ that✨ month✨, one✨ month✨, there✨ in✨ his✨ house✨."
+    },
+    {
+      "number": 15,
+      "text": "Laban✨ asked✨ him✨, “Because✨ we’re✨ family✨, because✨ you’re✨ my✨ kinsman✨, my✨ relative✨, you✨ suppose✨ work✨ for✨ free✨? Work✨ for✨ nothing✨? Tell✨ me✨, Tell✨ me✨, what✨ wages✨, what✨ pay✨, what✨ wages✨ should✨ you✨ get✨ for✨ the✨ work✨? What✨ should✨ I✨ pay✨ you✨ for✨ doing✨ the✨ work✨ work✨ for✨ me✨, here✨ with✨ your✨ relative✨?”"
+    },
+    {
+      "number": 16,
+      "text": "Laban✨ had✨ two✨ daughters✨, two✨ daughters✨, two✨ daughters✨, two✨ daughters✨. The✨ older✨ one✨ was✨ Leah✨, the✨ older✨ one✨, the✨ elder✨, the✨ older✨ sibling✨. Leah✨ was✨ her✨ name✨, her✨ name✨, her✨ name✨. And✨ the✨ younger✨ one✨ was✨ Rachel✨, the✨ younger✨ one✨, the✨ younger✨ one✨, the✨ younger✨ sibling✨. Rachel✨ was✨ her✨ name✨."
+    },
+    {
+      "number": 17,
+      "text": "Leah✨ had✨ tender✨ eyes✨, tender✨ eyes✨, gentle✨ eyes✨, gentle✨ eyes✨. That’s✨ how✨ her✨ eyes✨ were✨, gentle✨, gentle✨. Rachel✨ was✨ very✨ beautiful✨, lovely✨ in✨ form✨, beautiful✨ in✨ form✨, beautiful✨ in✨ appearance✨. She✨ was✨ lovely✨ to✨ look✨ at✨, lovely✨ in✨ appearance✨. Her✨ appearance✨, her✨ looks✨, was✨ lovely✨ to✨ look✨ at✨."
+    },
+    {
+      "number": 18,
+      "text": "Jacob✨ was✨ in✨ love✨ with✨ her✨, Rachel✨. He✨ felt✨ love✨, love✨, love✨ for✨ her✨. So✨ he✨ then✨ told✨ him✨, “I✨ will✨ work✨ for✨ you✨ seven✨ years✨, seven✨ years✨, seven✨ years✨ for✨ Rachel✨, your✨ daughter✨, your✨ daughter✨, for✨ Rachel✨. I✨ will✨ serve✨ for✨ your✨ younger✨ one✨, your✨ younger✨ child✨, your✨ younger✨ daughter✨.”"
+    },
+    {
+      "number": 19,
+      "text": "Laban✨ answered✨ him✨, “Better✨ I✨ give✨ her✨ to✨ you✨, to✨ you✨, to✨ you✨, than✨ to✨ another✨ man✨, than✨ to✨ another✨ man✨, another✨ man✨. Stay✨ with✨ me✨, with✨ me✨, with✨ me✨.” So✨ Laban’s✨ reply✨, his✨ answer✨, was✨ that✨ would✨ prefer✨ give✨ Rachel✨ to✨ Jacob✨, and✨ Jacob✨ could✨ stay✨."
+    },
+    {
+      "number": 20,
+      "text": "Jacob✨ then✨ worked✨ seven✨ years✨, seven✨ years✨, seven✨ years✨ for✨ Rachel✨. And✨ to✨ him✨, those✨ years✨ seemed✨ like✨ a✨ few✨ days✨, a✨ few✨ days✨, a✨ few✨ days✨. He✨ loved✨ her✨ that✨ much✨. Because✨ of✨ love✨, for✨ the✨ love✨, the✨ love✨ he✨ had✨ for✨ her✨, that✨ stretch✨ of✨ work✨ felt✨ short✨ to✨ him✨."
+    },
+    {
+      "number": 21,
+      "text": "Jacob✨ then✨ told✨ Laban✨, “Give✨ me✨ my✨ wife✨, my✨ wife✨, my✨ wife✨. The✨ days✨ I✨ have✨ worked✨ are✨ complete✨. My✨ days✨ of✨ work✨ are✨ finished✨, the✨ time✨ I✨ owed✨ is✨ over✨, it✨ is✨ complete✨. Let✨ me✨ be✨ with✨ her✨ as✨ her✨ husband✨, as✨ her✨ husband✨. Let✨ me✨ go✨ in✨ to✨ her✨, the✨ one✨ I’m✨ to✨ marry✨, now✨ that✨ my✨ service✨ is✨ done✨.”"
+    },
+    {
+      "number": 22,
+      "text": "Laban✨ then✨ gathered✨ all✨ the✨ men✨, all✨ the✨ men✨, of✨ that✨ place✨. He✨ called✨ them✨ together✨, from✨ that✨ place✨, from✨ that✨ place✨. With✨ all✨ the✨ men✨ there✨, Laban✨ then✨ put✨ on✨ a✨ feast✨, an✨ feast✨, a✨ feast✨. He✨ prepared✨ it✨ for✨ everyone✨, the✨ people✨ of✨ the✨ place✨ gathered✨ there✨.",
+      "unmatchedGlosses": [
+        {
+          "phrase": "maqom",
+          "language": "he"
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "text": "When✨ evening✨ came✨, in✨ the✨ evening✨, at✨ evening✨, Laban✨ then✨ took✨ Leah✨, his✨ daughter✨, his✨ daughter✨, and✨ brought✨ her✨ to✨ Jacob✨, to✨ Jacob✨. It✨ was✨ Leah✨ he✨ brought✨ to✨ him✨ that✨ night✨, that✨ evening✨. Jacob✨ then✨ slept✨ with✨ her✨, he✨ went✨ in✨ to✨ her✨, slept✨ with✨ her✨."
+    },
+    {
+      "number": 24,
+      "text": "Laban✨ then✨ gave✨ Zilpah✨ to✨ Leah✨, his✨ daughter✨, his✨ daughter✨, his✨ daughter✨. Zilpah✨ was✨ his✨ own✨ maid✨, his✨ maidservant✨, his✨ maid✨, his✨ maidservant✨. He✨ gave✨ her✨ to✨ Leah✨ as✨ a✨ maidservant✨, as✨ a✨ servant✨. Zilpah✨ then✨ became✨ the✨ maidservant✨ of✨ Leah✨, for✨ Leah✨, working✨ for✨ her✨."
+    },
+    {
+      "number": 25,
+      "text": "In✨ the✨ morning✨, in✨ the✨ morning✨, hold✨ up✨. It✨ was✨ Leah✨. Jacob✨ then✨ asked✨ Laban✨, “What✨ is✨ this✨ you✨ have✨ done✨ to✨ me✨? What✨ have✨ you✨ done✨ to✨ me✨? I✨ worked✨ for✨ you✨, I✨ did✨ that✨ service✨ for✨ Rachel✨, for✨ Rachel✨. So✨ why✨ you✨ went✨ and✨ deceived✨ me✨? Why✨ did✨ you✨ deceive✨ me✨, why✨ that✨ deception✨, that✨ trickery✨?” That✨ was✨ the✨ question✨ he✨ put✨ to✨ Laban✨."
+    },
+    {
+      "number": 26,
+      "text": "Laban✨ then✨ answered✨, “We✨ don’t✨ do✨ that✨ where✨ we✨ live✨, in✨ our✨ land✨, in✨ our✨ place✨. You✨ can’t✨ give✨ the✨ younger✨ one✨, the✨ younger✨ sibling✨, the✨ younger✨ one✨, before✨ the✨ firstborn✨. The✨ firstborn✨, the✨ firstborn✨, is✨ supposed✨ to✨ go✨ first✨. That’s✨ the✨ way✨ in✨ our✨ land✨, in✨ our✨ land✨, here✨.”"
+    },
+    {
+      "number": 27,
+      "text": "“Finish✨ her✨ week✨, her✨ week✨, her✨ wedding✨ week✨. Then✨ we✨ will✨ give✨ you✨ this✨ one✨ too✨, this✨ one✨ too✨, this✨ one✨ as✨ well✨. In✨ return✨ you✨ will✨ work✨ for✨ me✨, in✨ return✨ for✨ your✨ service✨, for✨ the✨ service✨ you’ll✨ do✨ with✨ me✨, with✨ me✨, for✨ another✨ seven✨ years✨. Another✨ seven✨ years✨, another✨ seven✨ years✨, additional✨ years✨.”"
+    },
+    {
+      "number": 28,
+      "text": "Jacob✨ did✨ it✨, did✨ it✨, he✨ did✨ so✨. He✨ then✨ finished✨ her✨ week✨, the✨ wedding✨ week✨, her✨ wedding✨ week✨. Then✨ Laban✨ gave✨ him✨ Rachel✨, his✨ daughter✨, his✨ daughter✨, his✨ daughter✨, as✨ an✨ wife✨, as✨ his✨ wife✨. Rachel✨ then✨ became✨ his✨ wife✨ too✨, and✨ Jacob✨ received✨ Rachel✨ from✨ Laban✨."
+    },
+    {
+      "number": 29,
+      "text": "Laban✨ then✨ gave✨ Bilhah✨ to✨ Rachel✨, his✨ daughter✨, his✨ daughter✨, his✨ daughter✨. Bilhah✨ was✨ his✨ maid✨, his✨ maidservant✨, his✨ maidservant✨. Laban✨ gave✨ her✨ to✨ Rachel✨ as✨ a✨ servant✨, as✨ a✨ servant✨. Bilhah✨ then✨ became✨ the✨ maidservant✨ of✨ Rachel✨, her✨ maidservant✨, serving✨ her✨ for✨ her✨."
+    },
+    {
+      "number": 30,
+      "text": "Jacob✨ then✨ slept✨ with✨ Rachel✨ too✨. He✨ loved✨ Rachel✨ more✨ than✨ Leah✨, more✨ than✨ Leah✨. His✨ love✨ for✨ Rachel✨, his✨ love✨ for✨ her✨, was✨ greater✨. He✨ then✨ worked✨ for✨ Laban✨ another✨ seven✨ years✨, another✨ seven✨ years✨, seven✨ additional✨ years✨. That✨ service✨, that✨ work✨ he✨ did✨ for✨ him✨, stretched✨ for✨ him✨ over✨ those✨ extra✨ years✨, those✨ years✨."
+    },
+    {
+      "number": 31,
+      "text": "The✨ LORD🙏 then✨ saw✨ that✨ Leah✨ was✨ unloved✨, unloved✨. He✨ saw✨ her✨ being✨ unloved✨ and✨ then✨ opened✨ her✨ womb✨, her✨ womb✨. He✨ opened✨ her✨ womb✨, making✨ it✨ possible✨ for✨ Leah✨ to✨ conceive✨, conceive✨. Rachel✨ couldn’t✨ have✨ children✨, remained✨ childless✨, didn’t✨ conceive✨. She✨ remained✨ barren✨."
+    },
+    {
+      "number": 32,
+      "text": "Leah✨ then✨ conceived✨ and✨ gave✨ birth✨, a✨ son✨, an✨ son✨. She✨ named✨ him✨ Reuben✨, gave✨ him✨ the✨ name✨ Reuben✨. She✨ said✨, “The✨ LORD🙏 has✨ seen✨ my✨ affliction✨, my✨ distress✨, my✨ misery✨. Now✨ my✨ husband✨ will✨ love✨ me✨, love✨ me✨.”"
+    },
+    {
+      "number": 33,
+      "text": "Leah✨ conceived✨ again✨ and✨ gave✨ birth✨ to✨ another✨ child✨, a✨ son✨, an✨ son✨. She✨ said✨, “The✨ LORD🙏 has✨ heard✨ that✨ I✨ was✨ unloved✨, that✨ I’m✨ unloved✨, that✨ I’m✨ unloved✨. That’s✨ why✨ he✨ gave✨ me✨ this✨ son✨ too✨, this✨ child✨ as✨ well✨.” She✨ named✨ him✨ Simeon✨, gave✨ him✨ the✨ name✨ Simeon✨, his✨ name✨ from✨ then✨ on✨."
+    },
+    {
+      "number": 34,
+      "text": "Leah✨ conceived✨ again✨ and✨ gave✨ birth✨ to✨ a✨ son✨, an✨ son✨. She✨ said✨, “this✨ time✨, this✨ time✨, my✨ husband✨ will✨ be✨ joined✨ to✨ me✨, join✨ himself✨ to✨ me✨, will✨ join✨ himself✨ to✨ me✨. I’ve✨ borne✨ him✨ three✨ sons✨, three✨ sons✨, three✨ sons✨, for✨ him✨.” So✨ the✨ boy✨ was✨ named✨ Levi✨, that✨ was✨ his✨ name✨."
+    },
+    {
+      "number": 35,
+      "text": "Leah✨ conceived✨ again✨ and✨ gave✨ birth✨ to✨ another✨ child✨, a✨ son✨, an✨ son✨. “This✨ time✨ I’ll✨ praise✨ the✨ LORD🙏, praise✨ the✨ LORD🙏, praise✨ the✨ LORD🙏,” she✨ said✨. So✨ she✨ named✨ him✨ Judah✨, gave✨ him✨ the✨ name✨ Judah✨, his✨ name✨. Then✨ she✨ stopped✨ bearing✨ children✨, stopped✨ bearing✨ children✨, she✨ stopped✨ giving✨ birth✨, after✨ that✨."
+    }
+  ]
+}

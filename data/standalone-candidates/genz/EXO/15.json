@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 15,
+  "mode": "genz",
+  "source": "owned AdigunBible mix and contextual glosses",
+  "sourceMixSha256": "dc4c556c24ac4e7bf6509d4fd808fd5d0de09e6bfd13af05d590bf878790fe0f",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-pending-review",
+  "reviewIssues": [
+    "Check Scripture meaning against bible.zip, single-language voice, unmatched glosses, and every emoji before approval."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Then✨ Moses✨ and✨ the✨ Israelites✨ sang✨ this✨ song✨ to✨ the✨ LORD🙏: “I✨ will✨ sing✨ for✨ the✨ LORD🙏, because✨ he✨ triumphed✨ gloriously✨ with✨ glory✨. He✨ hurled✨ the✨ horse✨ and✨ its✨ rider✨ into✨ the✨ sea✨.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "Adonai",
+          "language": "he"
+        },
+        {
+          "phrase": "àti",
+          "language": "yo"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "text": "“The✨ LORD🙏 He✨ is✨ my✨ strength✨ and✨ my✨ song✨. He✨ is✨ the✨ one✨ who✨ became✨ my✨ salvation✨. He✨ is✨ my✨ God🙏; I✨ will✨ prepare✨ a✨ place✨ for✨ him✨ to✨ live✨. is✨ God🙏 of✨ my✨ father✨, and✨ I✨ will✨ exalt✨ him✨.”"
+    },
+    {
+      "number": 3,
+      "text": "“The✨ LORD🙏 is✨ an✨ man✨ of✨ war✨. He✨ is✨ the✨ one✨ who✨ does✨ the✨ fighting✨, who✨ stands✨ in✨ the✨ battle✨. This✨ is✨ how✨ we✨ call✨ him✨ by✨ name✨: The✨ LORD🙏 is✨ his✨ name✨.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "Adonai",
+          "language": "he"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "text": "“The✨ chariots✨ of✨ Pharaoh✨ and✨ his✨ army✨—they✨ are✨ the✨ ones✨ that✨ he✨ hurled✨ straight✨ into✨ the✨ sea✨. His✨ chosen✨ officers✨ sank✨ under✨ the✨ water✨ in✨ the✨ Red✨ Sea✨. They✨ drowned✨ there✨.”"
+    },
+    {
+      "number": 5,
+      "text": "“The✨ depths✨ covered✨ them✨, deep✨ inside✨ the✨ waters✨. They✨ went✨ down✨; deeper✨ still✨ they✨ sank✨ down✨ all✨ the✨ way✨ to✨ the✨ depths✨ like✨ a✨ stone✨ that✨ drops✨ down✨.”"
+    },
+    {
+      "number": 6,
+      "text": "“Your✨ right✨ hand✨, LORD🙏, showed✨ its✨ power✨ in✨ glory✨. It✨ was✨ your✨ right✨ hand✨ itself✨, LORD🙏, that✨ shattered✨ the✨ enemy✨ in✨ pieces✨. It✨ broke✨ them✨ apart✨ completely✨ altogether✨.”"
+    },
+    {
+      "number": 7,
+      "text": "“It✨ was✨ through✨ your✨ majesty✨ and✨ overwhelming✨ greatness✨ that✨ you✨ brought✨ down✨ the✨ ones✨ who✨ rose✨ up✨ against✨ you✨. You✨ sent✨ your✨ wrath✨ out✨ toward✨ them✨, and✨ it✨ consumed✨ them✨ like✨ stubble✨ in✨ a✨ fire✨.”"
+    },
+    {
+      "number": 8,
+      "text": "“It✨ was✨ when✨ the✨ blast✨ of✨ breath✨ came✨ from✨ your✨ nostrils✨ that✨ the✨ waters✨ gathered✨ together✨. The✨ floods✨ stood✨ standing✨ tall✨ like✨ a✨ mound✨. The✨ depths✨ congealed✨ within✨ the✨ heart✨ of✨ the✨ sea✨.”"
+    },
+    {
+      "number": 9,
+      "text": "“The✨ enemy✨ boasted✨ aloud✨, ‘I✨ will✨ pursue✨ after✨ dem✨ and✨ I✨ will✨ overtake✨ them✨. I✨ will✨ divide✨ the✨ spoils✨ into✨ shares✨ in✨ shares✨. My✨ appetite✨ will✨ be✨ satisfied✨ over✨ them✨. I✨ will✨ draw✨ my✨ sword✨ out✨, and✨ my✨ hand✨ will✨ destroy✨ them✨ completely✨.’”"
+    },
+    {
+      "number": 10,
+      "text": "“You✨ blew✨ with✨ your✨ wind✨, and✨ the✨ sea✨ covered✨ them✨ completely✨. They✨ sank✨ like✨ lead✨, down✨ into✨ the✨ waters✨ mighty✨. It✨ was✨ water✨ full✨ of✨ power✨.”"
+    },
+    {
+      "number": 11,
+      "text": "“Who✨ is✨ like✨ you✨, LORD🙏, among✨ the✨ gods✨ in✨ question✨? Who✨ can✨ compare✨ to✨ you✨ in✨ the✨ glory✨ of✨ your✨ holiness✨? It✨ is✨ you✨ who✨ we✨ give✨ praise✨ full✨ of✨ awe✨, who✨ does✨ wonders✨.”"
+    },
+    {
+      "number": 12,
+      "text": "“You✨ stretched✨ your✨ right✨ hand✨ out✨ outward✨. Then✨ the✨ earth✨ is✨ what✨ swallowed✨ them✨ whole✨. The✨ ground✨ took✨ them✨ down✨, into✨ its✨ belly✨, deep✨ inside✨.”"
+    },
+    {
+      "number": 13,
+      "text": "“It✨ was✨ with✨ your✨ steadfast✨ mercy✨ that✨ you✨ led✨ out✨ the✨ people✨ whom✨ you✨ redeemed✨. You✨ guided✨ them✨ with✨ your✨ strength✨ on✨ as✨ far✨ as✨ your✨ holy✨ dwelling✨, home✨ for✨ you✨. That✨ was✨ where✨ you✨ led✨ them✨.”"
+    },
+    {
+      "number": 14,
+      "text": "“They✨ will✨ hear✨ about✨ it✨, those✨ peoples✨, and✨ they✨ will✨ be✨ afraid✨. It✨ is✨ anguish✨ that✨ will✨ grip✨ them✨, the✨ inhabitants✨ of✨ Philistia✨. The✨ anguish✨ will✨ grip✨ them✨ tight✨ there✨, deeply✨, with✨ great✨ intensity✨.”"
+    },
+    {
+      "number": 15,
+      "text": "“Then✨ the✨ chiefs✨ of✨ Edom✨ will✨ be✨ dismayed✨ with✨ alarm✨. The✨ mighty✨ men✨ of✨ Moab✨ are✨ the✨ ones✨ who✨ will✨ tremble✨, seized✨ by✨ trembling✨. They✨ will✨ melt✨ away✨, all✨ the✨ inhabitants✨ of✨ Canaan✨, without✨ exception✨.”"
+    },
+    {
+      "number": 16,
+      "text": "“Terror✨ and✨ dread✨ will✨ fall✨ upon✨ them✨. It✨ is✨ by✨ the✨ greatness✨ of✨ your✨ arm✨ that✨ they✨ will✨ stay✨ motionless✨, like✨ an✨ stone✨, until✨ your✨ people✨ pass✨ over✨, LORD🙏—until✨ the✨ people✨ will✨ pass✨ over✨ past✨, the✨ ones✨ you✨ acquired✨.”"
+    },
+    {
+      "number": 17,
+      "text": "“You✨ will✨ bring✨ them✨ in✨ into✨ the✨ land✨ and✨ plant✨ them✨ on✨ the✨ mountain✨ of✨ your✨ inheritance✨. That✨ is✨ where✨, LORD🙏, in✨ the✨ place✨ you✨ prepared✨ for✨ yourself✨ to✨ live✨. It✨ was✨ your✨ hands✨ that✨ set✨ the✨ sanctuary✨ firmly✨ in✨ place✨, LORD🙏.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "Adonai",
+          "language": "he"
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "text": "“The✨ LORD🙏 will✨ reign✨ forever✨—there✨ is✨ no✨ end✨ to✨ his✨ reign✨. He✨ is✨ the✨ one✨ who✨ will✨ remain✨ as✨ king✨ forever✨; it✨ will✨ never✨ end✨, never✨ ever✨.”"
+    },
+    {
+      "number": 19,
+      "text": "For✨ this✨ is✨ what✨ happened✨ the✨ horse✨ of✨ Pharaoh✨ went✨ in✨ with✨ his✨ chariots✨ and✨ his✨ horsemen✨, in✨ into✨ the✨ sea✨. The✨ LORD🙏 brought✨ the✨ waters✨ back✨ over✨ them✨. But✨ the✨ Israelites✨ walked✨ in✨ the✨ sea✨ on✨ dry✨ ground✨."
+    },
+    {
+      "number": 20,
+      "text": "Miriam✨, the✨ prophetess✨ sister✨ of✨ Aaron✨, picked✨ up✨ a✨ tambourine✨ in✨ her✨ hand✨. All✨ the✨ women✨ were✨ the✨ ones✨ who✨ went✨ out✨ behind✨ her✨ with✨ tambourines✨, and✨ they✨ danced✨ along✨ with✨ her✨."
+    },
+    {
+      "number": 21,
+      "text": "Miriam✨ answered✨ them✨ with✨ this✨ song✨: “Sing✨, all✨ of✨ you✨ to✨ the✨ LORD🙏 because✨ he✨ triumphed✨ gloriously✨ with✨ glory✨. He✨ hurled✨ the✨ horse✨ and✨ its✨ rider✨ into✨ the✨ sea✨.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "mit",
+          "language": "de"
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "text": "Then✨ Moses✨ led✨ Israel✨ away✨ from✨ the✨ Red✨ Sea✨. They✨ went✨ onward✨ into✨ the✨ wilderness✨ of✨ Shur✨. For✨ three✨ days✨ they✨ walked✨ through✨ the✨ wilderness✨ there✨, but✨ dem✨ did✨ not✨ find✨ any✨ water✨."
+    },
+    {
+      "number": 23,
+      "text": "When✨ they✨ reached✨ Marah✨, they✨ could✨ not✨ drink✨ the✨ waters✨ there✨, at✨ Marah✨. It✨ was✨ because✨ the✨ water✨ was✨ so✨ bitter✨. That✨ is✨ why✨ the✨ name✨ of✨ the✨ place✨ is✨ Marah✨, because✨ of✨ its✨ bitterness✨."
+    },
+    {
+      "number": 24,
+      "text": "The✨ people✨ grumbled✨ against✨ Moses✨, in✨ complaint✨. They✨ turned✨ to✨ him✨ and✨ asked✨ him✨ aloud✨ for✨ water✨ to✨ drink✨: “What✨ are✨ we✨ going✨ to✨ drink✨ here✨?”"
+    },
+    {
+      "number": 25,
+      "text": "Moses✨ cried✨ out✨ to✨ the✨ LORD🙏. the✨ LORD🙏 showed✨ him✨ an✨ tree✨. He✨ threw✨ it✨ in✨ into✨ the✨ waters✨, and✨ the✨ water✨ became✨ sweet✨. there✨, he✨ established✨ a✨ statute✨ and✨ a✨ ordinance✨ for✨ them✨, and✨ there✨ he✨ tested✨ them✨."
+    },
+    {
+      "number": 26,
+      "text": "He✨ said✨, “If✨ you✨ listen✨ closely✨ to✨ the✨ voice✨ of✨ the✨ LORD🙏 your✨ God🙏, and✨ you✨ do✨ what✨ is✨ right✨ in✨ his✨ sight✨, if✨ you✨ listen✨ closely✨ to✨ his✨ commands✨ and✨ you✨ keep✨ every✨ one✨ of✨ his✨ statutes✨, I✨ will✨ put✨ none✨ of✨ those✨ diseases✨ to✨ you✨ that✨ I✨ brought✨ upon✨ the✨ Egyptians✨. For✨ I✨ am✨ the✨ LORD🙏, who✨ heals✨ you✨.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "Adonai",
+          "language": "he"
+        },
+        {
+          "phrase": "àti",
+          "language": "yo"
+        },
+        {
+          "phrase": "auf",
+          "language": "de"
+        }
+      ]
+    },
+    {
+      "number": 27,
+      "text": "They✨ reached✨ Elim✨, where✨ they✨ found✨ twelve✨ wells✨ with✨ water✨ and✨ also✨ seventy✨ date✨ palms✨ there✨. That✨ is✨ where✨ indeed✨ they✨ camped✨, right✨ beside✨ the✨ water✨.",
+      "unmatchedGlosses": [
+        {
+          "phrase": "mayim",
+          "language": "he"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 29,
+  "mode": "genz",
+  "source": "owned AdigunBible mix and contextual glosses",
+  "sourceMixSha256": "24c3e6468faaa131323a544392bac369519b0a56ec7025775aa44136fedee606",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-pending-review",
+  "reviewIssues": [
+    "Check Scripture meaning against bible.zip, single-language voice, unmatched glosses, and every emoji before approval."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "“For✨ their✨ consecration✨, this✨ is✨ how✨ you✨ will✨ consecrate✨ Aaron✨ and✨ his✨ sons✨ for✨ my✨ priestly✨ service✨. bring✨ one✨ unblemished✨ young✨ bull✨, a✨ bull✨, and✨ two✨ rams✨ without✨ blemish✨, rams✨ both✨ spotless✨. That✨ is✨ the✨ lineup✨.”"
+    },
+    {
+      "number": 2,
+      "text": "“For✨ the✨ bread✨, make✨ it✨ without✨ yeast✨: bread✨ unleavened✨, cakes✨ mixed✨ with✨ oil✨, and✨ thin✨ wafers✨ brushed✨ with✨ oil✨. fine✨ wheat✨ flour✨ is✨ what✨ you✨ use✨ the✨ flour✨ must✨ be✨; fine✨ wheat✨ flour✨ for✨ everything✨. Every✨ piece✨ stays✨ unleavened✨.”"
+    },
+    {
+      "number": 3,
+      "text": "“Stack✨ the✨ bread✨ in✨ one✨ basket✨ only✨, the✨ basket✨. Then✨ bring✨ it✨ along✨ with✨ the✨ bull✨ and✨ two✨ rams✨; basket✨ bull✨ and✨ rams✨ together✨. All✨ of✨ it✨ comes✨ together✨.”"
+    },
+    {
+      "number": 4,
+      "text": "“bring✨ them✨ here✨: Aaron✨ and✨ his✨ sons✨ to✨ the✨ entrance✨ of✨ the✨ tent✨ of✨ meeting✨. Right✨ there✨, wash✨ them✨ with✨ water✨; at✨ the✨ tent✨ entrance✨ the✨ washing✨ happens✨.”"
+    },
+    {
+      "number": 5,
+      "text": "“bring✨ all✨ the✨ garments✨, the✨ garments✨, and✨ dress✨ Aaron✨: start✨ with✨ the✨ coat✨, then✨ the✨ robe✨ of✨ the✨ ephod✨, the✨ ephod✨ itself✨, and✨ the✨ breastplate✨. dress✨ him✨ in✨ the✨ garments✨; tie✨ the✨ woven✨ waistband✨ securely✨ around✨ the✨ ephod✨.”"
+    },
+    {
+      "number": 6,
+      "text": "“Now✨ put✨ the✨ turban✨ on✨ his✨ head✨: the✨ turban✨ goes✨ on✨ his✨ head✨. put✨ the✨ holy✨ crown✨ on✨ top✨; the✨ crown✨ belongs✨ on✨ that✨ turban✨, on✨ top✨ of✨ the✨ turban✨.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "mitznefet",
+          "language": "he"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "text": "“Then✨ pour✨ oil✨ on✨ his✨ head✨: the✨ oil✨ of✨ anointing✨ goes✨ on✨ his✨ head✨. anoint✨ him✨ with✨ that✨ oil✨, anoint✨ him✨, anoint✨ with✨ this✨ oil✨.”"
+    },
+    {
+      "number": 8,
+      "text": "“bring✨ the✨ sons✨ near✨: Aaron's✨ sons✨ must✨ come✨ near✨. dress✨ them✨ in✨ garments✨, the✨ coats✨; put✨ coats✨ on✨ the✨ sons✨.”"
+    },
+    {
+      "number": 9,
+      "text": "“put✨ sashes✨ on✨ them✨: sashes✨ for✨ Aaron✨ and✨ his✨ sons✨. Then✨ caps✨ on✨ their✨ heads✨, the✨ caps✨. the✨ priesthood✨ belongs✨ to✨ them✨ perpetually✨ by✨ an✨ enduring✨ statute✨; priesthood✨ is✨ theirs✨. Consecrate✨ Aaron✨ and✨ his✨ sons✨.”"
+    },
+    {
+      "number": 10,
+      "text": "“bring✨ the✨ bull✨ before✨ the✨ entrance✨: the✨ bull✨ goes✨ to✨ the✨ entrance✨ of✨ the✨ tent✨. Aaron✨ and✨ his✨ sons✨ place✨ hands✨ on✨ the✨ bull's✨ head✨; their✨ hands✨ rest✨ on✨ the✨ bull's✨ head✨.”"
+    },
+    {
+      "number": 11,
+      "text": "“it✨ is✨ at✨ the✨ doorway✨ of✨ the✨ tent✨, the✨ entrance✨, that✨ you✨ slaughter✨ the✨ bull✨. Do✨ it✨ there✨ before✨ the✨ LORD🙏, before✨ the✨ LORD🙏, there✨ before✨ the✨ LORD🙏.”"
+    },
+    {
+      "number": 12,
+      "text": "“Take✨ the✨ bull's✨ blood✨ and✨, touch✨ with✨ your✨ finger✨, mark✨ the✨ horns✨ of✨ the✨ altar✨. a✨ little✨ blood✨ on✨ the✨ horns✨; then✨ pour✨ the✨ rest✨ at✨ the✨ base✨, the✨ base✨.”"
+    },
+    {
+      "number": 13,
+      "text": "“From✨ the✨ bull✨ take✨ fat✨ over✨ the✨ entrails✨, the✨ liver✨ covering✨, and✨ both✨ kidneys✨ with✨ their✨ fat✨. all✨ these✨ parts✨ are✨ to✨ burn✨ on✨ the✨ altar✨: fat✨ and✨ kidneys✨ on✨ the✨ altar✨, fat✨ over✨ the✨ entrails✨.”"
+    },
+    {
+      "number": 14,
+      "text": "“The✨ bull's✨ flesh✨, hide✨, and✨ dung✨? take✨ them✨ outside✨ the✨ camp✨ and✨ burn✨ them✨ there✨, burn✨ them✨ outside✨ the✨ camp✨, burn✨ outside✨ the✨ camp✨. That✨ is✨ the✨ sin✨ offering✨.”"
+    },
+    {
+      "number": 15,
+      "text": "“Next✨, take✨ one✨ ram✨. Aaron✨ and✨ his✨ sons✨ put✨ their✨ hands✨ on✨ its✨ head✨; their✨ hands✨ rest✨ together✨ on✨ that✨ ram✨, on✨ the✨ ram's✨ head✨.”"
+    },
+    {
+      "number": 16,
+      "text": "“Slaughter✨ the✨ ram✨; its✨ blood✨ must✨ be✨ sprinkled✨ all✨ around✨ the✨ altar✨. sprinkle✨ blood✨ around✨ the✨ altar✨, sprinkle✨ ram✨ blood✨ around✨ the✨ altar✨—let✨ the✨ blood✨ reach✨ every✨ side✨.”"
+    },
+    {
+      "number": 17,
+      "text": "“Cut✨ the✨ ram✨ into✨ pieces✨, then✨ wash✨ its✨ entrails✨ and✨ legs✨: the✨ entrails✨ and✨ legs✨ get✨ washed✨. place✨ them✨ with✨ the✨ pieces✨ and✨ the✨ head✨, arrange✨ the✨ pieces✨ entrails✨ legs✨ and✨ head✨.”"
+    },
+    {
+      "number": 18,
+      "text": "“The✨ whole✨ ram✨ goes✨ on✨ the✨ altar✨ as✨ an✨ burnt✨ offering✨ to✨ the✨ LORD🙏. burn✨ the✨ whole✨ ram✨ to✨ the✨ LORD🙏; the✨ whole✨ ram✨ burns✨ there✨ in✨ fire✨, and✨ its✨ aroma✨ rises✨ pleasing✨ to✨ him✨, a✨ pleasing✨ aroma✨ to✨ God🙏.”"
+    },
+    {
+      "number": 19,
+      "text": "“For✨ the✨ other✨ ram✨, Aaron✨ and✨ his✨ sons✨ must✨ lay✨ hands✨ on✨ the✨ second✨ ram✨. they✨ will✨ lay✨ hands✨ again✨: their✨ hands✨ rest✨ on✨ the✨ ram's✨ head✨.”"
+    },
+    {
+      "number": 20,
+      "text": "“Slaughter✨ that✨ ram✨; its✨ blood✨ goes✨ on✨ Aaron✨ and✨ his✨ sons✨—right✨ ear✨ right✨ thumb✨ right✨ big✨ toe✨. Touch✨ the✨ tip✨ of✨ each✨ right✨ ear✨, the✨ right✨ thumb✨, and✨ the✨ right✨ big✨ toe✨; blood✨ on✨ right✨ ear✨ hand✨ and✨ foot✨. sprinkle✨ the✨ remaining✨ blood✨ all✨ around✨ the✨ altar✨.”"
+    },
+    {
+      "number": 21,
+      "text": "“From✨ the✨ altar✨, take✨ some✨ blood✨ and✨ oil✨ of✨ anointing✨. sprinkle✨ both✨ on✨ everyone✨: Aaron✨, his✨ garments✨, his✨ sons✨, and✨ their✨ garments✨. blood✨ and✨ oil✨ on✨ them✨, sprinkle✨ blood✨ and✨ anointing✨ oil✨ on✨ the✨ garments✨—they✨ and✨ the✨ clothes✨ become✨ holy✨.”"
+    },
+    {
+      "number": 22,
+      "text": "“From✨ the✨ consecration✨ ram✨, gather✨ fat✨ and✨ fat✨ tail✨, fat✨ over✨ the✨ entrails✨, liver✨ covering✨, two✨ kidneys✨ with✨ their✨ fat✨, and✨ the✨ right✨ shoulder✨. all✨ these✨ parts✨ are✨ included✨: fat✨ tail✨ kidneys✨ and✨ shoulder✨, fat✨ tail✨ kidneys✨ right✨ shoulder✨.”"
+    },
+    {
+      "number": 23,
+      "text": "“From✨ the✨ basket✨ of✨ unleavened✨ bread✨ before✨ the✨ LORD🙏, take✨ one✨ of✨ each✨: one✨ loaf✨, one✨ oiled✨ cake✨, and✨ one✨ wafer✨. one✨ bread✨ cake✨ with✨ oil✨ joins✨ one✨ loaf✨ and✨ wafer✨ in✨ that✨ set✨.”"
+    },
+    {
+      "number": 24,
+      "text": "“Put✨ the✨ whole✨ set✨ into✨ Aaron's✨ and✨ his✨ sons✨' hands✨: Aaron✨ and✨ his✨ sons✨ receive✨ it✨ in✨ their✨ hands✨. have✨ them✨ wave✨ it✨ before✨ God🙏 as✨ the✨ wave✨ offering✨ before✨ the✨ LORD🙏, wave✨ everything✨ in✨ their✨ hands✨.”"
+    },
+    {
+      "number": 25,
+      "text": "“Then✨ take✨ it✨ from✨ their✨ hands✨ and✨ burn✨ it✨: receive✨ it✨ from✨ their✨ hands✨ and✨ burn✨ it✨ on✨ the✨ altar✨ before✨ the✨ LORD🙏. it✨ is✨ a✨ fire✨ offering✨ to✨ God🙏, an✨ burnt✨ offering✨ with✨ a✨ pleasing✨ aroma✨, take✨ from✨ hands✨ and✨ burn✨ on✨ the✨ altar✨.”"
+    },
+    {
+      "number": 26,
+      "text": "“Take✨ the✨ breast✨ of✨ the✨ ram✨ of✨ consecration✨ and✨ wave✨ the✨ breast✨ before✨ the✨ LORD🙏. wave✨ it✨ then✨ it✨ is✨ your✨ share✨: this✨ wave✨ offering✨ before✨ the✨ LORD🙏 becomes✨ your✨ portion✨, the✨ breast✨ is✨ your✨ portion✨.”"
+    },
+    {
+      "number": 27,
+      "text": "“Set✨ the✨ breast✨ of✨ the✨ wave✨ offering✨ apart✨, and✨ the✨ shoulder✨ of✨ the✨ heave✨ offering✨ too✨. wave✨ one✨ and✨ lift✨ the✨ other✨ from✨ the✨ consecration✨ ram✨ for✨ Aaron✨ and✨ his✨ sons✨; set✨ breast✨ and✨ shoulder✨ apart✨ as✨ holy✨, sanctify✨ breast✨ and✨ shoulder✨.”"
+    },
+    {
+      "number": 28,
+      "text": "“Those✨ lifted✨ portions✨ from✨ Israel's✨ peace✨ offerings✨ belong✨ to✨ Aaron✨ and✨ his✨ sons✨ by✨ a✨ lasting✨ statute✨. it✨ is✨ their✨ perpetual✨ portion✨, it✨ is✨ their✨ portion✨ forever✨, their✨ portion✨ forever✨. Israel✨ raises✨ it✨ as✨ an✨ offering✨ to✨ the✨ LORD🙏.”"
+    },
+    {
+      "number": 29,
+      "text": "“Aaron's✨ garments✨ holy✨ pass✨ from✨ him✨ to✨ his✨ sons✨ after✨ him✨. holy✨ garments✨ pass✨ to✨ sons✨; in✨ those✨ very✨ clothes✨ his✨ sons✨ will✨ be✨ anointed✨ and✨ consecrated✨, holy✨ garments✨ pass✨ to✨ sons✨.”"
+    },
+    {
+      "number": 30,
+      "text": "“The✨ son✨ who✨ takes✨ the✨ priest✨ role✨ after✨ him✨ must✨ wear✨ those✨ clothes✨ seven✨ days✨. wear✨ them✨ there✨ seven✨ days✨ as✨ he✨ enters✨ the✨ tent✨ to✨ serve✨ in✨ the✨ holy✨ place✨; the✨ son✨ wears✨ them✨ seven✨ days✨, serve✨ in✨ the✨ holy✨ place✨ seven✨ days✨.”"
+    },
+    {
+      "number": 31,
+      "text": "“The✨ ram✨ of✨ consecration✨? boil✨ the✨ meat✨ in✨ a✨ holy✨ place✨. Boil✨ its✨ meat✨ in✨ that✨ holy✨ place✨, boil✨ at✨ the✨ holy✨ place✨.”"
+    },
+    {
+      "number": 32,
+      "text": "“At✨ the✨ tent✨ entrance✨, Aaron✨ and✨ his✨ sons✨ will✨ eat✨ the✨ meat✨ there✨: the✨ meat✨ and✨ bread✨ from✨ the✨ basket✨. they✨ eat✨ meat✨ and✨ bread✨, Aaron✨ and✨ sons✨ eat✨ there✨.”"
+    },
+    {
+      "number": 33,
+      "text": "“They✨ eat✨ what✨ made✨ atonement✨ for✨ them✨ and✨ consecrates✨ them✨. an✨ outsider✨ may✨ not✨ eat✨ it✨: a✨ stranger✨ must✨ leave✨ it✨ alone✨, because✨ it✨ is✨ holy✨. a✨ stranger✨ must✨ not✨ eat✨, outsiders✨ may✨ not✨ eat✨.”"
+    },
+    {
+      "number": 34,
+      "text": "“If✨ any✨ meat✨ or✨ bread✨ is✨ left✨ at✨ morning✨, burn✨ the✨ leftover✨ and✨ do✨ not✨ eat✨ it✨. Burn✨ it✨ in✨ the✨ morning✨ and✨ do✨ not✨ eat✨, burn✨ leftovers✨ in✨ the✨ morning✨ and✨ do✨ not✨ eat✨ them✨; it✨ is✨ holy✨.”"
+    },
+    {
+      "number": 35,
+      "text": "“For✨ Aaron✨ and✨ his✨ sons✨, do✨ everything✨ I✨ commanded✨. carry✨ it✨ out✨ fully✨ for✨ seven✨ days✨: seven✨ days✨ of✨ consecration✨, consecrate✨ them✨ seven✨ days✨, do✨ all✨ that✨ was✨ commanded✨ for✨ seven✨ days✨.”"
+    },
+    {
+      "number": 36,
+      "text": "“Each✨ day✨, offer✨ a✨ bull✨ as✨ sin✨ offering✨ for✨ atonement✨. cleanse✨ the✨ altar✨ every✨ day✨ through✨ that✨ atonement✨; each✨ day✨ offer✨ for✨ atonement✨. Then✨ anoint✨ the✨ altar✨ to✨ sanctify✨ it✨, anoint✨ the✨ altar✨ daily✨.”"
+    },
+    {
+      "number": 37,
+      "text": "“For✨ seven✨ days✨, make✨ atonement✨ for✨ the✨ altar✨ and✨ sanctify✨ it✨. make✨ it✨ holy✨ for✨ seven✨ days✨, for✨ seven✨ days✨ the✨ altar✨ becomes✨ holy✨, the✨ altar✨ is✨ most✨ holy✨ after✨ seven✨ days✨. It✨ becomes✨ most✨ holy✨; whatever✨ touches✨ it✨ becomes✨ holy✨.”"
+    },
+    {
+      "number": 38,
+      "text": "“Here✨ is✨ the✨ daily✨ rhythm✨ for✨ the✨ altar✨: two✨ lambs✨, each✨ in✨ its✨ first✨ year✨, every✨ day✨, continually✨. two✨ year-old✨ lambs✨ every✨ day✨, two✨ young✨ lambs✨ daily✨, two✨ one-year✨ lambs✨ daily✨. Offer✨ them✨ on✨ the✨ altar✨.”"
+    },
+    {
+      "number": 39,
+      "text": "“One✨ lamb✨ goes✨ at✨ morning✨, the✨ second✨ at✨ evening✨. one✨ in✨ the✨ morning✨ and✨ one✨ in✨ the✨ evening✨, one✨ morning✨ one✨ evening✨, one✨ morning✨ one✨ evening✨. Both✨ times✨ get✨ their✨ offering✨.”"
+    },
+    {
+      "number": 40,
+      "text": "“With✨ the✨ first✨ lamb✨, measure✨ an✨ tenth✨ of✨ fine✨ flour✨ mixed✨ with✨ a✨ quarter✨ hin✨ measure✨ of✨ beaten✨ oil✨. add✨ a✨ quarter✨ hin✨ measure✨ of✨ wine✨ too✨ as✨ the✨ drink✨ offering✨: wine✨ in✨ the✨ same✨ quarter✨ measure✨. one✨ tenth✨ flour✨ oil✨ and✨ wine✨, a✨ tenth✨ flour✨ quarter✨ oil✨ and✨ wine✨.”"
+    },
+    {
+      "number": 41,
+      "text": "“At✨ evening✨, bring✨ the✨ other✨ lamb✨—the✨ lamb✨—with✨ the✨ same✨ grain✨ offering✨ and✨ drink✨ offering✨ as✨ the✨ morning✨ one✨. offer✨ in✨ the✨ same✨ way✨ at✨ evening✨, bring✨ the✨ same✨ offering✨ at✨ evening✨. Through✨ fire✨ its✨ aroma✨ rises✨ pleasing✨ to✨ the✨ LORD🙏, an✨ evening✨ offering✨ to✨ the✨ LORD🙏.”"
+    },
+    {
+      "number": 42,
+      "text": "“This✨ burnt✨ offering✨ continues✨ continually✨ through✨ your✨ generations✨ at✨ the✨ entrance✨ of✨ the✨ tent✨ of✨ meeting✨, before✨ the✨ LORD🙏. every✨ generation✨ brings✨ it✨ there✨, every✨ generation✨ offers✨ there✨, all✨ generations✨ offer✨ there✨. Right✨ there✨, I✨ will✨ meet✨ you✨ there✨, and✨ I✨ will✨ speak✨ to✨ you✨.”"
+    },
+    {
+      "number": 43,
+      "text": "“there✨ I✨ will✨ meet✨ them✨—the✨ children✨ of✨ Israel✨. there✨ I✨ will✨ meet✨ them✨, there✨ I✨ meet✨ Israel✨. My✨ glory✨, my✨ glory✨ will✨ sanctify✨ the✨ tabernacle✨, makes✨ the✨ tabernacle✨ holy✨.”"
+    },
+    {
+      "number": 44,
+      "text": "“I✨ will✨ sanctify✨ tent✨ and✨ altar✨: I✨ sanctify✨ the✨ tent✨ of✨ meeting✨ and✨ altar✨. I✨ will✨ make✨ the✨ altar✨ holy✨, I✨ sanctify✨ tent✨ and✨ altar✨. I✨ also✨ sanctify✨ Aaron✨ and✨ his✨ sons✨, I✨ will✨ sanctify✨ them✨ for✨ my✨ service✨, so✨ they✨ serve✨ me✨ as✨ priests✨.”"
+    },
+    {
+      "number": 45,
+      "text": "“I✨ will✨ dwell✨ among✨ the✨ children✨ of✨ Israel✨. I✨ will✨ dwell✨ with✨ them✨, I✨ will✨ dwell✨ among✨ them✨, I✨ dwell✨ among✨ them✨, I✨ will✨ dwell✨ with✨ them✨. I✨ will✨ be✨ their✨ God🙏.”"
+    },
+    {
+      "number": 46,
+      "text": "“Then✨ they✨ will✨ know✨ I✨ am✨ the✨ LORD🙏 their✨ God🙏. I✨ brought✨ them✨ out✨ of✨ Egypt✨, out✨ of✨ Egypt✨, I✨ brought✨ them✨ out✨ of✨ Egypt✨, I✨ brought✨ them✨ out✨ of✨ Egypt✨, I✨ brought✨ them✨ out✨ of✨ Egypt✨. I✨ brought✨ them✨ out✨ so✨ I✨ could✨ dwell✨ among✨ them✨. I✨ am✨ the✨ LORD🙏 their✨ God🙏.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "Adonai",
+          "language": "he"
+        }
+      ]
+    }
+  ]
+}

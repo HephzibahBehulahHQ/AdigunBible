@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 11,
+  "mode": "genz",
+  "source": "owned AdigunBible mix and contextual glosses",
+  "sourceMixSha256": "df0c9f56777104ff25400d6a1f6d8f267f41a90a671b2033b0e6a11b86200b3f",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-pending-review",
+  "reviewIssues": [
+    "Check Scripture meaning against bible.zip, single-language voice, unmatched glosses, and every emoji before approval."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 then✨ told✨ Moses✨, “I✨ will✨ bring✨ still✨ one✨ more✨ plague✨ upon✨ Pharaoh✨ and✨ Egypt✨. Afterward✨ he✨ will✨ let✨ you✨ all✨ leave✨. when✨ he✨ lets✨ you✨ go✨, he✨ will✨ drive✨ you✨ out✨ altogether✨ from✨ here✨.”"
+    },
+    {
+      "number": 2,
+      "text": "“You✨ must✨ speak✨ now✨ to✨ the✨ people✨ so✨ they✨ hear✨. Have✨ each✨ man✨ ask✨ to✨ borrow✨ from✨ his✨ neighbor✨, and✨ have✨ each✨ woman✨ ask✨ to✨ borrow✨ as✨ well✨ from✨ her✨ neighbor✨ for✨ articles✨ of✨ silver✨ and✨ articles✨ of✨ gold✨ for✨ them✨ to✨ lend✨.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "aládùúgbò",
+          "language": "yo"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "text": "The✨ LORD🙏 then✨ gave✨ the✨ people✨ favor✨ before✨ the✨ Egyptians✨. And✨ look✨, Moses✨ had✨ gained✨ great✨ honor✨ in✨ Egypt✨, in✨ the✨ eyes✨ of✨ Pharaoh’s✨ servants✨ and✨ among✨ the✨ people✨ as✨ well✨ too✨."
+    },
+    {
+      "number": 4,
+      "text": "Moses✨ then✨ said✨, “the✨ LORD🙏 speaks✨ This✨ is✨ how✨: ‘At✨ about✨ midnight✨, I✨ will✨ go✨ out✨ out✨ right✨ in✨ the✨ midst✨ of✨ Egypt✨, there✨ there✨ in✨ that✨ place✨."
+    },
+    {
+      "number": 5,
+      "text": "Every✨ firstborn✨ in✨ the✨ land✨ of✨ Egypt✨ will✨ die✨. It✨ will✨ reach✨ from✨ the✨ firstborn✨ of✨ Pharaoh✨ who✨ sits✨ on✨ his✨ throne✨ to✨ the✨ firstborn✨ of✨ the✨ female✨ servant✨ behind✨ the✨ grinding✨ stone✨. It✨ will✨ reach✨ the✨ firstborn✨ of✨ the✨ animals✨ too✨.",
+      "unmatchedGlosses": [
+        {
+          "phrase": "E go reach",
+          "language": "pcm"
+        },
+        {
+          "phrase": "ti",
+          "language": "yo"
+        },
+        {
+          "phrase": "ti",
+          "language": "yo"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "text": "There✨ will✨ be✨ one✨ cry✨ loud✨ indeed✨ throughout✨ the✨ land✨ of✨ Egypt✨. They✨ have✨ never✨ hear✨ a✨ cry✨ like✨ it✨ before✨, and✨ they✨ will✨ not✨ hear✨ its✨ like✨ again✨ anymore✨, never✨ again✨."
+    },
+    {
+      "number": 7,
+      "text": "But✨ not✨ even✨ one✨ dog✨ will✨ make✨ a✨ sound✨ against✨ the✨ children✨ of✨ Israel✨, whether✨ person✨ or✨ animal✨. That✨ is✨ how✨ una✨ will✨ know✨ that✨ the✨ LORD🙏 makes✨ a✨ distinction✨ between✨ the✨ Egyptians✨ and✨ Israel✨.’"
+    },
+    {
+      "number": 8,
+      "text": "All✨ these✨ your✨ servants✨ will✨ come✨ down✨ to✨ me✨ and✨ will✨ bow✨ before✨ me✨ to✨ the✨ ground✨. they✨ will✨ tell✨ me✨, “Comot✨, you✨ along✨ with✨ all✨ the✨ people✨ following✨ you✨.” After✨ that✨ is✨ when✨ I✨ will✨ go✨ out✨.” Moses✨ then✨ left✨ from✨ Pharaoh✨ in✨ fierce✨ anger✨."
+    },
+    {
+      "number": 9,
+      "text": "The✨ LORD🙏 then✨ told✨ Moses✨ in✨ this✨ matter✨, “Pharaoh✨ will✨ not✨ listen✨ to✨ you✨ all✨, so✨ that✨ my✨ wonders✨ will✨ multiply✨ in✨ the✨ land✨ of✨ Egypt✨, throughout✨ there✨.”"
+    },
+    {
+      "number": 10,
+      "text": "Moses✨ and✨ Aaron✨ performed✨ all✨ these✨ wonders✨ before✨ Pharaoh✨. The✨ LORD🙏 then✨ hardened✨ his✨ heart✨, so✨ that✨ he✨ refused✨ to✨ let✨ the✨ children✨ of✨ Israel✨ leave✨ out✨ of✨ his✨ land✨ away✨."
+    }
+  ]
+}
