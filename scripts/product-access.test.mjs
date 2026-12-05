@@ -5,7 +5,7 @@ import worker from '../worker/index.mjs';
 
 const origin = 'https://adigunbible.hephzibahbehulah.com';
 const chapter = '/reader/Matthew/chapter-1.js';
-const protectedReaderAssets = ['/reader/Acts/chapter-8.js', '/reader/1%20Corinthians/chapter-1.js', '/reader/Revelation/chapter-22.js', '/reader/reader-language-views.js', '/reader/reader-language-genesis-1.js', '/reader/reader-version-store.js', '/reader/source-rights.html', '/reader/versions/GEN.json', '/reader/versions/JHN.json'];
+const protectedReaderAssets = ['/reader/Acts/chapter-8.js', '/reader/1%20Corinthians/chapter-1.js', '/reader/Revelation/chapter-22.js', '/reader/reader-language-views.js', '/reader/reader-language-genesis-1.js', '/reader/reader-version-store.js', '/reader/source-rights.html', '/reader/source-rights', '/reader/versions/GEN.json', '/reader/versions/JHN.json'];
 const env = {
   SUPABASE_URL: 'https://example.supabase.co',
   SUPABASE_PUBLISHABLE_KEY: 'test-publishable',
