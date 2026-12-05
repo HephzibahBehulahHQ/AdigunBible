@@ -40,7 +40,7 @@ class StandaloneVersionTests(unittest.TestCase):
         class Local:
             def create_chat_completion(self, **kwargs):
                 self.request = kwargs
-                return {'choices': [{'message': {'content': json.dumps({'verses': rows})}}]}
+                return {'choices': [{'message': {'content': json.dumps({'verses': [{'number': 1, 'words': [{'word': 'God', 'emoji': '🙏'}, {'word': 'made', 'emoji': '✨'}, {'word': 'earth', 'emoji': '🌍', 'punctuation': '.'}]}]})}}]}
         local = Local()
         with patch('urllib.request.urlopen', side_effect=AssertionError('Local inference must not use HTTP')):
             self.assertEqual(module['run_local'](local, 'Keep meaning', rows), rows)
@@ -58,6 +58,10 @@ class StandaloneVersionTests(unittest.TestCase):
                 return {'choices': [{'message': {'content': '{"wrong":true}'}}]}
         with self.assertRaisesRegex(ValueError, 'verse rows'):
             module['run_local'](BadLocal(), 'prompt', [{'number': 1, 'text': 'Source'}])
+
+    def test_source_wording_with_added_emojis_is_still_refused(self):
+        with self.assertRaisesRegex(ValueError, 'merely decorated'):
+            module['validate_rows']([{'number': 1, 'text': 'God🙏 made✨ earth🌍.'}], [1], {1: 'God made earth.'}, 'genz')
 
     def test_local_dry_run_needs_no_ai_credentials_or_weights(self):
         with patch.dict('os.environ', {}, clear=True):

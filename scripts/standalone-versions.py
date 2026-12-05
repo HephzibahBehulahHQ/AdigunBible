@@ -102,6 +102,8 @@ def validate_rows(rows, wanted, originals, mode):
         if text.casefold() == originals[number].casefold():
             raise ValueError(f'Source text copied at verse {number}')
         words = list(WORD.finditer(text))
+        if [word.group().casefold() for word in words] == [word.group().casefold() for word in WORD.finditer(originals[number])]:
+            raise ValueError(f'Source wording merely decorated at verse {number}')
         if not words or any(not text[match.end():].startswith(PALETTE) for match in words):
             raise ValueError(f'Word-level emoji coverage failed at verse {number}')
         if mode == 'genz' and re.search(r'[\u0590-\u05ff\u0600-\u06ff]', text):
@@ -124,22 +126,43 @@ def load_local_model(path):
 
 
 def run_local(model, instruction, verses):
+    token = {'type': 'object', 'required': ['word', 'emoji'], 'additionalProperties': False,
+             'properties': {'word': {'type': 'string', 'pattern': "^[A-Za-z0-9’'-]+$"},
+                            'emoji': {'type': 'string', 'enum': list(PALETTE)},
+                            'prefix': {'type': 'string', 'enum': ['', '“', '"', '(']},
+                            'punctuation': {'type': 'string', 'enum': ['', ',', '.', '!', '?', ';', ':', '—', '…', '.”', '!”', '?”', ')']}}}
     schema = {'type': 'object', 'required': ['verses'], 'additionalProperties': False,
               'properties': {'verses': {'type': 'array', 'minItems': len(verses),
               'maxItems': len(verses), 'items': {'type': 'object',
-              'required': ['number', 'text'], 'additionalProperties': False,
+              'required': ['number', 'words'], 'additionalProperties': False,
               'properties': {'number': {'type': 'integer', 'enum': [row['number'] for row in verses]},
-                             'text': {'type': 'string', 'minLength': 1}}}}}}
+                             'words': {'type': 'array', 'minItems': 1, 'maxItems': 200, 'items': token}}}}}}
+    instruction = instruction.replace('Return JSON: {"verses":[{"number":1,"text":"..."}]}.',
+        'Return the required JSON words arrays. Each word entry contains one rewritten word and its fitting emoji, with optional prefix and punctuation. Do not copy the source wording.')
     result = model.create_chat_completion(messages=[
         {'role': 'system', 'content': instruction},
         {'role': 'user', 'content': json.dumps(verses, ensure_ascii=False)},
-    ], temperature=0.2, max_tokens=2600,
+    ], temperature=0.2, max_tokens=min(6000, 1000 * len(verses) + 600),
        response_format={'type': 'json_object', 'schema': schema})
-    content = result['choices'][0]['message']['content']
-    document = json.loads(content)
+    document = json.loads(result['choices'][0]['message']['content'])
     if not isinstance(document, dict) or not isinstance(document.get('verses'), list):
         raise ValueError('Local model did not return verse rows')
-    return document['verses']
+    rows = []
+    for verse in document['verses']:
+        words = verse.get('words')
+        if not isinstance(words, list) or not words:
+            raise ValueError('Local model did not return structured word/emoji pairs')
+        parts = []
+        for entry in words:
+            word, emoji = entry.get('word'), entry.get('emoji')
+            prefix, punctuation = entry.get('prefix', ''), entry.get('punctuation', '')
+            if (not isinstance(word, str) or not WORD.fullmatch(word) or emoji not in PALETTE
+                    or prefix not in token['properties']['prefix']['enum']
+                    or punctuation not in token['properties']['punctuation']['enum']):
+                raise ValueError('Invalid local word/emoji pair')
+            parts.append(prefix + word + emoji + punctuation)
+        rows.append({'number': verse.get('number'), 'text': ' '.join(parts)})
+    return rows
 
 
 def run_cloudflare(account, token, model, instruction, verses):
