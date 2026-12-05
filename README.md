@@ -9,7 +9,7 @@ AdigunBible is one original, contemporary Scripture edition and its reading webs
 | Public studio | `studio/index.html`, `studio/studio.css`, and `studio/studio.js`; **3** sample verses and **3** canvas presets (Orbit, Focus, Constellation) |
 | Reader | `index.html` plus **609** referenced chapter and rendering scripts; book and chapter navigation, verse text, and contextual language glosses |
 | Access | `worker/index.mjs`; a four minute guest trial, email registration and verification, password sign in, session cookies, and protected reader assets |
-| Hosting | Cloudflare Worker at `adigunbible.hephzibahbehulah.com`; GitHub Pages builds a legacy redirect after cutover |
+| Hosting | Cloudflare Worker at `adigunbible.hephzibahbehulah.com`; the legacy GitHub Pages redirect runs only when Pages is enabled (currently disabled) |
 | Editorial records | Chapter source files, local drafts, gloss data, and `release-evidence/` are retained because the release audits use them |
 
 The UI has **2 HTML source pages**: the studio and the reader. It uses plain HTML, CSS, and JavaScript, with no component framework or package manifest. The Worker build copies the studio and reader assets into `dist-worker/`; it does not publish editorial source files or the source Bible archive as reader assets.
@@ -28,7 +28,7 @@ node scripts/audit-provisional-batch.mjs
 
 The first command builds the Worker asset directory. The second tests access and authentication. The legacy redirect build writes `dist-legacy/`. The last two commands validate the published chapter evidence and provisional batch from the repository root; they do not replace independent editorial review.
 
-Deployment is defined in `.github/workflows/pages.yml`: pull requests run the editorial and product checks; pushes to `main` build and deploy the Cloudflare Worker and GitHub Pages redirect. `wrangler.toml` defines the Worker route and asset binding. Secrets belong in the deployment environment, never in this repository.
+Deployment is defined in `.github/workflows/pages.yml`: pull requests run the editorial and product checks; pushes to `main` build and deploy the active Cloudflare Worker. The legacy GitHub Pages redirect runs only when Pages is enabled for the repository. `wrangler.toml` defines the Worker route and asset binding. Secrets belong in the deployment environment, never in this repository.
 
 ## Editorial status and rules
 

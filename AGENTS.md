@@ -4,7 +4,7 @@ These rules govern work across all 66 books, every chapter, and every verse.
 
 ## Current production baseline
 
-The reader registers all 66 books and 1,189 canonical chapters. This is a coverage count, not final editorial approval. The owner-authorized batch identified in `release-evidence/owner-provisional-batch.json` remains visibly provisional while the listed editorial and visual checks are pending. The active site runs on the Cloudflare Worker; GitHub Pages supplies a legacy redirect. Use `README.md` for the current repository layout and supported commands.
+The reader registers all 66 books and 1,189 canonical chapters. This is a coverage count, not final editorial approval. The owner-authorized batch identified in `release-evidence/owner-provisional-batch.json` remains visibly provisional while the listed editorial and visual checks are pending. The active site runs on the Cloudflare Worker; the legacy GitHub Pages redirect runs only when Pages is enabled. Use `README.md` for the current repository layout and supported commands.
 
 ## Canonical edition
 
@@ -50,6 +50,6 @@ This is one AdigunBible verse with words from several languages woven into one s
 * When the owner explicitly directs an aggregate provisional release, publish the locally drafted chapters together after structural verse, emoji, language-count, hover-gloss, source-syntax, navigation, and build checks. Record any unfinished editorial, language-accuracy, meaning, or visual review as pending; show the chapters as provisional in the reader and do not mark them complete or fully validated. The owner's 2026-11-29 instruction authorizes this aggregate release.
 * Include at least four natural switch each from Nigerian Pidgin English, Yoruba, German (Deutsch), and Hebrew in every verse. Use these four more frequently, code-switch as many words as fit the verse, and keep using the wider mix of core and rotating languages across every chapter. Pair every word, including switched words, with a context-fitting palette emoji.
 * Every switched word or phrase must show its contextual meaning on mouse hover in the reader. Verify the glosses and their rendering before merging.
-* For final chapter releases, push the chapter branch and merge through a pull request to main. For the owner-authorized provisional batch, use one aggregate pull request. Verify the active Cloudflare Worker deployment and live reader after merging; GitHub Pages now serves a legacy redirect.
+* For final chapter releases, push the chapter branch and merge through a pull request to main. For the owner-authorized provisional batch, use one aggregate pull request. Verify the active Cloudflare Worker deployment and live reader after merging; GitHub Pages serves a legacy redirect only when enabled.
 * Never mark an incomplete chapter or book complete. Close out each book after its final chapter has passed and deployed.
 * Record whole-corpus validation before marking the 66-book edition complete. Verify verse counts, reader navigation, source syntax, language accuracy, and reader rendering across the complete corpus.

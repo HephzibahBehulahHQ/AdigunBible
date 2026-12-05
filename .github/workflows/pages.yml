@@ -1,4 +1,4 @@
-name: Deploy AdigunBible to GitHub Pages
+name: Deploy AdigunBible
 
 on:
   pull_request:
@@ -61,9 +61,12 @@ jobs:
       - run: node scripts/build-legacy-redirect.mjs
 
   package-pages:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && github.event.repository.has_pages == true
     needs: [editorial-status, product-access]
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
     steps:
       - name: Check out the site
         uses: actions/checkout@v4
@@ -77,7 +80,7 @@ jobs:
         with:
           path: ${{ vars.ADIGUNBIBLE_WORKER_CUTOVER == 'true' && 'dist-legacy' || '.' }}
   deploy:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && github.event.repository.has_pages == true
     needs: package-pages
     permissions:
       contents: read
