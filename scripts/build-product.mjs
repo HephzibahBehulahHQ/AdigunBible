@@ -5,6 +5,7 @@ const repository = new URL('../', import.meta.url);
 
 await rm(output, { recursive: true, force: true });
 await mkdir(new URL('reader/', output), { recursive: true });
+await cp(new URL('.well-known/', repository), new URL('.well-known/', output), {recursive:true});
 await cp(new URL('studio/', repository), new URL('studio-assets/', output), { recursive: true });
 const reader = await readFile(new URL('index.html', repository), 'utf8');
 const signOut = '<form method="post" action="/sign-out" style="padding:1rem"><button type="submit">Sign out of AdigunBible</button></form>';

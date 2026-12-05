@@ -10,6 +10,7 @@ const guestCookieAge = 60 * 60 * 24 * 365;
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (['GET','HEAD'].includes(request.method) && url.pathname === '/.well-known/hb-product.json') return env.ASSETS.fetch(request);
     if (['GET', 'HEAD'].includes(request.method)) {
       if (url.pathname === '/') {
         return env.ASSETS.fetch(new Request(new URL('/studio-assets/', url), request));
