@@ -24,7 +24,7 @@ Use the source Bible already saved in this project and the owner's supplied chap
 3. Use `scripts/release-gate.mjs` and the applicable corpus audits. The automated checks establish structural and technical evidence; they do not stand in for independent editorial or visual review.
 4. Final chapter approval requires all voice, meaning, language, gloss, completeness, source, navigation, and rendering checks. An incomplete or unverified check blocks final approval.
 5. The owner has authorized an aggregate provisional publication of locally drafted chapters. Such a batch may be merged after structural, language count, hover gloss, syntax, navigation, and build checks when unfinished reviews are listed in the manifest and the reader labels chapters provisional. Do not describe provisional chapters or the full edition as fully reviewed.
-6. Deploy through the repository workflow. On a merge to `main`, verify the Cloudflare Worker deployment and protected live reader. GitHub Pages is a redirect after the Worker cutover. Record whole corpus evidence before declaring the 66 book edition complete.
+6. Deploy through the repository workflow. On a merge to `main`, verify the Cloudflare Worker deployment and protected live reader. The legacy GitHub Pages redirect runs only when Pages is enabled. Record whole corpus evidence before declaring the 66 book edition complete.
 
 ## Website and security constraints
 
