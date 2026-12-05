@@ -10,7 +10,7 @@ const reader = await readFile(new URL('index.html', repository), 'utf8');
 const signOut = '<form method="post" action="/sign-out" style="padding:1rem"><button type="submit">Sign out of AdigunBible</button></form>';
 await writeFile(new URL('reader/index.html', output), reader.replace('<body>', '<body>' + signOut));
 await cp(new URL('reader-language-views.js', repository), new URL('reader/reader-language-views.js', output));
-await cp(new URL('reader-language-psalm-117.js', repository), new URL('reader/reader-language-psalm-117.js', output));
+await cp(new URL('reader-language-genesis-1.js', repository), new URL('reader/reader-language-genesis-1.js', output));
 
 const localScripts = new Set([...reader.matchAll(/<script src="([^"\/]+\/(?:chapter-\d+|render-verse)\.js)"><\/script>/g)].map(([, file]) => file));
 for (const file of localScripts) {

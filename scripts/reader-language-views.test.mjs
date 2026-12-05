@@ -27,21 +27,21 @@ test('incomplete word emoji coverage is rejected', () => {
   assert.throws(() => registerChapter('PSA', 118, [[{ en: 'Plain text' }]]), /Invalid en segment/u);
 });
 
-test('the Psalm 117 pilot offers complete single-language verses and selected-only mixing', () => {
+test('Genesis 1:1 offers complete single-language text and selected-only mixing', () => {
   const pilot = {};
   runInNewContext(readFileSync('reader-language-views.js', 'utf8'), pilot);
-  runInNewContext(readFileSync('reader-language-psalm-117.js', 'utf8'), pilot);
+  runInNewContext(readFileSync('reader-language-genesis-1.js', 'utf8'), pilot);
   const views = pilot.AdigunLanguageViews;
   const languages = ['en', 'pcm', 'yo', 'de', 'he'];
-  assert.deepEqual([...views.availableLanguages('PSA', 117, 2)], languages);
+  assert.deepEqual([...views.availableLanguagesForVerse('GEN', 1, 1, 31)], languages);
+  assert.deepEqual([...views.availableLanguagesForVerse('GEN', 1, 2, 31)], []);
   for (const language of languages) {
-    for (const verse of [1, 2]) {
-      const result = views.composeVerse('PSA', 117, verse, [language], 2);
-      assert.deepEqual([...new Set([...result.html.matchAll(/lang="([a-z]+)"/gu)].map((match) => match[1]))], [language]);
-      assert.ok(result.plain.length > 30);
-    }
+    const result = views.composeVerse('GEN', 1, 1, [language], 31);
+    assert.deepEqual([...new Set([...result.html.matchAll(/lang="([a-z]+)"/gu)].map((match) => match[1]))], [language]);
+    assert.ok(result.plain.length > 30);
   }
-  const mixed = [1, 2].map((verse) => views.composeVerse('PSA', 117, verse, languages, 2).html).join(' ');
+  const mixed = views.composeVerse('GEN', 1, 1, languages, 31).html;
   assert.deepEqual([...new Set([...mixed.matchAll(/lang="([a-z]+)"/gu)].map((match) => match[1]))].sort(), [...languages].sort());
-  assert.throws(() => views.composeVerse('PSA', 117, 1, ['fr'], 2), /unavailable/u);
+  assert.throws(() => views.composeVerse('GEN', 1, 1, ['fr'], 31), /unavailable/u);
+  assert.throws(() => views.composeVerse('GEN', 1, 2, ['yo'], 31), /unavailable/u);
 });

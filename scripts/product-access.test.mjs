@@ -5,7 +5,7 @@ import worker from '../worker/index.mjs';
 
 const origin = 'https://adigunbible.hephzibahbehulah.com';
 const chapter = '/reader/Matthew/chapter-1.js';
-const protectedReaderAssets = ['/reader/Acts/chapter-8.js', '/reader/1%20Corinthians/chapter-1.js', '/reader/Revelation/chapter-22.js', '/reader/reader-language-views.js', '/reader/reader-language-psalm-117.js'];
+const protectedReaderAssets = ['/reader/Acts/chapter-8.js', '/reader/1%20Corinthians/chapter-1.js', '/reader/Revelation/chapter-22.js', '/reader/reader-language-views.js', '/reader/reader-language-genesis-1.js'];
 const env = {
   SUPABASE_URL: 'https://example.supabase.co',
   SUPABASE_PUBLISHABLE_KEY: 'test-publishable',
@@ -139,7 +139,7 @@ test('the packaged reader includes sign-out and every chapter script it referenc
   const scripts = [...reader.matchAll(/<script[^>]*src=["']((?:Matthew|Mark|Luke|John)\/[^"']+)["']/g)];
   assert.ok(scripts.length > 0);
   await Promise.all(scripts.map(([, path]) => readFile('dist-worker/reader/' + path)));
-  for (const file of ['reader-language-views.js', 'reader-language-psalm-117.js']) {
+  for (const file of ['reader-language-views.js', 'reader-language-genesis-1.js']) {
     assert.match(reader, new RegExp(`<script src="${file}"></script>`));
     await readFile('dist-worker/reader/' + file);
   }
