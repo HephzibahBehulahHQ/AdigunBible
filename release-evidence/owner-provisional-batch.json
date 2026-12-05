@@ -3251,13 +3251,13 @@
       "chapter": 50,
       "verses": 23,
       "glosses": 115,
-      "sha256": "e62ace04dee8d94a6dfe14e7f87b54163f40685492e0dc71479d48ff1708fa0e",
+      "sha256": "91f169d690c6d4a2fac816af5984541b96f06e7eff3e91ea6cbbcc7c5a6acdb5",
       "inputPaths": [
         "Psalms/Chapter 50.txt",
         "Psalms/Chapter 50 - AdigunBible local draft.txt",
         "Psalms/Chapter 50 - Hover Glosses.json"
       ],
-      "inputSha256": "34403387ffbac5bb0fe43a366ceb2a0fda9e9447f860c11a30a1fb392c03ac44"
+      "inputSha256": "f32d2541f5ad0666ca55afd684acdc2fd839edbb048d353d658e56ce373f9fcf"
     },
     {
       "book": "PSA",
