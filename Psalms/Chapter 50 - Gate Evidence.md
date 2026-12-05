@@ -78,3 +78,5 @@ This evidence does not mark Psalm 50 editorially complete.
 - Regenerated 23 ordered verses and 115 glosses. Strict structural audit passed with 18 prose-cue advisories; reader token matching passed 115/115. Final native-language, theological, full voice and actual visual hover/rendering approval remains pending; still provisional.
 
 - German grammar spot check: Psalm 50:14 now places the recipient before the vows ("erfülle dem Höchsten deine Gelübde"), preserving the command to pay vows to the Most High. Regenerated 23 verses; 115/115 hover glosses matched. Broader native-language approval remains pending.
+
+- Source-order check: verse 4 now states that God calls heaven and earth as he prepares to judge his people; the earlier wording implied judgment had already happened. Regenerated 23 verses and matched 115 glosses. Final editorial and rendering approval remains pending.

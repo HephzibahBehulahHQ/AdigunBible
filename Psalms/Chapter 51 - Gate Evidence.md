@@ -61,3 +61,5 @@ Status: **provisional draft; editorial and visual gates pending**. Source: exist
 
 - Compared the chapter's Hebrew switch clauses with the [Westminster Leningrad Codex transliteration](https://biblehub.com/wlct/psalms/51.htm). Verse 19 now includes the repeated `az` (“then”) before the bulls rise on the altar; the contextual gloss names that sequence. Regenerated 19 verses and matched all 94 glosses.
 - This check covers the selected clauses, not independent full-chapter native fluency or final theological/visual approval.
+
+- Meaning check: verse 5's spoken frame now explicitly names the speaker's mother conceiving him in sin, alongside the Yoruba and Hebrew switches. Regenerated 19 ordered verses; 94/94 glosses match. Final editorial and rendering approval remains pending.

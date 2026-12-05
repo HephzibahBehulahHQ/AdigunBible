@@ -13,7 +13,7 @@ const rows = [
   { text: `God, I did this evil right in front of you—against you, you alone: {{pcm}}. {{yo}}; {{de}}. {{he}}—so when you speak your verdict, you're right; when you judge, you're clear. {{jam}}.`, sw: [
     ['pcm','na you I sin against','against you I have sinned'], ['yo','mo ṣe ibi ní ojú rẹ','I did evil in your sight'], ['de','du bist gerecht in deinem Urteil','you are righteous in your judgment'], ['he','lekha levadekha chatati vehara beeneikha asiti','against you alone I sinned and did evil in your sight'], ['jam','Yuh judgement stand right God','your judgment stands right God'],
   ] },
-  { text: `This didn't begin yesterday: {{pcm}}. {{yo}}; {{de}}, {{he}}. Sin was already in my story before I took a breath. {{fr}}.`, sw: [
+  { text: `This didn't begin yesterday: {{pcm}}. Even when my mother conceived me, sin was already in the picture—{{yo}}, {{de}}, {{he}}. {{fr}}.`, sw: [
     ['pcm','I born inside sin already','I was born in sin already'], ['yo','nínú ẹ̀ṣẹ̀ ni ìyá mi lóyún mi','in sin my mother conceived me'], ['de','in Schuld wurde ich geboren','I was born in guilt'], ['he','hen beavon cholalti uvchet yechematni imi','behold I was formed in wrong and in sin my mother conceived me'], ['fr','le péché marque mon origine','sin marks my origin'],
   ] },
   { text: `You see the inside of me, God, and you want truth there—{{pcm}}. {{yo}}; {{de}}. {{he}}—teach me wisdom in the place I can't hide. {{ig}}.`, sw: [

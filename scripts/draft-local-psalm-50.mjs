@@ -11,7 +11,7 @@ const rows = [
   { text: `Our God is coming—he won't keep quiet: {{pcm}}, {{he}}. Before him, fire devours: {{yo}}, {{ha}}; around him, the storm rages: {{de}}.`, sw: [
     ['pcm','E dey come, e no go keep quiet','he is coming and will not stay silent'], ['he','Eloheinu yavo ve lo yecherash','our God comes and will not be silent'], ['yo','iná ń jó kíkankíkan níwájú rẹ̀','fire burns fiercely before him'], ['de','Sturm tobt rings um ihn','storm rages all around him'], ['ha','wuta tana gabansa','fire is before him'],
   ] },
-  { text: `He calls heaven above and earth below—{{he}}, {{yo}}, {{pcm}}—and the judgment lands on his own people, for real: {{de}}, {{jam}}.`, sw: [
+  { text: `He calls heaven above and earth below—{{he}}, {{yo}}, {{pcm}}—as he gets ready to judge his own people: {{de}}, {{jam}}.`, sw: [
     ['he',"yikra el hashamayim me'al",'he calls to the heavens above'], ['pcm','e go call heaven and earth together','he will call heaven and earth together'], ['yo','pe ọ̀run àti ayé','call heaven and earth'], ['de','er richtet sein Volk','he judges his people'], ['jam','Him judge him own people','he judges his own people'],
   ] },
   { text: `God calls, “Bring my faithful ones here—{{yo}}, {{he}}—the ones who locked in covenant with me by sacrifice. {{pcm}}; {{de}}; {{fr}}.”`, sw: [
