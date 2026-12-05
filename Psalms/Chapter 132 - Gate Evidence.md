@@ -12,3 +12,6 @@ Some switched clauses still repeat the same statement, so full natural spoken vo
 
 - Verse 12 now says the children must **keep** the testimony God teaches, matching the saved source's condition instead of the weaker “honor.” The divine speech and promised descendant throne remain intact.
 - Regenerated 18/18 ordered verses and 90/90 matching hover glosses. Current reader verifier and strict structural audit pass; all 18 verses still carry main-prose voice-cue advisories. Final voice, native-language, meaning, and visual review remain pending.
+
+2026-12-05 local validation: Recompiled after the shared emoji classifier correction; `verify-local-reader-candidate.mjs Psalms 132` and strict `audit-local-voice.mjs` passed with 18 ordered source/draft verses and 90 reader-matched hover glosses. The false `sin` substring emoji matches were absent on recheck. This structural result does not close independent full spoken Gen Z voice, native-language/gloss accuracy, Scripture-meaning, or rendered hover/navigation review. Status remains provisional.
+Verse 14 now renders the divine resting-place claim in more fitting Pidgin speech while retaining the source meaning.

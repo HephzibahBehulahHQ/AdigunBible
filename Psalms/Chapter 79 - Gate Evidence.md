@@ -23,3 +23,9 @@ Status: **draft; editorial quality gate not passed**. Independent voice, meaning
 - No reader HTML candidate or live hover/navigation/rendering inspection was available for this local pass. This remains a draft, not final chapter approval.
 
 Second-pass correction (2026-12-01): Verse 10 now asks God to **avenge his servants' shed blood in the nations' sight**, preserving the source's explicit plea rather than softening it to an unspecified “answer” or visible justice. Regenerated from chapter verse data and compiled 13 ordered verses/70 glosses; current reader-token verifier and strict structural audit pass. Independent native-language, whole-verse voice and meaning, and actual reader rendering remain pending.
+
+## Post-mapper local validation — 5 December 2026
+
+- Regenerated with the corrected shared Psalm emoji mapper, then compiled: 13/13 source-ordered verses; 70/70 hover gloss entries matched by the local reader-candidate verifier. Core Pidgin, Yoruba, German, and Hebrew switches meet the automated per-verse minimum; chapter language mix and strict structural audit passed with zero hard failures.
+- No new source-wording correction was recorded in this pass; prior local editorial notes remain applicable.
+- Full original spoken-voice, theological meaning, native-language accuracy, actual reader hover/navigation, and visual rendering still need independent review. This remains a provisional local draft, not final release approval.

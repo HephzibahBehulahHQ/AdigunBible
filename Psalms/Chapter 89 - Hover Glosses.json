@@ -80,11 +80,6 @@
       "de"
     ],
     [
-      "karati verit livchiri nishbati leDavid avdi",
-      "I made a covenant with my chosen and swore to David my servant",
-      "he"
-    ],
-    [
       "j’ai juré à David",
       "I swore to David",
       "fr"
@@ -93,6 +88,11 @@
       "ọgbụgba ndụ mụ na onye ahọpụtara",
       "my covenant with the chosen one",
       "ig"
+    ],
+    [
+      "karati verit livchiri nishbati leDavid avdi",
+      "I made a covenant with my chosen and swore to David my servant",
+      "he"
     ]
   ],
   "4": [
@@ -102,19 +102,14 @@
       "pcm"
     ],
     [
-      "ìtẹ́ rẹ yóò dúró títí láé",
-      "your throne will stand forever",
-      "yo"
-    ],
-    [
       "für alle Generationen bauen",
       "build for all generations",
       "de"
     ],
     [
-      "ad olam akhin zareakha uvanti ledor vador kiseakha",
-      "I will establish your seed forever and build your throne to all generations",
-      "he"
+      "ìtẹ́ rẹ yóò dúró títí láé",
+      "your throne will stand forever",
+      "yo"
     ],
     [
       "ton trône pour tous les âges",
@@ -125,6 +120,11 @@
       "agbụrụ gị ga-adịru ebighị ebi",
       "your descendants will endure forever",
       "ig"
+    ],
+    [
+      "ad olam akhin zareakha uvanti ledor vador kiseakha",
+      "I will establish your seed forever and build your throne to all generations",
+      "he"
     ]
   ],
   "5": [
@@ -729,8 +729,8 @@
   ],
   "30": [
     [
-      "leave my law behind",
-      "forsake my law",
+      "dem leave my law behind",
+      "they forsake my law",
       "pcm"
     ],
     [
@@ -751,8 +751,8 @@
   ],
   "31": [
     [
-      "break my holy laws",
-      "break my statutes",
+      "dem break my holy laws",
+      "they break my statutes",
       "pcm"
     ],
     [
@@ -773,8 +773,8 @@
   ],
   "32": [
     [
-      "deal with dem wrong",
-      "deal with their transgression",
+      "I go deal with dem wrong",
+      "I will deal with their transgression",
       "pcm"
     ],
     [
@@ -1147,8 +1147,8 @@
   ],
   "49": [
     [
-      "dem old mercies dey",
-      "are those former mercies",
+      "where your old mercies dey?",
+      "where are your former mercies?",
       "pcm"
     ],
     [

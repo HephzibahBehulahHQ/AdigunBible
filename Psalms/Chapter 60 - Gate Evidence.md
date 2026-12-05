@@ -17,3 +17,9 @@ Status: **provisional local draft**; no reader or Git edits. Source: existing `P
 - Independent native-language/theological review, current reader rendering and actual hover inspection remain **pending**. No release approval is claimed.
 
 Second-pass source decision (1 December 2026): keep the saved first-person oracle in verses 6–8, with Shechem/Succoth measured, Gilead and Manasseh belonging to the speaker, Ephraim and Judah in their assigned roles, then Moab, Edom, and Philistia in the source order. The current verse 8 tells Philistia to acclaim the speaker; it does not claim Philistia wins. [NET Psalm 60 notes](https://classic.net.bible.org/bible.php?book=Psa&chapter=60) and [Hebrew/JPS](https://www.sefaria.org/Psalms.60?no_applink=1) leave the oracle's speaker open between divine and royal framing. The draft keeps that ambiguity rather than adding an attribution. No verse wording changed at this checkpoint; the chapter remains provisional pending full voice, native-language, hover, and rendering review.
+
+## Post-mapper local validation — 5 December 2026
+
+- Regenerated with the corrected shared Psalm emoji mapper, then compiled: 12/12 source-ordered verses; 84/84 hover gloss entries matched by the local reader-candidate verifier. Core Pidgin, Yoruba, German, and Hebrew switches meet the automated per-verse minimum; chapter language mix and strict structural audit passed with zero hard failures.
+- No new source-wording correction was recorded in this pass; prior local editorial notes remain applicable.
+- Full original spoken-voice, theological meaning, native-language accuracy, actual reader hover/navigation, and visual rendering still need independent review. This remains a provisional local draft, not final release approval.

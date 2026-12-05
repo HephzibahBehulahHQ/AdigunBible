@@ -14,3 +14,9 @@ Status: **draft; do not mark editorially complete**. Independent voice, meaning,
 - Read all 20 saved source verses against the emoji-stripped draft. Corrected verse 7's Jamaican from inability to the source's prohibition against rebel self-exaltation; verse 12 now names the abundant place after fire and water rather than only relief. Yoruba `rẹ̀` uses in verses 2, 5, 7, 8, and 20 refer to God's **his** name/work/eyes/praise/mercy and were retained.
 - Regenerated and compiled: 20/20 ordered verses and 98/98 hover gloss matches. Strict audit has no hard structural failures and flags verse 12 for no main-prose cue. Repeated multilingual paraphrase still needs full original spoken-voice and native review.
 - Independent theological review, current reader rendering and actual mouse-hover inspection remain **pending**. This is not release approval.
+
+## Post-mapper local validation — 5 December 2026
+
+- Regenerated with the corrected shared Psalm emoji mapper, then compiled: 20/20 source-ordered verses; 98/98 hover gloss entries matched by the local reader-candidate verifier. Core Pidgin, Yoruba, German, and Hebrew switches meet the automated per-verse minimum; chapter language mix and strict structural audit passed with zero hard failures.
+- No new source-wording correction was recorded in this pass; prior local editorial notes remain applicable.
+- Full original spoken-voice, theological meaning, native-language accuracy, actual reader hover/navigation, and visual rendering still need independent review. This remains a provisional local draft, not final release approval.

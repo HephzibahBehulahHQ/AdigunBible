@@ -15,3 +15,9 @@ Status: **draft; editorial quality gate not passed**. Independent voice, meaning
 - Read all five saved source verses against the emoji-stripped draft. Removed invented haste from the enemies' shame in verse 2 and casual tags from the mockers' reversal in verse 3 and the urgent poverty plea in verse 5. The “Aha, aha” taunt and repeated requests for quick help remain intact.
 - Regenerated and compiled: 5/5 ordered verses and 38/38 hover gloss matches. Strict audit has no hard structural failures and flags verses 3 and 5 for no main-prose cue. The dense eight-language repetition in these short verses remains a voice gate concern.
 - Independent native-language and theological review, current reader rendering and actual mouse-hover inspection remain **pending**. This is not release approval.
+
+## Post-mapper local validation — 5 December 2026
+
+- Regenerated with the corrected shared Psalm emoji mapper, then compiled: 5/5 source-ordered verses; 38/38 hover gloss entries matched by the local reader-candidate verifier. Core Pidgin, Yoruba, German, and Hebrew switches meet the automated per-verse minimum; chapter language mix and strict structural audit passed with zero hard failures.
+- No new source-wording correction was recorded in this pass; prior local editorial notes remain applicable.
+- Full original spoken-voice, theological meaning, native-language accuracy, actual reader hover/navigation, and visual rendering still need independent review. This remains a provisional local draft, not final release approval.

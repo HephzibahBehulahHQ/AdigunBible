@@ -16,11 +16,6 @@
       "de"
     ],
     [
-      "hateh Adonai oznekha aneni ki ani ve-evyon ani",
-      "incline your ear LORD and answer me, for I am poor and needy",
-      "he"
-    ],
-    [
       "écoute-moi dans ma pauvreté",
       "hear me in my poverty",
       "fr"
@@ -39,12 +34,17 @@
       "Lord hear mi needy cry",
       "Lord hear my needy cry",
       "jam"
+    ],
+    [
+      "hateh Adonai oznekha aneni ki ani ve-evyon ani",
+      "incline your ear LORD and answer me, for I am poor and needy",
+      "he"
     ]
   ],
   "2": [
     [
-      "Keep my soul safe",
-      "preserve my soul",
+      "abeg guard my soul",
+      "please preserve my soul",
       "pcm"
     ],
     [
@@ -58,9 +58,9 @@
       "de"
     ],
     [
-      "shomrah nafshi ki chasid ani hosha avdekha boteach eleikha",
-      "preserve my soul for I am devoted; save your servant who trusts you",
-      "he"
+      "Mi trust yuh God",
+      "I trust you, God",
+      "jam"
     ],
     [
       "sauve ton serviteur fidèle",
@@ -78,17 +78,12 @@
       "ha"
     ],
     [
-      "Mi trust yuh God",
-      "I trust you, God",
-      "jam"
+      "shomrah nafshi ki chasid ani hosha avdekha boteach eleikha",
+      "preserve my soul for I am devoted; save your servant who trusts you",
+      "he"
     ]
   ],
   "3": [
-    [
-      "abeg show me mercy",
-      "please show me mercy",
-      "pcm"
-    ],
     [
       "ń ké pè ọ lójoojúmọ́",
       "cry to you every day",
@@ -98,11 +93,6 @@
       "ich rufe täglich zu dir",
       "I call to you daily",
       "de"
-    ],
-    [
-      "choneni Adonai ki eleikha ekra kol hayom",
-      "be merciful to me Lord, for I call to you all day",
-      "he"
     ],
     [
       "je t’invoque chaque jour",
@@ -123,28 +113,38 @@
       "Mi call yuh every day",
       "I call you every day",
       "jam"
+    ],
+    [
+      "abeg show me mercy",
+      "please show me mercy",
+      "pcm"
+    ],
+    [
+      "choneni Adonai ki eleikha ekra kol hayom",
+      "be merciful to me Lord, for I call to you all day",
+      "he"
     ]
   ],
   "4": [
-    [
-      "make my soul glad",
-      "make my soul glad",
-      "pcm"
-    ],
     [
       "mo gbé ẹ̀mí mi sókè sí ọ",
       "I lift my soul to you",
       "yo"
     ],
     [
+      "Mi lift mi soul to yuh",
+      "I lift my soul to you",
+      "jam"
+    ],
+    [
+      "abeg make my soul glad",
+      "please gladden my soul",
+      "pcm"
+    ],
+    [
       "erfreue die Seele deines Dieners",
       "gladden your servant’s soul",
       "de"
-    ],
-    [
-      "sameach nefesh avdekha ki eleikha Adonai nafshi essa",
-      "gladden your servant’s soul, for to you Lord I lift my soul",
-      "he"
     ],
     [
       "réjouis l’âme de ton serviteur",
@@ -162,9 +162,9 @@
       "ha"
     ],
     [
-      "Mi lift mi soul to yuh",
-      "I lift my soul to you",
-      "jam"
+      "sameach nefesh avdekha ki eleikha Adonai nafshi essa",
+      "gladden your servant’s soul, for to you Lord I lift my soul",
+      "he"
     ]
   ],
   "5": [
@@ -184,26 +184,31 @@
       "de"
     ],
     [
-      "ki atah Adonai tov vesalach verav chesed lekhol korekha",
-      "for you Lord are good, forgiving, and abundant in mercy to all who call you",
-      "he"
-    ],
-    [
       "abundante en misericordia",
       "abundant in mercy",
       "es"
+    ],
+    [
+      "ki atah Adonai tov vesalach verav chesed lekhol korekha",
+      "for you Lord are good, forgiving, and abundant in mercy to all who call you",
+      "he"
     ]
   ],
   "6": [
     [
-      "hear my prayer well",
-      "hear my prayer fully",
+      "abeg hear my prayer well",
+      "please hear my prayer fully",
       "pcm"
     ],
     [
       "fetí sí ohùn ìrawọ́ ẹ̀bẹ̀ mi",
       "attend to the voice of my pleas",
       "yo"
+    ],
+    [
+      "sikiliza sauti ya maombi yangu",
+      "listen to the voice of my prayers",
+      "sw"
     ],
     [
       "achte auf mein Flehen",
@@ -214,11 +219,6 @@
       "haazina Adonai tefilati vehakshiva bekol tachanunotai",
       "give ear to my prayer LORD and attend to my pleading voice",
       "he"
-    ],
-    [
-      "sikiliza sauti ya maombi yangu",
-      "listen to the voice of my prayers",
-      "sw"
     ]
   ],
   "7": [
@@ -272,11 +272,6 @@
       "pcm"
     ],
     [
-      "yóò yin orúkọ rẹ",
-      "will glorify your name",
-      "yo"
-    ],
-    [
       "alle Völker beten dich an",
       "all nations worship you",
       "de"
@@ -285,6 +280,11 @@
       "kol goyim asher asita yavo-u veyishtachavu lefaneikha Adonai",
       "all nations you made will come worship before you Lord",
       "he"
+    ],
+    [
+      "yóò yin orúkọ rẹ",
+      "will glorify your name",
+      "yo"
     ]
   ],
   "10": [
@@ -294,14 +294,14 @@
       "pcm"
     ],
     [
-      "ìwọ nìkan ni Ọlọ́run",
-      "you alone are God",
-      "yo"
-    ],
-    [
       "du tust wunderbare Dinge",
       "you do wondrous things",
       "de"
+    ],
+    [
+      "ìwọ nìkan ni Ọlọ́run",
+      "you alone are God",
+      "yo"
     ],
     [
       "ki gadol atah veoseh niflaot atah Elohim levadekha",
@@ -311,8 +311,8 @@
   ],
   "11": [
     [
-      "teach me your way",
-      "teach me your way",
+      "abeg show me your way",
+      "please teach me your way",
       "pcm"
     ],
     [
@@ -338,14 +338,14 @@
       "pcm"
     ],
     [
-      "èmi yóò yìn orúkọ rẹ títí láé",
-      "I will glorify your name forever",
-      "yo"
-    ],
-    [
       "mit ganzem Herzen danken",
       "give thanks with my whole heart",
       "de"
+    ],
+    [
+      "èmi yóò yìn orúkọ rẹ títí láé",
+      "I will glorify your name forever",
+      "yo"
     ],
     [
       "odekha Adonai Elohai bekhol levavi vaakhabedah shimkha leolam",
@@ -360,6 +360,11 @@
       "pcm"
     ],
     [
+      "ki chasdekha gadol alai vehitzalta nafshi misheol tachtiyah",
+      "for your mercy is great toward me and you saved my soul from lowest Sheol",
+      "he"
+    ],
+    [
       "gbà ẹ̀mí mi là",
       "saved my soul",
       "yo"
@@ -368,11 +373,6 @@
       "aus der tiefsten Unterwelt gerettet",
       "rescued from deepest Sheol",
       "de"
-    ],
-    [
-      "ki chasdekha gadol alai vehitzalta nafshi misheol tachtiyah",
-      "for your mercy is great toward me and you saved my soul from lowest Sheol",
-      "he"
     ]
   ],
   "14": [
@@ -399,8 +399,8 @@
   ],
   "15": [
     [
-      "full of deep compassion",
-      "are full of deep compassion",
+      "you full of deep compassion",
+      "you are full of deep compassion",
       "pcm"
     ],
     [
@@ -443,8 +443,8 @@
   ],
   "17": [
     [
-      "one clear good sign",
-      "one clear sign for good",
+      "show me one clear good sign",
+      "show me one clear sign for good",
       "pcm"
     ],
     [

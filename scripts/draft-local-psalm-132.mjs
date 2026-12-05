@@ -32,7 +32,7 @@ const rows = [
   row(`The LORD chose Zion, {{pcm}}; {{he}}—{{de}}. {{yo}} is what he desired.`,
     ['God choose Zion himself', 'God himself chose Zion'], ['ibùgbé tí ó fẹ́', 'the dwelling that he desired'], ['zu seiner Wohnung erwählt', 'chosen as his dwelling'], ['ki vachar Adonai beTziyon ivah lemoshav lo', 'for the LORD chose Zion and desired it as his dwelling']),
   row(`God says, “This is {{yo}}, {{he}}. {{pcm}}—I will dwell here, {{de}}, because I desire this place.”`,
-    ['I go stay here forever', 'I will stay here forever'], ['ibi ìsinmi mi títí láé', 'my resting place forever'], ['hier will ich wohnen', 'here I will dwell'], ['zot menuchati adei ad po eshev ki ivitiha', 'this is my rest forever; here I will dwell, for I desired it']),
+    ['Na here be my rest forever', 'this is my rest forever'], ['ibi ìsinmi mi títí láé', 'my resting place forever'], ['hier will ich wohnen', 'here I will dwell'], ['zot menuchati adei ad po eshev ki ivitiha', 'this is my rest forever; here I will dwell, for I desired it']),
   row(`“I will bless her provisions abundantly, {{pcm}}; {{he}}. I will satisfy her poor with bread, {{yo}}, {{de}}.”`,
     ['I bless all her food', 'I bless all her provisions'], ['àwọn tálákà rẹ̀ ní oúnjẹ', 'her poor have food'], ['die Armen mit Brot sättigen', 'satisfy the poor with bread'], ['tzeidah barekh avarekh evyoneha asbia lachem', 'I will abundantly bless her provisions and satisfy her poor with bread']),
   row(`“I will clothe her priests with salvation, {{pcm}}, {{yo}}; {{he}}. Her faithful ones will shout for joy, {{de}}.”`,

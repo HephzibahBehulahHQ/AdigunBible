@@ -16,3 +16,5 @@ Independent follow-up (2026-11-29): compared all nine saved source verses with e
 
 - Verse 3 now keeps the captors' demand for a joyful Zion song in a sober voice, removing “That's wild” from the exile lament. It still names the captives and their devastators.
 - Regenerated 9/9 ordered verses and 54/54 matching glosses. Current reader verifier and strict structural audit pass. Their fixed-cue heuristic flags all nine verses; sober lament and imprecation require full human voice and theological review, with native-language and visual hover/navigation/rendering still pending.
+
+2026-12-05 local validation: Recompiled after the shared emoji classifier correction; `verify-local-reader-candidate.mjs Psalms 137` and strict `audit-local-voice.mjs` passed with 9 ordered source/draft verses and 54 reader-matched hover glosses. The false `sin` substring emoji matches were absent on recheck. This structural result does not close independent full spoken Gen Z voice, native-language/gloss accuracy, Scripture-meaning, or rendered hover/navigation review. Status remains provisional.

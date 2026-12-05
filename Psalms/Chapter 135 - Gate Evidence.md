@@ -19,3 +19,5 @@ Further same-day pass: shortened Hebrew retellings in verses 9–10, 12–13, an
 
 - Verse 9 now addresses Egypt's signs and wonders soberly instead of opening the judgment with “hold up”; Pharaoh and his servants remain explicit.
 - Regenerated 21/21 ordered verses and 102/102 matching glosses. Current reader verifier and strict structural audit pass, with nine main-prose cue advisories. Independent whole-verse voice/meaning, native language and hover-gloss precision, and reader rendering remain pending.
+
+2026-12-05 local validation: Recompiled after the shared emoji classifier correction; `verify-local-reader-candidate.mjs Psalms 135` and strict `audit-local-voice.mjs` passed with 21 ordered source/draft verses and 102 reader-matched hover glosses. The false `sin` substring emoji matches were absent on recheck. This structural result does not close independent full spoken Gen Z voice, native-language/gloss accuracy, Scripture-meaning, or rendered hover/navigation review. Status remains provisional.

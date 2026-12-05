@@ -14,3 +14,5 @@ The short chapter's quotas produce conspicuous strings of near-translation, espe
 
 - Rewove the three verses around the night servants' blessing, raised hands in the holy place, and the blessing from Zion by heaven and earth's Maker. The saved source's commands and benediction remain intact.
 - Regenerated 3/3 ordered verses and 30/30 hover glosses. Current reader verifier and strict structural audit pass, with one main-prose cue advisory. Independent language, full voice/meaning, hover/navigation, and rendering review remain pending; this is provisional.
+
+2026-12-05 local validation: Recompiled after the shared emoji classifier correction; `verify-local-reader-candidate.mjs Psalms 134` and strict `audit-local-voice.mjs` passed with 3 ordered source/draft verses and 30 reader-matched hover glosses. The false `sin` substring emoji matches were absent on recheck. This structural result does not close independent full spoken Gen Z voice, native-language/gloss accuracy, Scripture-meaning, or rendered hover/navigation review. Status remains provisional.

@@ -14,3 +14,9 @@ Status: **draft; editorial quality gate not passed**. Independent voice, meaning
 - Read all 12 saved source verses against the emoji-stripped draft. Verse 6 now names a **chariot** rather than an ordinary cart; verse 11 separates paid vows from gifts brought by those around God; verse 12 no longer adds “proud” to the princes. Verse 4's “your glory” now uses second-person Yoruba `rẹ`; verses 1–2 and 12 retain third-person `rẹ̀` for God.
 - Regenerated and compiled: 12/12 ordered verses and 66/66 hover gloss matches. Strict audit has no hard structural failures but flags verse 11 for no main-prose cue. The defeated-warrior scene, mountains image and stacked multilingual clauses remain editorial/native/theological review items.
 - Current reader rendering and actual mouse-hover inspection remain **pending**. This is not release approval.
+
+## Post-mapper local validation — 5 December 2026
+
+- Regenerated with the corrected shared Psalm emoji mapper, then compiled: 12/12 source-ordered verses; 66/66 hover gloss entries matched by the local reader-candidate verifier. Core Pidgin, Yoruba, German, and Hebrew switches meet the automated per-verse minimum; chapter language mix and strict structural audit passed with zero hard failures.
+- No new source-wording correction was recorded in this pass; prior local editorial notes remain applicable.
+- Full original spoken-voice, theological meaning, native-language accuracy, actual reader hover/navigation, and visual rendering still need independent review. This remains a provisional local draft, not final release approval.

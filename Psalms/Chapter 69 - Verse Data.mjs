@@ -110,7 +110,7 @@ export default [
     ['my soul wey dey hurt', 'my soul that is hurting'],
     ['ẹ̀mí mi fẹ́ ìràpadà', 'my soul needs redemption'],
     ['rette mich wegen meiner Feinde', 'rescue me because of my enemies'],
-    ['kirvah el nafshi gealah', 'draw near to my soul redeem it']),
+    ['karevah el nafshi gealah lemaan oyvai pdeni', 'draw near to my soul and redeem it; deliver me because of my enemies']),
   r(`You {{pcm}}, God; {{yo}}. {{de}}; {{he}}. Seriously, every adversary is right there in your sight.`,
     ['know my shame finish', 'know my shame completely'],
     ['ìtìjú mi hàn gbangba', 'my shame is plain to see'],

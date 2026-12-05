@@ -21,3 +21,9 @@ Independent follow-up (2026-11-29): read all 18 saved source verses against emoj
 
 - Verse 7 now names Gebal, Ammon, Amalek, the Philistines, and Tyre's people in the spoken narrator as well as the existing switches. The four core-language phrases and source order remain intact.
 - Regenerated 18/18 verses and 90/90 matching glosses; current reader verifier and strict structural audit pass. Its fixed-cue heuristic still flags all 18 verses, so this is not full voice approval. Native-language, meaning, actual hover/navigation, and rendering checks remain pending.
+
+## Post-mapper local validation — 5 December 2026
+
+- Regenerated with the corrected shared Psalm emoji mapper, then compiled: 18/18 source-ordered verses; 90/90 hover gloss entries matched by the local reader-candidate verifier. Core Pidgin, Yoruba, German, and Hebrew switches meet the automated per-verse minimum; chapter language mix and strict structural audit passed with zero hard failures.
+- No new source-wording correction was recorded in this pass; prior local editorial notes remain applicable.
+- Full original spoken-voice, theological meaning, native-language accuracy, actual reader hover/navigation, and visual rendering still need independent review. This remains a provisional local draft, not final release approval.

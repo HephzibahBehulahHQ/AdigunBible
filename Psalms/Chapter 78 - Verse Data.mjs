@@ -266,7 +266,7 @@ export default [
     ['ìbínú ńlá jó sí wọn', 'great wrath burned toward them'],
     ['Verderben bringende Boten kamen', 'destruction-bringing messengers came'],
     ['vayishlach bam charon apo malakhei', 'he sent his fierce anger among them messengers']),
-  r(`He {{pcm}}; {{yo}}. {{de}}; {{he}}. For real, pestilence became the path to death.`,
+  r(`He {{pcm}}; {{yo}}. {{de}}; {{he}}. His wrath opened the road to death: he did not spare their lives from pestilence.`,
     ['make way for wrath', 'made a way for wrath'],
     ['ẹ̀mí wọn kò rí ààbò', 'their lives found no shelter'],
     ['die Seuche nahm ihr Leben', 'the plague took their lives'],

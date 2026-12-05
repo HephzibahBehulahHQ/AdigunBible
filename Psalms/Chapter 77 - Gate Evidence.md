@@ -14,3 +14,9 @@ Status: **draft; editorial quality gate not passed**. Independent voice, meaning
 - Read all 20 saved source verses against the emoji-stripped draft, following the sleepless doubt into remembered rescue. Corrected second-person Yoruba `rẹ` for God's “your wonders/works/power/path” in verses 11, 12, 14, and 19; third-person uses in the doubt questions remain. Verse 20 now says God led the flock by Moses and Aaron's hands without adding an unsupported “gentle” adverb.
 - Regenerated and compiled: 20/20 ordered verses and 98/98 hover gloss matches. Strict audit has no hard structural failures but flags verse 20 for no main-prose cue. The difficult night pain and verse 10 Hebrew, plus repeated translated clauses, still need closer native/theological and full voice review.
 - Current reader rendering and actual mouse-hover inspection remain **pending**. This is not release approval.
+
+## Post-mapper local validation — 5 December 2026
+
+- Regenerated with the corrected shared Psalm emoji mapper, then compiled: 20/20 source-ordered verses; 98/98 hover gloss entries matched by the local reader-candidate verifier. Core Pidgin, Yoruba, German, and Hebrew switches meet the automated per-verse minimum; chapter language mix and strict structural audit passed with zero hard failures.
+- No new source-wording correction was recorded in this pass; prior local editorial notes remain applicable.
+- Full original spoken-voice, theological meaning, native-language accuracy, actual reader hover/navigation, and visual rendering still need independent review. This remains a provisional local draft, not final release approval.

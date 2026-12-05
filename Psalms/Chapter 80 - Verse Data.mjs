@@ -102,7 +102,7 @@ export default [
     ['sie vergehen vor deinem Zorn', 'they perish before your wrath'],
     ['serufah vaesh kesuchah migaarat panecha', 'burned with fire cut down at the rebuke of your face']),
   r(`{{pcm}}—{{he}}. The son of man you made strong for yourself, {{yo}}; {{de}}. Keep your hand upon him.`,
-    ['Make your hand dey pon di man at your right hand', 'let your hand be upon the man at your right hand'],
+    ['Abeg put your hand on di man for your right hand', 'let your hand be upon the man at your right hand'],
     ['ọmọ ènìyàn tí o fún lágbára', 'the son of man whom you strengthened'],
     ['du stärkst diesen Menschensohn', 'you strengthen this son of man'],
     ['tehi yadekha al ish yeminekha', 'let your hand be on the man of your right hand']),

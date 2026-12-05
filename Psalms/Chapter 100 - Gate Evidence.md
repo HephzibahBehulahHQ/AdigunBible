@@ -18,3 +18,5 @@ Source-clause follow-up (2026-12-01): verse 3's English frame now explicitly say
 
 - Verse 1 now calls all lands into the joyful noise in a direct, conversational opening. Its source scope and existing switched phrases remain intact.
 - Regenerated 5/5 ordered verses and 42/42 matching glosses; current reader verifier and strict structural audit pass, with four main-prose cue advisories. Natural voice across the other verses, native-language and meaning review, live hover/navigation, and rendering remain pending.
+
+Post-mapper structural check (2026-12-05): Saved source and local draft both contain 5 ordered verses. Regenerated with the corrected emoji mapper, compiled 42 contextual hover glosses, and passed reader-token match 42/42; strict structural audit reported zero hard flags. Nigerian Pidgin, Yoruba, German, and Hebrew tokens occur in every verse. This is structural evidence only: full independent meaning and spoken Gen Z voice review, native-language naturalness, and actual reader hover/rendering remain pending. The chapter remains provisional.

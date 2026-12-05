@@ -24,3 +24,9 @@ Source-pronoun follow-up (2026-12-01): verse 16 of the saved source switches fro
 Speaker-boundary follow-up (2026-12-01): [NET's Hebrew and translation notes](https://classic.net.bible.org/bible.php?book=Psa&chapter=81) read verse 15's verb forms as a parenthetical wish/prayer by the psalmist, then resume God's conditional speech in verse 16. [Revised JPS with Hebrew](https://www.sefaria.org/Psalms.81?with=Tanakh) also ends the divine quotation after verse 14. The active verse 15 now has no direct-God quotation and phrases the LORD-haters' cowering and lasting humiliation as a wish. Verse 16 retains the saved source's third-person wheat clause and first-person honey clause. This is a supported editorial choice, not proof that the original speaker boundary is certain.
 
 The chapter-local generator passed `node --check`; regeneration and compilation produced 16 ordered verses and 82 glosses. The reader-candidate verifier matched all 82 glosses; the strict voice audit found zero hard flags and 14 fixed-cue advisories. Native-language review, full theological/voice approval, actual hover interaction, and current-reader rendering remain pending. No final release approval is claimed.
+
+## Post-mapper local validation — 5 December 2026
+
+- Regenerated with the corrected shared Psalm emoji mapper, then compiled: 16/16 source-ordered verses; 82/82 hover gloss entries matched by the local reader-candidate verifier. Core Pidgin, Yoruba, German, and Hebrew switches meet the automated per-verse minimum; chapter language mix and strict structural audit passed with zero hard failures.
+- No new source-wording correction was recorded in this pass; prior local editorial notes remain applicable.
+- Full original spoken-voice, theological meaning, native-language accuracy, actual reader hover/navigation, and visual rendering still need independent review. This remains a provisional local draft, not final release approval.
