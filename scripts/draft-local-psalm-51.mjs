@@ -56,7 +56,7 @@ const rows = [
     ['pcm','make your favor reach Zion do am good','show Zion your favor and do good to her'], ['yo','kọ́ àwọn odi Jerúsálẹ́mù','build the walls of Jerusalem'], ['de','baue Jerusalems Mauern auf','build Jerusalem’s walls'], ['he','heitivah birtzonekha et Tziyon tivneh chomot Yerushalayim','do good in your favor to Zion; build the walls of Jerusalem'], ['sw','jenga kuta za Yerusalemu','build the walls of Jerusalem'],
   ] },
   { text: `Then you'll welcome the right sacrifices: {{pcm}}. Burnt offerings, whole offerings—{{yo}}; {{de}}. {{he}}. Then bulls will be brought to your altar.`, sw: [
-    ['pcm','di sacrifices wey dey right go make you glad','righteous sacrifices will please you'], ['yo','ẹbọ sísun pẹ̀lú ẹbọ pípé','burnt offering and whole offering'], ['de','Stiere werden auf deinem Altar geopfert','bulls are offered on your altar'], ['he','az tachpotz zivchei tzedek olah vechalil yaalu farim','then you delight in righteous sacrifices, burnt and whole offerings; bulls are offered'],
+    ['pcm','di sacrifices wey dey right go make you glad','righteous sacrifices will please you'], ['yo','ẹbọ sísun pẹ̀lú ẹbọ pípé','burnt offering and whole offering'], ['de','Stiere werden auf deinem Altar geopfert','bulls are offered on your altar'], ['he','az tachpotz zivchei tzedek olah vechalil az yaalu farim','then you delight in righteous sacrifices, burnt and whole offerings; then bulls are offered'],
   ] },
 ];
 

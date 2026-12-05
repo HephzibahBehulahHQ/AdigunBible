@@ -39,3 +39,13 @@ Status: **provisional local draft**; no reader or Git edits. Source: existing `P
 
 - Re-read all six saved source verses against the emoji-stripped draft. Recast verses 1–5 in spoken, contemporary rhythm while keeping the fool's denial, God's search, universal corruption, devouring workers, fear, scattered besieger bones, and Israel's shame of them in order. Verse 6 retains the wish for rescue from Zion and the return from captivity.
 - Regenerated 6/6 verses, compiled 42 glosses, passed strict structural audit (three remaining prose-cue advisories) and reader token matching 42/42. The chapter remains provisional while independent native-language, theological, full voice, and visual hover/rendering approval is pending.
+
+## Hebrew phrase spot check, 5 December 2026
+
+- Checked all six Hebrew switch clauses against the [Westminster Leningrad Codex transliteration](https://www.biblehub.com/wlct/psalms/53.htm), matching by clause where the source's numbering differs because of the superscription. The quoted phrases carry the intended denial, heavenly search, universal turning, devouring workers, misplaced fear, and hoped-for Zion rescue. The short contextual glosses match those clauses; spelling and apostrophe choices are transliteration variants.
+- This is a phrase-level source check, not an independent native-language fluency or final full-chapter approval. Visual hover/rendering remains pending.
+
+## Yoruba encampment phrase check, 5 December 2026
+
+- Compared Psalm 53:5's besieger clause with the [Yoruba verse](https://hallelujah.today/bible/yoruba/psalms/53/5) and a [translation note on the Hebrew](https://tips.translation.bible/tip_verse/ps-535/). Replaced the uncertain `olùdóko` with the natural clause `àwọn tó dó tì ọ́ ká` and updated its contextual gloss to identify those encamped against the hearer.
+- Regenerated 6/6 verses and matched 42/42 glosses. This targeted phrase check does not close native-language or full theological/visual review.

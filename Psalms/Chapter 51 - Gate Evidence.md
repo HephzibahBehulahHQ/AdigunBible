@@ -56,3 +56,8 @@ Status: **provisional draft; editorial and visual gates pending**. Source: exist
 
 - Compared all 19 saved source verses with the emoji-stripped draft. Recast verses 4, 7, and 11–19 into more spoken prayer without turning repentance into a joke. Removed the unsupported claim that the speaker could not force praise in verse 15; verse 14 now names guilt for bloodshed clearly. The joy, sacrifice, Zion, and Jerusalem claims remain in sequence.
 - Regenerated 19/19 verses and compiled 94 contextual glosses. Strict structural audit passed with 19 prose-cue advisories; reader token matching passed 94/94. Independent full voice, native-language, theological and visual hover/rendering approval remains pending; this is still provisional.
+
+## Hebrew clause spot check, 5 December 2026
+
+- Compared the chapter's Hebrew switch clauses with the [Westminster Leningrad Codex transliteration](https://biblehub.com/wlct/psalms/51.htm). Verse 19 now includes the repeated `az` (“then”) before the bulls rise on the altar; the contextual gloss names that sequence. Regenerated 19 verses and matched all 94 glosses.
+- This check covers the selected clauses, not independent full-chapter native fluency or final theological/visual approval.

@@ -44,3 +44,8 @@ Reverse Yoruba possessive audit (2026-11-29): verse 7 addresses a man in the thi
 
 - Re-read all nine saved source verses against the emoji-stripped draft. Verse 4 now frames the love of destructive speech directly, without an extra claim about accidental slips. Verse 6 explicitly keeps the righteous seeing, fearing, and then laughing in source order.
 - Regenerated 9/9 verses and compiled 54 glosses. Strict structural audit passed with eight prose-cue advisories; reader token matching passed 54/54. Independent full voice, native-language, theological and visual hover/rendering approval remains pending; still provisional.
+
+## Hebrew phrase check, 5 December 2026
+
+- Compared the short Hebrew switches with the [Westminster Leningrad Codex transliteration](https://biblehub.com/wlct/psalms/52.htm). Corrected verse 4's deceitful-tongue ending to mirmah and verse 5's destroy/pluck sequence to include yachtkha veyisachakha; the contextual gloss remains faithful.
+- Regenerated 9/9 verses and 54 glosses; compilation, strict structural audit, and reader token matching passed. This is phrase-level checking only; independent full native-language and visual review remains pending.
