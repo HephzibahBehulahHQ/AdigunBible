@@ -35,6 +35,38 @@ class StandaloneVersionTests(unittest.TestCase):
         with patch('urllib.request.urlopen', return_value=io.BytesIO(json.dumps(payload).encode('utf-8'))):
             self.assertEqual(module['run_cloudflare']('account', 'token', 'model', 'prompt', rows), rows)
 
+    def test_local_provider_uses_structured_json_without_any_http_request(self):
+        rows = [{'number': 1, 'text': 'God🙏 made✨ earth🌍.'}]
+        class Local:
+            def create_chat_completion(self, **kwargs):
+                self.request = kwargs
+                return {'choices': [{'message': {'content': json.dumps({'verses': [{'number': 1, 'words': [{'word': 'God', 'emoji': '🙏'}, {'word': 'made', 'emoji': '✨'}, {'word': 'earth', 'emoji': '🌍', 'punctuation': '.'}]}]})}}]}
+        local = Local()
+        with patch('urllib.request.urlopen', side_effect=AssertionError('Local inference must not use HTTP')):
+            self.assertEqual(module['run_local'](local, 'Keep meaning', rows), rows)
+        self.assertEqual(local.request['response_format']['schema']['properties']['verses']['minItems'], 1)
+        self.assertEqual(local.request['messages'][0]['content'], 'Keep meaning')
+
+    def test_invalid_local_model_and_malformed_output_are_refused(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / 'wrong.gguf'
+            path.write_bytes(b'not a model')
+            with self.assertRaises(ValueError):
+                module['load_local_model'](path)
+        class BadLocal:
+            def create_chat_completion(self, **kwargs):
+                return {'choices': [{'message': {'content': '{"wrong":true}'}}]}
+        with self.assertRaisesRegex(ValueError, 'verse rows'):
+            module['run_local'](BadLocal(), 'prompt', [{'number': 1, 'text': 'Source'}])
+
+    def test_source_wording_with_added_emojis_is_still_refused(self):
+        with self.assertRaisesRegex(ValueError, 'merely decorated'):
+            module['validate_rows']([{'number': 1, 'text': 'God🙏 made✨ earth🌍.'}], [1], {1: 'God made earth.'}, 'genz')
+
+    def test_local_dry_run_needs_no_ai_credentials_or_weights(self):
+        with patch.dict('os.environ', {}, clear=True):
+            self.assertEqual(module['main'](['--mode', 'genz', '--book', 'GEN', '--chapter', '1', '--provider', 'local', '--dry-run']), 0)
+
     def test_import_ignores_pending_and_rejects_unreviewed_approval(self):
         source = module['load_source']()[('GEN', 1)]
         with tempfile.TemporaryDirectory() as directory:
