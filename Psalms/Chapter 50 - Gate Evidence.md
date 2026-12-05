@@ -58,3 +58,9 @@ This evidence does not mark Psalm 50 editorially complete.
 - Improved spoken Nigerian Pidgin in verse 3 (`E dey come, e no go keep quiet`) and verse 14 (`bring thanks come pay wetin you promise`), retaining the source's coming without silence, thanksgiving, and vow.
 - Regenerated Psalm 50 and compiled 23 ordered verses with 115 hover glosses. The reader-candidate verifier matched all 115 glosses and found 23 switches each for Yoruba, Pidgin, Hebrew, and German; the strict voice audit had zero hard failures and 16 main-prose cue advisories.
 - Independent native-language fluency, full theological/editorial voice approval, and actual mouse-hover and current-reader rendering checks remain pending. This pass does not mark the chapter final.
+
+## Hebrew form follow-up, 5 December 2026
+
+- Compared the Psalm 50:18 and 50:22 Hebrew switches with the [MAM Hebrew text and transliteration](https://freely-given.org/BibleOriginals/Hebrew/AccentsPhrasing/Files/Psalm50Tr.html). Corrected `vatiretzu` to `vatirets` (verse 18) and `shocheche` to `shokhchei` (verse 22). The English hover meanings are unchanged.
+- Regenerated and compiled 23 ordered verses and 115 glosses. The reader-candidate verifier matched all 115 glosses; the strict voice audit had no structural failures and 16 main-prose cue advisories.
+- Full native-language, theological and Gen Z voice review, plus current-reader visual and mouse-hover verification, remain pending. This is not final chapter approval.
