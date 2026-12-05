@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 10,
+  "mode": "genz",
+  "source": "owned AdigunBible mix and contextual glosses",
+  "sourceMixSha256": "299cbe77ad5bdb8a26fe5612187a0757f80f7a28726ea2e56666eb5d0bb8a9c1",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-pending-review",
+  "reviewIssues": [
+    "Check Scripture meaning against bible.zip, single-language voice, unmatched glosses, and every emoji before approval."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "This✨ is✨ the✨ family✨ lineup✨ of✨ Noah✨ and✨ his✨ sons✨, Shem✨, Ham✨, and✨ Japheth✨. They✨ had✨ children✨ after✨ the✨ flood✨."
+    },
+    {
+      "number": 2,
+      "text": "Japheth✨ had✨ these✨ sons✨, the✨ children✨ in✨ his✨ line✨: Gomer✨, Magog✨, Madai✨, Javan✨, Tubal✨, Meshech✨, and✨ Tiras✨."
+    },
+    {
+      "number": 3,
+      "text": "Gomer✨ had✨ these✨ sons✨, his✨ children✨: Ashkenaz✨, Riphath✨, and✨ Togarmah✨."
+    },
+    {
+      "number": 4,
+      "text": "Javan✨ had✨ these✨ sons✨, the✨ children✨ in✨ his✨ line✨: Elishah✨, Tarshish✨, Kittim✨, and✨ Dodanim✨."
+    },
+    {
+      "number": 5,
+      "text": "From✨ these✨ lines✨, the✨ coastland✨ peoples✨ went✨ on✨ to✨ spread✨ out✨ across✨ their✨ lands✨. Each✨ group✨ had✨ its✨ own✨ language✨, families✨, and✨ nations✨."
+    },
+    {
+      "number": 6,
+      "text": "Ham✨ had✨ these✨ sons✨, his✨ children✨: Cush✨, Mizraim✨, Phut✨, and✨ Canaan✨."
+    },
+    {
+      "number": 7,
+      "text": "Cush✨ had✨ these✨ sons✨: Seba✨, Havilah✨, Sabtah✨, Raamah✨, and✨ Sabtechah✨. The✨ children✨ of✨ Raamah✨ were✨ Sheba✨ and✨ Dedan✨."
+    },
+    {
+      "number": 8,
+      "text": "Cush✨ became✨ the✨ father✨ of✨ the✨ child✨ Nimrod✨. Nimrod✨ went✨ on✨ to✨ grow✨ into✨ a✨ mighty✨ figure✨ on✨ earth✨."
+    },
+    {
+      "number": 9,
+      "text": "He✨ stood✨ out✨ as✨ a✨ mighty✨ hunter✨ before✨ the✨ LORD🙏. That✨ is✨ why✨ people✨ say✨, “Like✨ Nimrod✨, the✨ mighty✨ hunter✨ before✨ the✨ LORD🙏.”"
+    },
+    {
+      "number": 10,
+      "text": "His✨ kingdom✨ started✨ in✨ Babel✨, Erech✨, Accad✨, and✨ Calneh✨, all✨ in✨ the✨ land✨ of✨ Shinar✨."
+    },
+    {
+      "number": 11,
+      "text": "From✨ that✨ land✨, Asshur✨ went✨ out✨ and✨ built✨ the✨ cities✨ Nineveh✨, Rehoboth✨ Ir✨, and✨ Calah✨,"
+    },
+    {
+      "number": 12,
+      "text": "and✨ Resen✨, the✨ great✨ city✨ that✨ lies✨ between✨ Nineveh✨ and✨ Calah✨, in✨ that✨ area✨ between✨ the✨ two✨ cities✨."
+    },
+    {
+      "number": 13,
+      "text": "Mizraim✨ went✨ on✨ to✨ have✨ these✨ children✨ in✨ his✨ family✨ line✨: the✨ Ludim✨, Anamim✨, Lehabim✨, and✨ Naphtuhim✨,"
+    },
+    {
+      "number": 14,
+      "text": "plus✨ the✨ Pathrusim✨, the✨ Casluhim✨, whose✨ line✨ was✨ what✨ gave✨ rise✨ to✨ the✨ Philistines✨, and✨ the✨ Caphtorim✨, also✨ in✨ Mizraim’s✨ family✨."
+    },
+    {
+      "number": 15,
+      "text": "Canaan✨ had✨ Sidon✨, his✨ firstborn✨ child✨, then✨ Heth✨, the✨ next✨ name✨ in✨ his✨ family✨ list✨,"
+    },
+    {
+      "number": 16,
+      "text": "and✨ the✨ Jebusites✨, Amorites✨, and✨ Girgashites✨ were✨ in✨ his✨ family✨, his✨ line✨,"
+    },
+    {
+      "number": 17,
+      "text": "with✨ the✨ Hivites✨, Arkites✨, and✨ Sinites✨ also✨ in✨ that✨ line✨. They✨ were✨ also✨ in✨ the✨ family✨,"
+    },
+    {
+      "number": 18,
+      "text": "plus✨ the✨ Arvadites✨, Zemarites✨, and✨ Hamathites✨. After✨ that✨, the✨ families✨ of✨ Canaan✨ went✨ on✨ to✨ spread✨ out✨ across✨ the✨ land✨."
+    },
+    {
+      "number": 19,
+      "text": "The✨ border✨ of✨ Canaan✨ ran✨ from✨ Sidon✨ toward✨ Gerar✨ as✨ far✨ as✨ Gaza✨, then✨ toward✨ Sodom✨, Gomorrah✨, Admah✨, and✨ Zeboim✨ as✨ far✨ as✨ Lasha✨. That✨ was✨ the✨ edge✨ of✨ their✨ territory✨."
+    },
+    {
+      "number": 20,
+      "text": "These✨ are✨ the✨ children✨ of✨ Ham✨, grouped✨ by✨ their✨ clans✨, their✨ languages✨, their✨ lands✨, and✨ their✨ nations✨."
+    },
+    {
+      "number": 21,
+      "text": "Shem✨ went✨ on✨ to✨ have✨ children✨ too✨. He✨ was✨ the✨ ancestor✨ of✨ all✨ Eber’s✨ descendants✨ and✨ the✨ brother✨ of✨ Japheth✨, the✨ older✨ one✨."
+    },
+    {
+      "number": 22,
+      "text": "Shem✨ had✨ these✨ sons✨, his✨ children✨: Elam✨, Asshur✨, Arphaxad✨, Lud✨, and✨ Aram✨."
+    },
+    {
+      "number": 23,
+      "text": "Aram✨ had✨ these✨ sons✨, the✨ children✨ in✨ his✨ line✨: Uz✨, Hul✨, Gether✨, and✨ Mash✨."
+    },
+    {
+      "number": 24,
+      "text": "Arphaxad✨ became✨ the✨ father✨ of✨ his✨ child✨ Salah✨, and✨ Salah✨ became✨ the✨ father✨ of✨ Eber✨."
+    },
+    {
+      "number": 25,
+      "text": "Eber✨ had✨ two✨ sons✨. He✨ named✨ one✨ Peleg✨, because✨ the✨ earth✨ was✨ divided✨ in✨ his✨ days✨. His✨ brother’s✨ name✨ was✨ Joktan✨."
+    },
+    {
+      "number": 26,
+      "text": "These✨ were✨ the✨ children✨ of✨ Joktan✨, his✨ sons✨: Almodad✨, Sheleph✨, Hazarmaveth✨, and✨ Jerah✨,"
+    },
+    {
+      "number": 27,
+      "text": "and✨ Hadoram✨, Uzal✨, and✨ Diklah✨ also✨ were✨ in✨ the✨ family✨ of✨ Joktan✨, in✨ his✨ line✨,"
+    },
+    {
+      "number": 28,
+      "text": "with✨ Obal✨, Abimael✨, and✨ Sheba✨ also✨ in✨ the✨ line✨. They✨ too✨ were✨ in✨ the✨ family✨ of✨ Joktan✨,"
+    },
+    {
+      "number": 29,
+      "text": "and✨ Ophir✨, Havilah✨, and✨ Jobab✨. All✨ of✨ them✨ were✨ sons✨ of✨ Joktan✨, the✨ children✨ in✨ his✨ line✨."
+    },
+    {
+      "number": 30,
+      "text": "The✨ territory✨ where✨ they✨ lived✨ stretched✨ from✨ Mesha✨ in✨ the✨ direction✨ of✨ Sephar✨, the✨ hill✨ country✨ in✨ the✨ east✨."
+    },
+    {
+      "number": 31,
+      "text": "These✨ are✨ the✨ children✨ of✨ Shem✨, grouped✨ by✨ their✨ clans✨, their✨ languages✨, their✨ lands✨, and✨ their✨ nations✨."
+    },
+    {
+      "number": 32,
+      "text": "These✨ are✨ the✨ families✨ of✨ the✨ sons✨ of✨ Noah✨, by✨ their✨ lines✨ and✨ nations✨. From✨ them✨, the✨ nations✨ spread✨ over✨ the✨ earth✨ after✨ the✨ flood✨."
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "book": "NUM",
+  "chapter": 13,
+  "mode": "genz",
+  "source": "owned AdigunBible mix and contextual glosses",
+  "sourceMixSha256": "c29299359958bdf5c7fb8a9c6aae628c1276df6f0804b2cd3a7b85a248042f26",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-pending-review",
+  "reviewIssues": [
+    "Check Scripture meaning against bible.zip, single-language voice, unmatched glosses, and every emoji before approval."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 spoke✨ to✨ Moses✨. the✨ LORD🙏 spoke✨ to✨ Moses✨ · the✨ LORD🙏 spoke✨ to✨ Moses✨ · the✨ LORD🙏 spoke✨ to✨ Moses✨ saying✨ · the✨ LORD🙏 spoke✨ to✨ Moses✨."
+    },
+    {
+      "number": 2,
+      "text": "“Send✨ some✨ men✨ to✨ scout✨ Canaan✨, the✨ land✨ I'm✨ giving✨ Israel✨. Pick✨ one✨ man✨ from✨ each✨ ancestral✨ tribe✨. Each✨ one✨ must✨ be✨ a✨ leader✨ among✨ his✨ people✨.” send✨ men✨ to✨ scout✨ Canaan✨ · send✨ men✨ to✨ scout✨ Canaan✨ · send✨ men✨ to✨ scout✨ Canaan✨ · send✨ men✨ to✨ scout✨ Canaan✨."
+    },
+    {
+      "number": 3,
+      "text": "Moses✨ sent✨ them✨ out✨ from✨ the✨ wilderness✨ of✨ Paran✨, as✨ the✨ LORD🙏 had✨ told✨ him✨. Every✨ man✨ he✨ sent✨ was✨ a✨ leader✨ in✨ Israel✨. Moses✨ sent✨ them✨ from✨ the✨ Paran✨ wilderness✨ at✨ the✨ LORD’s✨ command✨ · Moses✨ sent✨ them✨ out✨ from✨ Paran✨ · Moses✨ sent✨ them✨ from✨ the✨ Paran✨ wilderness✨ · Moses✨ sent✨ them✨ from✨ the✨ Paran✨ wilderness✨."
+    },
+    {
+      "number": 4,
+      "text": "Here's✨ who✨ went✨. First✨ up✨ for✨ Reuben✨ was✨ Shammua✨, Zaccur's✨ son✨. from✨ the✨ tribe✨ of✨ Reuben✨: Shammua✨ son✨ of✨ Zaccur✨ · Shammua✨ went✨ for✨ Reuben✨ · Shammua✨ was✨ the✨ representative✨ of✨ the✨ tribe✨ of✨ Reuben✨ · Shammua✨ went✨ for✨ the✨ tribe✨ of✨ Reuben✨."
+    },
+    {
+      "number": 5,
+      "text": "Simeon✨ sent✨ Shaphat✨, Hori's✨ son✨. from✨ the✨ tribe✨ of✨ Simeon✨: Shaphat✨ son✨ of✨ Hori✨ · Shaphat✨ went✨ for✨ Simeon✨ · Shaphat✨ was✨ the✨ representative✨ of✨ the✨ tribe✨ of✨ Simeon✨ · Shaphat✨ went✨ for✨ the✨ tribe✨ of✨ Simeon✨."
+    },
+    {
+      "number": 6,
+      "text": "For✨ Judah✨, it✨ was✨ Caleb✨, Jephunneh's✨ son✨. from✨ the✨ tribe✨ of✨ Judah✨: Caleb✨ son✨ of✨ Jephunneh✨ · Caleb✨ went✨ for✨ Judah✨ · Caleb✨ was✨ the✨ representative✨ of✨ the✨ tribe✨ of✨ Judah✨ · Caleb✨ went✨ for✨ the✨ tribe✨ of✨ Judah✨."
+    },
+    {
+      "number": 7,
+      "text": "Issachar's✨ man✨ was✨ Igal✨, Joseph's✨ son✨. from✨ the✨ tribe✨ of✨ Issachar✨: Igal✨ son✨ of✨ Joseph✨ · Igal✨ went✨ for✨ Issachar✨ · Igal✨ was✨ the✨ representative✨ of✨ the✨ tribe✨ of✨ Issachar✨ · Igal✨ went✨ for✨ the✨ tribe✨ of✨ Issachar✨."
+    },
+    {
+      "number": 8,
+      "text": "Ephraim✨ sent✨ Hoshea✨, Nun's✨ son✨. from✨ the✨ tribe✨ of✨ Ephraim✨: Hoshea✨ son✨ of✨ Nun✨ · Hoshea✨ went✨ for✨ Ephraim✨ · Hoshea✨ was✨ the✨ representative✨ of✨ the✨ tribe✨ of✨ Ephraim✨ · Hoshea✨ went✨ for✨ the✨ tribe✨ of✨ Ephraim✨."
+    },
+    {
+      "number": 9,
+      "text": "For✨ Benjamin✨, it✨ was✨ Palti✨, Raphu's✨ son✨. from✨ the✨ tribe✨ of✨ Benjamin✨: Palti✨ son✨ of✨ Raphu✨ · Palti✨ went✨ for✨ Benjamin✨ · Palti✨ was✨ the✨ representative✨ of✨ the✨ tribe✨ of✨ Benjamin✨ · Palti✨ went✨ for✨ the✨ tribe✨ of✨ Benjamin✨."
+    },
+    {
+      "number": 10,
+      "text": "Zebulun's✨ man✨ was✨ Gaddiel✨, Sodi's✨ son✨. from✨ the✨ tribe✨ of✨ Zebulun✨: Gaddiel✨ son✨ of✨ Sodi✨ · Gaddiel✨ went✨ for✨ Zebulun✨ · Gaddiel✨ was✨ the✨ representative✨ of✨ the✨ tribe✨ of✨ Zebulun✨ · Gaddiel✨ went✨ for✨ the✨ tribe✨ of✨ Zebulun✨."
+    },
+    {
+      "number": 11,
+      "text": "From✨ Joseph's✨ line✨, the✨ tribe✨ of✨ Manasseh✨ sent✨ Gaddi✨, Susi's✨ son✨. from✨ the✨ tribe✨ of✨ Manasseh✨: Gaddi✨ son✨ of✨ Susi✨ · Gaddi✨ went✨ for✨ Manasseh✨ · Gaddi✨ was✨ the✨ representative✨ of✨ the✨ tribe✨ of✨ Manasseh✨ · Gaddi✨ went✨ for✨ the✨ tribe✨ of✨ Manasseh✨."
+    },
+    {
+      "number": 12,
+      "text": "Dan✨ sent✨ Ammiel✨, Gemalli's✨ son✨. from✨ the✨ tribe✨ of✨ Dan✨: Ammiel✨ son✨ of✨ Gemalli✨ · Ammiel✨ went✨ for✨ Dan✨ · Ammiel✨ was✨ the✨ representative✨ of✨ the✨ tribe✨ of✨ Dan✨ · Ammiel✨ went✨ for✨ the✨ tribe✨ of✨ Dan✨."
+    },
+    {
+      "number": 13,
+      "text": "For✨ Asher✨, it✨ was✨ Sethur✨, Michael's✨ son✨. from✨ the✨ tribe✨ of✨ Asher✨: Sethur✨ son✨ of✨ Michael✨ · Sethur✨ went✨ for✨ Asher✨ · Sethur✨ was✨ the✨ representative✨ of✨ the✨ tribe✨ of✨ Asher✨ · Sethur✨ went✨ for✨ the✨ tribe✨ of✨ Asher✨."
+    },
+    {
+      "number": 14,
+      "text": "Naphtali's✨ man✨ was✨ Nahbi✨, Vophsi's✨ son✨. from✨ the✨ tribe✨ of✨ Naphtali✨: Nahbi✨ son✨ of✨ Vophsi✨ · Nahbi✨ went✨ for✨ Naphtali✨ · Nahbi✨ was✨ the✨ representative✨ of✨ the✨ tribe✨ of✨ Naphtali✨ · Nahbi✨ went✨ for✨ the✨ tribe✨ of✨ Naphtali✨."
+    },
+    {
+      "number": 15,
+      "text": "Gad✨ sent✨ Geuel✨, Machi's✨ son✨. from✨ the✨ tribe✨ of✨ Gad✨: Geuel✨ son✨ of✨ Machi✨ · Geuel✨ went✨ for✨ Gad✨ · Geuel✨ was✨ the✨ representative✨ of✨ the✨ tribe✨ of✨ Gad✨ · Geuel✨ went✨ for✨ the✨ tribe✨ of✨ Gad✨."
+    },
+    {
+      "number": 16,
+      "text": "Those✨ are✨ the✨ names✨ of✨ the✨ men✨ Moses✨ sent✨ to✨ scout✨ the✨ land✨. Moses✨ gave✨ Hoshea✨, Nun's✨ son✨, the✨ name✨ Joshua✨. Moses✨ called✨ Hoshea✨ son✨ of✨ Nun✨ Joshua✨ · Moses✨ gave✨ Hoshea✨ the✨ name✨ Joshua✨ · Moses✨ named✨ Hoshea✨ Joshua✨ · Moses✨ gave✨ Hoshea✨ the✨ name✨ Joshua✨."
+    },
+    {
+      "number": 17,
+      "text": "Moses✨ sent✨ them✨ to✨ scout✨ Canaan✨. “Head✨ up✨ through✨ the✨ South✨, then✨ climb✨ into✨ the✨ hill✨ country✨. go✨ up✨ through✨ the✨ South✨ and✨ into✨ the✨ hill✨ country✨ · go✨ through✨ the✨ South✨ to✨ the✨ hill✨ country✨ · go✨ through✨ the✨ South✨ to✨ the✨ hill✨ country✨ · go✨ through✨ the✨ South✨ to✨ the✨ hill✨ country✨."
+    },
+    {
+      "number": 18,
+      "text": "Look✨ around✨ and✨ see✨ what✨ the✨ land✨ is✨ like✨. Check✨ whether✨ the✨ people✨ there✨ are✨ strong✨ or✨ weak✨, and✨ whether✨ there✨ are✨ a✨ few✨ or✨ a✨ lot✨ of✨ them✨. whether✨ strong✨ or✨ weak✨ and✨ whether✨ few✨ or✨ many✨ · check✨ whether✨ they✨ are✨ strong✨ or✨ weak✨ · see✨ whether✨ they✨ are✨ strong✨ or✨ weak✨ · check✨ the✨ inhabitants✨’ strength✨ and✨ number✨."
+    },
+    {
+      "number": 19,
+      "text": "See✨ whether✨ their✨ land✨ is✨ good✨ or✨ bad✨. What✨ about✨ the✨ towns✨ they✨ live✨ in✨? Are✨ they✨ camps✨ out✨ in✨ the✨ open✨, or✨ are✨ they✨ walled✨ towns✨? what✨ cities✨ they✨ live✨ in✨ whether✨ in✨ camps✨ or✨ strongholds✨ · check✨ whether✨ they✨ have✨ fortified✨ towns✨ · see✨ whether✨ their✨ towns✨ are✨ walled✨ · look✨ for✨ camps✨ and✨ fortified✨ towns✨."
+    },
+    {
+      "number": 20,
+      "text": "Is✨ the✨ soil✨ rich✨ or✨ poor✨? Are✨ there✨ trees✨ there✨ or✨ not✨? Be✨ brave✨, and✨ bring✨ back✨ some✨ fruit✨ from✨ the✨ land✨.” It✨ was✨ the✨ season✨ when✨ the✨ first✨ grapes✨ were✨ ripe✨. be✨ courageous✨ and✨ take✨ some✨ fruit✨ of✨ the✨ land✨ · be✨ brave✨ and✨ bring✨ back✨ fruit✨ · be✨ brave✨ and✨ bring✨ fruit✨ back✨ · take✨ courage✨ and✨ bring✨ fruit✨ back✨."
+    },
+    {
+      "number": 21,
+      "text": "So✨ they✨ went✨ up✨ and✨ scouted✨ the✨ land✨ from✨ the✨ Zin✨ wilderness✨ to✨ Rehob✨, near✨ the✨ entrance✨ to✨ Hamath✨. they✨ scouted✨ the✨ land✨ from✨ the✨ Zin✨ wilderness✨ to✨ Rehob✨ · they✨ scouted✨ from✨ Zin✨ to✨ Rehob✨ · they✨ explored✨ the✨ land✨ from✨ Zin✨ to✨ Rehob✨ · they✨ explored✨ the✨ land✨ from✨ Zin✨ to✨ Rehob✨."
+    },
+    {
+      "number": 22,
+      "text": "They✨ headed✨ up✨ through✨ the✨ South✨ to✨ Hebron✨. Ahiman✨, Sheshai✨, and✨ Talmai✨, the✨ descendants✨ of✨ Anak✨, were✨ there✨. Hebron✨ had✨ been✨ built✨ seven✨ years✨ before✨ Zoan✨ in✨ Egypt✨. Hebron✨ was✨ built✨ seven✨ years✨ before✨ Zoan✨ in✨ Egypt✨ · they✨ built✨ Hebron✨ seven✨ years✨ before✨ Zoan✨ · Hebron✨ was✨ built✨ seven✨ years✨ before✨ Zoan✨ · Hebron✨ was✨ built✨ seven✨ years✨ before✨ Zoan✨."
+    },
+    {
+      "number": 23,
+      "text": "They✨ came✨ to✨ the✨ Eshcol✨ Valley✨ and✨ cut✨ a✨ branch✨ that✨ held✨ a✨ single✨ cluster✨ of✨ grapes✨. Two✨ men✨ carried✨ it✨ on✨ a✨ pole✨ between✨ them✨. They✨ brought✨ some✨ pomegranates✨ and✨ figs✨ too✨. they✨ cut✨ a✨ branch✨ with✨ a✨ single✨ cluster✨ of✨ grapes✨ · they✨ cut✨ one✨ bunch✨ of✨ grapes✨ · they✨ cut✨ one✨ cluster✨ of✨ grapes✨ · they✨ cut✨ a✨ branch✨ with✨ one✨ cluster✨ of✨ grapes✨."
+    },
+    {
+      "number": 24,
+      "text": "They✨ called✨ the✨ place✨ the✨ Eshcol✨ Valley✨ because✨ of✨ that✨ cluster✨ of✨ grapes✨ the✨ Israelites✨ cut✨ there✨. that✨ place✨ was✨ named✨ Eshcol✨ Valley✨ because✨ of✨ the✨ cluster✨ · the✨ cluster✨ gave✨ the✨ valley✨ its✨ name✨ · the✨ cluster✨ gave✨ the✨ valley✨ its✨ name✨ · the✨ valley✨ got✨ its✨ name✨ from✨ the✨ cluster✨."
+    },
+    {
+      "number": 25,
+      "text": "They✨ came✨ back✨ from✨ scouting✨ the✨ land✨ after✨ forty✨ days✨. they✨ returned✨ from✨ scouting✨ the✨ land✨ after✨ forty✨ days✨ · they✨ came✨ back✨ after✨ forty✨ days✨ · they✨ returned✨ after✨ forty✨ days✨ · after✨ forty✨ days✨ they✨ came✨ back✨."
+    },
+    {
+      "number": 26,
+      "text": "They✨ returned✨ to✨ Moses✨, Aaron✨, and✨ the✨ whole✨ Israelite✨ assembly✨ at✨ Kadesh✨ in✨ the✨ Paran✨ wilderness✨. They✨ gave✨ their✨ report✨ to✨ Moses✨, Aaron✨, and✨ everybody✨ gathered✨ there✨. They✨ showed✨ them✨ the✨ fruit✨ from✨ the✨ land✨. they✨ came✨ to✨ Moses✨ Aaron✨ and✨ the✨ Israelite✨ assembly✨ · they✨ showed✨ everyone✨ fruit✨ from✨ the✨ land✨ · they✨ showed✨ them✨ the✨ fruit✨ of✨ the✨ land✨ · they✨ showed✨ them✨ the✨ fruit✨ of✨ the✨ land✨."
+    },
+    {
+      "number": 27,
+      "text": "They✨ told✨ Moses✨, “We✨ went✨ to✨ the✨ land✨ you✨ sent✨ us✨ to✨. For✨ real✨, it✨ flows✨ with✨ milk✨ and✨ honey✨. Here's✨ some✨ of✨ its✨ fruit✨. it✨ flows✨ with✨ milk✨ and✨ honey✨ and✨ this✨ is✨ its✨ fruit✨ · milk✨ and✨ honey✨ flow✨ there✨ · milk✨ and✨ honey✨ flow✨ there✨ · milk✨ and✨ honey✨ flow✨ there✨."
+    },
+    {
+      "number": 28,
+      "text": "But✨ the✨ people✨ there✨ are✨ strong✨, and✨ their✨ cities✨ are✨ huge✨ and✨ fortified✨. We✨ saw✨ Anak's✨ descendants✨ there✨ too✨. the✨ people✨ living✨ in✨ the✨ land✨ are✨ strong✨ and✨ the✨ cities✨ fortified✨ · the✨ people✨ are✨ strong✨ and✨ the✨ towns✨ fortified✨ · the✨ people✨ are✨ strong✨ and✨ their✨ towns✨ are✨ fortified✨ · the✨ people✨ are✨ strong✨ and✨ their✨ cities✨ fortified✨."
+    },
+    {
+      "number": 29,
+      "text": "The✨ Amalekites✨ live✨ in✨ the✨ South✨. The✨ Hittites✨, Jebusites✨, and✨ Amorites✨ live✨ in✨ the✨ hill✨ country✨. The✨ Canaanites✨ live✨ by✨ the✨ sea✨ and✨ along✨ the✨ Jordan✨.” the✨ Canaanites✨ live✨ by✨ the✨ sea✨ and✨ along✨ the✨ Jordan✨ · the✨ Canaanites✨ live✨ by✨ the✨ sea✨ and✨ the✨ Jordan✨ · the✨ Canaanites✨ live✨ by✨ the✨ sea✨ and✨ the✨ Jordan✨ · the✨ Canaanites✨ live✨ by✨ the✨ sea✨ and✨ the✨ Jordan✨."
+    },
+    {
+      "number": 30,
+      "text": "Caleb✨ got✨ the✨ people✨ quiet✨ in✨ front✨ of✨ Moses✨. “Let's✨ go✨ up✨ right✨ now✨ and✨ take✨ the✨ land✨. We✨ can✨ take✨ it✨!” let✨ us✨ go✨ up✨ and✨ take✨ possession✨ for✨ we✨ can✨ overcome✨ it✨ · let✨ us✨ go✨ take✨ it✨ now✨ · let✨ us✨ go✨ take✨ the✨ land✨ · let✨ us✨ go✨ up✨ and✨ take✨ the✨ land✨."
+    },
+    {
+      "number": 31,
+      "text": "But✨ the✨ men✨ who✨ went✨ with✨ him✨ said✨, “We✨ can't✨ go✨ up✨ against✨ those✨ people✨. They're✨ stronger✨ than✨ us✨.” we✨ cannot✨ go✨ against✨ the✨ people✨ because✨ they✨ are✨ stronger✨ than✨ we✨ are✨ · they✨ are✨ stronger✨ than✨ us✨ there✨ · they✨ are✨ stronger✨ than✨ us✨ · they✨ are✨ stronger✨ than✨ we✨ are✨."
+    },
+    {
+      "number": 32,
+      "text": "They✨ spread✨ a✨ bad✨ report✨ among✨ the✨ Israelites✨ about✨ the✨ land✨ they'd✨ scouted✨. “The✨ land✨ we✨ explored✨ swallows✨ up✨ the✨ people✨ who✨ live✨ there✨. Everybody✨ we✨ saw✨ was✨ tall✨. the✨ land✨ we✨ passed✨ through✨ to✨ scout✨ devours✨ its✨ inhabitants✨ · the✨ land✨ devours✨ its✨ people✨ · the✨ land✨ devours✨ its✨ inhabitants✨ · the✨ land✨ devours✨ its✨ own✨ inhabitants✨."
+    },
+    {
+      "number": 33,
+      "text": "We✨ saw✨ the✨ Nephilim✨ there✨. Anak's✨ descendants✨ come✨ from✨ the✨ Nephilim✨. To✨ ourselves✨ we✨ looked✨ like✨ grasshoppers✨, and✨ that's✨ how✨ we✨ looked✨ to✨ them✨ too✨.” we✨ were✨ like✨ grasshoppers✨ in✨ our✨ eyes✨ and✨ theirs✨ · we✨ looked✨ like✨ grasshoppers✨ to✨ ourselves✨ · we✨ looked✨ like✨ grasshoppers✨ to✨ ourselves✨ · we✨ looked✨ like✨ grasshoppers✨ to✨ ourselves✨."
+    }
+  ]
+}

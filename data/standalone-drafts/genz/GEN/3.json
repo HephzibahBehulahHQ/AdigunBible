@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 3,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "8e09f0ccb55dca3d99763a17767338c0a10d000a5a6a5b728b460d7ba5ff3812",
+  "model": "qwen3-8b",
+  "provider": "local",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-pending-review",
+  "reviewIssues": [
+    "Verses 6 and 9-11 use inappropriate slang or change divine speech; regenerate and review before approval.",
+    "Verse 18 may change the food claim by adding grass; verse 23 trivializes exile. Review meaning and tone across all 24 verses.",
+    "Verse 16 retains formal source phrasing at its start and needs full voice review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ snake✨ was✨ way✨ smoother✨ than✨ any✨ animal✨ God🙏 made✨, and✨ it✨ asked✨ the✨ woman✨, \"Like✨, did✨ God🙏 say✨ you✨ can't✨ eat✨ from✨ any✨ tree✨ in✨ the✨ garden✨?\""
+    },
+    {
+      "number": 2,
+      "text": "The✨ girl✨ told✨ the✨ snake✨, \"We✨ can✨ eat✨ from✨ the✨ fruit✨ of✨ all✨ the✨ trees✨ in✨ the✨ garden✨.\""
+    },
+    {
+      "number": 3,
+      "text": "But✨ the✨ fruit✨ in✨ the✨ middle✨ of✨ the✨ garden✨? God🙏 said✨ no✨, don’t✨ even✨ touch✨ it✨, or✨ you’re✨ done✨."
+    },
+    {
+      "number": 4,
+      "text": "The✨ snake✨ slid✨ up✨ to✨ the✨ woman✨ and✨ said✨, \"You✨ guys✨ won’t✨ actually✨ die😭, no✨ cap✨.\""
+    },
+    {
+      "number": 5,
+      "text": "And✨ the✨ snake✨ told✨ the✨ girl✨, \"You✨ won’t✨ die😭 for✨ sure✨,\"  \nBut✨ she✨ saw✨ the✨ tree✨ was✨ tasty✨, looked👀 good✨, and✨ made✨ you✨ smart✨,  \nSo✨ she✨ grabbed✨ some✨ fruit✨, ate✨ it✨, then✨ gave✨ it✨ to✨ her✨ guy✨,  \nAnd✨ he✨ ate✨ too✨—boom✨, now✨ you’re✨ like✨ gods🙏, knowing✨ right✨ and✨ wrong✨."
+    },
+    {
+      "number": 6,
+      "text": "She✨ saw✨ the✨ tree✨ was✨ lit✨, like✨, *boom✨*—good✨ for✨ food✨, like✨, *so✨ good✨*, and✨ it✨ looked👀 *vibes✨*—like✨, *so✨ pretty✨*—and✨ it✨ was✨ like✨, *oh✨, this✨ would✨ make✨ you✨ wise✨*, like✨, *so✨ smart✨*. So✨ she✨ grabbed✨ a✨ bite✨, like✨, *yup✨*, and✨ then✨ she✨ like✨, *shared✨ it✨ with✨ her✨ guy✨*, and✨ he✨ like✨, *ate✨ it✨ too✨*."
+    },
+    {
+      "number": 7,
+      "text": "They✨ both✨ saw✨ their✨ nakedness✨, realized✨ they✨ were✨ exposed✨, and✨ grabbed✨ some✨ fig✨ leaves✨ to✨ make✨ themselves✨ some✨ basic✨ cover-ups✨."
+    },
+    {
+      "number": 8,
+      "text": "And✨ they✨ heard✨ the✨ voice✨ of✨ the✨ Lord🙏 God🙏 walking✨ in✨ the✨ garden✨ like✨ it✨ was✨ chillin✨’ in✨ the✨ cool✨ of✨ the✨ day✨, and✨ Adam✨ and✨ his✨ wife✨ immediately✨ flipped✨ and✨ hid✨ behind✨ the✨ trees✨, trying✨ to✨ avoid✨ the✨ spotlight✨ of✨ the✨ Almighty✨."
+    },
+    {
+      "number": 9,
+      "text": "And✨ the✨ Lord🙏 God🙏 called✨ out✨ to✨ Adam✨, like✨, \"Yo✨, where✨ are✨ you✨ at✨?\""
+    },
+    {
+      "number": 10,
+      "text": "I✨ heard✨ your✨ voice✨ in✨ the✨ garden✨, and✨ I✨ was✨ like✨, *yo✨, I’m✨ in✨ trouble✨*—because✨ I✨ was✨ naked✨, and✨ I✨ was✨ like✨, *I✨ gotta✨ hide✨, I✨ gotta✨ hide✨*."
+    },
+    {
+      "number": 11,
+      "text": "And✨ he✨ goes✨, \"Who✨ even✨ told✨ you✨ you✨ was✨ naked✨? Did✨ you✨ just✨ chow✨ down✨ on✨ that✨ tree✨ I✨ told✨ you✨ not✨ to✨ touch✨?\""
+    },
+    {
+      "number": 12,
+      "text": "And✨ the✨ dude✨ said✨, \"The✨ girl✨ you✨ gave✨ me✨, she✨ gave✨ me✨ from✨ the✨ tree✨, and✨ I✨ ate✨.\""
+    },
+    {
+      "number": 13,
+      "text": "And✨ the✨ Lord🙏 God🙏 asked✨ the✨ woman✨, \"What’s✨ up✨ with✨ you✨? You✨ messed✨ up✨.\" She✨ replied✨, \"That✨ snake✨ tricked✨ me✨, and✨ I✨ bit✨.\""
+    },
+    {
+      "number": 14,
+      "text": "And✨ the✨ LORD🙏 God🙏 said✨ to✨ the✨ serpent✨, Because✨ you✨ did✨ this✨, you’re✨ cursed✨ more✨ than✨ any✨ cow✨ or✨ wild✨ animal✨. You’ll✨ crawl✨ on✨ your✨ belly✨ and✨ eat✨ dust✨ forever✨."
+    },
+    {
+      "number": 15,
+      "text": "And✨ I’ll✨ drop✨ a✨ vibe✨ between✨ you✨ and✨ the✨ woman✨, and✨ between✨ your✨ seed👀 and✨ her✨ seed👀—she’ll✨ hit✨ you✨ hard✨, but✨ you’ll✨ get✨ the✨ last✨ punch✨ on✨ her✨ heel✨."
+    },
+    {
+      "number": 16,
+      "text": "Unto✨ the✨ woman✨ he✨ said✨, I✨ will✨ make✨ your✨ pain✨ way✨ bigger✨ and✨ your✨ pregnancies✨ way✨ harder✨; you’ll✨ have✨ babies✨ in✨ pain✨, and✨ you’ll✨ want✨ your✨ husband✨, but✨ he’ll✨ be✨ the✨ boss✨ over✨ you✨."
+    },
+    {
+      "number": 17,
+      "text": "And✨ Adam✨, you✨ heard✨ your✨ wife’s✨ voice✨ and✨ bit✨ the✨ fruit✨, so✨ I’m✨ telling✨ you✨ straight✨—curse✨ the✨ ground✨ because✨ of✨ you✨. You’ll✨ eat✨ it✨ in✨ pain✨, every✨ day✨ of✨ your✨ life✨."
+    },
+    {
+      "number": 18,
+      "text": "Thorns✨ and✨ weeds✨ will✨ pop✨ up✨ everywhere✨, and✨ you’ll✨ be✨ stuck✨ eating✨ grass✨ and✨ wild✨ plants✨."
+    },
+    {
+      "number": 19,
+      "text": "In✨ the✨ sweat✨ of✨ your✨ face✨ you’ll✨ eat✨ bread✨, till✨ you✨ go✨ back✨ to✨ the✨ dirt✨; because✨ you✨ came✨ from✨ it✨, and✨ to✨ it✨ you’ll✨ go✨ back✨. You’re✨ dust✨, and✨ you’ll✨ turn✨ to✨ dust✨."
+    },
+    {
+      "number": 20,
+      "text": "Adam✨ named✨ his✨ wife✨ Eve✨, since✨ she✨ was✨ the✨ mom✨ of✨ all✨ the✨ living✨."
+    },
+    {
+      "number": 21,
+      "text": "The✨ LORD🙏 God🙏 made✨ coats✨ of✨ skins✨ for✨ Adam✨ and✨ his✨ wife✨, and✨ clothed✨ them✨."
+    },
+    {
+      "number": 22,
+      "text": "And✨ the✨ LORD🙏 God🙏 said✨, Look👀, the✨ man’s✨ become✨ like✨ us✨, knowing✨ good✨ and✨ evil✨: and✨ now✨, so✨ that✨ he✨ won’t✨ reach✨ out✨ and✨ grab✨ the✨ tree✨ of✨ life✨, eat✨ it✨, and✨ live✨ forever✨:"
+    },
+    {
+      "number": 23,
+      "text": "So✨ the✨ LORD🙏 God🙏 kicked✨ him✨ outta✨ Eden✨, to✨ work✨ the✨ soil✨ he✨ came✨ from✨."
+    },
+    {
+      "number": 24,
+      "text": "So✨ he✨ kicked✨ the✨ man✨ out✨, and✨ he✨ put✨ Cherubims✨ at✨ the✨ east✨ of✨ Eden’s✨ garden✨, with✨ a✨ fiery✨ sword✨ that✨ spins✨ around✨, blocking✨ the✨ path✨ to✨ the✨ tree✨ of✨ life✨."
+    }
+  ]
+}

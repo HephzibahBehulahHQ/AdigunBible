@@ -1,0 +1,289 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 12,
+  "mode": "genz",
+  "source": "owned AdigunBible mix and contextual glosses",
+  "sourceMixSha256": "f6e95a47dfc1bb2b9f6197d167f188c0cfde5c2fa5ba9945b57aa895a6b8269c",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-pending-review",
+  "reviewIssues": [
+    "Check Scripture meaning against bible.zip, single-language voice, unmatched glosses, and every emoji before approval."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "the✨ LORD🙏 then✨ spoke✨ to✨ Moses✨ and✨ Aaron✨ over✨ there✨ in✨ the✨ land✨ of✨ Egypt✨. This✨ is✨ how✨ he✨ spoke✨, as✨ follows✨ listen✨:"
+    },
+    {
+      "number": 2,
+      "text": "“It✨ is✨ this✨ month✨ that✨ from✨ now✨ on✨ will✨ be✨ the✨ beginning✨ of✨ the✨ months✨ for✨ you✨ all✨. You✨ all✨ will✨ count✨ it✨ as✨ the✨ first✨ month✨ in✨ the✨ year✨.”"
+    },
+    {
+      "number": 3,
+      "text": "“You✨ must✨ speak✨ to✨ the✨ whole✨ assembly✨ of✨ the✨ people✨ of✨ Israel✨. Tell✨ them✨ that✨ on✨ the✨ day✨ number✨ ten✨ of✨ this✨ month✨, every✨ man✨ is✨ to✨ take✨ a✨ lamb✨ for✨ his✨ ancestral✨ household✨. It✨ is✨ one✨ lamb✨ per✨ household✨.”"
+    },
+    {
+      "number": 4,
+      "text": "“If✨ the✨ household✨ is✨ too✨ small✨ for✨ the✨ lamb✨, let✨ him✨ share✨ with✨ his✨ neighbor✨ right✨ next✨ to✨ his✨ home✨. You✨ all✨ must✨ count✨ the✨ people✨, according✨ to✨ what✨ each✨ person✨ can✨ eat✨, to✨ work✨ out✨ how✨ many✨ share✨ the✨ lamb✨.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "seh",
+          "language": "he"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "text": "“Choose✨ a✨ lamb✨ without✨ blemish✨. It✨ must✨ be✨ a✨ male✨ in✨ the✨ first✨ year✨ of✨ its✨ life✨. You✨ may✨ take✨ it✨ from✨ the✨ sheep✨ or✨ choose✨ it✨ from✨ the✨ goats✨.”"
+    },
+    {
+      "number": 6,
+      "text": "“Keep✨ it✨ until✨ day✨ fourteen✨ of✨ that✨ same✨ month✨. Then✨ the✨ whole✨ assembly✨ of✨ Israel✨ will✨ slaughter✨ it✨ in✨ the✨ nightfall✨, at✨ the✨ onset✨ of✨ evening✨, as✨ the✨ day✨ ends✨ then✨.”"
+    },
+    {
+      "number": 7,
+      "text": "“They✨ must✨ take✨ some✨ blood✨ and✨ apply✨ it✨ to✨ the✨ side✨ posts✨ both✨ there✨, and✨ to✨ the✨ upper✨ doorpost✨. It✨ is✨ the✨ houses✨ where✨ dem✨ go✨ eat✨ the✨ lamb✨ inside✨.”"
+    },
+    {
+      "number": 8,
+      "text": "“They✨ must✨ eat✨ the✨ meat✨ in✨ that✨ same✨ night✨, roasted✨ over✨ fire✨. They✨ must✨ eat✨ it✨ with✨ unleavened✨ bread✨ and✨ with✨ bitter✨ herbs✨ in✨ the✨ same✨ meal✨ together✨, together✨.”"
+    },
+    {
+      "number": 9,
+      "text": "“Do✨ not✨ eat✨ it✨ raw✨, or✨ boiled✨ in✨ water✨ at✨ all✨. It✨ must✨ be✨ roasted✨ over✨ fire✨. Roast✨ the✨ head✨ with✨ its✨ legs✨ and✨ its✨ inner✨ parts✨, together✨ as✨ a✨ whole✨.”"
+    },
+    {
+      "number": 10,
+      "text": "“You✨ must✨ leave✨ nothing✨ of✨ the✨ meat✨ behind✨ until✨ morning✨. But✨ if✨ any✨ remains✨ at✨ daybreak✨, burn✨ it✨ in✨ the✨ fire✨ completely✨. Do✨ not✨ keep✨ it✨ for✨ tomorrow✨.”"
+    },
+    {
+      "number": 11,
+      "text": "“This✨ is✨ how✨ you✨ must✨ eat✨ it✨: with✨ your✨ waist✨ belted✨, sandals✨ on✨ your✨ feet✨, and✨ the✨ staff✨ in✨ your✨ hand✨. Eat✨ it✨ quickly✨, in✨ haste✨. It✨ is✨ the✨ Passover✨ of✨ the✨ LORD🙏.”"
+    },
+    {
+      "number": 12,
+      "text": "“I✨ will✨ pass✨ through✨ the✨ land✨ of✨ Egypt✨ on✨ this✨ night✨. I✨ will✨ strike✨ every✨ firstborn✨ there✨, human✨ and✨ animal✨. I✨ will✨ carry✨ out✨ judgments✨ against✨ all✨ Egypt’s✨ gods✨. I✨ am✨ the✨ LORD🙏.”"
+    },
+    {
+      "number": 13,
+      "text": "“The✨ blood✨ will✨ be✨ on✨ sign✨ for✨ una✨ on✨ the✨ houses✨ where✨ you✨ are✨. When✨ I✨ see✨ the✨ blood✨, I✨ will✨ pass✨ over✨ una✨. The✨ plague✨ will✨ not✨ touch✨ you✨ to✨ destroy✨ you✨ When✨ I✨ strike✨ the✨ land✨ of✨ Egypt✨.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "wenn",
+          "language": "de"
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "text": "“Mark✨ this✨ day✨ as✨ a✨ memorial✨ for✨ una✨. You✨ shall✨ keep✨ it✨ as✨ a✨ feast✨ for✨ the✨ LORD🙏, through✨ all✨ your✨ generations✨. It✨ is✨ a✨ rule✨ that✨ will✨ stand✨ through✨ all✨ generations✨, forever✨.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "fún",
+          "language": "yo"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "text": "“Eat✨ unleavened✨ bread✨ seven✨ days✨. On✨ the✨ first✨ day✨, move✨ the✨ leaven✨ out✨ of✨ your✨ houses✨. Anyone✨ who✨ eats✨ leavened✨ bread✨ from✨ the✨ first✨ day✨ through✨ the✨ seventh✨ will✨ be✨ cut✨ off✨ out✨ Israel✨, away✨ from✨ among✨ the✨ people✨.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "kúrò",
+          "language": "yo"
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "text": "“Gather✨ for✨ a✨ assembly✨ holy✨ on✨ the✨ first✨ day✨ and✨ on✨ the✨ seventh✨ too✨. No✨ work✨ is✨ to✨ be✨ done✨ on✨ those✨ days✨, except✨ the✨ food✨ each✨ person✨ needs✨ to✨ eat✨. That✨ alone✨ una✨ fit✨ do✨ then✨, there✨.”"
+    },
+    {
+      "number": 17,
+      "text": "“Observe✨ the✨ feast✨ of✨ unleavened✨ bread✨. It✨ was✨ on✨ this✨ very✨ day✨ indeed✨ that✨ I✨ brought✨ your✨ divisions✨ out✨ of✨ the✨ land✨ of✨ Egypt✨. Therefore✨ una✨ go✨ keep✨ the✨ day✨ through✨ all✨ your✨ generations✨ as✨ a✨ lasting✨ ordinance✨ forever✨.”"
+    },
+    {
+      "number": 18,
+      "text": "“In✨ the✨ first✨ month✨, start✨ on✨ day✨ fourteen✨ from✨ evening✨. Eat✨ unleavened✨ bread✨ until✨ day✨ twenty-one✨ of✨ the✨ same✨ month✨. It✨ is✨ at✨ evening✨ that✨ you✨ stop✨.”"
+    },
+    {
+      "number": 19,
+      "text": "“For✨ seven✨ days✨, may✨ there✨ be✨ no✨ leaven✨ inside✨ una✨ houses✨. Anyone✨ who✨ chops✨ anything✨ leavened✨ will✨ be✨ cut✨ off✨ from✨ the✨ community✨ of✨ the✨ people✨ of✨ Israel✨, whether✨ they✨ are✨ a✨ resident✨ foreigner✨ or✨ someone✨ born✨ in✨ the✨ land✨.”"
+    },
+    {
+      "number": 20,
+      "text": "“You✨ must✨ eat✨ nothing✨ that✨ contains✨ leaven✨. It✨ is✨ unleavened✨ bread✨ that✨ you✨ must✨ eat✨ in✨ all✨ your✨ dwellings✨, everywhere✨ that✨ you✨ live✨ at✨ home✨ there✨.”"
+    },
+    {
+      "number": 21,
+      "text": "Moses✨ then✨ summoned✨ all✨ the✨ elders✨ of✨ the✨ people✨ of✨ Israel✨ to✨ him✨. He✨ told✨ them✨, “Pick✨ a✨ lamb✨ for✨ each✨ of✨ your✨ families✨ according✨ to✨ your✨ households✨. You✨ must✨ slaughter✨ the✨ Passover✨ sacrifice✨ then✨ there✨.”"
+    },
+    {
+      "number": 22,
+      "text": "“Take✨ a✨ bunch✨ of✨ hyssop✨ and✨ dip✨ it✨ into✨ the✨ blood✨ in✨ the✨ basin✨. Use✨ it✨ to✨ mark✨ the✨ lintel✨ and✨ the✨ two✨ side✨ posts✨ with✨ the✨ blood✨ from✨ the✨ basin✨. No✨ one✨ may✨ step✨ out✨ of✨ the✨ door✨ of✨ their✨ house✨ until✨ morning✨.”"
+    },
+    {
+      "number": 23,
+      "text": "“That✨ is✨ because✨ the✨ LORD🙏 will✨ pass✨ through✨ in✨ order✨ to✨ strike✨ the✨ Egyptians✨. When✨ he✨ sees✨ the✨ blood✨ on✨ the✨ lintel✨ and✨ on✨ the✨ two✨ side✨ posts✨, the✨ LORD🙏 will✨ pass✨ over✨ at✨ that✨ door✨. He✨ will✨ not✨ let✨ the✨ destroyer✨ enter✨ into✨ your✨ houses✨ to✨ strike✨ una✨.”"
+    },
+    {
+      "number": 24,
+      "text": "“Observe✨ this✨ practice✨ as✨ a✨ law✨ for✨ you✨ all✨ and✨ for✨ your✨ children✨. It✨ is✨ a✨ rule✨ that✨ will✨ stand✨ through✨ all✨ the✨ generations✨ throughout✨, forever✨.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "fún",
+          "language": "yo"
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "text": "“When✨ you✨ reach✨ the✨ land✨ that✨ the✨ LORD🙏 will✨ give✨ to✨ you✨, just✨ as✨ he✨ promised✨, you✨ must✨ keep✨ this✨ observance✨ going✨ there✨. Do✨ not✨ abandon✨ it✨ in✨ the✨ new✨ land✨, continually✨ there✨.”"
+    },
+    {
+      "number": 26,
+      "text": "“When✨ your✨ children✨ say✨ to✨ you✨ all✨ when✨ the✨ time✨ comes✨, they✨ will✨ ask✨, ‘What✨ is✨ the✨ observance✨ here✨ that✨ you✨ all✨ carry✨ out✨? What✨ does✨ it✨ mean✨ then✨ for✨ you✨ all✨ you✨ all✨ exactly✨, really✨?’”"
+    },
+    {
+      "number": 27,
+      "text": "“Tell✨ them✨, ‘It✨ is✨ the✨ sacrifice✨ of✨ the✨ Passover✨ of✨ the✨ LORD🙏. He✨ passed✨ over✨ the✨ houses✨ of✨ the✨ children✨ of✨ Israel✨ in✨ Egypt✨. When✨ he✨ struck✨ the✨ Egyptians✨, he✨ spared✨ our✨ homes✨ in✨ doing✨ so✨.’” The✨ people✨ then✨ bowed✨ their✨ heads✨ and✨ worshipped✨.",
+      "unmatchedGlosses": [
+        {
+          "phrase": "ti",
+          "language": "yo"
+        }
+      ]
+    },
+    {
+      "number": 28,
+      "text": "The✨ children✨ of✨ Israel✨ went✨ off✨ away✨ and✨ did✨ it✨ exactly✨ as✨ the✨ LORD🙏 had✨ told✨ Moses✨ and✨ Aaron✨ to✨ do✨. That✨ is✨ how✨ they✨ followed✨ the✨ command✨ just✨ so✨."
+    },
+    {
+      "number": 29,
+      "text": "At✨ midnight✨, the✨ LORD🙏 struck✨ every✨ firstborn✨ in✨ the✨ land✨ of✨ Egypt✨. It✨ reached✨ from✨ the✨ firstborn✨ of✨ Pharaoh✨, who✨ sat✨ on✨ his✨ throne✨, to✨ the✨ firstborn✨ of✨ the✨ captive✨ in✨ the✨ dungeon✨. It✨ reached✨ every✨ firstborn✨ of✨ the✨ livestock✨ too✨.",
+      "unmatchedGlosses": [
+        {
+          "phrase": "E reach",
+          "language": "pcm"
+        },
+        {
+          "phrase": "ti",
+          "language": "yo"
+        }
+      ]
+    },
+    {
+      "number": 30,
+      "text": "Pharaoh✨ got✨ up✨ in✨ the✨ night✨, he✨ and✨ all✨ his✨ servants✨ and✨ all✨ the✨ Egyptians✨. Then✨ a✨ great✨ cry✨ rose✨ in✨ Egypt✨ because✨ there✨ was✨ not✨ even✨ one✨ house✨ where✨ nobody✨ had✨ died✨ there✨."
+    },
+    {
+      "number": 31,
+      "text": "Pharaoh✨ called✨ for✨ Moses✨ and✨ Aaron✨ at✨ night✨. He✨ told✨ them✨, “Get✨ up✨ out✨ from✨ among✨ my✨ people✨, you✨ two✨ and✨ the✨ children✨ of✨ Israel✨. Go✨ serve✨ the✨ LORD🙏, just✨ as✨ you✨ said✨.”"
+    },
+    {
+      "number": 32,
+      "text": "“Take✨ your✨ flocks✨ and✨ your✨ herds✨ too✨, as✨ you✨ said✨. Go✨ out✨, please✨ go✨. And✨ please✨ bless✨ me✨ too✨ as✨ you✨ do✨.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "make una",
+          "language": "pcm"
+        }
+      ]
+    },
+    {
+      "number": 33,
+      "text": "The✨ Egyptians✨ urged✨ the✨ people✨ to✨ send✨ them✨ out✨ of✨ the✨ land✨ at✨ once✨, in✨ haste✨. It✨ was✨ because✨ they✨ were✨ saying✨, “Otherwise✨ all✨ of✨ us✨ will✨ die✨ here✨ every✨ one✨ of✨ us✨ yet✨.”"
+    },
+    {
+      "number": 34,
+      "text": "The✨ people✨ took✨ their✨ dough✨ before✨ it✨ had✨ risen✨ at✨ all✨. They✨ wrapped✨ the✨ dough-mixing✨ bowls✨ in✨ their✨ clothes✨ and✨ carried✨ them✨ on✨ their✨ shoulders✨ up✨ on✨ their✨ backs✨, as✨ they✨ went✨ along✨ there✨."
+    },
+    {
+      "number": 35,
+      "text": "The✨ children✨ of✨ Israel✨ did✨ exactly✨ what✨ Moses✨ had✨ told✨ them✨. They✨ borrowed✨ from✨ the✨ Egyptians✨ articles✨ of✨ silver✨ and✨ articles✨ of✨ gold✨, also✨ clothes✨ as✨ well✨, along✨ with✨ them✨ in✨ addition✨."
+    },
+    {
+      "number": 36,
+      "text": "The✨ LORD🙏 gave✨ the✨ people✨ favor✨ in✨ the✨ sight✨ of✨ the✨ Egyptians✨. So✨ they✨ lent✨ Israel✨ what✨ they✨ asked✨ for✨. That✨ is✨ how✨ Israel✨ stripped✨ the✨ Egyptians✨ of✨ the✨ goods✨ they✨ to✨ them✨ gave✨ to✨ carry✨ along✨ away✨."
+    },
+    {
+      "number": 37,
+      "text": "The✨ children✨ of✨ Israel✨ set✨ out✨ from✨ Rameses✨ to✨ Succoth✨. There✨ were✨ about✨ six✨ hundred✨ thousand✨ men✨ on✨ foot✨, apart✨ from✨ the✨ children✨. Do✨ not✨ include✨ the✨ children✨ along✨ in✨ that✨ number✨, it✨ was✨ men✨ alone✨ that✨ were✨ counted✨."
+    },
+    {
+      "number": 38,
+      "text": "A✨ large✨ mixed✨ crowd✨ went✨ also✨ with✨ them✨. They✨ took✨ flocks✨ and✨ herds✨ along✨, a✨ great✨ deal✨ of✨ livestock✨. Many✨ animals✨ went✨ with✨ them✨ on✨ the✨ journey✨ away✨, altogether✨."
+    },
+    {
+      "number": 39,
+      "text": "They✨ baked✨ unleavened✨ cakes✨ from✨ the✨ dough✨ that✨ they✨ brought✨ out✨ from✨ Egypt✨. It✨ had✨ not✨ risen✨ at✨ all✨ because✨ they✨ had✨ been✨ driven✨ out✨. They✨ could✨ not✨ wait✨ any✨ longer✨ or✨ pack✨ provisions✨ for✨ themselves✨.",
+      "unmatchedGlosses": [
+        {
+          "phrase": "aus",
+          "language": "de"
+        }
+      ]
+    },
+    {
+      "number": 40,
+      "text": "The✨ time✨ living✨ as✨ outsiders✨ of✨ the✨ children✨ of✨ Israel✨ who✨ lived✨ in✨ Egypt✨ came✨ to✨ four✨ hundred✨ and✨ thirty✨ years✨ altogether✨. That✨ is✨ how✨ long✨ they✨ stayed✨ there✨ in✨ the✨ land✨ of✨ Egypt✨."
+    },
+    {
+      "number": 41,
+      "text": "At✨ the✨ end✨ of✨ the✨ four✨ hundred✨ and✨ thirty✨ years✨, it✨ was✨ exactly✨ that✨ same✨ day✨ itself✨ that✨ all✨ the✨ divisions✨ of✨ the✨ LORD🙏 marched✨ out✨ of✨ Egypt✨, every✨ one✨ of✨ them✨."
+    },
+    {
+      "number": 42,
+      "text": "It✨ is✨ a✨ night✨ for✨ keeping✨ watch✨ in✨ honor✨ of✨ the✨ LORD🙏, because✨ he✨ brought✨ them✨ out✨ of✨ the✨ land✨ of✨ Egypt✨. It✨ is✨ this✨ night✨ of✨ the✨ LORD🙏 that✨ all✨ the✨ children✨ of✨ Israel✨ must✨ keep✨ through✨ all✨ their✨ generations✨ throughout✨ onward✨."
+    },
+    {
+      "number": 43,
+      "text": "The✨ LORD🙏 told✨ Moses✨ and✨ Aaron✨ in✨ these✨ words✨: “This✨ is✨ the✨ rule✨ for✨ the✨ Passover✨. No✨ outsider✨ may✨ eat✨ of✨ it✨, there✨ is✨ no✨ one✨ who✨ may✨ eat✨ it✨ as✨ an✨ outsider✨.”"
+    },
+    {
+      "number": 44,
+      "text": "“But✨ any✨ servant✨ someone✨ buys✨ with✨ money✨ may✨ eat✨ of✨ it✨ when✨ you✨ have✨ circumcised✨ him✨. It✨ is✨ after✨ that✨ only✨ then✨ that✨ he✨ may✨ eat✨ the✨ Passover✨ then✨ with✨ the✨ household✨.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "pẹ̀lú",
+          "language": "yo"
+        }
+      ]
+    },
+    {
+      "number": 45,
+      "text": "“The✨ temporary✨ resident✨ may✨ not✨ eat✨ the✨ Passover✨. Also✨ the✨ hired✨ worker✨ may✨ not✨ eat✨ it✨ with✨ the✨ others✨. That✨ is✨ how✨ the✨ rule✨ stands✨ for✨ the✨ foreigner✨ and✨ the✨ person✨ who✨ is✨ hired✨ to✨ work✨.”"
+    },
+    {
+      "number": 46,
+      "text": "“Eat✨ it✨ in✨ one✨ house✨. Do✨ not✨ carry✨ any✨ meat✨ out✨ of✨ that✨ house✨. And✨ no✨ one✨ may✨ break✨ a✨ bone✨ of✨ it✨ at✨ all✨. Keep✨ the✨ meat✨ inside✨ there✨.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "basar",
+          "language": "he"
+        }
+      ]
+    },
+    {
+      "number": 47,
+      "text": "“Let✨ the✨ whole✨ community✨ of✨ the✨ children✨ of✨ Israel✨ observe✨ it✨. All✨ of✨ them✨ shall✨ keep✨ the✨ Passover✨ as✨ the✨ rule✨ for✨ them✨, every✨ one✨ of✨ them✨ together✨ with✨ one✨ another✨.”"
+    },
+    {
+      "number": 48,
+      "text": "“When✨ a✨ resident✨ foreigner✨ is✨ living✨ with✨ you✨ and✨ wants✨ to✨ keep✨ the✨ Passover✨ for✨ the✨ LORD🙏, they✨ must✨ circumcise✨ all✨ his✨ males✨. Then✨ he✨ may✨ come✨ near✨ and✨ keep✨ it✨. He✨ go✨ be✨ like✨ an✨ individual✨ born✨ in✨ the✨ land✨, because✨ no✨ one✨ without✨ circumcision✨ fit✨ eat✨ it✨.”"
+    },
+    {
+      "number": 49,
+      "text": "“It✨ is✨ one✨ law✨ for✨ the✨ native-born✨ and✨ for✨ the✨ resident✨ foreigner✨ who✨ lives✨ among✨ you✨. The✨ same✨ rule✨ will✨ apply✨ equally✨ to✨ both✨, here✨ in✨ the✨ community✨.”"
+    },
+    {
+      "number": 50,
+      "text": "That✨ is✨ how✨ all✨ the✨ children✨ of✨ Israel✨ did✨ it✨. Exactly✨ as✨ the✨ LORD🙏 had✨ commanded✨ them✨ through✨ Moses✨ and✨ Aaron✨, so✨ they✨ did✨ it✨, as✨ he✨ had✨ said✨ beforehand✨ to✨ them✨."
+    },
+    {
+      "number": 51,
+      "text": "It✨ was✨ exactly✨ on✨ that✨ same✨ day✨ itself✨ that✨ the✨ LORD🙏 then✨ brought✨ the✨ children✨ of✨ Israel✨ out✨ from✨ the✨ land✨ of✨ Egypt✨. They✨ marched✨ in✨ order✨ in✨ their✨ divisions✨, by✨ their✨ companies✨."
+    }
+  ]
+}

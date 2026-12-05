@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 35,
+  "mode": "genz",
+  "source": "owned AdigunBible mix and contextual glosses",
+  "sourceMixSha256": "22a904e179b086b1139b6387f0534191a1668e7bc254e407d5fd10ebd51069e0",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-pending-review",
+  "reviewIssues": [
+    "Check Scripture meaning against bible.zip, single-language voice, unmatched glosses, and every emoji before approval."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "“Moses✨ gathered✨ the✨ congregation✨ of✨ Israel✨ and✨ told✨ the✨ whole✨ crowd✨, ‘Listen✨, yall✨: these✨ are✨ the✨ things✨ the✨ LORD🙏 commanded✨ them✨ to✨ do✨. Moses✨ gathered✨ everyone✨ and✨ told✨ them✨ God's✨ command✨, Moses✨ gathered✨ all✨ the✨ people✨ and✨ told✨ the✨ LORD's✨ command✨, Moses✨ gathered✨ everyone✨ and✨ proclaimed✨ God's✨ commands✨.’”"
+    },
+    {
+      "number": 2,
+      "text": "“‘Work✨ for✨ six✨ days✨; on✨ day✨ seven✨, stop✨. It✨ is✨ a✨ holy✨ Sabbath✨ of✨ rest✨ for✨ the✨ LORD🙏. Anyone✨ who✨ works✨ on✨ it✨ faces✨ death✨. the✨ seventh✨ day✨ is✨ a✨ holy✨ day✨ of✨ complete✨ rest✨; work✨ six✨ days✨ and✨ keep✨ the✨ seventh✨ as✨ holy✨ rest✨, work✨ six✨ days✨ and✨ rest✨ for✨ the✨ LORD🙏 on✨ the✨ seventh✨, work✨ six✨ days✨ and✨ rest✨ on✨ the✨ holy✨ seventh✨.’”"
+    },
+    {
+      "number": 3,
+      "text": "“‘Do✨ not✨ even✨ light✨ a✨ fire✨ in✨ any✨ of✨ your✨ homes✨ on✨ the✨ Sabbath✨ day✨. do✨ not✨ kindle✨ fire✨ in✨ your✨ dwellings✨; do✨ not✨ light✨ a✨ fire✨ in✨ your✨ homes✨ on✨ the✨ Sabbath✨, do✨ not✨ kindle✨ fire✨ in✨ your✨ homes✨ on✨ the✨ day✨ of✨ rest✨, do✨ not✨ light✨ fire✨ in✨ your✨ homes✨ on✨ the✨ Sabbath✨.’”"
+    },
+    {
+      "number": 4,
+      "text": "“Then✨ Moses✨ spoke✨ to✨ all✨ the✨ congregation✨ of✨ Israel✨ again✨: ‘Here✨ is✨ exactly✨ what✨ the✨ LORD🙏 ordered✨. Moses✨ told✨ all✨ Israel✨ what✨ God🙏 commanded✨, Moses✨ told✨ all✨ Israel✨ what✨ the✨ LORD🙏 commanded✨, Moses✨ told✨ all✨ Israel✨ what✨ the✨ LORD🙏 commanded✨.’”"
+    },
+    {
+      "number": 5,
+      "text": "“‘Take✨ up✨ an✨ offering✨ for✨ the✨ LORD🙏. If✨ your✨ heart✨ is✨ ready✨ to✨ give✨, bring✨ gold✨, silver✨, and✨ bronze✨. everyone✨ willing✨ of✨ heart✨ shall✨ bring✨ it✨; whoever✨ is✨ willing✨ should✨ bring✨ gold✨, silver✨, bronze✨, whoever✨ is✨ willing✨ should✨ bring✨ gold✨, silver✨, bronze✨, whoever✨ gives✨ willingly✨ brings✨ gold✨, silver✨, bronze✨.’”"
+    },
+    {
+      "number": 6,
+      "text": "“‘Bring✨ blue✨, purple✨, and✨ scarlet✨ yarn✨, fine✨ linen✨, and✨ goat✨ hair✨ too✨. blue✨, purple✨, and✨ scarlet✨ yarn✨; bring✨ blue✨, purple✨, scarlet✨, fine✨ linen✨ and✨ goat✨ hair✨, bring✨ blue✨, purple✨, scarlet✨, linen✨ and✨ goat✨ hair✨, bring✨ blue✨, purple✨, scarlet✨, linen✨ and✨ goat✨ hair✨.’”"
+    },
+    {
+      "number": 7,
+      "text": "“‘Add✨ ram✨ skins✨ dyed✨ red✨, fine✨ hides✨, and✨ acacia✨ wood✨. red-dyed✨ ram✨ skins✨ and✨ acacia✨ wood✨; bring✨ red✨ ram✨ skins✨, fine✨ hides✨ and✨ acacia✨ wood✨, bring✨ red✨ ram✨ skins✨ and✨ acacia✨ wood✨, bring✨ red✨ ram✨ skins✨, fine✨ hides✨ and✨ acacia✨ wood✨.’”"
+    },
+    {
+      "number": 8,
+      "text": "“‘Bring✨ oil✨ for✨ the✨ lamps✨, plus✨ spices✨ for✨ the✨ anointing✨ oil✨ and✨ the✨ fragrant✨ incense✨. oil✨ for✨ light✨ and✨ spices✨ for✨ anointing✨ oil✨; bring✨ lamp✨ oil✨ and✨ spices✨ for✨ anointing✨ and✨ incense✨, bring✨ oil✨ for✨ light✨ and✨ spices✨ for✨ anointing✨, bring✨ oil✨ for✨ light✨, spices✨ for✨ anointing✨ and✨ incense✨.’”"
+    },
+    {
+      "number": 9,
+      "text": "“‘And✨ do✨ not✨ forget✨ onyx✨ stones✨ and✨ other✨ gems✨ to✨ set✨ in✨ the✨ priestly✨ ephod✨ and✨ breastpiece✨. onyx✨ stones✨ and✨ setting✨ stones✨; bring✨ onyx✨ and✨ gems✨ for✨ ephod✨ and✨ breastpiece✨, bring✨ onyx✨ and✨ precious✨ stones✨ for✨ the✨ garment✨ and✨ breastpiece✨, bring✨ onyx✨ and✨ precious✨ stones✨ for✨ ephod✨ and✨ breastpiece✨.’”"
+    },
+    {
+      "number": 10,
+      "text": "“‘If✨ you✨ have✨ the✨ skill✨, come✨ through✨ and✨ make✨ everything✨ the✨ LORD🙏 commanded✨. every✨ skilled✨ person✨ shall✨ come✨ and✨ make✨ it✨; whoever✨ knows✨ a✨ craft✨ should✨ come✨ make✨ what✨ God🙏 commanded✨, all✨ skilled✨ hearts✨ should✨ come✨ make✨ what✨ the✨ LORD🙏 commanded✨, all✨ skilled✨ people✨ come✨ and✨ build✨ what✨ God🙏 commanded✨.’”"
+    },
+    {
+      "number": 11,
+      "text": "“‘Build✨ the✨ tabernacle✨ itself✨: tent✨, cover✨, clasps✨, frames✨, crossbars✨, pillars✨, and✨ bases✨. Every✨ piece✨ matters✨. its✨ tent✨, covering✨, frames✨, and✨ bars✨; make✨ the✨ tent✨, cover✨, clasps✨, frames✨, bars✨, pillars✨ and✨ bases✨, build✨ its✨ tent✨, cover✨, pillars✨ and✨ bases✨, build✨ tent✨, coverings✨, frames✨, bars✨, pillars✨ and✨ bases✨.’”"
+    },
+    {
+      "number": 12,
+      "text": "“‘Make✨ the✨ ark✨ and✨ its✨ carrying✨ poles✨, the✨ mercy✨ seat✨, and✨ the✨ curtain✨ that✨ screens✨ it✨. the✨ ark✨, its✨ poles✨, the✨ mercy✨ seat✨, and✨ curtain✨; make✨ ark✨, carrying✨ poles✨, mercy✨ seat✨ and✨ curtain✨, make✨ the✨ ark✨, carrying✨ poles✨, mercy✨ cover✨ and✨ curtain✨, build✨ the✨ ark✨, poles✨, mercy✨ seat✨ and✨ curtain✨.’”"
+    },
+    {
+      "number": 13,
+      "text": "“‘Make✨ the✨ table✨ with✨ its✨ carrying✨ poles✨, every✨ utensil✨ it✨ needs✨, and✨ the✨ bread✨ kept✨ before✨ the✨ LORD🙏. the✨ table✨, its✨ poles✨, utensils✨, and✨ bread✨ of✨ the✨ Presence✨; make✨ the✨ table✨, poles✨, utensils✨ and✨ bread✨ before✨ God🙏, make✨ the✨ table✨, poles✨, utensils✨ and✨ bread✨ before✨ the✨ LORD🙏, build✨ the✨ table✨, poles✨, utensils✨ and✨ bread✨ before✨ God🙏.’”"
+    },
+    {
+      "number": 14,
+      "text": "“‘Make✨ the✨ lampstand✨ with✨ all✨ its✨ tools✨ and✨ lamps✨, and✨ bring✨ the✨ oil✨ that✨ keeps✨ the✨ light✨ burning✨. the✨ lampstand✨ for✨ light✨, its✨ utensils✨, and✨ lamps✨; make✨ lampstand✨, lamps✨, tools✨ and✨ bring✨ oil✨ for✨ light✨, make✨ lampstand✨ and✨ lamps✨ and✨ bring✨ oil✨ for✨ light✨, build✨ lampstand✨, lamps✨, utensils✨ and✨ bring✨ oil✨ for✨ light✨.’”"
+    },
+    {
+      "number": 15,
+      "text": "“‘Build✨ the✨ incense✨ altar✨ and✨ its✨ poles✨. Bring✨ the✨ anointing✨ oil✨ and✨ sweet✨ incense✨, then✨ make✨ the✨ screen✨ for✨ the✨ tabernacle✨ entrance✨. the✨ incense✨ altar✨, its✨ poles✨, and✨ anointing✨ oil✨; make✨ incense✨ altar✨, poles✨, oil✨ and✨ door✨ curtain✨, build✨ incense✨ altar✨ and✨ poles✨ and✨ bring✨ anointing✨ oil✨, build✨ incense✨ altar✨ and✨ poles✨ and✨ bring✨ anointing✨ oil✨ and✨ entrance✨ curtain✨.’”"
+    },
+    {
+      "number": 16,
+      "text": "“‘Build✨ the✨ burnt✨ offering✨ altar✨, its✨ bronze✨ grate✨, poles✨, and✨ tools✨; add✨ the✨ basin✨ and✨ its✨ stand✨. the✨ burnt✨ offering✨ altar✨ and✨ bronze✨ grate✨; make✨ burnt✨ altar✨, bronze✨ grate✨, tools✨, basin✨ and✨ stand✨, build✨ burnt✨ offering✨ altar✨ and✨ washing✨ basin✨, build✨ burnt✨ offering✨ altar✨, bronze✨ grate✨, tools✨, basin✨ and✨ stand✨.’”"
+    },
+    {
+      "number": 17,
+      "text": "“‘Hang✨ the✨ courtyard✨ curtains✨, set✨ up✨ its✨ pillars✨ and✨ bases✨, and✨ hang✨ the✨ curtain✨ at✨ the✨ courtyard✨ gate✨. courtyard✨ curtains✨, pillars✨, and✨ bases✨; hang✨ court✨ curtains✨ and✨ set✨ pillars✨, bases✨ and✨ gate✨ screen✨, set✨ courtyard✨ curtains✨, pillars✨, bases✨ and✨ gate✨ screen✨, hang✨ court✨ curtains✨ and✨ set✨ pillars✨, bases✨ and✨ gate✨ screen✨.’”"
+    },
+    {
+      "number": 18,
+      "text": "“‘Do✨ not✨ miss✨ the✨ pegs✨ and✨ cords✨ for✨ both✨ the✨ tabernacle✨ and✨ the✨ courtyard✨. pegs✨ of✨ tabernacle✨ and✨ pegs✨ of✨ courtyard✨; bring✨ tent✨ and✨ courtyard✨ pegs✨ and✨ cords✨, bring✨ tent✨ and✨ courtyard✨ pegs✨ with✨ cords✨, bring✨ tent✨ pegs✨, court✨ pegs✨ and✨ all✨ cords✨.’”"
+    },
+    {
+      "number": 19,
+      "text": "“‘Make✨ the✨ woven✨ service✨ garments✨ for✨ the✨ holy✨ place✨, and✨ the✨ sacred✨ clothes✨ for✨ Aaron✨ the✨ priest✨ and✨ his✨ sons✨ when✨ they✨ minister✨. service✨ garments✨ for✨ the✨ holy✨ place✨ and✨ Aaron✨ the✨ priest✨; make✨ holy✨ service✨ garments✨ for✨ Aaron✨ and✨ his✨ sons✨, make✨ holy✨ garments✨ for✨ Aaron✨ and✨ his✨ children✨, make✨ holy✨ service✨ clothes✨ for✨ Aaron✨ and✨ his✨ sons✨.’”"
+    },
+    {
+      "number": 20,
+      "text": "“Once✨ Moses✨ finished✨, the✨ whole✨ congregation✨ of✨ Israel✨ stepped✨ away✨ from✨ him✨. all✨ the✨ congregation✨ of✨ Israel✨ went✨ out✨; all✨ Israel✨ left✨ Moses✨ after✨ he✨ spoke✨, all✨ Israel✨ left✨ Moses✨' presence✨, all✨ Israel✨ went✨ away✨ from✨ Moses✨.”"
+    },
+    {
+      "number": 21,
+      "text": "“Then✨ hearts✨ stirred✨ and✨ spirits✨ opened✨. Everyone✨ who✨ felt✨ willing✨ came✨ back✨ carrying✨ an✨ offering✨ for✨ the✨ Tent✨ of✨ Meeting✨, its✨ service✨, and✨ its✨ holy✨ clothes✨. everyone✨ whose✨ heart✨ moved✨ him✨, people✨ moved✨ in✨ heart✨ brought✨ gifts✨ for✨ God's✨ work✨, their✨ hearts✨ stirred✨ and✨ they✨ brought✨ gifts✨ for✨ the✨ work✨, stirred✨ hearts✨ brought✨ gifts✨ for✨ the✨ service✨, willing✨ hearts✨ brought✨ gifts✨.”"
+    },
+    {
+      "number": 22,
+      "text": "“Men✨ and✨ women✨ showed✨ up✨ freely✨ with✨ gold✨ bracelets✨, earrings✨, rings✨, and✨ other✨ ornaments✨. Every✨ gold✨ offering✨ went✨ to✨ the✨ LORD🙏. men✨ and✨ women✨, all✨ willing✨ of✨ heart✨, men✨ and✨ women✨ freely✨ brought✨ gold✨ bracelets✨, rings✨ and✨ earrings✨, men✨ and✨ women✨ willingly✨ brought✨ gold✨, men✨ and✨ women✨ willingly✨ brought✨ gold✨ rings✨, men✨ and✨ women✨ brought✨ jewelry✨.”"
+    },
+    {
+      "number": 23,
+      "text": "“Anyone✨ who✨ had✨ blue✨, purple✨, or✨ scarlet✨ yarn✨, fine✨ linen✨, goat✨ hair✨, red✨ ram✨ skins✨, or✨ fine✨ hides✨ brought✨ them✨. blue✨, purple✨, scarlet✨ and✨ fine✨ linen✨, whoever✨ had✨ colored✨ yarn✨, linen✨, goat✨ hair✨ or✨ skins✨ brought✨ them✨, whoever✨ had✨ colored✨ cloth✨, hair✨ or✨ hides✨ brought✨ them✨, whoever✨ had✨ colored✨ yarn✨, linen✨, goat✨ hair✨ or✨ skins✨ brought✨ them✨, they✨ brought✨ colored✨ cloth✨.”"
+    },
+    {
+      "number": 24,
+      "text": "“If✨ they✨ could✨ give✨ silver✨ or✨ bronze✨, they✨ brought✨ it✨ for✨ the✨ LORD🙏. Whoever✨ had✨ acacia✨ wood✨ for✨ the✨ building✨ brought✨ that✨ too✨. everyone✨ giving✨ silver✨ or✨ bronze✨ as✨ an✨ offering✨, whoever✨ had✨ silver✨, bronze✨ or✨ acacia✨ wood✨ brought✨ it✨, whoever✨ had✨ silver✨, bronze✨ or✨ wood✨ brought✨ it✨, whoever✨ owned✨ silver✨, bronze✨ or✨ acacia✨ wood✨ brought✨ it✨, they✨ brought✨ silver✨ and✨ bronze✨ for✨ the✨ work✨.”"
+    },
+    {
+      "number": 25,
+      "text": "“Skilled✨ women✨ spun✨ thread✨ with✨ their✨ own✨ hands✨, then✨ carried✨ in✨ blue✨, purple✨, scarlet✨, and✨ fine✨ linen✨ yarn✨. every✨ skilled✨ woman✨ spun✨ with✨ her✨ hands✨, skilled✨ women✨ spun✨ by✨ hand✨ and✨ brought✨ colored✨ thread✨, skilled✨ women✨ spun✨ colored✨ thread✨ by✨ hand✨, skilled✨ women✨ spun✨ colored✨ threads✨ with✨ their✨ hands✨, the✨ women✨ spun✨ with✨ their✨ hands✨.”"
+    },
+    {
+      "number": 26,
+      "text": "“Other✨ women✨, stirred✨ by✨ skill✨ and✨ willingness✨, spun✨ goat✨ hair✨ too✨. all✨ the✨ women✨ whose✨ hearts✨ moved✨ them✨, women✨ moved✨ by✨ heart✨ and✨ skill✨ spun✨ goat✨ hair✨, skilled✨ women✨ whose✨ hearts✨ stirred✨ spun✨ goat✨ hair✨, willing✨ skilled✨ women✨ also✨ spun✨ goat✨ hair✨, women✨ spun✨ goat✨ hair✨.”"
+    },
+    {
+      "number": 27,
+      "text": "“The✨ leaders✨ stepped✨ in✨ with✨ onyx✨ stones✨ and✨ setting✨ gems✨ for✨ the✨ ephod✨ and✨ breastpiece✨. the✨ leaders✨ brought✨ onyx✨ stones✨, leaders✨ brought✨ onyx✨ stones✨ and✨ gems✨ for✨ ephod✨ and✨ breastpiece✨, leaders✨ brought✨ onyx✨ and✨ precious✨ stones✨, leaders✨ brought✨ onyx✨ and✨ precious✨ stones✨ for✨ ephod✨.”"
+    },
+    {
+      "number": 28,
+      "text": "“They✨ also✨ brought✨ spices✨ and✨ oil✨ for✨ the✨ lamps✨, the✨ anointing✨ oil✨, and✨ the✨ fragrant✨ incense✨. spices✨ and✨ oil✨ for✨ light✨ and✨ anointing✨, they✨ brought✨ spices✨ and✨ oil✨ for✨ lamps✨, anointing✨ and✨ incense✨, they✨ brought✨ spice✨ and✨ oil✨ for✨ light✨ and✨ anointing✨, they✨ brought✨ spices✨ and✨ oil✨ for✨ light✨, anointing✨ and✨ incense✨.”"
+    },
+    {
+      "number": 29,
+      "text": "“No✨ pressure✨, no✨ forced✨ giving✨: Israel✨ brought✨ a✨ willing✨ offering✨, women✨ and✨ men✨ alike✨, for✨ every✨ task✨ the✨ LORD🙏 had✨ assigned✨ through✨ Moses✨. every✨ man✨ and✨ woman✨ whose✨ heart✨ was✨ willing✨, willing✨ men✨ and✨ women✨ brought✨ gifts✨ for✨ God's✨ work✨, willing✨ men✨ and✨ women✨ brought✨ gifts✨ for✨ the✨ work✨, men✨ and✨ women✨ brought✨ willing✨ gifts✨ for✨ God's✨ work✨.”"
+    },
+    {
+      "number": 30,
+      "text": "“Then✨ Moses✨ said✨ to✨ the✨ children✨ of✨ Israel✨, ‘Look✨ who✨ the✨ LORD🙏 called✨ by✨ name✨: Bezalel✨, son✨ of✨ Uri✨, son✨ of✨ Hur✨, from✨ Judah✨. God🙏 called✨ Bezalel✨ by✨ name✨, son✨ of✨ Uri✨ of✨ Judah✨, the✨ LORD🙏 called✨ Bezalel✨ by✨ name✨, son✨ of✨ Uri✨ of✨ Judah✨, God🙏 called✨ Bezalel✨ by✨ name✨, son✨ of✨ Uri✨ from✨ Judah✨.’”"
+    },
+    {
+      "number": 31,
+      "text": "“‘God🙏 filled✨ him✨ with✨ his✨ Spirit✨—wisdom✨, understanding✨, knowledge✨, and✨ every✨ kind✨ of✨ craft✨ skill✨. he✨ filled✨ him✨ with✨ the✨ Spirit✨ of✨ God🙏 in✨ wisdom✨, God's✨ Spirit✨ filled✨ him✨ with✨ wisdom✨, understanding✨, knowledge✨ and✨ craft✨, the✨ Spirit✨ of✨ God🙏 filled✨ him✨ with✨ wisdom✨, knowledge✨ and✨ craft✨, God's✨ Spirit✨ filled✨ him✨ with✨ wisdom✨, insight✨ and✨ craft✨.’”"
+    },
+    {
+      "number": 32,
+      "text": "“‘He✨ can✨ dream✨ up✨ designs✨ and✨ work✨ them✨ into✨ gold✨, silver✨, and✨ bronze✨. design✨ plans✨ and✨ work✨ in✨ gold✨, he✨ knows✨ how✨ to✨ design✨ and✨ work✨ gold✨, silver✨ and✨ bronze✨, he✨ knows✨ how✨ to✨ design✨ work✨ in✨ gold✨, silver✨ and✨ bronze✨, he✨ designs✨ patterns✨ and✨ works✨ gold✨, silver✨, bronze✨.’”"
+    },
+    {
+      "number": 33,
+      "text": "“‘He✨ can✨ cut✨ and✨ set✨ stones✨, carve✨ wood✨, and✨ handle✨ every✨ fine✨ craft✨ the✨ work✨ calls✨ for✨. cutting✨ stone✨ for✨ settings✨ and✨ carving✨ wood✨, he✨ can✨ cut✨ and✨ set✨ stone✨ and✨ carve✨ wood✨ well✨, he✨ can✨ cut✨ and✨ set✨ stones✨ and✨ carve✨ wood✨, he✨ cuts✨ and✨ sets✨ stones✨ and✨ carves✨ wood✨.’”"
+    },
+    {
+      "number": 34,
+      "text": "“‘God🙏 also✨ put✨ teaching✨ skill✨ in✨ his✨ heart✨ and✨ in✨ Aholiab✨, son✨ of✨ Ahisamach✨ from✨ Dan✨. They✨ can✨ teach✨ others✨. in✨ his✨ heart✨ to✨ teach✨, he✨ and✨ Aholiab✨, God🙏 gave✨ Bezalel✨ and✨ Aholiab✨ ability✨ to✨ teach✨ others✨, God🙏 put✨ teaching✨ in✨ the✨ hearts✨ of✨ Bezalel✨ and✨ Aholiab✨, God🙏 gave✨ Bezalel✨ and✨ Oholiab✨ the✨ gift✨ to✨ teach✨.’”"
+    },
+    {
+      "number": 35,
+      "text": "“‘He✨ filled✨ them✨ with✨ the✨ skill✨ to✨ engrave✨, design✨, embroider✨ blue✨, purple✨, and✨ scarlet✨ on✨ fine✨ linen✨, weave✨, and✨ plan✨ every✨ kind✨ of✨ craft✨ work✨. Their✨ hands✨ understood✨ the✨ assignment✨. engraver✨, designer✨, and✨ embroiderer✨ in✨ blue✨, God🙏 enabled✨ them✨ to✨ engrave✨, weave✨ and✨ embroider✨ colored✨ cloth✨, God🙏 gave✨ them✨ skill✨ to✨ weave✨, engrave✨ and✨ make✨ colored✨ cloth✨, God🙏 gave✨ them✨ skill✨ to✨ engrave✨, weave✨ and✨ embroider✨.’”"
+    }
+  ]
+}

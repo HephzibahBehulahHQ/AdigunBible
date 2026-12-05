@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 1,
+  "mode": "genz",
+  "source": "owned AdigunBible mix and contextual glosses",
+  "sourceMixSha256": "d17edf2495c90cd5c7174bdbd0e34d9961519b3fe3b98fdb00c33ab0ad6c9904",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-pending-review",
+  "reviewIssues": [
+    "Check Scripture meaning against bible.zip, single-language voice, unmatched glosses, and every emoji before approval."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "here✨ are✨ the✨ names✨ of✨ the✨ children✨ of✨ Israel✨, the✨ sons✨ of✨ Israel✨, the✨ children✨ of✨ Israel✨, who✨ came✨ into✨ Egypt✨, to✨ Egypt✨, to✨ Egypt✨, with✨ Jacob✨, with✨ Jacob✨, with✨ Jacob✨. each✨ man✨ brought✨ each✨ man✨ and✨ his✨ household✨, his✨ household✨, his✨ household✨. they✨ came✨ together✨."
+    },
+    {
+      "number": 2,
+      "text": "these✨ names✨ came✨ first✨: Reuben✨, Reuben✨, Reuben✨, then✨ there✨ was✨ Simeon✨, Simeon✨, Simeon✨. on✨ the✨ same✨ list✨ we✨ get✨ Levi✨, among✨ them✨, Levi✨, and✨ Judah✨, Judah✨, Judah✨."
+    },
+    {
+      "number": 3,
+      "text": "next✨ on✨ the✨ list✨, Issachar✨, next✨ in✨ order✨, Issachar✨. there✨ was✨ also✨ Zebulun✨, Zebulun✨, Zebulun✨. and✨ in✨ this✨ group✨, and✨ Benjamin✨, and✨ Benjamin✨, and✨ Benjamin✨, that✨ is✨ the✨ final✨ name✨ here✨, Benjamin✨, last✨, Benjamin✨."
+    },
+    {
+      "number": 4,
+      "text": "for✨ the✨ next✨ names✨, Dan✨, after✨ that✨, Dan✨, and✨ Naphtali✨, Naphtali✨, Naphtali✨. there✨ was✨ also✨ Gad✨, also✨, Gad✨, and✨ the✨ final✨ name✨ and✨ Asher✨, Asher✨, Asher✨.",
+      "unmatchedGlosses": [
+        {
+          "phrase": "Naftali",
+          "language": "de"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "text": "count✨ them✨ all✨, all✨ the✨ people✨ who✨ descended✨ from✨ Jacob✨, Jacob’s✨ direct✨ descendants✨, Jacob’s✨ descendants✨, Jacob’s✨ descendants✨, there✨ were✨ seventy✨, seventy✨ people✨, seventy✨ people✨, seventy✨ people✨. Joseph✨ was✨ already✨ there✨, Joseph✨ was✨ already✨ in✨ Egypt✨, Joseph✨ was✨ already✨ there✨, Joseph✨ was✨ already✨ there✨, in✨ Egypt✨, in✨ Egypt✨."
+    },
+    {
+      "number": 6,
+      "text": "Joseph✨ died✨, Joseph✨ died✨, Joseph✨ died✨, Joseph✨ died✨. his✨ brothers✨ too✨, and✨ all✨ his✨ brothers✨, his✨ brothers✨ too✨, all✨ his✨ brothers✨, they✨ all✨ died✨, died✨ as✨ well✨. it✨ was✨ that✨ whole✨ generation✨, and✨ the✨ whole✨ generation✨, that✨ one✨, the✨ whole✨ generation✨, that✨ whole✨ generation✨ passed✨ away✨."
+    },
+    {
+      "number": 7,
+      "text": "these✨ children✨ of✨ Israel✨ became✨ fruitful✨, were✨ fruitful✨, had✨ many✨ children✨, they✨ had✨ many✨ children✨. they✨ increased✨ abundantly✨, they✨ teemed✨, increased✨ greatly✨, they✨ increased✨ greatly✨. they✨ grew✨ strong✨, they✨ multiplied✨ and✨ grew✨ strong✨, grew✨ very✨ powerful✨, they✨ grew✨ very✨ strong✨. they✨ filled✨ the✨ land✨, the✨ land✨ was✨ filled✨ with✨ them✨, the✨ land✨ was✨ full✨ of✨ them✨, they✨ filled✨ the✨ land✨."
+    },
+    {
+      "number": 8,
+      "text": "a✨ new✨ king✨ arose✨, and✨ he✨ arose✨, a✨ new✨ king✨, a✨ new✨ king✨, a✨ new✨ king✨. he✨ reigned✨ over✨ Egypt✨, over✨ Egypt✨, over✨ Egypt✨, over✨ Egypt✨, but✨ he✨ didn’t✨ know✨ Joseph✨, who✨ did✨ not✨ know✨ Joseph✨, who✨ did✨ not✨ know✨ Joseph✨, he✨ did✨ not✨ know✨ Joseph✨. he✨ didn’t✨ know✨ him✨, he✨ didn't✨ know✨ him✨, he✨ didn’t✨ know✨ him✨."
+    },
+    {
+      "number": 9,
+      "text": "the✨ king✨ of✨ Egypt✨ then✨ told✨ his✨ people✨, he✨ spoke✨ to✨ his✨ people✨, said✨ to✨ his✨ people✨, he✨ told✨ his✨ people✨, “look✨ at✨ what✨ is✨ happening✨, look✨, the✨ people✨ of✨ Israel✨, the✨ people✨ of✨ Israel✨, the✨ people✨ of✨ Israel✨, now✨ outnumber✨ us✨, more✨ numerous✨ than✨ us✨, more✨ numerous✨ than✨ us✨, they✨ outnumber✨ us✨. they✨ are✨ stronger✨ too✨, and✨ mightier✨, stronger✨ than✨ us✨, they✨ are✨ stronger✨ than✨ us✨.”"
+    },
+    {
+      "number": 10,
+      "text": "“let’s✨ act✨ shrewdly✨, let’s✨ deal✨ shrewdly✨ with✨ them✨, let’s✨ deal✨ shrewdly✨ with✨ them✨, let✨ us✨ deal✨ shrewdly✨ with✨ them✨. lest✨ they✨ grow✨ more✨ numerous✨, lest✨ they✨ multiply✨, so✨ they✨ do✨ not✨ multiply✨, lest✨ they✨ multiply✨. if✨ war✨ breaks✨ out✨, war✨, if✨ war✨ breaks✨ out✨, if✨ war✨ breaks✨ out✨, they✨ could✨ join✨ our✨ enemies✨, with✨ our✨ enemies✨, join✨ forces✨ with✨ our✨ enemies✨, join✨ our✨ enemies✨. they✨ could✨ fight✨ us✨, and✨ fight✨ against✨ us✨, then✨ leave✨ this✨ country✨, and✨ go✨ up✨ out✨ of✨ the✨ land✨.”"
+    },
+    {
+      "number": 11,
+      "text": "so✨ they✨ appointed✨ overseers✨ of✨ forced✨ labor✨, overseers✨ for✨ forced✨ labor✨, overseers✨ of✨ forced✨ labor✨, over✨ them✨. they✨ oppressed✨ them✨ with✨ hard✨ labor✨, to✨ oppress✨ them✨ under✨ their✨ burdens✨, with✨ heavy✨ burdens✨, with✨ heavy✨ burdens✨. Israel✨ then✨ built✨ store✨ cities✨ for✨ Pharaoh✨, store✨ cities✨ for✨ Pharaoh✨, storage✨ cities✨ for✨ Pharaoh✨, Pithom✨ and✨ Raamses✨, Pithom✨ and✨ Raamses✨, Pithom✨ and✨ Raamses✨."
+    },
+    {
+      "number": 12,
+      "text": "but✨ the✨ more✨ they✨ oppressed✨ Israel✨, the✨ more✨ they✨ oppressed✨ them✨, the✨ more✨ they✨ oppressed✨ them✨, the✨ more✨ they✨ oppressed✨ them✨, that’s✨ how✨ much✨ more✨ they✨ multiplied✨, so✨ they✨ multiplied✨, the✨ more✨ they✨ multiplied✨, so✨ they✨ multiplied✨, and✨ they✨ spread✨ further✨, and✨ so✨ they✨ spread✨, spread✨ further✨, and✨ they✨ spread✨ out✨. Egypt✨ grew✨ to✨ dread✨ the✨ children✨ of✨ Israel✨, the✨ Israelites✨, the✨ children✨ of✨ Israel✨."
+    },
+    {
+      "number": 13,
+      "text": "the✨ people✨ of✨ Egyptians✨ forced✨ them✨, made✨ them✨ serve✨, forced✨ them✨ to✨ work✨, they✨ forced✨ them✨ to✨ work✨. it✨ was✨ the✨ people✨ of✨ Israel✨, the✨ children✨ of✨ Israel✨, the✨ Israelites✨, the✨ children✨ of✨ Israel✨, whom✨ they✨ made✨ work✨, work✨ hard✨, work✨ strenuously✨. they✨ showed✨ no✨ mercy✨, ruthlessly✨, ruthlessly✨, without✨ mercy✨."
+    },
+    {
+      "number": 14,
+      "text": "they✨ made✨ life✨ bitter✨ for✨ them✨, they✨ embittered✨ their✨ lives✨, they✨ made✨ their✨ lives✨ bitter✨, they✨ made✨ their✨ lives✨ bitter✨, with✨ hard✨ labor✨, with✨ hard✨ labor✨, with✨ hard✨ labor✨. they✨ worked✨ with✨ mortar✨, with✨ mortar✨, and✨ they✨ worked✨ with✨ bricks✨, and✨ with✨ bricks✨, with✨ bricks✨, with✨ bricks✨. they✨ did✨ every✨ kind✨ of✨ work✨ in✨ the✨ field✨, in✨ the✨ field✨, in✨ the✨ field✨. every✨ job✨ they✨ forced✨ on✨ them✨ was✨ ruthless✨."
+    },
+    {
+      "number": 15,
+      "text": "The✨ king✨ of✨ Egypt✨ spoke✨ to✨ the✨ midwives✨, to✨ the✨ midwives✨, to✨ the✨ midwives✨, the✨ Hebrew✨ women✨, Hebrew✨ midwives✨, Hebrew✨. one✨ of✨ them✨ was✨ named✨ Shiphrah✨, one✨ was✨ named✨ Shiphrah✨, one✨ was✨ named✨ Shiphrah✨. the✨ other✨ one✨ was✨ Puah✨, the✨ other✨ was✨ named✨ Puah✨, the✨ other✨ was✨ named✨ Puah✨."
+    },
+    {
+      "number": 16,
+      "text": "“when✨ you✨ help✨ the✨ Hebrew✨ women✨ give✨ birth✨, at✨ childbirth✨, at✨ childbirth✨, look✨ at✨ the✨ birthstools✨, on✨ the✨ birthstools✨, on✨ the✨ birthstools✨. if✨ it’s✨ a✨ boy✨, if✨ it✨ is✨ a✨ son✨, if✨ it✨ is✨ a✨ boy✨, if✨ it✨ is✨ a✨ boy✨, kill✨ him✨, you✨ shall✨ kill✨ him✨. if✨ it’s✨ a✨ girl✨, but✨ if✨ it✨ is✨ a✨ daughter✨, if✨ it✨ is✨ a✨ girl✨, if✨ it✨ is✨ a✨ girl✨, let✨ her✨ live✨, and✨ she✨ shall✨ live✨.”"
+    },
+    {
+      "number": 17,
+      "text": "but✨ the✨ midwives✨ feared✨ God🙏, and✨ they✨ feared✨ God🙏, feared✨ God🙏, they✨ feared✨ God🙏. they✨ did✨ not✨ do✨ it✨, and✨ they✨ did✨ not✨ do✨, they✨ did✨ not✨ do✨ it✨, they✨ did✨ not✨ do✨ so✨, as✨ the✨ king✨ had✨ ordered✨ them✨, as✨ the✨ king✨ of✨ Egypt✨ told✨ them✨, as✨ the✨ king✨ had✨ ordered✨, as✨ the✨ king✨ of✨ Egypt✨ ordered✨ them✨. they✨ kept✨ the✨ boys✨ alive✨, and✨ they✨ let✨ the✨ boys✨ live✨, they✨ let✨ the✨ boys✨ live✨, they✨ spared✨ the✨ boys✨."
+    },
+    {
+      "number": 18,
+      "text": "the✨ king✨ of✨ Egypt✨ then✨ summoned✨ the✨ midwives✨, summoned✨ the✨ midwives✨, he✨ called✨ the✨ midwives✨. he✨ asked✨ them✨, he✨ said✨ to✨ them✨, he✨ asked✨ them✨, he✨ asked✨ them✨, “why✨ did✨ you✨ do✨ this✨, why✨ have✨ you✨ done✨ this✨, why✨ have✨ you✨ done✨ this✨, why✨ did✨ you✨ do✨ this✨? why✨ did✨ you✨ let✨ the✨ boys✨ live✨, and✨ you✨ let✨ the✨ boys✨ live✨, let✨ the✨ boys✨ live✨, you✨ spared✨ the✨ boys✨?”"
+    },
+    {
+      "number": 19,
+      "text": "the✨ midwives✨ then✨ told✨ Pharaoh✨, to✨ Pharaoh✨, said✨ to✨ Pharaoh✨, they✨ told✨ Pharaoh✨, “Hebrew✨ women✨ aren’t✨ like✨ the✨ Egyptian✨ women✨, the✨ Egyptian✨ women✨, the✨ Egyptian✨ women✨. they✨ are✨ vigorous✨, they✨ are✨ vigorous✨, they✨ are✨ vigorous✨, they✨ are✨ strong✨. they✨ have✨ already✨ given✨ birth✨ before✨ the✨ midwife✨ comes✨ to✨ them✨, before✨ the✨ midwife✨ arrives✨, before✨ the✨ midwife✨ reaches✨ them✨.”"
+    },
+    {
+      "number": 20,
+      "text": "so✨ God🙏 God🙏 dealt✨ well✨ with✨ them✨, and✨ he✨ dealt✨ well✨, God🙏 did✨ them✨ good✨, God🙏 did✨ them✨ good✨, the✨ midwives✨, to✨ the✨ midwives✨, to✨ the✨ midwives✨. the✨ people✨ then✨ multiplied✨, and✨ the✨ people✨ multiplied✨, the✨ people✨ multiplied✨, the✨ people✨ grew✨ in✨ number✨. they✨ grew✨ very✨ strong✨, they✨ grew✨ very✨ mighty✨, became✨ very✨ powerful✨, they✨ grew✨ very✨ strong✨."
+    },
+    {
+      "number": 21,
+      "text": "it✨ was✨ because✨ the✨ people✨ who✨ midwives✨ feared✨ God🙏, they✨ feared✨ God🙏, the✨ midwives✨ feared✨ God🙏, the✨ midwives✨ feared✨ God🙏, that✨ God🙏 established✨ families✨ for✨ them✨, he✨ made✨ households✨, gave✨ them✨ families✨, he✨ established✨ households✨ for✨ them✨. they✨ were✨ their✨ own✨ households✨, for✨ them✨, households✨ of✨ their✨ own✨, households✨ of✨ their✨ own✨, for✨ them✨, for✨ them✨."
+    },
+    {
+      "number": 22,
+      "text": "Pharaoh✨ then✨ gave✨ an✨ order✨ Pharaoh✨ commanded✨ to✨ all✨ his✨ people✨, to✨ all✨ his✨ people✨, to✨ all✨ his✨ people✨. “every✨ boy✨ who✨ is✨ born✨, every✨ newborn✨ son✨, every✨ newborn✨ boy✨, every✨ boy✨ who✨ is✨ born✨, throw✨ him✨ into✨ the✨ river✨, into✨ the✨ Nile✨, into✨ the✨ Nile✨. let✨ every✨ girl✨ live✨, and✨ let✨ every✨ daughter✨ live✨, every✨ girl✨ shall✨ live✨, let✨ every✨ girl✨ live✨.”"
+    }
+  ]
+}

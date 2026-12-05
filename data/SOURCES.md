@@ -15,7 +15,15 @@ Eight more named editions from the Adigun-AiBible edition store are in `extra-ed
 
 The existing AdigunBible mixed wording comes from the reader source files through `scripts/export-reader-corpus.mjs`. The merger matches book, chapter, and verse IDs and skips an entire chapter if its verse-number set differs. `version-coverage.json` records every skipped chapter. Identical counts alone do not prove textual or theological alignment; independent review remains necessary.
 
+The exporter also writes `data/base/adigunbible_glosses.json` from the reader's contextual glosses. `scripts/derive-genz-from-mix.py` replaces glossed phrases in the project's own mixed wording to prepare separate pending Gen Z candidates. Its output is never imported automatically; unmatched glosses and remaining foreign script are flagged per verse, and meaning, voice, and emoji still require editorial checks.
+
 No complete Nigerian Pidgin or standalone Gen Z corpus is included. Their schema fields are `null`, so the reader uses the mixed verse fallback. Do not copy a source solely because a repository's *software* license is open; Scripture-text rights must be verified separately.
+
+## Local draft models
+
+Pending Pidgin drafts may be generated with [NaijaPidgin-Qwen3-4B](https://huggingface.co/ahmadabdulnasir/NaijaPidgin-Qwen3-4B) (Apache 2.0), trained on the [NaijaPidgin general-domain dataset](https://huggingface.co/datasets/ahmadabdulnasir/naijaPidgin) (CC BY 4.0; credit Ahmad Abdulnasir Shuaib). Pending English Gen Z drafts may use [Qwen3-8B-GGUF](https://huggingface.co/Qwen/Qwen3-8B-GGUF) (Apache 2.0). Both run with [llama.cpp](https://github.com/ggml-org/llama.cpp) locally. These models are drafting tools, not Scripture text sources. Their output needs independent meaning, voice, and emoji review before import; model or dataset licenses do not establish that a generated verse is accurate.
+
+[Qwen3-14B-GGUF](https://huggingface.co/Qwen/Qwen3-14B-GGUF) (Apache 2.0) is used only for optional local meaning triage. Its automated report is a review aid, never editorial approval.
 
 ## Yoruba attribution
 

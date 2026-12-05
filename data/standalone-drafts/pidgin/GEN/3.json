@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 3,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "8e09f0ccb55dca3d99763a17767338c0a10d000a5a6a5b728b460d7ba5ff3812",
+  "model": "naija-pidgin-4b",
+  "provider": "local",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-pending-review",
+  "reviewIssues": [
+    "Verse 15 changes the promised offspring's action to the woman's action; review the subject against the source.",
+    "Verse 19 changes God's second-person address to Adam into first-person speech; restore speaker and addressee.",
+    "Sampled lines need idiomatic Pidgin, contextual emoji, and full meaning review before approval."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Now✨ the✨ serpent✨ dey✨ more✨ subtil✨ dan✨ any✨ beast✨ of✨ the✨ field✨ wey✨ the✨ LORD🙏 God🙏 don✨ make✨. And✨ e✨ talk✨ say✨, \"True✨, God🙏 don✨ say✨ say✨ you✨ no✨ fit✨ eat✨ any✨ tree✨ of✨ the✨ garden✨.\""
+    },
+    {
+      "number": 2,
+      "text": "And✨ the✨ woman✨ talk✨ to✨ the✨ serpent✨ say✨: \"We✨ fit✨ chop✨ the✨ fruit✨ of✨ the✨ trees✨ of✨ the✨ garden✨.\""
+    },
+    {
+      "number": 3,
+      "text": "But✨ of✨ the✨ tree✨ fruit✨ wey✨ dey✨ inside✨ the✨ garden✨, God🙏 don✨ tell✨ us✨ say✨, you✨ no✨ fit✨ eat✨ am✨, and✨ you✨ no✨ fit✨ touch✨ am✨, if✨ no✨ so✨, you✨ go✨ die😭."
+    },
+    {
+      "number": 4,
+      "text": "And✨ the✨ serpent✨ talk✨ say✨ to✨ the✨ woman✨, You✨ no✨ go✨ die😭 at✨ all✨."
+    },
+    {
+      "number": 5,
+      "text": "God🙏 know✨ say✨ for✨ the✨ day✨ you✨ dey✨ eat✨ am✨, your✨ eyes👀 go✨ open✨, and✨ you✨ go✨ be✨ like✨ gods🙏, knowing✨ good✨ and✨ evil✨."
+    },
+    {
+      "number": 6,
+      "text": "When✨ the✨ woman✨ see👀 say✨ the✨ tree✨ dey✨ good✨ for✨ food✨, and✨ say✨ e✨ dey✨ pleasant✨ to✨ the✨ eyes👀, and✨ e✨ dey✨ tree✨ to✨ make✨ person✨ wise✨, she✨ take✨ the✨ fruit✨ of✨ am✨, and✨ she✨ eat✨, and✨ she✨ give✨ am✨ to✨ her✨ husband✨ with✨ her✨, and✨ him✨ dey✨ eat✨."
+    },
+    {
+      "number": 7,
+      "text": "And✨ the✨ eyes👀 of✨ both✨ of✨ them✨ opened✨, and✨ dem✨ know✨ say✨ dem✨ dey✨ naked✨, and✨ dem✨ sew✨ fig✨ leaves✨ together✨ and✨ make✨ demself✨ aprons✨."
+    },
+    {
+      "number": 8,
+      "text": "And✨ dem✨ hear✨ di✨ voice✨ of✨ di✨ LORD🙏 God🙏 wey✨ dey✨ walk✨ for✨ di✨ garden✨, and✨ Adam✨ and✨ im✨ wife✨ hide✨ demself✨ from✨ di✨ presence✨ of✨ di✨ LORD🙏 God🙏 among✨ di✨ trees✨ of✨ di✨ garden✨."
+    },
+    {
+      "number": 9,
+      "text": "The✨ Lord🙏 God🙏 talk✨ to✨ Adam✨ and✨ say✨, \"Where✨ you✨ be✨?\""
+    },
+    {
+      "number": 10,
+      "text": "And✨ e✨ don✨ say✨, I✨ hear✨ your✨ voice✨ for✨ garden✨, and✨ I✨ dey✨ fear✨, because✨ I✨ dey✨ naked✨; and✨ I✨ hide✨ myself✨."
+    },
+    {
+      "number": 11,
+      "text": "And✨ e✨ tell✨ me✨, \"Who✨ tell✨ you✨ say✨ you✨ no✨ dey✨ wear✨ clothes✨?\" \"You✨ don✨ chop✨ tree✨ wey✨ I✨ say✨ you✨ no✨ fit✨ chop✨?\""
+    },
+    {
+      "number": 12,
+      "text": "The✨ man✨ talk✨ say✨, \"The✨ woman✨ wey✨ I✨ give✨ to✨ be✨ with✨ me✨, she✨ give✨ me✨ from✨ the✨ tree✨, and✨ I✨ eat✨.\""
+    },
+    {
+      "number": 13,
+      "text": "The✨ Lord🙏 God🙏 talk✨ to✨ the✨ woman✨ say✨: \"What✨ you✨ do✨ for✨?\" The✨ woman✨ reply✨ say✨: \"The✨ serpent✨ dey✨ deceive✨ me✨, and✨ I✨ dey✨ eat✨.\""
+    },
+    {
+      "number": 14,
+      "text": "The✨ Lord🙏 God🙏 talk✨ to✨ the✨ serpent✨ say✨, \"Because✨ you✨ do✨ this✨, you✨ go✨ cursed✨ above✨ all✨ cattle✨ and✨ above✨ every✨ beast✨ of✨ the✨ field✨. You✨ go✨ go✨ on✨ your✨ belly✨, and✨ you✨ go✨ eat✨ dust✨ all✨ the✨ days✨ of✨ your✨ life✨.\""
+    },
+    {
+      "number": 15,
+      "text": "I✨ go✨ put✨ conflict✨ between✨ you✨ and✨ the✨ woman✨, and✨ between✨ your✨ seed👀 and✨ her✨ seed👀; she✨ go✨ break✨ your✨ head✨, and✨ you✨ go✨ break✨ her✨ heel✨."
+    },
+    {
+      "number": 16,
+      "text": "I✨ go✨ tell✨ the✨ woman✨ say✨, I✨ go✨ make✨ your✨ sorrow😭 plenty✨, and✨ your✨ child-bearing✨ go✨ be✨ painful✨. You✨ go✨ want✨ your✨ husband✨, and✨ he✨ go✨ rule✨ you✨."
+    },
+    {
+      "number": 17,
+      "text": "And✨ Adam✨, e✨ tok✨ say✨, \"Because✨ you✨ don✨ listen✨ to✨ your✨ wife's✨ voice✨ and✨ you✨ chop✨ from✨ the✨ tree✨, I✨ tell✨ you✨ say✨ you✨ no✨ fit✨ chop✨, but✨ you✨ chop✨ anyway✨. Dis✨ ground✨ go✨ be✨ cursed✨ for✨ your✨ sake✨. You✨ go✨ suffer✨ pain✨ for✨ every✨ day✨ of✨ your✨ life✨, you✨ go✨ chop✨ from✨ am✨."
+    },
+    {
+      "number": 18,
+      "text": "Thorns✨ and✨ thistles✨ shall✨ also✨ come✨ to✨ you✨; and✨ you✨ shall✨ eat✨ the✨ herb✨ of✨ the✨ field✨."
+    },
+    {
+      "number": 19,
+      "text": "I✨ go✨ dey✨ eat✨ bread✨ from✨ the✨ sweat✨ of✨ my✨ face✨, until✨ I✨ return✨ back✨ to✨ the✨ ground✨, because✨ I✨ come✨ from✨ the✨ ground✨, and✨ I✨ go✨ return✨ to✨ dust✨; and✨ I✨ go✨ be✨ dust✨."
+    },
+    {
+      "number": 20,
+      "text": "Adam✨ name✨ his✨ wife✨ as✨ Eve✨, because✨ she✨ be✨ the✨ mother✨ of✨ all✨ living✨."
+    },
+    {
+      "number": 21,
+      "text": "Adam✨ and✨ his✨ wife✨, God🙏 don✨ make✨ dem✨ coats✨ of✨ skins✨, and✨ God🙏 don✨ cloth✨ dem✨."
+    },
+    {
+      "number": 22,
+      "text": "And✨ God🙏 say✨ say✨, \"Look👀, man✨ don✨ become✨ like✨ us✨, to✨ know✨ good✨ and✨ evil✨. But✨ now✨, no✨ let✨ him✨ reach✨ hand✨ to✨ take✨ tree✨ of✨ life✨ and✨ eat✨, and✨ live✨ forever✨.\""
+    },
+    {
+      "number": 23,
+      "text": "Therefore✨, the✨ Lord🙏 God🙏 send✨ am✨ go✨ from✨ the✨ garden✨ of✨ Eden✨, to✨ till✨ the✨ ground✨ from✨ where✨ he✨ come✨."
+    },
+    {
+      "number": 24,
+      "text": "So✨ him✨ dey✨ drive✨ out✨ dat✨ man✨, and✨ e✨ put✨ Cherubims✨ for✨ east✨ side✨ of✨ garden✨ of✨ Eden✨, and✨ flaming✨ sword✨ wey✨ dey✨ turn✨ every✨ way✨, to✨ keep✨ the✨ way✨ of✨ tree✨ of✨ life✨."
+    }
+  ]
+}

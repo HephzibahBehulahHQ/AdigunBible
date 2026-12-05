@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 2,
+  "mode": "genz",
+  "sourceSha256": "3863905b422f5a6bb7e21221cde4f85a236a0f766990a9fa89d4f55874c5fb65",
+  "model": "qwen3-14b",
+  "reviewStatus": "ai-triage-only",
+  "note": "Model output is not editorial approval.",
+  "results": [
+    {
+      "number": 17,
+      "draftSha256": "426d86a6285215783dbe86a5c07abd6d415ed45e30a7f21d70571feabd8996bb",
+      "modelClaimsFaithful": true,
+      "issues": [
+        "The draft uses a Gen Z paraphrase style ('Don’t touch it. Once you bite, you’re done.') which is acceptable.",
+        "The speaker in the source is 'the LORD God'; the draft does not explicitly attribute the command to a speaker, but it is implied through context.",
+        "The referent 'the tree of the knowledge of good and evil' is paraphrased as 'that tree of knowing good and bad,' which is equivalent.",
+        "The command 'thou shalt not eat of it' is paraphrased as 'Don’t touch it,' which is equivalent in meaning.",
+        "The consequence 'thou shalt surely die' is paraphrased as 'Once you bite, you’re done,' which is a colloquial equivalent and conveys the same idea."
+      ],
+      "auditPromptVersion": 2,
+      "auditedAt": "2026-12-05T23:24:06.945989+00:00",
+      "flagged": true
+    }
+  ]
+}

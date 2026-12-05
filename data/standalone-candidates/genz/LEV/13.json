@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 13,
+  "mode": "genz",
+  "source": "owned AdigunBible mix and contextual glosses",
+  "sourceMixSha256": "c93bd3fcd5133ac6ef3ea5596903934d8c7ecfcb00165b85b4c0dfd22e62b73b",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-pending-review",
+  "reviewIssues": [
+    "Check Scripture meaning against bible.zip, single-language voice, unmatched glosses, and every emoji before approval."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 spoke✨ to✨ Moses✨ and✨ Aaron✨. the✨ LORD🙏 spoke✨ to✨ Moses✨ and✨ Aaron✨, God🙏 spoke✨ to✨ Moses✨ and✨ Aaron✨, the✨ LORD🙏 spoke✨ to✨ Moses✨ and✨ Aaron✨, the✨ LORD🙏 spoke✨ to✨ Moses✨ and✨ Aaron✨."
+    },
+    {
+      "number": 2,
+      "text": "“Say✨ someone✨ notices✨ a✨ swelling✨, a✨ scab✨, or✨ a✨ bright✨ patch✨ on✨ their✨ skin✨, and✨ it✨ turns✨ into✨ a✨ mark✨ of✨ a✨ condition✨ that✨ makes✨ a✨ person✨ or✨ material✨ ritually✨ unclean✨. Bring✨ that✨ person✨ to✨ Aaron✨ the✨ priest✨ or✨ to✨ one✨ of✨ his✨ sons✨ who✨ serves✨ as✨ a✨ priest✨. a✨ swelling✨, a✨ scab✨, or✨ a✨ bright✨ patch✨, bring✨ the✨ person✨ to✨ the✨ priest✨, bring✨ the✨ person✨ to✨ the✨ priest✨, bring✨ the✨ person✨ to✨ a✨ priest✨."
+    },
+    {
+      "number": 3,
+      "text": "The✨ priest✨ checks✨ the✨ mark✨ on✨ the✨ skin✨. If✨ the✨ hair✨ there✨ has✨ turned✨ white✨ and✨ the✨ mark✨ looks✨ like✨ it✨ goes✨ deeper✨ than✨ the✨ skin✨, it✨ counts✨ as✨ a✨ condition✨ that✨ makes✨ a✨ person✨ or✨ material✨ ritually✨ unclean✨. After✨ looking✨ it✨ over✨, the✨ priest✨ declares✨ the✨ person✨ unclean✨. the✨ hair✨ in✨ the✨ mark✨ has✨ turned✨ white✨, the✨ hair✨ there✨ has✨ turned✨ white✨, the✨ hair✨ there✨ has✨ turned✨ white✨, the✨ hair✨ there✨ has✨ turned✨ white✨."
+    },
+    {
+      "number": 4,
+      "text": "If✨ the✨ patch✨ is✨ white✨, looks✨ skin-deep✨, and✨ the✨ hair✨ there✨ hasn't✨ turned✨ white✨, the✨ priest✨ has✨ the✨ person✨ stay✨ apart✨ for✨ seven✨ days✨. the✨ priest✨ isolates✨ the✨ affected✨ person✨ seven✨ days✨, have✨ the✨ person✨ stay✨ apart✨ for✨ seven✨ days✨, the✨ priest✨ isolates✨ the✨ person✨ for✨ seven✨ days✨, the✨ priest✨ isolates✨ the✨ person✨ for✨ seven✨ days✨."
+    },
+    {
+      "number": 5,
+      "text": "On✨ day✨ seven✨, the✨ priest✨ checks✨ again✨. If✨ the✨ patch✨ looks✨ the✨ same✨ and✨ hasn't✨ spread✨, the✨ person✨ stays✨ apart✨ for✨ another✨ seven✨ days✨. the✨ mark✨ appears✨ unchanged✨, if✨ the✨ mark✨ has✨ not✨ spread✨, if✨ the✨ mark✨ has✨ not✨ spread✨, if✨ the✨ patch✨ has✨ not✨ spread✨."
+    },
+    {
+      "number": 6,
+      "text": "After✨ that✨ second✨ week✨, the✨ priest✨ checks✨ again✨. If✨ the✨ patch✨ has✨ faded✨ and✨ hasn't✨ spread✨, he✨ calls✨ it✨ a✨ scab✨ and✨ declares✨ the✨ person✨ clean✨. They✨ wash✨ their✨ clothes✨ and✨ are✨ clean✨. it✨ is✨ a✨ scab✨, and✨ they✨ wash✨ their✨ clothes✨ and✨ become✨ clean✨, wash✨ your✨ clothes✨ and✨ you✨ are✨ clean✨, the✨ person✨ is✨ to✨ wash✨ their✨ clothes✨, the✨ person✨ washes✨ their✨ clothes✨ and✨ is✨ clean✨."
+    },
+    {
+      "number": 7,
+      "text": "But✨ if✨ the✨ scab✨ starts✨ spreading✨ after✨ the✨ person✨ has✨ already✨ gone✨ to✨ the✨ priest✨ to✨ be✨ declared✨ clean✨, they✨ have✨ to✨ go✨ back✨ and✨ show✨ him✨. they✨ appear✨ again✨ before✨ the✨ priest✨, go✨ show✨ the✨ priest✨ again✨, the✨ person✨ is✨ to✨ go✨ back✨ to✨ the✨ priest✨, the✨ person✨ must✨ go✨ back✨ to✨ the✨ priest✨."
+    },
+    {
+      "number": 8,
+      "text": "The✨ priest✨ checks✨ it✨. If✨ the✨ scab✨ really✨ has✨ spread✨ across✨ the✨ skin✨, he✨ declares✨ the✨ person✨ unclean✨. It✨ counts✨ as✨ a✨ condition✨ that✨ makes✨ a✨ person✨ or✨ material✨ ritually✨ unclean✨. the✨ scab✨ has✨ spread✨ on✨ the✨ skin✨, the✨ scab✨ has✨ spread✨ on✨ the✨ skin✨, the✨ scab✨ has✨ spread✨ on✨ the✨ skin✨, the✨ eruption✨ has✨ spread✨."
+    },
+    {
+      "number": 9,
+      "text": "Anyone✨ with✨ a✨ mark✨ of✨ a✨ condition✨ that✨ makes✨ a✨ person✨ or✨ material✨ ritually✨ unclean✨ is✨ brought✨ to✨ the✨ priest✨. when✨ a✨ person✨ has✨ a✨ mark✨ of✨ a✨ condition✨ that✨ makes✨ a✨ person✨ or✨ material✨ ritually✨ unclean✨, bring✨ the✨ person✨ to✨ the✨ priest✨, bring✨ the✨ person✨ to✨ the✨ priest✨, bring✨ the✨ person✨ to✨ a✨ priest✨."
+    },
+    {
+      "number": 10,
+      "text": "The✨ priest✨ checks✨ for✨ a✨ white✨ swelling✨ that✨ has✨ turned✨ the✨ hair✨ white✨ and✨ has✨ raw✨ flesh✨ in✨ it✨. with✨ raw✨ flesh✨ in✨ the✨ swelling✨, check✨ for✨ raw✨ flesh✨ in✨ the✨ swelling✨, have✨ him✨ check✨ for✨ raw✨ flesh✨ there✨, he✨ checks✨ for✨ raw✨ flesh✨ in✨ the✨ swelling✨."
+    },
+    {
+      "number": 11,
+      "text": "That's✨ a✨ long-standing✨ case✨ of✨ a✨ condition✨ that✨ makes✨ a✨ person✨ or✨ material✨ ritually✨ unclean✨ on✨ the✨ skin✨. The✨ priest✨ declares✨ the✨ person✨ unclean✨ right✨ away✨. There's✨ no✨ need✨ to✨ keep✨ them✨ apart✨ for✨ observation✨ because✨ they're✨ already✨ unclean✨. it✨ is✨ a✨ chronic✨ case✨ of✨ a✨ condition✨ that✨ makes✨ a✨ person✨ or✨ material✨ ritually✨ unclean✨ in✨ the✨ skin✨, there✨ is✨ no✨ need✨ to✨ isolate✨ them✨ for✨ observation✨, the✨ priest✨ will✨ declare✨ the✨ person✨ unclean✨, the✨ priest✨ immediately✨ declares✨ the✨ person✨ unclean✨."
+    },
+    {
+      "number": 12,
+      "text": "Now✨ say✨ a✨ condition✨ that✨ makes✨ a✨ person✨ or✨ material✨ ritually✨ unclean✨ breaks✨ out✨ everywhere✨, covering✨ the✨ person's✨ skin✨ from✨ head✨ to✨ toe✨ as✨ far✨ as✨ the✨ priest✨ can✨ see✨. from✨ head✨ to✨ foot✨, wherever✨ it✨ can✨ be✨ seen✨, it✨ covers✨ them✨ from✨ head✨ to✨ toe✨, all✨ of✨ it✨ from✨ head✨ to✨ foot✨, everything✨ is✨ covered✨ from✨ head✨ to✨ foot✨."
+    },
+    {
+      "number": 13,
+      "text": "The✨ priest✨ checks✨ them✨. If✨ the✨ condition✨ covers✨ all✨ their✨ skin✨ and✨ it's✨ all✨ turned✨ white✨, he✨ declares✨ the✨ person✨ clean✨ of✨ the✨ condition✨. They're✨ clean✨. it✨ all✨ turned✨ white✨, the✨ person✨ is✨ clean✨, it✨ has✨ turned✨ white✨ everywhere✨, the✨ person✨ is✨ clean✨, it✨ has✨ all✨ turned✨ white✨, the✨ person✨ is✨ clean✨, it✨ has✨ all✨ turned✨ white✨, the✨ person✨ is✨ clean✨."
+    },
+    {
+      "number": 14,
+      "text": "Whenever✨ raw✨ flesh✨ shows✨ up✨, though✨, that✨ person✨ is✨ unclean✨. when✨ raw✨ flesh✨ appears✨ the✨ person✨ is✨ unclean✨, if✨ raw✨ flesh✨ appears✨ they✨ are✨ unclean✨, if✨ raw✨ flesh✨ appears✨ the✨ person✨ becomes✨ unclean✨, as✨ soon✨ as✨ raw✨ flesh✨ is✨ visible✨ the✨ person✨ is✨ unclean✨."
+    },
+    {
+      "number": 15,
+      "text": "The✨ priest✨ checks✨ the✨ raw✨ flesh✨ and✨ declares✨ the✨ person✨ unclean✨. Raw✨ flesh✨ counts✨ as✨ unclean✨ in✨ this✨ case✨. It's✨ a✨ condition✨ that✨ makes✨ a✨ person✨ or✨ material✨ ritually✨ unclean✨. the✨ priest✨ examines✨ the✨ raw✨ flesh✨, the✨ priest✨ checks✨ the✨ raw✨ flesh✨, the✨ priest✨ examines✨ the✨ raw✨ flesh✨, the✨ priest✨ examines✨ the✨ raw✨ flesh✨."
+    },
+    {
+      "number": 16,
+      "text": "If✨ the✨ raw✨ flesh✨ turns✨ white✨ again✨, the✨ person✨ goes✨ back✨ to✨ the✨ priest✨. if✨ the✨ raw✨ flesh✨ changes✨ back✨ to✨ white✨, if✨ the✨ flesh✨ turns✨ white✨ again✨, if✨ the✨ flesh✨ turns✨ white✨ again✨, if✨ the✨ flesh✨ turns✨ white✨ again✨."
+    },
+    {
+      "number": 17,
+      "text": "The✨ priest✨ checks✨ the✨ person✨ again✨. If✨ the✨ mark✨ has✨ turned✨ white✨, he✨ declares✨ them✨ clean✨ of✨ the✨ condition✨. They're✨ clean✨. the✨ mark✨ has✨ turned✨ white✨, if✨ the✨ mark✨ turns✨ white✨ they✨ are✨ clean✨, if✨ the✨ mark✨ is✨ white✨ the✨ person✨ is✨ clean✨, if✨ the✨ patch✨ has✨ turned✨ white✨ the✨ person✨ is✨ clean✨."
+    },
+    {
+      "number": 18,
+      "text": "Say✨ someone✨ had✨ a✨ boil✨ on✨ their✨ skin✨ and✨ it✨ healed✨. skin✨ on✨ which✨ there✨ has✨ been✨ a✨ boil✨, if✨ a✨ boil✨ on✨ the✨ skin✨ has✨ healed✨, if✨ a✨ boil✨ on✨ the✨ skin✨ has✨ healed✨, if✨ a✨ boil✨ on✨ the✨ skin✨ has✨ healed✨."
+    },
+    {
+      "number": 19,
+      "text": "If✨ a✨ white✨ swelling✨ or✨ a✨ shiny✨ reddish-white✨ spot✨ shows✨ up✨ where✨ the✨ boil✨ was✨, show✨ it✨ to✨ the✨ priest✨. a✨ white✨ swelling✨ or✨ a✨ reddish-white✨ spot✨, show✨ the✨ priest✨ where✨ the✨ boil✨ was✨, show✨ the✨ priest✨ the✨ place✨ of✨ the✨ boil✨, show✨ the✨ priest✨ the✨ place✨ of✨ the✨ boil✨."
+    },
+    {
+      "number": 20,
+      "text": "The✨ priest✨ checks✨ it✨. If✨ the✨ mark✨ looks✨ deeper✨ than✨ the✨ skin✨ and✨ the✨ hair✨ there✨ has✨ turned✨ white✨, he✨ declares✨ the✨ person✨ unclean✨. It's✨ a✨ condition✨ that✨ makes✨ a✨ person✨ or✨ material✨ ritually✨ unclean✨ breaking✨ out✨ where✨ the✨ boil✨ was✨. it✨ is✨ a✨ mark✨ of✨ a✨ condition✨ that✨ makes✨ a✨ person✨ or✨ material✨ ritually✨ unclean✨ that✨ broke✨ out✨ in✨ the✨ boil✨, the✨ mark✨ has✨ broken✨ out✨ at✨ the✨ boil✨, the✨ mark✨ broke✨ out✨ at✨ the✨ boil✨, the✨ condition✨ has✨ broken✨ out✨ at✨ the✨ boil✨."
+    },
+    {
+      "number": 21,
+      "text": "But✨ if✨ the✨ priest✨ checks✨ and✨ sees✨ no✨ white✨ hair✨, and✨ the✨ mark✨ has✨ faded✨ and✨ looks✨ no✨ deeper✨ than✨ the✨ skin✨, he✨ keeps✨ the✨ person✨ apart✨ for✨ seven✨ days✨. there✨ is✨ no✨ white✨ hair✨ in✨ it✨, the✨ priest✨ will✨ keep✨ them✨ apart✨ seven✨ days✨, the✨ priest✨ will✨ keep✨ the✨ person✨ apart✨ seven✨ days✨, the✨ priest✨ keeps✨ the✨ person✨ apart✨ for✨ seven✨ days✨."
+    },
+    {
+      "number": 22,
+      "text": "If✨ it✨ spreads✨ across✨ the✨ skin✨, the✨ priest✨ declares✨ the✨ person✨ unclean✨. It's✨ a✨ defiling✨ mark✨. if✨ it✨ spreads✨ on✨ the✨ skin✨, if✨ it✨ spreads✨ the✨ person✨ is✨ unclean✨, if✨ it✨ spreads✨ the✨ person✨ becomes✨ unclean✨, if✨ it✨ spreads✨ the✨ person✨ is✨ unclean✨."
+    },
+    {
+      "number": 23,
+      "text": "If✨ the✨ bright✨ patch✨ stays✨ put✨ and✨ doesn't✨ spread✨, it's✨ the✨ scar✨ from✨ the✨ boil✨. The✨ priest✨ declares✨ the✨ person✨ clean✨. it✨ is✨ a✨ scar✨ from✨ the✨ boil✨ and✨ the✨ priest✨ declares✨ the✨ person✨ clean✨, if✨ it✨ does✨ not✨ spread✨, it✨ is✨ a✨ boil✨ scar✨, it✨ is✨ the✨ scar✨ from✨ the✨ boil✨, then✨ it✨ is✨ the✨ scar✨ from✨ the✨ boil✨."
+    },
+    {
+      "number": 24,
+      "text": "Or✨ say✨ someone✨ gets✨ burned✨, and✨ the✨ raw✨ skin✨ at✨ the✨ burn✨ turns✨ into✨ a✨ bright✨ reddish-white✨ or✨ white✨ spot✨. a✨ burn✨ from✨ fire✨ and✨ the✨ raw✨ flesh✨ of✨ the✨ burn✨, a✨ white✨ patch✨ can✨ appear✨ on✨ a✨ burn✨, a✨ white✨ mark✨ can✨ appear✨ where✨ the✨ fire✨ burned✨, a✨ bright✨ patch✨ appears✨ at✨ the✨ burn✨."
+    },
+    {
+      "number": 25,
+      "text": "The✨ priest✨ checks✨ the✨ spot✨. If✨ its✨ hair✨ has✨ turned✨ white✨ and✨ it✨ looks✨ deeper✨ than✨ the✨ skin✨, a✨ condition✨ that✨ makes✨ a✨ person✨ or✨ material✨ ritually✨ unclean✨ has✨ broken✨ out✨ at✨ the✨ burn✨. The✨ priest✨ declares✨ the✨ person✨ unclean✨ because✨ it's✨ a✨ mark✨ of✨ a✨ condition✨ that✨ makes✨ a✨ person✨ or✨ material✨ ritually✨ unclean✨. it✨ is✨ a✨ condition✨ that✨ makes✨ a✨ person✨ or✨ material✨ ritually✨ unclean✨ that✨ broke✨ out✨ at✨ the✨ burn✨, the✨ mark✨ has✨ broken✨ out✨ at✨ the✨ burn✨, the✨ mark✨ appeared✨ at✨ the✨ burn✨, the✨ condition✨ broke✨ out✨ at✨ the✨ burn✨."
+    },
+    {
+      "number": 26,
+      "text": "If✨ the✨ priest✨ sees✨ no✨ white✨ hair✨, the✨ spot✨ looks✨ no✨ deeper✨ than✨ the✨ skin✨, and✨ it✨ has✨ faded✨, he✨ keeps✨ the✨ person✨ apart✨ for✨ seven✨ days✨. it✨ has✨ faded✨ and✨ the✨ priest✨ isolates✨ the✨ person✨ seven✨ days✨, have✨ them✨ stay✨ apart✨ for✨ seven✨ days✨, have✨ the✨ person✨ stay✨ apart✨ for✨ seven✨ days✨, the✨ person✨ stays✨ apart✨ for✨ seven✨ days✨."
+    },
+    {
+      "number": 27,
+      "text": "The✨ priest✨ checks✨ again✨ on✨ day✨ seven✨. If✨ the✨ spot✨ has✨ spread✨ across✨ the✨ skin✨, he✨ declares✨ the✨ person✨ unclean✨. It's✨ a✨ mark✨ of✨ a✨ condition✨ that✨ makes✨ a✨ person✨ or✨ material✨ ritually✨ unclean✨. the✨ priest✨ examines✨ the✨ person✨ on✨ the✨ seventh✨ day✨, the✨ priest✨ checks✨ again✨ on✨ day✨ seven✨, the✨ priest✨ checks✨ again✨ on✨ the✨ seventh✨ day✨, on✨ the✨ seventh✨ day✨ the✨ priest✨ examines✨ the✨ spot✨."
+    },
+    {
+      "number": 28,
+      "text": "If✨ the✨ bright✨ spot✨ stays✨ put✨, hasn't✨ spread✨, and✨ has✨ faded✨, it's✨ swelling✨ from✨ the✨ burn✨. The✨ priest✨ declares✨ the✨ person✨ clean✨ because✨ it's✨ the✨ scar✨ from✨ the✨ burn✨. it✨ is✨ a✨ swelling✨ from✨ the✨ burn✨ and✨ the✨ priest✨ declares✨ the✨ person✨ clean✨, it✨ is✨ a✨ scar✨ left✨ by✨ the✨ burn✨, it✨ is✨ a✨ scar✨ where✨ the✨ burn✨ happened✨, it✨ is✨ the✨ scar✨ from✨ the✨ burn✨."
+    },
+    {
+      "number": 29,
+      "text": "If✨ a✨ man✨ or✨ woman✨ has✨ a✨ mark✨ on✨ the✨ scalp✨ or✨ the✨ beard✨, here's✨ what✨ happens✨ next✨. if✨ there✨ is✨ a✨ mark✨ on✨ the✨ head✨ or✨ beard✨, if✨ a✨ mark✨ appears✨ on✨ the✨ head✨ or✨ beard✨, if✨ a✨ mark✨ appears✨ on✨ the✨ head✨ or✨ beard✨, if✨ a✨ patch✨ appears✨ on✨ the✨ head✨ or✨ beard✨."
+    },
+    {
+      "number": 30,
+      "text": "The✨ priest✨ looks✨ closely✨. If✨ the✨ mark✨ appears✨ deeper✨ than✨ the✨ skin✨ and✨ the✨ hair✨ there✨ is✨ thin✨ and✨ yellow✨, he✨ declares✨ the✨ person✨ unclean✨. It's✨ a✨ scaly✨ patch✨, a✨ condition✨ that✨ makes✨ a✨ person✨ or✨ material✨ ritually✨ unclean✨ of✨ the✨ scalp✨ or✨ beard✨. and✨ there✨ is✨ thin✨ yellow✨ hair✨ in✨ it✨, the✨ hair✨ there✨ is✨ thin✨ and✨ yellow✨, the✨ hair✨ there✨ is✨ thin✨ and✨ yellow✨, the✨ hair✨ there✨ is✨ thin✨ and✨ yellow✨."
+    },
+    {
+      "number": 31,
+      "text": "If✨ the✨ priest✨ checks✨ the✨ scaly✨ patch✨ and✨ it✨ looks✨ no✨ deeper✨ than✨ the✨ skin✨ but✨ has✨ no✨ black✨ hair✨, he✨ keeps✨ the✨ person✨ apart✨ for✨ seven✨ days✨. it✨ does✨ not✨ look✨ deeper✨ than✨ the✨ skin✨, if✨ there✨ is✨ no✨ black✨ hair✨ there✨, if✨ there✨ is✨ no✨ black✨ hair✨ there✨, if✨ no✨ black✨ hair✨ grows✨ there✨."
+    },
+    {
+      "number": 32,
+      "text": "On✨ day✨ seven✨ the✨ priest✨ checks✨ the✨ spot✨ again✨. He✨ looks✨ to✨ see✨ whether✨ it✨ has✨ stayed✨ put✨, has✨ no✨ yellow✨ hair✨, and✨ still✨ looks✨ no✨ deeper✨ than✨ the✨ skin✨. the✨ priest✨ examines✨ the✨ mark✨ on✨ the✨ seventh✨ day✨, the✨ priest✨ checks✨ it✨ again✨ on✨ day✨ seven✨, the✨ priest✨ looks✨ again✨ on✨ the✨ seventh✨ day✨, on✨ the✨ seventh✨ day✨ the✨ priest✨ checks✨ the✨ patch✨."
+    },
+    {
+      "number": 33,
+      "text": "If✨ those✨ signs✨ hold✨, the✨ person✨ shaves✨, leaving✨ the✨ scaly✨ patch✨ alone✨. The✨ priest✨ keeps✨ the✨ person✨ apart✨ for✨ seven✨ more✨ days✨. the✨ person✨ shaves✨ but✨ leaves✨ the✨ affected✨ patch✨ unshaved✨, shave✨ but✨ leave✨ the✨ patch✨ alone✨, have✨ them✨ shave✨ but✨ leave✨ the✨ mark✨ alone✨, the✨ patch✨ is✨ left✨ unshaved✨."
+    },
+    {
+      "number": 34,
+      "text": "On✨ day✨ seven✨ the✨ priest✨ checks✨ the✨ patch✨ again✨. If✨ it✨ hasn't✨ spread✨ and✨ still✨ looks✨ no✨ deeper✨ than✨ the✨ skin✨, he✨ declares✨ the✨ person✨ clean✨. They✨ wash✨ their✨ clothes✨ and✨ are✨ clean✨. the✨ priest✨ declares✨ the✨ person✨ clean✨, and✨ they✨ wash✨ their✨ clothes✨ and✨ are✨ clean✨, wash✨ your✨ clothes✨ and✨ you✨ are✨ clean✨, the✨ person✨ washes✨ their✨ clothes✨ and✨ becomes✨ clean✨, the✨ person✨ washes✨ their✨ clothes✨ and✨ is✨ clean✨."
+    },
+    {
+      "number": 35,
+      "text": "But✨ say✨ the✨ scaly✨ patch✨ spreads✨ after✨ the✨ person✨ has✨ been✨ declared✨ clean✨. if✨ the✨ scaly✨ patch✨ spreads✨ on✨ the✨ skin✨, if✨ the✨ patch✨ spreads✨ after✨ cleansing✨, if✨ the✨ mark✨ spreads✨ after✨ cleansing✨, if✨ the✨ patch✨ spreads✨ after✨ cleansing✨."
+    },
+    {
+      "number": 36,
+      "text": "The✨ priest✨ checks✨ them✨. If✨ it✨ has✨ spread✨ across✨ the✨ skin✨, he✨ doesn't✨ need✨ to✨ look✨ for✨ yellow✨ hair✨. The✨ person✨ is✨ unclean✨. the✨ priest✨ does✨ not✨ look✨ for✨ yellow✨ hair✨, the✨ priest✨ does✨ not✨ need✨ to✨ look✨ for✨ yellow✨ hair✨, the✨ priest✨ does✨ not✨ need✨ to✨ look✨ for✨ yellow✨ hair✨, the✨ priest✨ need✨ not✨ look✨ for✨ yellow✨ hair✨."
+    },
+    {
+      "number": 37,
+      "text": "If✨ the✨ patch✨ looks✨ unchanged✨ and✨ black✨ hair✨ has✨ grown✨ in✨ it✨, the✨ spot✨ has✨ healed✨ and✨ the✨ person✨ is✨ clean✨. The✨ priest✨ declares✨ them✨ clean✨. and✨ black✨ hair✨ has✨ grown✨ in✨ it✨, if✨ black✨ hair✨ grows✨ the✨ patch✨ has✨ healed✨, if✨ black✨ hair✨ grows✨ the✨ spot✨ has✨ healed✨, black✨ hair✨ grows✨ again✨ and✨ the✨ patch✨ has✨ healed✨."
+    },
+    {
+      "number": 38,
+      "text": "Say✨ a✨ man✨ or✨ woman✨ gets✨ bright✨ white✨ spots✨ on✨ their✨ skin✨. bright✨ white✨ spots✨ on✨ their✨ skin✨, bright✨ white✨ spots✨ appear✨ on✨ the✨ skin✨, white✨ marks✨ appear✨ on✨ the✨ skin✨, bright✨ white✨ spots✨ appear✨ on✨ the✨ skin✨."
+    },
+    {
+      "number": 39,
+      "text": "The✨ priest✨ checks✨. If✨ the✨ spots✨ are✨ a✨ dull✨ white✨, it's✨ a✨ harmless✨ rash✨ that✨ has✨ broken✨ out✨ on✨ the✨ skin✨. The✨ person✨ is✨ clean✨. dull✨ white✨ spots✨, a✨ harmless✨ rash✨, it✨ is✨ a✨ harmless✨ rash✨ on✨ the✨ skin✨, it✨ is✨ a✨ harmless✨ skin✨ mark✨, then✨ it✨ is✨ a✨ harmless✨ rash✨."
+    },
+    {
+      "number": 40,
+      "text": "If✨ a✨ man✨ loses✨ the✨ hair✨ on✨ his✨ head✨, he's✨ bald✨ and✨ he's✨ clean✨. if✨ his✨ hair✨ falls✨ out✨ he✨ is✨ bald✨, his✨ hair✨ falls✨ out✨ and✨ he✨ is✨ still✨ clean✨, if✨ his✨ hair✨ falls✨ out✨ he✨ is✨ still✨ clean✨, with✨ a✨ bald✨ head✨ he✨ is✨ clean✨."
+    },
+    {
+      "number": 41,
+      "text": "If✨ his✨ hair✨ falls✨ out✨ at✨ the✨ front✨, he's✨ bald✨ at✨ the✨ forehead✨ and✨ he's✨ clean✨. if✨ his✨ hair✨ falls✨ out✨ at✨ the✨ front✨ of✨ his✨ head✨, if✨ the✨ hair✨ at✨ the✨ front✨ falls✨ out✨ he✨ is✨ clean✨, if✨ the✨ front✨ hair✨ falls✨ out✨ he✨ is✨ clean✨, he✨ is✨ clean✨ with✨ a✨ bald✨ forehead✨ too✨."
+    },
+    {
+      "number": 42,
+      "text": "But✨ if✨ a✨ reddish-white✨ mark✨ appears✨ on✨ either✨ bald✨ area✨, that's✨ a✨ condition✨ that✨ makes✨ a✨ person✨ or✨ material✨ ritually✨ unclean✨ breaking✨ out✨ where✨ he's✨ bald✨. a✨ reddish-white✨ mark✨ is✨ a✨ condition✨ that✨ makes✨ a✨ person✨ or✨ material✨ ritually✨ unclean✨ breaking✨ out✨, a✨ reddish-white✨ mark✨ appears✨ on✨ the✨ bald✨ spot✨, a✨ reddish-white✨ mark✨ appears✨ where✨ there✨ is✨ no✨ hair✨, a✨ reddish-white✨ mark✨ appears✨ on✨ the✨ bald✨ spot✨."
+    },
+    {
+      "number": 43,
+      "text": "The✨ priest✨ checks✨ him✨. He✨ looks✨ for✨ a✨ reddish-white✨ swelling✨ on✨ either✨ bald✨ area✨ that✨ looks✨ like✨ a✨ condition✨ that✨ makes✨ a✨ person✨ or✨ material✨ ritually✨ unclean✨ elsewhere✨ on✨ the✨ skin✨. the✨ swelling✨ is✨ reddish-white✨ on✨ his✨ bald✨ head✨, the✨ priest✨ looks✨ carefully✨ at✨ the✨ bald✨ spot✨, the✨ priest✨ looks✨ where✨ there✨ is✨ no✨ hair✨, the✨ priest✨ examines✨ the✨ bald✨ area✨."
+    },
+    {
+      "number": 44,
+      "text": "If✨ that's✨ what✨ the✨ priest✨ finds✨, the✨ man✨ has✨ a✨ condition✨ that✨ makes✨ a✨ person✨ or✨ material✨ ritually✨ unclean✨ on✨ his✨ head✨. He's✨ unclean✨, and✨ the✨ priest✨ has✨ to✨ say✨ so✨. the✨ priest✨ must✨ declare✨ him✨ unclean✨, his✨ mark✨ is✨ on✨ his✨ head✨, the✨ priest✨ must✨ declare✨ him✨ unclean✨, the✨ priest✨ must✨ declare✨ him✨ unclean✨, the✨ priest✨ must✨ declare✨ him✨ unclean✨."
+    },
+    {
+      "number": 45,
+      "text": "A✨ person✨ with✨ a✨ condition✨ that✨ makes✨ a✨ person✨ or✨ material✨ ritually✨ unclean✨ must✨ wear✨ torn✨ clothes✨, let✨ their✨ hair✨ hang✨ loose✨, cover✨ their✨ upper✨ lip✨, and✨ call✨ out✨, ‘Unclean✨! Unclean✨!’ their✨ clothes✨ shall✨ be✨ torn✨ and✨ their✨ hair✨ loose✨, wear✨ torn✨ clothes✨ and✨ leave✨ the✨ hair✨ loose✨, let✨ them✨ wear✨ torn✨ clothes✨ and✨ leave✨ their✨ hair✨ loose✨, the✨ clothes✨ are✨ torn✨ and✨ the✨ hair✨ stays✨ loose✨."
+    },
+    {
+      "number": 46,
+      "text": "For✨ as✨ long✨ as✨ the✨ condition✨ is✨ there✨, the✨ person✨ is✨ unclean✨. They✨ live✨ alone✨, outside✨ the✨ camp✨. they✨ live✨ alone✨ outside✨ the✨ camp✨, they✨ will✨ live✨ alone✨ outside✨ the✨ camp✨, the✨ person✨ will✨ live✨ alone✨ outside✨ the✨ camp✨, the✨ person✨ lives✨ alone✨ outside✨ the✨ camp✨."
+    },
+    {
+      "number": 47,
+      "text": "a✨ condition✨ that✨ makes✨ a✨ person✨ or✨ material✨ ritually✨ unclean✨ can✨ show✨ up✨ on✨ clothes✨ too✨, whether✨ the✨ garment✨ is✨ wool✨ or✨ linen✨. when✨ a✨ garment✨ has✨ a✨ mark✨ of✨ a✨ condition✨ that✨ makes✨ a✨ person✨ or✨ material✨ ritually✨ unclean✨, the✨ mark✨ can✨ appear✨ on✨ cloth✨ too✨, the✨ mark✨ can✨ appear✨ on✨ clothing✨, the✨ condition✨ can✨ also✨ appear✨ on✨ clothing✨."
+    },
+    {
+      "number": 48,
+      "text": "It✨ can✨ show✨ up✨ in✨ the✨ lengthwise✨ or✨ crosswise✨ threads✨ of✨ linen✨ or✨ wool✨, or✨ in✨ leather✨ or✨ anything✨ made✨ from✨ leather✨. in✨ the✨ warp✨ or✨ weft✨ of✨ wool✨ or✨ linen✨, it✨ can✨ appear✨ on✨ leather✨ too✨, it✨ can✨ also✨ appear✨ on✨ leather✨, leather✨ and✨ leather✨ goods✨ are✨ also✨ affected✨."
+    },
+    {
+      "number": 49,
+      "text": "If✨ the✨ spot✨ looks✨ greenish✨ or✨ reddish✨ on✨ the✨ cloth✨, either✨ set✨ of✨ threads✨, the✨ leather✨, or✨ any✨ leather✨ item✨, it✨ counts✨ as✨ a✨ mark✨ of✨ a✨ condition✨ that✨ makes✨ a✨ person✨ or✨ material✨ ritually✨ unclean✨. Show✨ it✨ to✨ the✨ priest✨. greenish✨ or✨ reddish✨ on✨ cloth✨ or✨ leather✨, show✨ the✨ greenish✨ or✨ reddish✨ mark✨, show✨ the✨ green✨ or✨ red✨ mark✨, show✨ the✨ greenish✨ or✨ reddish✨ mark✨."
+    },
+    {
+      "number": 50,
+      "text": "The✨ priest✨ checks✨ the✨ spot✨ and✨ sets✨ the✨ affected✨ item✨ aside✨ for✨ seven✨ days✨. the✨ priest✨ examines✨ the✨ mark✨ and✨ sets✨ it✨ aside✨, set✨ the✨ item✨ aside✨ for✨ seven✨ days✨, have✨ it✨ set✨ aside✨ for✨ seven✨ days✨, the✨ priest✨ sets✨ it✨ aside✨ for✨ seven✨ days✨."
+    },
+    {
+      "number": 51,
+      "text": "On✨ day✨ seven✨ he✨ checks✨ again✨. If✨ the✨ mark✨ spread✨ through✨ the✨ garment✨, its✨ lengthwise✨ or✨ crosswise✨ threads✨, or✨ the✨ leather✨, whatever✨ the✨ leather✨ is✨ used✨ for✨, it's✨ destructive✨ mildew✨. The✨ item✨ is✨ unclean✨. the✨ mark✨ is✨ destructive✨ tzaraat✨ and✨ is✨ unclean✨, if✨ it✨ spreads✨ the✨ item✨ is✨ unclean✨, if✨ the✨ mark✨ spreads✨, it✨ is✨ unclean✨, if✨ the✨ condition✨ spreads✨, the✨ item✨ is✨ unclean✨."
+    },
+    {
+      "number": 52,
+      "text": "Burn✨ the✨ affected✨ item✨, whether✨ it's✨ wool✨ or✨ linen✨ cloth✨, either✨ set✨ of✨ threads✨, or✨ anything✨ made✨ of✨ leather✨. It's✨ destructive✨ mildew✨, so✨ it✨ goes✨ into✨ the✨ fire✨. he✨ burns✨ the✨ garment✨ or✨ the✨ warp✨, burn✨ the✨ item✨ affected✨ by✨ the✨ mark✨, burn✨ the✨ thing✨ that✨ bears✨ the✨ mark✨, burn✨ the✨ affected✨ item✨."
+    },
+    {
+      "number": 53,
+      "text": "But✨ say✨ the✨ priest✨ checks✨ and✨ the✨ mark✨ hasn't✨ spread✨ in✨ the✨ cloth✨, either✨ set✨ of✨ threads✨, or✨ any✨ leather✨ item✨. the✨ mark✨ has✨ not✨ spread✨ in✨ the✨ garment✨ or✨ the✨ warp✨, if✨ the✨ mark✨ has✨ not✨ spread✨ in✨ the✨ cloth✨, if✨ the✨ mark✨ has✨ not✨ spread✨ on✨ the✨ cloth✨, if✨ the✨ mark✨ has✨ not✨ spread✨."
+    },
+    {
+      "number": 54,
+      "text": "The✨ priest✨ orders✨ them✨ to✨ wash✨ the✨ affected✨ item✨. Then✨ he✨ sets✨ it✨ aside✨ for✨ seven✨ more✨ days✨. they✨ wash✨ the✨ affected✨ item✨ and✨ it✨ is✨ set✨ aside✨, wash✨ it✨ and✨ set✨ it✨ aside✨ for✨ seven✨ more✨ days✨, wash✨ it✨ and✨ set✨ it✨ aside✨, wash✨ it✨ and✨ set✨ it✨ aside✨ again✨."
+    },
+    {
+      "number": 55,
+      "text": "After✨ the✨ wash✨, the✨ priest✨ checks✨ again✨. If✨ the✨ spot✨ hasn't✨ changed✨ color✨, even✨ though✨ it✨ hasn't✨ spread✨, the✨ item✨ is✨ unclean✨. Burn✨ it✨. The✨ mildew✨ has✨ eaten✨ into✨ it✨, whether✨ the✨ damage✨ is✨ on✨ the✨ inside✨ or✨ outside✨. the✨ mark✨ did✨ not✨ change✨ its✨ appearance✨, if✨ the✨ color✨ has✨ not✨ changed✨, burn✨ it✨, if✨ its✨ color✨ has✨ not✨ changed✨, burn✨ it✨, if✨ the✨ color✨ stays✨ the✨ same✨, burn✨ it✨."
+    },
+    {
+      "number": 56,
+      "text": "If✨ the✨ priest✨ checks✨ and✨ sees✨ the✨ spot✨ has✨ faded✨ after✨ washing✨, he✨ tears✨ out✨ the✨ affected✨ part✨ of✨ the✨ cloth✨, the✨ leather✨, or✨ either✨ set✨ of✨ threads✨. he✨ tears✨ it✨ out✨ of✨ the✨ garment✨ or✨ the✨ leather✨, tear✨ out✨ the✨ part✨ with✨ the✨ mark✨, tear✨ out✨ the✨ part✨ with✨ the✨ mark✨, tear✨ out✨ the✨ affected✨ part✨."
+    },
+    {
+      "number": 57,
+      "text": "If✨ the✨ mark✨ comes✨ back✨ in✨ the✨ garment✨, either✨ set✨ of✨ threads✨, or✨ any✨ leather✨ item✨, it's✨ breaking✨ out✨ again✨. Burn✨ the✨ affected✨ item✨ in✨ the✨ fire✨. it✨ is✨ breaking✨ out✨ again✨, burn✨ the✨ affected✨ item✨, if✨ it✨ appears✨ again✨, burn✨ the✨ item✨, if✨ it✨ appears✨ again✨, burn✨ the✨ item✨, if✨ the✨ mark✨ appears✨ again✨, burn✨ it✨."
+    },
+    {
+      "number": 58,
+      "text": "If✨ the✨ mark✨ disappears✨ after✨ washing✨ the✨ garment✨, either✨ set✨ of✨ threads✨, or✨ the✨ leather✨ item✨, wash✨ it✨ a✨ second✨ time✨. Then✨ it's✨ clean✨.” the✨ mark✨ has✨ gone✨, it✨ is✨ washed✨ again✨ and✨ becomes✨ clean✨, wash✨ it✨ again✨ and✨ it✨ will✨ be✨ clean✨, wash✨ it✨ again✨ and✨ it✨ will✨ be✨ clean✨, wash✨ it✨ a✨ second✨ time✨ and✨ it✨ is✨ clean✨."
+    },
+    {
+      "number": 59,
+      "text": "That's✨ the✨ rule✨ for✨ declaring✨ wool✨ or✨ linen✨ garments✨, their✨ lengthwise✨ or✨ crosswise✨ threads✨, and✨ leather✨ goods✨ clean✨ or✨ unclean✨ when✨ mildew✨ shows✨ up✨. this✨ is✨ the✨ law✨ for✨ declaring✨ the✨ mark✨ clean✨ or✨ unclean✨, this✨ is✨ the✨ rule✨ to✨ tell✨ clean✨ from✨ unclean✨, this✨ is✨ the✨ rule✨ for✨ distinguishing✨ clean✨ from✨ unclean✨, this✨ is✨ how✨ it✨ is✨ declared✨ clean✨ or✨ unclean✨."
+    }
+  ]
+}

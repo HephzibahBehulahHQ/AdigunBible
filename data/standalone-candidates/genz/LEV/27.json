@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 27,
+  "mode": "genz",
+  "source": "owned AdigunBible mix and contextual glosses",
+  "sourceMixSha256": "e69bbdea1fbb58bec9b23c41d1f028d079552e92bca821c3fe9b04c6c4b3cda9",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-pending-review",
+  "reviewIssues": [
+    "Check Scripture meaning against bible.zip, single-language voice, unmatched glosses, and every emoji before approval."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 spoke✨ to✨ Moses✨. the✨ LORD🙏 spoke✨ to✨ Moses✨, God🙏 spoke✨ to✨ Moses✨, the✨ LORD🙏 spoke✨ to✨ Moses✨, the✨ LORD🙏 spoke✨ to✨ Moses✨."
+    },
+    {
+      "number": 2,
+      "text": "“Tell✨ Israel✨, ‘When✨ someone✨ makes✨ a✨ special✨ vow✨ dedicating✨ a✨ person✨ to✨ the✨ LORD🙏, use✨ these✨ amounts✨ to✨ work✨ out✨ what✨ is✨ owed✨ under✨ the✨ vow✨. when✨ someone✨ makes✨ a✨ special✨ vow✨ with✨ an✨ assessed✨ value✨ for✨ a✨ person✨ dedicated✨ to✨ the✨ LORD🙏, if✨ someone✨ makes✨ a✨ special✨ vow✨ to✨ God🙏, if✨ someone✨ makes✨ a✨ special✨ vow✨ to✨ the✨ LORD🙏, if✨ someone✨ makes✨ a✨ special✨ vow✨ to✨ the✨ LORD🙏."
+    },
+    {
+      "number": 3,
+      "text": "For✨ a✨ man✨ between✨ twenty✨ and✨ sixty✨, the✨ amount✨ is✨ fifty✨ silver✨ shekels✨, measured✨ by✨ the✨ sanctuary✨ standard✨. from✨ twenty✨ years✨ old✨ to✨ sixty✨ years✨ old✨, the✨ amount✨ for✨ a✨ man✨ is✨ fifty✨ silver✨ shekels✨, fifty✨ silver✨ shekels✨ for✨ a✨ man✨, the✨ amount✨ for✨ a✨ man✨ is✨ fifty✨ silver✨ shekels✨."
+    },
+    {
+      "number": 4,
+      "text": "For✨ a✨ woman✨ in✨ that✨ age✨ range✨, the✨ amount✨ is✨ thirty✨ shekels✨. if✨ she✨ is✨ female✨, the✨ assessment✨ is✨ thirty✨ shekels✨, the✨ amount✨ for✨ a✨ woman✨ is✨ thirty✨ shekels✨, thirty✨ shekels✨ for✨ a✨ woman✨, the✨ amount✨ for✨ a✨ woman✨ is✨ thirty✨ shekels✨."
+    },
+    {
+      "number": 5,
+      "text": "From✨ age✨ five✨ to✨ twenty✨, set✨ the✨ amount✨ at✨ twenty✨ shekels✨ for✨ a✨ boy✨ and✨ ten✨ for✨ a✨ girl✨. from✨ five✨ years✨ old✨ to✨ twenty✨ years✨ old✨, twenty✨ shekels✨ for✨ a✨ boy✨ and✨ ten✨ for✨ a✨ girl✨, twenty✨ shekels✨ for✨ a✨ boy✨ and✨ ten✨ for✨ a✨ girl✨, twenty✨ shekels✨ for✨ a✨ boy✨ and✨ ten✨ for✨ a✨ girl✨."
+    },
+    {
+      "number": 6,
+      "text": "From✨ one✨ month✨ old✨ to✨ five✨ years✨ old✨, set✨ the✨ amount✨ at✨ five✨ silver✨ shekels✨ for✨ a✨ boy✨ and✨ three✨ silver✨ shekels✨ for✨ a✨ girl✨. from✨ one✨ month✨ old✨ to✨ five✨ years✨ old✨, five✨ silver✨ shekels✨ for✨ a✨ boy✨ and✨ three✨ for✨ a✨ girl✨, five✨ silver✨ shekels✨ for✨ a✨ boy✨ and✨ three✨ for✨ a✨ girl✨, five✨ silver✨ shekels✨ for✨ a✨ boy✨ and✨ three✨ for✨ a✨ girl✨."
+    },
+    {
+      "number": 7,
+      "text": "For✨ someone✨ sixty✨ or✨ older✨, set✨ the✨ amount✨ at✨ fifteen✨ shekels✨ for✨ a✨ man✨ and✨ ten✨ for✨ a✨ woman✨. from✨ sixty✨ years✨ old✨ and✨ upward✨, if✨ male✨, fifteen✨ shekels✨ for✨ a✨ man✨ and✨ ten✨ for✨ a✨ woman✨, fifteen✨ shekels✨ for✨ a✨ man✨ and✨ ten✨ for✨ a✨ woman✨, fifteen✨ shekels✨ for✨ a✨ man✨ and✨ ten✨ for✨ a✨ woman✨."
+    },
+    {
+      "number": 8,
+      "text": "If✨ the✨ person✨ who✨ made✨ the✨ vow✨ can't✨ afford✨ that✨ amount✨, bring✨ the✨ person✨ covered✨ by✨ the✨ vow✨ before✨ the✨ priest✨. The✨ priest✨ sets✨ the✨ amount✨ by✨ what✨ the✨ person✨ who✨ made✨ the✨ vow✨ can✨ actually✨ pay✨. the✨ priest✨ sets✨ the✨ assessment✨ according✨ to✨ what✨ the✨ person✨ making✨ the✨ vow✨ can✨ afford✨, the✨ priest✨ will✨ see✨ what✨ they✨ can✨ afford✨, the✨ priest✨ will✨ look✨ at✨ what✨ the✨ person✨ can✨ pay✨, the✨ priest✨ bases✨ it✨ on✨ what✨ the✨ person✨ making✨ the✨ vow✨ can✨ pay✨."
+    },
+    {
+      "number": 9,
+      "text": "If✨ you✨ give✨ the✨ LORD🙏 an✨ animal✨ of✨ a✨ kind✨ that✨ can✨ be✨ offered✨, that✨ animal✨ becomes✨ holy✨. whatever✨ of✨ such✨ a✨ kind✨ is✨ given✨ to✨ the✨ LORD🙏 becomes✨ holy✨, an✨ animal✨ given✨ to✨ God🙏 becomes✨ holy✨, the✨ animal✨ given✨ to✨ the✨ LORD🙏 becomes✨ holy✨, the✨ animal✨ given✨ to✨ the✨ LORD🙏 becomes✨ holy✨."
+    },
+    {
+      "number": 10,
+      "text": "Don't✨ switch✨ it✨ out✨, good✨ for✨ bad✨ or✨ bad✨ for✨ good✨. If✨ you✨ swap✨ animals✨ anyway✨, both✨ the✨ first✨ animal✨ and✨ its✨ replacement✨ become✨ holy✨. do✨ not✨ replace✨ or✨ exchange✨ it✨, good✨ for✨ bad✨, if✨ you✨ swap✨ them✨, both✨ become✨ holy✨, if✨ you✨ swap✨ them✨, both✨ become✨ holy✨, if✨ they✨ are✨ exchanged✨, both✨ animals✨ become✨ holy✨."
+    },
+    {
+      "number": 11,
+      "text": "If✨ the✨ animal✨ is✨ unclean✨ and✨ therefore✨ can't✨ be✨ offered✨ to✨ the✨ LORD🙏, bring✨ it✨ to✨ the✨ priest✨. if✨ it✨ is✨ an✨ unclean✨ animal✨ that✨ cannot✨ be✨ offered✨, bring✨ the✨ unclean✨ animal✨ to✨ the✨ priest✨, bring✨ the✨ unclean✨ animal✨ to✨ the✨ priest✨, bring✨ the✨ unclean✨ animal✨ to✨ the✨ priest✨."
+    },
+    {
+      "number": 12,
+      "text": "The✨ priest✨ checks✨ its✨ condition✨, good✨ or✨ bad✨, and✨ sets✨ the✨ price✨. The✨ amount✨ he✨ sets✨ stands✨. the✨ priest✨ assesses✨ it✨ whether✨ good✨ or✨ bad✨, the✨ amount✨ the✨ priest✨ sets✨ is✨ the✨ price✨, the✨ amount✨ the✨ priest✨ sets✨ stands✨, the✨ priest's✨ assessment✨ stands✨."
+    },
+    {
+      "number": 13,
+      "text": "If✨ you✨ want✨ to✨ buy✨ it✨ back✨, pay✨ the✨ assessed✨ price✨ plus✨ one✨ fifth✨. add✨ a✨ fifth✨ to✨ the✨ assessed✨ value✨, pay✨ the✨ price✨ plus✨ one✨ fifth✨, pay✨ its✨ value✨ and✨ add✨ a✨ fifth✨, pay✨ the✨ assessed✨ value✨ plus✨ a✨ fifth✨."
+    },
+    {
+      "number": 14,
+      "text": "If✨ someone✨ sets✨ their✨ house✨ apart✨ as✨ holy✨ to✨ the✨ LORD🙏, the✨ priest✨ checks✨ its✨ condition✨ and✨ sets✨ its✨ value✨. His✨ assessment✨ stands✨. if✨ someone✨ sets✨ their✨ house✨ apart✨ as✨ holy✨ to✨ the✨ LORD🙏, the✨ priest✨ checks✨ the✨ house✨ and✨ sets✨ the✨ price✨, the✨ priest✨ checks✨ the✨ house✨ and✨ sets✨ its✨ value✨, the✨ priest✨ assesses✨ the✨ house's✨ condition✨."
+    },
+    {
+      "number": 15,
+      "text": "If✨ the✨ person✨ who✨ dedicated✨ the✨ house✨ wants✨ it✨ back✨, they✨ pay✨ the✨ assessed✨ price✨ plus✨ one✨ fifth✨. Then✨ the✨ house✨ is✨ theirs✨ again✨. add✨ a✨ fifth✨ to✨ the✨ assessed✨ price✨ and✨ it✨ becomes✨ theirs✨, pay✨ a✨ fifth✨ more✨ and✨ get✨ your✨ house✨ back✨, add✨ a✨ fifth✨ to✨ its✨ value✨ so✨ the✨ house✨ becomes✨ yours✨, with✨ a✨ fifth✨ added✨ he✨ gets✨ his✨ house✨ back✨."
+    },
+    {
+      "number": 16,
+      "text": "If✨ someone✨ dedicates✨ part✨ of✨ their✨ family✨ field✨ to✨ the✨ LORD🙏, work✨ out✨ its✨ value✨ by✨ how✨ much✨ seed✨ it✨ takes✨. Land✨ that✨ takes✨ a✨ homer✨ of✨ barley✨ seed✨ is✨ worth✨ fifty✨ silver✨ shekels✨. a✨ homer✨ of✨ barley✨ seed✨ is✨ assessed✨ at✨ fifty✨ silver✨ shekels✨, check✨ how✨ much✨ seed✨ the✨ field✨ needs✨, check✨ how✨ much✨ seed✨ the✨ field✨ needs✨, the✨ value✨ depends✨ on✨ the✨ amount✨ of✨ seed✨ needed✨."
+    },
+    {
+      "number": 17,
+      "text": "If✨ they✨ dedicate✨ the✨ field✨ starting✨ in✨ the✨ Jubilee✨ year✨, the✨ full✨ assessed✨ price✨ stands✨. if✨ they✨ dedicate✨ their✨ field✨ from✨ the✨ Jubilee✨ year✨ the✨ assessment✨ stands✨, from✨ the✨ Jubilee✨ year✨ the✨ full✨ price✨ stands✨, from✨ the✨ Jubilee✨ year✨ the✨ price✨ stands✨, from✨ the✨ Jubilee✨ year✨ the✨ full✨ assessed✨ value✨ applies✨."
+    },
+    {
+      "number": 18,
+      "text": "If✨ they✨ dedicate✨ the✨ field✨ after✨ Jubilee✨, the✨ priest✨ works✨ out✨ the✨ price✨ by✨ the✨ years✨ left✨ until✨ the✨ next✨ Jubilee✨. Take✨ the✨ difference✨ off✨ the✨ full✨ price✨. according✨ to✨ the✨ years✨ remaining✨ until✨ Jubilee✨, the✨ priest✨ counts✨ the✨ years✨ left✨ and✨ reduces✨ the✨ price✨, the✨ priest✨ counts✨ the✨ years✨ left✨ and✨ reduces✨ the✨ price✨, the✨ priest✨ deducts✨ the✨ years✨ that✨ have✨ elapsed✨."
+    },
+    {
+      "number": 19,
+      "text": "If✨ the✨ person✨ who✨ dedicated✨ the✨ field✨ buys✨ it✨ back✨, they✨ pay✨ the✨ assessed✨ price✨ plus✨ one✨ fifth✨. Then✨ the✨ field✨ stays✨ theirs✨. add✨ a✨ fifth✨ to✨ the✨ assessed✨ price✨ and✨ it✨ remains✨ theirs✨, add✨ one✨ fifth✨ and✨ keep✨ your✨ field✨, add✨ a✨ fifth✨ so✨ the✨ field✨ can✨ be✨ yours✨, with✨ a✨ fifth✨ added✨ the✨ field✨ remains✨ their✨ property✨."
+    },
+    {
+      "number": 20,
+      "text": "If✨ they✨ don't✨ buy✨ back✨ the✨ field✨, or✨ if✨ it✨ has✨ been✨ sold✨ to✨ someone✨ else✨, the✨ field✨ can✨ no✨ longer✨ be✨ bought✨ back✨. if✨ the✨ field✨ is✨ not✨ redeemed✨ it✨ can✨ no✨ longer✨ be✨ redeemed✨, the✨ field✨ can✨ no✨ longer✨ be✨ bought✨ back✨, the✨ field✨ can✨ no✨ longer✨ be✨ bought✨ back✨, the✨ field✨ can✨ no✨ longer✨ be✨ bought✨ back✨."
+    },
+    {
+      "number": 21,
+      "text": "When✨ the✨ field✨ is✨ released✨ at✨ Jubilee✨, it✨ is✨ holy✨ to✨ the✨ LORD🙏 like✨ a✨ field✨ permanently✨ devoted✨ to✨ him✨. It✨ belongs✨ to✨ the✨ priests✨. the✨ field✨ is✨ holy✨ to✨ the✨ LORD🙏 when✨ it✨ is✨ released✨ at✨ Jubilee✨, at✨ Jubilee✨ the✨ field✨ belongs✨ to✨ the✨ priests✨, at✨ Jubilee✨ the✨ field✨ becomes✨ the✨ priests✨' property✨, in✨ the✨ Jubilee✨ year✨ the✨ field✨ passes✨ to✨ the✨ priests✨."
+    },
+    {
+      "number": 22,
+      "text": "If✨ someone✨ dedicates✨ to✨ the✨ LORD🙏 a✨ field✨ they✨ bought✨, outside✨ their✨ family's✨ inherited✨ land✨, if✨ it✨ is✨ a✨ purchased✨ field✨ outside✨ their✨ inherited✨ property✨, if✨ it✨ is✨ a✨ field✨ they✨ bought✨, if✨ it✨ is✨ a✨ field✨ they✨ bought✨, if✨ it✨ is✨ a✨ purchased✨ field✨."
+    },
+    {
+      "number": 23,
+      "text": "the✨ priest✨ works✨ out✨ the✨ price✨ through✨ to✨ Jubilee✨. The✨ person✨ pays✨ that✨ amount✨ that✨ day✨ as✨ a✨ sacred✨ gift✨ to✨ the✨ LORD🙏. the✨ priest✨ works✨ out✨ the✨ amount✨ of✨ the✨ assessment✨, pay✨ the✨ amount✨ that✨ same✨ day✨, have✨ them✨ pay✨ the✨ amount✨ that✨ same✨ day✨, he✨ pays✨ the✨ amount✨ on✨ the✨ same✨ day✨."
+    },
+    {
+      "number": 24,
+      "text": "In✨ Jubilee✨ the✨ field✨ goes✨ back✨ to✨ the✨ person✨ it✨ was✨ bought✨ from✨, the✨ one✨ who✨ owns✨ it✨ as✨ their✨ inherited✨ land✨. at✨ Jubilee✨ the✨ field✨ returns✨ to✨ the✨ person✨ it✨ was✨ bought✨ from✨, the✨ land✨ goes✨ back✨ to✨ the✨ original✨ owner✨, the✨ field✨ returns✨ to✨ its✨ original✨ owner✨, the✨ field✨ goes✨ back✨ to✨ the✨ original✨ owner✨."
+    },
+    {
+      "number": 25,
+      "text": "Use✨ the✨ sanctuary's✨ shekel✨ for✨ every✨ assessment✨. That✨ shekel✨ is✨ twenty✨ gerahs✨. by✨ the✨ sanctuary✨ shekel✨, the✨ shekel✨ is✨ twenty✨ gerahs✨, twenty✨ gerahs✨ make✨ one✨ shekel✨, twenty✨ gerahs✨ make✨ one✨ shekel✨, twenty✨ gerahs✨ make✨ one✨ shekel✨."
+    },
+    {
+      "number": 26,
+      "text": "Nobody✨ may✨ dedicate✨ a✨ firstborn✨ animal✨ as✨ a✨ special✨ gift✨, whether✨ it✨ is✨ an✨ ox✨ or✨ a✨ sheep✨. As✨ a✨ firstborn✨ it✨ already✨ belongs✨ to✨ the✨ LORD🙏. a✨ firstborn✨ animal✨ belongs✨ to✨ the✨ LORD🙏 as✨ firstborn✨, the✨ firstborn✨ animal✨ already✨ belongs✨ to✨ God🙏, the✨ firstborn✨ animal✨ already✨ belongs✨ to✨ the✨ LORD🙏, the✨ firstborn✨ animal✨ already✨ belongs✨ to✨ the✨ LORD🙏."
+    },
+    {
+      "number": 27,
+      "text": "If✨ it✨ is✨ an✨ unclean✨ animal✨, you✨ can✨ buy✨ it✨ back✨ at✨ the✨ assessed✨ price✨ plus✨ a✨ fifth✨. If✨ nobody✨ buys✨ it✨ back✨, sell✨ it✨ at✨ the✨ assessed✨ price✨. redeem✨ it✨ at✨ the✨ assessed✨ price✨ and✨ add✨ a✨ fifth✨, buy✨ it✨ back✨ and✨ add✨ a✨ fifth✨, buy✨ it✨ back✨ and✨ add✨ one✨ fifth✨, a✨ fifth✨ is✨ added✨ to✨ the✨ price✨ for✨ redemption✨."
+    },
+    {
+      "number": 28,
+      "text": "If✨ someone✨ irrevocably✨ devotes✨ anything✨ they✨ own✨ to✨ the✨ LORD🙏, whether✨ a✨ person✨, an✨ animal✨, or✨ a✨ family✨ field✨, it✨ cannot✨ be✨ sold✨ or✨ bought✨ back✨. Whatever✨ is✨ devoted✨ this✨ way✨ is✨ most✨ holy✨ to✨ the✨ LORD🙏. anything✨ permanently✨ devoted✨ is✨ most✨ holy✨ to✨ the✨ LORD🙏, what✨ is✨ permanently✨ devoted✨ cannot✨ be✨ sold✨, what✨ is✨ permanently✨ set✨ apart✨ cannot✨ be✨ sold✨, what✨ is✨ irrevocably✨ devoted✨ may✨ not✨ be✨ sold✨."
+    },
+    {
+      "number": 29,
+      "text": "No✨ ransom✨ can✨ free✨ anyone✨ placed✨ under✨ a✨ sentence✨ of✨ destruction✨. The✨ death✨ sentence✨ stands✨. no✨ person✨ devoted✨ to✨ destruction✨ may✨ be✨ ransomed✨, no✨ ransom✨ can✨ release✨ that✨ person✨, no✨ ransom✨ can✨ be✨ paid✨ for✨ that✨ person✨, this✨ person✨ cannot✨ be✨ ransomed✨."
+    },
+    {
+      "number": 30,
+      "text": "A✨ tenth✨ of✨ everything✨ from✨ the✨ land✨ belongs✨ to✨ the✨ LORD🙏, whether✨ grain✨ from✨ the✨ ground✨ or✨ fruit✨ from✨ the✨ trees✨. It✨ is✨ holy✨ to✨ the✨ LORD🙏. the✨ entire✨ tithe✨ of✨ the✨ land✨, seed✨ or✨ tree✨ fruit✨, belongs✨ to✨ the✨ LORD🙏, one✨ tenth✨ of✨ the✨ harvest✨ belongs✨ to✨ God🙏, a✨ tenth✨ of✨ the✨ produce✨ belongs✨ to✨ the✨ LORD🙏, the✨ tenth✨ of✨ the✨ produce✨ belongs✨ to✨ the✨ LORD🙏."
+    },
+    {
+      "number": 31,
+      "text": "If✨ you✨ buy✨ back✨ any✨ part✨ of✨ your✨ tithe✨, add✨ a✨ fifth✨ of✨ its✨ value✨. when✨ someone✨ redeems✨ part✨ of✨ their✨ tithe✨, they✨ add✨ a✨ fifth✨, buy✨ back✨ the✨ tithe✨ and✨ add✨ one✨ fifth✨, add✨ one✨ fifth✨ to✨ the✨ value✨ of✨ what✨ you✨ redeem✨, when✨ buying✨ it✨ back✨ you✨ pay✨ an✨ additional✨ fifth✨."
+    },
+    {
+      "number": 32,
+      "text": "Count✨ your✨ cattle✨, sheep✨, or✨ goats✨ as✨ they✨ pass✨ under✨ the✨ shepherd's✨ rod✨. Every✨ tenth✨ animal✨ is✨ holy✨ to✨ the✨ LORD🙏. among✨ all✨ passing✨ under✨ the✨ rod✨, the✨ tenth✨ is✨ holy✨, every✨ tenth✨ animal✨ belongs✨ to✨ God🙏, every✨ tenth✨ animal✨ belongs✨ to✨ the✨ LORD🙏, every✨ tenth✨ animal✨ is✨ holy✨ to✨ the✨ LORD🙏."
+    },
+    {
+      "number": 33,
+      "text": "Don't✨ inspect✨ the✨ animal✨ to✨ decide✨ if✨ it✨ is✨ good✨ or✨ bad✨, and✨ don't✨ trade✨ it✨ for✨ another✨ one✨. If✨ you✨ do✨ swap✨ it✨, both✨ animals✨ become✨ holy✨. Neither✨ can✨ be✨ bought✨ back✨.’” do✨ not✨ choose✨ between✨ good✨ and✨ bad✨ or✨ exchange✨ it✨, if✨ you✨ swap✨ them✨ both✨ become✨ holy✨, if✨ you✨ swap✨ them✨ both✨ become✨ holy✨, if✨ they✨ are✨ exchanged✨ both✨ animals✨ become✨ holy✨."
+    },
+    {
+      "number": 34,
+      "text": "These✨ are✨ the✨ commands✨ the✨ LORD🙏 gave✨ Moses✨ on✨ Mount✨ Sinai✨ for✨ the✨ Israelites✨. these✨ are✨ the✨ commands✨ the✨ LORD🙏 gave✨ Moses✨, these✨ are✨ the✨ commands✨ God🙏 gave✨ Moses✨, these✨ are✨ the✨ commands✨ the✨ LORD🙏 gave✨ Moses✨, these✨ are✨ the✨ commands✨ the✨ LORD🙏 gave✨ Moses✨."
+    }
+  ]
+}

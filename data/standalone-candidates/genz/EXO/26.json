@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 26,
+  "mode": "genz",
+  "source": "owned AdigunBible mix and contextual glosses",
+  "sourceMixSha256": "a13bd02c9202c310478f3731c814284f5320e1dbb75df922ca9785e97cfa1450",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-pending-review",
+  "reviewIssues": [
+    "Check Scripture meaning against bible.zip, single-language voice, unmatched glosses, and every emoji before approval."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "“make✨ the✨ holy✨ tent✨, the✨ tabernacle✨, with✨ ten✨ curtains✨ of✨ twisted✨ fine✨ linen✨. Blue✨, purple✨, scarlet✨—ten✨ curtains✨ with✨ cherubim✨—and✨ cherubim✨ woven✨ by✨ skilled✨ hands✨; weave✨ ten✨ curtains✨ with✨ cherubim✨.”"
+    },
+    {
+      "number": 2,
+      "text": "“Every✨ curtain✨ gets✨ the✨ same✨ measurement✨. none✨ differs✨ from✨ another✨: length✨ twenty✨ eight✨ cubits✨, width✨ four✨ cubits✨; twenty-eight✨ long✨ and✨ four✨ wide✨, twenty-eight✨ cubits✨ long✨ four✨ wide✨.”"
+    },
+    {
+      "number": 3,
+      "text": "“join✨ five✨ together✨ first✨ curtains✨ into✨ one✨ set✨, and✨ do✨ the✨ same✨ with✨ the✨ other✨ five✨. five✨ joined✨ to✨ five✨, but✨ join✨ five✨ panels✨ in✨ each✨ group✨: one✨ set✨ on✨ each✨ side✨.”"
+    },
+    {
+      "number": 4,
+      "text": "“Put✨ blue✨ loops✨ along✨ the✨ edge✨ of✨ the✨ last✨ curtain✨ in✨ one✨ set✨. do✨ the✨ same✨ on✨ the✨ other✨ set✨ where✨ the✨ joining✨ edges✨ meet✨: make✨ blue✨ loops✨ at✨ the✨ edge✨, blue✨ loops✨ on✨ both✨ edges✨.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "machberet",
+          "language": "he"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "text": "“Count✨ fifty✨ loops✨ on✨ one✨ curtain✨ edge✨, and✨ fifty✨ on✨ the✨ matching✨ set✨. fifty✨ on✨ each✨ side✨ match✨, fifty✨ on✨ each✨ side✨, fifty✨ loops✨ on✨ each✨ edge✨—each✨ loop✨ faces✨ its✨ partner✨.”"
+    },
+    {
+      "number": 6,
+      "text": "“Make✨ fifty✨ clasps✨ of✨ gold✨. gold✨ clasps✨ join✨ curtains✨: link✨ the✨ curtains✨ with✨ those✨ clasps✨, join✨ the✨ curtains✨ with✨ gold✨, fifty✨ gold✨ clasps✨ join✨ curtains✨. The✨ tabernacle✨ becomes✨ one✨ joined✨ whole✨.”"
+    },
+    {
+      "number": 7,
+      "text": "“For✨ the✨ tent✨ cover✨, make✨ eleven✨ goat-hair✨ curtains✨—curtains✨ from✨ goats✨' hair✨. eleven✨ goat-hair✨ curtains✨, eleven✨ curtains✨ of✨ goat✨ hair✨: eleven✨ cover✨ the✨ tabernacle✨.”"
+    },
+    {
+      "number": 8,
+      "text": "“Those✨ eleven✨ curtains✨ share✨ one✨ measurement✨: length✨ thirty✨ cubits✨, width✨ four✨ cubits✨. thirty✨ long✨ four✨ wide✨ all✨ alike✨, thirty✨ long✨ and✨ four✨ wide✨, thirty✨ cubits✨ long✨ four✨ wide✨. Every✨ panel✨ matches✨.”"
+    },
+    {
+      "number": 9,
+      "text": "“join✨ five✨ for✨ one✨ side✨ and✨ six✨ for✨ the✨ other✨: five✨ curtains✨ in✨ one✨ set✨, the✨ rest✨ in✨ the✨ other✨. five✨ and✨ six✨ joined✨, couple✨ five✨ and✨ six✨ separately✨. Fold✨ the✨ sixth✨ curtain✨ double✨ at✨ the✨ front✨ of✨ the✨ tabernacle✨.”"
+    },
+    {
+      "number": 10,
+      "text": "“On✨ the✨ outer✨ edge✨ of✨ one✨ set✨, put✨ fifty✨ loops✨ on✨ the✨ edge✨. Add✨ fifty✨ loops✨ to✨ the✨ matching✨ edge✨ of✨ the✨ second✨ set✨, fifty✨ loops✨ on✨ both✨ edges✨, fifty✨ loops✨ at✨ each✨ edge✨.”",
+      "unmatchedGlosses": [
+        {
+          "phrase": "machberet",
+          "language": "he"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "text": "“Make✨ fifty✨ clasps✨ of✨ bronze✨. put✨ the✨ clasps✨ through✨ the✨ loops✨—the✨ loops✨—and✨ link✨ the✨ tent✨ into✨ one✨ covering✨, bronze✨ joins✨ the✨ cloth✨, fifty✨ bronze✨ clasps✨ join✨ the✨ tent✨.”"
+    },
+    {
+      "number": 12,
+      "text": "“The✨ tent✨ has✨ extra✨ curtain✨ cloth✨; its✨ remaining✨ half✨ will✨ hang✨ at✨ the✨ back✨ of✨ the✨ tabernacle✨, the✨ rear✨. half✨ the✨ cloth✨ hangs✨ behind✨, the✨ half✨ panel✨ hangs✨ behind✨.”"
+    },
+    {
+      "number": 13,
+      "text": "“From✨ the✨ extra✨ length✨, let✨ one✨ cubit✨ hang✨ on✨ each✨ side✨ of✨ the✨ tabernacle✨. one✨ cubit✨ covers✨ each✨ side✨, one✨ cubit✨ on✨ each✨ side✨, one✨ cubit✨ on✨ each✨ side✨—the✨ overhang✨ covers✨ both✨ sides✨.”"
+    },
+    {
+      "number": 14,
+      "text": "“Over✨ the✨ tent✨, add✨ a✨ covering✨ of✨ ram✨ skins✨ dyed✨ red✨. red✨ ram✨ skins✨ go✨ below✨; red✨ ram✨ skins✨ on✨ top✨ of✨ the✨ tent✨, then✨ another✨ covering✨ of✨ badger✨ skins✨ above✨, red✨ ram✨ skins✨ beneath✨ badger✨ skins✨ above✨.”"
+    },
+    {
+      "number": 15,
+      "text": "“Make✨ boards✨ for✨ the✨ tabernacle✨ from✨ wood✨ of✨ acacia✨. the✨ wooden✨ boards✨ stand✨ upright✨, acacia✨ wood✨ stands✨ upright✨, acacia✨ boards✨ stand✨ upright✨. Give✨ them✨ an✨ upright✨ stance✨.”"
+    },
+    {
+      "number": 16,
+      "text": "“For✨ every✨ board✨, ten✨ cubits✨ long✨ and✨ one✨ and✨ a✨ half✨ wide✨ is✨ the✨ measure✨: length✨ ten✨ cubits✨, width✨ one✨ and✨ a✨ half✨ cubits✨. ten✨ long✨ and✨ one✨ and✨ a✨ half✨ wide✨, ten✨ cubits✨ long✨ and✨ one✨ and✨ a✨ half✨ wide✨.”"
+    },
+    {
+      "number": 17,
+      "text": "“Each✨ board✨ needs✨ two✨ tenons✨ facing✨ one✨ another✨. two✨ tenons✨ for✨ every✨ board✨, two✨ tenons✨ for✨ each✨ board✨, two✨ tenons✨ on✨ every✨ board✨. Build✨ every✨ board✨ of✨ the✨ tabernacle✨ with✨ that✨ paired✨ fit✨.”"
+    },
+    {
+      "number": 18,
+      "text": "“On✨ the✨ south✨ side✨ of✨ the✨ tabernacle✨, line✨ up✨ twenty✨ boards✨ there✨. Twenty✨ face✨ south✨: twenty✨ boards✨ to✨ the✨ south✨, twenty✨ boards✨ on✨ the✨ south✨ side✨.”"
+    },
+    {
+      "number": 19,
+      "text": "“Under✨ those✨ twenty✨ boards✨, put✨ forty✨ sockets✨ of✨ silver✨. two✨ sockets✨ for✨ each✨ board✨ support✨ its✨ two✨ tenons✨, two✨ beneath✨ each✨ board✨, forty✨ silver✨ sockets✨ two✨ beneath✨ each✨.”"
+    },
+    {
+      "number": 20,
+      "text": "“For✨ the✨ second✨ side✨ of✨ the✨ tabernacle✨, the✨ north✨, put✨ twenty✨ boards✨ there✨. Twenty✨ again✨, twenty✨ boards✨ to✨ the✨ north✨, twenty✨ boards✨ on✨ the✨ north✨ side✨.”"
+    },
+    {
+      "number": 21,
+      "text": "“For✨ that✨ north✨ row✨, two✨ sockets✨ for✨ every✨ board✨: forty✨ sockets✨ of✨ silver✨ altogether✨. Two✨ beneath✨ each✨ board✨, two✨ sockets✨ beneath✨ each✨, forty✨ silver✨ sockets✨ two✨ each✨.”"
+    },
+    {
+      "number": 22,
+      "text": "“At✨ the✨ rear✨ of✨ the✨ tabernacle✨, toward✨ west✨, put✨ six✨ boards✨ at✨ the✨ back✨. Six✨ boards✨, six✨ boards✨ to✨ the✨ west✨, six✨ boards✨ on✨ the✨ west✨ side✨.”"
+    },
+    {
+      "number": 23,
+      "text": "“Add✨ two✨ boards✨ for✨ the✨ corners✨ of✨ the✨ tabernacle✨. one✨ for✨ each✨ back✨ corner✨, two✨ boards✨ for✨ the✨ corners✨, two✨ corner✨ boards✨ at✨ both✨ sides✨.”"
+    },
+    {
+      "number": 24,
+      "text": "“Those✨ boards✨ must✨ couple✨ at✨ the✨ bottom✨ and✨ again✨ at✨ the✨ top✨, reaching✨ one✨ ring✨. join✨ below✨ and✨ above✨ alike✨, join✨ bottom✨ and✨ top✨, join✨ below✨ and✨ above✨ to✨ the✨ ring✨. Do✨ both✨ corners✨ that✨ way✨.”"
+    },
+    {
+      "number": 25,
+      "text": "“So✨ the✨ back✨ has✨ eight✨ boards✨ and✨ sixteen✨ sockets✨ of✨ silver✨. eight✨ boards✨ sixteen✨ sockets✨ total✨, eight✨ boards✨ sixteen✨ sockets✨, eight✨ boards✨ sixteen✨ silver✨ sockets✨. Put✨ two✨ sockets✨ under✨ each✨ board✨.”"
+    },
+    {
+      "number": 26,
+      "text": "“Cut✨ bars✨ from✨ wood✨ of✨ acacia✨. five✨ bars✨ for✨ one✨ side✨ of✨ the✨ tabernacle✨, five✨ across✨ those✨ boards✨; five✨ bars✨ for✨ one✨ side✨, five✨ bars✨ for✨ one✨ side✨.”"
+    },
+    {
+      "number": 27,
+      "text": "“Then✨ five✨ for✨ the✨ other✨ side✨ and✨ five✨ for✨ the✨ west✨ rear✨. Five✨ bars✨ for✨ each✨ side✨ of✨ those✨ boards✨; five✨ on✨ the✨ other✨ side✨, five✨ bars✨ also✨ at✨ the✨ back✨.”"
+    },
+    {
+      "number": 28,
+      "text": "“The✨ bar✨ through✨ the✨ middle✨ of✨ the✨ boards✨ must✨ reach✨ from✨ end✨ to✨ end✨. From✨ end✨ to✨ end✨, the✨ middle✨ bar✨ reaches✨ both✨ ends✨, the✨ middle✨ bar✨ runs✨ end✨ to✨ end✨.”"
+    },
+    {
+      "number": 29,
+      "text": "“Cover✨ the✨ boards✨ with✨ gold✨. gold✨ for✨ boards✨ rings✨ and✨ bars✨: make✨ gold✨ rings✨ to✨ hold✨ the✨ bars✨, then✨ overlay✨ the✨ bars✨ with✨ gold✨ too✨; cover✨ boards✨ and✨ bars✨ with✨ gold✨, gild✨ boards✨ rings✨ and✨ bars✨.”"
+    },
+    {
+      "number": 30,
+      "text": "“Raise✨ the✨ tabernacle✨ by✨ the✨ pattern✨ I✨ showed✨ you✨ on✨ the✨ mountain✨. build✨ it✨ as✨ I✨ showed✨ you✨, follow✨ the✨ pattern✨ I✨ showed✨, raise✨ it✨ by✨ the✨ pattern✨ from✨ the✨ mountain✨. The✨ plan✨ stands✨.”"
+    },
+    {
+      "number": 31,
+      "text": "“Weave✨ a✨ veil✨ from✨ blue✨, purple✨, scarlet✨, and✨ twisted✨ fine✨ linen✨—blue✨ purple✨ scarlet✨ linen✨. weave✨ cherubim✨ into✨ the✨ cloth✨; work✨ cherubim✨ into✨ it✨ with✨ skilled✨ craftsmanship✨, blue✨ and✨ scarlet✨ cloth✨ with✨ cherubim✨, weave✨ fine✨ linen✨ with✨ cherubim✨.”"
+    },
+    {
+      "number": 32,
+      "text": "“Hang✨ that✨ veil✨ on✨ four✨ pillars✨ of✨ acacia✨ wood✨, four✨ acacia✨ wood✨ pillars✨. overlay✨ the✨ pillars✨ with✨ gold✨, and✨ give✨ them✨ gold✨ hooks✨ plus✨ four✨ silver✨ sockets✨; four✨ pillars✨ on✨ silver✨, four✨ gilded✨ pillars✨ on✨ silver✨ sockets✨.”"
+    },
+    {
+      "number": 33,
+      "text": "“Suspend✨ the✨ veil✨ under✨ the✨ clasps✨, then✨ bring✨ the✨ ark✨ of✨ the✨ testimony✨ behind✨ it✨. the✨ veil✨ separates✨ the✨ spaces✨: the✨ veil✨ divides✨ the✨ spaces✨, the✨ holy✨ from✨ the✨ Most✨ Holy✨; the✨ curtain✨ separates✨ the✨ two✨ holy✨ places✨, the✨ veil✨ separates✨ holy✨ from✨ most✨ holy✨.”"
+    },
+    {
+      "number": 34,
+      "text": "“Within✨ the✨ Most✨ Holy✨ Place✨, put✨ it✨ on✨ the✨ ark✨: the✨ mercy✨ seat✨ on✨ the✨ ark✨ of✨ the✨ testimony✨. the✨ cover✨ goes✨ atop✨ the✨ ark✨ inside✨, place✨ the✨ mercy✨ seat✨ atop✨ the✨ ark✨, mercy✨ seat✨ upon✨ ark✨ inside✨.”"
+    },
+    {
+      "number": 35,
+      "text": "“Outside✨ the✨ veil✨, put✨ the✨ table✨ at✨ north✨ and✨ the✨ lampstand✨ opposite✨ it✨ at✨ the✨ south✨. table✨ north✨ lamp✨ opposite✨ south✨, table✨ north✨ lamp✨ south✨, table✨ north✨ lamp✨ south✨, table✨ to✨ the✨ north✨ lamp✨ to✨ the✨ south✨.”"
+    },
+    {
+      "number": 36,
+      "text": "“For✨ the✨ doorway✨ of✨ the✨ tent✨, make✨ a✨ screen✨, curtain✨ for✨ the✨ tent✨ doorway✨. fine✨ colored✨ needlework✨ for✨ the✨ door✨: blue✨, purple✨, scarlet✨, and✨ twisted✨ fine✨ linen✨ worked✨ by✨ skilled✨ needlework✨, colored✨ cloth✨ for✨ the✨ doorway✨, colorful✨ curtain✨ for✨ the✨ tent✨ door✨.”"
+    },
+    {
+      "number": 37,
+      "text": "“For✨ that✨ screen✨, make✨ five✨ pillars✨ of✨ acacia✨ wood✨. overlay✨ the✨ pillars✨ and✨ hooks✨ with✨ gold✨, then✨ cast✨ five✨ bronze✨ sockets✨; five✨ pillars✨ five✨ bronze✨ sockets✨, five✨ gilded✨ pillars✨ bronze✨ sockets✨.”"
+    }
+  ]
+}

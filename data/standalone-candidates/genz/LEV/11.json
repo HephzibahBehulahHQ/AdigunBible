@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 11,
+  "mode": "genz",
+  "source": "owned AdigunBible mix and contextual glosses",
+  "sourceMixSha256": "18a71fdb1cbd4ac14a13fcb9aec748107e1d7f8ee74f97c00a52eb3542228277",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-pending-review",
+  "reviewIssues": [
+    "Check Scripture meaning against bible.zip, single-language voice, unmatched glosses, and every emoji before approval."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 spoke✨ to✨ Moses✨ and✨ Aaron✨ together✨. the✨ LORD🙏 spoke✨ to✨ Moses✨ and✨ Aaron✨, God🙏 spoke✨ to✨ Moses✨ and✨ Aaron✨, the✨ LORD🙏 spoke✨ to✨ Moses✨ and✨ Aaron✨, the✨ LORD🙏 spoke✨ to✨ Moses✨ and✨ Aaron✨."
+    },
+    {
+      "number": 2,
+      "text": "“Tell✨ Israel✨, ‘Here's✨ what✨ you✨ can✨ eat✨ from✨ all✨ the✨ animals✨ that✨ live✨ on✨ land✨. speak✨ to✨ Israel✨ about✨ these✨ creatures✨, tell✨ Israel✨ what✨ they✨ may✨ eat✨, tell✨ Israel✨ what✨ they✨ may✨ eat✨, tell✨ Israel✨ which✨ animals✨ you✨ may✨ eat✨."
+    },
+    {
+      "number": 3,
+      "text": "You✨ can✨ eat✨ an✨ animal✨ if✨ its✨ hoof✨ is✨ split✨ clean✨ through✨ and✨ it✨ chews✨ its✨ cud✨. both✨ have✨ to✨ be✨ true✨. whatever✨ splits✨ the✨ hoof✨ and✨ chews✨ the✨ cud✨, the✨ hoof✨ is✨ fully✨ split✨ and✨ it✨ chews✨ cud✨, its✨ hoof✨ is✨ split✨ and✨ it✨ chews✨ cud✨, split✨ hooves✨ and✨ chewing✨ cud✨ go✨ together✨."
+    },
+    {
+      "number": 4,
+      "text": "Still✨, some✨ animals✨ have✨ just✨ one✨ of✨ those✨ traits✨. Skip✨ the✨ camel✨. It✨ chews✨ cud✨, but✨ its✨ hoof✨ isn't✨ split✨, so✨ it✨ counts✨ as✨ unclean✨ for✨ you✨. the✨ camel✨ chews✨ the✨ cud✨, the✨ camel✨ chews✨ cud✨ but✨ its✨ hoof✨ is✨ not✨ split✨, the✨ camel✨ chews✨ cud✨ but✨ its✨ hoof✨ is✨ not✨ split✨, the✨ camel✨ chews✨ cud✨ but✨ has✨ no✨ split✨ hooves✨."
+    },
+    {
+      "number": 5,
+      "text": "Same✨ rule✨ for✨ the✨ hyrax✨. It✨ chews✨ its✨ cud✨, but✨ its✨ hoof✨ isn't✨ split✨. It✨ counts✨ as✨ unclean✨ for✨ you✨. the✨ hyrax✨ chews✨ the✨ cud✨, the✨ hyrax✨ has✨ no✨ split✨ hooves✨, its✨ hoof✨ is✨ not✨ split✨ in✨ two✨, the✨ hyrax✨ has✨ no✨ split✨ hooves✨."
+    },
+    {
+      "number": 6,
+      "text": "The✨ hare✨ chews✨ its✨ cud✨ but✨ doesn't✨ have✨ a✨ split✨ hoof✨ either✨. It✨ counts✨ as✨ unclean✨ for✨ you✨. the✨ hare✨ chews✨ the✨ cud✨, the✨ hare✨ also✨ has✨ no✨ split✨ hoof✨, the✨ hare✨ also✨ has✨ no✨ split✨ hoof✨, the✨ hare✨ also✨ has✨ no✨ split✨ hooves✨."
+    },
+    {
+      "number": 7,
+      "text": "And✨ the✨ pig✨? Its✨ hoof✨ is✨ split✨ clean✨ through✨, but✨ it✨ doesn't✨ chew✨ cud✨. It✨ counts✨ as✨ unclean✨ for✨ you✨. the✨ pig✨ has✨ a✨ split✨ hoof✨, the✨ pig✨ has✨ split✨ hooves✨ but✨ does✨ not✨ chew✨ cud✨, the✨ pig✨ has✨ split✨ hooves✨ but✨ does✨ not✨ chew✨ cud✨, the✨ pig✨ has✨ split✨ hooves✨ but✨ does✨ not✨ chew✨ cud✨."
+    },
+    {
+      "number": 8,
+      "text": "leave✨ their✨ meat✨ alone✨ and✨ keep✨ your✨ hands✨ off✨ their✨ dead✨ bodies✨. Those✨ animals✨ count✨ as✨ unclean✨ for✨ you✨. do✨ not✨ eat✨ their✨ meat✨ or✨ touch✨ their✨ carcasses✨, do✨ not✨ eat✨ them✨ or✨ touch✨ their✨ carcasses✨, do✨ not✨ eat✨ their✨ meat✨ or✨ touch✨ their✨ dead✨ bodies✨, do✨ not✨ eat✨ their✨ meat✨ or✨ touch✨ their✨ carcasses✨."
+    },
+    {
+      "number": 9,
+      "text": "Here's✨ what✨ you✨ can✨ eat✨ from✨ the✨ water✨. If✨ it's✨ got✨ fins✨ and✨ scales✨, it's✨ on✨ the✨ menu✨, whether✨ it✨ comes✨ from✨ the✨ sea✨ or✨ a✨ river✨. whatever✨ has✨ fins✨ and✨ scales✨ in✨ the✨ water✨, if✨ it✨ has✨ fins✨ and✨ scales✨ you✨ may✨ eat✨ it✨, you✨ may✨ eat✨ what✨ has✨ fins✨ and✨ scales✨, with✨ fins✨ and✨ scales✨ you✨ may✨ eat✨ it✨."
+    },
+    {
+      "number": 10,
+      "text": "Everything✨ swimming✨ or✨ moving✨ in✨ the✨ seas✨ and✨ rivers✨ that✨ lacks✨ fins✨ and✨ scales✨ belongs✨ on✨ the✨ forbidden✨ list✨. Treat✨ those✨ water✨ creatures✨ as✨ detestable✨. from✨ all✨ the✨ creatures✨ that✨ swarm✨ in✨ the✨ water✨ and✨ all✨ the✨ living✨ creatures✨, what✨ lacks✨ fins✨ and✨ scales✨ is✨ forbidden✨ to✨ eat✨, do✨ not✨ eat✨ what✨ lacks✨ fins✨ and✨ scales✨, without✨ fins✨ and✨ scales✨ they✨ count✨ as✨ detestable✨."
+    },
+    {
+      "number": 11,
+      "text": "Treat✨ them✨ as✨ detestable✨. Keep✨ their✨ meat✨ off✨ your✨ plate✨, and✨ treat✨ their✨ dead✨ bodies✨ the✨ same✨ way✨. do✨ not✨ eat✨ their✨ meat✨ and✨ detest✨ their✨ carcasses✨, do✨ not✨ eat✨ the✨ meat✨ at✨ all✨, do✨ not✨ eat✨ their✨ meat✨ at✨ all✨, eat✨ none✨ of✨ their✨ meat✨."
+    },
+    {
+      "number": 12,
+      "text": "Anything✨ in✨ the✨ water✨ without✨ fins✨ and✨ scales✨ goes✨ on✨ that✨ same✨ forbidden✨ list✨. whatever✨ has✨ no✨ fins✨ and✨ scales✨, what✨ lacks✨ fins✨ and✨ scales✨ is✨ forbidden✨, what✨ has✨ no✨ fins✨ and✨ scales✨, everything✨ without✨ fins✨ and✨ scales✨ is✨ detestable✨."
+    },
+    {
+      "number": 13,
+      "text": "Here✨ are✨ the✨ flying✨ creatures✨ to✨ treat✨ as✨ detestable✨. Keep✨ them✨ off✨ your✨ plate✨, starting✨ with✨ the✨ eagle✨, the✨ vulture✨, and✨ the✨ black✨ vulture✨. the✨ eagle✨, the✨ vulture✨, and✨ the✨ black✨ vulture✨, do✨ not✨ eat✨ any✨ of✨ these✨ birds✨, do✨ not✨ eat✨ these✨ birds✨, you✨ may✨ not✨ eat✨ these✨ birds✨."
+    },
+    {
+      "number": 14,
+      "text": "The✨ red✨ kite✨ and✨ every✨ kind✨ of✨ black✨ kite✨ are✨ on✨ that✨ list✨ too✨. the✨ red✨ kite✨ and✨ the✨ black✨ kite✨ by✨ its✨ kind✨, red✨ kite✨ and✨ all✨ kinds✨ of✨ black✨ kite✨, do✨ not✨ eat✨ the✨ kinds✨ of✨ these✨ birds✨, also✨ red✨ kites✨ and✨ all✨ black✨ kites✨."
+    },
+    {
+      "number": 15,
+      "text": "Leave✨ every✨ kind✨ of✨ raven✨ off✨ the✨ menu✨. every✨ raven✨ by✨ its✨ kind✨, do✨ not✨ eat✨ any✨ kind✨ of✨ raven✨, do✨ not✨ eat✨ any✨ raven✨, do✨ not✨ eat✨ ravens✨ of✨ any✨ kind✨."
+    },
+    {
+      "number": 16,
+      "text": "Keep✨ the✨ horned✨ owl✨, screech✨ owl✨, gull✨, and✨ every✨ kind✨ of✨ hawk✨ off✨ it✨ too✨. the✨ horned✨ owl✨, screech✨ owl✨, and✨ gull✨ in✨ this✨ translation✨, do✨ not✨ eat✨ these✨ birds✨ at✨ all✨, do✨ not✨ eat✨ any✨ of✨ these✨ birds✨, these✨ birds✨ also✨ stay✨ off✨ the✨ menu✨."
+    },
+    {
+      "number": 17,
+      "text": "The✨ little✨ owl✨, cormorant✨, and✨ great✨ owl✨ are✨ out✨. the✨ little✨ owl✨, the✨ cormorant✨, and✨ the✨ great✨ owl✨, do✨ not✨ eat✨ any✨ of✨ these✨ three✨, do✨ not✨ eat✨ any✨ of✨ these✨ three✨, you✨ may✨ not✨ eat✨ these✨ three✨ either✨."
+    },
+    {
+      "number": 18,
+      "text": "Same✨ goes✨ for✨ the✨ white✨ owl✨, desert✨ owl✨, and✨ osprey✨. the✨ white✨ owl✨, the✨ desert✨ owl✨, and✨ the✨ osprey✨, these✨ three✨ are✨ off✨ the✨ menu✨, these✨ three✨ are✨ also✨ on✨ the✨ list✨, these✨ three✨ also✨ belong✨ on✨ the✨ list✨."
+    },
+    {
+      "number": 19,
+      "text": "And✨ add✨ the✨ stork✨, every✨ kind✨ of✨ heron✨, the✨ hoopoe✨, and✨ the✨ bat✨ to✨ the✨ list✨. the✨ stork✨, herons✨ by✨ kind✨, the✨ hoopoe✨, and✨ the✨ bat✨, do✨ not✨ eat✨ them✨ or✨ the✨ bat✨, do✨ not✨ eat✨ them✨ or✨ the✨ bat✨, you✨ may✨ not✨ eat✨ the✨ bat✨ either✨."
+    },
+    {
+      "number": 20,
+      "text": "Winged✨ insects✨ that✨ walk✨ on✨ all✨ fours✨ belong✨ on✨ the✨ forbidden✨ list✨ too✨. every✨ winged✨ swarming✨ creature✨ that✨ goes✨ on✨ all✨ fours✨, a✨ winged✨ insect✨ that✨ walks✨ on✨ four✨ legs✨, a✨ winged✨ insect✨ that✨ walks✨ on✨ four✨ legs✨, winged✨ insects✨ that✨ walk✨ on✨ four✨ legs✨."
+    },
+    {
+      "number": 21,
+      "text": "Here's✨ the✨ exception✨. You✨ can✨ eat✨ the✨ winged✨ insects✨ that✨ go✨ on✨ all✨ fours✨ if✨ they✨ have✨ jointed✨ legs✨ for✨ hopping✨ off✨ the✨ ground✨. those✨ with✨ jointed✨ legs✨ for✨ jumping✨, if✨ it✨ has✨ legs✨ that✨ can✨ hop✨, if✨ it✨ has✨ legs✨ it✨ uses✨ to✨ jump✨, if✨ they✨ have✨ legs✨ for✨ hopping✨."
+    },
+    {
+      "number": 22,
+      "text": "That✨ includes✨ every✨ kind✨ of✨ locust✨, katydid✨, cricket✨, and✨ grasshopper✨. Those✨ are✨ allowed✨. locusts✨ and✨ katydids✨ by✨ their✨ kinds✨, you✨ may✨ eat✨ all✨ these✨ kinds✨, you✨ may✨ eat✨ all✨ these✨ kinds✨, you✨ may✨ eat✨ all✨ these✨ kinds✨."
+    },
+    {
+      "number": 23,
+      "text": "All✨ the✨ other✨ winged✨ creatures✨ that✨ go✨ around✨ on✨ four✨ feet✨ stay✨ on✨ the✨ forbidden✨ list✨. all✨ winged✨ swarming✨ creatures✨ that✨ have✨ four✨ feet✨, the✨ other✨ four-legged✨ ones✨ are✨ forbidden✨, do✨ not✨ eat✨ the✨ others✨ that✨ have✨ four✨ feet✨, the✨ others✨ with✨ four✨ legs✨ remain✨ forbidden✨."
+    },
+    {
+      "number": 24,
+      "text": "Here's✨ how✨ contact✨ makes✨ you✨ unclean✨. Touch✨ one✨ of✨ their✨ carcasses✨ and✨ you✨ stay✨ unclean✨ until✨ evening✨. whoever✨ touches✨ their✨ carcass✨ is✨ unclean✨ until✨ evening✨, touch✨ the✨ dead✨ body✨ and✨ you✨ are✨ unclean✨ until✨ evening✨, whoever✨ touches✨ their✨ carcass✨ is✨ unclean✨ until✨ evening✨, whoever✨ touches✨ their✨ carcass✨ stays✨ unclean✨ until✨ evening✨."
+    },
+    {
+      "number": 25,
+      "text": "Carry✨ any✨ part✨ of✨ one✨ of✨ their✨ dead✨ bodies✨ and✨ you✨ have✨ to✨ wash✨ your✨ clothes✨. You✨ stay✨ unclean✨ until✨ evening✨. whoever✨ carries✨ any✨ of✨ their✨ carcass✨ washes✨ their✨ clothes✨, if✨ you✨ carry✨ any✨ part✨ you✨ must✨ wash✨ your✨ clothes✨, whoever✨ carries✨ their✨ carcass✨ must✨ wash✨ their✨ clothes✨, whoever✨ carries✨ any✨ of✨ it✨ must✨ wash✨ their✨ clothes✨."
+    },
+    {
+      "number": 26,
+      "text": "If✨ an✨ animal✨ has✨ a✨ hoof✨ that✨ splits✨ partway✨, or✨ if✨ it✨ doesn't✨ chew✨ its✨ cud✨, treat✨ it✨ as✨ unclean✨. Anybody✨ who✨ touches✨ it✨ becomes✨ unclean✨. its✨ hoof✨ is✨ not✨ fully✨ split✨ or✨ it✨ does✨ not✨ chew✨ cud✨, if✨ the✨ hoof✨ is✨ not✨ fully✨ split✨ it✨ is✨ unclean✨, if✨ the✨ hoof✨ is✨ not✨ fully✨ split✨ the✨ animal✨ is✨ unclean✨, with✨ hooves✨ that✨ are✨ not✨ fully✨ split✨ it✨ counts✨ as✨ unclean✨."
+    },
+    {
+      "number": 27,
+      "text": "Four-legged✨ animals✨ that✨ walk✨ on✨ paws✨ are✨ unclean✨ for✨ you✨. Touch✨ one✨ of✨ their✨ dead✨ bodies✨ and✨ you're✨ unclean✨ until✨ evening✨. whatever✨ walks✨ on✨ its✨ paws✨ among✨ the✨ animals✨, an✨ animal✨ that✨ walks✨ on✨ paws✨ is✨ unclean✨, an✨ animal✨ that✨ walks✨ on✨ its✨ paws✨ is✨ unclean✨, four-legged✨ animals✨ that✨ walk✨ on✨ paws✨ count✨ as✨ unclean✨."
+    },
+    {
+      "number": 28,
+      "text": "Carry✨ one✨ of✨ those✨ dead✨ bodies✨ and✨ you✨ have✨ to✨ wash✨ your✨ clothes✨. You✨ stay✨ unclean✨ until✨ evening✨. Those✨ animals✨ count✨ as✨ unclean✨ for✨ you✨. whoever✨ carries✨ their✨ carcass✨ shall✨ wash✨ their✨ clothes✨, wash✨ your✨ clothes✨ if✨ you✨ carry✨ it✨, wash✨ your✨ clothes✨ if✨ you✨ carry✨ their✨ carcass✨, wash✨ your✨ clothes✨ if✨ you✨ carry✨ a✨ carcass✨."
+    },
+    {
+      "number": 29,
+      "text": "Here✨ are✨ the✨ ground✨ crawlers✨ that✨ count✨ as✨ unclean✨ for✨ you✨: the✨ weasel✨, the✨ rat✨, and✨ every✨ kind✨ of✨ large✨ lizard✨. the✨ weasel✨, the✨ rat✨, and✨ large✨ lizards✨ of✨ every✨ kind✨, these✨ ground✨ animals✨ count✨ as✨ unclean✨, these✨ ground✨ animals✨ are✨ unclean✨, these✨ ground✨ animals✨ count✨ as✨ unclean✨."
+    },
+    {
+      "number": 30,
+      "text": "Add✨ the✨ gecko✨, the✨ monitor✨ lizard✨, the✨ wall✨ lizard✨, the✨ skink✨, and✨ the✨ chameleon✨. the✨ gecko✨, monitor✨ lizard✨, wall✨ lizard✨, skink✨, and✨ chameleon✨ in✨ this✨ translation✨, add✨ these✨ five✨ to✨ the✨ list✨, add✨ these✨ five✨ to✨ it✨, these✨ five✨ also✨ belong✨ on✨ the✨ list✨."
+    },
+    {
+      "number": 31,
+      "text": "Those✨ are✨ the✨ unclean✨ ones✨ among✨ the✨ ground✨ crawlers✨. Touch✨ one✨ after✨ it✨ dies✨ and✨ you'll✨ be✨ unclean✨ until✨ evening✨. whoever✨ touches✨ them✨ when✨ dead✨ is✨ unclean✨ until✨ evening✨, touch✨ them✨ after✨ they✨ have✨ died✨, if✨ you✨ touch✨ them✨ when✨ they✨ die✨, if✨ you✨ touch✨ them✨ after✨ they✨ die✨."
+    },
+    {
+      "number": 32,
+      "text": "If✨ one✨ dies✨ and✨ falls✨ onto✨ something✨ you✨ use✨ for✨ work✨, that✨ thing✨ becomes✨ unclean✨. A✨ wooden✨ container✨, clothing✨, leather✨, a✨ sack✨, whatever✨ it✨ is✨, put✨ it✨ in✨ water✨. It✨ stays✨ unclean✨ until✨ evening✨ and✨ then✨ it's✨ clean✨. it✨ is✨ put✨ into✨ water✨, unclean✨ until✨ evening✨, then✨ clean✨, put✨ it✨ in✨ water✨ until✨ evening✨, put✨ it✨ into✨ water✨ until✨ evening✨, put✨ it✨ in✨ water✨ until✨ evening✨."
+    },
+    {
+      "number": 33,
+      "text": "If✨ one✨ falls✨ into✨ a✨ clay✨ pot✨, everything✨ inside✨ becomes✨ unclean✨. break✨ the✨ pot✨. any✨ clay✨ vessel✨ into✨ which✨ one✨ of✨ them✨ falls✨, break✨ the✨ clay✨ pot✨ it✨ fell✨ into✨, break✨ the✨ clay✨ pot✨ it✨ fell✨ into✨, break✨ the✨ affected✨ clay✨ vessel✨."
+    },
+    {
+      "number": 34,
+      "text": "Food✨ that✨ water✨ from✨ such✨ a✨ pot✨ gets✨ onto✨ becomes✨ unclean✨. anything✨ drinkable✨ in✨ that✨ kind✨ of✨ pot✨ becomes✨ unclean✨ too✨. edible✨ food✨ onto✨ which✨ water✨ comes✨, food✨ and✨ drink✨ can✨ become✨ unclean✨, food✨ and✨ drink✨ become✨ unclean✨, food✨ and✨ drink✨ become✨ unclean✨ through✨ this✨."
+    },
+    {
+      "number": 35,
+      "text": "Anything✨ a✨ piece✨ of✨ their✨ dead✨ body✨ lands✨ on✨ becomes✨ unclean✨. If✨ it✨ lands✨ on✨ an✨ oven✨ or✨ a✨ cooking✨ stand✨, smash✨ it✨. It✨ counts✨ as✨ unclean✨ for✨ you✨. an✨ oven✨ or✨ cooking✨ stand✨ shall✨ be✨ broken✨, they✨ are✨ unclean✨, break✨ the✨ oven✨ or✨ cooking✨ stand✨, break✨ the✨ oven✨ or✨ cooking✨ stand✨, oven✨ and✨ cooking✨ stand✨ must✨ be✨ broken✨."
+    },
+    {
+      "number": 36,
+      "text": "A✨ spring✨ or✨ a✨ cistern✨ that✨ holds✨ water✨ stays✨ clean✨. Whatever✨ touches✨ one✨ of✨ those✨ dead✨ animals✨ becomes✨ unclean✨. a✨ spring✨ or✨ cistern✨ that✨ holds✨ water✨ stays✨ clean✨, a✨ spring✨ and✨ cistern✨ stay✨ clean✨, a✨ spring✨ and✨ cistern✨ will✨ remain✨ clean✨, a✨ spring✨ or✨ cistern✨ remains✨ clean✨."
+    },
+    {
+      "number": 37,
+      "text": "If✨ a✨ piece✨ of✨ their✨ dead✨ body✨ lands✨ on✨ seed✨ you're✨ going✨ to✨ plant✨, the✨ seed✨ stays✨ clean✨. seed✨ that✨ is✨ to✨ be✨ sown✨ is✨ clean✨, seed✨ you✨ will✨ plant✨ stays✨ clean✨, seed✨ that✨ will✨ be✨ sown✨ stays✨ clean✨, seed✨ for✨ sowing✨ remains✨ clean✨."
+    },
+    {
+      "number": 38,
+      "text": "But✨ if✨ the✨ seed✨ has✨ been✨ watered✨ and✨ a✨ piece✨ of✨ their✨ dead✨ body✨ lands✨ on✨ it✨, count✨ that✨ seed✨ as✨ unclean✨. if✨ water✨ is✨ put✨ on✨ seed✨, if✨ water✨ has✨ touched✨ the✨ seed✨, if✨ water✨ is✨ poured✨ on✨ the✨ seed✨, if✨ water✨ has✨ got✨ onto✨ the✨ seed✨."
+    },
+    {
+      "number": 39,
+      "text": "If✨ an✨ animal✨ you're✨ allowed✨ to✨ eat✨ dies✨, touching✨ its✨ dead✨ body✨ makes✨ you✨ unclean✨ until✨ evening✨. if✨ an✨ animal✨ permitted✨ for✨ food✨ dies✨, touch✨ it✨ and✨ you✨ are✨ unclean✨ until✨ evening✨, whoever✨ touches✨ it✨ becomes✨ unclean✨ until✨ evening✨, whoever✨ touches✨ the✨ carcass✨ stays✨ unclean✨ until✨ evening✨."
+    },
+    {
+      "number": 40,
+      "text": "Eat✨ from✨ that✨ dead✨ animal✨ or✨ carry✨ it✨ and✨ you✨ have✨ to✨ wash✨ your✨ clothes✨. Either✨ way✨, you✨ stay✨ unclean✨ until✨ evening✨. whoever✨ eats✨ from✨ its✨ carcass✨ must✨ wash✨ their✨ clothes✨, if✨ you✨ eat✨ or✨ carry✨ it✨, wash✨ your✨ clothes✨, whoever✨ eats✨ it✨ must✨ wash✨ their✨ clothes✨, whoever✨ eats✨ from✨ it✨ must✨ wash✨ their✨ clothing✨."
+    },
+    {
+      "number": 41,
+      "text": "Treat✨ every✨ creature✨ that✨ crawls✨ on✨ the✨ ground✨ as✨ detestable✨. Keep✨ it✨ off✨ your✨ plate✨. every✨ creature✨ that✨ swarms✨ on✨ the✨ ground✨, do✨ not✨ eat✨ the✨ things✨ that✨ crawl✨, do✨ not✨ eat✨ what✨ crawls✨, do✨ not✨ eat✨ what✨ crawls✨ on✨ the✨ ground✨."
+    },
+    {
+      "number": 42,
+      "text": "Whether✨ it✨ moves✨ on✨ its✨ belly✨, walks✨ on✨ four✨ feet✨, or✨ has✨ a✨ whole✨ bunch✨ of✨ feet✨, don't✨ eat✨ ground✨ crawlers✨. Treat✨ them✨ as✨ detestable✨. whatever✨ goes✨ on✨ its✨ belly✨ or✨ goes✨ on✨ all✨ fours✨, whether✨ it✨ moves✨ on✨ its✨ belly✨ or✨ many✨ legs✨, do✨ not✨ eat✨ it✨, do✨ not✨ eat✨ what✨ moves✨ on✨ its✨ belly✨, whether✨ on✨ its✨ belly✨ or✨ on✨ many✨ legs✨."
+    },
+    {
+      "number": 43,
+      "text": "Don't✨ make✨ yourselves✨ detestable✨ or✨ unclean✨ through✨ any✨ of✨ these✨ crawling✨ creatures✨. Keep✨ yourselves✨ from✨ being✨ defiled✨ by✨ them✨. do✨ not✨ make✨ yourselves✨ detestable✨ through✨ any✨ swarming✨ creature✨, do✨ not✨ make✨ yourselves✨ unclean✨ with✨ them✨, do✨ not✨ make✨ yourselves✨ unclean✨ with✨ them✨, do✨ not✨ make✨ yourselves✨ unclean✨ through✨ them✨."
+    },
+    {
+      "number": 44,
+      "text": "I✨ am✨ the✨ LORD🙏 your✨ God🙏. Set✨ yourselves✨ apart✨ and✨ be✨ holy✨, because✨ I✨ am✨ holy✨. Don't✨ let✨ any✨ ground✨ crawler✨ make✨ you✨ unclean✨. set✨ yourselves✨ apart✨ and✨ be✨ holy✨, for✨ I✨ am✨ holy✨, be✨ holy✨ because✨ I✨ am✨ holy✨, be✨ holy✨ because✨ I✨ am✨ holy✨, be✨ holy✨ because✨ I✨ am✨ holy✨."
+    },
+    {
+      "number": 45,
+      "text": "I✨ am✨ the✨ LORD🙏 who✨ brought✨ you✨ up✨ out✨ of✨ egypt✨ to✨ be✨ your✨ God🙏. So✨ be✨ holy✨, because✨ I✨ am✨ holy✨. I✨ am✨ the✨ LORD🙏 who✨ brought✨ you✨ up✨ from✨ Egypt✨, I✨ brought✨ you✨ out✨ of✨ Egypt✨, I✨ brought✨ you✨ out✨ of✨ Egypt✨, I✨ brought✨ you✨ out✨ of✨ Egypt✨."
+    },
+    {
+      "number": 46,
+      "text": "These✨ rules✨ cover✨ land✨ animals✨, birds✨, every✨ living✨ thing✨ moving✨ through✨ water✨, and✨ every✨ creature✨ crawling✨ on✨ the✨ ground✨. this✨ is✨ the✨ law✨ concerning✨ animals✨, birds✨, and✨ living✨ creatures✨, this✨ is✨ the✨ rule✨ for✨ all✨ these✨ animals✨, this✨ is✨ the✨ rule✨ for✨ these✨ animals✨, these✨ are✨ the✨ rules✨ for✨ these✨ animals✨."
+    },
+    {
+      "number": 47,
+      "text": "Use✨ them✨ to✨ tell✨ the✨ clean✨ from✨ the✨ unclean✨ and✨ to✨ know✨ which✨ creatures✨ you✨ can✨ eat✨ and✨ which✨ you✨ must✨ leave✨ alone✨.’” to✨ distinguish✨ the✨ unclean✨ from✨ the✨ clean✨, know✨ what✨ you✨ may✨ and✨ may✨ not✨ eat✨, know✨ what✨ you✨ may✨ and✨ may✨ not✨ eat✨, distinguish✨ clean✨ animals✨ from✨ unclean✨ ones✨."
+    }
+  ]
+}

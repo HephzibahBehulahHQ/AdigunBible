@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 1,
+  "mode": "pidgin",
+  "sourceSha256": "902171f948a34a3469e275a650f32c002e22e6962944fca642fbf99548e16100",
+  "model": "qwen3-14b",
+  "reviewStatus": "ai-triage-only",
+  "note": "Model output is not editorial approval.",
+  "results": [
+    {
+      "number": 18,
+      "draftSha256": "0e95d41d5d4e563016658a06057e389bdfbdc4059ad198096615dc06de7f5bc5",
+      "modelClaimsFaithful": false,
+      "issues": [
+        "Changed speaker or referent: The original verse attributes the ruling over day and night, and dividing light from darkness to the celestial bodies (sun and moon), but the draft attributes the creation of day and night and the shining of the sun and moon to God directly, which is a shift in referent.",
+        "Missing claim: The draft omits the explicit mention of the celestial bodies ruling over day and night and dividing light from darkness, which is a key part of the original verse.",
+        "Invented claim: The draft introduces the idea that God 'make day and night' and 'the sun and the moon shine for the earth,' which is not explicitly stated in the original verse, though it may be inferred."
+      ],
+      "auditPromptVersion": 2,
+      "auditedAt": "2026-12-05T23:23:14.620874+00:00",
+      "flagged": true
+    }
+  ]
+}

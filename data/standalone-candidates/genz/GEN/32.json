@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 32,
+  "mode": "genz",
+  "source": "owned AdigunBible mix and contextual glosses",
+  "sourceMixSha256": "ab1de4a7250fe516b7f5e391514c4c465841a59c5c915e36c8a3f2fff05c18f1",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-pending-review",
+  "reviewIssues": [
+    "Check Scripture meaning against bible.zip, single-language voice, unmatched glosses, and every emoji before approval."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Jacob✨ then✨ continued✨ on✨ his✨ way✨, on✨ his✨ way✨. While✨ he✨ was✨ traveling✨ down✨ that✨ road✨, the✨ angels✨ of✨ God🙏, the✨ angels✨ of✨ God🙏, met✨ him✨. Those✨ angels✨ met✨ him✨ there✨. On✨ his✨ road✨, Jacob✨ encountered✨ them✨, the✨ angels✨ of✨ God🙏, on✨ the✨ way✨.",
+      "unmatchedGlosses": [
+        {
+          "phrase": "derekh",
+          "language": "he"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "text": "Jacob✨ then✨ saw✨ them✨, when✨ he✨ saw✨ them✨, when✨ he✨ saw✨ them✨. He✨ said✨, “This✨ is✨ God’s✨ camp✨, the✨ camp✨ of✨ God🙏, God’s✨ encampment✨, God’s✨ camp✨.” So✨ he✨ then✨ named✨ it✨ Mahanaim✨, named✨ the✨ place✨ Mahanaim✨. That✨ name✨, that✨ name✨, was✨ the✨ name✨ of✨ the✨ place✨, that✨ place✨, that✨ place✨."
+    },
+    {
+      "number": 3,
+      "text": "Jacob✨ then✨ sent✨ messengers✨, messengers✨, messengers✨, to✨ go✨ on✨ ahead✨ ahead✨ of✨ him✨. They✨ went✨ to✨ see✨ Esau✨, his✨ brother✨, his✨ brother✨, to✨ his✨ brother✨. He✨ sent✨ them✨ to✨ the✨ land✨ of✨ Seir✨, to✨ the✨ land✨ of✨ Seir✨, into✨ the✨ territory✨ of✨ Edom✨, to✨ the✨ country✨ of✨ Edom✨, in✨ the✨ land✨ of✨ Edom✨."
+    },
+    {
+      "number": 4,
+      "text": "Jacob✨ then✨ instructed✨ them✨, “Tell✨ him✨, say✨ to✨ Esau✨, my✨ lord🙏, my✨ lord🙏. ‘Your✨ servant✨ Jacob✨ says✨, your✨ servant✨ Jacob✨, your✨ servant✨. I✨ have✨ been✨ staying✨ with✨ Laban✨, with✨ Laban✨, I✨ sojourned✨ there✨, until✨ now✨, until✨ now✨, until✨ now✨.’”"
+    },
+    {
+      "number": 5,
+      "text": "“‘I✨ have✨ oxen✨, cattle✨, and✨ donkeys✨, donkeys✨, donkeys✨. I✨ have✨ flocks✨, flocks✨, flocks✨, flocks✨, and✨ male✨ and✨ female✨ servants✨, male✨ and✨ female✨ servants✨. I✨ sent✨ word✨ to✨ my✨ lord🙏, to✨ my✨ lord🙏, to✨ my✨ lord🙏, so✨ I✨ may✨ find✨ favor✨ in✨ your✨ eyes✨.’”"
+    },
+    {
+      "number": 6,
+      "text": "The✨ messengers✨, the✨ messengers✨, the✨ messengers✨, return✨ to✨ Jacob✨. They✨ told✨ him✨, “We✨ reached✨ your✨ brother✨, your✨ brother✨ Esau✨, your✨ brother✨, your✨ brother✨. He✨ is✨ coming✨ to✨ meet✨ you✨, is✨ coming✨ to✨ meet✨ you✨, is✨ coming✨ to✨ meet✨ you✨. And✨ four✨ hundred✨ men✨ are✨ coming✨ with✨ him✨, with✨ him✨.”"
+    },
+    {
+      "number": 7,
+      "text": "Fear✨ gripped✨ him✨. Jacob✨ was✨ deeply✨ afraid✨, in✨ great✨ fear✨, he✨ was✨ very✨ afraid✨, and✨ that✨ distress✨ weighed✨ heavily✨, deeply✨ distressed✨. So✨ he✨ divided✨ them✨, the✨ people✨ with✨ him✨, his✨ people✨, the✨ flocks✨, the✨ cattle✨ herds✨, and✨ the✨ camels✨. He✨ put✨ them✨ in✨ two✨ groups✨, into✨ two✨ camps✨, into✨ two✨ groups✨."
+    },
+    {
+      "number": 8,
+      "text": "Jacob✨ said✨, “If✨ Esau✨ comes✨ upon✨ one✨ camp✨, one✨ camp✨, one✨ group✨, and✨ attacks✨ it✨, attacks✨ it✨, attacks✨ it✨, then✨ the✨ camp✨ that✨ remains✨ can✨ get✨ away✨. That✨ other✨ camp✨, that✨ second✨ group✨, will✨ have✨ a✨ way✨ of✨ escape✨. The✨ ones✨ left✨ over✨ will✨ escape✨, can✨ escape✨, can✨ escape✨.”"
+    },
+    {
+      "number": 9,
+      "text": "Jacob✨ then✨ said✨, “O✨ God🙏 of✨ my✨ father✨ Abraham✨, God🙏 of✨ my✨ father✨ Abraham✨, God🙏 of✨ my✨ father✨ Abraham✨, and✨ God🙏 of✨ my✨ father✨ Isaac✨, God🙏 of✨ my✨ father✨ Isaac✨, God🙏 of✨ my✨ father✨ Isaac✨. LORD🙏, na✨ you✨ told✨ me✨, ‘return✨, return✨ to✨ your✨ country✨ and✨ to✨ your✨ relatives✨, to✨ your✨ relatives✨, and✨ I✨ will✨ deal✨ well✨ with✨ you✨, do✨ good✨ to✨ you✨.’”"
+    },
+    {
+      "number": 10,
+      "text": "“I✨ don’t✨ even✨ deserve✨ the✨ smallest✨ bit✨ of✨ all✨ the✨ acts✨ of✨ kindness✨ and✨ faithfulness✨ you✨ have✨ shown✨ your✨ servant✨. All✨ that✨ kindness✨ and✨ faithfulness✨, that✨ mercy✨ and✨ faithfulness✨. I✨ crossed✨ it✨, this✨ Jordan✨, with✨ just✨ my✨ staff✨, with✨ my✨ staff✨. And✨ now✨ I✨ have✨ become✨ two✨ camps✨, two✨ camps✨, two✨ camps✨.”"
+    },
+    {
+      "number": 11,
+      "text": "“Please✨ rescue✨ me✨, rescue✨ me✨, deliver✨ me✨ from✨ the✨ hand✨ of✨ my✨ brother✨, my✨ brother✨, from✨ Esau’s✨ hand✨. I✨ am✨ afraid✨ of✨ him✨, I✨ fear✨ him✨, I✨ am✨ afraid✨ of✨ him✨. He✨ might✨ come✨ strike✨ me✨, strike✨ me✨, and✨ harm✨ them✨ too✨, mother✨ with✨ children✨, the✨ mother✨ with✨ the✨ children✨.”"
+    },
+    {
+      "number": 12,
+      "text": "“You✨ told✨ me✨, ‘I✨ will✨ surely✨ do✨ you✨ good✨, surely✨ do✨ good✨ to✨ you✨, do✨ good✨ to✨ you✨. I✨ will✨ make✨ your✨ descendants✨ like✨ the✨ sand✨ of✨ the✨ sea✨, like✨ the✨ sand✨ by✨ the✨ sea✨, like✨ the✨ sand✨ of✨ the✨ sea✨. The✨ multitude✨ will✨ be✨ so✨ great✨ they✨ can’t✨ be✨ counted✨, impossible✨ to✨ count✨, impossible✨ to✨ count✨, too✨ numerous✨, too✨ numerous✨ to✨ be✨ counted✨.’”"
+    },
+    {
+      "number": 13,
+      "text": "Jacob✨ stayed✨ there✨ that✨ night✨, that✨ night✨, that✨ night✨. He✨ then✨ selected✨ from✨ what✨ he✨ had✨ on✨ hand✨, what✨ he✨ had✨ with✨ him✨, what✨ he✨ had✨. He✨ set✨ it✨ aside✨ as✨ a✨ gift✨, a✨ gift✨, an✨ gift✨ for✨ Esau✨, his✨ brother✨, his✨ brother✨, for✨ his✨ brother✨, for✨ Esau✨."
+    },
+    {
+      "number": 14,
+      "text": "The✨ gift✨ included✨ two✨ hundred✨ female✨ goats✨, two✨ hundred✨ female✨ goats✨. He✨ added✨ twenty✨ male✨ goats✨, twenty✨ bucks✨. He✨ set✨ aside✨ two✨ hundred✨ ewes✨, two✨ hundred✨ ewes✨, female✨ sheep✨, and✨ also✨ added✨ twenty✨ rams✨, twenty✨ rams✨, male✨ sheep✨."
+    },
+    {
+      "number": 15,
+      "text": "Jacob✨ also✨ added✨ thirty✨ camels✨ that✨ gave✨ milk✨, thirty✨ nursing✨ camels✨, with✨ their✨ young✨. He✨ set✨ aside✨ forty✨ cows✨, cows✨, and✨ added✨ ten✨ bulls✨, bulls✨. Then✨ he✨ included✨ twenty✨ female✨ donkeys✨, twenty✨ female✨ donkeys✨, and✨ ten✨ young✨ donkeys✨, donkey✨ foals✨."
+    },
+    {
+      "number": 16,
+      "text": "Jacob✨ handed✨ them✨ over✨ to✨ his✨ servants✨, to✨ his✨ servants✨, his✨ servants✨, each✨ herd✨ by✨ itself✨. He✨ then✨ told✨ them✨, “Go✨ on✨ ahead✨, before✨ me✨, ahead✨ of✨ me✨, in✨ front✨ of✨ me✨. Leave✨ room✨, space✨, space✨, between✨ the✨ herds✨, between✨ each✨ herd✨.”"
+    },
+    {
+      "number": 17,
+      "text": "Jacob✨ instructed✨ the✨ one✨ in✨ front✨, the✨ first✨ one✨, to✨ the✨ one✨ in✨ front✨, the✨ one✨ in✨ front✨. “When✨ my✨ brother✨ Esau✨ comes✨ to✨ meet✨ you✨, meets✨ you✨, meets✨ you✨, and✨ asks✨ you✨, ‘Whose✨ are✨ you✨? Where✨ are✨ you✨ going✨, where✨ are✨ you✨ going✨? And✨ the✨ ones✨ in✨ front✨ of✨ you✨, before✨ you✨, before✨ you✨, in✨ front✨ of✨ you✨, whose✨ are✨ they✨?’”"
+    },
+    {
+      "number": 18,
+      "text": "“Then✨ tell✨ him✨, ‘They✨ belong✨ to✨ your✨ servant✨, Jacob✨, your✨ servant✨, to✨ your✨ servant✨ Jacob✨, your✨ servant✨. It’s✨ a✨ gift✨, a✨ gift✨, an✨ gift✨, that✨ was✨ sent✨ to✨ my✨ lord🙏 Esau✨, for✨ my✨ lord🙏 Esau✨, for✨ my✨ lord🙏. And✨ look✨, he✨ is✨ behind✨ us✨, behind✨ us✨, behind✨ us✨, behind✨ us✨.’”"
+    },
+    {
+      "number": 19,
+      "text": "Jacob✨ gave✨ the✨ same✨ instruction✨ to✨ the✨ second✨ and✨ the✨ third✨, the✨ second✨ and✨ the✨ third✨, to✨ the✨ second✨ and✨ to✨ the✨ third✨. Everybody✨ wey✨ was✨ following✨ the✨ herds✨, the✨ herds✨, got✨ the✨ same✨ instruction✨. “That’s✨ what✨ you’ll✨ say✨ to✨ Esau✨ when✨ you✨ find✨ him✨, when✨ you✨ meet✨ him✨, when✨ you✨ meet✨ him✨.”"
+    },
+    {
+      "number": 20,
+      "text": "“Tell✨ him✨ this✨ too✨, ‘Look✨, your✨ servant✨ Jacob✨, your✨ servant✨, is✨ behind✨ us✨, behind✨ us✨, behind✨ us✨.’” Jacob✨ thought✨ to✨ himself✨, “I✨ will✨ appease✨ him✨ with✨ this✨ gift✨, this✨ gift✨, that✨ goes✨ ahead✨. Then✨ I✨ will✨ see✨ him✨, see✨ his✨ face✨, his✨ face✨, his✨ face✨. Maybe✨ he’ll✨ receive✨ me✨ favorably✨, accept✨ me✨.”"
+    },
+    {
+      "number": 21,
+      "text": "So✨ the✨ gift✨, the✨ gift✨, the✨ gift✨, went✨ on✨ ahead✨, before✨ him✨, ahead✨ of✨ him✨, before✨ him✨. Jacob✨ stayed✨ there✨ that✨ night✨, that✨ night✨, that✨ night✨. He✨ spent✨ the✨ night✨ in✨ camp✨ with✨ the✨ company✨, in✨ the✨ camp✨, in✨ the✨ camp✨, in✨ the✨ camp✨. The✨ gift✨ went✨ on✨, and✨ Jacob✨ stayed✨ there✨."
+    },
+    {
+      "number": 22,
+      "text": "That✨ night✨, that✨ night✨, that✨ night✨, Jacob✨ then✨ got✨ up✨ and✨ took✨ his✨ two✨ wives✨, his✨ two✨ wives✨, his✨ two✨ wives✨. He✨ brought✨ along✨ his✨ two✨ maidservants✨, two✨ maidservants✨, two✨ maidservants✨, and✨ brought✨ his✨ sons✨, all✨ eleven✨, eleven✨ sons✨, eleven✨ sons✨. Then✨ he✨ crossed✨ at✨ the✨ ford✨ of✨ the✨ Jabbok✨."
+    },
+    {
+      "number": 23,
+      "text": "Jacob✨ took✨ them✨ and✨ sent✨ them✨ across✨ the✨ stream✨, the✨ stream✨, across✨ the✨ stream✨. His✨ people✨ went✨ across✨, across✨, to✨ the✨ other✨ side✨. Then✨ he✨ sent✨ everything✨ over✨, what✨ he✨ owned✨, everything✨ he✨ had✨, everything✨ he✨ owned✨. All✨ his✨ possessions✨ went✨ to✨ the✨ other✨ side✨, across✨ the✨ stream✨, across✨ that✨ stream✨.",
+      "unmatchedGlosses": [
+        {
+          "phrase": "nachal",
+          "language": "he"
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "text": "Jacob✨ was✨ left✨ alone✨, by✨ himself✨, all✨ alone✨, by✨ himself✨. An✨ man✨, a✨ man✨, an✨ man✨, came✨ and✨ wrestled✨ with✨ him✨. They✨ kept✨ wrestling✨, wrestled✨ with✨ each✨ other✨, they✨ were✨ wrestling✨. They✨ didn’t✨ stop✨ until✨ the✨ break✨ of✨ dawn✨, until✨ daybreak✨, until✨ dawn✨. That✨ wrestling✨ went✨ on✨ until✨ dawn✨."
+    },
+    {
+      "number": 25,
+      "text": "The✨ man✨ saw✨ that✨ he✨ couldn’t✨ prevail✨, could✨ not✨ overcome✨ him✨, could✨ not✨ overcome✨ him✨. He✨ touched✨ him✨ at✨ the✨ hip✨ socket✨, at✨ the✨ hip✨ socket✨, at✨ the✨ hip✨ joint✨. Jacob’s✨ hip✨, his✨ hip✨, went✨ out✨ of✨ joint✨, was✨ dislocated✨, slipped✨ out✨ of✨ place✨, while✨ they✨ were✨ still✨ while✨ he✨ wrestled✨, during✨ the✨ wrestling✨. His✨ socket✨ was✨ dislocated✨."
+    },
+    {
+      "number": 26,
+      "text": "The✨ man✨ then✨ said✨, “Let✨ me✨ go✨, release✨ me✨, let✨ me✨ go✨, let✨ me✨ go✨. The✨ dawn✨ has✨ broken✨, day✨ is✨ breaking✨, day✨ is✨ breaking✨.” Jacob✨ answered✨, “I✨ won’t✨ let✨ you✨ go✨, I✨ won’t✨ let✨ you✨ go✨, I✨ won’t✨ let✨ you✨ go✨, unless✨ you✨ bless✨ me✨, you✨ bless✨ me✨, bless✨ me✨. I’m✨ holding✨ on✨ for✨ that✨ blessing✨.”"
+    },
+    {
+      "number": 27,
+      "text": "The✨ man✨ then✨ asked✨ him✨, “What’s✨ your✨ name✨, what’s✨ your✨ name✨, what’s✨ your✨ name✨?” Jacob✨ answered✨ him✨, answered✨ him✨, answered✨ him✨, “Jacob✨.” That✨ was✨ his✨ name✨, his✨ name✨, his✨ name✨. He✨ told✨ him✨ in✨ his✨ reply✨, in✨ reply✨, in✨ reply✨."
+    },
+    {
+      "number": 28,
+      "text": "The✨ man✨ then✨ said✨, “Your✨ name✨, your✨ name✨, will✨ no✨ longer✨ be✨ Jacob✨, no✨ longer✨ Jacob✨. You✨ will✨ be✨ called✨ Israel✨, Israel✨, but✨ Israel✨. You✨ have✨ struggled✨ with✨ God🙏 and✨ people✨, with✨ God🙏 and✨ with✨ people✨, with✨ God🙏 and✨ with✨ people✨. And✨ you✨ held✨ your✨ own✨ and✨ have✨ prevailed✨.”"
+    },
+    {
+      "number": 29,
+      "text": "Jacob✨ then✨ asked✨ him✨, “Please✨ tell✨ me✨ your✨ name✨, your✨ name✨, your✨ name✨.” He✨ answered✨ him✨, “Why✨ do✨ you✨ ask✨ my✨ name✨, ask✨ my✨ name✨?” Then✨ he✨ then✨ blessed✨ him✨, he✨ blessed✨, blessed✨ him✨, blessed✨ him✨ there✨, right✨ there✨. That✨ blessing✨ came✨ right✨ there✨."
+    },
+    {
+      "number": 30,
+      "text": "Jacob✨ then✨ named✨ the✨ place✨, that✨ place✨, that✨ place✨, Peniel✨. He✨ said✨, “I✨ have✨ seen✨ God🙏 face✨ to✨ face✨, face✨ to✨ face✨. Still✨, my✨ life✨, my✨ life✨, has✨ been✨ preserved✨, was✨ preserved✨. My✨ life✨ was✨ spared✨ there✨.”"
+    },
+    {
+      "number": 31,
+      "text": "As✨ Jacob✨ was✨ passing✨ Penuel✨, past✨ Penuel✨, past✨ Penuel✨, the✨ sun✨, the✨ sun✨, rose✨ on✨ him✨, rose✨ upon✨ him✨. He✨ was✨ limping✨ on✨ his✨ hip✨, at✨ the✨ hip✨, at✨ his✨ hip✨. He✨ limped✨ as✨ he✨ went✨, limping✨, limping✨, limping✨."
+    },
+    {
+      "number": 32,
+      "text": "That’s✨ why✨ the✨ children✨ of✨ Israel✨, the✨ children✨ of✨ Israel✨, the✨ children✨ of✨ Israel✨, do✨ not✨ eat✨ the✨ sinew✨ that✨ shrank✨, the✨ hip✨ sinew✨, hip✨ sinew✨, at✨ the✨ hip✨ socket✨, at✨ the✨ hip✨ socket✨. Dem✨ still✨ avoid✨ it✨ to✨ this✨ day✨, to✨ this✨ day✨, because✨ he✨ touched✨ him✨ at✨ Jacob’s✨ hip✨, Jacob’s✨ hip✨, where✨ the✨ sinew✨ shrank✨."
+    }
+  ]
+}
