@@ -10,6 +10,7 @@ reported and left null instead of silently shifting Scripture references.
 import argparse
 import json
 import re
+import runpy
 import zipfile
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -22,6 +23,7 @@ SOURCE_CODES = {
 }
 VERSE_LINE = re.compile(r'^([A-Z0-9]{3}) (\d+):(\d+) (.+)$')
 VERSIONS = ('mix', 'yoruba', 'german', 'hebrew', 'pidgin', 'genz')
+REVIEW_CHECKS = ('meaning', 'voice', 'emoji', 'completeness', 'rendering')
 
 
 def read_vpl(path):
@@ -46,6 +48,44 @@ def read_vpl(path):
     return verses
 
 
+def import_reviewed_standalone(base_chapters, draft_root):
+    """Import only whole chapters with recorded editorial approval."""
+    if not draft_root.exists():
+        return {'pidgin': {'chapters': 0, 'verses': 0},
+                'genz': {'chapters': 0, 'verses': 0}}
+    helpers = runpy.run_path(str(ROOT / 'scripts/standalone-versions.py'))
+    originals = helpers['load_source']()
+    counts = {mode: {'chapters': 0, 'verses': 0} for mode in ('pidgin', 'genz')}
+    for mode in counts:
+        for path in sorted((draft_root / mode).glob('*/*.json')):
+            document = json.loads(path.read_text(encoding='utf-8'))
+            book, chapter = document.get('book'), document.get('chapter')
+            key = (book, chapter)
+            if path != draft_root / mode / str(book) / f'{chapter}.json':
+                raise ValueError(f'Wrong draft path or reference: {path}')
+            if key not in base_chapters or document.get('mode') != mode:
+                raise ValueError(f'Unknown or wrong-mode draft: {path}')
+            if document.get('reviewStatus') != 'approved':
+                continue
+            if not document.get('reviewedBy') or not document.get('reviewedAt'):
+                raise ValueError(f'Missing reviewer identity/date: {path}')
+            checks = document.get('reviewChecks', {})
+            if any(checks.get(name) is not True for name in REVIEW_CHECKS):
+                raise ValueError(f'Missing editorial review check: {path}')
+            source = originals[key]
+            if set(base_chapters[key]) != set(source):
+                raise ValueError(f'Incomplete reader chapter: {path}')
+            if document.get('sourceSha256') != helpers['source_hash'](source):
+                raise ValueError(f'Stale source hash: {path}')
+            numbers = sorted(base_chapters[key])
+            rows = helpers['validate_rows'](document.get('verses'), numbers, source, mode)
+            for row in rows:
+                base_chapters[key][row['number']]['versions'][mode] = row['text']
+            counts[mode]['chapters'] += 1
+            counts[mode]['verses'] += len(rows)
+    return counts
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--base', type=Path, default=ROOT / 'data/base/adigunbible_mix.json')
@@ -54,6 +94,7 @@ def main():
     parser.add_argument('--hebrew-ot', type=Path, default=ROOT / 'data/raw/hboWLC_vpl.zip')
     parser.add_argument('--hebrew-nt', type=Path, default=ROOT / 'data/raw/hebsg_vpl.zip')
     parser.add_argument('--output', type=Path, default=ROOT / 'data/adigunbible_master.json')
+    parser.add_argument('--standalone-drafts', type=Path, default=ROOT / 'data/standalone-drafts')
     args = parser.parse_args()
     rows = json.loads(args.base.read_text(encoding='utf-8'))
     base_chapters = defaultdict(dict)
@@ -100,6 +141,8 @@ def main():
                                       'extra_chapters': [{'bookCode': book, 'chapter': chapter}
                                                          for book, chapter in extras]}
         report['mismatched_chapters'][version] = mismatches
+
+    report['reviewed_standalone'] = import_reviewed_standalone(base_chapters, args.standalone_drafts)
 
     report['coverage'] = dict(Counter({version: sum(bool(row['versions'][version]) for row in rows)
                                        for version in VERSIONS}))

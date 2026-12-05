@@ -1,0 +1,215 @@
+"""Generate resumable, unreviewed Pidgin or AdigunBible Gen Z chapter drafts.
+
+Uses the owner's local KJV reference in bible.zip. Drafts are never imported into
+the reader by this command; meaning and voice review must approve them first.
+Cloudflare credentials are read from the environment, never written to disk.
+"""
+
+import argparse
+import hashlib
+import json
+import os
+import re
+import sys
+import urllib.error
+import urllib.request
+import zipfile
+from collections import defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+MODEL = '@cf/meta/llama-3.3-70b-instruct-fp8-fast'
+MODES = ('pidgin', 'genz')
+PALETTE = ('❤️', '🙏', '✨', '🔥', '🫶', '🌍', '😭', '👀', '💯', '🕊️')
+WORD = re.compile(r"[^\W_]+(?:['’\-][^\W_]+)*", re.UNICODE)
+LINE = re.compile(r'^(.+?) (\d+):(\d+) --> (.+)$')
+ENTRY = re.compile(r'^bible/(.+)/Chapter (\d+)\.txt$')
+
+
+def load_source(base_path=ROOT / 'data/base/adigunbible_mix.json', zip_path=ROOT / 'bible.zip'):
+    base = json.loads(base_path.read_text(encoding='utf-8'))
+    names = {row['book'].casefold(): row['bookCode'] for row in base}
+    expected = defaultdict(dict)
+    for row in base:
+        key = (row['bookCode'], row['chapter'])
+        if row['verse'] in expected[key]:
+            raise ValueError(f'Duplicate reader reference {key}:{row["verse"]}')
+        expected[key][row['verse']] = row['versions']['mix']
+    source = defaultdict(dict)
+    with zipfile.ZipFile(zip_path) as archive:
+        for path in archive.namelist():
+            match = ENTRY.fullmatch(path)
+            if not match:
+                continue
+            book_name, chapter = match.group(1), int(match.group(2))
+            book = names.get(book_name.casefold())
+            if book is None:
+                raise ValueError(f'Unexpected source book {book_name}')
+            key = (book, chapter)
+            for line_number, line in enumerate(archive.read(path).decode('utf-8-sig').splitlines(), 1):
+                if not line.strip():
+                    continue
+                verse_match = LINE.fullmatch(line.strip())
+                if not verse_match:
+                    raise ValueError(f'Malformed source line {path}:{line_number}')
+                number = int(verse_match.group(3))
+                if int(verse_match.group(2)) != chapter or number in source[key]:
+                    raise ValueError(f'Duplicate or misplaced source verse {path}:{line_number}')
+                source[key][number] = verse_match.group(4).strip()
+    if set(expected) != set(source):
+        raise ValueError(f'Chapter sets differ: reader {len(expected)}, source {len(source)}')
+    for key, verses in expected.items():
+        if set(verses) != set(source[key]):
+            raise ValueError(f'Verse numbers differ at {key}')
+    if len(base) != 31102 or len(source) != 1189:
+        raise ValueError(f'Unexpected corpus size: {len(base)} verses, {len(source)} chapters')
+    return source
+
+
+def source_hash(verses):
+    canonical = json.dumps(verses, sort_keys=True, ensure_ascii=False, separators=(',', ':'))
+    return hashlib.sha256(canonical.encode('utf-8')).hexdigest()
+
+
+def prompt_for(mode):
+    common = ('Preserve every claim, negation, condition, name, speaker, command, promise, image, '
+              'and verse boundary. Do not invent speech, events, or commentary. '
+              'Use the provided source verses for meaning only; do not copy any existing Pidgin Bible '
+              'or another Gen Z Bible edition. Return JSON: {"verses":[{"number":1,"text":"..."}]}. '
+              'Keep exactly the input verse numbers and order. Pair every word with one fitting emoji '
+              'from ❤️ 🙏 ✨ 🔥 🫶 🌍 😭 👀 💯 🕊️.')
+    if mode == 'pidgin':
+        return ('Write fresh, idiomatic Nigerian Pidgin English Scripture for a standalone reading view. '
+                'Use natural Pidgin grammar and vocabulary throughout each whole verse, not English '
+                'with one Pidgin word added. Keep solemn passages serious and divine speech authoritative. ' + common)
+    return ('Write fresh, vivid AdigunBible Gen Z English Scripture for a standalone reading view. '
+            'Use conversational rhythm, natural slang, mood, and emotional weight throughout each verse. '
+            'Do not use Yoruba, Hebrew, German, Pidgin, or wording from the separate Adigun-AiBible edition. '
+            'Keep solemn passages serious and divine speech authoritative. ' + common)
+
+
+def validate_rows(rows, wanted, originals, mode):
+    if not isinstance(rows, list) or [row.get('number') for row in rows if isinstance(row, dict)] != wanted or len(rows) != len(wanted):
+        raise ValueError('Model changed the verse numbers or order')
+    cleaned = []
+    for row in rows:
+        number, text = row['number'], row.get('text')
+        if not isinstance(text, str) or not text.strip() or len(text) > 4000:
+            raise ValueError(f'Empty or oversized generated verse {number}')
+        text = text.strip()
+        if text.casefold() == originals[number].casefold():
+            raise ValueError(f'Source text copied at verse {number}')
+        words = list(WORD.finditer(text))
+        if not words or any(not text[match.end():].startswith(PALETTE) for match in words):
+            raise ValueError(f'Word-level emoji coverage failed at verse {number}')
+        if mode == 'genz' and re.search(r'[\u0590-\u05ff\u0600-\u06ff]', text):
+            raise ValueError(f'Non-English script in Gen Z verse {number}')
+        cleaned.append({'number': number, 'text': text})
+    return cleaned
+
+
+def run_cloudflare(account, token, model, instruction, verses):
+    body = json.dumps({
+        'messages': [
+            {'role': 'system', 'content': instruction},
+            {'role': 'user', 'content': json.dumps(verses, ensure_ascii=False)},
+        ],
+        'max_tokens': 2600,
+        'temperature': 0.2,
+        'response_format': {'type': 'json_object'},
+    }).encode('utf-8')
+    url = f'https://api.cloudflare.com/client/v4/accounts/{account}/ai/run/{model}'
+    request = urllib.request.Request(url, data=body, headers={
+        'Authorization': f'Bearer {token}', 'Content-Type': 'application/json',
+    })
+    try:
+        with urllib.request.urlopen(request, timeout=120) as response:
+            payload = json.load(response)
+    except urllib.error.HTTPError as error:
+        raise RuntimeError(f'Cloudflare AI returned HTTP {error.code}') from error
+    if not payload.get('success'):
+        raise RuntimeError(f'Cloudflare AI failed: {payload.get("errors", [])}')
+    output = payload.get('result', {}).get('response')
+    if isinstance(output, str):
+        output = json.loads(output.removeprefix('```json').removeprefix('```').removesuffix('```').strip())
+    return output.get('verses') if isinstance(output, dict) else output
+
+
+def save_draft(path, document):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    pending = path.with_suffix('.json.tmp')
+    pending.write_text(json.dumps(document, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    pending.replace(path)
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--mode', choices=MODES, required=True)
+    parser.add_argument('--book', help='Three-character reader book code, e.g. GEN')
+    parser.add_argument('--chapter', type=int)
+    parser.add_argument('--max-requests', type=int, default=1, help='Explicit billing cap per run (default: 1)')
+    parser.add_argument('--chunk-size', type=int, default=6)
+    parser.add_argument('--dry-run', action='store_true')
+    parser.add_argument('--model', default=MODEL)
+    args = parser.parse_args(argv)
+    if args.max_requests < 1 or not 1 <= args.chunk_size <= 8:
+        parser.error('max-requests must be positive and chunk-size must be 1..8')
+    if args.chapter and not args.book:
+        parser.error('--chapter requires --book')
+    source = load_source()
+    book_filter = args.book.upper() if args.book else None
+    targets = sorted(key for key in source if
+                     (not book_filter or key[0] == book_filter) and
+                     (not args.chapter or key[1] == args.chapter))
+    if not targets:
+        parser.error('No matching source chapters')
+    print(json.dumps({'mode': args.mode, 'chapters': len(targets),
+                      'source_verses': sum(len(source[key]) for key in targets),
+                      'request_cap': args.max_requests, 'dry_run': args.dry_run}))
+    if args.dry_run:
+        return 0
+    token = os.environ.get('CLOUDFLARE_API_TOKEN')
+    account = os.environ.get('CLOUDFLARE_ACCOUNT_ID')
+    if not token or not account:
+        raise RuntimeError('Cloudflare AI credentials are not available in the environment')
+    requests = 0
+    for book, chapter in targets:
+        originals = source[(book, chapter)]
+        path = ROOT / 'data/standalone-drafts' / args.mode / book / f'{chapter}.json'
+        document = (json.loads(path.read_text(encoding='utf-8')) if path.exists() else {
+            'schemaVersion': 1, 'book': book, 'chapter': chapter, 'mode': args.mode,
+            'source': 'local bible.zip', 'sourceSha256': source_hash(originals),
+            'model': args.model, 'reviewStatus': 'pending', 'verses': [],
+        })
+        if (document.get('sourceSha256') != source_hash(originals)
+                or document.get('mode') != args.mode
+                or document.get('book') != book
+                or document.get('chapter') != chapter
+                or document.get('reviewStatus') != 'pending'):
+            raise ValueError(f'Stale or wrong-mode draft: {path}')
+        existing = document.get('verses', [])
+        completed = [row['number'] for row in existing if isinstance(row, dict) and 'number' in row]
+        if (len(completed) != len(existing) or len(set(completed)) != len(completed)
+                or not set(completed) <= set(originals)):
+            raise ValueError(f'Invalid existing verse numbers: {path}')
+        validate_rows(existing, completed, originals, args.mode)
+        missing = [number for number in sorted(originals) if number not in completed]
+        for offset in range(0, len(missing), args.chunk_size):
+            if requests >= args.max_requests:
+                print(json.dumps({'requests_used': requests, 'next': f'{book} {chapter}', 'status': 'request cap reached'}))
+                return 0
+            batch = missing[offset:offset + args.chunk_size]
+            payload = [{'number': number, 'text': originals[number]} for number in batch]
+            generated = run_cloudflare(account, token, args.model, prompt_for(args.mode), payload)
+            document['verses'].extend(validate_rows(generated, batch, originals, args.mode))
+            document['verses'].sort(key=lambda row: row['number'])
+            save_draft(path, document)
+            requests += 1
+        print(json.dumps({'book': book, 'chapter': chapter, 'generated_verses': len(document['verses']),
+                          'source_verses': len(originals), 'reviewStatus': 'pending'}))
+    print(json.dumps({'requests_used': requests, 'status': 'draft generation complete'}))
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

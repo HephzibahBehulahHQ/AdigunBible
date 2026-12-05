@@ -1,5 +1,9 @@
 # AdigunBible
 
+## Standalone Pidgin and original Gen Z drafts
+
+The Pidgin and original AdigunBible Gen Z options currently have only a Genesis 1:1 pilot; a 0/N chapter count means no complete standalone text is stored for that chapter. The separately named Adigun Edition (AI Bible) is a different edition. To prepare new text, run `python scripts/standalone-versions.py --mode pidgin --book GEN --chapter 1 --dry-run` (or `--mode genz`). Actual generation uses the existing Cloudflare Workers AI environment credentials and a bounded `--max-requests` value, or the manual **Draft standalone Bible versions** workflow. It writes unreviewed, resumable JSON under `data/standalone-drafts/`; no draft is published by this step. After a complete chapter is independently checked for meaning, voice, word emojis, completeness, and rendering, record `reviewStatus: "approved"`, `reviewedBy`, `reviewedAt`, and true values for those five `reviewChecks`. `python merge_bible_versions.py` then imports only approved whole chapters into the static per-book reader files, so they can work offline after publication. Coverage numbers must be regenerated and checked before any release.
+
 AdigunBible is one original, contemporary Scripture edition and its reading website. The production reader currently registers **66 books and all 1,189 canonical chapters**. Some chapters are explicitly marked **provisional** in the reader; their independent editorial, language accuracy, meaning, and visual reviews remain open. Chapter presence is not a claim of final editorial approval.
 
 ## What is in this repository
