@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 14,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "3cc8831292a007117be469ec98bac691b3986a530e7860bc4d4783a09ecee14e",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check every cleansing day, bird/wood/thread/hyssop action, full and poor offering quantities, blood and oil placement, and ritual atonement.",
+    "Check Canaan house-mark case separately: emptying, wall colors/depth, seven-day closure, stone removal, scraping, replastering, destruction, and bird ritual.",
+    "Leviticus 14 ancient skin/house mark terminology, 14:34 divine agency, and 14:55 house contamination require independent meaning review; also check Pidgin idiom, fresh reverent Gen Z voice, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 spoke✨ to✨ Moses✨. He✨ said✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Here✨ is✨ the✨ rule✨ for✨ someone✨ recovering✨ from✨ serious✨ skin✨ disease✨ on✨ their✨ cleansing✨ day✨: bring✨ that✨ person✨ to✨ the✨ priest🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "The✨ priest🙏 goes✨ outside✨ the✨ camp✨ to✨ examine✨ them✨. If✨ the✨ skin✨ disease✨ has✨ healed✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "he✨ orders✨ two✨ live✨ clean✨ birds✨, cedar✨ wood✨, scarlet✨ thread✨, and✨ hyssop✨ for✨ the✨ cleansing✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "One✨ bird✨ is✨ killed😭 in✨ a✨ clay✨ pot✨ over✨ fresh✨ running✨ water🌍, as✨ the✨ priest🙏 directs✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "He✨ takes✨ the✨ living✨ bird✨ with✨ the✨ cedar✨ wood✨, scarlet✨ thread✨, and✨ hyssop✨, dipping✨ them✨ all✨ in✨ the✨ dead✨ bird's✨ blood😭 over✨ the✨ water🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "He✨ sprinkles✨ the✨ person✨ seven✨ times✨, declares✨ them✨ clean✨, and✨ lets✨ the✨ living✨ bird✨ fly✨ into✨ the✨ open✨ field🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "The✨ person✨ washes✨ their✨ clothes✨, shaves✨ off✨ all✨ hair✨, and✨ bathes✨ in✨ water🌍 to✨ be✨ clean✨. They✨ may✨ enter✨ the✨ camp✨, but✨ must✨ stay✨ outside✨ their✨ tent✨ for✨ seven✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "On✨ day✨ seven✨, they✨ shave✨ again✨—head✨, beard✨, eyebrows👀, all✨ their✨ hair✨. They✨ wash✨ their✨ clothes✨, bathe✨ in✨ water🌍, and✨ become✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Day✨ eight✨ calls✨ for✨ two✨ male✨ lambs✨ without✨ defect✨, one✨ one-year-old✨ female✨ lamb✨ without✨ defect✨, three-tenths✨ ephah✨ of✨ fine✨ flour✨ mixed✨ with✨ oil✨ as✨ a✨ grain✨ offering✨, and✨ one✨ log✨ of✨ oil✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "The✨ priest🙏 doing✨ the✨ cleansing✨ presents✨ the✨ person✨ and✨ all✨ these✨ offerings✨ before✨ the✨ LORD🙏 at✨ the✨ meeting✨ tent✨ entrance✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "He✨ takes✨ one✨ male✨ lamb✨ for✨ a✨ guilt✨ offering✨ with✨ the✨ log✨ of✨ oil✨ and✨ waves✨ them✨ before✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "He✨ slaughters😭 the✨ lamb✨ where✨ sin😭 and✨ burnt🔥 offerings✨ are✨ slaughtered😭 in✨ the✨ holy🕊️ place✨. Like✨ the✨ sin😭 offering✨, the✨ guilt✨ offering✨ belongs✨ to✨ the✨ priest🙏; it✨ is✨ most✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Some✨ guilt-offering✨ blood😭 goes✨ on✨ the✨ person's✨ right✨ ear✨ tip✨, right✨ thumb✨, and✨ right✨ big✨ toe✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "The✨ priest🙏 pours✨ some✨ oil✨ from✨ the✨ log✨ into✨ his✨ own✨ left✨ palm✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Oil✨ in✨ his✨ left✨ palm✨, right✨ finger✨ dipped✨ in✨: he✨ sprinkles✨ it✨ seven✨ times✨ before✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "The✨ oil✨ left✨ in✨ his✨ hand✨ goes✨ on✨ the✨ person's✨ right✨ ear✨ tip✨, right✨ thumb✨, and✨ right✨ big✨ toe✨, on✨ top✨ of✨ the✨ guilt-offering✨ blood😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "He✨ pours✨ the✨ rest🕊️ of✨ the✨ oil✨ on✨ the✨ person's✨ head✨ and✨ makes✨ atonement✨ for✨ them✨ before✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Next✨ he✨ presents✨ the✨ sin😭 offering✨ and✨ makes✨ atonement✨ for✨ the✨ person's✨ uncleanness✨. After✨ that✨, he✨ slaughters😭 the✨ burnt🔥 offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "He✨ brings✨ the✨ burnt🔥 and✨ grain✨ offerings✨ to✨ the✨ altar🙏, makes✨ atonement✨ for✨ the✨ person✨, and✨ the✨ person✨ is✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "But✨ if✨ they✨ are✨ poor✨ and✨ cannot✨ afford✨ all✨ that✨, they✨ bring✨ one✨ lamb✨ for✨ a✨ waved✨ guilt✨ offering✨ and✨ atonement✨, one-tenth✨ ephah✨ of✨ fine✨ flour✨ mixed✨ with✨ oil✨ as✨ a✨ grain✨ offering✨, and✨ a✨ log✨ of✨ oil✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Add✨ two✨ turtledoves✨ or✨ two✨ young✨ pigeons✨, whatever✨ they✨ can✨ afford✨: one✨ as✨ a✨ sin😭 offering✨, the✨ other✨ as✨ a✨ burnt🔥 offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "They✨ bring✨ these✨ to✨ the✨ priest🙏 on✨ day✨ eight✨ for✨ their✨ cleansing✨, at✨ the✨ meeting✨ tent✨ entrance✨ before✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "The✨ priest🙏 takes✨ the✨ guilt-offering✨ lamb✨ and✨ the✨ log✨ of✨ oil✨ and✨ waves✨ them✨ before✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "He✨ slaughters😭 that✨ lamb✨ and✨ touches✨ its✨ blood😭 to✨ the✨ person's✨ right✨ ear✨ tip✨, right✨ thumb✨, and✨ right✨ big✨ toe✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "He✨ pours✨ some✨ of✨ the✨ oil✨ into✨ his✨ own✨ left✨ palm✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "With✨ his✨ right✨ finger✨, he✨ sprinkles✨ oil✨ from✨ his✨ left✨ palm✨ seven✨ times✨ before✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "He✨ touches✨ the✨ oil✨ to✨ the✨ person's✨ right✨ ear✨ tip✨, right✨ thumb✨, and✨ right✨ big✨ toe✨, over✨ the✨ spots✨ marked✨ with✨ guilt-offering✨ blood😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "He✨ pours✨ the✨ remaining✨ oil✨ on✨ the✨ person's✨ head✨ to✨ make✨ atonement✨ before✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Then✨ he✨ offers✨ one✨ of✨ the✨ birds✨, a✨ turtledove✨ or✨ young✨ pigeon✨, whichever✨ the✨ person✨ can✨ bring✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "From✨ the✨ two✨ birds✨ they✨ can✨ afford✨, one✨ is✨ a✨ sin😭 offering✨ and✨ the✨ other✨ a✨ burnt🔥 offering✨, together✨ with✨ the✨ grain✨ offering✨. The✨ priest🙏 makes✨ atonement✨ for✨ the✨ person✨ before✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "That✨ is✨ the✨ cleansing✨ rule✨ for✨ someone✨ with✨ serious✨ skin✨ disease✨ who✨ cannot✨ afford✨ the✨ full✨ offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "The✨ LORD🙏 spoke✨ to✨ Moses✨ and✨ Aaron✨. He✨ said✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "When✨ you✨ enter✨ Canaan✨, the✨ land🌍 I✨ am✨ giving✨ you✨, if✨ I✨ put✨ a✨ strange✨ mark✨ in✨ a✨ house✨ there✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "the✨ owner✨ tells✨ the✨ priest🙏, 'It✨ looks👀 like✨ a✨ diseased✨ mark✨ has✨ appeared✨ in✨ my✨ house✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "Before✨ entering✨ to✨ inspect✨ it✨, the✨ priest🙏 orders✨ the✨ house✨ emptied✨ so✨ its✨ contents✨ do✨ not✨ become✨ unclean✨. Only✨ then✨ does✨ he✨ go✨ inside✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "If✨ he✨ sees👀 hollow✨ greenish✨ or✨ reddish✨ streaks✨ in✨ the✨ walls✨ that✨ look👀 deeper✨ than✨ the✨ surface✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "he✨ steps✨ outside✨ to✨ the✨ doorway✨ and✨ shuts✨ the✨ house✨ for✨ seven✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 39,
+      "text": "On✨ day✨ seven✨ he✨ returns✨ and✨ checks✨ whether✨ the✨ mark✨ has✨ spread✨ across✨ the✨ walls✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 40,
+      "text": "If✨ it✨ has✨, he✨ orders✨ the✨ marked✨ stones✨ removed✨ and✨ thrown✨ into✨ an✨ unclean✨ place✨ outside✨ the✨ city🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 41,
+      "text": "He✨ has✨ the✨ entire✨ inside✨ scraped✨ and✨ the✨ dust✨ carried✨ outside✨ the✨ city🌍 to✨ an✨ unclean✨ place✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 42,
+      "text": "New✨ stones✨ go✨ where✨ the✨ old✨ ones✨ stood✨, and✨ fresh✨ mortar✨ covers✨ the✨ house✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 43,
+      "text": "If✨ the✨ mark✨ breaks✨ out✨ again✨ after✨ the✨ stones✨ are✨ removed✨, the✨ walls✨ scraped✨, and✨ the✨ house✨ plastered✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 44,
+      "text": "the✨ priest🙏 inspects✨ it✨. A✨ stubborn✨ spreading✨ mark✨ means✨ the✨ house✨ is✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 45,
+      "text": "They✨ must✨ tear✨ the✨ house✨ down✨—stones✨, timber✨, mortar✨—and✨ carry✨ it✨ all✨ to✨ an✨ unclean✨ place✨ outside✨ the✨ city🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 46,
+      "text": "Anyone✨ entering✨ that✨ shut-up✨ house✨ stays✨ unclean✨ until✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 47,
+      "text": "Anyone✨ who✨ sleeps✨ or✨ eats✨ inside✨ that✨ house✨ must✨ wash✨ their✨ clothes✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 48,
+      "text": "But✨ if✨ the✨ priest🙏 enters✨ after✨ the✨ plastering✨ and✨ sees👀 no✨ spread✨, he✨ declares✨ the✨ house✨ clean✨ because✨ the✨ mark✨ has✨ stopped✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 49,
+      "text": "To✨ cleanse✨ the✨ house✨, he✨ takes✨ two✨ birds✨, cedar✨ wood✨, scarlet✨ thread✨, and✨ hyssop✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 50,
+      "text": "He✨ kills😭 one✨ bird✨ in✨ a✨ clay✨ pot✨ over✨ fresh✨ running✨ water🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 51,
+      "text": "He✨ takes✨ the✨ cedar✨ wood✨, hyssop✨, scarlet✨ thread✨, and✨ living✨ bird✨, dips✨ them✨ in✨ the✨ dead✨ bird's✨ blood😭 and✨ fresh✨ water🌍, then✨ sprinkles✨ the✨ house✨ seven✨ times✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 52,
+      "text": "This✨ is✨ how✨ he✨ cleanses✨ the✨ house✨: with✨ bird✨ blood😭, fresh✨ water🌍, the✨ living✨ bird✨, cedar✨ wood✨, hyssop✨, and✨ scarlet✨ thread✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 53,
+      "text": "He✨ lets✨ the✨ living✨ bird✨ fly✨ outside✨ the✨ city🌍 into✨ open✨ fields🌍 and✨ makes✨ atonement✨ for✨ the✨ house✨. Then✨ it✨ is✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 54,
+      "text": "These✨ are✨ the✨ rules✨ for✨ every💯 serious✨ skin✨ disease✨ and✨ scaly✨ patch✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 55,
+      "text": "and✨ for✨ the✨ spreading✨ mark✨ in✨ clothing✨ or✨ a✨ house✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 56,
+      "text": "They✨ also✨ cover✨ a✨ swelling✨, a✨ scab✨, or✨ a✨ bright✨ spot✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 57,
+      "text": "They✨ teach✨ when✨ something✨ is✨ unclean✨ and✨ when✨ it✨ is✨ clean✨. This✨ is✨ the✨ law✨ for✨ this✨ kind✨ of✨ disease✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

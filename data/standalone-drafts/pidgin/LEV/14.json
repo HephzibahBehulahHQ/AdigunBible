@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 14,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "3cc8831292a007117be469ec98bac691b3986a530e7860bc4d4783a09ecee14e",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check every cleansing day, bird/wood/thread/hyssop action, full and poor offering quantities, blood and oil placement, and ritual atonement.",
+    "Check Canaan house-mark case separately: emptying, wall colors/depth, seven-day closure, stone removal, scraping, replastering, destruction, and bird ritual.",
+    "Leviticus 14 ancient skin/house mark terminology, 14:34 divine agency, and 14:55 house contamination require independent meaning review; also check Pidgin idiom, fresh reverent Gen Z voice, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Di✨ LORD🙏 speak✨ to✨ Moses✨, say✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Dis✨ na✨ di✨ rule✨ for✨ person✨ wey✨ dey✨ recover✨ from✨ serious✨ skin✨ disease✨ on✨ di✨ day✨ of✨ cleansing✨: bring✨ di✨ person✨ go✨ meet✨ di✨ priest🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Di✨ priest🙏 go✨ outside✨ di✨ camp✨ to✨ examine✨ am✨. If✨ di✨ skin✨ disease✨ don✨ heal✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "e✨ go✨ order✨ two✨ live✨ clean✨ birds✨, cedar✨ wood✨, scarlet✨ thread✨, and✨ hyssop✨ for✨ di✨ person✨ cleansing✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Di✨ priest🙏 go✨ order✨ make✨ dem✨ kill😭 one✨ bird✨ inside✨ clay✨ pot✨ over✨ fresh✨ running✨ water🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "E✨ go✨ take✨ di✨ live✨ bird✨ with✨ cedar✨ wood✨, scarlet✨ thread✨, and✨ hyssop✨, dip✨ all✨ of✨ dem✨ inside✨ di✨ blood😭 of✨ di✨ bird✨ wey✨ dem✨ kill😭 over✨ di✨ water🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "E✨ go✨ sprinkle✨ di✨ person✨ seven✨ times✨, declare✨ am✨ clean✨, and✨ release✨ di✨ live✨ bird✨ go✨ open✨ field🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Di✨ person✨ go✨ wash✨ e✨ clothes✨, shave✨ all✨ e✨ hair✨, and✨ bathe✨ with✨ water🌍 to✨ become✨ clean✨. E✨ fit✨ enter✨ di✨ camp✨ after✨ dat✨, but✨ e✨ must✨ stay✨ outside✨ e✨ tent✨ seven✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "For✨ day✨ seven✨, e✨ go✨ shave✨ all✨ e✨ hair✨ again✨: head✨ hair✨, beard✨, eyebrows👀, everything💯. E✨ go✨ wash✨ e✨ clothes✨, bathe✨ with✨ water🌍, and✨ become✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "For✨ day✨ eight✨, e✨ go✨ bring✨ two✨ male✨ lambs✨ without✨ defect✨, one✨ one-year-old✨ female✨ lamb✨ without✨ defect✨, three-tenths✨ ephah✨ of✨ fine✨ flour✨ mixed✨ with✨ oil✨ for✨ grain✨ offering✨, and✨ one✨ log✨ of✨ oil✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Di✨ priest🙏 wey✨ dey✨ cleanse✨ am✨ go✨ present✨ di✨ person✨ and✨ all✨ di✨ offerings✨ before✨ di✨ LORD🙏 for✨ di✨ meeting✨ tent✨ entrance✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Di✨ priest🙏 go✨ take✨ one✨ male✨ lamb✨ for✨ guilt✨ offering✨ and✨ di✨ log✨ of✨ oil✨, wave✨ dem✨ before✨ di✨ LORD🙏 as✨ wave✨ offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "E✨ go✨ slaughter😭 di✨ lamb✨ where✨ dem✨ dey✨ slaughter😭 sin😭 and✨ burnt🔥 offerings✨ for✨ di✨ holy🕊️ place✨. Like✨ sin😭 offering✨, guilt✨ offering✨ belong✨ to✨ di✨ priest🙏; e✨ most✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Di✨ priest🙏 go✨ take✨ some✨ guilt-offering✨ blood😭, rub✨ am✨ for✨ di✨ person✨ right✨ ear✨ tip✨, right✨ thumb✨, and✨ right✨ big✨ toe✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Di✨ priest🙏 go✨ pour✨ some✨ oil✨ from✨ di✨ log✨ inside✨ e✨ own✨ left✨ palm✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "E✨ go✨ dip✨ e✨ right✨ finger✨ for✨ di✨ oil✨ inside✨ e✨ left✨ palm✨ and✨ sprinkle✨ am✨ seven✨ times✨ before✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "With✨ di✨ oil✨ wey✨ remain✨ for✨ e✨ hand✨, e✨ go✨ rub✨ di✨ person✨ right✨ ear✨ tip✨, right✨ thumb✨, and✨ right✨ big✨ toe✨, for✨ top✨ di✨ guilt-offering✨ blood😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Di✨ priest🙏 go✨ pour✨ di✨ rest🕊️ of✨ di✨ oil✨ for✨ di✨ person✨ head✨ and✨ make✨ atonement✨ for✨ am✨ before✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "E✨ go✨ offer✨ di✨ sin😭 offering✨ and✨ make✨ atonement✨ for✨ di✨ person✨ uncleanness✨; after✨ dat✨ e✨ go✨ slaughter😭 di✨ burnt🔥 offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "E✨ go✨ present✨ di✨ burnt🔥 and✨ grain✨ offerings✨ for✨ di✨ altar🙏, make✨ atonement✨ for✨ di✨ person✨, and✨ di✨ person✨ go✨ be✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "But✨ if✨ di✨ person✨ poor✨ and✨ no✨ fit✨ afford✨ all✨ dis✨, e✨ go✨ bring✨ one✨ lamb✨ for✨ waved✨ guilt✨ offering✨ and✨ atonement✨, one-tenth✨ ephah✨ of✨ fine✨ flour✨ mixed✨ with✨ oil✨ for✨ grain✨ offering✨, and✨ one✨ log✨ of✨ oil✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "E✨ go✨ add✨ two✨ turtledoves✨ or✨ two✨ young✨ pigeons✨, whichever✨ e✨ fit✨ afford✨: one✨ for✨ sin😭 offering✨, di✨ oda✨ for✨ burnt🔥 offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "For✨ day✨ eight✨, e✨ go✨ bring✨ dem✨ to✨ di✨ priest🙏 for✨ di✨ meeting✨ tent✨ entrance✨ before✨ di✨ LORD🙏 for✨ e✨ cleansing✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Di✨ priest🙏 go✨ take✨ di✨ guilt-offering✨ lamb✨ and✨ di✨ log✨ of✨ oil✨ and✨ wave✨ dem✨ before✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "E✨ go✨ slaughter😭 di✨ guilt-offering✨ lamb✨, take✨ some✨ blood😭, and✨ rub✨ am✨ for✨ di✨ person✨ right✨ ear✨ tip✨, right✨ thumb✨, and✨ right✨ big✨ toe✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Di✨ priest🙏 go✨ pour✨ some✨ oil✨ inside✨ e✨ own✨ left✨ palm✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "With✨ e✨ right✨ finger✨, e✨ go✨ sprinkle✨ some✨ oil✨ from✨ e✨ left✨ palm✨ seven✨ times✨ before✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "E✨ go✨ rub✨ di✨ oil✨ for✨ di✨ person✨ right✨ ear✨ tip✨, right✨ thumb✨, and✨ right✨ big✨ toe✨, exactly✨ where✨ e✨ put✨ di✨ guilt-offering✨ blood😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "E✨ go✨ pour✨ di✨ rest🕊️ of✨ di✨ oil✨ for✨ di✨ person✨ head✨ to✨ make✨ atonement✨ for✨ am✨ before✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Den✨ e✨ go✨ offer✨ one✨ of✨ di✨ birds✨, turtledove✨ or✨ young✨ pigeon✨, whichever✨ di✨ person✨ fit✨ bring✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Of✨ di✨ birds✨ e✨ fit✨ afford✨, one✨ go✨ be✨ sin😭 offering✨, di✨ oda✨ burnt🔥 offering✨, along✨ with✨ di✨ grain✨ offering✨. Di✨ priest🙏 go✨ make✨ atonement✨ for✨ di✨ person✨ before✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Dis✨ na✨ di✨ cleansing✨ rule✨ for✨ person✨ wey✨ get✨ serious✨ skin✨ disease✨ but✨ no✨ fit✨ afford✨ di✨ full✨ offerings✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "Di✨ LORD🙏 speak✨ to✨ Moses✨ and✨ Aaron✨, say✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "When✨ una✨ enter✨ Canaan✨, di✨ land🌍 wey✨ I✨ dey✨ give✨ una✨ as✨ possession✨, if✨ I✨ put✨ strange✨ mark✨ for✨ house✨ inside✨ dat✨ land🌍,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "di✨ house✨ owner✨ go✨ tell✨ di✨ priest🙏: E✨ look👀 like✨ diseased✨ mark✨ dey✨ for✨ my✨ house✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "Before✨ di✨ priest🙏 enter✨ to✨ check✨, e✨ go✨ order✨ make✨ dem✨ empty✨ di✨ house✨, so✨ everything💯 inside✨ no✨ become✨ unclean✨. Den✨ e✨ go✨ enter✨ and✨ inspect✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "If✨ e✨ see👀 greenish✨ or✨ reddish✨ hollow✨ streaks✨ for✨ di✨ walls✨, wey✨ look👀 deeper✨ than✨ di✨ wall✨ surface✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "e✨ go✨ outside✨ to✨ di✨ doorway✨ and✨ close✨ di✨ house✨ for✨ seven✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 39,
+      "text": "For✨ day✨ seven✨, di✨ priest🙏 go✨ return✨ and✨ check✨ whether✨ di✨ mark✨ don✨ spread✨ for✨ di✨ walls✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 40,
+      "text": "If✨ e✨ don✨ spread✨, e✨ go✨ order✨ dem✨ remove✨ di✨ marked✨ stones✨ and✨ throw✨ dem✨ for✨ unclean✨ place✨ outside✨ di✨ city🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 41,
+      "text": "E✨ go✨ tell✨ dem✨ scrape✨ di✨ whole💯 house✨ inside✨ and✨ carry✨ di✨ scraped✨ dust✨ outside✨ di✨ city🌍 to✨ unclean✨ place✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 42,
+      "text": "Den✨ dem✨ go✨ fit✨ new✨ stones✨ where✨ di✨ old✨ ones✨ stand✨ and✨ use✨ fresh✨ mortar✨ plaster✨ di✨ house✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 43,
+      "text": "If✨ di✨ mark✨ show✨ again✨ after✨ dem✨ remove✨ stones✨, scrape✨ di✨ house✨, and✨ plaster✨ am✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 44,
+      "text": "di✨ priest🙏 go✨ inspect✨ again✨. If✨ e✨ don✨ spread✨, na✨ stubborn✨ spreading✨ mark✨; di✨ house✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 45,
+      "text": "Dem✨ go✨ break✨ di✨ house✨ down✨—stones✨, wood✨, and✨ mortar✨—and✨ carry✨ everything💯 outside✨ di✨ city🌍 to✨ unclean✨ place✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 46,
+      "text": "Anybody✨ wey✨ enter✨ dat✨ closed✨ house✨ stay✨ unclean✨ till✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 47,
+      "text": "Anybody✨ wey✨ sleep✨ or✨ eat✨ inside✨ dat✨ house✨ must✨ wash✨ e✨ clothes✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 48,
+      "text": "But✨ if✨ di✨ priest🙏 enter✨ after✨ plastering✨ and✨ see👀 say✨ di✨ mark✨ no✨ spread✨, e✨ go✨ declare✨ di✨ house✨ clean✨, because✨ di✨ mark✨ don✨ stop✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 49,
+      "text": "To✨ cleanse✨ di✨ house✨, e✨ go✨ take✨ two✨ birds✨, cedar✨ wood✨, scarlet✨ thread✨, and✨ hyssop✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 50,
+      "text": "E✨ go✨ kill😭 one✨ bird✨ inside✨ clay✨ pot✨ over✨ fresh✨ running✨ water🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 51,
+      "text": "E✨ go✨ take✨ di✨ cedar✨ wood✨, hyssop✨, scarlet✨ thread✨, and✨ live✨ bird✨, dip✨ dem✨ for✨ di✨ dead✨ bird✨ blood😭 and✨ fresh✨ water🌍, then✨ sprinkle✨ di✨ house✨ seven✨ times✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 52,
+      "text": "Na✨ so✨ e✨ go✨ cleanse✨ di✨ house✨ with✨ di✨ bird✨ blood😭, fresh✨ water🌍, live✨ bird✨, cedar✨ wood✨, hyssop✨, and✨ scarlet✨ thread✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 53,
+      "text": "E✨ go✨ release✨ di✨ live✨ bird✨ outside✨ di✨ city🌍 into✨ open✨ field🌍 and✨ make✨ atonement✨ for✨ di✨ house✨. Den✨ di✨ house✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 54,
+      "text": "Dis✨ na✨ di✨ law✨ for✨ every💯 serious✨ skin✨ disease✨ and✨ scaly✨ patch✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 55,
+      "text": "and✨ for✨ di✨ spreading✨ mark✨ for✨ clothing✨ or✨ house✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 56,
+      "text": "and✨ for✨ swelling✨, scab✨, or✨ bright✨ mark✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 57,
+      "text": "E✨ teach✨ when✨ something✨ unclean✨ and✨ when✨ e✨ clean✨. Dis✨ na✨ di✨ law✨ for✨ dis✨ kind✨ of✨ disease✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
