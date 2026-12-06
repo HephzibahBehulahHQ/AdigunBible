@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 25,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "ce1669965802ed606e4ee3ad1268a2a2fe7285850209ec4946bcefa439f327f9",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check every tabernacle material, vessel, dimension, ring and pole position, cherub arrangement, lampstand branch and cup count, and speaker boundary against reliable source witnesses.",
+    "Exodus 25:5 skin identity, 25:7 ephod and breastpiece, 25:12 ring placement, 25:17 mercy seat terminology, and 25:29 vessel functions need independent original-language review.",
+    "Review Pidgin idiom, original Gen Z voice without adding claims, emoji context, complete meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 spoke✨ to✨ Moses✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "\"Tell✨ the✨ Israelites✨ to✨ bring✨ me✨ an✨ offering✨. Receive✨ it✨ from✨ anyone✨ whose✨ heart❤️ moves✨ them✨ to✨ give✨ freely✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Here’s✨ what✨ to✨ receive✨: gold✨, silver✨, and✨ bronze✨;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "blue✨, purple✨, and✨ scarlet✨ yarn✨, fine✨ linen✨, and✨ goat✨ hair✨;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "ram✨ skins✨ dyed✨ red✨, durable✨ outer✨ skins✨, and✨ acacia✨ wood✨;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "oil✨ for✨ the✨ lamps✨, spices✨ for✨ anointing✨ oil✨ and✨ fragrant✨ incense✨;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "onyx✨ stones✨ and✨ other✨ stones✨ to✨ mount✨ in✨ the✨ ephod✨ and✨ breastpiece✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Have✨ them✨ make✨ a✨ sanctuary✨ for✨ me✨, so✨ I✨ can✨ live✨ among✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Build✨ the✨ tabernacle✨ and✨ everything💯 inside✨ it✨ exactly✨ according✨ to✨ the✨ design✨ I✨ show✨ you✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "\"Make✨ an✨ ark🌍 from✨ acacia✨ wood✨: two✨ and✨ a✨ half✨ cubits✨ long✨, one✨ and✨ a✨ half✨ wide✨, and✨ one✨ and✨ a✨ half✨ high✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Coat✨ it✨ in✨ pure✨ gold✨, inside✨ and✨ out✨, with✨ a✨ gold✨ border✨ all✨ around✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Cast✨ four✨ gold✨ rings✨ for✨ it✨, fixed✨ near✨ its✨ four✨ feet✨: two✨ on✨ one✨ side✨ and✨ two✨ on✨ the✨ other✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Make✨ carrying✨ poles✨ from✨ acacia✨ wood✨ and✨ coat✨ them✨ in✨ gold✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Slide✨ the✨ poles✨ through✨ the✨ rings✨ on✨ the✨ sides✨ so✨ the✨ ark🌍 can✨ be✨ carried✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Keep✨ the✨ poles✨ in✨ the✨ ark’s🌍 rings✨. Do✨ not✨ remove✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Place✨ the✨ testimony✨ I✨ will✨ give✨ you✨ inside✨ the✨ ark🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Make✨ a✨ mercy✨ seat🌍 of✨ pure✨ gold✨: two✨ and✨ a✨ half✨ cubits✨ long✨ and✨ one✨ and✨ a✨ half✨ wide✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Hammer✨ out✨ two✨ golden✨ cherubim✨, one✨ at✨ each✨ end✨ of✨ the✨ mercy✨ seat🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Make✨ one✨ cherub✨ at✨ this✨ end✨ and✨ one✨ at✨ that✨ end✨, both✨ joined✨ to✨ the✨ mercy✨ seat🌍 itself✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Their✨ wings✨ must✨ stretch✨ upward✨, shielding✨ the✨ mercy✨ seat🌍. Let✨ the✨ cherubim✨ face✨ each✨ other✨, looking👀 toward✨ the✨ mercy✨ seat🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Set✨ the✨ mercy✨ seat🌍 on✨ top✨ of✨ the✨ ark🌍. Put✨ the✨ testimony✨ I✨ give✨ you✨ inside✨ the✨ ark🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "There✨ I✨ will✨ meet✨ you✨. Above✨ the✨ mercy✨ seat🌍, between✨ the✨ two✨ cherubim✨ over✨ the✨ testimony✨ ark🌍, I✨ will✨ speak✨ every💯 command✨ I✨ have✨ for✨ the✨ Israelites✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Make✨ a✨ table✨ from✨ acacia✨ wood✨: two✨ cubits✨ long✨, one✨ cubit✨ wide✨, and✨ one✨ and✨ a✨ half✨ cubits✨ high✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Coat✨ it✨ in✨ pure✨ gold✨ and✨ give✨ it✨ a✨ gold✨ border✨ all✨ around✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Make✨ a✨ rim✨ one✨ handbreadth✨ wide✨ around✨ it✨, then✨ edge✨ that✨ rim✨ with✨ gold✨ as✨ well✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Make✨ four✨ gold✨ rings✨ for✨ the✨ table✨, one✨ by✨ each✨ of✨ its✨ four✨ legs✨ at✨ the✨ corners✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Put✨ the✨ rings✨ close✨ to✨ the✨ rim✨ so✨ they✨ can✨ hold✨ poles✨ for✨ carrying✨ the✨ table✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Make✨ the✨ carrying✨ poles✨ from✨ acacia✨ wood✨, coat✨ them✨ in✨ gold✨, and✨ use✨ them✨ to✨ carry✨ the✨ table✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Make✨ its✨ dishes✨, spoons✨, jars✨, and✨ bowls✨ for✨ pouring✨ offerings✨ from✨ pure✨ gold✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Keep✨ the✨ bread✨ of✨ the✨ Presence✨ on✨ the✨ table✨ before✨ me✨ at✨ all✨ times✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Hammer✨ a✨ lampstand✨ from✨ pure✨ gold✨ as✨ one✨ piece✨: base✨, stem✨, branches✨, cups✨, buds✨, and✨ flowers✨ all✨ joined✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Six✨ branches✨ must✨ reach✨ out✨ from✨ its✨ sides✨, three✨ on✨ one✨ side✨ and✨ three✨ on✨ the✨ other✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "Each✨ of✨ those✨ six✨ branches✨ needs✨ three✨ almond-shaped✨ cups✨, complete✨ with✨ bud✨ and✨ flower✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "On✨ the✨ lampstand’s✨ main✨ stem✨, make✨ four✨ almond-shaped✨ cups✨ with✨ buds✨ and✨ flowers✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "Make✨ one✨ bud✨ below✨ each✨ pair✨ of✨ branches✨ where✨ they✨ leave✨ the✨ stem✨: three✨ buds✨ for✨ the✨ six✨ branches✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "Every💯 bud✨ and✨ branch✨ must✨ be✨ joined✨, the✨ whole💯 lampstand✨ hammered✨ from✨ pure✨ gold✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "Make✨ seven✨ lamps✨ for✨ it✨. Light🔥 them✨ so✨ they✨ shine✨ out✨ in✨ front✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "Make✨ its✨ tongs✨ and✨ trays✨ for✨ spent✨ wicks✨ from✨ pure✨ gold✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 39,
+      "text": "Use✨ one✨ talent✨ of✨ pure✨ gold✨ for✨ the✨ lampstand✨ and✨ all✨ its✨ pieces✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 40,
+      "text": "See👀 that✨ you✨ make✨ everything💯 according✨ to✨ the✨ pattern✨ you✨ were✨ shown✨ on✨ the✨ mountain🌍.\"",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

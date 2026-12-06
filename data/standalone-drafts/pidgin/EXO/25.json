@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 25,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "ce1669965802ed606e4ee3ad1268a2a2fe7285850209ec4946bcefa439f327f9",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check every tabernacle material, vessel, dimension, ring and pole position, cherub arrangement, lampstand branch and cup count, and speaker boundary against reliable source witnesses.",
+    "Exodus 25:5 skin identity, 25:7 ephod and breastpiece, 25:12 ring placement, 25:17 mercy seat terminology, and 25:29 vessel functions need independent original-language review.",
+    "Review Pidgin idiom, original Gen Z voice without adding claims, emoji context, complete meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 talk✨ to✨ Moses✨ say✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "\"Tell✨ Israel✨ people✨ make✨ dem✨ bring✨ offering✨ come✨ give✨ me✨. Collect✨ my✨ offering✨ from✨ anybody✨ wey✨ im✨ heart❤️ willingly✨ move✨ am✨ to✨ give✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "\"Na✨ these✨ things✨ una✨ go✨ collect✨ as✨ offering✨: gold✨, silver✨, and✨ bronze✨;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Dem✨ go✨ bring✨ blue✨, purple✨, and✨ red✨ thread✨, fine✨ linen✨, and✨ goat✨ hair✨;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "ram✨ skins✨ wey✨ dem✨ dye✨ red✨, strong💯 outer✨ skins✨, and✨ acacia✨ wood✨;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "plus✨ oil✨ wey✨ go✨ keep✨ lamps✨ burning🔥, spices✨ for✨ anointing✨ oil✨ and✨ sweet-smelling✨ incense✨;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "and✨ onyx✨ stones✨ with✨ other✨ stones✨ wey✨ dem✨ go✨ fix✨ for✨ the✨ ephod✨ and✨ breastpiece✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Make✨ dem✨ build✨ sanctuary✨ for✨ me✨, so✨ I✨ fit✨ live✨ among✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Build✨ the✨ tabernacle✨ and✨ every💯 item✨ inside✨ am✨ exactly✨ according✨ to✨ the✨ pattern✨ wey✨ I✨ go✨ show✨ you✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "\"Make✨ dem✨ build✨ one✨ ark🌍 from✨ acacia✨ wood✨: two✨ and✨ half✨ cubits✨ long✨, one✨ and✨ half✨ cubits✨ wide✨, and✨ one✨ and✨ half✨ cubits✨ high✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Cover✨ am✨ with✨ pure✨ gold✨, inside✨ and✨ outside✨, and✨ make✨ gold✨ border✨ all✨ around✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Make✨ dem✨ cast✨ four✨ gold✨ rings✨ and✨ fix✨ them✨ near✨ ark🌍 four✨ feet✨: two✨ go✨ dey✨ this✨ side✨, two✨ go✨ dey✨ that✨ side✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Make✨ dem✨ shape✨ carrying✨ poles✨ from✨ acacia✨ wood✨ and✨ cover✨ the✨ poles✨ with✨ gold✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Pass✨ the✨ poles✨ through✨ the✨ rings✨ for✨ both✨ sides✨, so✨ dem✨ fit✨ carry✨ the✨ ark🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "The✨ poles✨ must✨ stay✨ inside✨ the✨ ark🌍 rings✨; una✨ no✨ go✨ remove✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Put✨ the✨ covenant🙏 testimony✨ wey✨ I✨ go✨ give✨ you✨ inside✨ the✨ ark🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Make✨ dem✨ shape✨ one✨ mercy✨ seat🌍 from✨ pure✨ gold✨: e✨ go✨ be✨ two✨ and✨ half✨ cubits✨ long✨ and✨ one✨ and✨ half✨ cubits✨ wide✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Make✨ dem✨ hammer✨ out✨ two✨ gold✨ cherubim✨, with✨ one✨ for✨ each✨ end✨ of✨ the✨ mercy✨ seat🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "One✨ cherub✨ go✨ dey✨ for✨ this✨ end✨, another✨ go✨ dey✨ that✨ end✨; dem✨ must✨ join✨ the✨ mercy✨ seat🌍 for✨ both✨ ends✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "The✨ cherubim✨ wings✨ go✨ spread✨ high✨ cover✨ the✨ mercy✨ seat🌍. Dem✨ go✨ face✨ each✨ other✨, and✨ each✨ face✨ go✨ turn✨ toward✨ the✨ mercy✨ seat🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Put✨ the✨ mercy✨ seat🌍 on✨ top✨ the✨ ark🌍; put✨ the✨ testimony✨ wey✨ I✨ go✨ give✨ you✨ inside✨ the✨ ark🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "There✨ I✨ go✨ meet✨ you✨. From✨ above✨ the✨ mercy✨ seat🌍, between✨ the✨ two✨ cherubim✨ on✨ the✨ testimony✨ ark🌍, I✨ go✨ tell✨ you✨ all✨ my✨ commands✨ for✨ Israel✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Make✨ dem✨ build✨ table✨ from✨ acacia✨ wood✨: e✨ go✨ be✨ two✨ cubits✨ long✨, one✨ cubit✨ wide✨, and✨ one✨ and✨ half✨ cubits✨ high✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Make✨ dem✨ cover✨ the✨ table✨ with✨ pure✨ gold✨ and✨ give✨ am✨ gold✨ border✨ all✨ around✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Make✨ dem✨ put✨ handbreadth-wide✨ rim✨ around✨ the✨ table✨ and✨ gold✨ border✨ around✨ that✨ rim✨ too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Make✨ dem✨ cast✨ four✨ gold✨ rings✨ for✨ the✨ table✨, one✨ by✨ each✨ corner✨ for✨ the✨ four✨ legs✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Make✨ the✨ rings✨ dey✨ close✨ to✨ the✨ rim✨, so✨ poles✨ fit✨ enter✨ there✨ when✨ dem✨ wan✨ carry✨ the✨ table✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Make✨ carrying✨ poles✨ with✨ acacia✨ wood✨, coat✨ them✨ with✨ gold✨; na✨ those✨ poles✨ dem✨ go✨ use✨ carry✨ the✨ table✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Make✨ dem✨ use✨ pure✨ gold✨ for✨ the✨ table✨ dishes✨, spoons✨, jars✨, and✨ bowls✨ wey✨ dem✨ go✨ use✨ pour✨ offerings✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "The✨ bread✨ of✨ the✨ Presence✨ must✨ dey✨ on✨ that✨ table✨ for✨ my✨ front✨ all✨ the✨ time✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Make✨ dem✨ hammer✨ lampstand✨ from✨ pure✨ gold✨ as✨ one✨ piece✨: the✨ base✨, stem✨, branches✨, cups✨, buds✨, and✨ flowers✨ must✨ all✨ join✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Six✨ branches✨ go✨ come✨ out✨ from✨ the✨ sides✨: three✨ for✨ one✨ side✨, three✨ for✨ the✨ other✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "Each✨ of✨ those✨ six✨ branches✨ go✨ carry✨ three✨ almond-shaped✨ cups✨ with✨ bud✨ and✨ flower✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "For✨ the✨ lampstand✨ main✨ stem✨, make✨ dem✨ put✨ four✨ almond-shaped✨ cups✨ with✨ their✨ buds✨ and✨ flowers✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "Make✨ dem✨ put✨ one✨ bud✨ under✨ each✨ pair✨ of✨ branches✨ where✨ dem✨ join✨ the✨ stem✨: three✨ buds✨ for✨ all✨ six✨ branches✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "All✨ the✨ buds✨ and✨ branches✨ must✨ join✨ as✨ one✨ piece✨; make✨ dem✨ hammer✨ the✨ whole💯 thing✨ from✨ pure✨ gold✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "Make✨ dem✨ prepare✨ seven✨ lamps✨ for✨ am✨, then✨ light🔥 them✨ so✨ their✨ light🔥 go✨ shine✨ out✨ in✨ front✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "Make✨ the✨ lamp✨ tongs✨ and✨ trays✨ for✨ burnt🔥 wicks✨ from✨ pure✨ gold✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 39,
+      "text": "Make✨ dem✨ use✨ one✨ talent✨ of✨ pure✨ gold✨ for✨ the✨ lampstand✨ and✨ all✨ these✨ pieces✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 40,
+      "text": "Make✨ sure💯 say✨ una✨ build✨ everything💯 according✨ to✨ the✨ pattern✨ wey✨ I✨ don✨ show✨ you✨ for✨ the✨ mountain🌍.\"",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
