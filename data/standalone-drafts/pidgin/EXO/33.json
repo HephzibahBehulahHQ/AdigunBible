@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 33,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "149a4442fa1b8f51e877745b796b6cd54fa91f801e0e153e8a07195c5696b894",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Verify the six named nations, God’s initial refusal to go among Israel, removal of ornaments, tent outside camp, cloud pillar, Joshua’s stay, Moses’ intercession, and the precise presence/glory promises.",
+    "Exodus 33:7 temporary meeting tent identity, 33:11 face-to-face speech alongside 33:20 unseen face, and 33:19 sovereign grace/mercy wording require independent theological and original-language review.",
+    "Check Pidgin idiom, original Gen Z voice without adding claims, emoji context, complete meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 tell✨ Moses✨, \"Make✨ you✨ leave✨ this✨ place✨ with✨ the✨ people✨ wey✨ you✨ carry✨ comot✨ Egypt✨. Go✨ to✨ the✨ land🌍 wey✨ I✨ swear✨ to✨ give✨ Abraham✨, Isaac✨, Jacob✨, and✨ their✨ descendants✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "I✨ go✨ send✨ my✨ angel✨ ahead✨ of✨ you✨. I✨ go✨ drive✨ out✨ the✨ Canaanites✨, Amorites✨, Hittites✨, Perizzites✨, Hivites✨, and✨ Jebusites✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Una✨ go✨ enter✨ land🌍 wey✨ flow✨ with✨ milk✨ and✨ honey✨. But✨ I✨ no✨ go✨ walk✨ for✨ una✨ midst✨, because✨ una✨ stubborn✨; if✨ I✨ do✨, I✨ fit✨ destroy😭 una✨ on✨ the✨ road✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "When✨ the✨ people✨ hear✨ this✨ painful✨ news✨, dem✨ mourn✨. Nobody✨ put✨ on✨ jewellery✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "The✨ LORD🙏 don✨ tell✨ Moses✨, \"Tell✨ Israel✨ people✨: Una✨ stubborn✨. If✨ I✨ enter✨ una✨ midst✨ even✨ for✨ one✨ moment✨, I✨ fit✨ destroy😭 una✨. So✨ remove✨ una✨ jewellery✨ now✨, while✨ I✨ decide✨ wetin✨ I✨ go✨ do✨ with✨ una✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "So✨ Israel✨ people✨ remove✨ their✨ jewellery✨ there✨ by✨ Mount✨ Horeb✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Moses✨ take✨ the✨ tent✨ pitch✨ am✨ outside✨ the✨ camp✨, far✨ from✨ everybody💯, and✨ call✨ am✨ meeting✨ tent✨. Anybody✨ wey✨ dey✨ seek👀 the✨ LORD🙏 go✨ out✨ to✨ that✨ tent✨ outside✨ the✨ camp✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Whenever✨ Moses✨ go✨ out✨ to✨ that✨ tent✨, everybody💯 go✨ stand✨ for✨ the✨ entrance✨ of✨ their✨ own✨ tent✨ and✨ watch👀 am✨ until✨ e✨ enter✨ the✨ meeting✨ tent✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Anytime✨ Moses✨ enter✨ the✨ tent✨, the✨ pillar✨ of✨ cloud✨ go✨ come✨ down✨ stand✨ for✨ the✨ entrance✨, and✨ the✨ LORD🙏 go✨ talk✨ with✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "The✨ people✨ go✨ see👀 that✨ cloud✨ pillar✨ by✨ the✨ meeting✨ tent✨ entrance✨. Each✨ person✨ go✨ stand✨ for✨ im✨ own✨ tent✨ entrance✨ and✨ worship🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "The✨ LORD🙏 talk✨ with✨ Moses✨ face✨ to✨ face✨, like✨ one✨ person✨ dey✨ talk✨ with✨ im✨ friend❤️. Moses✨ go✨ return✨ to✨ camp✨, but✨ im✨ young✨ helper✨ Joshua✨, Nun✨ son🫶, no✨ leave✨ the✨ tent✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Moses✨ tell✨ the✨ LORD🙏, \"You✨ tell✨ me✨ say✨ make✨ I✨ lead✨ these✨ people✨, but✨ you✨ never✨ tell✨ me✨ who✨ you✨ go✨ send✨ with✨ me✨. Yet✨ you✨ talk✨ say✨ you✨ know✨ my✨ name✨ and✨ I✨ don✨ find✨ favour✨ for✨ your✨ sight👀.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "So✨ I✨ beg✨ you✨: if✨ I✨ truly✨ find✨ favour✨ with✨ you✨, show✨ me✨ your✨ way✨, make✨ I✨ know✨ you✨ better✨ and✨ keep✨ finding✨ favour✨ with✨ you✨. Remember✨ say✨ this✨ nation✨ na✨ your✨ people✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "The✨ LORD🙏 answer✨, \"My✨ presence✨ go✨ follow✨ you✨, and✨ I✨ go✨ give✨ you✨ rest🕊️.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Moses✨ tell✨ am✨, \"If✨ your✨ presence✨ no✨ go✨ follow✨ me✨, no✨ make✨ us✨ leave✨ here✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "How✨ anybody✨ go✨ know✨ say✨ me✨ and✨ your✨ people✨ find✨ favour✨ with✨ you✨ if✨ you✨ no✨ dey✨ go✨ with✨ us✨? Na✨ your✨ presence✨ go✨ set✨ us✨ apart✨ from✨ every💯 other✨ people✨ for✨ earth🌍.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "The✨ LORD🙏 answer✨ Moses✨, \"I✨ go✨ do✨ this✨ thing✨ wey✨ you✨ ask✨, because✨ you✨ find✨ favour✨ with✨ me✨ and✨ I✨ know✨ you✨ by✨ name✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Then✨ Moses✨ plead✨ with✨ am✨, \"I✨ dey✨ beg✨ you✨, show✨ me✨ your✨ glory✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "The✨ LORD🙏 answer✨, \"I✨ go✨ let✨ all✨ my✨ goodness✨ pass✨ before✨ you✨ and✨ proclaim✨ my✨ name✨, the✨ LORD🙏, in✨ front✨ of✨ you✨. I✨ go✨ show✨ grace✨ to✨ whoever✨ I✨ choose✨ to✨ show✨ grace✨, and✨ mercy✨ to✨ whoever✨ I✨ choose✨ to✨ show✨ mercy✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "But✨ you✨ no✨ fit✨ see👀 my✨ face✨. No✨ human✨ being✨ fit✨ see👀 me✨ and✨ remain✨ alive✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "The✨ LORD🙏 tell✨ am✨, \"See👀, one✨ place✨ dey✨ near✨ me✨; go✨ stand✨ for✨ the✨ rock✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "When✨ my✨ glory✨ dey✨ pass✨, I✨ go✨ put✨ you✨ inside✨ crack✨ of✨ the✨ rock✨ and✨ cover✨ you✨ with✨ my✨ hand✨ until✨ I✨ pass✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Then✨ I✨ go✨ remove✨ my✨ hand✨. You✨ go✨ see👀 my✨ back✨, but✨ my✨ face✨ you✨ no✨ go✨ see👀.\"",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
