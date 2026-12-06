@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 36,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "69397758eb78bdf241f3415173a6f32809fb7e5c24332232a2f9a1099638e312",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify every family relationship, chief list, king succession, place, exact name spelling, Pidgin idiom, emoji context, and rendering.",
+    "Verse 2 Aholibamah/Anah/Zibeon lineage and verse 24 mules versus hot springs need original-language/source meaning review.",
+    "Verse 16 chief Korah placement differs among textual traditions; preserve source and independently verify."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Dis✨ na✨ Esau✨ family🫶 line✨. Esau✨ na✨ di✨ man✨ dem✨ call✨ Edom✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Esau✨ marry✨ women✨ from✨ Canaan✨: Adah✨, daughter🫶 of✨ Elon✨ di✨ Hittite✨; and✨ Aholibamah✨, daughter🫶 of✨ Anah✨, wey✨ be✨ daughter🫶 of✨ Zibeon✨ di✨ Hivite✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "E✨ still✨ marry✨ Bashemath✨, Ishmael✨ daughter🫶 and✨ Nebajoth✨ sister🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Adah✨ born🫶 Eliphaz✨ for✨ Esau✨, and✨ Bashemath✨ born🫶 Reuel✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Aholibamah✨ born🫶 Jeush✨, Jaalam✨, and✨ Korah✨. All✨ dese✨ Esau✨ sons🫶 dem✨ born🫶 for✨ am✨ for✨ Canaan✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Esau✨ carry✨ him✨ wives✨, sons🫶, daughters🫶, everybody💯 for✨ him✨ house✨, plus✨ di✨ cattle✨, other✨ animals✨, and✨ all✨ di✨ property✨ wey✨ e✨ gain✨ for✨ Canaan✨. E✨ move✨ away✨ from✨ him✨ brother🫶 Jacob✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Both✨ brothers🫶 wealth✨ and✨ livestock🌍 don✨ plenty💯 pass✨ di✨ land🌍 capacity✨. Di✨ place✨ where✨ dem✨ live✨ as✨ strangers✨ no✨ fit✨ carry✨ dem✨ together✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "So✨ Esau✨ settle✨ for✨ Mount✨ Seir✨. Esau✨ na✨ Edom✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Dis✨ na✨ di✨ family🫶 line✨ of✨ Esau✨, father🫶 of✨ di✨ Edomites✨ wey✨ live✨ for✨ Mount✨ Seir✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Esau✨ sons🫶 na✨ Eliphaz✨, wey✨ Adah✨ him✨ wife🫶 born🫶, and✨ Reuel✨, wey✨ Bashemath✨ him✨ wife🫶 born🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Eliphaz✨ sons🫶 na✨ Teman✨, Omar✨, Zepho✨, Gatam✨, and✨ Kenaz✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Timna✨ be✨ concubine✨ to✨ Eliphaz✨, Esau✨ son🫶. She✨ born🫶 Amalek✨ for✨ Eliphaz✨. Dese✨ na✨ descendants✨ of✨ Adah✨, Esau✨ wife🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Reuel✨ sons🫶 na✨ Nahath✨, Zerah✨, Shammah✨, and✨ Mizzah✨. Dese✨ na✨ descendants✨ of✨ Bashemath✨, Esau✨ wife🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Aholibamah✨, daughter🫶 of✨ Anah✨, wey✨ be✨ daughter🫶 of✨ Zibeon✨, be✨ Esau✨ wife🫶. She✨ born🫶 Jeush✨, Jaalam✨, and✨ Korah✨ for✨ Esau✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Among✨ Esau✨ sons🫶, dis✨ na✨ di✨ chiefs✨ from✨ Eliphaz✨, him✨ firstborn✨: chief✨ Teman✨, chief✨ Omar✨, chief✨ Zepho✨, and✨ chief✨ Kenaz✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Chief✨ Korah✨, chief✨ Gatam✨, and✨ chief✨ Amalek✨ join✨ dem✨. Na✨ chiefs✨ from✨ Eliphaz✨ for✨ Edom✨; dem✨ come✨ from✨ Adah✨ family🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "From✨ Reuel✨, Esau✨ son🫶, come✨ chief✨ Nahath✨, chief✨ Zerah✨, chief✨ Shammah✨, and✨ chief✨ Mizzah✨. Na✨ Reuel✨ chiefs✨ for✨ Edom✨, from✨ Bashemath✨ family🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "From✨ Aholibamah✨, Esau✨ wife🫶, come✨ chief✨ Jeush✨, chief✨ Jaalam✨, and✨ chief✨ Korah✨. Aholibamah✨ na✨ daughter🫶 of✨ Anah✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Dese✨ na✨ Esau✨ sons🫶 and✨ dia✨ chiefs✨. Esau✨ na✨ Edom✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Seir✨ di✨ Horite✨ people✨ wey✨ live✨ for✨ di✨ land🌍 get✨ dese✨ sons🫶: Lotan✨, Shobal✨, Zibeon✨, and✨ Anah✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "plus✨ Dishon✨, Ezer✨, and✨ Dishan✨. Na✨ dem✨ be✨ Horite✨ chiefs✨, Seir✨ descendants✨ for✨ Edom✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Lotan✨ pikin🫶 dem✨ na✨ Hori✨ and✨ Hemam✨; him✨ sister🫶 na✨ Timna✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Shobal✨ pikin🫶 dem✨ na✨ Alvan✨, Manahath✨, Ebal✨, Shepho✨, and✨ Onam✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Zibeon✨ get✨ Ajah✨ and✨ Anah✨. Na✨ dis✨ Anah✨ discover✨ di✨ mules✨ for✨ wilderness✨ while✨ e✨ dey✨ look👀 after✨ him✨ papa🫶 Zibeon✨ donkeys✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Anah✨ pikin🫶 dem✨ na✨ Dishon✨ and✨ him✨ daughter🫶 Aholibamah✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Dishon✨ pikin🫶 dem✨ na✨ Hemdan✨, Eshban✨, Ithran✨, and✨ Cheran✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Ezer✨ pikin🫶 dem✨ na✨ Bilhan✨, Zaavan✨, and✨ Akan✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Dishan✨ pikin🫶 dem✨ na✨ Uz✨ and✨ Aran✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Dis✨ na✨ Horite✨ chiefs✨: chief✨ Lotan✨, chief✨ Shobal✨, chief✨ Zibeon✨, and✨ chief✨ Anah✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "chief✨ Dishon✨, chief✨ Ezer✨, and✨ chief✨ Dishan✨. Na✨ Horite✨ chiefs✨ for✨ Seir✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Before✨ any✨ king✨ rule✨ Israel✨ people✨, dese✨ kings✨ don✨ already✨ rule✨ Edom✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Bela✨, Beor✨ son🫶, rule✨ Edom✨. Him✨ city🌍 name✨ na✨ Dinhabah✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "Bela✨ die😭; na✨ Jobab✨, Zerah✨ son🫶 from✨ Bozrah✨, come✨ sit✨ for✨ him✨ throne✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "When✨ Jobab✨ die😭, Husham✨ from✨ Temani✨ land🌍 take✨ over✨ as✨ king✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "When✨ Husham✨ die😭, Hadad✨, Bedad✨ son🫶, take✨ over✨. Hadad✨ defeat✨ Midian✨ for✨ Moab✨ fields🌍; him✨ city🌍 na✨ Avith✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "When✨ Hadad✨ die😭, Samlah✨ from✨ Masrekah✨ take✨ over✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "When✨ Samlah✨ die😭, Saul✨ from✨ Rehoboth✨ by✨ di✨ river🌍 take✨ over✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "When✨ Saul✨ die😭, Baalhanan✨, Achbor✨ son🫶, take✨ over✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 39,
+      "text": "When✨ Baalhanan✨, Achbor✨ son🫶, die😭, Hadar✨ take✨ over✨. Him✨ city🌍 na✨ Pau✨. Him✨ wife🫶 Mehetabel✨ be✨ daughter🫶 of✨ Matred✨, wey✨ be✨ daughter🫶 of✨ Mezahab✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 40,
+      "text": "Esau✨ chiefs✨ get✨ dia✨ own✨ families✨ and✨ places✨. Dia✨ names✨ include✨ chief✨ Timnah✨, chief✨ Alvah✨, and✨ chief✨ Jetheth✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 41,
+      "text": "More✨ chiefs✨ for✨ di✨ list✨ na✨ Aholibamah✨, Elah✨, and✨ Pinon✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 42,
+      "text": "Still✨ for✨ di✨ list✨ na✨ chief✨ Kenaz✨, chief✨ Teman✨, and✨ chief✨ Mibzar✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 43,
+      "text": "chief✨ Magdiel✨ and✨ chief✨ Iram✨. Dese✨ na✨ Edom✨ chiefs✨ by✨ di✨ places✨ where✨ dem✨ settle✨ for✨ dia✨ own✨ land🌍. Esau✨ na✨ father🫶 of✨ di✨ Edomites✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

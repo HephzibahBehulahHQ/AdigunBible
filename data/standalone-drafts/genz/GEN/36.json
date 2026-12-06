@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 36,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "69397758eb78bdf241f3415173a6f32809fb7e5c24332232a2f9a1099638e312",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify every family relationship, chief list, king succession, place, exact name spelling, Gen Z voice, emoji context, and rendering.",
+    "Verse 2 Aholibamah/Anah/Zibeon lineage and verse 24 mules versus hot springs need original-language/source meaning review.",
+    "Verse 16 chief Korah placement differs among textual traditions; preserve source and independently verify."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Here✨ is✨ Esau's✨ family🫶 line✨. Esau✨ is✨ the✨ man✨ also✨ called✨ Edom✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Esau✨ married✨ women✨ from✨ Canaan✨: Adah✨, daughter🫶 of✨ Elon✨ the✨ Hittite✨, and✨ Aholibamah✨, daughter🫶 of✨ Anah✨, who✨ was✨ a✨ daughter🫶 of✨ Zibeon✨ the✨ Hivite✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Next✨, Bashemath✨: Ishmael's✨ daughter🫶 and✨ Nebajoth's✨ sister🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Adah✨ gave✨ Esau✨ a✨ son🫶 named✨ Eliphaz✨. Bashemath✨ gave✨ him✨ Reuel✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Aholibamah✨? She✨ had✨ Jeush✨, Jaalam✨, and✨ Korah✨. All✨ three✨ of✨ Esau's✨ sons🫶 were✨ born🫶 in✨ Canaan✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Esau✨ gathered✨ his✨ wives✨, sons🫶, daughters🫶, and✨ everyone💯 in✨ his✨ household✨, along✨ with✨ his✨ livestock🌍, other✨ animals✨, and✨ all✨ he'd✨ gained✨ in✨ Canaan✨. Then✨ he✨ moved✨ away✨ from✨ his✨ brother🫶 Jacob✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "The✨ brothers🫶 had✨ so✨ much✨ livestock🌍 and✨ wealth✨ that✨ the✨ land🌍 where✨ they✨ lived✨ as✨ outsiders✨ couldn't✨ support✨ them✨ both✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "So✨ Esau✨ settled✨ in✨ the✨ mountains🌍 of✨ Seir✨. Esau✨ is✨ Edom✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Here✨ is✨ Esau's✨ family🫶 line✨ as✨ the✨ father🫶 of✨ the✨ Edomites✨ in✨ the✨ mountains🌍 of✨ Seir✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Esau's✨ sons🫶 were✨ Eliphaz✨, born🫶 to✨ his✨ wife🫶 Adah✨, and✨ Reuel✨, born🫶 to✨ his✨ wife🫶 Bashemath✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Eliphaz's✨ sons🫶 were✨ Teman✨, Omar✨, Zepho✨, Gatam✨, and✨ Kenaz✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Timna✨ was✨ the✨ concubine✨ of✨ Esau's✨ son🫶 Eliphaz✨. She✨ gave✨ him✨ Amalek✨. These✨ descendants✨ belonged✨ to✨ Adah's✨ family🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Reuel's✨ sons🫶 were✨ Nahath✨, Zerah✨, Shammah✨, and✨ Mizzah✨. They✨ belonged✨ to✨ the✨ family🫶 of✨ Esau's✨ wife🫶 Bashemath✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Aholibamah✨, Esau's✨ wife🫶, was✨ the✨ daughter🫶 of✨ Anah✨, a✨ daughter🫶 of✨ Zibeon✨. Her✨ sons🫶 with✨ Esau✨ were✨ Jeush✨, Jaalam✨, and✨ Korah✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "These✨ were✨ the✨ chiefs✨ from✨ Esau's✨ sons🫶. Eliphaz✨, Esau's✨ firstborn✨, had✨ chiefs✨ Teman✨, Omar✨, Zepho✨, and✨ Kenaz✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Chiefs✨ Korah✨, Gatam✨, and✨ Amalek✨ belonged✨ to✨ that✨ line✨ too✨. These✨ chiefs✨ came✨ from✨ Eliphaz✨ in✨ Edom✨, from✨ Adah's✨ family🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "From✨ Esau's✨ son🫶 Reuel✨ came✨ chiefs✨ Nahath✨, Zerah✨, Shammah✨, and✨ Mizzah✨. They✨ led✨ Reuel's✨ line✨ in✨ Edom✨, through✨ Esau's✨ wife🫶 Bashemath✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "From✨ Esau's✨ wife🫶 Aholibamah✨ came✨ chiefs✨ Jeush✨, Jaalam✨, and✨ Korah✨. She✨ was✨ Anah's✨ daughter🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "These✨ were✨ Esau's✨ sons🫶 and✨ their✨ chiefs✨. Esau✨ is✨ Edom✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Seir✨ the✨ Horite✨, who✨ lived✨ in✨ that✨ land🌍, had✨ sons🫶 named✨ Lotan✨, Shobal✨, Zibeon✨, and✨ Anah✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "and✨ Dishon✨, Ezer✨, and✨ Dishan✨. They✨ were✨ Horite✨ chiefs✨, descendants✨ of✨ Seir✨ in✨ Edom✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Lotan's✨ kids✨ were✨ Hori✨ and✨ Hemam✨. His✨ sister🫶 was✨ Timna✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Shobal's✨ line✨ includes✨ Alvan✨, Manahath✨, Ebal✨, Shepho✨, and✨ Onam✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Zibeon's✨ children🫶 were✨ Ajah✨ and✨ Anah✨. This✨ Anah✨ found✨ the✨ mules✨ in✨ the✨ wilderness✨ while✨ tending✨ his✨ father🫶 Zibeon's✨ donkeys✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Anah's✨ family🫶 includes✨ Dishon✨ and✨ his✨ daughter🫶 Aholibamah✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Dishon's✨ line✨ runs✨ through✨ Hemdan✨, Eshban✨, Ithran✨, and✨ Cheran✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Ezer's✨ sons🫶? Bilhan✨, Zaavan✨, and✨ Akan✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Dishan's✨ sons🫶? Uz✨ and✨ Aran✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "These✨ were✨ the✨ Horite✨ chiefs✨: Lotan✨, Shobal✨, Zibeon✨, and✨ Anah✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "along✨ with✨ Dishon✨, Ezer✨, and✨ Dishan✨. They✨ were✨ the✨ Horite✨ chiefs✨ in✨ Seir✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Before✨ any✨ king✨ ruled✨ the✨ people✨ of✨ Israel✨, these✨ kings✨ already✨ ruled✨ Edom✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Bela✨, son🫶 of✨ Beor✨, ruled✨ Edom✨. His✨ city🌍 was✨ Dinhabah✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "When✨ Bela✨ died😭, Jobab✨, son🫶 of✨ Zerah✨ from✨ Bozrah✨, took✨ the✨ throne✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "When✨ Jobab✨ died😭, Husham✨ from✨ the✨ land🌍 of✨ Temani✨ took✨ his✨ place✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "When✨ Husham✨ died😭, Hadad✨, son🫶 of✨ Bedad✨, succeeded✨ him✨. Hadad✨ had✨ defeated✨ Midian✨ in✨ the✨ fields🌍 of✨ Moab✨, and✨ his✨ city🌍 was✨ Avith✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "When✨ Hadad✨ died😭, Samlah✨ from✨ Masrekah✨ became✨ king✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "When✨ Samlah✨ died😭, Saul✨ from✨ Rehoboth✨ by✨ the✨ river🌍 became✨ king✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "When✨ Saul✨ died😭, Baalhanan✨, son🫶 of✨ Achbor✨, became✨ king✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 39,
+      "text": "Baalhanan✨, Achbor's✨ son🫶, died😭. Hadar✨ took✨ the✨ throne✨ next✨. His✨ city🌍 was✨ Pau✨. Hadar's✨ wife🫶 Mehetabel✨ was✨ Matred's✨ daughter🫶 and✨ Mezahab's✨ granddaughter✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 40,
+      "text": "Esau's✨ chiefs✨ were✨ listed✨ by✨ family🫶, place✨, and✨ name✨: Timnah✨, Alvah✨, and✨ Jetheth✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 41,
+      "text": "The✨ chief✨ list✨ keeps✨ going✨: Aholibamah✨, Elah✨, and✨ Pinon✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 42,
+      "text": "Also✨ on✨ that✨ list✨: Kenaz✨, Teman✨, and✨ Mibzar✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 43,
+      "text": "and✨ Magdiel✨ and✨ Iram✨. These✨ were✨ Edom's✨ chiefs✨, each✨ in✨ their✨ own✨ place✨ within✨ their✨ land🌍. Esau✨ was✨ the✨ father🫶 of✨ the✨ Edomites✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
