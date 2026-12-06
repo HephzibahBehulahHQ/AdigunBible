@@ -10,7 +10,7 @@
     "englishRecall": 0.96
   },
   "threshold": 0,
-  "draftVerses": 1120,
+  "draftVerses": 1150,
   "englishLikeFlags": [
     {
       "book": "GEN",

@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 38,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "65555425a58961215625d61a8d51cae7de31d3f33b397d7b8bf03b6662aca024",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify Judah/Hirah/Er/Onan/Shelah/Tamar relationships, widow and levirate obligation, Onan’s action, Judah’s pledge, Tamar’s risk, the twins’ birth order and names, Pidgin idiom, emoji context, and rendering. Treat sexual content and threatened execution with gravity.",
+    "Verse 8 levirate wording, verse 14 open place/Enaim, verse 18 bracelets/cords, verse 21 harlot/cult prostitute, and verses 29–30 Pharez/Zarah names need original-language/source meaning review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "For✨ dat✨ time✨, Judah✨ leave✨ him✨ brothers🫶 and✨ go✨ stay✨ near✨ one✨ Adullam✨ man✨ wey✨ dem✨ call✨ Hirah✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "There✨ Judah✨ see👀 di✨ daughter🫶 of✨ one✨ Canaanite✨ man✨ wey✨ name✨ na✨ Shuah✨. E✨ marry✨ her✨ and✨ sleep✨ with✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "She✨ get✨ belle✨ and✨ born🫶 son🫶; Judah✨ name✨ am✨ Er✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "She✨ get✨ belle✨ again✨, born🫶 another✨ son🫶, and✨ she✨ name✨ am✨ Onan✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "She✨ born🫶 third✨ son🫶 and✨ name✨ am✨ Shelah✨. Judah✨ dey✨ Chezib✨ when✨ she✨ born🫶 am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Judah✨ find✨ wife🫶 for✨ him✨ first✨ son🫶 Er✨. Di✨ woman✨ name✨ na✨ Tamar✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "But✨ Er✨, Judah✨ firstborn✨, do✨ evil😭 for✨ di✨ LORD🙏 eye👀, so✨ di✨ LORD🙏 put✨ am✨ to✨ death😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Judah✨ tell✨ Onan✨, \"Marry✨ your✨ brother🫶 widow✨ and✨ sleep✨ with✨ her✨, so✨ she✨ fit✨ born🫶 pikin🫶 wey✨ go✨ carry✨ your✨ brother🫶 name✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Onan✨ know✨ say✨ di✨ pikin🫶 no✨ go✨ count✨ as✨ him✨ own✨. So✨ whenever✨ e✨ sleep✨ with✨ him✨ brother🫶 wife🫶, e✨ release✨ him✨ seed👀 for✨ ground🌍 to✨ avoid✨ giving✨ him✨ brother🫶 pikin🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Wetin✨ Onan✨ do✨ vex✨ di✨ LORD🙏, and✨ di✨ LORD🙏 put✨ am✨ to✨ death😭 too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Judah✨ tell✨ Tamar✨, him✨ daughter-in-law🫶, \"Stay✨ as✨ widow✨ for✨ your✨ papa🫶 house✨ until✨ my✨ son🫶 Shelah✨ grow✨.\" But✨ Judah✨ think✨ say✨ Shelah✨ fit✨ die😭 like✨ him✨ brothers🫶. Tamar✨ go✨ live✨ for✨ her✨ papa🫶 house✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "After✨ many✨ days✨, Judah✨ wife🫶, Shuah✨ daughter🫶, die😭. When✨ Judah✨ don✨ recover✨ from✨ him✨ grief✨, e✨ go✨ Timnath✨ to✨ meet✨ di✨ people✨ shearing✨ him✨ sheep✨, with✨ him✨ friend❤️ Hirah✨ from✨ Adullam✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Somebody✨ tell✨ Tamar✨, \"Your✨ father-in-law🫶 dey✨ go✨ Timnath✨ to✨ shear✨ him✨ sheep✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Tamar✨ remove✨ her✨ widow✨ clothes✨, cover✨ her✨ face✨ with✨ veil✨, wrap✨ herself✨, and✨ sit✨ near✨ di✨ road✨ to✨ Timnath✨. Shelah✨ don✨ grow✨, but✨ Judah✨ no✨ give✨ am✨ to✨ her✨ as✨ husband🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Judah✨ see👀 Tamar✨, but✨ because✨ veil✨ cover✨ her✨ face✨, e✨ think✨ say✨ she✨ be✨ prostitute✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "E✨ turn✨ toward✨ her✨ for✨ roadside✨. \"Abeg✨ let✨ me✨ sleep✨ with✨ you✨,\" e✨ say✨, without✨ knowing✨ say✨ na✨ him✨ daughter-in-law🫶. She✨ ask✨, \"Wetin✨ you✨ go✨ give✨ me✨ for✨ dat✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Judah✨ answer✨, \"I✨ go✨ send✨ young✨ goat✨ from✨ my✨ flock✨.\" She✨ ask✨, \"You✨ fit✨ leave✨ something✨ as✨ security✨ until✨ you✨ send✨ am✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Judah✨ ask✨, \"Wetin✨ I✨ go✨ leave✨?\" Tamar✨ answer✨, \"Your✨ signet✨, your✨ bracelets✨, and✨ di✨ staff✨ for✨ your✨ hand✨.\" E✨ give✨ dem✨ to✨ her✨, sleep✨ with✨ her✨, and✨ she✨ get✨ belle✨ by✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Tamar✨ get✨ up✨ and✨ leave✨. She✨ remove✨ di✨ veil✨ and✨ put✨ her✨ widow✨ clothes✨ back✨ on✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Judah✨ send✨ di✨ young✨ goat✨ through✨ him✨ Adullam✨ friend❤️ to✨ collect✨ him✨ security✨ items✨ from✨ di✨ woman✨. But✨ Hirah✨ no✨ find✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Hirah✨ ask✨ di✨ people✨ there✨, \"Where✨ di✨ prostitute✨ wey✨ sit✨ beside✨ di✨ road✨?\" Dem✨ answer✨, \"No✨ prostitute✨ dey✨ here✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Hirah✨ return✨ tell✨ Judah✨, \"I✨ no✨ find✨ her✨. Di✨ people✨ there✨ even✨ say✨ no✨ prostitute✨ dey✨ dat✨ place✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Judah✨ say✨, \"Make✨ she✨ keep✨ di✨ things✨; I✨ no✨ wan✨ shame✨ fall✨ on✨ us✨. I✨ send✨ di✨ goat✨, but✨ you✨ no✨ find✨ her✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "About✨ three✨ months✨ later✨, somebody✨ tell✨ Judah✨, \"Your✨ daughter-in-law🫶 Tamar✨ don✨ act✨ like✨ prostitute✨, and✨ she✨ get✨ belle✨ from✨ dat✨.\" Judah✨ say✨, \"Bring✨ her✨ out✨ make✨ dem✨ burn🔥 her✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "As✨ dem✨ bring✨ her✨ out✨, Tamar✨ send✨ message✨ to✨ Judah✨: \"Di✨ man✨ wey✨ own✨ dese✨ things✨ na✨ him✨ give✨ me✨ belle✨. Abeg✨ check✨ whose✨ signet✨, bracelets✨, and✨ staff✨ be✨ dis✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Judah✨ recognise✨ dem✨. E✨ say✨, \"She✨ do✨ wetin✨ right✨ pass✨ me✨, because✨ I✨ no✨ give✨ her✨ to✨ my✨ son🫶 Shelah✨.\" After✨ dat✨ e✨ no✨ sleep✨ with✨ her✨ again✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "When✨ Tamar✨ labour✨ start🔥, dem✨ see👀 say✨ twins✨ dey✨ her✨ womb✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "During✨ di✨ birth🫶, one✨ baby✨ put✨ him✨ hand✨ out✨. Di✨ midwife✨ tie✨ red✨ thread✨ around✨ di✨ hand✨ and✨ say✨, \"Dis✨ one✨ come✨ out✨ first✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "But✨ di✨ hand✨ withdraw✨, and✨ him✨ brother🫶 come✨ out✨ first✨. Di✨ midwife✨ say✨, \"How✨ you✨ take✨ break✨ through✨ like✨ dis✨? Dis✨ breach✨ be✨ yours✨!\" So✨ dem✨ name✨ am✨ Pharez✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "After✨ dat✨ di✨ brother🫶 with✨ di✨ red✨ thread✨ on✨ him✨ hand✨ come✨ out✨. Dem✨ name✨ am✨ Zarah✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
