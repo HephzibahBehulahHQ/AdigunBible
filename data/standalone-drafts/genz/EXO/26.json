@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 26,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "2f53b49932fdfa6f4a83357c8e7d71947ece069759c1972429489bcd94d79bb7",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Verify every curtain, loop, clasp, frame, socket, bar, veil, and pillar count and exact dimensions against a reliable source witness.",
+    "Exodus 26:14 outer-skin identity, 26:17 frame-tenon construction, 26:24 corner fastening, and 26:33 veil/clasp placement need original-language and architectural review.",
+    "Review Pidgin idiom, original Gen Z voice without adding claims, emoji context, complete meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Make✨ the✨ tabernacle✨ from✨ ten✨ curtains✨ of✨ finely✨ twisted✨ linen✨ with✨ blue✨, purple✨, and✨ scarlet✨ yarn✨. Have✨ skilled✨ workers✨ weave✨ cherubim✨ into✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Each✨ curtain✨ must✨ be✨ twenty-eight✨ cubits✨ long✨ and✨ four✨ cubits✨ wide✨. Keep✨ all✨ ten✨ the✨ same✨ size✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Join✨ five✨ curtains✨ into✨ one✨ set✨ and✨ the✨ other✨ five✨ into✨ a✨ second✨ set✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Sew✨ blue✨ loops✨ along✨ the✨ outer✨ edge✨ of✨ one✨ curtain✨ in✨ the✨ first✨ set✨. Do✨ the✨ same✨ along✨ the✨ outer✨ edge✨ of✨ the✨ second✨ set✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Put✨ fifty✨ loops✨ on✨ each✨ facing✨ edge✨, lining✨ them✨ up✨ so✨ the✨ sets✨ can✨ connect✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Make✨ fifty✨ gold✨ clasps✨, then✨ clip✨ the✨ curtain✨ sets✨ together✨. The✨ tabernacle✨ will✨ become✨ one✨ whole💯.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Make✨ eleven✨ goat-hair✨ curtains✨ to✨ cover✨ the✨ tabernacle✨ as✨ a✨ tent✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Each✨ of✨ the✨ eleven✨ curtains✨ must✨ be✨ thirty✨ cubits✨ long✨ and✨ four✨ cubits✨ wide✨, all✨ matching✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Join✨ five✨ into✨ one✨ set✨ and✨ six✨ into✨ another✨. Fold✨ the✨ sixth✨ curtain✨ double✨ across✨ the✨ front✨ of✨ the✨ tabernacle✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Put✨ fifty✨ loops✨ on✨ the✨ outer✨ edge✨ of✨ the✨ first✨ set✨ and✨ fifty✨ on✨ the✨ facing✨ edge✨ of✨ the✨ second✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Make✨ fifty✨ bronze✨ clasps✨. Thread✨ them✨ through✨ the✨ loops✨ to✨ join✨ the✨ tent✨ covering✨ into✨ one✨ piece✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Let✨ the✨ spare✨ half-curtain✨ hang✨ down✨ over✨ the✨ back✨ of✨ the✨ tabernacle✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "The✨ extra✨ fabric✨ must✨ hang✨ one✨ cubit✨ over✨ each✨ side✨ of✨ the✨ tabernacle✨ to✨ cover✨ it✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Add✨ a✨ covering✨ of✨ red-dyed✨ ram✨ skins✨ for✨ the✨ tent✨, then✨ an✨ outer✨ covering✨ of✨ durable✨ skins✨ above✨ it✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Make✨ upright✨ frames✨ for✨ the✨ tabernacle✨ from✨ acacia✨ wood✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Each✨ frame✨ should✨ be✨ ten✨ cubits✨ long✨ and✨ one✨ and✨ a✨ half✨ cubits✨ wide✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Give✨ every💯 frame✨ two✨ matching✨ pegs✨ for✨ its✨ bases✨. Use✨ that✨ design✨ for✨ all✨ the✨ tabernacle✨ frames✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Set✨ twenty✨ frames✨ on✨ the✨ tabernacle’s✨ south✨ side✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Those✨ twenty✨ frames✨ need✨ forty✨ silver✨ bases✨, two✨ holding✨ the✨ pegs✨ of✨ each✨ frame✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "The✨ tabernacle’s✨ north✨ side✨ gets✨ another✨ twenty✨ frames✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Give✨ them✨ forty✨ silver✨ bases✨ as✨ well✨, two✨ beneath✨ each✨ frame✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "For✨ the✨ back✨ of✨ the✨ tabernacle✨, facing✨ west✨, make✨ six✨ frames✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Make✨ two✨ additional✨ frames✨ for✨ its✨ two✨ back✨ corners✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Join✨ each✨ corner✨ frame✨ from✨ bottom✨ to✨ top✨, fastening✨ it✨ at✨ the✨ top✨ with✨ one✨ ring✨. Build✨ both✨ corners✨ this✨ way✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "That✨ makes✨ eight✨ frames✨ at✨ the✨ west✨ end✨, with✨ sixteen✨ silver✨ bases✨: two✨ beneath✨ each✨ frame✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Cut✨ acacia✨ wood✨ into✨ crossbars✨: five✨ to✨ brace✨ the✨ frames✨ on✨ one✨ side✨ of✨ the✨ tabernacle✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "five✨ for✨ the✨ frames✨ on✨ the✨ opposite✨ side✨, and✨ five✨ for✨ the✨ frames✨ at✨ the✨ west✨ end✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "The✨ middle✨ crossbar✨ must✨ run✨ through✨ the✨ centre✨ of✨ the✨ frames✨ from✨ one✨ end✨ all✨ the✨ way✨ to✨ the✨ other✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Coat✨ the✨ frames✨ in✨ gold✨. Add✨ gold✨ rings✨ to✨ hold✨ the✨ crossbars✨, and✨ coat✨ the✨ bars✨ in✨ gold✨ too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Set✨ the✨ whole💯 tabernacle✨ up✨ following✨ the✨ design✨ I✨ showed✨ you✨ on✨ the✨ mountain🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Make✨ a✨ veil✨ from✨ blue✨, purple✨, and✨ scarlet✨ yarn✨ with✨ finely✨ twisted✨ linen✨. Weave✨ cherubim✨ into✨ it✨ with✨ skilled✨ work✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Hang✨ it✨ from✨ four✨ acacia✨ pillars✨ coated✨ in✨ gold✨, with✨ gold✨ hooks✨ and✨ four✨ silver✨ bases✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "Hang✨ the✨ veil✨ beneath✨ the✨ clasps✨, then✨ bring✨ the✨ testimony✨ ark🌍 behind✨ it✨. The✨ veil✨ must✨ separate✨ the✨ Holy🕊️ Place✨ from✨ the✨ Most✨ Holy🕊️ Place✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Put✨ the✨ mercy✨ seat🌍 on✨ the✨ testimony✨ ark🌍 inside✨ the✨ Most✨ Holy🕊️ Place✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "Place✨ the✨ table✨ outside✨ the✨ veil✨ on✨ the✨ north✨ side✨. Put✨ the✨ lampstand✨ opposite✨ it✨, on✨ the✨ south✨ side✨ of✨ the✨ tabernacle✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "Make✨ an✨ embroidered✨ entrance✨ curtain✨ for✨ the✨ tent✨ from✨ blue✨, purple✨, and✨ scarlet✨ yarn✨ with✨ finely✨ twisted✨ linen✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "Make✨ five✨ acacia✨ pillars✨ for✨ the✨ entrance✨ curtain✨, coat✨ them✨ in✨ gold✨, add✨ gold✨ hooks✨, and✨ cast✨ five✨ bronze✨ bases✨ for✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
