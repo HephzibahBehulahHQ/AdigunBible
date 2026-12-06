@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 49,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "f3f6880d01218c3d885522a0d38c0efe0fc74864d13cd2dc49f63835dab62eeb",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify every tribal blessing, prophetic image, Judah/Shiloh interpretation, Joseph Shepherd/Rock syntax, Dan and Gad wording, and burial details against reliable source witnesses.",
+    "Review natural voice, word emoji context, poetic register, speaker boundaries, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Jacob✨ call✨ all✨ im✨ sons🫶 come✨ together✨: 'Gather✨ here✨ make✨ I✨ tell✨ una✨ wetin✨ go✨ happen✨ to✨ una✨ for✨ days✨ wey✨ dey✨ come✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "'Sons🫶 of✨ Jacob✨, gather✨ and✨ hear✨ me✨ well✨. Make✨ una✨ listen✨ to✨ Israel✨, una✨ papa🫶.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "'Reuben✨, na✨ you✨ be✨ my✨ first✨ son🫶, my✨ first✨ display✨ of✨ strength✨. You✨ carry✨ firstborn✨ honour✨ and✨ power💯 pass✨ your✨ brothers🫶.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "'But✨ you✨ no✨ steady✨, you✨ dey✨ rush✨ like✨ water🌍, so✨ you✨ no✨ go✨ keep✨ that✨ top✨ place✨. You✨ climb✨ your✨ papa🫶 bed✨ and✨ spoil✨ am✨ when✨ you✨ sleep✨ with✨ my✨ woman✨; na✨ my✨ own✨ bed✨ you✨ enter✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "'Simeon✨ and✨ Levi✨ na✨ brothers🫶, but✨ their✨ weapons✨ na✨ tools✨ for✨ wicked😭 violence✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "'My✨ soul✨, abeg✨ no✨ join✨ their✨ secret✨ plan✨; my✨ honour✨, no✨ follow✨ their✨ gathering✨. Na✨ anger✨ make✨ them✨ kill😭 man✨, and✨ na✨ their✨ stubborn✨ mind✨ make✨ them✨ break✨ down✨ wall✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "'Na✨ curse😭 their✨ wild✨ anger✨ deserve✨, because✨ their✨ rage✨ cruel✨ well-well✨. I✨ go✨ divide✨ them✨ for✨ Jacob✨ and✨ scatter✨ them✨ for✨ Israel✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "'Judah✨, your✨ brothers🫶 go✨ praise✨ you✨. Your✨ hand✨ go✨ hold✨ your✨ enemies✨ by✨ neck✨, and✨ your✨ papa🫶 other✨ children🫶 go✨ bow✨ before✨ you✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "'Judah✨ na✨ young✨ lion✨ wey✨ climb✨ up✨ from✨ im✨ kill😭. My✨ son🫶, you✨ lie✨ down✨ and✨ stretch✨ like✨ lion✨, even✨ full-grown✨ lion✨; who✨ fit✨ wake✨ you✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "'Royal✨ staff✨ no✨ go✨ leave✨ Judah✨, and✨ ruler✨ staff✨ no✨ go✨ leave✨ im✨ line✨, till✨ Shiloh✨ come✨; people✨ go✨ gather✨ to✨ obey✨ am✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "'E✨ go✨ tie✨ im✨ young✨ donkey✨ to✨ vine✨, im✨ donkey✨ colt✨ to✨ better✨ vine✨. E✨ go✨ wash✨ im✨ cloth✨ with✨ wine✨, im✨ robe✨ with✨ grape✨ juice✨ red✨ like✨ blood😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "'Wine✨ go✨ make✨ im✨ eyes👀 red✨, and✨ milk✨ go✨ make✨ im✨ teeth✨ white✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "'Zebulun✨ go✨ live✨ near✨ sea🌍 harbour✨; ships✨ go✨ find✨ safe✨ landing🌍 there✨, and✨ im✨ border✨ go✨ reach✨ Zidon✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "'Issachar✨ na✨ strong💯 donkey✨ wey✨ lie✨ down✨ between✨ two✨ loads✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "'When✨ e✨ see👀 say✨ rest🕊️ sweet✨ and✨ land🌍 pleasant✨, e✨ bend✨ im✨ shoulder✨ carry✨ load✨ and✨ submit✨ to✨ labour✨ for✨ tribute✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "'Dan✨ go✨ judge✨ im✨ people✨ too✨, as✨ one✨ of✨ Israel✨ tribes✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "'Dan✨ go✨ be✨ snake✨ for✨ roadside✨, viper✨ for✨ path✨ wey✨ bite✨ horse✨ heel✨ till✨ rider✨ fall✨ backward✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "'LORD🙏, na✨ your✨ salvation✨ I✨ dey✨ wait✨ for✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "'Gad✨, raiding✨ troop✨ go✨ press✨ you✨ hard✨, but✨ you✨ go✨ turn✨ and✨ strike✨ them✨ from✨ behind✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "'Asher✨ land🌍 go✨ bring✨ rich✨ food✨, and✨ e✨ go✨ provide✨ sweet✨ food✨ fit✨ for✨ kings✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "'Naphtali✨ na✨ female✨ deer✨ wey✨ dem✨ set✨ free✨; e✨ dey✨ bring✨ out✨ beautiful✨ words✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "'Joseph✨ na✨ fruit-bearing✨ branch✨ beside✨ spring✨; im✨ branches✨ climb✨ pass✨ the✨ wall✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "'Archers✨ attack😭 am✨ bitterly✨; dem✨ shoot✨ am✨ and✨ carry✨ hatred✨ for✨ am✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "'But✨ im✨ bow✨ remain✨ strong💯; im✨ hands✨ gain✨ strength✨ from✨ the✨ mighty💯 God🙏 of✨ Jacob✨. From✨ there✨ come✨ Israel✨ Shepherd✨, Israel✨ Rock✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "'Your✨ papa🫶 God🙏 go✨ help✨ you✨. The✨ Almighty✨ go✨ bless🙏 you✨ with✨ gifts✨ from✨ sky🌍 above✨, from✨ deep✨ waters🌍 below✨, and✨ from✨ breast✨ and✨ womb✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "'The✨ blessings🙏 wey✨ your✨ papa🫶 give✨ pass✨ wetin✨ my✨ own✨ ancestors✨ receive✨, dey✨ reach✨ the✨ far✨ edge✨ of✨ everlasting✨ hills✨. Make✨ all✨ these✨ blessings🙏 land🌍 for✨ Joseph✨ head✨, for✨ crown✨ of✨ the✨ one✨ wey✨ dey✨ apart✨ from✨ im✨ brothers🫶.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "'Benjamin✨ na✨ wolf✨ wey✨ dey✨ hunt✨ prey✨. For✨ morning✨ e✨ go✨ devour✨ wetin✨ e✨ catch✨; for✨ evening✨ e✨ go✨ share✨ the✨ spoil✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Na✨ these✨ be✨ the✨ twelve✨ tribes✨ of✨ Israel✨. Their✨ papa🫶 talk✨ these✨ words✨ and✨ bless🙏 each✨ one✨ with✨ the✨ blessing🙏 wey✨ fit✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Then✨ Jacob✨ tell✨ them✨ wetin✨ them✨ must✨ do✨: 'I✨ go✨ soon✨ join✨ my✨ people✨ in✨ death😭. Abeg✨ bury✨ me✨ with✨ my✨ fathers🫶 for✨ the✨ cave✨ inside✨ Ephron✨ the✨ Hittite✨ field🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "'Na✨ the✨ cave✨ for✨ Machpelah✨ field🌍 near✨ Mamre✨, for✨ Canaan✨. Abraham✨ buy✨ that✨ field🌍 and✨ cave✨ from✨ Ephron✨ the✨ Hittite✨ as✨ family🫶 burial✨ place✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "'Na✨ there✨ them✨ bury✨ Abraham✨ and✨ im✨ wife🫶 Sarah✨, Isaac✨ and✨ im✨ wife🫶 Rebekah✨; and✨ na✨ there✨ I✨ bury✨ Leah✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "'Na✨ from✨ Heth✨ children🫶 we✨ buy✨ both✨ that✨ field🌍 and✨ the✨ cave✨ wey✨ dey✨ inside✨ am✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "When✨ Jacob✨ finish✨ the✨ instructions✨ to✨ im✨ sons🫶, e✨ pull✨ im✨ feet✨ back✨ into✨ bed✨, breathe🕊️ im✨ last✨, and✨ join✨ im✨ people✨ in✨ death😭.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

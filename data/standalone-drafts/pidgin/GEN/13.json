@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 13,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "6388b1f8bf08eab2fcc49fbff662bb13d147ec1c69bac22f9b12b8c1a4a92ab5",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Original wording drafted against the local Scripture source. Independent meaning, voice, idiom, emoji context, and rendering review remains pending.",
+    "Automatic context-based palette markers refreshed without changing verse words; every emoji still needs independent editorial review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Abram✨ comot✨ Egypt✨ go✨ southern✨ region✨, with✨ im✨ wife🫶, Lot✨, and✨ everything💯 wey✨ e✨ own✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Abram✨ don✨ rich✨ well-well✨: im✨ get✨ plenty💯 livestock🌍, silver✨, and✨ gold✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "E✨ waka✨ stage✨ by✨ stage✨ from✨ south✨ reach✨ Bethel✨, back✨ to✨ di✨ place✨ between✨ Bethel✨ and✨ Hai✨ where✨ e✨ first✨ pitch✨ im✨ tent✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Abram✨ return✨ to✨ di✨ altar🙏 wey✨ e✨ first✨ build✨ there✨; for✨ dat✨ place✨, e✨ call✨ on✨ di✨ LORD🙏 name✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Lot✨ wey✨ dey✨ follow✨ Abram✨ get✨ im✨ own✨ flocks✨, herds✨, and✨ tents✨ too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Their✨ property✨ too✨ much✨; di✨ land🌍 no✨ fit✨ carry✨ both✨ of✨ dem✨ living✨ together✨. Dem✨ no✨ fit✨ stay✨ for✨ one✨ place✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Fight😭 start🔥 between✨ Abram✨ herdsmen✨ and✨ Lot✨ herdsmen✨. Canaanite✨ and✨ Perizzite✨ people✨ still✨ dey✨ live✨ for✨ dat✨ land🌍 then✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Abram✨ tell✨ Lot✨, 'Abeg✨ make✨ fight😭 no✨ dey✨ between✨ me✨ and✨ you✨, or✨ between✨ my✨ herdsmen✨ and✨ your✨ own✨. We✨ be✨ family🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "See👀 all✨ di✨ land🌍 before✨ you✨. Abeg✨ make✨ we✨ go✨ separate✨ ways✨: if✨ you✨ choose✨ left✨, I✨ go✨ right✨; if✨ you✨ choose✨ right✨, I✨ go✨ left✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Lot✨ raise✨ im✨ eyes👀 see👀 whole💯 Jordan✨ plain🌍, water🌍 plenty💯 everywhere💯. Dis✨ na✨ before✨ di✨ LORD🙏 destroy😭 Sodom✨ and✨ Gomorrah✨; toward✨ Zoar✨, di✨ land🌍 be✨ like✨ di✨ LORD🙏 garden🌍, like✨ Egypt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Lot✨ choose✨ all✨ Jordan✨ plain🌍 for✨ himself✨ and✨ waka✨ go✨ east✨. Na✨ so✨ dem✨ separate✨ from✨ each✨ other✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Abram✨ stay✨ for✨ Canaan✨. Lot✨ settle✨ for✨ cities✨ of✨ di✨ plain🌍 and✨ pitch✨ im✨ tent✨ toward✨ Sodom✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "But✨ Sodom✨ people✨ wicked😭 well-well✨, dem✨ sin😭 badly✨ before✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "After✨ Lot✨ don✨ separate✨ from✨ Abram✨, di✨ LORD🙏 tell✨ Abram✨, 'Look👀 up✨ from✨ where✨ you✨ stand✨. Look👀 north✨, south✨, east✨, and✨ west✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "All✨ di✨ land🌍 wey✨ you✨ fit✨ see👀, I✨ go✨ give✨ am✨ to✨ you✨ and✨ your✨ descendants✨ forever💯.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "I✨ go✨ make✨ your✨ descendants✨ plenty💯 like✨ dust✨ for✨ earth🌍. If✨ person✨ fit✨ count✨ earth🌍 dust✨, den✨ e✨ go✨ fit✨ count✨ your✨ descendants✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Stand✨ up✨, waka✨ through✨ di✨ land🌍 from✨ one✨ end✨ to✨ another✨, across✨ all✨ im✨ width✨. I✨ go✨ give✨ am✨ to✨ you✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Abram✨ move✨ im✨ tent✨, come✨ settle✨ for✨ Mamre✨ plain🌍 for✨ Hebron✨, and✨ build✨ altar🙏 for✨ di✨ LORD🙏 there✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 49,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "f3f6880d01218c3d885522a0d38c0efe0fc74864d13cd2dc49f63835dab62eeb",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify every tribal blessing, prophetic image, Judah/Shiloh interpretation, Joseph Shepherd/Rock syntax, Dan and Gad wording, and burial details against reliable source witnesses.",
+    "Review natural voice, word emoji context, poetic register, speaker boundaries, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Jacob✨ called✨ all✨ his✨ sons🫶 in✨: 'Come✨ close✨, all✨ of✨ you✨. I✨ need✨ to✨ tell✨ you✨ what✨ is✨ coming✨ for✨ you✨ in✨ the✨ days✨ ahead✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "'Sons🫶 of✨ Jacob✨, get✨ together✨ and✨ really✨ listen✨. Hear✨ Israel✨, your✨ father🫶, out✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "'Reuben✨, you✨ are✨ my✨ firstborn✨, my✨ strength✨ showing✨ up✨ first✨. The✨ firstborn✨ honour✨ and✨ the✨ highest✨ power💯 were✨ yours✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "'But✨ you✨ are✨ restless🕊️ like✨ rushing✨ water🌍; that✨ top✨ place✨ will✨ not✨ stay✨ yours✨. You✨ got✨ into✨ your✨ father's🫶 bed✨ and✨ defiled✨ it✨ by✨ sleeping✨ with✨ my✨ woman✨. My✨ own✨ bed✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "'Simeon✨ and✨ Levi✨ are✨ brothers🫶, and✨ the✨ weapons✨ they✨ carry✨ bring✨ brutal✨ violence✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "'My✨ soul✨, stay✨ out✨ of✨ their✨ hidden✨ plans✨; my✨ honour✨, have✨ no✨ part✨ in✨ their✨ crowd✨. Their✨ anger✨ killed😭 a✨ man✨, and✨ their✨ stubborn✨ will✨ tore✨ down✨ a✨ wall✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "'Their✨ anger✨ was✨ fierce✨, their✨ rage✨ cruel✨; let✨ that✨ anger✨ be✨ cursed😭. I✨ will✨ break✨ up✨ their✨ place✨ in✨ Jacob✨ and✨ scatter✨ them✨ through✨ Israel✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "'Judah✨, your✨ brothers🫶 will✨ praise✨ you✨. Your✨ hand✨ will✨ grip✨ your✨ enemies✨ by✨ the✨ neck✨, and✨ your✨ father's🫶 other✨ children🫶 will✨ bow✨ to✨ you✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "'Judah✨ is✨ a✨ young✨ lion✨ coming✨ up✨ from✨ his✨ prey✨. My✨ son🫶, he✨ crouches✨ and✨ settles✨ like✨ a✨ lion✨ in✨ full✨ strength✨. Who✨ would✨ dare✨ wake✨ him✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "'Judah✨ will✨ hold✨ the✨ royal✨ staff✨, and✨ rulers✨ will✨ keep✨ rising✨ from✨ his✨ line✨ until✨ Shiloh✨ comes✨. The✨ peoples✨ will✨ gather✨ to✨ him✨ in✨ obedience✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "'He✨ ties✨ his✨ young✨ donkey✨ to✨ a✨ vine✨, his✨ colt✨ to✨ a✨ choice✨ vine✨. He✨ washes✨ his✨ clothes✨ in✨ wine✨, his✨ robes✨ in✨ grape✨ juice✨ red✨ as✨ blood😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "'Wine✨ reddens✨ his✨ eyes👀, and✨ milk✨ whitens✨ his✨ teeth✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "'Zebulun✨ will✨ live✨ by✨ the✨ sea🌍 where✨ ships✨ can✨ find✨ a✨ harbour✨; his✨ border✨ will✨ reach✨ toward✨ Zidon✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "'Issachar✨ is✨ a✨ strong💯 donkey✨ lying✨ down✨ between✨ two✨ heavy✨ loads✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "'He✨ sees👀 how✨ good✨ rest🕊️ feels✨ and✨ how✨ lovely❤️ the✨ land🌍 is✨, then✨ lowers✨ his✨ shoulder✨ under✨ the✨ load✨ and✨ works✨ to✨ pay✨ tribute✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "'Dan✨ will✨ judge✨ his✨ own✨ people✨ too✨, one✨ tribe✨ standing✨ among✨ the✨ tribes✨ of✨ Israel✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "'Dan✨ will✨ strike✨ like✨ a✨ snake✨ beside✨ the✨ road✨, a✨ viper✨ on✨ the✨ path✨ biting✨ a✨ horse's✨ heels✨ so✨ the✨ rider✨ drops✨ backward✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "'LORD🙏, I✨ keep✨ waiting✨ for✨ the✨ rescue✨ only✨ you✨ can✨ bring✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "'Gad✨ will✨ get✨ hit✨ by✨ a✨ raiding✨ band✨, but✨ he✨ will✨ turn✨ and✨ strike✨ them✨ from✨ behind✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "'Asher✨ will✨ have✨ rich✨ food✨ to✨ share✨, the✨ kind✨ of✨ fine✨ meals✨ kings✨ enjoy✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "'Naphtali✨ is✨ a✨ doe✨ running✨ free✨, speaking✨ words✨ that✨ are✨ beautiful✨ to✨ hear✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "'Joseph✨ is✨ a✨ branch✨ loaded✨ with✨ fruit✨ beside✨ a✨ spring✨, with✨ branches✨ reaching✨ over✨ the✨ wall✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "'Archers✨ came✨ at✨ him✨ hard✨, shot✨ at✨ him✨, and✨ hated✨ him✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "'Yet✨ his✨ bow✨ held✨ firm✨, and✨ his✨ arms✨ drew✨ strength✨ from✨ the✨ mighty💯 God🙏 of✨ Jacob✨. From✨ him✨ comes✨ Israel's✨ Shepherd✨, Israel's✨ Rock✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "'Your✨ father's🫶 God🙏 will✨ help✨ you✨; the✨ Almighty✨ will✨ bless🙏 you✨ with✨ heaven's🌍 gifts✨ above✨, the✨ deep's✨ gifts✨ below✨, and✨ blessings🙏 of✨ breast✨ and✨ womb✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "'The✨ blessings🙏 your✨ father🫶 gives✨ reach✨ further✨ than✨ my✨ ancestors✨' blessings🙏, all✨ the✨ way✨ to✨ the✨ far✨ edge✨ of✨ the✨ everlasting✨ hills✨. Let✨ them✨ land🌍 on✨ Joseph's✨ head✨, on✨ the✨ crown✨ of✨ the✨ brother🫶 set✨ apart✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "'Benjamin✨ is✨ a✨ wolf✨ hunting✨ for✨ food✨. He✨ devours✨ prey✨ in✨ the✨ morning✨ and✨ shares✨ the✨ spoils✨ at✨ night✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "These✨ were✨ all✨ twelve✨ tribes✨ of✨ Israel✨. Their✨ father🫶 spoke✨ those✨ words✨ over✨ them✨ and✨ blessed🙏 each✨ with✨ the✨ blessing🙏 meant✨ for✨ that✨ one✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Then✨ he✨ gave✨ them✨ this✨ charge✨: 'I✨ am✨ about✨ to✨ join✨ my✨ people✨ in✨ death😭. Bury✨ me✨ beside✨ my✨ fathers🫶, in✨ the✨ cave✨ on✨ Ephron✨ the✨ Hittite's✨ field🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "'It✨ is✨ the✨ cave✨ in✨ the✨ Machpelah✨ field🌍 facing✨ Mamre✨ in✨ Canaan✨. Abraham✨ bought✨ the✨ field🌍 and✨ cave✨ from✨ Ephron✨ the✨ Hittite✨ as✨ a✨ burial✨ place✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "'Abraham✨ and✨ Sarah✨ were✨ buried✨ there✨, and✨ so✨ were✨ Isaac✨ and✨ Rebekah✨. I✨ buried✨ Leah✨ there✨ too✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "'The✨ field🌍 and✨ its✨ cave✨ were✨ purchased✨ from✨ the✨ people✨ of✨ Heth✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "Once✨ Jacob✨ finished✨ giving✨ his✨ sons🫶 these✨ instructions✨, he✨ pulled✨ his✨ feet✨ back✨ onto✨ the✨ bed✨, breathed🕊️ his✨ last✨, and✨ joined✨ his✨ people✨ in✨ death😭.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

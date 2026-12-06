@@ -16,6 +16,11 @@ ROOT = Path(__file__).resolve().parents[1]
 GLOSSES = ROOT / 'data/base/adigunbible_glosses.json'
 DRAFTS = ROOT / 'data/standalone-drafts/pidgin'
 OUTPUT = ROOT / 'data/standalone-voice-audits/pidgin.json'
+
+
+def gloss_source_sha256(data):
+    """Hash the tracked glossary consistently after Windows or Linux checkout."""
+    return hashlib.sha256(data.replace(b'\r\n', b'\n')).hexdigest()
 WORD = re.compile(r"[a-z]+(?:['’][a-z]+)?", re.IGNORECASE)
 PALETTE = ('❤️', '🙏', '✨', '🔥', '🫶', '🌍', '😭', '👀', '💯', '🕊️')
 
@@ -119,7 +124,7 @@ def main(argv=None):
     total, flags = audit_drafts(DRAFTS, weights, args.book.upper() if args.book else None, args.chapter)
     report = {'schemaVersion': 1, 'reviewStatus': 'voice-triage-only',
               'model': 'paired-gloss-naive-bayes-v1',
-              'glossesSha256': hashlib.sha256(gloss_bytes).hexdigest(),
+              'glossesSha256': gloss_source_sha256(gloss_bytes),
               'trainingPairs': len(train), 'holdoutPairs': len(test),
               'holdoutMetrics': metrics, 'threshold': 0,
               'draftVerses': total, 'englishLikeFlags': flags,

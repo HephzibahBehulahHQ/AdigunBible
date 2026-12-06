@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 4,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "3435efbbd3d5744d404dfa1337b435645d368db58efa23e673c0acd6c713f53f",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check priest, whole congregation, ruler, and ordinary-person cases separately, including the correct animal, blood placement, fat disposal, and forgiveness claims.",
+    "Leviticus 4:3 priest bringing guilt on people, 4:11–12 whole-bull disposal, and 4:31 aroma require independent meaning review.",
+    "Check Pidgin idiom, fresh reverent Gen Z voice, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 spoke✨ to✨ Moses✨. He✨ said✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Tell✨ Israel's✨ people✨: if✨ someone✨ breaks✨ one✨ of✨ the✨ LORD's🙏 commands✨ without✨ realizing✨ it✨, doing✨ what✨ he✨ forbids✨, that✨ person✨ has✨ sinned😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "If✨ the✨ anointed✨ priest🙏 sins😭 and✨ brings✨ guilt✨ on✨ the✨ people✨, he✨ must✨ bring✨ the✨ LORD🙏 a✨ young✨ bull✨ without✨ defect✨ as✨ a✨ sin😭 offering✨ for✨ his✨ own✨ sin😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Bring✨ that✨ bull✨ to✨ the✨ meeting✨ tent✨ entrance✨ before✨ the✨ LORD🙏. He✨ lays✨ his✨ hand✨ on✨ its✨ head✨ and✨ slaughters😭 it✨ there✨ before✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "The✨ anointed✨ priest🙏 takes✨ some✨ of✨ the✨ bull's✨ blood😭 into✨ the✨ meeting✨ tent✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "He✨ dips✨ his✨ finger✨ in✨ the✨ blood😭 and✨ sprinkles✨ it✨ seven✨ times✨ before✨ the✨ LORD🙏, in✨ front✨ of✨ the✨ sanctuary✨ curtain✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Some✨ blood😭 goes✨ on✨ the✨ horns✨ of✨ the✨ fragrant-incense✨ altar🙏 before✨ the✨ LORD🙏 inside✨ the✨ meeting✨ tent✨. The✨ rest🕊️ goes✨ at✨ the✨ base✨ of✨ the✨ burnt-offering🔥 altar🙏 by✨ the✨ entrance✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "He✨ removes✨ all✨ the✨ sin-offering✨ bull's✨ fat✨: what✨ covers✨ the✨ inner✨ organs✨ and✨ all✨ the✨ fat✨ on✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Both✨ kidneys✨ come✨ out✨ with✨ their✨ fat✨ near✨ the✨ loins✨, along✨ with✨ the✨ fatty✨ covering✨ over✨ the✨ liver✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "These✨ are✨ the✨ same✨ parts✨ taken✨ from✨ a✨ peace-offering🕊️ bull✨. The✨ priest🙏 burns🔥 them✨ on✨ the✨ burnt-offering🔥 altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "The✨ skin✨ and✨ all✨ the✨ flesh✨ stay✨ with✨ the✨ bull✨, including✨ its✨ head✨, legs✨, inner✨ organs✨, and✨ dung✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "The✨ whole💯 bull✨ goes✨ outside✨ the✨ camp✨ to✨ a✨ clean✨ place✨ where✨ ashes✨ are✨ poured✨ out✨. There✨ he✨ burns🔥 it✨ on✨ a✨ wood✨ fire🔥.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Suppose✨ all✨ Israel's✨ community✨ breaks✨ a✨ forbidden✨ command✨ without✨ realizing✨ it✨ and✨ the✨ assembly✨ does✨ not✨ see👀 what✨ happened✨. They✨ still✨ carry✨ guilt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "When✨ the✨ community✨ learns✨ of✨ its✨ sin😭, they✨ bring✨ a✨ young✨ bull✨ as✨ a✨ sin😭 offering✨ before✨ the✨ meeting✨ tent✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "The✨ community✨ elders✨ lay✨ their✨ hands✨ on✨ the✨ bull's✨ head✨ before✨ the✨ LORD🙏. Then✨ the✨ bull✨ is✨ slaughtered😭 there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "The✨ anointed✨ priest🙏 carries✨ some✨ of✨ its✨ blood😭 into✨ the✨ meeting✨ tent✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "He✨ dips✨ a✨ finger✨ in✨ the✨ blood😭 and✨ sprinkles✨ it✨ seven✨ times✨ before✨ the✨ LORD🙏, in✨ front✨ of✨ the✨ curtain✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "He✨ puts✨ blood😭 on✨ the✨ horns✨ of✨ the✨ altar🙏 before✨ the✨ LORD🙏 inside✨ the✨ meeting✨ tent✨. The✨ rest🕊️ goes✨ at✨ the✨ base✨ of✨ the✨ burnt-offering🔥 altar🙏 by✨ the✨ entrance✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "He✨ removes✨ all✨ the✨ bull's✨ fat✨ and✨ burns🔥 it✨ on✨ the✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "He✨ treats✨ this✨ bull✨ just✨ like✨ the✨ first✨ sin-offering✨ bull✨. The✨ priest🙏 makes✨ atonement✨ for✨ the✨ people✨, and✨ they✨ are✨ forgiven✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "He✨ takes✨ the✨ bull✨ outside✨ the✨ camp✨ and✨ burns🔥 it✨ as✨ he✨ burned🔥 the✨ first✨ one✨. This✨ is✨ the✨ community's✨ sin😭 offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "If✨ a✨ ruler✨ breaks✨ one✨ of✨ the✨ LORD🙏 his✨ God's🙏 commands✨ without✨ realizing✨ it✨, doing✨ what✨ is✨ forbidden✨, he✨ is✨ guilty✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "When✨ he✨ becomes✨ aware✨ of✨ his✨ sin😭, he✨ brings✨ a✨ young✨ male✨ goat✨ without✨ defect✨ as✨ his✨ offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "He✨ lays✨ his✨ hand✨ on✨ the✨ goat's✨ head✨ and✨ slaughters😭 it✨ where✨ burnt🔥 offerings✨ are✨ slaughtered😭 before✨ the✨ LORD🙏. This✨ is✨ a✨ sin😭 offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "With✨ his✨ finger✨, the✨ priest🙏 puts✨ some✨ blood😭 on✨ the✨ burnt-offering🔥 altar's🙏 horns✨. The✨ rest🕊️ he✨ pours✨ at✨ its✨ base✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "He✨ burns🔥 all✨ the✨ fat✨ as✨ with✨ a✨ peace🕊️ offering✨. The✨ priest🙏 makes✨ atonement✨ for✨ the✨ ruler's✨ sin😭, and✨ he✨ is✨ forgiven✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "If✨ an✨ ordinary✨ person✨ breaks✨ one✨ of✨ the✨ LORD's🙏 commands✨ without✨ realizing✨ it✨, doing✨ what✨ is✨ forbidden✨, that✨ person✨ is✨ guilty✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "When✨ the✨ person✨ learns✨ of✨ the✨ sin😭, they✨ bring✨ a✨ young✨ female✨ goat✨ without✨ defect✨ for✨ it✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "They✨ lay✨ a✨ hand✨ on✨ the✨ sin😭 offering's✨ head✨ and✨ slaughter😭 it✨ where✨ burnt🔥 offerings✨ are✨ slaughtered😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "With✨ his✨ finger✨, the✨ priest🙏 puts✨ some✨ blood😭 on✨ the✨ burnt-offering🔥 altar's🙏 horns✨. All✨ the✨ rest🕊️ goes✨ at✨ its✨ base✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "He✨ removes✨ all✨ the✨ fat✨ as✨ with✨ a✨ peace🕊️ offering✨, then✨ burns🔥 it✨ on✨ the✨ altar🙏 as✨ a✨ pleasing✨ aroma✨ to✨ the✨ LORD🙏. The✨ priest🙏 makes✨ atonement✨, and✨ the✨ person✨ is✨ forgiven✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "If✨ the✨ person✨ chooses✨ a✨ lamb✨ for✨ the✨ sin😭 offering✨, it✨ must✨ be✨ a✨ female✨ without✨ defect✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "They✨ lay✨ a✨ hand✨ on✨ its✨ head✨ and✨ slaughter😭 it✨ as✨ a✨ sin😭 offering✨ where✨ burnt🔥 offerings✨ are✨ slaughtered😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "With✨ his✨ finger✨, the✨ priest🙏 puts✨ some✨ blood😭 on✨ the✨ burnt-offering🔥 altar's🙏 horns✨. He✨ pours✨ all✨ the✨ rest🕊️ at✨ the✨ altar's🙏 base✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "He✨ removes✨ all✨ the✨ fat✨ as✨ he✨ would✨ from✨ a✨ peace-offering🕊️ lamb✨, then✨ burns🔥 it✨ on✨ the✨ altar🙏 among✨ the✨ LORD's🙏 fire🔥 offerings✨. The✨ priest🙏 makes✨ atonement✨ for✨ the✨ sin😭, and✨ the✨ person✨ is✨ forgiven✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

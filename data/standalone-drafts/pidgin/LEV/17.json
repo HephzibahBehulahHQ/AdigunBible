@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 17,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "e15b2d36a30322352dac39f38d957c98f367097e27f4e13cb7dd576c74c9301f",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check slaughter/centralized offering rule, bloodguilt and cut-off consequence, field offerings, goat-demon warning, blood/atonement theology, hunting, and washing.",
+    "Leviticus 17:3–4 scope of slaughter rule, 17:7 goat demons/idolatry metaphor, 17:11 life/atonement wording, and 17:16 guilt need independent theological/source review.",
+    "Check Pidgin idiom, fresh reverent Gen Z voice, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Di✨ LORD🙏 speak✨ to✨ Moses✨, say✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Tell✨ Aaron✨, e✨ sons🫶, and✨ all✨ Israel✨ people✨: Dis✨ na✨ di✨ LORD🙏 command✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "If✨ Israel✨ person✨ slaughter😭 cow✨, sheep✨, or✨ goat✨, whether✨ inside✨ di✨ camp✨ or✨ outside✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "but✨ e✨ no✨ bring✨ am✨ to✨ di✨ meeting✨ tent✨ entrance✨ to✨ present✨ am✨ as✨ offering✨ before✨ di✨ LORD🙏, di✨ person✨ carry✨ bloodguilt😭. E✨ don✨ shed✨ blood😭 and✨ must✨ be✨ cut✨ off✨ from✨ e✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Dis✨ rule✨ go✨ make✨ Israel✨ people✨ bring✨ di✨ sacrifices✨ wey✨ dem✨ dey✨ offer✨ for✨ open✨ field🌍 to✨ di✨ LORD🙏 for✨ di✨ meeting✨ tent✨ entrance✨, give✨ dem✨ to✨ di✨ priest🙏 as✨ peace🕊️ offerings✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Di✨ priest🙏 go✨ sprinkle✨ di✨ blood😭 for✨ di✨ LORD🙏 altar🙏 by✨ di✨ meeting✨ tent✨ entrance✨ and✨ burn🔥 di✨ fat✨ as✨ pleasing✨ aroma✨ to✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Dem✨ must✨ no✨ offer✨ sacrifices✨ again✨ to✨ goat✨ demons✨ wey✨ dem✨ don✨ follow✨ as✨ false✨ gods🙏. Dis✨ rule✨ go✨ remain✨ through✨ dia✨ generations✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Tell✨ dem✨ too✨: If✨ Israel✨ person✨ or✨ stranger✨ wey✨ dey✨ live✨ among✨ una✨ bring✨ burnt🔥 offering✨ or✨ sacrifice✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "but✨ e✨ no✨ bring✨ am✨ to✨ di✨ meeting✨ tent✨ entrance✨ to✨ offer✨ am✨ to✨ di✨ LORD🙏, dat✨ person✨ must✨ be✨ cut✨ off✨ from✨ e✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "If✨ Israel✨ person✨ or✨ stranger✨ wey✨ dey✨ live✨ among✨ una✨ eat✨ any✨ blood😭, I✨ go✨ set✨ my✨ face✨ against✨ dat✨ person✨ and✨ cut✨ am✨ off✨ from✨ e✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Because✨ life✨ of✨ di✨ body✨ dey✨ inside✨ di✨ blood😭. I✨ give✨ una✨ di✨ blood😭 for✨ di✨ altar🙏 to✨ make✨ atonement✨ for✨ una✨ lives✨; na✨ di✨ blood😭 dey✨ make✨ atonement✨ for✨ life✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Na✨ why✨ I✨ tell✨ Israel✨ people✨: None✨ of✨ una✨, or✨ any✨ stranger✨ wey✨ dey✨ live✨ among✨ una✨, fit✨ eat✨ blood😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "If✨ Israel✨ person✨ or✨ stranger✨ wey✨ dey✨ live✨ among✨ una✨ hunt✨ edible✨ animal✨ or✨ bird✨, e✨ must✨ pour✨ di✨ blood😭 out✨ and✨ cover✨ am✨ with✨ soil✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Blood😭 carry✨ di✨ life✨ of✨ every💯 body✨. Na✨ why✨ I✨ tell✨ Israel✨ people✨: No✨ eat✨ blood😭 from✨ any✨ creature✨. Anybody✨ wey✨ eat✨ am✨ must✨ be✨ cut✨ off✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "If✨ anybody✨, native✨ or✨ stranger✨, eat✨ animal✨ wey✨ die😭 by✨ itself✨ or✨ wey✨ wild✨ beast✨ tear✨, e✨ must✨ wash✨ e✨ clothes✨, bathe✨ with✨ water🌍, and✨ stay✨ unclean✨ till✨ evening✨; then✨ e✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "If✨ e✨ no✨ wash✨ e✨ clothes✨ or✨ bathe✨ e✨ body✨, e✨ go✨ carry✨ di✨ guilt✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

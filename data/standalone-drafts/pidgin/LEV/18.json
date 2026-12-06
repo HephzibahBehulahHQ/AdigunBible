@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 18,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "aba9e2394fbefca9c4af4c34a9a4df9f12d71b8cb4f9ffbf275cb8308efaeb80",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check divine speech, Egypt/Canaan contrast, each distinct kinship prohibition, wife-sister timing, menstruation, adultery, Molech, same-sex act, bestiality, land judgment, and cut-off consequence.",
+    "Leviticus 18:7 father/mother nakedness, 18:10 own nakedness idiom, 18:18 rivalry, 18:21 Molech fire rite, and 18:22–23 sensitive wording need independent source/theological review without adding claims about people.",
+    "Check Pidgin idiom, fresh reverent Gen Z voice without mockery, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Di✨ LORD🙏 speak✨ to✨ Moses✨, say✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Tell✨ Israel✨ people✨: I✨ be✨ di✨ LORD🙏 una✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "No✨ follow✨ di✨ ways✨ of✨ Egypt✨ where✨ una✨ bin✨ live✨, and✨ no✨ copy✨ di✨ ways✨ of✨ Canaan✨ where✨ I✨ dey✨ take✨ una✨ go✨. No✨ live✨ by✨ dia✨ customs✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Do✨ wetin✨ I✨ judge✨ right✨, keep✨ my✨ rules✨, and✨ walk✨ by✨ dem✨. I✨ be✨ di✨ LORD🙏 una✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Keep✨ my✨ laws✨ and✨ judgments✨. Person✨ wey✨ obey✨ dem✨ go✨ live✨ by✨ dem✨. I✨ be✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "None✨ of✨ una✨ must✨ approach✨ close✨ family🫶 member✨ for✨ sexual✨ relations✨. I✨ be✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "No✨ expose✨ your✨ papa🫶 or✨ mama✨ nakedness✨. Na✨ your✨ mama✨; no✨ sleep✨ with✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "No✨ sleep✨ with✨ your✨ papa🫶 wife🫶. Dat✨ shame✨ concern✨ your✨ papa🫶 too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "No✨ sleep✨ with✨ your✨ sister🫶, whether✨ na✨ your✨ father🫶 daughter🫶 or✨ your✨ mother🫶 daughter🫶, born🫶 for✨ home✨ or✨ outside✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "No✨ sleep✨ with✨ your✨ son🫶 daughter🫶 or✨ your✨ daughter🫶 daughter🫶. Dia✨ nakedness✨ concern✨ your✨ own✨ family🫶 body✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "No✨ sleep✨ with✨ di✨ daughter🫶 your✨ father🫶 get✨ with✨ e✨ wife🫶. She✨ be✨ your✨ sister🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "No✨ sleep✨ with✨ your✨ papa🫶 sister🫶. She✨ be✨ your✨ papa🫶 close✨ relative✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "No✨ sleep✨ with✨ your✨ mama✨ sister🫶. She✨ be✨ your✨ mama✨ close✨ relative✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "No✨ violate✨ your✨ father🫶 brother🫶 by✨ sleeping✨ with✨ e✨ wife🫶. She✨ be✨ your✨ aunt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "No✨ sleep✨ with✨ your✨ daughter-in-law🫶. She✨ be✨ your✨ son🫶 wife🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "No✨ sleep✨ with✨ your✨ brother🫶 wife🫶. Dat✨ shame✨ concern✨ your✨ brother🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "No✨ sleep✨ with✨ woman✨ and✨ her✨ daughter🫶. No✨ take✨ her✨ son🫶 daughter🫶 or✨ daughter🫶 daughter🫶 for✨ sex✨ either✨; dem✨ close✨ family🫶 to✨ her✨. Na✨ wickedness😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "No✨ marry✨ your✨ wife🫶 sister🫶 as✨ rival✨ while✨ your✨ wife🫶 still✨ dey✨ alive✨, to✨ vex✨ her✨ and✨ sleep✨ with✨ both✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "No✨ sleep✨ with✨ woman✨ during✨ her✨ monthly✨ bleeding✨, while✨ she✨ ritually✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "No✨ sleep✨ with✨ your✨ neighbor✨ wife🫶 and✨ make✨ yourself✨ unclean✨ with✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "No✨ give✨ any✨ of✨ your✨ children🫶 pass✨ through✨ fire🔥 to✨ Molech✨. No✨ disgrace✨ di✨ name✨ of✨ your✨ God🙏. I✨ be✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Man✨ no✨ suppose✨ lie✨ with✨ man✨ as✨ e✨ lie✨ with✨ woman✨; dis✨ na✨ detestable✨ act✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "No✨ have✨ sex✨ with✨ any✨ animal✨ and✨ make✨ yourself✨ unclean✨. Woman✨ too✨ no✨ suppose✨ present✨ herself✨ to✨ animal✨ for✨ sex✨; na✨ perversion✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "No✨ make✨ unaself✨ unclean✨ with✨ any✨ of✨ dis✨ acts✨. Na✨ through✨ dem✨ di✨ nations✨ wey✨ I✨ dey✨ drive✨ out✨ become✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Di✨ land🌍 too✨ don✨ become✨ unclean✨. So✨ I✨ dey✨ judge✨ e✨ wrongdoing✨, and✨ di✨ land🌍 dey✨ vomit✨ e✨ people✨ commot✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Una✨ must✨ keep✨ my✨ laws✨ and✨ judgments✨. Nobody✨ among✨ una✨, native✨ or✨ stranger✨ wey✨ live✨ with✨ una✨, fit✨ do✨ any✨ of✨ dis✨ detestable✨ acts✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Di✨ people✨ wey✨ live✨ for✨ di✨ land🌍 before✨ una✨ do✨ all✨ dis✨ acts✨, and✨ dem✨ make✨ di✨ land🌍 unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "No✨ let✨ di✨ land🌍 vomit✨ una✨ commot✨ because✨ una✨ make✨ am✨ unclean✨, like✨ e✨ vomit✨ di✨ nations✨ before✨ una✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Anybody✨ wey✨ do✨ any✨ of✨ dis✨ detestable✨ acts✨ must✨ be✨ cut✨ off✨ from✨ e✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Keep✨ my✨ command✨. No✨ copy✨ di✨ detestable✨ customs✨ of✨ di✨ people✨ before✨ una✨, and✨ no✨ make✨ unaself✨ unclean✨ with✨ dem✨. I✨ be✨ di✨ LORD🙏 una✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

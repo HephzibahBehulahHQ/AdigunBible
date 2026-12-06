@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 25,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "86090390360ec9839d4560d08dc9b67a90a1299de882aef89d0a650efc8745c0",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify every family name, Abraham/Ishmael/Isaac ages, burial, twelve princes, territory, the twins’ prophecy and birth, birthright exchange, voice, emoji context, and rendering.",
+    "Verse 27 plain/quiet characterization and verse 18 Ishmael family territory require meaning review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Abraham✨ took✨ another✨ wife🫶, Keturah✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "She✨ bore✨ him✨ Zimran✨, Jokshan✨, Medan✨, Midian✨, Ishbak✨, and✨ Shuah✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Jokshan✨ became✨ father🫶 to✨ Sheba✨ and✨ Dedan✨. Dedan's✨ sons🫶 were✨ Asshurim✨, Letushim✨, and✨ Leummim✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Midian's✨ sons🫶 were✨ Ephah✨, Epher✨, Hanoch✨, Abidah✨, and✨ Eldaah✨. All✨ these✨ belonged✨ to✨ Keturah's✨ family🫶 line✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Abraham✨ gave✨ everything💯 he✨ owned✨ to✨ Isaac✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "While✨ he✨ was✨ still✨ alive✨, Abraham✨ also✨ gave✨ gifts✨ to✨ the✨ sons🫶 of✨ his✨ concubines✨. Then✨ he✨ sent✨ them✨ east✨, away✨ from✨ Isaac✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Abraham✨ lived✨ one✨ hundred✨ and✨ seventy-five✨ years✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "He✨ died😭 at✨ a✨ good✨ old✨ age✨, his✨ life✨ full✨, and✨ joined✨ his✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "His✨ sons🫶 Isaac✨ and✨ Ishmael✨ buried✨ him✨ in✨ the✨ cave✨ of✨ Machpelah✨. It✨ lay✨ in✨ Ephron's✨ field🌍 near✨ Mamre✨; Ephron✨ was✨ Zohar✨ the✨ Hittite's✨ son🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Abraham✨ had✨ bought✨ that✨ field🌍 from✨ the✨ people✨ of✨ Heth✨. There✨ he✨ was✨ buried✨ beside✨ Sarah✨ his✨ wife🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "After✨ Abraham✨ died😭, God🙏 blessed🙏 Isaac✨. Isaac✨ lived✨ near✨ the✨ well✨ Lahairoi✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Here✨ begins✨ the✨ family🫶 line✨ of✨ Ishmael✨, Abraham's✨ son🫶 by✨ Hagar✨ the✨ Egyptian✨, Sarah's✨ servant✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Ishmael's✨ sons🫶 were✨ named✨ in✨ birth🫶 order✨: Nebajoth✨ first✨, then✨ Kedar✨, Adbeel✨, and✨ Mibsam✨;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "then✨ Mishma✨, Dumah✨, and✨ Massa✨;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "then✨ Hadar✨, Tema✨, Jetur✨, Naphish✨, and✨ Kedemah✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "These✨ twelve✨ sons🫶 of✨ Ishmael✨ became✨ princes✨ of✨ their✨ peoples✨; their✨ names✨ marked✨ their✨ towns✨ and✨ strongholds💯.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Ishmael✨ lived✨ one✨ hundred✨ and✨ thirty-seven✨ years✨. Then✨ he✨ died😭 and✨ joined✨ his✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "His✨ descendants✨ lived✨ from✨ Havilah✨ to✨ Shur✨, east✨ of✨ Egypt✨ on✨ the✨ way✨ toward✨ Assyria✨. Ishmael✨ died😭 among✨ his✨ brothers🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Now✨ the✨ family🫶 line✨ turns✨ to✨ Isaac✨, Abraham's✨ son🫶. Abraham✨ was✨ Isaac's✨ father🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Isaac✨ was✨ forty✨ when✨ he✨ married✨ Rebekah✨. She✨ was✨ the✨ daughter🫶 of✨ Bethuel✨ the✨ Syrian✨ from✨ Padanaram✨ and✨ the✨ sister🫶 of✨ Laban✨ the✨ Syrian✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Rebekah✨ could✨ not✨ have✨ children🫶, so✨ Isaac✨ pleaded✨ with✨ the✨ LORD🙏 for✨ her✨. The✨ LORD🙏 answered✨ him✨, and✨ she✨ conceived✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "The✨ children🫶 struggled✨ inside✨ her✨. 'Why✨ is✨ this✨ happening✨ to✨ me✨?' Rebekah✨ asked✨, and✨ she✨ went✨ to✨ seek👀 the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "The✨ LORD🙏 told✨ her✨, 'Two✨ nations✨ are✨ in✨ your✨ womb✨. Two✨ peoples✨ will✨ come✨ from✨ you✨ and✨ separate✨. One✨ will✨ be✨ stronger💯 than✨ the✨ other✨, and✨ the✨ older✨ will✨ serve✨ the✨ younger✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "When✨ the✨ time✨ for✨ birth🫶 came✨, she✨ was✨ carrying✨ twins✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "The✨ first✨ was✨ red✨ and✨ covered✨ with✨ hair✨ like✨ a✨ garment✨. They✨ named✨ him✨ Esau✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "His✨ brother🫶 came✨ after✨ him✨, gripping✨ Esau's✨ heel✨. They✨ named✨ him✨ Jacob✨. Isaac✨ was✨ sixty✨ when✨ the✨ boys✨ were✨ born🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "The✨ boys✨ grew✨ up✨. Esau✨ became✨ a✨ skilled✨ hunter✨ who✨ lived✨ outdoors✨; Jacob✨ was✨ a✨ quiet✨ man✨ who✨ stayed✨ near✨ the✨ tents✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Isaac✨ loved❤️ Esau✨ because✨ he✨ enjoyed✨ the✨ meat✨ Esau✨ hunted✨. Rebekah✨ loved❤️ Jacob✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "One✨ day✨ Jacob✨ was✨ cooking✨ stew✨ when✨ Esau✨ came✨ in✨ from✨ the✨ field🌍, exhausted✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Esau✨ begged✨ Jacob✨, 'Let✨ me✨ eat✨ some✨ of✨ that✨ red✨ stew✨. I✨ am✨ worn✨ out✨.' That✨ is✨ why✨ he✨ was✨ called✨ Edom✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Jacob✨ answered✨, 'Sell✨ me✨ your✨ birthright✨ today✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Esau✨ said✨, 'I✨ am✨ about✨ to✨ die😭. What✨ good✨ is✨ a✨ birthright✨ to✨ me✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "Jacob✨ said✨, 'Swear✨ it✨ to✨ me✨ today✨.' Esau✨ swore✨ and✨ sold✨ his✨ birthright✨ to✨ Jacob✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Jacob✨ gave✨ Esau✨ bread✨ and✨ lentil✨ stew✨. Esau✨ ate✨, drank✨, got✨ up✨, and✨ left✨. He✨ had✨ treated✨ his✨ birthright✨ as✨ worthless✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

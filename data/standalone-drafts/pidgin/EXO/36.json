@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 36,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "84035a4db4f1220b57aee62522cf57b2a49e70e8772da0cb8cfaa5ba9c85319b",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Verify the halted offerings, every curtain/loop/clasp/frame/bar/pillar count, dimensions, materials, and construction order against reliable source witnesses.",
+    "Exodus 36:6 prohibition covers preparing more gifts, 36:19 outer-skin identity, 36:22 tenon construction, 36:29 corner fastening, and 36:38 pillar tops/bands require independent meaning review.",
+    "Check Pidgin idiom, original Gen Z voice without adding claims, emoji context, complete meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "So✨ Bezaleel✨, Aholiab✨, and✨ every💯 skilled✨ worker✨ wey✨ the✨ LORD🙏 give✨ wisdom✨ and✨ understanding✨ begin✨ do✨ all✨ the✨ sanctuary✨ work✨ exactly✨ as✨ e✨ command✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Moses✨ call✨ Bezaleel✨ and✨ Aholiab✨, plus✨ every💯 skilled✨ person✨ wey✨ the✨ LORD🙏 give✨ wisdom✨ and✨ whose✨ heart❤️ move✨ am✨ to✨ come✨ work✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Dem✨ collect✨ from✨ Moses✨ all✨ the✨ gifts✨ Israel✨ people✨ bring✨ for✨ sanctuary✨ work✨. But✨ every💯 morning✨, people✨ still✨ dey✨ bring✨ more✨ free✨ offerings✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Every💯 skilled✨ worker✨ wey✨ dey✨ work✨ for✨ the✨ sanctuary✨ pause✨ im✨ own✨ work✨ and✨ come✨ meet✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Dem✨ tell✨ am✨, \"The✨ people✨ dey✨ bring✨ far✨ more✨ than✨ we✨ need✨ for✨ the✨ work✨ wey✨ the✨ LORD🙏 command✨!\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Moses✨ give✨ order✨ make✨ dem✨ announce✨ for✨ the✨ whole💯 camp✨: \"Make✨ nobody✨, man✨ or✨ woman✨, prepare✨ more✨ gifts✨ for✨ the✨ sanctuary✨.\" Na✨ so✨ the✨ people✨ stop✨ bringing✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Dem✨ already✨ get✨ enough✨ materials✨ for✨ all✨ the✨ work✨, even✨ pass✨ wetin✨ dem✨ need✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Na✨ the✨ skilled✨ workers✨ sew✨ ten✨ tabernacle✨ curtains✨ with✨ fine✨ twisted✨ linen✨ and✨ blue✨, purple✨, and✨ red✨ thread✨. Dem✨ weave✨ cherubim✨ into✨ the✨ designs✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Each✨ curtain✨ stretch✨ twenty-eight✨ cubits✨ for✨ length✨ and✨ four✨ for✨ width✨; all✨ ten✨ match✨ size✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Dem✨ join✨ five✨ curtains✨ together✨ for✨ one✨ set✨, then✨ join✨ the✨ other✨ five✨ for✨ second✨ set✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Na✨ blue✨ loops✨ dem✨ sew✨ for✨ the✨ outer✨ edge✨ of✨ one✨ curtain✨ set✨, then✨ dem✨ do✨ the✨ same✨ for✨ the✨ second✨ set✨ edge✨ wey✨ face✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Dem✨ make✨ fifty✨ loops✨ for✨ one✨ edge✨, fifty✨ for✨ the✨ facing✨ edge✨. Those✨ loops✨ line✨ the✨ two✨ sets✨ up✨ together✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "With✨ fifty✨ gold✨ clasps✨ wey✨ dem✨ cast✨, dem✨ join✨ both✨ curtain✨ sets✨, so✨ the✨ tabernacle✨ become✨ one✨ whole💯.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Dem✨ make✨ eleven✨ goat-hair✨ curtains✨ to✨ cover✨ the✨ tabernacle✨ like✨ tent✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Those✨ eleven✨ curtains✨ each✨ stretch✨ thirty✨ cubits✨ for✨ length✨ and✨ four✨ for✨ width✨; dem✨ all✨ match✨ size✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Dem✨ join✨ five✨ curtains✨ for✨ one✨ set✨ and✨ six✨ for✨ the✨ other✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "For✨ the✨ outer✨ edge✨ of✨ one✨ set✨, dem✨ make✨ fifty✨ loops✨; for✨ the✨ facing✨ edge✨ of✨ the✨ second✨ set✨, another✨ fifty✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Na✨ fifty✨ bronze✨ clasps✨ dem✨ cast✨ and✨ use✨ join✨ the✨ tent✨ covering✨ into✨ one✨ piece✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Dem✨ use✨ red-dyed✨ ram✨ skins✨ cover✨ the✨ tent✨, then✨ use✨ strong💯 outer✨ skins✨ cover✨ am✨ again✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Dem✨ make✨ upright✨ acacia-wood✨ frames✨ for✨ the✨ tabernacle✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Every💯 frame✨ na✨ ten✨ cubits✨ long✨ and✨ one✨ and✨ half✨ cubits✨ wide✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Every💯 frame✨ get✨ two✨ pegs✨ wey✨ line✨ up✨ with✨ one✨ another✨; dem✨ make✨ all✨ the✨ frames✨ like✨ that✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "For✨ the✨ tabernacle✨ south✨ side✨, dem✨ stand✨ twenty✨ frames✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Under✨ those✨ twenty✨ frames✨, dem✨ put✨ forty✨ silver✨ bases✨: two✨ bases✨ for✨ the✨ two✨ pegs✨ of✨ each✨ frame✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "For✨ the✨ tabernacle✨ north✨ side✨, dem✨ make✨ another✨ twenty✨ frames✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Dem✨ give✨ the✨ north-side✨ frames✨ forty✨ silver✨ bases✨ too✨, two✨ for✨ each✨ frame✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "For✨ the✨ back✨ of✨ the✨ tabernacle✨ wey✨ face✨ west✨, dem✨ make✨ six✨ frames✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Dem✨ make✨ two✨ more✨ frames✨ for✨ the✨ two✨ back✨ corners✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Each✨ corner✨ frame✨ join✨ together✨ from✨ bottom✨ reach✨ top✨, fastened✨ by✨ one✨ ring✨ at✨ the✨ top✨. Dem✨ do✨ am✨ for✨ both✨ corners✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "West✨ end✨ come✨ get✨ eight✨ frames✨ with✨ sixteen✨ silver✨ bases✨, two✨ bases✨ under✨ each✨ frame✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Dem✨ cut✨ acacia✨ wood✨ for✨ crossbars✨: five✨ for✨ frames✨ on✨ one✨ side✨ of✨ the✨ tabernacle✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "five✨ for✨ frames✨ on✨ the✨ other✨ side✨, plus✨ five✨ for✨ the✨ frames✨ wey✨ stand✨ for✨ west✨ end✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "Dem✨ pass✨ one✨ middle✨ bar✨ through✨ the✨ frames✨ from✨ one✨ end✨ reach✨ the✨ other✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Na✨ gold✨ dem✨ use✨ cover✨ the✨ frames✨; dem✨ fix✨ gold✨ rings✨ to✨ hold✨ the✨ bars✨ and✨ cover✨ the✨ bars✨ with✨ gold✨ too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "Dem✨ weave✨ the✨ veil✨ with✨ blue✨, purple✨, and✨ red✨ thread✨ plus✨ fine✨ twisted✨ linen✨, putting✨ cherubim✨ into✨ the✨ skilled✨ design✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "For✨ the✨ veil✨, dem✨ set✨ four✨ acacia✨ pillars✨ and✨ coat✨ them✨ with✨ gold✨; dem✨ add✨ gold✨ hooks✨ and✨ cast✨ four✨ silver✨ bases✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "Dem✨ embroider✨ one✨ entrance✨ curtain✨ for✨ the✨ tabernacle✨ from✨ blue✨, purple✨, and✨ red✨ thread✨ with✨ fine✨ twisted✨ linen✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "Dem✨ make✨ five✨ pillars✨ and✨ their✨ hooks✨ for✨ the✨ curtain✨. Their✨ tops✨ and✨ bands✨ get✨ gold✨ covering✨, but✨ the✨ five✨ bases✨ na✨ bronze✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

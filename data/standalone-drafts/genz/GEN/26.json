@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 26,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "bdeac43bd542333855622339f3444f42e7def134c4afaa4b7102406e08d86bf5",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify famine and promise, Isaac/Rebekah deception, the hundredfold crop, all named wells and treaty speakers, Abimelech’s own claims, Esau’s wives, voice, emoji context, and rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Another✨ famine😭 hit✨ the✨ land🌍, separate✨ from✨ the✨ one✨ in✨ Abraham's✨ day✨. Isaac✨ went✨ to✨ Gerar✨, where✨ Abimelech✨ ruled✨ the✨ Philistines✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "The✨ LORD🙏 appeared✨ to✨ Isaac✨: 'Do✨ not✨ go✨ down✨ to✨ Egypt✨. Stay✨ in✨ the✨ land🌍 I✨ will✨ point✨ out✨ to✨ you✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Live✨ here✨ as✨ a✨ foreign✨ resident✨. I✨ will✨ be✨ with✨ you✨ and✨ bless🙏 you✨. I✨ will✨ give✨ these✨ lands🌍 to✨ you✨ and✨ your✨ descendants✨ and✨ keep✨ the✨ oath✨ I✨ swore✨ to✨ your✨ father🫶 Abraham✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "I✨ will✨ multiply✨ your✨ descendants✨ like✨ the✨ stars🔥 in✨ the✨ sky🌍. These✨ lands🌍 will✨ be✨ theirs✨, and✨ through✨ your✨ descendants✨ every💯 nation✨ on✨ earth🌍 will✨ be✨ blessed🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "This✨ is✨ because✨ Abraham✨ listened✨ to✨ me✨ and✨ kept✨ my✨ charge✨, commands✨, statutes✨, and✨ laws✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "So✨ Isaac✨ stayed✨ in✨ Gerar✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "When✨ local✨ men✨ asked✨ about✨ Rebekah✨, Isaac✨ said✨, 'She✨ is✨ my✨ sister🫶.' He✨ was✨ afraid✨ to✨ call✨ her✨ his✨ wife🫶; he✨ thought✨ they✨ might✨ kill😭 him✨ to✨ take✨ her✨ because✨ she✨ was✨ beautiful✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "A✨ long✨ time✨ later✨, King✨ Abimelech✨ looked👀 out✨ his✨ window✨ and✨ saw✨ Isaac✨ showing✨ affection✨ to✨ Rebekah✨, his✨ wife🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Abimelech✨ summoned✨ Isaac✨: 'She✨ is✨ clearly✨ your✨ wife🫶. Why✨ did✨ you✨ say✨ she✨ was✨ your✨ sister🫶?' Isaac✨ answered✨, 'I✨ thought✨ I✨ might✨ be✨ killed😭 because✨ of✨ her✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Abimelech✨ said✨, 'What✨ have✨ you✨ done✨ to✨ us✨? One✨ of✨ my✨ people✨ could✨ easily✨ have✨ slept✨ with✨ your✨ wife🫶. You✨ would✨ have✨ brought✨ guilt✨ on✨ us✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "So✨ Abimelech✨ ordered✨ all✨ his✨ people✨, 'Anyone✨ who✨ harms✨ this✨ man✨ or✨ his✨ wife🫶 will✨ be✨ put✨ to✨ death😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Isaac✨ planted✨ crops✨ there✨. That✨ same✨ year✨ the✨ harvest✨ returned✨ a✨ hundred✨ times✨ what✨ he✨ sowed✨, because✨ the✨ LORD🙏 blessed🙏 him✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "His✨ wealth✨ kept✨ growing✨ until✨ he✨ became✨ very✨ powerful💯.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "He✨ owned✨ flocks✨, herds✨, and✨ many✨ servants✨, and✨ the✨ Philistines✨ became✨ jealous✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "They✨ blocked✨ every💯 well✨ Abraham's✨ servants✨ had✨ dug✨ in✨ his✨ lifetime✨, filling✨ each✨ one✨ with✨ dirt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Abimelech✨ told✨ Isaac✨, 'Leave✨ us✨. You✨ have✨ become✨ much✨ stronger💯 than✨ we✨ are✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Isaac✨ moved✨ away✨ and✨ pitched✨ his✨ tent✨ in✨ the✨ valley✨ of✨ Gerar✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "There✨ he✨ reopened✨ the✨ wells✨ dug✨ when✨ Abraham✨ was✨ alive✨. The✨ Philistines✨ had✨ blocked✨ them✨ after✨ Abraham's✨ death😭, so✨ Isaac✨ restored🕊️ his✨ father's🫶 names✨ for✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Isaac's✨ servants✨ dug✨ in✨ the✨ valley✨ and✨ found✨ a✨ well✨ fed✨ by✨ fresh✨ spring✨ water🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Gerar's✨ herders✨ argued✨ with✨ Isaac's✨ herders✨: 'That✨ water🌍 belongs✨ to✨ us✨.' Isaac✨ named✨ the✨ well✨ Esek✨ because✨ of✨ the✨ dispute✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "They✨ dug✨ another✨ well✨ and✨ faced✨ another✨ fight😭 over✨ it✨. Isaac✨ called✨ that✨ one✨ Sitnah✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "He✨ moved✨ again✨ and✨ dug✨ one✨ more✨ well✨. Nobody✨ fought✨ him✨ for✨ it✨. He✨ named✨ it✨ Rehoboth✨ and✨ said✨, 'Now✨ the✨ LORD🙏 has✨ made✨ room✨ for✨ us✨, and✨ we✨ will✨ flourish✨ in✨ this✨ land🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "From✨ there✨ Isaac✨ traveled✨ up✨ to✨ Beersheba✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "That✨ night✨ the✨ LORD🙏 appeared✨ to✨ him✨: 'I✨ am✨ the✨ God🙏 of✨ your✨ father🫶 Abraham✨. Do✨ not✨ fear😭. I✨ am✨ with✨ you✨; I✨ will✨ bless🙏 you✨ and✨ multiply✨ your✨ descendants✨ for✨ my✨ servant✨ Abraham's✨ sake✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Isaac✨ built✨ an✨ altar🙏, called✨ on✨ the✨ LORD🙏, and✨ pitched✨ his✨ tent✨ there✨. His✨ servants✨ dug✨ a✨ well✨ at✨ that✨ spot✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Abimelech✨ came✨ from✨ Gerar✨ with✨ his✨ friend❤️ Ahuzzath✨ and✨ Phichol✨, commander✨ of✨ his✨ army✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Isaac✨ asked✨ them✨, 'Why✨ have✨ you✨ come✨ to✨ me✨? You✨ hated✨ me✨ and✨ drove✨ me✨ away✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "They✨ answered✨, 'We✨ can✨ plainly🌍 see👀 the✨ LORD🙏 is✨ with✨ you✨. Let✨ us✨ swear✨ an✨ oath✨ together✨ and✨ make✨ a✨ covenant🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Promise🙏 not✨ to✨ harm✨ us✨. We✨ did✨ not✨ touch✨ you✨; we✨ treated✨ you✨ well✨ and✨ sent✨ you✨ away✨ in✨ peace🕊️. You✨ are✨ blessed🙏 by✨ the✨ LORD🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Isaac✨ prepared✨ a✨ feast✨ for✨ them✨, and✨ they✨ ate✨ and✨ drank✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Early✨ the✨ next✨ morning✨ they✨ swore✨ their✨ oath✨ to✨ each✨ other✨. Isaac✨ sent✨ them✨ off✨, and✨ they✨ left✨ in✨ peace🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "That✨ same✨ day✨ Isaac's✨ servants✨ returned✨ with✨ news✨ from✨ the✨ well✨ they✨ were✨ digging✨: 'We✨ found✨ water🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "Isaac✨ named✨ that✨ well✨ Shebah✨. That✨ is✨ why✨ the✨ city🌍 is✨ still✨ called✨ Beersheba✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "When✨ Esau✨ was✨ forty✨, he✨ married✨ two✨ Hittite✨ women✨: Judith✨, daughter🫶 of✨ Beeri✨, and✨ Bashemath✨, daughter🫶 of✨ Elon✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "Those✨ marriages✨ brought✨ deep✨ grief✨ to✨ Isaac✨ and✨ Rebekah✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

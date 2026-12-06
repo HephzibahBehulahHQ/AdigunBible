@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 15,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "05907cb9a151add25ed13171dd14c776deb0880c0adb1eb12b461a79ad2e83b3",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify poetic figures, salvation, divine warrior language, the enemy’s quoted intent, Philistia/Edom/Moab/Canaan claims, holy dwelling, Miriam’s role, Marah tree/water, conditional healing, and twelve springs/seventy palms.",
+    "Exodus 15:2 habitation, 15:14 Palestina/Philistia, and 15:16 purchased people need original-language/source-witness review.",
+    "Keep worship and divine speech authoritative. Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Moses✨ and✨ Israel✨ children🫶 sing✨ this✨ song✨ to✨ the✨ LORD🙏: 'I✨ go✨ sing✨ for✨ the✨ LORD🙏! Im✨ victory✨ big✨ pass✨ words✨; horse✨ and✨ rider✨ e✨ throw✨ inside✨ sea🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "'The✨ LORD🙏 na✨ my✨ strength✨ and✨ my✨ song✨; na✨ im✨ save✨ me✨. Na✨ my✨ God🙏, and✨ I✨ go✨ prepare✨ place✨ for✨ am✨ to✨ dwell✨. Na✨ my✨ papa🫶 God🙏, and✨ I✨ go✨ lift✨ im✨ name✨ high✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "'The✨ LORD🙏 na✨ warrior✨; the✨ LORD🙏 na✨ im✨ name✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "'Pharaoh✨ chariots✨ and✨ army✨ e✨ fling✨ inside✨ sea🌍. Even✨ im✨ best✨ captains✨ drown✨ for✨ Red✨ Sea🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "'Na✨ deep✨ water🌍 cover✨ them✨; them✨ sink✨ go✨ bottom✨ like✨ heavy✨ stone✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "'O✨ LORD🙏, your✨ right✨ hand✨ full✨ of✨ mighty💯 power💯. Na✨ that✨ same✨ right✨ hand✨ smash✨ the✨ enemy✨ into✨ pieces✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "'Your✨ greatness💯 knock✨ down✨ all✨ wey✨ rise✨ against✨ you✨. Your✨ anger✨ burn🔥 them✨ up✨ like✨ dry✨ stalks✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "'At✨ the✨ blast✨ from✨ your✨ nostrils✨, water🌍 gather✨ together✨. Flood🌍 stand✨ up✨ like✨ heap✨, deep✨ water🌍 hold✨ still✨ for✨ heart❤️ of✨ sea🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "'Na✨ enemy✨ boast✨ say✨: I✨ go✨ chase✨ them✨, catch✨ them✨, divide✨ their✨ goods✨. I✨ go✨ get✨ everything💯 wey✨ my✨ heart❤️ want✨ from✨ them✨, draw✨ my✨ sword✨, and✨ destroy😭 them✨ with✨ my✨ hand✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "'But✨ na✨ your✨ wind✨ blow✨, and✨ sea🌍 cover✨ them✨. Them✨ sink✨ like✨ lead✨ inside✨ mighty💯 water🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "'O✨ LORD🙏, who✨ among✨ the✨ gods🙏 fit✨ compare✨ with✨ you✨? Who✨ shine✨ with✨ holiness✨ like✨ you✨, bring✨ awe✨ with✨ praise✨, and✨ do✨ wonders✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "'You✨ stretch✨ your✨ right✨ hand✨; the✨ earth🌍 swallow✨ them✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "'Na✨ your✨ mercy✨ make✨ you✨ lead✨ the✨ people✨ wey✨ you✨ redeem✨. With✨ your✨ power💯 you✨ guide✨ them✨ go✨ your✨ holy🕊️ home✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "'People✨ go✨ hear✨ and✨ shake✨ with✨ fear😭; Philistia✨ people✨ go✨ tremble✨ with✨ pain✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "'Edom✨ leaders✨ go✨ stand✨ stunned✨. Moab✨ mighty💯 men✨ go✨ tremble✨; Canaan✨ people✨ go✨ lose✨ courage✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "'Fear😭 and✨ dread😭 go✨ fall✨ on✨ them✨. Your✨ mighty💯 arm✨ go✨ make✨ them✨ silent✨ like✨ stone✨ till✨ your✨ people✨ cross✨ over✨, O✨ LORD🙏, the✨ people✨ wey✨ you✨ buy✨ as✨ your✨ own✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "'You✨ go✨ carry✨ them✨ enter✨ and✨ plant✨ them✨ for✨ your✨ inheritance✨ mountain🌍, the✨ place✨ wey✨ you✨ make✨ to✨ dwell✨, the✨ holy🕊️ sanctuary✨ wey✨ your✨ hands✨ establish✨, O✨ LORD🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "'The✨ LORD🙏 go✨ reign✨ forever💯 and✨ ever✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "When✨ Pharaoh✨ horses✨, chariots✨, and✨ riders✨ enter✨ sea🌍, the✨ LORD🙏 bring✨ water🌍 back✨ over✨ them✨. But✨ Israel✨ children🫶 waka✨ across✨ middle✨ of✨ sea🌍 on✨ dry✨ land🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Miriam✨, prophetess✨ and✨ Aaron✨ sister🫶, carry✨ tambourine✨ for✨ hand✨. All✨ the✨ women✨ follow✨ her✨ with✨ tambourines✨ and✨ dance✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Miriam✨ sing✨ answer✨ them✨: 'Sing✨ for✨ the✨ LORD🙏! Im✨ victory✨ glorious✨; horse✨ and✨ rider✨ e✨ throw✨ inside✨ sea🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Moses✨ lead✨ Israel✨ away✨ from✨ Red✨ Sea🌍 into✨ Shur✨ wilderness✨. Them✨ waka✨ three✨ days✨ for✨ wilderness✨, but✨ no✨ water🌍 show✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "When✨ them✨ reach✨ Marah✨, them✨ no✨ fit✨ drink✨ the✨ water🌍 because✨ e✨ bitter✨. Na✨ why✨ them✨ call✨ the✨ place✨ Marah✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "The✨ people✨ complain✨ to✨ Moses✨: 'Wetin✨ we✨ go✨ drink✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Moses✨ cry😭 to✨ the✨ LORD🙏. The✨ LORD🙏 show✨ am✨ one✨ tree✨; e✨ throw✨ am✨ inside✨ water🌍, and✨ the✨ water🌍 turn✨ sweet✨. There✨ the✨ LORD🙏 give✨ them✨ rule✨ and✨ instruction✨, and✨ test✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "The✨ LORD🙏 say✨: 'If✨ una✨ listen✨ carefully✨ to✨ the✨ LORD🙏 una✨ God🙏, do✨ wetin✨ right✨ for✨ my✨ sight👀, heed✨ my✨ commands✨, and✨ keep✨ my✨ rules✨, I✨ no✨ go✨ bring✨ on✨ una✨ the✨ diseases✨ I✨ bring✨ on✨ Egypt✨. I✨ be✨ the✨ LORD🙏 wey✨ heal✨ una✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Them✨ reach✨ Elim✨, where✨ twelve✨ springs✨ of✨ water🌍 and✨ seventy✨ palm✨ trees✨ dey✨. Them✨ camp✨ there✨ beside✨ water🌍.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

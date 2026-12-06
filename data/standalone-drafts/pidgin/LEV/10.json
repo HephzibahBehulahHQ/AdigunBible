@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 10,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "998552b32e2a678acc0f84a7750bfdb278854a1e12a23f3f725ac69a9499a1f2",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check unauthorized fire, deaths, divine speech, Aaron silence, relatives and burial, mourning restrictions, wine restriction, priestly portions, and Moses–Aaron exchange.",
+    "Leviticus 10:1 unauthorized fire, 10:6 head covering/mourning, 10:9 strong drink, and 10:17 bearing guilt require independent meaning review.",
+    "Check Pidgin idiom, fresh reverent Gen Z voice without trivializing deaths, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Aaron✨ sons🫶 Nadab✨ and✨ Abihu✨ each✨ take✨ e✨ fire🔥 pan✨, put✨ fire🔥 and✨ incense✨ inside✨, and✨ bring✨ fire🔥 before✨ di✨ LORD🙏 wey✨ e✨ never✨ command✨ dem✨ to✨ bring✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Fire🔥 come✨ out✨ from✨ di✨ LORD🙏 presence✨, consume✨ dem✨, and✨ dem✨ die😭 there✨ before✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Moses✨ tell✨ Aaron✨: Di✨ LORD🙏 don✨ talk✨ am✨: Among✨ people✨ wey✨ come✨ near✨ me✨, I✨ go✨ be✨ shown✨ holy🕊️; before✨ all✨ di✨ people✨, I✨ go✨ be✨ honored✨. Aaron✨ no✨ talk✨ anything✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Moses✨ call✨ Mishael✨ and✨ Elzaphan✨, sons🫶 of✨ Uzziel✨ wey✨ be✨ Aaron✨ uncle✨. E✨ tell✨ dem✨: Come✨ carry✨ una✨ relatives✨ from✨ di✨ sanctuary✨ front✨, take✨ dem✨ outside✨ di✨ camp✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Dem✨ come✨ close✨, carry✨ di✨ bodies✨ still✨ inside✨ dia✨ tunics✨, and✨ take✨ dem✨ outside✨ di✨ camp✨, as✨ Moses✨ talk✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Moses✨ tell✨ Aaron✨ and✨ e✨ sons🫶 Eleazar✨ and✨ Ithamar✨: No✨ uncover✨ una✨ heads✨ or✨ tear✨ una✨ clothes✨, so✨ una✨ no✨ die😭 and✨ anger✨ no✨ fall✨ on✨ all✨ di✨ people✨. But✨ let✨ all✨ Israel✨ mourn✨ di✨ fire🔥 wey✨ di✨ LORD🙏 send✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "No✨ leave✨ di✨ meeting✨ tent✨ entrance✨, so✨ una✨ no✨ die😭; di✨ LORD🙏 anointing✨ oil✨ still✨ dey✨ on✨ una✨. Dem✨ obey✨ Moses✨ word✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Di✨ LORD🙏 speak✨ directly✨ to✨ Aaron✨, say✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "You✨ and✨ your✨ sons🫶 no✨ suppose✨ drink✨ wine✨ or✨ strong💯 drink✨ when✨ una✨ enter✨ di✨ meeting✨ tent✨, or✨ una✨ go✨ die😭. Dis✨ rule✨ go✨ last✨ through✨ una✨ generations✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Make✨ una✨ learn✨ to✨ separate✨ wetin✨ holy🕊️ from✨ wetin✨ ordinary✨, and✨ wetin✨ unclean✨ from✨ wetin✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Make✨ una✨ teach✨ Israel✨ people✨ every💯 rule✨ wey✨ di✨ LORD🙏 give✨ dem✨ through✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Moses✨ tell✨ Aaron✨ and✨ e✨ remaining✨ sons🫶, Eleazar✨ and✨ Ithamar✨: Take✨ di✨ grain✨ offering✨ wey✨ remain✨ from✨ di✨ LORD🙏 fire🔥 offerings✨. Eat✨ am✨ without✨ yeast✨ beside✨ di✨ altar🙏, because✨ e✨ most✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Eat✨ am✨ for✨ di✨ holy🕊️ place✨, because✨ na✨ your✨ share✨ and✨ your✨ sons🫶 share✨ from✨ di✨ LORD🙏 fire🔥 offerings✨. Na✨ wetin✨ di✨ LORD🙏 command✨ me✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "But✨ di✨ waved✨ breast✨ and✨ contributed✨ shoulder✨, una✨ fit✨ eat✨ dem✨ for✨ clean✨ place✨—you✨, your✨ sons🫶, and✨ your✨ daughters🫶. Na✨ una✨ share✨ from✨ Israel✨ people✨ peace🕊️ offerings✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Dem✨ must✨ bring✨ di✨ contributed✨ shoulder✨ and✨ waved✨ breast✨ with✨ di✨ fat✨ wey✨ dem✨ present✨ by✨ fire🔥, wave✨ dem✨ before✨ di✨ LORD🙏. Dem✨ go✨ remain✨ your✨ share✨ and✨ your✨ sons🫶 share✨, as✨ di✨ LORD🙏 command✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Moses✨ search🌍 well✨ for✨ di✨ sin-offering✨ goat✨, but✨ e✨ see👀 say✨ dem✨ don✨ burn🔥 am✨. E✨ vex✨ for✨ Eleazar✨ and✨ Ithamar✨, Aaron✨ sons🫶 wey✨ remain✨ alive✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "E✨ ask✨: Why✨ una✨ no✨ eat✨ di✨ sin😭 offering✨ for✨ di✨ holy🕊️ place✨? E✨ most✨ holy🕊️. God🙏 give✨ am✨ to✨ una✨ to✨ carry✨ di✨ community✨ guilt✨ and✨ make✨ atonement✨ for✨ dem✨ before✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Di✨ goat✨ blood😭 no✨ enter✨ di✨ holy🕊️ place✨. Una✨ suppose✨ eat✨ di✨ meat✨ for✨ di✨ holy🕊️ place✨, as✨ I✨ command✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Aaron✨ answer✨ Moses✨: Today✨ dem✨ offer✨ dia✨ sin😭 and✨ burnt🔥 offerings✨ before✨ di✨ LORD🙏, and✨ dis✨ terrible✨ thing✨ happen✨ to✨ me✨. If✨ I✨ eat✨ di✨ sin😭 offering✨ today✨, you✨ think✨ di✨ LORD🙏 go✨ accept✨ am✨?",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "When✨ Moses✨ hear✨ Aaron✨ answer✨, e✨ accept✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

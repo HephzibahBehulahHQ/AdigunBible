@@ -8,19 +8,21 @@
   "model": "qwen3-8b",
   "provider": "local",
   "reviewStatus": "pending",
-  "emojiMethod": "automatic-pending-review",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
   "verses": [
     {
       "number": 1,
-      "text": "So✨ the✨ skies✨ and✨ the✨ earth🌍 were✨ all✨ done✨, and✨ every✨ single✨ thing✨ in✨ them✨ was✨ finished✨."
+      "text": "So✨ the✨ skies✨ and✨ the✨ earth🌍 were✨ all✨ done✨, and✨ every💯 single✨ thing✨ in✨ them✨ was✨ finished✨."
     },
     {
       "number": 2,
-      "text": "By✨ the✨ seventh✨ day✨, God🙏 finished✨ the✨ work✨ He’d✨ been✨ doing✨. And✨ that✨ day✨, He✨ took✨ a✨ break✨ from✨ all✨ of✨ it✨."
+      "text": "By✨ day✨ seven✨, God’s🙏 work✨ was✨ complete✨. He✨ rested🕊️ that✨ day✨ from✨ everything💯 He✨ had✨ made✨.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 3,
-      "text": "And✨ God🙏 blessed✨ the✨ seventh✨ day✨, made✨ it✨ holy🕊️, because✨ that’s✨ when✨ He✨ took✨ a✨ break✨ from✨ all✨ the✨ work✨ of✨ creating✨."
+      "text": "God🙏 blessed🙏 day✨ seven✨ and✨ set✨ it✨ apart✨ as✨ holy🕊️, because✨ that✨ was✨ the✨ day✨ He✨ rested🕊️ from✨ all✨ His✨ creating✨ work✨.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 4,
@@ -28,67 +30,78 @@
     },
     {
       "number": 5,
-      "text": "Field✨ plants✨ hadn’t✨ even✨ sprouted✨ yet✨, and✨ the✨ wild✨ greens✨ hadn’t✨ cracked✨ the✨ soil✨. Yahweh✨ God🙏 hadn’t✨ sent✨ a✨ drop✨ of✨ rain✨, and✨ there✨ was✨ no✨ one✨ to✨ work✨ the✨ land🌍."
+      "text": "The✨ field🌍 was✨ still✨ bare✨—no✨ plants✨, no✨ herbs✨ growing✨ yet✨. The✨ LORD🙏 God🙏 had✨ sent✨ no✨ rain✨, and✨ no✨ person✨ was✨ there✨ to✨ work✨ the✨ soil✨.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 6,
-      "text": "But✨ the✨ earth🌍 spewed✨ out✨ a✨ mist✨ and✨ gave✨ the✨ whole✨ planet✨ a✨ chill✨."
+      "text": "A✨ mist✨ rose✨ from✨ the✨ earth🌍 and✨ watered🌍 every💯 part✨ of✨ the✨ ground🌍—right✨ across✨ its✨ surface✨.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 7,
-      "text": "And✨ the✨ LORD🙏 God🙏 shaped✨ the✨ human✨ out✨ of✨ dirt✨ from✨ the✨ ground✨. He✨ blew✨ the✨ breath🕊️ of✨ life✨ straight✨ into✨ their✨ nose✨, and✨ *boom✨*—the✨ human✨ became✨ a✨ living✨ soul✨."
+      "text": "The✨ LORD🙏 God🙏 shaped✨ the✨ man✨ from✨ dust✨ of✨ the✨ ground🌍, breathed🕊️ the✨ breath🕊️ of✨ life✨ into✨ his✨ nostrils✨, and✨ the✨ man✨ became✨ a✨ living✨ soul✨.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 8,
-      "text": "And✨ the✨ LORD🙏 God🙏 planted✨ a✨ garden✨ east✨ of✨ Eden✨, and✨ there✨ He✨ placed✨ the✨ man✨ He✨ had✨ made✨."
+      "text": "And✨ the✨ LORD🙏 God🙏 planted✨ a✨ garden🌍 east✨ of✨ Eden✨, and✨ there✨ He✨ placed✨ the✨ man✨ He✨ had✨ made✨."
     },
     {
       "number": 9,
-      "text": "And✨ the✨ LORD🙏 God🙏 made✨ every✨ kind✨ of✨ tree✨ grow✨ from✨ the✨ ground✨—lookin👀’ good✨, tastin✨’ great✨—and✨ right✨ in✨ the✨ middle✨ of✨ the✨ garden✨ stood✨ the✨ tree✨ of✨ life✨ and✨ the✨ tree✨ of✨ knowin✨’ good✨ and✨ evil✨."
+      "text": "The✨ LORD🙏 God🙏 brought✨ up✨ every💯 tree✨ from✨ the✨ ground🌍—beautiful✨ to✨ look👀 at✨ and✨ good✨ for✨ food✨. In✨ the✨ center✨ of✨ the✨ garden🌍 stood✨ the✨ tree✨ of✨ life✨ and✨ the✨ tree✨ of✨ the✨ knowledge✨ of✨ good✨ and✨ evil😭.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 10,
-      "text": "A✨ river✨ flow✨ outta✨ Eden✨ to✨ water🌍 the✨ garden✨, then✨ split✨ into✨ four✨ streams✨."
+      "text": "A✨ river🌍 flow✨ outta✨ Eden✨ to✨ water🌍 the✨ garden🌍, then✨ split✨ into✨ four✨ streams✨."
     },
     {
       "number": 11,
-      "text": "The✨ first✨ river✨ was✨ Pison✨. It✨ wrapped✨ around✨ all✨ of✨ Havilah’s✨ land🌍. And✨ there✨, you✨ could✨ find✨ gold✨."
+      "text": "The✨ first✨ river🌍 was✨ Pison✨. It✨ wrapped✨ around✨ all✨ of✨ Havilah’s✨ land🌍. And✨ there✨, you✨ could✨ find✨ gold✨."
     },
     {
       "number": 12,
-      "text": "The✨ gold✨ there✨? It’s✨ lit✨. That✨ land🌍 also✨ had✨ bdellium✨ and✨ onyx✨ stones✨."
+      "text": "The✨ gold✨ there✨ was✨ good✨ quality✨, and✨ that✨ land🌍 also✨ had✨ bdellium✨ and✨ onyx✨ stone✨.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 13,
-      "text": "The✨ second✨ river✨ is✨ Gihon✨. It✨ wraps✨ around✨ the✨ whole✨ land🌍 of✨ Cush✨."
+      "text": "The✨ second✨ river🌍 was✨ Gihon✨, winding✨ around✨ all✨ of✨ Ethiopia✨.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 14,
-      "text": "The✨ third✨ river✨ is✨ the✨ Tigris✨. It✨ flows✨ east✨ of✨ Assyria's✨ land🌍. And✨ the✨ fourth✨? That's✨ the✨ Euphrates✨."
+      "text": "The✨ third✨ river🌍 was✨ Hiddekel✨; it✨ flowed✨ east✨ of✨ Assyria✨. The✨ fourth✨ was✨ Euphrates✨.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 15,
-      "text": "And✨ the✨ LORD🙏 God🙏 took✨ the✨ man✨ and✨ put✨ him✨ in✨ Eden’s✨ garden✨ to✨ work✨ it✨ and✨ take✨ care✨ of✨ it✨."
+      "text": "And✨ the✨ LORD🙏 God🙏 took✨ the✨ man✨ and✨ put✨ him✨ in✨ Eden’s✨ garden🌍 to✨ work✨ it✨ and✨ take✨ care✨ of✨ it✨."
     },
     {
       "number": 16,
-      "text": "And✨ the✨ LORD🙏 God🙏 told✨ the✨ man✨, “You✨ can✨ eat✨ freely✨ from✨ every✨ tree✨ in✨ the✨ garden✨.”"
+      "text": "And✨ the✨ LORD🙏 God🙏 told✨ the✨ man✨, “You✨ can✨ eat✨ freely✨ from✨ every💯 tree✨ in✨ the✨ garden🌍.”"
     },
     {
       "number": 17,
-      "text": "But✨ that✨ tree✨ of✨ knowing✨ good✨ and✨ bad✨? Don’t✨ touch✨ it✨. Once✨ you✨ bite✨, you’re✨ done✨."
+      "text": "But✨ the✨ tree✨ that✨ gives✨ knowledge✨ of✨ good✨ and✨ evil😭 is✨ off✨ limits✨ to✨ you✨: do✨ not✨ eat✨ from✨ it✨. The✨ day✨ you✨ eat✨ from✨ it✨, you✨ will✨ surely💯 die😭.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 18,
-      "text": "Yahweh✨ God🙏 said✨, “This✨ human✨ being✨ being✨ alone✨? That’s✨ not✨ cool✨. I’mma✨ make✨ a✨ helper✨ that’s✨ just✨ right✨ for✨ them✨.”"
+      "text": "The✨ LORD🙏 God🙏 said✨, \"The✨ man✨ being✨ alone✨ is✨ not✨ good✨. I✨ will✨ make✨ him✨ a✨ helper✨ who✨ is✨ right✨ for✨ him✨.\"",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 19,
-      "text": "Yahweh✨ God🙏 made✨ every✨ wild✨ animal✨ and✨ every✨ bird✨ from✨ the✨ ground✨. He✨ brought✨ them✨ to✨ Adam✨ to✨ see👀 what✨ he’d✨ name✨ them✨. Whatever✨ Adam✨ called✨ each✨ creature✨, that’s✨ what✨ it✨ became✨."
+      "text": "The✨ LORD🙏 God🙏 formed✨ every💯 field🌍 animal✨ and✨ every💯 bird✨ from✨ the✨ ground🌍 and✨ brought✨ them✨ to✨ Adam✨ to✨ see👀 what✨ Adam✨ would✨ call✨ them✨. Whatever✨ Adam✨ called✨ each✨ creature✨ became✨ its✨ name✨.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 20,
-      "text": "Adam✨ named✨ every✨ cow✨, every✨ bird✨ in✨ the✨ sky🌍, and✨ every✨ wild✨ animal✨—but✨ no✨ one✨ fit✨ to✨ be✨ his✨ partner✨ was✨ found✨."
+      "text": "Adam✨ named✨ all✨ the✨ livestock🌍, the✨ birds✨ in✨ the✨ sky🌍, and✨ every💯 wild✨ animal✨. Yet✨ no✨ helper✨ suited✨ to✨ him✨ was✨ found✨—none✨ at✨ all✨.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 21,
@@ -100,20 +113,24 @@
     },
     {
       "number": 23,
-      "text": "The✨ man✨ said✨, “Finally✨! This✨ is✨ my✨ bones✨, my✨ flesh✨—she’s✨ the✨ real✨ deal✨. Let’s✨ call✨ her✨ Woman✨, because✨ she✨ came✨ out✨ of✨ Man✨.”"
+      "text": "The✨ man✨ said✨, \"Now✨, this✨ one✨ is✨ bone✨ from✨ my✨ bones✨ and✨ flesh✨ from✨ my✨ flesh✨. She✨ will✨ be✨ called✨ Woman✨, because✨ she✨ was✨ taken✨ from✨ Man✨.\"",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 24,
-      "text": "That’s✨ why✨ a✨ man✨ leaves✨ his✨ dad✨ and✨ mom✨, hooks✨ up✨ with✨ his✨ wife✨, and✨ they✨ become✨ one✨ flesh✨."
+      "text": "That’s✨ why✨ a✨ man✨ leaves✨ his✨ dad✨ and✨ mom✨, stays✨ joined✨ to✨ his✨ wife🫶, and✨ the✨ two✨ become✨ one✨ flesh✨.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 25,
-      "text": "The✨ man✨ and✨ his✨ wife✨ were✨ both✨ naked✨, and✨ they✨ had✨ no✨ shame✨."
+      "text": "The✨ man✨ and✨ his✨ wife🫶 were✨ both✨ naked✨, and✨ they✨ had✨ no✨ shame✨."
     }
   ],
   "reviewIssues": [
     "Verse 1 regenerated after Pidgin wording in English-only Gen Z verse 1; review the replacement.",
     "Verse 17 adds a touching prohibition where the source forbids eating; it also weakens the death warning.",
-    "Verse 24 uses a casual relationship phrase that does not fit the marriage claim; review voice and meaning across the chapter."
+    "Verse 24 uses a casual relationship phrase that does not fit the marriage claim; review voice and meaning across the chapter.",
+    "Source comparison corrected mist watering, place names, command/death, helper and marriage meaning, and voice in verses 2,3,5,6,7,9,12,13,14,17,18,19,20,23,24; independent full-chapter review remains pending.",
+    "Automatic context-based palette markers refreshed without changing verse words; every emoji still needs independent editorial review."
   ]
 }

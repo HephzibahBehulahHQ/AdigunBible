@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 8,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "59dc86dd69fcdcaf3c9604fbf3cfb39689c70f4417cfb57105a19dca1ef09868",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check divine speech, public assembly, every garment, all three animals and their distinct blood/fat/body handling, wave offering, and seven-day ordination.",
+    "Leviticus 8:15 altar atonement, 8:25 tail/right shoulder, 8:30 oil and blood, 8:33–35 repeated rite and death warning require independent meaning review.",
+    "Check Pidgin idiom, fresh reverent Gen Z voice, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 spoke✨ to✨ Moses✨. He✨ said✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Bring✨ Aaron✨ and✨ his✨ sons🫶, the✨ priestly🙏 garments✨, anointing✨ oil✨, one✨ bull✨ for✨ the✨ sin😭 offering✨, two✨ rams✨, and✨ a✨ basket✨ of✨ unleavened✨ bread✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Gather✨ the✨ whole💯 community✨ at✨ the✨ meeting✨ tent✨ entrance✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Moses✨ did✨ what✨ the✨ LORD🙏 commanded✨, and✨ the✨ community✨ gathered✨ at✨ the✨ meeting✨ tent✨ entrance✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Moses✨ told✨ the✨ people✨, 'What✨ happens✨ now✨ is✨ what✨ the✨ LORD🙏 commanded✨ us✨ to✨ do✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "He✨ brought✨ Aaron✨ and✨ his✨ sons🫶 forward✨ and✨ washed✨ them✨ with✨ water🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "He✨ dressed✨ Aaron✨ in✨ the✨ tunic✨ and✨ sash✨, added✨ the✨ robe✨ and✨ ephod✨, then✨ tied✨ its✨ woven✨ waistband✨ around✨ him✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "The✨ breastpiece✨ went✨ on✨ Aaron's✨ chest✨; inside✨ it✨ Moses✨ placed✨ the✨ Urim✨ and✨ Thummim✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "He✨ set✨ the✨ turban✨ on✨ Aaron's✨ head✨ and✨ fixed✨ the✨ gold✨ plate✨, the✨ holy🕊️ crown✨, at✨ the✨ front✨, just✨ as✨ the✨ LORD🙏 commanded✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Moses✨ took✨ the✨ anointing✨ oil✨ and✨ anointed✨ the✨ tabernacle✨ and✨ everything💯 in✨ it✨, setting✨ it✨ apart✨ as✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "He✨ sprinkled✨ oil✨ on✨ the✨ altar🙏 seven✨ times✨, then✨ anointed✨ the✨ altar🙏, its✨ gear✨, the✨ basin✨, and✨ its✨ stand✨ to✨ set✨ them✨ apart✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "He✨ poured✨ some✨ anointing✨ oil✨ over✨ Aaron's✨ head✨ and✨ anointed✨ him✨, setting✨ him✨ apart✨ as✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Then✨ Moses✨ brought✨ Aaron's✨ sons🫶 forward✨: tunics✨ on✨, sashes✨ tied✨, caps✨ in✨ place✨, exactly✨ as✨ the✨ LORD🙏 commanded✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "He✨ brought✨ the✨ sin-offering✨ bull✨, and✨ Aaron✨ and✨ his✨ sons🫶 laid✨ their✨ hands✨ on✨ its✨ head✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Moses✨ slaughtered😭 the✨ bull✨. With✨ his✨ finger✨ he✨ put✨ its✨ blood😭 around✨ the✨ altar's🙏 horns✨ to✨ cleanse✨ it✨, then✨ poured✨ the✨ rest🕊️ at✨ the✨ base✨. He✨ set✨ the✨ altar🙏 apart✨ for✨ atonement✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "He✨ took✨ the✨ inner-organ✨ fat✨, the✨ fatty✨ covering✨ over✨ the✨ liver✨, and✨ both✨ kidneys✨ with✨ their✨ fat✨, and✨ burned🔥 them✨ on✨ the✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "But✨ the✨ bull's✨ body✨, skin✨, flesh✨, and✨ dung✨ went✨ outside✨ the✨ camp✨ to✨ be✨ burned🔥, as✨ the✨ LORD🙏 commanded✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Next✨ came✨ the✨ burnt-offering🔥 ram✨. Aaron✨ and✨ his✨ sons🫶 placed✨ their✨ hands✨ on✨ its✨ head✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Moses✨ slaughtered😭 it✨ and✨ splashed✨ the✨ blood😭 all✨ around✨ the✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Then✨ he✨ divided✨ the✨ ram✨. Head✨, cut✨ portions✨, and✨ fat✨ went✨ into✨ the✨ fire🔥.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "After✨ washing✨ the✨ inner✨ organs✨ and✨ legs✨ in✨ water🌍, he✨ burned🔥 the✨ whole💯 ram✨ on✨ the✨ altar🙏: a✨ burnt🔥 offering✨ by✨ fire🔥, a✨ pleasing✨ aroma✨ to✨ the✨ LORD🙏, as✨ the✨ LORD🙏 commanded✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "The✨ second✨ ram✨ came✨ next✨, the✨ ordination✨ ram✨. Aaron✨ and✨ his✨ sons🫶 laid✨ their✨ hands✨ on✨ its✨ head✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Moses✨ slaughtered😭 it✨, then✨ touched✨ its✨ blood😭 to✨ Aaron's✨ right✨ ear✨ tip✨, right✨ thumb✨, and✨ right✨ big✨ toe✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "He✨ brought✨ Aaron's✨ sons🫶 forward✨ and✨ touched✨ blood😭 to✨ each✨ right✨ ear✨ tip✨, right✨ thumb✨, and✨ right✨ big✨ toe✨. Then✨ he✨ splashed✨ blood😭 around✨ the✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "He✨ took✨ the✨ fat✨, the✨ fat✨ tail✨, the✨ fat✨ around✨ the✨ inner✨ organs✨, the✨ fatty✨ covering✨ over✨ the✨ liver✨, both✨ kidneys✨ with✨ their✨ fat✨, and✨ the✨ right✨ shoulder✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "From✨ the✨ unleavened-bread✨ basket✨ before✨ the✨ LORD🙏, he✨ took✨ one✨ plain🌍 cake✨, one✨ cake✨ mixed✨ with✨ oil✨, and✨ one✨ wafer✨, and✨ placed✨ them✨ on✨ the✨ fat✨ and✨ right✨ shoulder✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Into✨ Aaron's✨ hands✨ and✨ his✨ sons🫶' hands✨ went✨ the✨ whole💯 offering✨. They✨ waved✨ it✨ before✨ the✨ LORD🙏 as✨ a✨ wave✨ offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Moses✨ took✨ it✨ back✨ from✨ their✨ hands✨ and✨ burned🔥 it✨ on✨ the✨ altar🙏 above✨ the✨ burnt🔥 offering✨. This✨ ordination✨ offering✨ by✨ fire🔥 was✨ a✨ pleasing✨ aroma✨ to✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Moses✨ took✨ the✨ breast✨ and✨ waved✨ it✨ before✨ the✨ LORD🙏. It✨ was✨ his✨ own✨ share✨ from✨ the✨ ordination✨ ram✨, just✨ as✨ the✨ LORD🙏 commanded✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "He✨ took✨ anointing✨ oil✨ and✨ blood😭 from✨ the✨ altar🙏 and✨ sprinkled✨ both✨ on✨ Aaron✨ and✨ his✨ clothes✨, and✨ on✨ his✨ sons🫶 and✨ their✨ clothes✨. That✨ set✨ them✨ and✨ their✨ clothes✨ apart✨ as✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Moses✨ told✨ Aaron✨ and✨ his✨ sons🫶, 'Boil✨ the✨ meat✨ at✨ the✨ meeting✨ tent✨ entrance✨. Eat✨ it✨ there✨ with✨ the✨ bread✨ from✨ the✨ ordination✨ basket✨, as✨ I✨ commanded✨: Aaron✨ and✨ his✨ sons🫶 must✨ eat✨ it✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "'Burn🔥 whatever✨ meat✨ and✨ bread✨ remain✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "'Stay✨ at✨ the✨ meeting✨ tent✨ entrance✨ for✨ seven✨ days✨, until✨ your✨ ordination✨ days✨ end✨. It✨ takes✨ seven✨ days✨ to✨ set✨ you✨ apart✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "'What✨ was✨ done✨ today✨ is✨ what✨ the✨ LORD🙏 commanded✨ for✨ your✨ atonement✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "'Stay✨ at✨ the✨ meeting✨ tent✨ entrance✨ day✨ and✨ night✨ for✨ seven✨ days✨. Keep✨ the✨ LORD's🙏 command✨ so✨ you✨ do✨ not✨ die😭. That✨ is✨ what✨ he✨ told✨ me✨ to✨ do✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "Aaron✨ and✨ his✨ sons🫶 did✨ everything💯 the✨ LORD🙏 commanded✨ through✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

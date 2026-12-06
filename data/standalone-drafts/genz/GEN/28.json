@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 28,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "62cd8ad95b3e39330baf533db7766849846309141559d0245f1f410d588e2910",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify family links, Mahalath and other wives, the dream and promise, directions, Bethel/Luz, vow and tenth, voice, emoji context, and rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Isaac✨ called✨ Jacob✨, blessed🙏 him✨, and✨ gave✨ him✨ a✨ clear✨ command✨: 'Do✨ not✨ marry✨ a✨ woman✨ from✨ Canaan✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Go✨ to✨ Padanaram✨, to✨ your✨ grandfather✨ Bethuel's✨ house✨. Choose✨ a✨ wife🫶 from✨ the✨ daughters🫶 of✨ Laban✨, your✨ mother's🫶 brother🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "May✨ God🙏 Almighty✨ bless🙏 you✨, make✨ you✨ fruitful✨, and✨ multiply✨ your✨ family🫶 into✨ a✨ great💯 gathering✨ of✨ peoples✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "May✨ he✨ give✨ you✨ and✨ your✨ descendants✨ Abraham's✨ blessing🙏, so✨ you✨ inherit✨ the✨ land🌍 where✨ you✨ now✨ live✨ as✨ a✨ stranger✨, the✨ land🌍 God🙏 gave✨ Abraham✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Isaac✨ sent✨ Jacob✨ away✨. Jacob✨ traveled✨ to✨ Padanaram✨, to✨ Laban✨ the✨ Syrian✨, son🫶 of✨ Bethuel✨ and✨ brother🫶 of✨ Rebekah✨, the✨ mother🫶 of✨ Jacob✨ and✨ Esau✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Esau✨ saw✨ Isaac✨ bless🙏 Jacob✨ and✨ send✨ him✨ to✨ Padanaram✨ to✨ find✨ a✨ wife🫶. He✨ also✨ heard✨ Isaac✨ command✨ Jacob✨ not✨ to✨ marry✨ a✨ Canaanite✨ woman✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Jacob✨ obeyed✨ his✨ father🫶 and✨ mother🫶 and✨ left✨ for✨ Padanaram✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Esau✨ realized✨ that✨ the✨ women✨ of✨ Canaan✨ did✨ not✨ please✨ his✨ father🫶 Isaac✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "So✨ Esau✨ went✨ to✨ Ishmael's✨ family🫶 and✨ married✨ Mahalath✨ in✨ addition✨ to✨ his✨ other✨ wives✨. She✨ was✨ Ishmael's✨ daughter🫶, Abraham's✨ granddaughter✨, and✨ Nebajoth's✨ sister🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Jacob✨ left✨ Beersheba✨ and✨ headed✨ toward✨ Haran✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "At✨ sunset🔥 he✨ stopped✨ in✨ one✨ place✨ for✨ the✨ night✨. He✨ put✨ a✨ stone✨ beneath✨ his✨ head✨ and✨ lay✨ down✨ to✨ sleep✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "In✨ a✨ dream✨ he✨ saw✨ a✨ ladder✨ reaching✨ from✨ earth🌍 up✨ to✨ heaven🌍. Angels✨ of✨ God🙏 were✨ going✨ up✨ and✨ down✨ on✨ it✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "The✨ LORD🙏 stood✨ above✨ it✨: 'I✨ am✨ the✨ LORD🙏, God🙏 of✨ your✨ father🫶 Abraham✨ and✨ God🙏 of✨ Isaac✨. The✨ land🌍 beneath✨ you✨ I✨ will✨ give✨ to✨ you✨ and✨ your✨ descendants✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Your✨ descendants✨ will✨ be✨ like✨ dust✨ across✨ the✨ earth🌍. They✨ will✨ spread✨ west✨, east✨, north✨, and✨ south✨. Through✨ you✨ and✨ your✨ descendants✨ every💯 family🫶 on✨ earth🌍 will✨ be✨ blessed🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "I✨ am✨ with✨ you✨. I✨ will✨ guard✨ you✨ wherever✨ you✨ go✨ and✨ bring✨ you✨ back✨ to✨ this✨ land🌍. I✨ will✨ not✨ leave✨ you✨ until✨ I✨ have✨ done✨ everything💯 I✨ promised🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Jacob✨ woke✨ up✨ and✨ said✨, 'The✨ LORD🙏 is✨ in✨ this✨ place✨, for✨ real✨, and✨ I✨ did✨ not✨ know✨ it✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Awe✨ took✨ hold✨ of✨ him✨. 'How✨ fearsome😭 this✨ place✨ is✨! This✨ has✨ to✨ be✨ God's🙏 house✨, the✨ gateway✨ to✨ heaven🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Early✨ the✨ next✨ morning✨, Jacob✨ stood✨ the✨ stone✨ he✨ had✨ slept✨ on✨ upright✨ as✨ a✨ pillar✨ and✨ poured✨ oil✨ over✨ it✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "He✨ named✨ the✨ place✨ Bethel✨; before✨ that✨, the✨ city🌍 had✨ been✨ called✨ Luz✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Jacob✨ made✨ a✨ vow✨: 'If✨ God🙏 stays✨ with✨ me✨, guards✨ me✨ on✨ this✨ journey✨, and✨ gives✨ me✨ food✨ to✨ eat✨ and✨ clothes✨ to✨ wear✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "and✨ if✨ I✨ return✨ safely✨ to✨ my✨ father's🫶 house✨, then✨ the✨ LORD🙏 will✨ be✨ my✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "This✨ stone✨ I✨ raised✨ will✨ be✨ God's🙏 house✨. From✨ everything💯 you✨ give✨ me✨, I✨ will✨ give✨ you✨ one✨ tenth✨.'",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

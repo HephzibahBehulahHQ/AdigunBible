@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 11,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "c41ad1abec24e96d6f71e53f7f89bd1975d66121ed05d2423503040f840dc165",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify the silver/gold request verb, timing and speaker in verses 4–8, the scope of firstborn deaths, the dog image, Pharaoh’s servants’ predicted response, and divine hardening.",
+    "Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 tell✨ Moses✨: 'One✨ more✨ plague😭 I✨ go✨ bring✨ on✨ Pharaoh✨ and✨ Egypt✨. After✨ that✨ e✨ go✨ release✨ una✨; e✨ go✨ even✨ drive✨ every💯 one✨ of✨ una✨ comot✨ from✨ here✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "'Tell✨ the✨ people✨ now✨: every💯 man✨ and✨ woman✨ must✨ ask✨ their✨ Egypt✨ neighbours✨ for✨ silver✨ and✨ gold✨ jewellery✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "The✨ LORD🙏 make✨ Egypt✨ people✨ favour✨ Israel✨ people✨. Moses✨ too✨ become✨ highly✨ respected✨ for✨ Egypt✨, both✨ Pharaoh✨ servants✨ and✨ ordinary✨ people✨ honour✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Moses✨ tell✨ Pharaoh✨: 'The✨ LORD🙏 talk✨ say✨: Around✨ midnight✨ I✨ go✨ pass✨ through✨ the✨ middle✨ of✨ Egypt✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "'Every💯 firstborn✨ for✨ Egypt✨ go✨ die😭: from✨ the✨ firstborn✨ of✨ Pharaoh✨ wey✨ dey✨ sit✨ on✨ throne✨ to✨ the✨ firstborn✨ of✨ servant✨ woman✨ wey✨ dey✨ grind✨ at✨ mill✨, plus✨ firstborn✨ of✨ all✨ animals✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "'A✨ cry😭 of✨ grief✨ go✨ fill✨ Egypt✨, louder✨ than✨ any✨ before✨ and✨ any✨ wey✨ go✨ come✨ after✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "'But✨ for✨ Israel✨ children🫶, not✨ even✨ dog✨ go✨ bark✨ at✨ person✨ or✨ animal✨. Then✨ una✨ go✨ know✨ say✨ the✨ LORD🙏 make✨ clear✨ difference✨ between✨ Egypt✨ and✨ Israel✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "'All✨ your✨ servants✨ go✨ come✨ bow✨ before✨ me✨ and✨ beg✨: Leave✨, you✨ and✨ all✨ your✨ followers✨. After✨ that✨, I✨ go✨ leave✨.' Moses✨ then✨ comot✨ from✨ Pharaoh✨ with✨ hot✨ anger✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "The✨ LORD🙏 tell✨ Moses✨: 'Pharaoh✨ no✨ go✨ listen✨ to✨ una✨, so✨ I✨ go✨ do✨ even✨ more✨ wonders✨ across✨ Egypt✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Moses✨ and✨ Aaron✨ do✨ all✨ these✨ wonders✨ before✨ Pharaoh✨, but✨ the✨ LORD🙏 harden✨ Pharaoh✨ heart❤️, and✨ e✨ no✨ release✨ Israel✨ children🫶 from✨ im✨ land🌍.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

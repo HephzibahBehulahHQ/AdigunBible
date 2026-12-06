@@ -8,19 +8,23 @@
   "model": "qwen3-8b",
   "provider": "local",
   "reviewStatus": "pending",
-  "emojiMethod": "automatic-pending-review",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
   "reviewIssues": [
     "Verse 4 omits God's judgment that the light was good and adds that God lit the light.",
-    "Verses 1 and 2 need review for accurate meaning and a full Gen Z voice; these are sampled issues, not an exhaustive review."
+    "Verses 1 and 2 need review for accurate meaning and a full Gen Z voice; these are sampled issues, not an exhaustive review.",
+    "Source comparison corrected meaning, speaker, code-switch, or voice issues in verses 1,2,4,5,7,8,9,10,12,13,24,27,31; independent full-chapter review remains pending.",
+    "Automatic context-based palette markers refreshed without changing verse words; every emoji still needs independent editorial review."
   ],
   "verses": [
     {
       "number": 1,
-      "text": "In✨ the✨ start🔥, God🙏 made✨ the✨ sky🌍 and✨ the✨ earth🌍."
+      "text": "Before✨ the✨ story✨ had✨ a✨ setting✨, God🙏 brought✨ the✨ heavens🌍 and✨ the✨ earth🌍 into✨ existence✨. No✨ cap✨.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 2,
-      "text": "The✨ world✨ was✨ all✨ messed✨ up✨, nothing✨ going✨ on✨. Darkness👀 covered✨ the✨ deep✨, and✨ God’s🙏 Spirit🕊️ hovered✨ over✨ the✨ waters🌍."
+      "text": "The✨ earth🌍 had✨ no✨ shape✨ and✨ lay✨ empty✨. Darkness👀 covered✨ the✨ deep✨, but✨ God’s🙏 Spirit🕊️ was✨ already✨ moving✨ over✨ the✨ waters🌍.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 3,
@@ -28,11 +32,13 @@
     },
     {
       "number": 4,
-      "text": "God🙏 lit✨ the✨ light🔥, it✨ was✨ lit✨. Then✨ He✨ split✨ the✨ light🔥 from✨ the✨ dark👀."
+      "text": "God🙏 saw✨ the✨ light🔥—good✨, for✨ real✨. Then✨ He✨ drew✨ a✨ line✨ between✨ light🔥 and✨ darkness👀.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 5,
-      "text": "God🙏 named✨ the✨ light🔥 Day✨, the✨ dark👀 Night✨. Evening✨ came✨, morning✨ followed✨. Day✨ one✨, done✨."
+      "text": "God🙏 gave✨ the✨ light🔥 a✨ name✨: Day✨. Darkness👀 got✨ its✨ name✨ too✨: Night✨. Evening✨ passed✨, morning✨ arrived✨—day✨ one✨.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 6,
@@ -40,19 +46,23 @@
     },
     {
       "number": 7,
-      "text": "And✨ God🙏 made✨ that✨ sky🌍 thing✨, split✨ the✨ water🌍 below✨ from✨ the✨ water🌍 above✨, and✨ boom✨, it✨ happened✨."
+      "text": "God🙏 made✨ that✨ expanse✨ and✨ split✨ the✨ waters🌍 beneath✨ it✨ from✨ the✨ waters🌍 above✨ it✨. And✨ just✨ like✨ that✨, it✨ was✨ so✨.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 8,
-      "text": "God🙏 named✨ that✨ space✨ Heaven🌍. Evening✨ came✨, then✨ day✨ rolled✨ in✨. Second✨ day✨, done✨."
+      "text": "God🙏 named✨ the✨ expanse✨ Heaven🌍. Evening✨ came✨, morning✨ followed✨—day✨ two✨.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 9,
-      "text": "And✨ God🙏 said✨, “Omi✨ under✨ the✨ sky🌍, gather✨ up✨ in✨ one✨ place✨. Let✨ the✨ dry✨ land🌍 come✨ out✨!” And✨ it✨ happened✨."
+      "text": "God🙏 said✨, \"Let✨ the✨ waters🌍 under✨ the✨ sky🌍 gather✨ in✨ one✨ place✨, and✨ let✨ dry✨ land🌍 appear✨.\" And✨ just✨ like✨ that✨, it✨ did✨.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 10,
-      "text": "God🙏 named✨ the✨ dry✨ land🌍 Earth🌍, and✨ the✨ waters🌍 gathered✨ into✨ Seas🌍. He✨ checked✨ it✨ out✨—good✨ vibes✨ only✨."
+      "text": "God🙏 named✨ the✨ dry✨ land🌍 Earth🌍 and✨ the✨ gathered✨ waters🌍 Seas🌍. Then✨ He✨ saw✨ it✨, and✨ it✨ was✨ good✨—straight✨ up✨.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 11,
@@ -60,11 +70,13 @@
     },
     {
       "number": 12,
-      "text": "And✨ the✨ earth🌍 dropped✨ some✨ fresh✨ green✨ stuff✨, plants✨ growing✨ their✨ own✨ kind✨ of✨ seeds👀, trees✨ bearing✨ fruit✨ with✨ seeds👀 inside✨, all✨ in✨ their✨ own✨ categories✨. God🙏 looked👀 at✨ it✨ and✨ said✨, \"This✨ is✨ good✨.\""
+      "text": "The✨ earth🌍 came✨ through✨: grass✨, plants✨ with✨ their✨ own✨ kinds✨ of✨ seed👀, and✨ fruit✨ trees✨ with✨ seed👀 inside✨ their✨ fruit✨—each✨ true✨ to✨ its✨ kind✨. God🙏 looked👀 and✨ saw✨ it✨ was✨ good✨.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 13,
-      "text": "Evening✨ dropped✨, then✨ day✨ rolled✨ in✨. Third✨ day✨, done✨."
+      "text": "Evening✨ came✨, morning✨ followed✨—day✨ three✨.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 14,
@@ -80,7 +92,7 @@
     },
     {
       "number": 17,
-      "text": "And✨ God🙏 put✨ those✨ lights🔥 in✨ the✨ sky🌍 to✨ shine✨ bright✨ over✨ the✨ earth🌍, giving✨ light🔥 to✨ the✨ world✨."
+      "text": "And✨ God🙏 put✨ those✨ lights🔥 in✨ the✨ sky🌍 to✨ shine✨ bright✨ over✨ the✨ earth🌍, giving✨ light🔥 to✨ the✨ world🌍."
     },
     {
       "number": 18,
@@ -96,11 +108,11 @@
     },
     {
       "number": 21,
-      "text": "God🙏 made✨ big✨ sea🌍 creatures✨ and✨ all✨ the✨ living✨ things✨ in✨ the✨ water🌍, each✨ in✨ their✨ own✨ category✨. He✨ made✨ every✨ kind✨ of✨ flying✨ bird✨ too✨. God🙏 checked✨ it✨ out✨, and✨ it✨ was✨ good✨."
+      "text": "God🙏 made✨ big✨ sea🌍 creatures✨ and✨ all✨ the✨ living✨ things✨ in✨ the✨ water🌍, each✨ in✨ their✨ own✨ category✨. He✨ made✨ every💯 kind✨ of✨ flying✨ bird✨ too✨. God🙏 checked✨ it✨ out✨, and✨ it✨ was✨ good✨."
     },
     {
       "number": 22,
-      "text": "And✨ God🙏 blessed✨ them✨, saying✨, “Be✨ fruitful✨, multiply✨, fill✨ the✨ seas🌍 with✨ life✨, and✨ let✨ birds✨ spread✨ and✨ multiply✨ across✨ the✨ Earth🌍.”"
+      "text": "And✨ God🙏 blessed🙏 them✨, saying✨, “Be✨ fruitful✨, multiply✨, fill✨ the✨ seas🌍 with✨ life✨, and✨ let✨ birds✨ spread✨ and✨ multiply✨ across✨ the✨ Earth🌍.”"
     },
     {
       "number": 23,
@@ -108,35 +120,38 @@
     },
     {
       "number": 24,
-      "text": "God🙏 said✨, “Earth🌍, pop✨ out✨ all✨ the✨ living✨ creatures✨—cows✨, bugs✨, and✨ beasts✨—each✨ in✨ their✨ own✨ category✨.” And✨ it✨ happened✨, boom✨."
+      "text": "God🙏 said✨, \"Earth🌍, bring✨ out✨ living✨ creatures✨, each✨ in✨ its✨ own✨ kind✨: cattle✨, crawling✨ things✨, and✨ wild✨ animals✨.\" And✨ it✨ happened✨—just✨ like✨ that✨.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 25,
-      "text": "And✨ God🙏 made✨ every✨ kind✨ of✨ wild✨ animal✨, every✨ kind✨ of✨ livestock✨, and✨ every✨ kind✨ of✨ creature✨ that✨ crawls✨ on✨ the✨ ground✨. He✨ looked👀 at✨ it✨ all✨ and✨ saw✨ it✨ was✨ good✨."
+      "text": "And✨ God🙏 made✨ every💯 kind✨ of✨ wild✨ animal✨, every💯 kind✨ of✨ livestock🌍, and✨ every💯 kind✨ of✨ creature✨ that✨ crawls✨ on✨ the✨ ground🌍. He✨ looked👀 at✨ it✨ all✨ and✨ saw✨ it✨ was✨ good✨."
     },
     {
       "number": 26,
-      "text": "And✨ God🙏 said✨, “Let’s✨ make✨ humans✨ in✨ Our✨ image✨, in✨ Our✨ likeness✨. They’ll✨ rule✨ over✨ the✨ fish✨ of✨ the✨ sea🌍, the✨ birds✨ of✨ the✨ air✨, the✨ cattle✨, the✨ whole✨ earth🌍, and✨ every✨ creeping✨ thing✨ that✨ crawls✨ on✨ the✨ earth🌍.”"
+      "text": "And✨ God🙏 said✨, “Let’s✨ make✨ humans✨ in✨ Our✨ image✨, in✨ Our✨ likeness✨. They’ll✨ rule✨ over✨ the✨ fish✨ of✨ the✨ sea🌍, the✨ birds✨ of✨ the✨ air✨, the✨ cattle✨, the✨ whole💯 earth🌍, and✨ every💯 creeping✨ thing✨ that✨ crawls✨ on✨ the✨ earth🌍.”"
     },
     {
       "number": 27,
-      "text": "God🙏 made✨ humans✨ in✨ His✨ own✨ image✨. In✨ God’s🙏 image✨ He✨ made✨ them✨. He✨ made✨ them✨ male✨ and✨ female✨."
+      "text": "God🙏 did✨ it✨: He✨ created✨ humans✨ in✨ His✨ own✨ image✨—in✨ God’s🙏 image✨ He✨ made✨ them✨, male✨ and✨ female✨.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 28,
-      "text": "God🙏 blessed✨ them✨ and✨ said✨, “Be✨ fruitful✨, multiply✨, fill✨ the✨ Earth🌍, and✨ take✨ charge✨. Rule✨ over✨ the✨ fish✨ in✨ the✨ sea🌍, the✨ birds✨ in✨ the✨ sky🌍, and✨ every✨ living✨ thing✨ that✨ moves✨ on✨ the✨ ground✨.”"
+      "text": "God🙏 blessed🙏 them✨ and✨ said✨, “Be✨ fruitful✨, multiply✨, fill✨ the✨ Earth🌍, and✨ take✨ charge✨. Rule✨ over✨ the✨ fish✨ in✨ the✨ sea🌍, the✨ birds✨ in✨ the✨ sky🌍, and✨ every💯 living✨ thing✨ that✨ moves✨ on✨ the✨ ground🌍.”"
     },
     {
       "number": 29,
-      "text": "And✨ God🙏 said✨, \"Look👀, I’m✨ giving✨ you✨ every✨ plant✨ on✨ Earth🌍 that✨ makes✨ seeds👀 and✨ every✨ tree✨ that✨ grows✨ fruit✨ with✨ its✨ own✨ seed👀 inside✨. That’s✨ your✨ food✨.\""
+      "text": "And✨ God🙏 said✨, \"Look👀, I’m✨ giving✨ you✨ every💯 plant✨ on✨ Earth🌍 that✨ makes✨ seeds👀 and✨ every💯 tree✨ that✨ grows✨ fruit✨ with✨ its✨ own✨ seed👀 inside✨. That’s✨ your✨ food✨.\""
     },
     {
       "number": 30,
-      "text": "I’m✨ giving✨ every✨ wild✨ animal✨, every✨ bird✨ in✨ the✨ sky🌍, and✨ every✨ creature✨ crawling✨ on✨ the✨ ground✨ that✨ breathes🕊️ life✨—green✨ plants✨ to✨ eat✨ as✨ food✨. And✨ it✨ was✨ so✨."
+      "text": "I’m✨ giving✨ every💯 wild✨ animal✨, every💯 bird✨ in✨ the✨ sky🌍, and✨ every💯 creature✨ crawling✨ on✨ the✨ ground🌍 that✨ breathes🕊️ life✨—green✨ plants✨ to✨ eat✨ as✨ food✨. And✨ it✨ was✨ so✨."
     },
     {
       "number": 31,
-      "text": "God🙏 checked✨ out✨ everything✨ He✨ made✨. It✨ was✨ *so✨* good✨. Night✨ came✨, then✨ day✨. Sixth✨ day✨, done✨."
+      "text": "God🙏 looked👀 over✨ everything💯 He✨ had✨ made✨, and✨ there✨ it✨ was✨: very✨ good✨. Evening✨ passed✨, morning✨ arrived✨—day✨ six✨.",
+      "draftMethod": "editorial-correction"
     }
   ]
 }

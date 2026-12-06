@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 34,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "d4de3990276a7c1886a161f49138506332e2d80714b67721083608b707b77912",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Serious sexual violence, deception, mass killing, and captivity require close meaning and tone review. Independently verify Dinah/Shechem/Hamor/Simeon/Levi roles, speech attribution, circumcision terms, third-day timing, violence and plunder scope, Pidgin idiom, emoji context, and rendering.",
+    "Verse 2 defiled/violated, verse 19 Shechem’s status, verse 25 boldly/without resistance, verse 27 sons’ plunder, and verse 31 harlot term need source/original-language meaning review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Dinah✨, Leah✨ daughter🫶 wey✨ she✨ born🫶 for✨ Jacob✨, go✨ out✨ to✨ see👀 di✨ young✨ women✨ of✨ dat✨ land🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Shechem✨, son🫶 of✨ Hamor✨ di✨ Hivite✨ ruler✨, see👀 her✨, seize✨ her✨, sleep✨ with✨ her✨, and✨ violate✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "After✨ dat✨, Shechem✨ heart❤️ hold✨ tight✨ to✨ Dinah✨, Jacob✨ daughter🫶. E✨ love❤️ her✨ and✨ talk✨ gently✨ to✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Shechem✨ tell✨ him✨ papa🫶 Hamor✨, \"Get✨ dis✨ young✨ woman✨ for✨ me✨ as✨ wife🫶.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Jacob✨ hear✨ say✨ Shechem✨ don✨ violate✨ him✨ daughter🫶 Dinah✨. Him✨ sons🫶 still✨ dey✨ field🌍 with✨ di✨ livestock🌍, so✨ e✨ keep✨ quiet✨ until✨ dem✨ return✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Hamor✨, Shechem✨ papa🫶, go✨ meet✨ Jacob✨ to✨ discuss✨ di✨ matter✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Jacob✨ sons🫶 hear✨ di✨ news✨ and✨ come✨ back✨ from✨ field🌍. Grief✨ and✨ anger✨ grip✨ dem✨, because✨ Shechem✨ sleep✨ with✨ Jacob✨ daughter🫶 and✨ do✨ disgraceful✨ thing✨ for✨ Israel✨; such✨ thing✨ no✨ suppose✨ happen✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Hamor✨ appeal✨ to✨ dem✨: \"My✨ son🫶 Shechem✨ heart❤️ dey✨ for✨ your✨ daughter🫶. Abeg✨ give✨ her✨ to✨ am✨ as✨ wife🫶.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "\"Make✨ our✨ families✨ marry✨ each✨ other✨. Give✨ us✨ your✨ daughters🫶 and✨ take✨ our✨ daughters🫶 too✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "\"Stay✨ with✨ us✨. Di✨ land🌍 open✨ for✨ una✨: live✨ here✨, trade✨ here✨, and✨ get✨ property✨ here✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Shechem✨ tell✨ Dinah✨ papa🫶 and✨ brothers🫶, \"Abeg✨ show✨ me✨ favour✨. Anything✨ una✨ ask✨, I✨ go✨ give✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "\"Even✨ if✨ una✨ name✨ big✨ bride-price✨ and✨ gifts✨, I✨ go✨ pay✨ wetin✨ una✨ talk✨. Just✨ give✨ me✨ di✨ young✨ woman✨ as✨ wife🫶.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Jacob✨ sons🫶 answer✨ Shechem✨ and✨ him✨ papa🫶 Hamor✨ with✨ deceit✨, because✨ Shechem✨ don✨ violate✨ dia✨ sister🫶 Dinah✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Dem✨ say✨, \"We✨ no✨ fit✨ give✨ our✨ sister🫶 to✨ man✨ wey✨ no✨ circumcise✨; dat✨ go✨ bring✨ shame✨ for✨ us✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "\"We✨ fit✨ agree✨ only✨ if✨ una✨ become✨ like✨ us✨: every💯 male✨ among✨ una✨ must✨ circumcise✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "\"Den✨ we✨ go✨ exchange✨ daughters🫶 for✨ marriage✨, live✨ among✨ una✨, and✨ become✨ one✨ people✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "\"But✨ if✨ una✨ no✨ listen✨ and✨ no✨ circumcise✨, we✨ go✨ take✨ our✨ sister🫶 and✨ leave✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Wetin✨ dem✨ propose✨ sweet✨ Hamor✨ and✨ him✨ pikin🫶 Shechem✨ well✨ well✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Di✨ young✨ man✨ no✨ delay✨ to✨ do✨ am✨, because✨ e✨ deeply✨ want✨ Jacob✨ daughter🫶. For✨ him✨ papa🫶 household✨, e✨ get✨ di✨ highest✨ standing✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Hamor✨ and✨ Shechem✨ go✨ di✨ city🌍 gate✨, where✨ dem✨ speak✨ to✨ di✨ men✨ of✨ dia✨ city🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "\"These✨ people✨ dey✨ peaceful🕊️ with✨ us✨. Make✨ dem✨ live✨ and✨ trade✨ for✨ our✨ land🌍; space✨ dey✨ enough✨. Make✨ we✨ marry✨ dia✨ daughters🫶, and✨ give✨ dem✨ our✨ daughters🫶.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "\"Dem✨ go✨ agree✨ to✨ live✨ with✨ us✨ as✨ one✨ people✨ only✨ if✨ every💯 man✨ among✨ us✨ circumcise✨, same✨ as✨ dem✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "\"Dia✨ animals✨ and✨ property✨ go✨ become✨ our✨ own✨, abi✨? Make✨ we✨ agree✨, den✨ dem✨ go✨ settle✨ among✨ us✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "All✨ di✨ men✨ wey✨ gather✨ for✨ city🌍 gate✨ listen✨ to✨ Hamor✨ and✨ Shechem✨. Every💯 male✨ among✨ dem✨ circumcise✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "On✨ di✨ third✨ day✨, while✨ dem✨ still✨ dey✨ pain✨, two✨ of✨ Jacob✨ sons🫶, Simeon✨ and✨ Levi✨, Dinah✨ brothers🫶, carry✨ swords✨ enter✨ di✨ city🌍 without✨ resistance✨ and✨ kill😭 all✨ di✨ males✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Dem✨ kill😭 Hamor✨ and✨ him✨ son🫶 Shechem✨ with✨ sword✨, take✨ Dinah✨ from✨ Shechem✨ house✨, and✨ leave✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Di✨ other✨ sons🫶 of✨ Jacob✨ come✨ upon✨ di✨ dead✨ men✨ and✨ loot✨ di✨ city🌍, because✨ dia✨ sister🫶 don✨ suffer✨ violation✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Dem✨ take✨ di✨ sheep✨, cattle✨, and✨ donkeys✨, plus✨ everything💯 for✨ di✨ city🌍 and✨ fields🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Dem✨ take✨ all✨ di✨ wealth✨, capture✨ di✨ children🫶 and✨ wives✨, and✨ carry✨ away✨ everything💯 inside✨ di✨ houses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Jacob✨ tell✨ Simeon✨ and✨ Levi✨, \"Una✨ don✨ put✨ me✨ for✨ serious✨ trouble😭. Di✨ Canaanites✨ and✨ Perizzites✨ for✨ dis✨ land🌍 go✨ hate✨ me✨. Our✨ number✨ small✨; if✨ dem✨ join✨ forces✨ to✨ attack😭, dem✨ go✨ kill😭 me✨ and✨ wipe✨ out✨ my✨ whole💯 household✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "But✨ dem✨ answer✨, \"Shechem✨ suppose✨ treat✨ our✨ sister🫶 like✨ prostitute✨?\"",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 38,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "65555425a58961215625d61a8d51cae7de31d3f33b397d7b8bf03b6662aca024",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify Judah/Hirah/Er/Onan/Shelah/Tamar relationships, widow and levirate obligation, Onan’s action, Judah’s pledge, Tamar’s risk, the twins’ birth order and names, Gen Z voice, emoji context, and rendering. Treat sexual content and threatened execution with gravity.",
+    "Verse 8 levirate wording, verse 14 open place/Enaim, verse 18 bracelets/cords, verse 21 harlot/cult prostitute, and verses 29–30 Pharez/Zarah names need original-language/source meaning review.",
+    "Gen Z voice triage flags verse 26; preserve Judah’s quoted admission while independently reviewing surrounding narrative voice."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Around✨ that✨ time✨, Judah✨ left✨ his✨ brothers🫶 and✨ stayed✨ near✨ an✨ Adullamite✨ man✨ named✨ Hirah✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "That's✨ where✨ Judah✨ met✨ the✨ daughter🫶 of✨ Shuah✨, a✨ Canaanite✨. He✨ took✨ her✨ as✨ his✨ wife🫶 and✨ slept✨ with✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "She✨ became✨ pregnant✨ and✨ had✨ a✨ son🫶. Judah✨ named✨ him✨ Er✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "She✨ became✨ pregnant✨ again✨ and✨ had✨ another✨ son🫶, whom✨ she✨ named✨ Onan✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "She✨ had✨ a✨ third✨ son🫶 and✨ named✨ him✨ Shelah✨. Judah✨ was✨ at✨ Chezib✨ when✨ he✨ was✨ born🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "For✨ Er✨, his✨ firstborn✨, Judah✨ chose✨ a✨ wife🫶 named✨ Tamar✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "But✨ Er✨, Judah's✨ firstborn✨, did✨ evil😭 in✨ the✨ LORD's🙏 sight👀. The✨ LORD🙏 put✨ him✨ to✨ death😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Judah✨ told✨ Onan✨, \"Marry✨ your✨ brother's🫶 widow✨ and✨ sleep✨ with✨ her✨, so✨ she✨ can✨ have✨ a✨ child🫶 for✨ your✨ brother🫶.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Onan✨ knew✨ the✨ child🫶 wouldn't✨ count✨ as✨ his✨. So✨ when✨ he✨ slept✨ with✨ his✨ brother's🫶 wife🫶, he✨ spilled✨ his✨ seed👀 on✨ the✨ ground🌍 to✨ keep✨ her✨ from✨ having✨ a✨ child🫶 for✨ his✨ brother🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "What✨ Onan✨ did✨ displeased✨ the✨ LORD🙏, and✨ the✨ LORD🙏 put✨ him✨ to✨ death😭 too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Judah✨ told✨ his✨ daughter-in-law🫶 Tamar✨, \"Live✨ as✨ a✨ widow✨ in✨ your✨ father's🫶 house✨ until✨ my✨ son🫶 Shelah✨ grows✨ up✨.\" Judah✨ feared😭 Shelah✨ might✨ die😭 like✨ his✨ brothers🫶. Tamar✨ went✨ to✨ live✨ with✨ her✨ father🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Years✨ passed✨. Judah's✨ wife🫶, Shuah's✨ daughter🫶, died😭. After✨ Judah's✨ grief✨ eased✨, he✨ went✨ to✨ Timnath✨ to✨ join✨ the✨ people✨ shearing✨ his✨ sheep✨, with✨ his✨ Adullamite✨ friend❤️ Hirah✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Someone✨ told✨ Tamar✨, \"Your✨ father-in-law🫶 is✨ on✨ his✨ way✨ to✨ Timnath✨ to✨ shear✨ his✨ sheep✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Tamar✨ took✨ off✨ her✨ widow's✨ clothes✨, covered✨ herself✨ with✨ a✨ veil✨, wrapped✨ herself✨, and✨ sat✨ by✨ the✨ road✨ to✨ Timnath✨. Shelah✨ was✨ grown✨, but✨ Judah✨ had✨ not✨ given✨ him✨ to✨ her✨ as✨ a✨ husband🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Judah✨ saw✨ her✨. With✨ her✨ face✨ hidden✨ by✨ the✨ veil✨, he✨ took✨ her✨ for✨ a✨ prostitute✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "He✨ approached✨ her✨ by✨ the✨ road✨. \"Please✨ let✨ me✨ sleep✨ with✨ you✨,\" he✨ said✨, unaware✨ she✨ was✨ his✨ daughter-in-law🫶. She✨ asked✨, \"What✨ will✨ you✨ give✨ me✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "\"I'll✨ send✨ a✨ young✨ goat✨ from✨ my✨ flock✨,\" Judah✨ said✨. Tamar✨ asked✨, \"Will✨ you✨ leave✨ me✨ a✨ pledge✨ until✨ it✨ arrives✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "\"What✨ pledge✨?\" he✨ asked✨. \"Your✨ signet✨, your✨ bracelets✨, and✨ the✨ staff✨ in✨ your✨ hand✨,\" she✨ answered✨. Judah✨ handed✨ them✨ over✨ and✨ slept✨ with✨ her✨. She✨ became✨ pregnant✨ by✨ him✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Tamar✨ left✨, removed✨ her✨ veil✨, and✨ put✨ her✨ widow's✨ clothes✨ back✨ on✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Judah✨ sent✨ the✨ young✨ goat✨ with✨ his✨ Adullamite✨ friend❤️ to✨ retrieve✨ his✨ pledge✨ from✨ the✨ woman✨. Hirah✨ couldn't✨ find✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "He✨ asked✨ the✨ local✨ men✨, \"Where's✨ the✨ prostitute✨ who✨ sat✨ beside✨ the✨ road✨?\" They✨ replied✨, \"There✨ hasn't✨ been✨ a✨ prostitute✨ here✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Hirah✨ returned✨ to✨ Judah✨. \"I✨ couldn't✨ find✨ her✨. The✨ men✨ there✨ even✨ said✨ there✨ was✨ no✨ prostitute✨ in✨ that✨ place✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Judah✨ said✨, \"Let✨ her✨ keep✨ the✨ pledge✨. We✨ don't✨ need✨ this✨ disgrace✨. I✨ sent✨ the✨ goat✨, and✨ you✨ couldn't✨ find✨ her✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "About✨ three✨ months✨ later✨, someone✨ told✨ Judah✨, \"Your✨ daughter-in-law🫶 Tamar✨ has✨ acted✨ like✨ a✨ prostitute✨, and✨ now✨ she's✨ pregnant✨.\" Judah✨ said✨, \"Bring✨ her✨ out✨ and✨ burn🔥 her✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "As✨ they✨ brought✨ her✨ out✨, Tamar✨ sent✨ Judah✨ a✨ message✨: \"The✨ man✨ who✨ owns✨ these✨ things✨ made✨ me✨ pregnant✨. Please✨ identify✨ this✨ signet✨, these✨ bracelets✨, and✨ this✨ staff✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Judah✨ recognized✨ the✨ signet✨, bracelets✨, and✨ staff✨. \"She✨ is✨ more✨ in✨ the✨ right✨ than✨ I✨ am✨,\" he✨ admitted✨, \"because✨ I✨ did✨ not✨ give✨ her✨ to✨ my✨ son🫶 Shelah✨.\" He✨ did✨ not✨ sleep✨ with✨ her✨ again✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "When✨ Tamar✨ went✨ into✨ labor✨, she✨ was✨ carrying✨ twins✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "One✨ baby✨ put✨ his✨ hand✨ out✨ during✨ the✨ birth🫶. The✨ midwife✨ tied✨ a✨ scarlet✨ thread✨ around✨ it✨ and✨ said✨, \"This✨ one✨ came✨ out✨ first✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "But✨ he✨ pulled✨ his✨ hand✨ back✨, and✨ his✨ brother🫶 came✨ out✨. The✨ midwife✨ said✨, \"How✨ did✨ you✨ break✨ through✨ like✨ that✨? This✨ breach✨ is✨ yours✨!\" So✨ they✨ named✨ him✨ Pharez✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Then✨ the✨ brother🫶 with✨ the✨ scarlet✨ thread✨ on✨ his✨ hand✨ came✨ out✨. They✨ named✨ him✨ Zarah✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 50,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "c3ab50de2eafe5330d023fdc95a1fd73d0f3d8d7f240cb1ad817cfefa6c2aca0",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify burial chronology and route, quoted oath and attributed message, God’s providence, age and descendant claims, and the final bone-removal oath.",
+    "Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Joseph✨ bend✨ over✨ im✨ papa🫶 face✨, cry😭 for✨ am✨, and✨ kiss✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Joseph✨ tell✨ im✨ servants✨ wey✨ be✨ doctors✨ make✨ them✨ prepare✨ im✨ papa🫶 body✨ with✨ burial✨ spices✨; the✨ doctors✨ embalm✨ Israel✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "The✨ embalming✨ take✨ forty✨ days✨, as✨ that✨ work✨ dey✨ take✨. People✨ for✨ Egypt✨ mourn✨ Jacob✨ for✨ seventy✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "After✨ mourning✨ time✨ finish✨, Joseph✨ talk✨ to✨ Pharaoh✨ household✨: 'If✨ una✨ favour✨ me✨, abeg✨ carry✨ this✨ word✨ go✨ Pharaoh✨ ear✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "'My✨ papa🫶 make✨ me✨ swear✨: When✨ I✨ die😭, bury✨ me✨ inside✨ the✨ tomb✨ wey✨ I✨ prepare✨ for✨ myself✨ for✨ Canaan✨. Abeg✨ let✨ me✨ go✨ bury✨ am✨, then✨ I✨ go✨ come✨ back✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Pharaoh✨ answer✨: 'Go✨ bury✨ your✨ papa🫶, just✨ as✨ e✨ make✨ you✨ swear✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Joseph✨ travel✨ go✨ bury✨ im✨ papa🫶. All✨ Pharaoh✨ servants✨, the✨ elders✨ for✨ Pharaoh✨ house✨, and✨ all✨ the✨ elders✨ of✨ Egypt✨ travel✨ with✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Joseph✨ whole💯 family🫶, im✨ brothers🫶, and✨ im✨ papa🫶 household✨ follow✨ too✨. Na✨ only✨ their✨ small✨ children🫶, sheep✨ and✨ goats✨, and✨ cattle✨ remain✨ for✨ Goshen✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Even✨ chariots✨ and✨ horse✨ riders✨ follow✨ them✨; the✨ crowd✨ plenty💯 well-well✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "When✨ them✨ reach✨ Atad✨ threshing✨ floor✨ across✨ Jordan✨, them✨ mourn✨ with✨ deep✨ and✨ loud✨ sorrow😭; Joseph✨ mourn✨ im✨ papa🫶 there✨ for✨ seven✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Canaan✨ people✨ wey✨ live✨ there✨ see👀 the✨ mourning✨ for✨ Atad✨ and✨ talk✨: 'Egypt✨ people✨ dey✨ mourn✨ with✨ heavy✨ pain✨!' So✨ them✨ name✨ that✨ place✨ Abelmizraim✨, across✨ Jordan✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Jacob✨ sons🫶 do✨ just✨ wetin✨ their✨ papa🫶 tell✨ them✨ to✨ do✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Na✨ them✨ carry✨ am✨ go✨ Canaan✨, bury✨ am✨ for✨ the✨ cave✨ inside✨ Machpelah✨ field🌍 near✨ Mamre✨. Abraham✨ don✨ buy✨ that✨ field🌍 and✨ cave✨ from✨ Ephron✨ the✨ Hittite✨ as✨ burial✨ place✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "After✨ burying✨ im✨ papa🫶, Joseph✨ return✨ to✨ Egypt✨ with✨ im✨ brothers🫶 and✨ everybody💯 wey✨ follow✨ them✨ for✨ the✨ burial✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Joseph✨ brothers🫶 see👀 say✨ their✨ papa🫶 don✨ die😭, and✨ fear😭 grip✨ them✨: 'What✨ if✨ Joseph✨ still✨ hate✨ us✨ and✨ pay✨ us✨ back✨ for✨ all✨ the✨ evil😭 we✨ do✨ am✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "So✨ them✨ send✨ message✨ to✨ Joseph✨: 'Before✨ your✨ papa🫶 die😭, e✨ give✨ this✨ instruction✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "'Tell✨ Joseph✨: Abeg✨ forgive✨ your✨ brothers🫶 for✨ the✨ wrong✨ and✨ sin😭 wey✨ them✨ do✨ against✨ you✨; na✨ evil😭 them✨ do✨. We✨, servants✨ of✨ your✨ papa🫶 God🙏, dey✨ beg✨ you✨ now✨, forgive✨ our✨ wrong✨.' Joseph✨ begin✨ cry😭 when✨ the✨ message✨ reach✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Im✨ brothers🫶 then✨ come✨ themselves✨, fall✨ for✨ im✨ front✨, and✨ say✨: 'See👀 us✨, we✨ be✨ your✨ servants✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Joseph✨ tell✨ them✨: 'No✨ fear😭. I✨ no✨ be✨ God🙏, so✨ how✨ I✨ go✨ take✨ im✨ place✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "'Una✨ plan✨ evil😭 against✨ me✨, but✨ God🙏 plan✨ am✨ for✨ good✨, to✨ keep✨ plenty💯 people✨ alive✨, just✨ as✨ una✨ dey✨ see👀 today✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "'So✨ no✨ fear😭. I✨ go✨ provide✨ food✨ for✨ una✨ and✨ una✨ small✨ children🫶.' With✨ kind✨ words✨ Joseph✨ comfort✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Joseph✨ and✨ im✨ papa🫶 family🫶 keep✨ living✨ for✨ Egypt✨; e✨ live✨ reach✨ one✨ hundred✨ and✨ ten✨ years✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Joseph✨ live✨ see👀 Ephraim✨ children🫶 down✨ to✨ third✨ generation✨. Dem✨ bring✨ Manasseh✨ son🫶 Machir✨ children🫶 come✨ rest🕊️ on✨ Joseph✨ knees✨ too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Joseph✨ tell✨ im✨ brothers🫶: 'My✨ death😭 dey✨ near✨. God🙏 go✨ surely💯 come✨ help✨ una✨ and✨ carry✨ una✨ out✨ of✨ this✨ land🌍 into✨ the✨ land🌍 wey✨ e✨ promise🙏 Abraham✨, Isaac✨, and✨ Jacob✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Joseph✨ make✨ Israel✨ children🫶 swear✨: 'When✨ God🙏 surely💯 come✨ help✨ una✨, carry✨ my✨ bones✨ commot✨ from✨ here✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Joseph✨ die😭 at✨ one✨ hundred✨ and✨ ten✨ years✨ old✨. Them✨ embalm✨ im✨ body✨ and✨ put✨ am✨ inside✨ coffin✨ for✨ Egypt✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

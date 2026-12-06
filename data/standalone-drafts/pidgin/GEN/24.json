@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 24,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "65479f08f6542e4485c5f0b7d0d1d59f037a4b7b1c0970874154af5ec8afa564",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify family links, oath and release conditions, route and place names, prayer sign and repeated account, gift weights, Rebekah’s consent and departure, Isaac’s reception, Pidgin idiom, emoji context, and rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Abraham✨ don✨ old✨ well-well✨, and✨ di✨ LORD🙏 don✨ bless🙏 am✨ for✨ everything💯.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "E✨ call✨ di✨ oldest✨ servant✨ for✨ im✨ house✨, di✨ man✨ wey✨ dey✨ manage✨ all✨ im✨ property✨: 'Abeg✨ put✨ your✨ hand✨ under✨ my✨ thigh✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Swear✨ to✨ me✨ by✨ di✨ LORD🙏, God🙏 of✨ heaven🌍 and✨ earth🌍, say✨ you✨ no✨ go✨ choose✨ Canaanite✨ woman✨ from✨ dis✨ people✨ around✨ me✨ as✨ wife🫶 for✨ my✨ son🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Go✨ my✨ own✨ country🌍 and✨ my✨ relatives✨; find✨ wife🫶 there✨ for✨ my✨ son🫶 Isaac✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Di✨ servant✨ ask✨, 'If✨ di✨ woman✨ no✨ gree✨ follow✨ me✨ come✨ dis✨ land🌍, I✨ go✨ carry✨ your✨ son🫶 back✨ to✨ di✨ place✨ wey✨ you✨ come✨ from✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Abraham✨ answer✨, 'Make✨ sure💯 say✨ you✨ never✨ carry✨ my✨ son🫶 go✨ back✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Di✨ LORD🙏, God🙏 of✨ heaven🌍, bring✨ me✨ comot✨ from✨ my✨ papa🫶 house✨ and✨ my✨ family🫶 land🌍. E✨ swear✨ say✨ e✨ go✨ give✨ dis✨ land🌍 to✨ my✨ descendants✨. E✨ go✨ send✨ im✨ angel✨ ahead✨ of✨ you✨, and✨ you✨ go✨ find✨ wife🫶 there✨ for✨ my✨ son🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "If✨ di✨ woman✨ no✨ gree✨ follow✨ you✨, you✨ no✨ need✨ keep✨ dis✨ oath✨ again✨. But✨ no✨ carry✨ my✨ son🫶 go✨ back✨ there✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Di✨ servant✨ put✨ im✨ hand✨ under✨ Abraham✨ im✨ master✨ thigh✨ and✨ swear✨ dat✨ oath✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "E✨ take✨ ten✨ camels✨ from✨ Abraham✨ camels✨ and✨ set✨ out✨; e✨ hold✨ authority✨ over✨ all✨ im✨ master✨ property✨. E✨ go✨ Mesopotamia✨, to✨ Nahor✨ city🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "For✨ evening✨ e✨ make✨ di✨ camels✨ kneel✨ outside✨ di✨ city🌍 beside✨ well✨, just✨ when✨ women✨ dey✨ come✨ draw✨ water🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "E✨ pray🙏, 'LORD🙏, God🙏 of✨ my✨ master✨ Abraham✨, abeg✨ make✨ dis✨ journey✨ work✨ today✨ and✨ show✨ kindness❤️ to✨ Abraham✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "See👀 me✨ here✨ beside✨ di✨ well✨, where✨ di✨ city🌍 women✨ dey✨ come✨ draw✨ water🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "I✨ go✨ ask✨ one✨ young✨ woman✨ for✨ water🌍 from✨ her✨ jar✨. If✨ she✨ say✨, 'Drink✨, and✨ I✨ go✨ give✨ your✨ camels✨ water🌍 too✨,' make✨ she✨ be✨ di✨ one✨ you✨ choose✨ for✨ Isaac✨. Dat✨ way✨ I✨ go✨ know✨ say✨ you✨ show✨ my✨ master✨ kindness❤️.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Before✨ e✨ finish✨ to✨ pray🙏, Rebekah✨ come✨ with✨ jar✨ on✨ her✨ shoulder✨. She✨ be✨ Bethuel✨ daughter🫶; Bethuel✨ na✨ Milcah✨ and✨ Nahor✨ son🫶, and✨ Nahor✨ na✨ Abraham✨ brother🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Rebekah✨ fine✨ well-well✨, a✨ virgin✨ wey✨ never✨ sleep✨ with✨ man✨. She✨ go✨ down✨ to✨ di✨ well✨, fill✨ her✨ jar✨, and✨ come✨ back✨ up✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Di✨ servant✨ run✨ meet✨ her✨: 'Abeg✨ give✨ me✨ small✨ water🌍 from✨ your✨ jar✨ make✨ I✨ drink✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "She✨ answer✨, 'Drink✨, my✨ lord🙏.' She✨ quick✨ lower✨ di✨ jar✨ into✨ her✨ hand✨ and✨ give✨ am✨ water🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "When✨ e✨ finish✨ to✨ drink✨, she✨ offer✨, 'I✨ go✨ draw✨ water🌍 for✨ your✨ camels✨ too✨ until✨ all✨ of✨ dem✨ don✨ drink✨ finish✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "She✨ pour✨ di✨ jar✨ into✨ trough✨, hurry✨ back✨ to✨ di✨ well✨, and✨ keep✨ drawing✨ water🌍 for✨ all✨ im✨ camels✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Di✨ servant✨ watch👀 her✨ quietly✨, dey✨ wonder✨ whether✨ di✨ LORD🙏 don✨ make✨ im✨ journey✨ succeed✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "After✨ di✨ camels✨ drink✨ finish✨, e✨ bring✨ out✨ gold✨ earring✨ wey✨ weigh✨ half✨ shekel✨ and✨ two✨ gold✨ bracelets✨ wey✨ weigh✨ ten✨ shekels✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "E✨ ask✨, 'Who✨ be✨ your✨ papa🫶? Abeg✨ tell✨ me✨. Space✨ dey✨ for✨ your✨ papa🫶 house✨ where✨ we✨ fit✨ sleep✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "She✨ answer✨, 'I✨ be✨ Bethuel✨ daughter🫶. Milcah✨ and✨ Nahor✨ na✨ im✨ parents🫶.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "She✨ add✨, 'We✨ get✨ plenty💯 straw✨ and✨ animal✨ feed✨, plus✨ space✨ where✨ una✨ fit✨ stay✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Di✨ servant✨ bow✨ im✨ head✨ and✨ worship🙏 di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "E✨ say✨, 'Blessed🙏 be✨ di✨ LORD🙏, God🙏 of✨ my✨ master✨ Abraham✨. E✨ never✨ stop✨ im✨ kindness❤️ and✨ faithfulness🙏 to✨ my✨ master✨. For✨ dis✨ journey✨ di✨ LORD🙏 lead✨ me✨ straight✨ to✨ my✨ master✨ family🫶.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Rebekah✨ run✨ go✨ her✨ mama✨ house✨ tell✨ dem✨ everything💯 wey✨ happen✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "She✨ get✨ brother🫶 wey✨ dem✨ dey✨ call✨ Laban✨. E✨ run✨ go✨ meet✨ di✨ servant✨ for✨ well✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Laban✨ don✨ see👀 di✨ earring✨ and✨ bracelets✨ on✨ im✨ sister🫶 and✨ hear✨ her✨ story✨. E✨ find✨ di✨ servant✨ standing✨ beside✨ di✨ camels✨ for✨ well✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "'Come✨ inside✨, you✨ wey✨ di✨ LORD🙏 bless🙏,' Laban✨ talk✨. 'Why✨ you✨ dey✨ outside✨? I✨ don✨ prepare✨ house✨ and✨ space✨ for✨ di✨ camels✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Di✨ servant✨ enter✨ house✨. Dem✨ unload✨ di✨ camels✨, give✨ dem✨ straw✨ and✨ feed✨, and✨ bring✨ water🌍 make✨ di✨ servant✨ and✨ im✨ men✨ wash✨ their✨ feet✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "Dem✨ bring✨ food✨ for✨ am✨, but✨ e✨ say✨, 'I✨ no✨ go✨ eat✨ until✨ I✨ tell✨ una✨ why✨ I✨ come✨.' Laban✨ answer✨, 'Talk✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Di✨ servant✨ begin✨: 'I✨ be✨ Abraham✨ servant✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "Di✨ LORD🙏 don✨ bless🙏 my✨ master✨ well-well✨. E✨ get✨ sheep✨ and✨ cattle✨, silver✨ and✨ gold✨, male✨ and✨ female✨ servants✨, camels✨ and✨ donkeys✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "Sarah✨, my✨ master✨ wife🫶, born🫶 son🫶 for✨ am✨ when✨ she✨ don✨ old✨. Abraham✨ don✨ give✨ dat✨ son🫶 everything💯 wey✨ e✨ own✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "My✨ master✨ make✨ me✨ swear✨: 'No✨ choose✨ Canaanite✨ woman✨ for✨ my✨ son🫶 from✨ di✨ land🌍 where✨ I✨ dey✨ live✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "Go✨ my✨ papa🫶 house✨ and✨ my✨ relatives✨, find✨ wife🫶 for✨ my✨ son🫶 there✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 39,
+      "text": "I✨ ask✨ am✨, 'If✨ di✨ woman✨ no✨ gree✨ follow✨ me✨, wetin✨ I✨ go✨ do✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 40,
+      "text": "E✨ answer✨, 'Di✨ LORD🙏 wey✨ I✨ dey✨ walk✨ before✨ go✨ send✨ im✨ angel✨ with✨ you✨ and✨ make✨ your✨ journey✨ work✨. You✨ go✨ find✨ wife🫶 for✨ my✨ son🫶 from✨ my✨ family🫶, from✨ my✨ papa🫶 house✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 41,
+      "text": "When✨ you✨ reach✨ my✨ family🫶, di✨ oath✨ no✨ go✨ hold✨ you✨ again✨ if✨ dem✨ no✨ gree✨ give✨ you✨ di✨ woman✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 42,
+      "text": "So✨ today✨ I✨ reach✨ di✨ well✨ and✨ pray🙏, 'LORD🙏, God🙏 of✨ my✨ master✨ Abraham✨, abeg✨ make✨ dis✨ journey✨ work✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 43,
+      "text": "I✨ dey✨ beside✨ di✨ well✨. When✨ young✨ woman✨ come✨ draw✨ water🌍, I✨ go✨ ask✨ her✨ for✨ small✨ water🌍 from✨ her✨ jar✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 44,
+      "text": "If✨ she✨ say✨, 'Drink✨, and✨ I✨ go✨ draw✨ for✨ your✨ camels✨ too✨,' make✨ she✨ be✨ di✨ woman✨ wey✨ di✨ LORD🙏 choose✨ for✨ my✨ master✨ son🫶.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 45,
+      "text": "Before✨ I✨ finish✨ di✨ prayer🙏 inside✨ my✨ heart❤️, Rebekah✨ come✨ with✨ her✨ jar✨ for✨ shoulder✨. She✨ draw✨ water🌍 from✨ di✨ well✨, and✨ I✨ ask✨ her✨ make✨ she✨ give✨ me✨ drink✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 46,
+      "text": "She✨ quick✨ lower✨ her✨ jar✨ and✨ say✨, 'Drink✨, I✨ go✨ give✨ your✨ camels✨ water🌍 too✨.' I✨ drink✨, and✨ she✨ water🌍 di✨ camels✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 47,
+      "text": "I✨ ask✨ her✨ whose✨ daughter🫶 she✨ be✨. She✨ answer✨, 'I✨ be✨ Bethuel✨ daughter🫶; e✨ be✨ Nahor✨ son🫶 wey✨ Milcah✨ born🫶.' Den✨ I✨ put✨ di✨ earring✨ on✨ her✨ face✨ and✨ di✨ bracelets✨ on✨ her✨ hands✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 48,
+      "text": "I✨ bow✨ down✨ worship🙏 di✨ LORD🙏. I✨ bless🙏 di✨ God🙏 of✨ my✨ master✨ Abraham✨, wey✨ lead✨ me✨ straight✨ to✨ woman✨ from✨ my✨ master✨ brother🫶 family🫶 for✨ im✨ son🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 49,
+      "text": "Now✨ tell✨ me✨ whether✨ una✨ go✨ show✨ kindness❤️ and✨ faithfulness🙏 to✨ my✨ master✨. If✨ yes✨, talk✨; if✨ no✨, talk✨. Den✨ I✨ go✨ know✨ which✨ way✨ to✨ turn✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 50,
+      "text": "Laban✨ and✨ Bethuel✨ answer✨, 'Dis✨ matter✨ come✨ from✨ di✨ LORD🙏. We✨ no✨ get✨ wetin✨ to✨ add✨, whether✨ good✨ or✨ bad✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 51,
+      "text": "Rebekah✨ dey✨ here✨. Take✨ her✨ go✨. Make✨ she✨ become✨ your✨ master✨ son🫶 wife🫶 as✨ di✨ LORD🙏 don✨ talk✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 52,
+      "text": "When✨ Abraham✨ servant✨ hear✨ their✨ answer✨, e✨ bow✨ reach✨ ground🌍 worship🙏 di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 53,
+      "text": "E✨ bring✨ out✨ silver✨ and✨ gold✨ jewelry✨ plus✨ clothes✨ give✨ Rebekah✨. E✨ give✨ her✨ brother🫶 and✨ mama✨ valuable✨ gifts✨ too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 54,
+      "text": "Di✨ servant✨ and✨ im✨ men✨ eat✨ and✨ drink✨, den✨ sleep✨ there✨ overnight✨. Next✨ morning✨ e✨ say✨, 'Send✨ me✨ back✨ go✨ meet✨ my✨ master✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 55,
+      "text": "Rebekah✨ brother🫶 and✨ mama✨ answer✨, 'Make✨ she✨ stay✨ with✨ us✨ few✨ days✨, at✨ least✨ ten✨, den✨ she✨ fit✨ go✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 56,
+      "text": "Di✨ servant✨ reply✨, 'Abeg✨ no✨ delay✨ me✨. Di✨ LORD🙏 don✨ make✨ my✨ journey✨ work✨. Let✨ me✨ return✨ go✨ my✨ master✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 57,
+      "text": "Dem✨ say✨, 'Make✨ we✨ call✨ Rebekah✨ and✨ ask✨ wetin✨ she✨ herself✨ want✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 58,
+      "text": "Dem✨ call✨ her✨: 'You✨ go✨ follow✨ dis✨ man✨?' Rebekah✨ answer✨, 'I✨ go✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 59,
+      "text": "So✨ dem✨ send✨ Rebekah✨ comot✨ with✨ her✨ nurse✨, Abraham✨ servant✨, and✨ im✨ men✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 60,
+      "text": "Dem✨ bless🙏 her✨: 'Our✨ sister🫶, make✨ you✨ become✨ mama✨ of✨ thousands✨ of✨ millions✨. Make✨ your✨ descendants✨ take✨ di✨ gates✨ of✨ people✨ wey✨ hate✨ dem✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 61,
+      "text": "Rebekah✨ and✨ her✨ young✨ women✨ stand✨ up✨, climb✨ di✨ camels✨, and✨ follow✨ di✨ servant✨. E✨ carry✨ Rebekah✨ and✨ set✨ out✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 62,
+      "text": "Isaac✨ dey✨ come✨ from✨ di✨ direction✨ of✨ Lahairoi✨ well✨. E✨ dey✨ live✨ for✨ di✨ south✨ country🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 63,
+      "text": "For✨ evening✨ Isaac✨ go✨ field🌍 to✨ meditate✨. E✨ look👀 up✨ see👀 camels✨ dey✨ come✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 64,
+      "text": "Rebekah✨ look👀 up✨ too✨. When✨ she✨ see👀 Isaac✨, she✨ come✨ down✨ from✨ her✨ camel✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 65,
+      "text": "She✨ don✨ ask✨ di✨ servant✨, 'Who✨ be✨ dat✨ man✨ wey✨ dey✨ waka✨ for✨ field🌍 come✨ meet✨ us✨?' E✨ answer✨, 'Na✨ my✨ master✨.' So✨ she✨ take✨ her✨ veil✨ cover✨ herself✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 66,
+      "text": "Di✨ servant✨ tell✨ Isaac✨ everything💯 wey✨ e✨ don✨ do✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 67,
+      "text": "Isaac✨ bring✨ Rebekah✨ enter✨ di✨ tent✨ wey✨ belong✨ to✨ im✨ mama✨ Sarah✨. E✨ marry✨ her✨ and✨ love❤️ her✨, and✨ after✨ im✨ mama✨ death😭, Rebekah✨ comfort✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

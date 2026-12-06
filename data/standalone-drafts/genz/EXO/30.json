@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 30,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "800a0db8a5a089c38586f8ff46d934a61d99049b1bbb4b47dc87c749ff7c71da",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Verify gold incense-altar dimensions and placement, annual atonement, census ransom and equal half-shekel, bronze washbasin, priest washing, oil and incense recipes, and all restrictions against reliable source witnesses.",
+    "Exodus 30:9 unauthorized incense, 30:12 census ransom, 30:15 equality, 30:23–24 spice measures, 30:29 contact holiness, 30:32 ordinary skin, and 30:33/38 cut-off judgment require original-language review.",
+    "Check Pidgin idiom, original Gen Z voice without adding claims, emoji context, complete meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Build✨ an✨ acacia-wood✨ altar🙏 for✨ burning🔥 incense✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Make✨ it✨ one✨ cubit✨ long✨ and✨ one✨ cubit✨ wide✨, a✨ square✨, and✨ two✨ cubits✨ high✨. Its✨ horns✨ must✨ grow✨ out✨ of✨ the✨ same✨ piece✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Coat✨ the✨ top✨, all✨ four✨ sides✨, and✨ the✨ horns✨ in✨ pure✨ gold✨. Add✨ a✨ gold✨ border✨ around✨ it✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Fix✨ two✨ gold✨ rings✨ below✨ that✨ border✨, one✨ on✨ each✨ of✨ the✨ two✨ opposite✨ sides✨. The✨ carrying✨ poles✨ will✨ slide✨ through✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Cut✨ the✨ carrying✨ poles✨ from✨ acacia✨ wood✨ and✨ coat✨ them✨ in✨ gold✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Set✨ the✨ altar🙏 in✨ front✨ of✨ the✨ veil✨ by✨ the✨ testimony✨ ark🌍, before✨ the✨ mercy✨ seat🌍 above✨ the✨ testimony✨. That✨ is✨ where✨ I✨ will✨ meet✨ you✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Every💯 morning✨, as✨ Aaron✨ tends✨ the✨ lamps✨, he✨ must✨ burn🔥 fragrant✨ incense✨ on✨ this✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "When✨ Aaron✨ lights🔥 the✨ lamps✨ at✨ dusk✨, he✨ must✨ burn🔥 incense✨ there✨ again✨. Keep✨ this✨ incense✨ before✨ the✨ LORD🙏 through✨ every💯 generation✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Do✨ not✨ burn🔥 unauthorized✨ incense✨ on✨ this✨ altar🙏. Do✨ not✨ put✨ burnt🔥, grain✨, or✨ drink✨ offerings✨ on✨ it✨ either✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Once✨ a✨ year✨, Aaron✨ must✨ make✨ atonement✨ for✨ the✨ altar’s🙏 horns✨ with✨ blood😭 from✨ the✨ atonement✨ sin😭 offering✨. Repeat✨ it✨ every💯 year✨ through✨ all✨ your✨ generations✨; the✨ altar🙏 is✨ most✨ holy🕊️ to✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "The✨ LORD🙏 spoke✨ to✨ Moses✨ again✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "When✨ you✨ count✨ the✨ Israelites✨, each✨ person✨ counted✨ must✨ give✨ the✨ LORD🙏 a✨ ransom✨ for✨ their✨ life✨. That✨ way✨ no✨ plague😭 will✨ strike✨ them✨ during✨ the✨ count✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Each✨ person✨ in✨ the✨ count✨ must✨ give✨ half✨ a✨ sanctuary✨ shekel✨ to✨ the✨ LORD🙏. A✨ whole💯 shekel✨ is✨ twenty✨ gerahs✨, so✨ half✨ a✨ shekel✨ is✨ the✨ offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Everyone💯 counted✨ who✨ is✨ twenty✨ years✨ old✨ or✨ older✨ must✨ bring✨ that✨ offering✨ to✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "The✨ wealthy✨ must✨ give✨ no✨ more✨ than✨ half✨ a✨ shekel✨, and✨ the✨ poor✨ no✨ less✨. The✨ same✨ offering✨ to✨ the✨ LORD🙏 makes✨ atonement✨ for✨ their✨ lives✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Collect✨ this✨ atonement✨ money✨ from✨ the✨ Israelites✨ and✨ use✨ it✨ for✨ the✨ meeting✨ tent’s✨ work✨. It✨ will✨ serve✨ as✨ their✨ reminder✨ before✨ the✨ LORD🙏 and✨ make✨ atonement✨ for✨ their✨ lives✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "The✨ LORD🙏 spoke✨ to✨ Moses✨ again✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Make✨ a✨ bronze✨ washbasin✨ with✨ a✨ bronze✨ stand✨. Put✨ it✨ between✨ the✨ meeting✨ tent✨ and✨ the✨ altar🙏, then✨ fill✨ it✨ with✨ water🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Aaron✨ and✨ his✨ sons🫶 must✨ wash✨ their✨ hands✨ and✨ feet✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "They✨ must✨ wash✨ with✨ water🌍 before✨ entering✨ the✨ meeting✨ tent✨ so✨ they✨ do✨ not✨ die😭. They✨ must✨ wash✨ too✨ when✨ approaching✨ the✨ altar🙏 to✨ serve✨ and✨ burn🔥 offerings✨ to✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "They✨ must✨ wash✨ their✨ hands✨ and✨ feet✨ so✨ they✨ do✨ not✨ die😭. This✨ rule✨ remains✨ for✨ Aaron✨ and✨ his✨ descendants✨ through✨ every💯 generation✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "The✨ LORD🙏 spoke✨ to✨ Moses✨ again✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Gather✨ the✨ finest✨ spices✨: five✨ hundred✨ shekels✨ of✨ pure✨ myrrh✨, two✨ hundred✨ and✨ fifty✨ of✨ fragrant✨ cinnamon✨, and✨ two✨ hundred✨ and✨ fifty✨ of✨ fragrant✨ calamus✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Add✨ five✨ hundred✨ shekels✨ of✨ cassia✨, measured✨ by✨ the✨ sanctuary✨ shekel✨, and✨ one✨ hin✨ of✨ olive✨ oil✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Have✨ a✨ skilled✨ perfumer✨ blend✨ them✨ into✨ holy🕊️ anointing✨ oil✨. The✨ oil✨ must✨ be✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Use✨ it✨ to✨ anoint✨ the✨ meeting✨ tent✨ and✨ testimony✨ ark🌍,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "the✨ table✨ with✨ all✨ its✨ tools✨, the✨ lampstand✨ with✨ its✨ tools✨, and✨ the✨ incense✨ altar🙏,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "the✨ burnt-offering🔥 altar🙏 with✨ all✨ its✨ tools✨, and✨ the✨ washbasin✨ and✨ stand✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Set✨ them✨ apart✨ as✨ most✨ holy🕊️. Anything✨ touching✨ them✨ must✨ be✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Anoint✨ Aaron✨ and✨ his✨ sons🫶 as✨ well✨. Set✨ them✨ apart✨ to✨ serve✨ me✨ as✨ priests🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Tell✨ the✨ Israelites✨, \"This✨ is✨ my✨ holy🕊️ anointing✨ oil✨ through✨ all✨ your✨ generations✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Do✨ not✨ pour✨ it✨ on✨ an✨ ordinary✨ person’s✨ body✨. Do✨ not✨ copy✨ its✨ formula✨ for✨ yourselves✨. It✨ is✨ holy🕊️, and✨ you✨ must✨ treat✨ it✨ as✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "Anyone✨ who✨ mixes✨ oil✨ like✨ it✨, or✨ puts✨ this✨ oil✨ on✨ someone✨ unauthorized✨, must✨ be✨ cut✨ off✨ from✨ the✨ people✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "The✨ LORD🙏 told✨ Moses✨, \"Take✨ equal✨ weights✨ of✨ these✨ fragrant✨ spices✨: stacte✨, onycha✨, galbanum✨, and✨ pure✨ frankincense✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "Have✨ a✨ skilled✨ perfumer✨ blend✨ them✨ into✨ incense✨, pure✨ and✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "Grind✨ some✨ of✨ it✨ very✨ fine✨ and✨ put✨ it✨ before✨ the✨ testimony✨ in✨ the✨ meeting✨ tent✨, where✨ I✨ will✨ meet✨ you✨. It✨ must✨ be✨ most✨ holy🕊️ to✨ you✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "Do✨ not✨ use✨ the✨ same✨ incense✨ formula✨ to✨ make✨ perfume✨ for✨ yourselves✨. Keep✨ it✨ holy🕊️ for✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "Anyone✨ who✨ makes✨ a✨ copy✨ just✨ to✨ enjoy✨ its✨ smell✨ must✨ be✨ cut✨ off✨ from✨ the✨ people✨.\"",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

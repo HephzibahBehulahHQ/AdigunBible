@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 31,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "5367ca982f2444b085836706685534ad321bd768bb1e1d941c651dbd239951a9",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify ten wage changes and twenty-year division, Rachel stealing household images without Jacob knowing, the dream warning, the chase timeline, animal husbandry claims, covenant sites and names, full meaning, voice, emoji context, and rendering.",
+    "Verses 24 and 29 warning to Laban and verses 42 and 53 fear of Isaac need original-language meaning review; verse 35 menstruation wording should be checked for register."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Jacob✨ heard✨ Laban's✨ sons🫶 talking✨: \"Jacob✨ took✨ everything💯 that✨ was✨ our✨ father's🫶. All✨ that✨ wealth✨ of✨ his✨ came✨ from✨ Dad's✨ property✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "And✨ Jacob✨ could✨ see👀 it✨ on✨ Laban's✨ face✨: the✨ way✨ Laban✨ looked👀 at✨ him✨ had✨ changed✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Then✨ the✨ LORD🙏 told✨ Jacob✨, \"Go✨ back✨ to✨ the✨ land🌍 of✨ your✨ fathers🫶 and✨ your✨ family🫶. I✨ will✨ be✨ with✨ you✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Jacob✨ sent✨ for✨ Rachel✨ and✨ Leah✨ to✨ meet✨ him✨ out✨ in✨ the✨ field🌍 with✨ his✨ flock✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "He✨ told✨ them✨, \"I✨ can✨ see👀 that✨ your✨ father🫶 doesn't✨ look👀 at✨ me✨ the✨ way✨ he✨ used✨ to✨. But✨ my✨ father's🫶 God🙏 has✨ stayed✨ with✨ me✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "\"You✨ both✨ know✨ I✨ worked✨ for✨ your✨ father🫶 with✨ everything💯 I✨ had✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "\"Your✨ father🫶 kept✨ tricking✨ me✨ and✨ changed✨ my✨ pay✨ ten✨ times✨. Even✨ so✨, God🙏 didn't✨ let✨ him✨ harm✨ me✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "\"If✨ he✨ said✨, 'The✨ speckled✨ animals✨ are✨ your✨ wages✨,' then✨ the✨ flocks✨ had✨ speckled✨ young✨. If✨ he✨ said✨, 'The✨ striped✨ ones✨ are✨ your✨ wages✨,' then✨ the✨ flocks✨ had✨ striped✨ young✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "\"That's✨ how✨ God🙏 took✨ your✨ father's🫶 livestock🌍 and✨ gave✨ it✨ to✨ me✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "\"During✨ the✨ mating✨ season🌍 I✨ looked👀 up✨ in✨ a✨ dream✨. The✨ male✨ animals✨ mating✨ with✨ the✨ flock✨ had✨ stripes✨, speckles✨, and✨ mottled✨ coats✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "\"God's🙏 angel✨ called✨ to✨ me✨ in✨ that✨ dream✨: 'Jacob✨!' I✨ answered✨, 'I'm✨ here✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "\"He✨ said✨, 'Look👀 up✨. Every💯 male✨ mating✨ with✨ the✨ flock✨ has✨ stripes✨, speckles✨, or✨ a✨ mottled✨ coat✨. I've✨ seen👀 everything💯 Laban✨ has✨ done✨ to✨ you✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "\"'I✨ am✨ the✨ God🙏 of✨ Bethel✨, where✨ you✨ anointed✨ a✨ pillar✨ and✨ made✨ your✨ vow✨ to✨ me✨. Get✨ up✨, leave✨ this✨ land🌍, and✨ go✨ back✨ to✨ your✨ family🫶.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Rachel✨ and✨ Leah✨ answered✨, \"Is✨ there✨ any✨ share✨ or✨ inheritance✨ left✨ for✨ us✨ in✨ our✨ father's🫶 house✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "\"He✨ treats✨ us✨ like✨ outsiders✨. He✨ sold✨ us✨, then✨ used✨ up✨ the✨ money✨ he✨ got✨ for✨ us✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "\"The✨ wealth✨ God🙏 has✨ taken✨ from✨ our✨ father🫶 belongs✨ to✨ us✨ and✨ our✨ children🫶. So✨ do✨ what✨ God🙏 told✨ you✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Jacob✨ got✨ moving✨. He✨ put✨ his✨ sons🫶 and✨ wives✨ on✨ camels✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "He✨ gathered✨ all✨ his✨ livestock🌍 and✨ possessions✨, including✨ the✨ animals✨ he✨ had✨ acquired✨ in✨ Padanaram✨, and✨ set✨ out✨ for✨ Canaan✨, where✨ his✨ father🫶 Isaac✨ lived✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "While✨ Laban✨ was✨ away✨ shearing✨ sheep✨, Rachel✨ stole✨ her✨ father's🫶 household✨ images✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Jacob✨ slipped✨ away✨ without✨ telling✨ Laban✨ the✨ Aramean✨ he✨ was✨ leaving✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "He✨ fled✨ with✨ everything💯 he✨ had✨, crossed✨ the✨ river🌍, and✨ headed✨ toward✨ the✨ hills✨ of✨ Gilead✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Three✨ days✨ later✨, Laban✨ heard✨ that✨ Jacob✨ had✨ fled✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Laban✨ took✨ his✨ relatives✨ and✨ chased✨ Jacob✨ for✨ seven✨ days✨. They✨ caught✨ up✨ with✨ him✨ in✨ the✨ hills✨ of✨ Gilead✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "That✨ night✨ God🙏 came✨ to✨ Laban✨ the✨ Aramean✨ in✨ a✨ dream✨: \"Be✨ careful✨ what✨ you✨ say✨ to✨ Jacob✨, whether✨ good✨ or✨ bad✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Laban✨ finally✨ reached✨ Jacob✨. Jacob✨ had✨ pitched✨ his✨ tent✨ in✨ the✨ hills✨, and✨ Laban✨ and✨ his✨ relatives✨ camped✨ in✨ the✨ hills✨ of✨ Gilead✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Laban✨ confronted✨ Jacob✨: \"What✨ have✨ you✨ done✨? You✨ slipped✨ away✨ without✨ telling✨ me✨ and✨ carried✨ off✨ my✨ daughters🫶 as✨ though✨ they✨ were✨ prisoners✨ of✨ war😭.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "\"Why✨ did✨ you✨ run✨ off✨ in✨ secret✨? If✨ you'd✨ told✨ me✨, I✨ could✨ have✨ sent✨ you✨ off✨ with✨ celebration✨, songs✨, tambourines✨, and✨ harps✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "\"You✨ didn't✨ even✨ let✨ me✨ kiss✨ my✨ children🫶 and✨ grandchildren✨ goodbye✨. That✨ was✨ a✨ foolish✨ thing✨ to✨ do✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "\"I✨ have✨ the✨ power💯 to✨ hurt✨ you✨. But✨ last✨ night✨ your✨ father's🫶 God🙏 warned✨ me✨ in✨ a✨ dream✨: 'Be✨ careful✨ what✨ you✨ say✨ to✨ Jacob✨, good✨ or✨ bad✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "\"I✨ understand✨ you✨ wanted✨ badly✨ to✨ go✨ home✨ to✨ your✨ father🫶. But✨ why✨ steal✨ my✨ gods🙏?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Jacob✨ answered✨ Laban✨, \"I✨ was✨ afraid✨ you'd✨ take✨ your✨ daughters🫶 from✨ me✨ by✨ force✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "\"If✨ you✨ find✨ your✨ gods🙏 with✨ anyone✨ here✨, that✨ person✨ must✨ die😭. Search🌍 what✨ I✨ have✨ in✨ front✨ of✨ our✨ relatives✨, and✨ take✨ back✨ anything✨ that's✨ yours✨.\" Jacob✨ had✨ no✨ idea✨ Rachel✨ had✨ stolen✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "Laban✨ searched🌍 Jacob's✨ tent✨, Leah's✨ tent✨, and✨ the✨ tents✨ of✨ the✨ two✨ servants✨, but✨ found✨ nothing✨. Then✨ he✨ left✨ Leah's✨ tent✨ and✨ went✨ into✨ Rachel's✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Rachel✨ had✨ hidden✨ the✨ images✨ in✨ a✨ camel✨ saddle✨ and✨ sat✨ on✨ them✨. Laban✨ searched🌍 the✨ whole💯 tent✨ but✨ didn't✨ find✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "She✨ told✨ her✨ father🫶, \"Please✨ don't✨ be✨ angry✨ that✨ I✨ can't✨ stand✨ up✨ in✨ your✨ presence✨. I'm✨ having✨ my✨ period✨.\" He✨ searched🌍, but✨ the✨ images✨ stayed✨ hidden✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "Jacob✨ was✨ furious✨ and✨ called✨ Laban✨ out✨: \"What✨ crime✨ did✨ I✨ commit✨? What✨ sin😭 makes✨ you✨ chase✨ me✨ like✨ this✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "\"You've✨ gone✨ through✨ all✨ my✨ belongings✨. What✨ of✨ yours✨ did✨ you✨ find✨? Put✨ it✨ here✨ before✨ your✨ relatives✨ and✨ mine✨, and✨ let✨ them✨ decide✨ between✨ us✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "\"I✨ spent✨ twenty✨ years✨ with✨ you✨. Your✨ ewes✨ and✨ female✨ goats✨ didn't✨ miscarry✨, and✨ I✨ never✨ ate✨ a✨ ram✨ from✨ your✨ flock✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 39,
+      "text": "\"When✨ wild✨ animals✨ tore✨ one✨ apart✨, I✨ didn't✨ bring✨ the✨ remains✨ to✨ you✨. I✨ covered✨ the✨ loss✨ myself✨. You✨ made✨ me✨ pay✨ for✨ every💯 stolen✨ animal✨, by✨ day✨ or✨ by✨ night✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 40,
+      "text": "\"Daytime✨ heat🔥 wore✨ me✨ out✨. Nighttime✨ cold✨ did✨ too✨. Sleep✨ left✨ me✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 41,
+      "text": "\"I✨ gave✨ twenty✨ years✨ to✨ your✨ household✨: fourteen✨ for✨ your✨ two✨ daughters🫶, six✨ for✨ your✨ livestock🌍. Through✨ it✨ all✨, you✨ changed✨ my✨ wages✨ ten✨ times✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 42,
+      "text": "\"If✨ my✨ father's🫶 God🙏, the✨ God🙏 of✨ Abraham✨ and✨ the✨ One✨ Isaac✨ fears😭, hadn't✨ been✨ with✨ me✨, you'd✨ have✨ sent✨ me✨ away✨ with✨ nothing✨. God🙏 saw✨ my✨ hardship✨ and✨ hard✨ work✨, and✨ last✨ night✨ he✨ rebuked✨ you✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 43,
+      "text": "Laban✨ replied✨, \"These✨ are✨ my✨ daughters🫶 and✨ my✨ grandchildren✨, my✨ flocks✨, and✨ everything💯 you✨ see👀 is✨ mine✨. But✨ what✨ can✨ I✨ do✨ today✨ to✨ my✨ daughters🫶 or✨ the✨ children🫶 they✨ gave✨ birth🫶 to✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 44,
+      "text": "\"Come✨ on✨. Let's✨ make✨ a✨ covenant🙏, you✨ and✨ I✨, with✨ a✨ witness✨ between✨ us✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 45,
+      "text": "Jacob✨ picked✨ up✨ a✨ stone✨ and✨ stood✨ it✨ upright✨ as✨ a✨ pillar✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 46,
+      "text": "He✨ told✨ his✨ relatives✨, \"Gather✨ stones✨.\" They✨ piled✨ stones✨ into✨ a✨ heap✨ and✨ ate✨ a✨ meal✨ there✨ beside✨ it✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 47,
+      "text": "Laban✨ named✨ that✨ stone✨ heap✨ Jegarsahadutha✨. Jacob✨ called✨ the✨ same✨ place✨ Galeed✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 48,
+      "text": "Laban✨ said✨, \"This✨ heap✨ is✨ a✨ witness✨ between✨ us✨ today✨.\" That's✨ why✨ they✨ called✨ it✨ Galeed✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 49,
+      "text": "It✨ was✨ also✨ called✨ Mizpah✨, because✨ Laban✨ said✨, \"May✨ the✨ LORD🙏 watch👀 between✨ us✨ when✨ we're✨ out✨ of✨ each✨ other's✨ sight👀.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 50,
+      "text": "\"If✨ you✨ mistreat✨ my✨ daughters🫶 or✨ marry✨ other✨ women✨ besides✨ them✨, even✨ if✨ no✨ human✨ sees👀 it✨, God🙏 is✨ witness✨ between✨ us✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 51,
+      "text": "Laban✨ told✨ Jacob✨, \"Look👀 at✨ this✨ heap✨ and✨ this✨ pillar✨ I've✨ set✨ between✨ us✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 52,
+      "text": "\"They✨ stand✨ as✨ witnesses✨: I✨ won't✨ cross✨ this✨ heap✨ to✨ harm✨ you✨, and✨ you✨ won't✨ cross✨ this✨ heap✨ and✨ pillar✨ to✨ harm✨ me✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 53,
+      "text": "\"May✨ the✨ God🙏 of✨ Abraham✨ and✨ the✨ God🙏 of✨ Nahor✨, the✨ God🙏 of✨ their✨ father🫶, judge✨ between✨ us✨.\" Jacob✨ took✨ his✨ oath✨ by✨ the✨ One✨ his✨ father🫶 Isaac✨ feared😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 54,
+      "text": "Then✨ Jacob✨ offered✨ a✨ sacrifice✨ on✨ the✨ mountain🌍 and✨ invited✨ his✨ relatives✨ to✨ eat✨. They✨ shared✨ bread✨ and✨ stayed✨ there✨ through✨ the✨ night✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 55,
+      "text": "Early✨ the✨ next✨ morning✨, Laban✨ kissed✨ his✨ sons🫶 and✨ daughters🫶, blessed🙏 them✨, and✨ went✨ back✨ home✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

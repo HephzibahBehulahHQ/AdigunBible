@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 30,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "0f00dcb58451e3c57237b55caa2f7ea63c5c7ee06c44ccc199cf237e822b0d82",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify Rachel and Leah rivalry, Bilhah and Zilpah as wives, birth sequence and names, mandrake arrangement, wages, animal markings and branch methods, voice, idiom, emoji context, and rendering.",
+    "Verse 11 Gad troop/good fortune, verse 18 Issachar wages, verse 20 Zebulun honour/dwelling, and verse 37 tree species need original-language/source meaning review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Rachel✨ saw✨ Leah✨ having✨ children🫶 while✨ she✨ had✨ none✨, and✨ jealousy✨ hit✨ hard✨. She✨ told✨ Jacob✨, \"Give✨ me✨ children🫶, or✨ I✨ can't✨ go✨ on✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Jacob's✨ anger✨ flared✨. \"Am✨ I✨ God🙏? He's✨ the✨ one✨ who✨ has✨ kept✨ you✨ from✨ having✨ children🫶.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Rachel✨ said✨, \"Here's✨ my✨ servant✨ Bilhah✨. Take✨ her✨ as✨ your✨ wife🫶. She✨ can✨ bear✨ a✨ child🫶 for✨ me✨, and✨ through✨ her✨ I✨ can✨ have✨ children🫶 too✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Rachel✨ handed✨ Bilhah✨ over✨ to✨ Jacob✨ as✨ a✨ wife🫶. He✨ went✨ to✨ her✨, and✨ their✨ story✨ took✨ a✨ turn✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Bilhah✨ became✨ pregnant✨ and✨ gave✨ Jacob✨ a✨ son🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Rachel✨ said✨, \"God🙏 has✨ decided✨ my✨ case✨, heard✨ my✨ voice✨, and✨ given✨ me✨ a✨ son🫶.\" That's✨ why✨ she✨ named✨ him✨ Dan✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Bilhah✨, Rachel's✨ servant✨, became✨ pregnant✨ again✨ and✨ gave✨ Jacob✨ a✨ second✨ son🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Rachel✨ said✨, \"I✨ fought✨ a✨ fierce✨ struggle✨ with✨ my✨ sister🫶, and✨ I✨ came✨ through✨ it✨.\" She✨ named✨ him✨ Naphtali✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "When✨ Leah✨ realized✨ she✨ had✨ stopped✨ having✨ children🫶, she✨ gave✨ her✨ servant✨ Zilpah✨ to✨ Jacob✨ as✨ a✨ wife🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Zilpah✨, Leah's✨ servant✨, gave✨ Jacob✨ a✨ son🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Leah✨ said✨, \"A✨ troop✨ has✨ arrived✨!\" She✨ named✨ him✨ Gad✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Zilpah✨, Leah's✨ servant✨, gave✨ Jacob✨ a✨ second✨ son🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Leah✨ was✨ glowing✨. \"I'm✨ happy✨, and✨ the✨ women✨ will✨ call✨ me✨ blessed🙏.\" She✨ named✨ him✨ Asher✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "During✨ the✨ wheat✨ harvest✨, Reuben✨ found✨ mandrakes✨ in✨ a✨ field🌍 and✨ brought✨ them✨ to✨ his✨ mother🫶 Leah✨. Rachel✨ asked✨ Leah✨, \"Please✨ give✨ me✨ some✨ of✨ your✨ son's✨ mandrakes✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Leah✨ shot✨ back✨, \"Taking✨ my✨ husband🫶 wasn't✨ enough✨? Now✨ you✨ want✨ my✨ son's✨ mandrakes✨ too✨?\" Rachel✨ answered✨, \"Jacob✨ can✨ spend✨ tonight✨ with✨ you✨ in✨ exchange✨ for✨ them✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Jacob✨ came✨ back✨ from✨ the✨ field🌍 that✨ evening✨, and✨ Leah✨ met✨ him✨. \"Come✨ to✨ me✨ tonight✨. I've✨ paid✨ for✨ this✨ night✨ with✨ my✨ son's✨ mandrakes✨.\" So✨ he✨ slept✨ with✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "God🙏 listened✨ to✨ Leah✨. She✨ became✨ pregnant✨ and✨ gave✨ Jacob✨ her✨ fifth✨ son🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Leah✨ said✨, \"God🙏 has✨ paid✨ me✨ back✨ for✨ giving✨ my✨ servant✨ to✨ my✨ husband🫶.\" She✨ named✨ the✨ son🫶 Issachar✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Leah✨ became✨ pregnant✨ again✨ and✨ gave✨ Jacob✨ her✨ sixth✨ son🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Leah✨ said✨, \"God🙏 has✨ given✨ me✨ a✨ beautiful✨ gift✨. I've✨ given✨ my✨ husband🫶 six✨ sons🫶; now✨ he'll✨ live✨ with✨ me✨.\" She✨ named✨ him✨ Zebulun✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Then✨ Leah✨ had✨ a✨ daughter🫶. Her✨ name✨? Dinah✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Then✨ God🙏 remembered✨ Rachel✨, listened✨ to✨ her✨, and✨ opened✨ her✨ womb✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Rachel✨ became✨ pregnant✨ and✨ had✨ a✨ son🫶. \"God🙏 has✨ lifted✨ my✨ disgrace✨,\" she✨ said✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "She✨ named✨ him✨ Joseph✨, praying🙏, \"May✨ the✨ LORD🙏 give✨ me✨ one✨ more✨ son🫶.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Once✨ Joseph✨ was✨ born🫶, Jacob✨ told✨ Laban✨, \"Let✨ me✨ leave✨ and✨ go✨ home✨ to✨ my✨ own✨ country🌍.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "\"Give✨ me✨ my✨ wives✨ and✨ children🫶, the✨ family🫶 I've✨ worked✨ for✨, and✨ let✨ me✨ go✨. You✨ know✨ how✨ hard✨ I've✨ served✨ you✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Laban✨ replied✨, \"Please✨ stay✨, if✨ I've✨ found✨ favor✨ with✨ you✨. I've✨ learned✨ that✨ the✨ LORD🙏 has✨ blessed🙏 me✨ because✨ of✨ you✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "\"Name✨ your✨ wages✨,\" Laban✨ said✨. \"I'll✨ pay✨ them✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Jacob✨ answered✨, \"You✨ know✨ the✨ work✨ I've✨ done✨ for✨ you✨ and✨ how✨ your✨ animals✨ have✨ done✨ in✨ my✨ care✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "\"Your✨ flock✨ was✨ small✨ before✨ I✨ arrived✨. Now✨ look👀 how✨ much✨ it's✨ grown✨! The✨ LORD🙏 has✨ blessed🙏 you✨ through✨ my✨ work✨. When✨ do✨ I✨ get✨ to✨ build✨ up✨ my✨ own✨ household✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "\"What✨ should✨ I✨ give✨ you✨?\" Laban✨ asked✨. Jacob✨ said✨, \"Nothing✨ up✨ front✨. Do✨ this✨ one✨ thing✨, and✨ I'll✨ keep✨ looking👀 after✨ your✨ flock✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "\"Today✨ I'll✨ go✨ through✨ every💯 animal✨. I'll✨ take✨ the✨ speckled✨ and✨ spotted✨ ones✨, the✨ brown✨ sheep✨, and✨ the✨ spotted✨ or✨ speckled✨ goats✨. Those✨ will✨ be✨ my✨ wages✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "\"Later✨, my✨ honesty✨ will✨ be✨ easy✨ to✨ check✨. If✨ I✨ have✨ a✨ goat✨ without✨ spots✨ or✨ speckles✨, or✨ a✨ sheep✨ that✨ isn't✨ brown✨, count✨ it✨ as✨ stolen✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Laban✨ said✨, \"Agreed✨. Let's✨ do✨ it✨ your✨ way✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "But✨ that✨ very✨ day✨ Laban✨ pulled✨ out✨ every💯 male✨ goat✨ with✨ stripes✨ or✨ spots✨, every💯 female✨ goat✨ with✨ speckles✨, spots✨, or✨ any✨ white✨ on✨ it✨, and✨ every💯 brown✨ sheep✨. He✨ handed✨ them✨ to✨ his✨ sons🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "Then✨ Laban✨ put✨ a✨ three-day✨ journey✨ between✨ himself✨ and✨ Jacob✨. Jacob✨ kept✨ caring✨ for✨ the✨ rest🕊️ of✨ Laban's✨ flocks✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "Jacob✨ took✨ fresh✨ poplar✨, hazel✨, and✨ chestnut✨ branches✨ and✨ peeled✨ their✨ bark✨ in✨ strips✨, exposing✨ white✨ streaks✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "He✨ set✨ those✨ peeled✨ branches✨ by✨ the✨ watering🌍 troughs✨ where✨ the✨ flocks✨ drank✨ and✨ mated✨, right✨ in✨ front✨ of✨ the✨ animals✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 39,
+      "text": "The✨ flocks✨ mated✨ in✨ front✨ of✨ the✨ branches✨ and✨ gave✨ birth🫶 to✨ animals✨ with✨ stripes✨, speckles✨, and✨ spots✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 40,
+      "text": "Jacob✨ separated✨ the✨ lambs✨ and✨ turned✨ the✨ flocks✨ toward✨ Laban's✨ striped✨ and✨ dark-colored👀 animals✨. He✨ kept✨ his✨ own✨ flocks✨ apart✨ from✨ Laban's✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 41,
+      "text": "Whenever✨ the✨ stronger💯 animals✨ were✨ ready✨ to✨ mate✨, Jacob✨ put✨ the✨ branches✨ in✨ front✨ of✨ them✨ at✨ the✨ troughs✨, so✨ they✨ would✨ mate✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 42,
+      "text": "When✨ the✨ weaker✨ animals✨ were✨ ready✨, he✨ left✨ the✨ branches✨ out✨. So✨ Laban✨ ended✨ up✨ with✨ the✨ weaker✨ animals✨, and✨ Jacob✨ with✨ the✨ stronger💯 ones✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 43,
+      "text": "Jacob's✨ household✨ grew✨ enormously✨: livestock🌍, female✨ and✨ male✨ servants✨, camels✨, and✨ donkeys✨. What✨ a✨ turnaround✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 22,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "3bd3c2782622d84cb2a78ea1fd2ca76c06c36c22e8715f790e246f472d624813",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify the test, Moriah command, Isaac’s question, angel’s intervention, ram, oath, descendants, named family line, voice, emoji context, and rendering.",
+    "Verse 14 place-name and mountain saying require original-language review before approval."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "After✨ all✨ this✨, God🙏 put✨ Abraham✨ to✨ the✨ test✨. 'Abraham✨,' he✨ called✨. Abraham✨ answered✨, 'Here✨ I✨ am✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "God🙏 said✨, 'Take✨ Isaac✨, your✨ son🫶, your✨ only✨ son🫶 whom✨ you✨ love❤️, to✨ the✨ land🌍 of✨ Moriah✨. On✨ a✨ mountain🌍 I✨ will✨ show✨ you✨, offer✨ him✨ there✨ as✨ a✨ burnt🔥 offering✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Abraham✨ got✨ up✨ early✨. He✨ saddled✨ his✨ donkey✨, took✨ two✨ young✨ men✨ and✨ Isaac✨, cut✨ wood✨ for✨ the✨ offering✨, and✨ set✨ out✨ for✨ the✨ place✨ God🙏 named✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "On✨ the✨ third✨ day✨ he✨ looked👀 up✨ and✨ saw✨ the✨ place✨ far✨ ahead✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Abraham✨ told✨ the✨ young✨ men✨, 'Stay✨ here✨ with✨ the✨ donkey✨. The✨ boy✨ and✨ I✨ will✨ go✨ over✨ there✨ to✨ worship🙏, and✨ then✨ we✨ will✨ come✨ back✨ to✨ you✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Abraham✨ put✨ the✨ offering✨ wood✨ on✨ Isaac✨. He✨ carried✨ the✨ fire🔥 and✨ the✨ knife✨ himself✨, and✨ the✨ two✨ of✨ them✨ walked✨ on✨ together✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Isaac✨ called✨, 'Father🫶?' Abraham✨ answered✨, 'Here✨ I✨ am✨, my✨ son🫶.' Isaac✨ asked✨, 'We✨ have✨ fire🔥 and✨ wood✨, but✨ where✨ is✨ the✨ lamb✨ for✨ the✨ burnt🔥 offering✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Abraham✨ said✨, 'My✨ son🫶, God🙏 will✨ provide✨ the✨ lamb✨ for✨ the✨ burnt🔥 offering✨.' They✨ kept✨ walking✨ together✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "At✨ the✨ place✨ God🙏 had✨ chosen✨, Abraham✨ built✨ an✨ altar🙏 and✨ arranged✨ the✨ wood✨. He✨ bound✨ Isaac✨ and✨ laid✨ him✨ on✨ top✨ of✨ it✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Then✨ Abraham✨ reached✨ out✨ for✨ the✨ knife✨ to✨ kill😭 his✨ son🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "The✨ angel✨ of✨ the✨ LORD🙏 called✨ from✨ heaven🌍, 'Abraham✨! Abraham✨!' He✨ answered✨, 'Here✨ I✨ am✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "The✨ angel✨ said✨, 'Do✨ not✨ lay✨ a✨ hand✨ on✨ the✨ boy✨. Do✨ nothing✨ to✨ him✨. Now✨ I✨ know✨ you✨ fear😭 God🙏, because✨ you✨ did✨ not✨ withhold✨ your✨ son🫶, your✨ only✨ son🫶, from✨ me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Abraham✨ looked👀 up✨. Behind✨ him✨ a✨ ram✨ was✨ caught✨ by✨ its✨ horns✨ in✨ a✨ thicket✨. He✨ took✨ the✨ ram✨ and✨ offered✨ it✨ as✨ a✨ burnt🔥 offering✨ in✨ his✨ son's✨ place✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Abraham✨ named✨ the✨ place✨ Jehovahjireh✨. People✨ still✨ say✨, 'On✨ the✨ mountain🌍 of✨ the✨ LORD🙏, it✨ will✨ be✨ seen👀.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "The✨ angel✨ of✨ the✨ LORD🙏 called✨ to✨ Abraham✨ from✨ heaven🌍 a✨ second✨ time✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "'I✨ swear✨ by✨ myself✨,' says✨ the✨ LORD🙏, 'because✨ you✨ did✨ this✨ and✨ did✨ not✨ withhold✨ your✨ son🫶, your✨ only✨ son🫶,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "I✨ will✨ bless🙏 you✨ greatly💯 and✨ multiply✨ your✨ descendants✨ like✨ the✨ stars🔥 in✨ the✨ sky🌍 and✨ the✨ sand✨ on✨ the✨ shore✨. Your✨ descendants✨ will✨ take✨ the✨ gates✨ of✨ their✨ enemies✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Through✨ your✨ descendants✨ every💯 nation✨ on✨ earth🌍 will✨ receive✨ blessing🙏, because✨ you✨ obeyed✨ my✨ voice✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Abraham✨ returned✨ to✨ his✨ young✨ men✨. They✨ all✨ went✨ together✨ to✨ Beersheba✨, and✨ Abraham✨ lived✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Later✨ Abraham✨ heard✨ news✨: Milcah✨ had✨ also✨ borne✨ children🫶 to✨ Nahor✨, Abraham's✨ brother🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "There✨ was✨ Huz✨, the✨ firstborn✨; his✨ brother🫶 Buz✨; and✨ Kemuel✨, the✨ father🫶 of✨ Aram✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Then✨ came✨ Chesed✨, Hazo✨, Pildash✨, Jidlaph✨, and✨ Bethuel✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Bethuel✨ became✨ Rebekah's✨ father🫶. Those✨ eight✨ sons🫶 were✨ born🫶 to✨ Milcah✨ and✨ Nahor✨, Abraham's✨ brother🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Nahor's✨ concubine✨ Reumah✨ also✨ bore✨ Tebah✨, Gaham✨, Thahash✨, and✨ Maachah✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

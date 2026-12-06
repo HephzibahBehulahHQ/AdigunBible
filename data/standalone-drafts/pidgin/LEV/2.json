@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 2,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "5f431c9ba2a1e1c7112a90340bd04d6b4dcb906082fc6879c9ffb15edaa1fe30",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check flour/oil/frankincense quantities, priestly share, leaven and honey prohibition, salt of covenant, and firstfruits treatment.",
+    "Leviticus 2:14 green ears and beaten full ears require independent source meaning review.",
+    "Check natural Pidgin idiom, fresh reverent Gen Z voice, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "If✨ person✨ wan✨ bring✨ grain✨ offering✨ to✨ di✨ LORD🙏, make✨ e✨ use✨ fine✨ flour✨, pour✨ oil✨ for✨ top✨, and✨ add✨ frankincense✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "E✨ go✨ bring✨ am✨ to✨ Aaron✨ sons🫶 wey✨ be✨ priests🙏. Di✨ priest🙏 go✨ take✨ one✨ handful✨ of✨ di✨ flour✨ and✨ oil✨ with✨ all✨ di✨ frankincense✨, burn🔥 dat✨ reminder✨ portion✨ for✨ di✨ altar🙏 as✨ offering✨ by✨ fire🔥, pleasing✨ aroma✨ to✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Di✨ grain✨ offering✨ wey✨ remain✨ na✨ Aaron✨ and✨ e✨ sons🫶 own✨; among✨ di✨ LORD🙏 offerings✨ by✨ fire🔥, dis✨ one✨ most✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "If✨ na✨ oven-baked✨ grain✨ offering✨, make✨ e✨ be✨ fine-flour✨ cakes✨ without✨ yeast✨ mixed✨ with✨ oil✨, or✨ flat✨ wafers✨ without✨ yeast✨ rubbed✨ with✨ oil✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "If✨ na✨ pan-baked✨ grain✨ offering✨, make✨ e✨ be✨ fine✨ flour✨ without✨ yeast✨, mixed✨ with✨ oil✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Break✨ am✨ into✨ pieces✨, pour✨ oil✨ for✨ top✨; na✨ grain✨ offering✨ be✨ dat✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "If✨ na✨ grain✨ offering✨ from✨ frying✨ pan✨, make✨ dem✨ use✨ fine✨ flour✨ and✨ oil✨ prepare✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Bring✨ any✨ of✨ dis✨ grain✨ offerings✨ to✨ di✨ LORD🙏. When✨ dem✨ present✨ am✨ to✨ di✨ priest🙏, e✨ go✨ carry✨ am✨ go✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Di✨ priest🙏 go✨ take✨ reminder✨ portion✨ from✨ di✨ grain✨ offering✨ and✨ burn🔥 am✨ for✨ di✨ altar🙏: offering✨ by✨ fire🔥, pleasing✨ aroma✨ to✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Di✨ grain✨ offering✨ wey✨ remain✨ na✨ Aaron✨ and✨ e✨ sons🫶 own✨; among✨ di✨ LORD🙏 offerings✨ by✨ fire🔥, dis✨ one✨ most✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "No✨ grain✨ offering✨ wey✨ una✨ bring✨ to✨ di✨ LORD🙏 suppose✨ get✨ yeast✨. Una✨ no✨ go✨ burn🔥 yeast✨ or✨ honey✨ inside✨ any✨ offering✨ by✨ fire🔥 to✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Una✨ fit✨ bring✨ firstfruits✨ to✨ di✨ LORD🙏 as✨ offering✨, but✨ no✨ burn🔥 dem✨ for✨ di✨ altar🙏 as✨ pleasing✨ aroma✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Add✨ salt✨ to✨ every💯 grain✨ offering✨. No✨ leave✨ out✨ di✨ salt✨ wey✨ mark✨ una✨ covenant🙏 with✨ una✨ God🙏; bring✨ salt✨ with✨ every💯 offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "If✨ una✨ bring✨ firstfruits✨ as✨ grain✨ offering✨ to✨ di✨ LORD🙏, use✨ young✨ grain✨ heads✨ wey✨ fire🔥 roast✨ and✨ crush✨ from✨ full✨ ears✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Pour✨ oil✨ for✨ top✨ and✨ add✨ frankincense✨; na✨ grain✨ offering✨ be✨ dis✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Di✨ priest🙏 go✨ burn🔥 e✨ reminder✨ portion✨: some✨ crushed✨ grain✨, some✨ oil✨, and✨ all✨ di✨ frankincense✨. Na✨ offering✨ by✨ fire🔥 to✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

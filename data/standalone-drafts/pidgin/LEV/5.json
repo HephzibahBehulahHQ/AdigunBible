@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 5,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "282a55f8bad24435e60a1770afb8d34a88894dd95958c2321dd206d6cc7f6d84",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check witness duty, three impurity/oath cases, confession, affordability ladder, and all atonement/forgiveness claims.",
+    "Leviticus 5:1 public oath/call for witnesses, 5:4 rash oath, 5:8 bird neck/head, and 5:15–18 valuation and restitution need independent meaning review.",
+    "Check Pidgin idiom, fresh reverent Gen Z voice, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "If✨ person✨ hear✨ public✨ call✨ for✨ witnesses✨, and✨ e✨ see👀 or✨ know✨ wetin✨ happen✨ but✨ refuse✨ talk✨, e✨ carry✨ guilt✨ for✨ dat✨ silence✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "If✨ e✨ touch✨ unclean✨ thing✨, like✨ dead✨ unclean✨ wild✨ animal✨, cattle✨, or✨ crawling✨ creature✨, even✨ if✨ e✨ no✨ notice👀, e✨ become✨ unclean✨ and✨ get✨ guilt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "If✨ e✨ touch✨ human✨ uncleanness✨ without✨ noticing✨, any✨ kind✨ wey✨ fit✨ make✨ person✨ unclean✨, once✨ e✨ come✨ know✨, e✨ get✨ guilt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "If✨ e✨ swear✨ anyhow✨ to✨ do✨ bad✨ or✨ good✨ thing✨ and✨ e✨ no✨ realize✨ wetin✨ e✨ promise🙏, once✨ e✨ notice👀, e✨ get✨ guilt✨ for✨ dat✨ oath✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "When✨ e✨ get✨ guilt✨ for✨ any✨ of✨ dis✨ things✨, make✨ e✨ confess✨ di✨ exact✨ sin😭 wey✨ e✨ do✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "E✨ go✨ bring✨ to✨ di✨ LORD🙏 female✨ lamb✨ or✨ young✨ goat✨ from✨ di✨ flock✨ for✨ e✨ sin😭 offering✨. Di✨ priest🙏 go✨ make✨ atonement✨ for✨ e✨ sin😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "If✨ e✨ no✨ fit✨ afford✨ lamb✨, make✨ e✨ bring✨ two✨ turtledoves✨ or✨ two✨ young✨ pigeons✨ to✨ di✨ LORD🙏 for✨ e✨ guilt✨: one✨ for✨ sin😭 offering✨, one✨ for✨ burnt🔥 offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "E✨ go✨ hand✨ dem✨ to✨ di✨ priest🙏. Di✨ priest🙏 go✨ offer✨ di✨ sin-offering✨ bird✨ first✨, twist✨ e✨ neck✨ but✨ no✨ pull✨ di✨ head✨ completely✨ off✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "E✨ go✨ sprinkle✨ some✨ of✨ di✨ sin-offering✨ blood😭 for✨ di✨ altar🙏 side✨ and✨ squeeze✨ di✨ rest🕊️ out✨ for✨ di✨ base✨. Na✨ sin😭 offering✨ be✨ dat✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "E✨ go✨ offer✨ di✨ second✨ bird✨ as✨ burnt🔥 offering✨ by✨ di✨ right✨ method✨. Di✨ priest🙏 go✨ make✨ atonement✨ for✨ e✨ sin😭, and✨ e✨ go✨ receive✨ forgiveness✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "If✨ e✨ no✨ fit✨ afford✨ two✨ birds✨, make✨ e✨ bring✨ one-tenth✨ ephah✨ of✨ fine✨ flour✨ as✨ sin😭 offering✨. No✨ add✨ oil✨ or✨ frankincense✨; dis✨ one✨ na✨ sin😭 offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "E✨ go✨ bring✨ di✨ flour✨ to✨ di✨ priest🙏. Di✨ priest🙏 go✨ take✨ one✨ handful✨ as✨ reminder✨ portion✨ and✨ burn🔥 am✨ for✨ di✨ altar🙏 with✨ di✨ LORD🙏 fire🔥 offerings✨. Na✨ sin😭 offering✨ be✨ dat✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Di✨ priest🙏 go✨ make✨ atonement✨ for✨ e✨ sin😭 in✨ any✨ of✨ dis✨ matters✨, and✨ e✨ go✨ receive✨ forgiveness✨. Di✨ flour✨ wey✨ remain✨ na✨ di✨ priest🙏 own✨, like✨ grain✨ offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Di✨ LORD🙏 speak✨ to✨ Moses✨ again✨, say✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "If✨ person✨ misuse✨ di✨ LORD🙏 holy🕊️ things✨ without✨ knowing✨, make✨ e✨ bring✨ ram✨ wey✨ no✨ get✨ defect✨ from✨ di✨ flock✨ as✨ guilt✨ offering✨ to✨ di✨ LORD🙏. Value✨ am✨ in✨ silver✨ shekels✨ by✨ di✨ sanctuary✨ shekel✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "E✨ go✨ repay✨ di✨ harm✨ e✨ cause✨ for✨ di✨ holy🕊️ thing✨, add✨ one-fifth✨ extra✨, and✨ give✨ am✨ to✨ di✨ priest🙏. Di✨ priest🙏 go✨ use✨ di✨ guilt-offering✨ ram✨ make✨ atonement✨, and✨ e✨ go✨ receive✨ forgiveness✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "If✨ person✨ do✨ wetin✨ di✨ LORD🙏 command✨ forbid✨, even✨ without✨ knowing✨, e✨ still✨ get✨ guilt✨ and✨ must✨ carry✨ di✨ responsibility✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "E✨ go✨ bring✨ ram✨ wey✨ no✨ get✨ defect✨ from✨ di✨ flock✨, by✨ di✨ stated✨ value✨, to✨ di✨ priest🙏 as✨ guilt✨ offering✨. Di✨ priest🙏 go✨ make✨ atonement✨ for✨ di✨ mistake✨ e✨ commit✨ without✨ knowing✨, and✨ e✨ go✨ receive✨ forgiveness✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Na✨ guilt✨ offering✨ be✨ dis✨: di✨ person✨ truly✨ do✨ wrong✨ against✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

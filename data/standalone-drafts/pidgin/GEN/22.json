@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 22,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "3bd3c2782622d84cb2a78ea1fd2ca76c06c36c22e8715f790e246f472d624813",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify the test, Moriah command, Isaac’s question, angel’s intervention, ram, oath, descendants, named family line, voice, emoji context, and rendering.",
+    "Verse 14 place-name and mountain saying require original-language review before approval."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "After✨ all✨ dis✨, God🙏 test✨ Abraham✨. E✨ call✨, 'Abraham✨!' Abraham✨ answer✨, 'I✨ dey✨ here✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "God🙏 tell✨ am✨, 'Take✨ Isaac✨, your✨ son🫶, your✨ only✨ son🫶 wey✨ you✨ love❤️, go✨ Moriah✨ land🌍. For✨ one✨ mountain🌍 wey✨ I✨ go✨ show✨ you✨, offer✨ am✨ there✨ as✨ burnt🔥 offering✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Abraham✨ wake✨ early✨. E✨ saddle✨ im✨ donkey✨, take✨ two✨ young✨ men✨ and✨ Isaac✨, cut✨ wood✨ for✨ di✨ offering✨, den✨ start🔥 journey✨ go✨ di✨ place✨ God🙏 show✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "For✨ third✨ day✨ Abraham✨ look👀 up✨ see👀 di✨ place✨ far✨ away✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "E✨ tell✨ di✨ young✨ men✨, 'Una✨ stay✨ here✨ with✨ di✨ donkey✨. Me✨ and✨ di✨ boy✨ go✨ worship🙏 for✨ there✨, den✨ we✨ go✨ come✨ back✨ meet✨ una✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Abraham✨ put✨ di✨ offering✨ wood✨ on✨ Isaac✨. E✨ carry✨ di✨ fire🔥 and✨ knife✨ for✨ im✨ own✨ hand✨, and✨ both✨ of✨ dem✨ waka✨ together✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Isaac✨ call✨, 'Papa🫶?' Abraham✨ answer✨, 'I✨ dey✨ here✨, my✨ son🫶.' Isaac✨ ask✨, 'Fire🔥 and✨ wood✨ dey✨ here✨, but✨ where✨ di✨ lamb✨ for✨ burnt🔥 offering✨ dey✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Abraham✨ tell✨ am✨, 'My✨ son🫶, God🙏 go✨ provide✨ di✨ lamb✨ for✨ di✨ burnt🔥 offering✨.' Both✨ of✨ dem✨ continue✨ to✨ waka✨ together✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "When✨ dem✨ reach✨ di✨ place✨ God🙏 choose✨, Abraham✨ build✨ altar🙏 and✨ arrange✨ di✨ wood✨. E✨ tie✨ Isaac✨ im✨ son🫶 and✨ lay✨ am✨ on✨ top✨ di✨ wood✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Den✨ Abraham✨ stretch✨ im✨ hand✨ take✨ di✨ knife✨ to✨ kill😭 im✨ son🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Angel✨ of✨ di✨ LORD🙏 call✨ from✨ heaven🌍, 'Abraham✨! Abraham✨!' E✨ answer✨, 'I✨ dey✨ here✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Di✨ angel✨ say✨, 'No✨ touch✨ di✨ boy✨. No✨ do✨ am✨ anything✨. Now✨ I✨ know✨ say✨ you✨ fear😭 God🙏, because✨ you✨ no✨ hold✨ back✨ your✨ son🫶, your✨ only✨ son🫶, from✨ me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Abraham✨ look👀 up✨ see👀 ram✨ behind✨ am✨; im✨ horns✨ don✨ catch✨ for✨ bush✨. E✨ take✨ di✨ ram✨ and✨ offer✨ am✨ as✨ burnt🔥 offering✨ instead✨ of✨ im✨ son🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Abraham✨ name✨ di✨ place✨ Jehovahjireh✨. People✨ still✨ dey✨ talk✨, 'For✨ di✨ LORD🙏 mountain🌍, e✨ go✨ be✨ seen👀.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Di✨ angel✨ of✨ di✨ LORD🙏 call✨ Abraham✨ from✨ heaven🌍 again✨, second✨ time✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "'I✨ swear✨ by✨ myself✨,' di✨ LORD🙏 talk✨, 'because✨ you✨ do✨ dis✨ thing✨ and✨ no✨ hold✨ back✨ your✨ son🫶, your✨ only✨ son🫶,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "I✨ go✨ bless🙏 you✨ well-well✨ and✨ multiply✨ your✨ descendants✨ like✨ stars🔥 for✨ sky🌍 and✨ sand✨ for✨ seaside🌍. Your✨ descendants✨ go✨ take✨ di✨ gates✨ of✨ their✨ enemies✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Na✨ because✨ you✨ obey✨ wetin✨ I✨ tell✨ you✨, all✨ di✨ nations✨ for✨ dis✨ earth🌍 go✨ receive✨ blessing🙏 through✨ your✨ descendants✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Abraham✨ return✨ meet✨ di✨ young✨ men✨. All✨ of✨ dem✨ go✨ together✨ to✨ Beersheba✨, and✨ Abraham✨ stay✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Later✨ news✨ reach✨ Abraham✨ say✨ Milcah✨ don✨ born🫶 children🫶 for✨ Nahor✨, Abraham✨ brother🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Huz✨ na✨ firstborn✨; Buz✨ na✨ im✨ brother🫶; Kemuel✨ na✨ papa🫶 of✨ Aram✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Next✨ na✨ Chesed✨, Hazo✨, Pildash✨, Jidlaph✨, and✨ Bethuel✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Bethuel✨ become✨ Rebekah✨ papa🫶. Milcah✨ born🫶 those✨ eight✨ sons🫶 for✨ Nahor✨, Abraham✨ brother🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Nahor✨ concubine✨ Reumah✨ born🫶 Tebah✨, Gaham✨, Thahash✨, and✨ Maachah✨ too✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

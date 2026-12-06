@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 37,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "51421a1f116f1b9b567073b9fe8a11c466fb6913daf096f0c4f1d4bbc94cc41c",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify the full Joseph narrative, dreams, family roles, Reuben’s rescue intent, Midianite/Ishmaelite transaction, twenty silver pieces, grief, and Potiphar role, as well as Gen Z voice, emoji context, and rendering.",
+    "Verse 3 coat of many colours/long robe, verse 28 traders and sale agents, and verse 35 grave/Sheol need source/original-language review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Jacob✨ made✨ his✨ home✨ in✨ Canaan✨, the✨ land🌍 where✨ his✨ father🫶 had✨ lived✨ as✨ a✨ foreigner✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Here✨ is✨ Jacob's✨ family🫶 story✨. Joseph✨ was✨ seventeen✨, working✨ with✨ his✨ brothers🫶 among✨ the✨ flocks✨. He✨ was✨ with✨ the✨ sons🫶 of✨ Bilhah✨ and✨ Zilpah✨, his✨ father's🫶 wives✨, and✨ he✨ reported✨ their✨ bad✨ behavior✨ to✨ his✨ father🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Israel's✨ love❤️ for✨ Joseph✨ ran✨ deeper✨ than✨ for✨ any✨ of✨ his✨ other✨ children🫶; Joseph✨ had✨ come✨ along✨ in✨ Israel's✨ old✨ age✨. He✨ even✨ made✨ him✨ a✨ coat✨ with✨ many✨ colors✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "His✨ brothers🫶 saw✨ how✨ much✨ more✨ their✨ father🫶 loved❤️ Joseph✨. Hatred✨ took✨ root✨; they✨ couldn't✨ speak✨ to✨ him✨ kindly✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Joseph✨ had✨ a✨ dream✨ and✨ told✨ his✨ brothers🫶 about✨ it✨. Their✨ hatred✨ only✨ grew✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "He✨ said✨, \"Please✨ listen✨ to✨ this✨ dream✨ I✨ had✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "\"We✨ were✨ tying✨ bundles✨ of✨ grain✨ in✨ a✨ field🌍. My✨ bundle✨ stood✨ up✨ straight✨, and✨ your✨ bundles✨ gathered✨ around✨ it✨ and✨ bowed✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "His✨ brothers🫶 snapped✨ back✨, \"Do✨ you✨ really✨ think✨ you'll✨ rule✨ us✨? That✨ you'll✨ have✨ power💯 over✨ us✨?\" His✨ dream✨ and✨ his✨ words✨ made✨ them✨ hate✨ him✨ even✨ more✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Joseph✨ had✨ another✨ dream✨. He✨ told✨ his✨ brothers🫶, \"I✨ dreamed✨ again✨. The✨ sun🔥, the✨ moon✨, and✨ eleven✨ stars🔥 bowed✨ to✨ me✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "He✨ told✨ his✨ father🫶 and✨ brothers🫶 too✨. His✨ father🫶 rebuked✨ him✨: \"What✨ kind✨ of✨ dream✨ is✨ that✨? Are✨ your✨ mother🫶, your✨ brothers🫶, and✨ I✨ supposed✨ to✨ bow✨ down✨ to✨ you✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "His✨ brothers🫶 envied✨ him✨, but✨ his✨ father🫶 kept✨ the✨ matter✨ in✨ mind✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "His✨ brothers🫶 went✨ to✨ Shechem✨ to✨ tend✨ their✨ father's🫶 flock✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Israel✨ told✨ Joseph✨, \"Your✨ brothers🫶 are✨ tending✨ the✨ flock✨ in✨ Shechem✨, aren't✨ they✨? Come✨, I'll✨ send✨ you✨ to✨ them✨.\" Joseph✨ answered✨, \"I'm✨ here✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "\"Go✨ see👀 how✨ your✨ brothers🫶 and✨ the✨ flocks✨ are✨ doing✨,\" Israel✨ said✨. \"Bring✨ me✨ word✨.\" He✨ sent✨ Joseph✨ from✨ the✨ Hebron✨ valley✨, and✨ Joseph✨ reached✨ Shechem✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "A✨ man✨ found✨ Joseph✨ wandering✨ in✨ a✨ field🌍 and✨ asked✨, \"What✨ are✨ you✨ looking👀 for✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Joseph✨ answered✨, \"I'm✨ looking👀 for✨ my✨ brothers🫶. Please✨ tell✨ me✨ where✨ they're✨ tending✨ the✨ flocks✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "The✨ man✨ said✨, \"They've✨ moved✨ on✨. I✨ heard✨ them✨ say✨ they✨ were✨ going✨ to✨ Dothan✨.\" Joseph✨ followed✨ and✨ found✨ his✨ brothers🫶 there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "They✨ spotted✨ him✨ from✨ far✨ away✨. Before✨ Joseph✨ got✨ near✨, they✨ plotted✨ to✨ kill😭 him✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "\"Here✨ comes✨ the✨ dreamer✨,\" they✨ said✨ to✨ each✨ other✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "\"Let's✨ kill😭 him✨, throw✨ him✨ in✨ a✨ pit✨, and✨ say✨ a✨ wild✨ animal✨ ate✨ him✨. Then✨ we'll✨ see👀 what✨ becomes✨ of✨ his✨ dreams✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Reuben✨ heard✨ them✨ and✨ stepped✨ in✨ to✨ save✨ Joseph✨. \"Don't✨ kill😭 him✨,\" he✨ said✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "\"Don't✨ spill✨ his✨ blood😭. Put✨ him✨ in✨ this✨ pit✨ in✨ the✨ wilderness✨, but✨ don't✨ lay✨ a✨ hand✨ on✨ him✨.\" Reuben✨ intended✨ to✨ pull✨ Joseph✨ out✨ later✨ and✨ return✨ him✨ to✨ their✨ father🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "When✨ Joseph✨ reached✨ his✨ brothers🫶, they✨ pulled✨ off✨ his✨ special✨ coat✨, the✨ one✨ with✨ many✨ colors✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "They✨ grabbed✨ him✨ and✨ threw✨ him✨ into✨ a✨ pit✨. It✨ was✨ empty✨, with✨ no✨ water🌍 inside✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "The✨ brothers🫶 sat✨ down✨ to✨ eat✨. Then✨ they✨ saw✨ a✨ group✨ of✨ Ishmaelite✨ traders✨ coming✨ from✨ Gilead✨. Their✨ camels✨ carried✨ spices✨, balm✨, and✨ myrrh✨ toward✨ Egypt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Judah✨ asked✨ his✨ brothers🫶, \"What✨ do✨ we✨ gain✨ by✨ killing😭 our✨ brother🫶 and✨ hiding✨ his✨ blood😭?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "\"Let's✨ sell✨ him✨ to✨ the✨ Ishmaelites✨ instead✨. We✨ shouldn't✨ lay✨ a✨ hand✨ on✨ him✨; he's✨ our✨ brother🫶, our✨ own✨ flesh✨.\" The✨ brothers🫶 agreed✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Midianite✨ merchants✨ passed✨ by✨. They✨ pulled✨ Joseph✨ from✨ the✨ pit✨ and✨ sold✨ him✨ to✨ the✨ Ishmaelites✨ for✨ twenty✨ pieces✨ of✨ silver✨. Joseph✨ was✨ taken✨ to✨ Egypt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Reuben✨ returned✨ to✨ the✨ pit✨. Joseph✨ was✨ gone✨. Reuben✨ tore✨ his✨ clothes✨ in✨ grief✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "He✨ rushed✨ back✨ to✨ his✨ brothers🫶: \"The✨ boy✨ isn't✨ there✨! Where✨ can✨ I✨ turn✨ now✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "They✨ took✨ Joseph's✨ coat✨, killed😭 a✨ young✨ goat✨, and✨ dipped✨ the✨ coat✨ in✨ its✨ blood😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "They✨ sent✨ the✨ many-colored✨ coat✨ to✨ their✨ father🫶. \"We✨ found✨ this✨,\" they✨ said✨. \"See👀 whether✨ it✨ belongs✨ to✨ your✨ son🫶.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "Jacob✨ knew✨ it✨. \"It's✨ my✨ son's✨ coat✨. A✨ wild✨ animal✨ has✨ devoured✨ him✨. Joseph✨ has✨ surely💯 been✨ torn✨ to✨ pieces✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Jacob✨ tore✨ his✨ clothes✨, wrapped✨ sackcloth✨ around✨ his✨ waist✨, and✨ mourned✨ his✨ son🫶 for✨ many✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "All✨ his✨ sons🫶 and✨ daughters🫶 tried✨ to✨ comfort✨ him✨, but✨ he✨ refused✨. \"I'll✨ go✨ down✨ to✨ the✨ grave✨ mourning✨ for✨ my✨ son🫶,\" he✨ said✨. His✨ father🫶 kept✨ weeping😭 for✨ him✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "Down✨ in✨ Egypt✨, the✨ Midianites✨ sold✨ Joseph✨ to✨ Potiphar✨. Potiphar✨ served✨ Pharaoh✨ as✨ an✨ officer✨ and✨ captain✨ of✨ the✨ guard✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

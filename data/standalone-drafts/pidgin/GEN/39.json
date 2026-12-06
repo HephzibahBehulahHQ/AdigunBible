@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 39,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "168691762f63ea542e589cb306044cbda5dc07041f0a9aeebe7eaea234ef0a2b",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify Joseph’s enslavement and Potiphar role, prosperity, household authority, refusal, repeated coercion, false accusation as the wife’s speech, imprisonment, and renewed favour, plus Pidgin idiom, emoji context, and rendering. Treat sexual coercion and wrongful imprisonment with gravity.",
+    "Verse 1 Ishmaelites versus Genesis 37 Midianites, verse 6 food oversight, and verse 22 administrative responsibility need source/original-language meaning review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Dem✨ carry✨ Joseph✨ go✨ Egypt✨. Potiphar✨, Egyptian✨ officer✨ of✨ Pharaoh✨ and✨ captain✨ of✨ di✨ guard✨, buy✨ am✨ from✨ di✨ Ishmaelites✨ wey✨ bring✨ am✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "But✨ di✨ LORD🙏 dey✨ with✨ Joseph✨. Him✨ work✨ dey✨ prosper✨, even✨ as✨ e✨ dey✨ live✨ for✨ him✨ Egyptian✨ master✨ house✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Potiphar✨ see👀 say✨ di✨ LORD🙏 dey✨ with✨ Joseph✨ and✨ dey✨ make✨ everything💯 wey✨ e✨ handle✨ prosper✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Joseph✨ gain✨ favour✨ with✨ Potiphar✨ and✨ serve✨ am✨. Potiphar✨ make✨ am✨ overseer✨ of✨ him✨ house✨ and✨ place✨ everything💯 wey✨ e✨ own✨ for✨ Joseph✨ hand✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "From✨ di✨ time✨ wey✨ Potiphar✨ put✨ Joseph✨ over✨ him✨ house✨ and✨ property✨, di✨ LORD🙏 bless🙏 di✨ Egyptian✨ household✨ because✨ of✨ Joseph✨. God🙏 blessing🙏 reach✨ everything💯 for✨ di✨ house✨ and✨ di✨ fields🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Potiphar✨ leave✨ all✨ him✨ property✨ for✨ Joseph✨ care✨. E✨ no✨ need✨ manage✨ anything✨ apart✨ from✨ di✨ food✨ wey✨ e✨ eat✨. Joseph✨ be✨ handsome✨ and✨ good-looking✨ young✨ man✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "After✨ some✨ time✨, Potiphar✨ wife🫶 look👀 Joseph✨ with✨ desire✨ and✨ tell✨ am✨, \"Sleep✨ with✨ me✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Joseph✨ refuse✨. E✨ tell✨ her✨, \"My✨ master✨ trust✨ me✨ with✨ everything💯 for✨ dis✨ house✨. E✨ no✨ even✨ need✨ track✨ wetin✨ I✨ manage✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "\"Nobody✨ for✨ dis✨ house✨ get✨ authority✨ pass✨ me✨. E✨ no✨ hold✨ anything✨ back✨ from✨ me✨ except✨ you✨, because✨ you✨ be✨ him✨ wife🫶. How✨ I✨ go✨ do✨ dis✨ great💯 evil😭 and✨ sin😭 against✨ God🙏?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "She✨ talk✨ to✨ Joseph✨ day✨ after✨ day✨, but✨ e✨ no✨ agree✨ to✨ sleep✨ with✨ her✨ or✨ even✨ stay✨ with✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "One✨ day✨ Joseph✨ enter✨ di✨ house✨ to✨ do✨ him✨ work✨. None✨ of✨ di✨ other✨ men✨ of✨ di✨ house✨ dey✨ inside✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Potiphar✨ wife🫶 grab✨ Joseph✨ garment✨: \"Sleep✨ with✨ me✨!\" Joseph✨ leave✨ di✨ cloth✨ for✨ her✨ hand✨ and✨ run✨ outside✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "She✨ see👀 say✨ Joseph✨ don✨ leave✨ di✨ garment✨ and✨ escape✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "She✨ call✨ di✨ men✨ of✨ di✨ house✨ and✨ tell✨ dem✨, \"See👀! My✨ husband🫶 bring✨ dis✨ Hebrew✨ among✨ us✨ to✨ disgrace✨ us✨. E✨ come✨ to✨ sleep✨ with✨ me✨, but✨ I✨ scream✨ loud✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "\"When✨ e✨ hear✨ my✨ scream✨, e✨ leave✨ him✨ garment✨ for✨ my✨ hand✨ and✨ run✨ outside✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "She✨ keep✨ di✨ garment✨ beside✨ her✨ until✨ Potiphar✨ come✨ home✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "She✨ tell✨ him✨ di✨ same✨ story✨: \"Di✨ Hebrew✨ servant✨ wey✨ you✨ bring✨ here✨ come✨ to✨ disgrace✨ me✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "\"When✨ I✨ shout✨, e✨ leave✨ him✨ garment✨ with✨ me✨ and✨ run✨ outside✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Potiphar✨ hear✨ wetin✨ him✨ wife🫶 claim✨ say✨ Joseph✨ do✨. Anger✨ rise✨ for✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "E✨ take✨ Joseph✨ put✨ am✨ for✨ di✨ prison✨ where✨ dem✨ keep✨ di✨ king✨ prisoners✨. Joseph✨ remain✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "But✨ di✨ LORD🙏 still✨ dey✨ with✨ Joseph✨. E✨ show✨ am✨ mercy✨ and✨ make✨ di✨ prison✨ keeper✨ favour✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Di✨ prison✨ keeper✨ put✨ all✨ di✨ prisoners✨ under✨ Joseph✨ care✨. Joseph✨ take✨ charge✨ of✨ everything💯 wey✨ dem✨ dey✨ do✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Di✨ keeper✨ no✨ need✨ supervise✨ wetin✨ Joseph✨ dey✨ manage✨, because✨ di✨ LORD🙏 dey✨ with✨ am✨ and✨ make✨ him✨ work✨ prosper✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

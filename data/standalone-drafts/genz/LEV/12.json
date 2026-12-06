@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 12,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "5f8d19046a1dd768481e2c68682fe781e7508fefbd751b4a36708c246df41038",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check seven/thirty-three versus fourteen/sixty-six day periods, eighth-day circumcision, holy/sanctuary restrictions, and both offering tiers.",
+    "Leviticus 12:2 and 12:5 monthly-bleeding comparison, and 12:6–8 sin-offering/atonement language, need sensitive independent meaning review without treating childbirth as moral wrongdoing.",
+    "Check Pidgin idiom, fresh reverent Gen Z voice, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 spoke✨ to✨ Moses✨. He✨ said✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Tell✨ Israel's✨ people✨: when✨ a✨ woman✨ gives✨ birth🫶 to✨ a✨ boy✨, she✨ is✨ ritually✨ unclean✨ for✨ seven✨ days✨, as✨ during✨ her✨ monthly✨ bleeding✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "On✨ day✨ eight✨, the✨ boy✨ must✨ be✨ circumcised✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "After✨ that✨, thirty-three✨ more✨ days✨ of✨ purification✨ from✨ the✨ bleeding✨ follow✨. Until✨ those✨ days✨ end✨, she✨ must✨ not✨ touch✨ anything✨ holy🕊️ or✨ enter✨ the✨ sanctuary✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "If✨ she✨ gives✨ birth🫶 to✨ a✨ girl✨, the✨ first✨ period✨ of✨ ritual✨ uncleanness✨ lasts✨ two✨ weeks✨, as✨ during✨ monthly✨ bleeding✨. Then✨ come✨ sixty-six✨ more✨ days✨ of✨ purification✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "When✨ the✨ purification✨ days✨ are✨ complete✨, whether✨ for✨ a✨ son🫶 or✨ daughter🫶, she✨ brings✨ the✨ priest🙏 a✨ one-year-old✨ lamb✨ for✨ a✨ burnt🔥 offering✨ and✨ a✨ young✨ pigeon✨ or✨ turtledove✨ for✨ a✨ sin😭 offering✨ at✨ the✨ meeting✨ tent✨ entrance✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "The✨ priest🙏 presents✨ the✨ offerings✨ before✨ the✨ LORD🙏 and✨ makes✨ atonement✨ for✨ her✨. Then✨ she✨ is✨ clean✨ from✨ the✨ bleeding✨. This✨ is✨ the✨ rule✨ after✨ the✨ birth🫶 of✨ a✨ boy✨ or✨ girl✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "If✨ she✨ cannot✨ afford✨ a✨ lamb✨, she✨ brings✨ two✨ turtledoves✨ or✨ two✨ young✨ pigeons✨: one✨ for✨ the✨ burnt🔥 offering✨, one✨ for✨ the✨ sin😭 offering✨. The✨ priest🙏 makes✨ atonement✨ for✨ her✨, and✨ she✨ is✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

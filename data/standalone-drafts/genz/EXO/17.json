@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 17,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "e3aa169d6402b7f1898ecbb689e7ae65b236b6e0f28be0bbfc81b694ebe54414",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify travel route, rock at Horeb, Massah/Meribah names, Joshua’s battle, Moses’s raised hand and Aaron/Hur support, and divine Amalek judgment.",
+    "Exodus 17:16 has difficult Hebrew wording and the Jehovahnissi name needs an accurate gloss; review before approval.",
+    "Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "All✨ Israel's✨ people✨ left✨ the✨ wilderness✨ of✨ Sin😭 and✨ travelled✨ by✨ stages✨ as✨ the✨ LORD🙏 commanded✨. They✨ camped✨ at✨ Rephidim✨, but✨ there✨ was✨ no✨ water🌍 to✨ drink✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "The✨ people✨ argued✨ with✨ Moses✨: 'Give✨ us✨ water🌍!' Moses✨ answered✨: 'Why✨ are✨ you✨ fighting😭 me✨? Why✨ are✨ you✨ testing✨ the✨ LORD🙏?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Thirst✨ gripped✨ them✨ there✨. They✨ complained✨ to✨ Moses✨: 'Why✨ did✨ you✨ bring✨ us✨ out✨ of✨ Egypt✨? To✨ let✨ us✨, our✨ children🫶, and✨ our✨ animals✨ die😭 of✨ thirst✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Moses✨ cried✨ to✨ the✨ LORD🙏: 'What✨ am✨ I✨ supposed✨ to✨ do✨ with✨ these✨ people✨? They✨ are✨ nearly✨ ready✨ to✨ stone✨ me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "The✨ LORD🙏 told✨ Moses✨: 'Go✨ ahead✨ of✨ the✨ people✨ with✨ some✨ of✨ Israel's✨ elders✨. Take✨ the✨ staff✨ you✨ used✨ to✨ strike✨ the✨ river🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "'I✨ will✨ stand✨ before✨ you✨ on✨ the✨ rock✨ at✨ Horeb✨. Strike✨ it✨, and✨ water🌍 will✨ flow✨ out✨ for✨ the✨ people✨ to✨ drink✨.' Moses✨ did✨ this✨ while✨ Israel's✨ elders✨ watched👀.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Moses✨ named✨ the✨ place✨ Massah✨ and✨ Meribah✨ because✨ Israel's✨ people✨ had✨ argued✨ and✨ tested✨ the✨ LORD🙏, asking✨: 'Is✨ the✨ LORD🙏 with✨ us✨ or✨ not✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Then✨ Amalek✨ came✨ to✨ fight😭 Israel✨ at✨ Rephidim✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Moses✨ told✨ Joshua✨: 'Choose✨ men✨ for✨ us✨ and✨ fight😭 Amalek✨. Tomorrow✨ I✨ will✨ stand✨ on✨ the✨ hilltop✨ holding✨ God's🙏 staff✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Joshua✨ followed✨ Moses's✨ instructions✨ and✨ fought✨ Amalek✨. Moses✨, Aaron✨, and✨ Hur✨ climbed✨ the✨ hill✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Whenever✨ Moses✨ held✨ his✨ hand✨ high✨, Israel✨ gained✨ ground🌍. When✨ his✨ hand✨ dropped✨, Amalek✨ gained✨ ground🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Moses's✨ hands✨ grew✨ heavy✨. They✨ put✨ a✨ stone✨ under✨ him✨ to✨ sit✨ on✨, while✨ Aaron✨ and✨ Hur✨ supported✨ his✨ hands✨, one✨ on✨ each✨ side✨, keeping✨ them✨ steady✨ until✨ sunset🔥.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Joshua✨ and✨ his✨ men✨ defeated✨ Amalek✨ and✨ his✨ people✨ with✨ the✨ sword✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "The✨ LORD🙏 told✨ Moses✨: 'Write✨ this✨ in✨ a✨ book✨ so✨ it✨ is✨ remembered✨, and✨ read✨ it✨ aloud✨ to✨ Joshua✨: I✨ will✨ erase✨ Amalek's✨ memory✨ from✨ under✨ heaven🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Moses✨ built✨ an✨ altar🙏 and✨ named✨ it✨ Jehovahnissi✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "He✨ said✨: 'The✨ LORD🙏 has✨ sworn✨ it✨. He✨ will✨ be✨ at✨ war😭 with✨ Amalek✨ from✨ one✨ generation✨ to✨ the✨ next✨.'",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

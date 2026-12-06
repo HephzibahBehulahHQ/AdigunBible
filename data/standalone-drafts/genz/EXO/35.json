@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 35,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "d98f43cf4df720ab11f4efaee3ba5a1f3b0dd870a528b3a7996f113f7a744d46",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Verify Sabbath work/fire restrictions, voluntary offering materials and jewellery, every tabernacle furnishing, women’s spinning, leader gifts, Bezaleel and Aholiab identities, and God-given craft/teaching gifts.",
+    "Exodus 35:7 outer-skin identity, 35:19 service garments, 35:22 gold ornament terms, and 35:34 both artisans’ teaching ability need independent original-language review.",
+    "Check Pidgin idiom, original Gen Z voice without adding claims, emoji context, complete meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Moses✨ gathered✨ the✨ whole💯 Israelite✨ community✨ and✨ said✨, \"Here✨ is✨ what✨ the✨ LORD🙏 has✨ commanded✨ you✨ to✨ do✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "You✨ may✨ work✨ for✨ six✨ days✨, but✨ day✨ seven✨ must✨ be✨ holy🕊️ for✨ you✨, a✨ Sabbath✨ of✨ rest🕊️ to✨ the✨ LORD🙏. Anyone✨ who✨ works✨ on✨ it✨ must✨ be✨ put✨ to✨ death😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Do✨ not✨ light🔥 a✨ fire🔥 in✨ any✨ of✨ your✨ homes✨ on✨ the✨ Sabbath✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Moses✨ told✨ the✨ whole💯 community✨, \"Here✨ is✨ what✨ the✨ LORD🙏 commanded✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Collect✨ an✨ offering✨ for✨ the✨ LORD🙏 from✨ among✨ you✨. Anyone✨ whose✨ heart❤️ moves✨ them✨ to✨ give✨ should✨ bring✨ gold✨, silver✨, or✨ bronze✨;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "blue✨, purple✨, and✨ scarlet✨ yarn✨, fine✨ linen✨, and✨ goat✨ hair✨;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "red-dyed✨ ram✨ skins✨, durable✨ outer✨ skins✨, and✨ acacia✨ wood✨;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "oil✨ for✨ the✨ lamps✨, and✨ spices✨ for✨ anointing✨ oil✨ and✨ fragrant✨ incense✨;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Bring✨ onyx✨ stones✨ and✨ other✨ stones✨ to✨ set✨ in✨ the✨ ephod✨ and✨ breastpiece✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Let✨ everyone💯 with✨ skill✨ come✨ and✨ make✨ everything💯 the✨ LORD🙏 commanded✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "the✨ tabernacle✨ tent✨ and✨ its✨ covering✨, clasps✨, frames✨, crossbars✨, pillars✨, and✨ bases✨;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "the✨ ark🌍 with✨ its✨ carrying✨ poles✨, the✨ mercy✨ seat🌍, and✨ the✨ separating✨ veil✨;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "the✨ table✨ with✨ its✨ carrying✨ poles✨ and✨ tools✨, plus✨ the✨ bread✨ of✨ the✨ Presence✨;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "the✨ lampstand✨ for✨ light🔥, its✨ tools✨ and✨ lamps✨, and✨ the✨ oil✨ for✨ its✨ lamps✨;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "the✨ incense✨ altar🙏 with✨ its✨ poles✨, the✨ anointing✨ oil✨ and✨ fragrant✨ incense✨, and✨ the✨ tabernacle’s✨ entrance✨ curtain✨;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "the✨ burnt-offering🔥 altar🙏, its✨ bronze✨ grate✨, poles✨, and✨ tools✨, plus✨ the✨ washbasin✨ and✨ its✨ stand✨;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "the✨ courtyard✨ curtains✨ with✨ their✨ pillars✨ and✨ bases✨, and✨ the✨ curtain✨ for✨ the✨ courtyard✨ entrance✨;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "the✨ pegs✨ and✨ ropes✨ for✨ both✨ the✨ tabernacle✨ and✨ the✨ courtyard✨;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Make✨ the✨ service✨ clothes✨ for✨ the✨ Holy🕊️ Place✨, Aaron✨ the✨ priest’s🙏 holy🕊️ garments✨, and✨ his✨ sons🫶’ garments✨ for✨ their✨ priestly🙏 work✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "After✨ Moses✨ spoke✨, the✨ whole💯 Israelite✨ community✨ left✨ him✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Then✨ everyone💯 whose✨ heart❤️ stirred✨ and✨ spirit🕊️ moved✨ them✨ came✨ back✨ with✨ offerings✨ to✨ the✨ LORD🙏. They✨ brought✨ what✨ the✨ meeting✨ tent✨, its✨ service✨, and✨ the✨ holy🕊️ garments✨ needed✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Willing✨ men✨ and✨ women✨ brought✨ bracelets✨, earrings✨, rings✨, gold✨ pendants✨, and✨ all✨ kinds✨ of✨ gold✨ jewellery✨. Everyone💯 who✨ gave✨ gold✨ brought✨ it✨ as✨ an✨ offering✨ to✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Anyone✨ with✨ blue✨, purple✨, or✨ scarlet✨ yarn✨, fine✨ linen✨, goat✨ hair✨, red-dyed✨ ram✨ skins✨, or✨ durable✨ outer✨ skins✨ brought✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Everyone💯 offering✨ silver✨ or✨ bronze✨ brought✨ it✨ to✨ the✨ LORD🙏. Anyone✨ with✨ acacia✨ wood✨ for✨ the✨ work✨ brought✨ that✨ too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Skilled✨ women✨ spun✨ thread✨ with✨ their✨ own✨ hands✨ and✨ brought✨ their✨ work✨: blue✨, purple✨, and✨ scarlet✨ yarn✨ and✨ fine✨ linen✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Other✨ women✨ whose✨ hearts❤️ moved✨ them✨, and✨ who✨ had✨ the✨ skill✨, spun✨ goat✨ hair✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "The✨ leaders✨ brought✨ onyx✨ stones✨ and✨ other✨ stones✨ to✨ mount✨ in✨ the✨ ephod✨ and✨ breastpiece✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "They✨ brought✨ spices✨ and✨ oil✨ for✨ the✨ lamps✨, the✨ anointing✨ oil✨, and✨ the✨ fragrant✨ incense✨ too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Every💯 Israelite✨ man✨ or✨ woman✨ whose✨ heart❤️ was✨ willing✨ brought✨ a✨ free✨ offering✨ to✨ the✨ LORD🙏 for✨ all✨ the✨ work✨ he✨ had✨ commanded✨ through✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Moses✨ told✨ the✨ Israelites✨, \"Look👀, the✨ LORD🙏 has✨ called✨ Bezaleel✨ by✨ name✨. He✨ is✨ Uri’s✨ son🫶 and✨ Hur’s✨ grandson✨, from✨ the✨ tribe✨ of✨ Judah✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "God🙏 filled✨ him✨ with✨ his✨ Spirit🕊️, giving✨ him✨ wisdom✨, understanding✨, knowledge✨, and✨ skill✨ in✨ every💯 kind✨ of✨ craft✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Bezaleel✨ can✨ plan✨ intricate✨ designs✨ and✨ work✨ in✨ gold✨, silver✨, and✨ bronze✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "He✨ can✨ cut✨ and✨ mount✨ stones✨, carve✨ wood✨, and✨ make✨ every💯 kind✨ of✨ skilled✨ work✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "The✨ LORD🙏 gave✨ Bezaleel✨ the✨ ability✨ to✨ teach✨, and✨ gave✨ it✨ to✨ Aholiab✨ as✨ well✨. Aholiab✨ is✨ Ahisamach’s✨ son🫶 from✨ the✨ tribe✨ of✨ Dan✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "God🙏 filled✨ both✨ men✨ with✨ skill✨ for✨ engraving✨, designing✨, embroidering✨ with✨ blue✨, purple✨, and✨ scarlet✨ yarn✨ and✨ fine✨ linen✨, weaving✨, and✨ planning✨ all✨ kinds✨ of✨ craft✨.\"",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

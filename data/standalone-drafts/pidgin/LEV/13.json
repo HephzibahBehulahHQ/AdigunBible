@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 13,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "c73aca788a441b6e2cb800d3f94e8a495d0424ce2602fcfefe83961999cd2771",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check every distinct skin, scalp/beard, burn, boil, baldness, and garment case with its symptom, waiting period, clean/unclean ruling, washing, or burning.",
+    "Leviticus 13 is ritual diagnosis, not a modern medical diagnosis; ancient disease terms, 13:13 complete whitening, 13:45–46 isolation, and garment warp/woof terms require independent source review.",
+    "Check Pidgin idiom, fresh reverent Gen Z voice without stigma, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Di✨ LORD🙏 speak✨ to✨ Moses✨ and✨ Aaron✨, say✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "If✨ person✨ skin✨ get✨ swelling✨, scab✨, or✨ bright✨ mark✨ wey✨ look👀 like✨ serious✨ skin✨ disease✨, carry✨ dat✨ person✨ go✨ meet✨ Aaron✨ di✨ priest🙏 or✨ one✨ of✨ e✨ priest🙏 sons🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Di✨ priest🙏 go✨ check✨ di✨ mark✨. If✨ di✨ hair✨ there✨ don✨ turn✨ white✨ and✨ di✨ mark✨ look👀 deeper✨ than✨ di✨ skin✨, na✨ serious✨ skin✨ disease✨; e✨ go✨ declare✨ di✨ person✨ ritually✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "But✨ if✨ na✨ white✨ mark✨ wey✨ no✨ look👀 deeper✨ than✨ di✨ skin✨ and✨ di✨ hair✨ no✨ turn✨ white✨, di✨ priest🙏 go✨ keep✨ di✨ person✨ apart✨ for✨ seven✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "For✨ day✨ seven✨, di✨ priest🙏 go✨ check✨ again✨. If✨ di✨ mark✨ stay✨ same✨ and✨ no✨ spread✨, e✨ go✨ keep✨ di✨ person✨ apart✨ another✨ seven✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "For✨ di✨ next✨ day✨ seven✨, if✨ di✨ mark✨ don✨ fade✨ and✨ no✨ spread✨, di✨ priest🙏 go✨ declare✨ di✨ person✨ clean✨. Na✨ scab✨ only✨; make✨ e✨ wash✨ e✨ clothes✨ and✨ e✨ go✨ be✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "But✨ if✨ di✨ scab✨ spread✨ after✨ di✨ priest🙏 first✨ check✨ am✨ for✨ cleansing✨, make✨ di✨ person✨ return✨ to✨ di✨ priest🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "If✨ di✨ priest🙏 see👀 say✨ di✨ scab✨ don✨ spread✨, e✨ go✨ declare✨ di✨ person✨ unclean✨; na✨ serious✨ skin✨ disease✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "If✨ person✨ get✨ dis✨ skin✨ disease✨, bring✨ am✨ go✨ di✨ priest🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Di✨ priest🙏 go✨ check✨ am✨. If✨ di✨ skin✨ swelling✨ white✨, di✨ hair✨ there✨ white✨, and✨ raw✨ flesh✨ dey✨ inside✨ di✨ swelling✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "na✨ old✨ skin✨ disease✨ be✨ dat✨. Di✨ priest🙏 go✨ declare✨ di✨ person✨ unclean✨ straightaway✨, no✨ need✨ to✨ keep✨ am✨ apart✨ for✨ test✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "But✨ if✨ di✨ disease✨ burst✨ out✨ and✨ cover✨ di✨ whole💯 skin✨ from✨ head✨ to✨ foot✨ everywhere💯 di✨ priest🙏 fit✨ see👀,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "di✨ priest🙏 go✨ check✨ again✨. If✨ all✨ di✨ skin✨ don✨ turn✨ white✨, e✨ go✨ declare✨ di✨ person✨ clean✨; di✨ person✨ ritually✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "But✨ di✨ moment✨ raw✨ flesh✨ show✨, di✨ person✨ become✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Di✨ priest🙏 go✨ examine✨ di✨ raw✨ flesh✨ and✨ declare✨ di✨ person✨ unclean✨; raw✨ flesh✨ show✨ di✨ skin✨ disease✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "If✨ di✨ raw✨ flesh✨ heal✨ and✨ turn✨ white✨ again✨, make✨ di✨ person✨ return✨ to✨ di✨ priest🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Di✨ priest🙏 go✨ examine✨ am✨. If✨ di✨ diseased✨ place✨ don✨ turn✨ white✨, e✨ go✨ declare✨ di✨ person✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "If✨ person✨ get✨ boil✨ for✨ skin✨ and✨ e✨ heal✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "but✨ white✨ swelling✨ or✨ reddish-white✨ bright✨ mark✨ show✨ for✨ di✨ old✨ boil✨ place✨, make✨ dem✨ show✨ am✨ to✨ di✨ priest🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "If✨ di✨ priest🙏 see👀 say✨ di✨ mark✨ look👀 deeper✨ than✨ skin✨ and✨ di✨ hair✨ don✨ turn✨ white✨, e✨ go✨ declare✨ di✨ person✨ unclean✨; serious✨ skin✨ disease✨ don✨ grow✨ from✨ di✨ boil✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "But✨ if✨ no✨ white✨ hair✨ dey✨ inside✨, di✨ mark✨ no✨ deep✨ and✨ e✨ don✨ fade✨, di✨ priest🙏 go✨ keep✨ di✨ person✨ apart✨ seven✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "If✨ di✨ mark✨ spread✨ well-well✨ for✨ di✨ skin✨, di✨ priest🙏 go✨ declare✨ di✨ person✨ unclean✨; na✨ disease✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "If✨ di✨ mark✨ stay✨ for✨ di✨ same✨ place✨ and✨ no✨ spread✨, na✨ old✨ boil✨ scar✨. Di✨ priest🙏 go✨ declare✨ di✨ person✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Or✨ if✨ person✨ get✨ burn🔥 for✨ skin✨ and✨ di✨ raw✨ burn🔥 place✨ show✨ bright✨ reddish-white✨ or✨ white✨ mark✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "di✨ priest🙏 go✨ examine✨ am✨. If✨ di✨ hair✨ there✨ turn✨ white✨ and✨ di✨ mark✨ look👀 deeper✨ than✨ skin✨, serious✨ skin✨ disease✨ don✨ grow✨ from✨ di✨ burn🔥; e✨ go✨ declare✨ di✨ person✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "But✨ if✨ no✨ white✨ hair✨ dey✨ inside✨, di✨ mark✨ no✨ deep✨ and✨ e✨ don✨ fade✨, di✨ priest🙏 go✨ keep✨ di✨ person✨ apart✨ seven✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "For✨ day✨ seven✨, if✨ di✨ mark✨ don✨ spread✨ for✨ di✨ skin✨, di✨ priest🙏 go✨ declare✨ di✨ person✨ unclean✨; na✨ serious✨ skin✨ disease✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "If✨ di✨ mark✨ stay✨ put✨, no✨ spread✨, and✨ fade✨, na✨ swelling✨ from✨ di✨ burn🔥. Di✨ priest🙏 go✨ declare✨ di✨ person✨ clean✨; na✨ di✨ burn🔥 wey✨ cause✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "If✨ man✨ or✨ woman✨ get✨ diseased✨ patch✨ for✨ head✨ or✨ beard✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "di✨ priest🙏 go✨ examine✨ am✨. If✨ e✨ look👀 deeper✨ than✨ skin✨ and✨ e✨ get✨ thin✨ yellow✨ hair✨, di✨ priest🙏 go✨ declare✨ di✨ person✨ unclean✨; na✨ dry✨ scaly✨ disease✨ of✨ head✨ or✨ beard✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "But✨ if✨ di✨ scaly✨ patch✨ no✨ look👀 deeper✨ than✨ skin✨ and✨ no✨ black✨ hair✨ dey✨ inside✨, di✨ priest🙏 go✨ keep✨ di✨ person✨ apart✨ seven✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "For✨ day✨ seven✨, di✨ priest🙏 go✨ check✨ whether✨ di✨ patch✨ no✨ spread✨, no✨ yellow✨ hair✨ dey✨, and✨ e✨ no✨ look👀 deeper✨ than✨ skin✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "If✨ na✨ so✨, shave✨ di✨ person✨ hair✨ but✨ leave✨ di✨ patch✨ unshaved✨. Di✨ priest🙏 go✨ keep✨ am✨ apart✨ another✨ seven✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "For✨ next✨ day✨ seven✨, if✨ di✨ patch✨ no✨ spread✨ and✨ no✨ look👀 deeper✨ than✨ skin✨, di✨ priest🙏 go✨ declare✨ di✨ person✨ clean✨. Make✨ e✨ wash✨ e✨ clothes✨, and✨ e✨ go✨ be✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "But✨ if✨ di✨ scaly✨ patch✨ begin✨ spread✨ after✨ dem✨ declare✨ di✨ person✨ clean✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "di✨ priest🙏 go✨ check✨ am✨. Once✨ e✨ see👀 say✨ di✨ patch✨ don✨ spread✨, e✨ no✨ need✨ search🌍 for✨ yellow✨ hair✨; di✨ person✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "If✨ di✨ patch✨ stay✨ same✨ and✨ black✨ hair✨ grow✨ inside✨, e✨ don✨ heal✨. Di✨ person✨ clean✨, and✨ di✨ priest🙏 go✨ declare✨ am✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "If✨ man✨ or✨ woman✨ get✨ white✨ bright✨ spots✨ for✨ skin✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 39,
+      "text": "di✨ priest🙏 go✨ check✨. If✨ di✨ spots✨ na✨ pale✨ white✨, dem✨ na✨ harmless✨ skin✨ spots✨; di✨ person✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 40,
+      "text": "If✨ man✨ hair✨ fall✨ commot✨ from✨ e✨ head✨, e✨ bald✨, but✨ e✨ still✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 41,
+      "text": "If✨ hair✨ fall✨ commot✨ from✨ e✨ forehead✨ side✨, e✨ forehead✨ bald✨, but✨ e✨ still✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 42,
+      "text": "But✨ if✨ reddish-white✨ sore✨ appear✨ for✨ bald✨ head✨ or✨ bald✨ forehead✨, serious✨ skin✨ disease✨ don✨ show✨ for✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 43,
+      "text": "Di✨ priest🙏 go✨ examine✨ di✨ reddish-white✨ raised✨ sore✨ for✨ bald✨ head✨ or✨ forehead✨ and✨ compare✨ am✨ with✨ serious✨ skin✨ disease✨ for✨ skin✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 44,
+      "text": "If✨ na✨ dat✨ disease✨, di✨ person✨ unclean✨. Di✨ priest🙏 must✨ declare✨ am✨ unclean✨; di✨ mark✨ dey✨ for✨ e✨ head✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 45,
+      "text": "Person✨ wey✨ get✨ dat✨ disease✨ must✨ tear✨ e✨ clothes✨, leave✨ e✨ head✨ uncovered✨, cover✨ e✨ upper✨ lip✨, and✨ call✨ out✨: Unclean✨! Unclean✨!",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 46,
+      "text": "As✨ long✨ as✨ di✨ disease✨ remain✨, e✨ stay✨ unclean✨. E✨ go✨ live✨ alone✨ outside✨ di✨ camp✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 47,
+      "text": "If✨ diseased✨ mark✨ show✨ for✨ wool✨ or✨ linen✨ cloth✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 48,
+      "text": "whether✨ for✨ di✨ long✨ or✨ cross✨ threads✨, or✨ for✨ leather✨ or✨ any✨ leather✨ item✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 49,
+      "text": "and✨ di✨ mark✨ greenish✨ or✨ reddish✨ for✨ cloth✨, threads✨, leather✨, or✨ leather✨ item✨, carry✨ am✨ go✨ show✨ di✨ priest🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 50,
+      "text": "Di✨ priest🙏 go✨ examine✨ di✨ mark✨ and✨ keep✨ di✨ marked✨ item✨ apart✨ seven✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 51,
+      "text": "For✨ day✨ seven✨, if✨ di✨ mark✨ don✨ spread✨ for✨ cloth✨, long✨ or✨ cross✨ threads✨, leather✨, or✨ leather✨ item✨, na✨ spreading✨ contamination✨; di✨ item✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 52,
+      "text": "Burn🔥 dat✨ wool✨, linen✨, or✨ leather✨ item✨, including✨ e✨ threads✨, if✨ di✨ mark✨ dey✨ there✨. Na✨ spreading✨ contamination✨; burn🔥 am✨ with✨ fire🔥.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 53,
+      "text": "But✨ if✨ di✨ priest🙏 check✨ and✨ di✨ mark✨ no✨ spread✨ for✨ cloth✨, long✨ or✨ cross✨ threads✨, or✨ leather✨ item✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 54,
+      "text": "e✨ go✨ order✨ make✨ dem✨ wash✨ di✨ marked✨ thing✨ and✨ keep✨ am✨ apart✨ another✨ seven✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 55,
+      "text": "After✨ washing✨, di✨ priest🙏 go✨ check✨ am✨. If✨ di✨ color✨ no✨ change✨ even✨ though✨ e✨ no✨ spread✨, di✨ thing✨ still✨ unclean✨. Burn🔥 am✨; di✨ mark✨ don✨ eat✨ through✨ inside✨ or✨ outside✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 56,
+      "text": "If✨ di✨ mark✨ fade✨ after✨ washing✨, di✨ priest🙏 go✨ tear✨ di✨ marked✨ part✨ from✨ cloth✨, leather✨, or✨ long✨ or✨ cross✨ threads✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 57,
+      "text": "If✨ di✨ mark✨ show✨ again✨ for✨ cloth✨, threads✨, or✨ leather✨ item✨, e✨ dey✨ spread✨. Burn🔥 di✨ marked✨ thing✨ with✨ fire🔥.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 58,
+      "text": "If✨ di✨ mark✨ disappear✨ from✨ washed✨ cloth✨, threads✨, or✨ leather✨ item✨, wash✨ am✨ second✨ time✨; then✨ e✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 59,
+      "text": "Dis✨ na✨ di✨ law✨ for✨ diseased✨ mark✨ for✨ wool✨, linen✨, long✨ or✨ cross✨ threads✨, or✨ leather✨ item✨: how✨ to✨ declare✨ am✨ clean✨ or✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

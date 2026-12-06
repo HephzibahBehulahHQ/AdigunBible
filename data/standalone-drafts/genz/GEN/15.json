@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 15,
+  "mode": "genz",
+  "source": "local bible.zip plus owned AdigunBible mix candidate",
+  "sourceSha256": "ae26dcfb16aaf77794721002f6035a23b6837183b240b70abc4eeaf35ad82cf7",
+  "model": "editorial-from-owned-mix",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check every promise, number, offering, ritual action, place, speaker, boundary, and people group against Scripture; independently review Gen Z voice, emoji context, and rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "After✨ all✨ this✨, the✨ LORD🙏 spoke✨ to✨ Abram✨ in✨ a✨ vision✨: 'Don't✨ be✨ afraid✨, Abram✨. I✨ am✨ your✨ shield✨ and✨ your✨ very✨ great💯 reward✨.'",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 2,
+      "text": "Abram✨ answered✨, 'LORD🙏 God🙏, what✨ can✨ you✨ give✨ me✨ while✨ I✨ still✨ have✨ no✨ child🫶? Eliezer✨ of✨ Damascus✨ runs✨ my✨ household✨.'",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 3,
+      "text": "Abram✨ went✨ on✨: 'You✨ have✨ given✨ me✨ no✨ child🫶, so✨ someone✨ born🫶 in✨ my✨ house✨ will✨ inherit✨ everything💯.'",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 4,
+      "text": "Then✨ the✨ LORD's🙏 word✨ came✨ back✨ to✨ him✨: 'That✨ man✨ will✨ not✨ be✨ your✨ heir✨. Your✨ own✨ child🫶, born🫶 from✨ you✨, will✨ inherit✨.'",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 5,
+      "text": "God🙏 took✨ Abram✨ outside✨: 'Look👀 up✨ at✨ the✨ sky🌍 and✨ count✨ the✨ stars🔥, if✨ you✨ can✨.' Then✨ he✨ told✨ him✨, 'Your✨ descendants✨ will✨ be✨ like✨ that✨.'",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 6,
+      "text": "Abram✨ trusted✨ the✨ LORD🙏, and✨ the✨ LORD🙏 counted✨ that✨ faith🙏 to✨ him✨ as✨ righteousness✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 7,
+      "text": "The✨ LORD🙏 told✨ him✨, 'I✨ am✨ the✨ LORD🙏 who✨ brought✨ you✨ out✨ of✨ Ur✨ of✨ the✨ Chaldees✨ so✨ you✨ could✨ inherit✨ this✨ land🌍.'",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 8,
+      "text": "Abram✨ asked✨, 'LORD🙏 God🙏, how✨ will✨ I✨ know✨ this✨ land🌍 will✨ really✨ be✨ mine✨ to✨ inherit✨?'",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 9,
+      "text": "The✨ LORD🙏 answered✨, 'Bring✨ me✨ a✨ three-year-old✨ heifer✨, a✨ three-year-old✨ female✨ goat✨, a✨ three-year-old✨ ram✨, a✨ turtledove✨, and✨ a✨ young✨ pigeon✨.'",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 10,
+      "text": "Abram✨ brought✨ them✨. He✨ cut✨ the✨ larger✨ animals✨ in✨ half✨ and✨ placed✨ each✨ half✨ opposite✨ its✨ pair✨, but✨ he✨ left✨ the✨ birds✨ whole💯.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 11,
+      "text": "When✨ birds✨ of✨ prey✨ swooped✨ down✨ on✨ the✨ carcasses✨, Abram✨ drove✨ them✨ away✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 12,
+      "text": "As✨ the✨ sun🔥 sank✨, Abram✨ fell✨ into✨ a✨ deep✨ sleep✨. Then✨ a✨ heavy✨, terrifying✨ darkness👀 came✨ over✨ him✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 13,
+      "text": "The✨ LORD🙏 told✨ Abram✨, 'Know✨ this✨ for✨ sure💯: your✨ descendants✨ will✨ live✨ as✨ strangers✨ in✨ a✨ land🌍 that✨ is✨ not✨ theirs✨. They✨ will✨ serve✨ there✨ and✨ suffer✨ oppression✨ for✨ four✨ hundred✨ years✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 14,
+      "text": "But✨ I✨ will✨ judge✨ the✨ nation✨ they✨ serve✨. After✨ that✨, your✨ people✨ will✨ leave✨ with✨ plenty💯 of✨ possessions✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 15,
+      "text": "You✨ will✨ join✨ your✨ ancestors✨ in✨ peace🕊️ and✨ be✨ buried✨ when✨ you✨ have✨ reached✨ a✨ good✨ old✨ age✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 16,
+      "text": "In✨ the✨ fourth✨ generation✨, your✨ descendants✨ will✨ return✨ here✨, because✨ the✨ Amorites✨' wrongdoing✨ has✨ not✨ yet✨ reached✨ its✨ full✨ measure✨.'",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 17,
+      "text": "The✨ sun🔥 went✨ down✨ and✨ darkness👀 settled✨. Then✨ a✨ smoking✨ furnace✨ and✨ a✨ burning🔥 lamp✨ passed✨ between✨ the✨ animal✨ pieces✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 18,
+      "text": "That✨ same✨ day✨ the✨ LORD🙏 made✨ a✨ covenant🙏 with✨ Abram✨: 'I✨ have✨ given✨ your✨ descendants✨ this✨ land🌍, from✨ the✨ river🌍 of✨ Egypt✨ to✨ the✨ great💯 river🌍 Euphrates✨,",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 19,
+      "text": "including✨ the✨ land🌍 of✨ the✨ Kenites✨, the✨ Kenizzites✨, and✨ the✨ Kadmonites✨,",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 20,
+      "text": "along✨ with✨ the✨ lands🌍 held✨ by✨ the✨ Hittites✨, the✨ Perizzites✨, and✨ the✨ Rephaim✨,",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 21,
+      "text": "and✨ also✨ the✨ territory✨ of✨ the✨ Amorites✨, the✨ Canaanites✨, the✨ Girgashites✨, and✨ the✨ Jebusites✨.'",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    }
+  ]
+}

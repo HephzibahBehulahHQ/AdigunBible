@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 24,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "5721c7001764dfdf0fecc0c48a66263ae54a19326673589fb3e7871a6f1f27a8",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check every speaker boundary, Israel’s united response, all named elders, the covenant blood and its application, seeing God without harm, stone tablets, and the forty-day duration.",
+    "Review Exodus 24:10 sapphire description and 24:11 meal and divine vision against reliable source witnesses.",
+    "Check Pidgin idiom, original Gen Z voice without adding claims, emoji context, complete meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 told✨ Moses✨, \"Come✨ up✨ to✨ me✨, with✨ Aaron✨, Nadab✨, Abihu✨, and✨ seventy✨ of✨ Israel’s✨ elders✨. Worship🙏 from✨ a✨ distance✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "\"Only✨ Moses✨ may✨ come✨ close✨ to✨ the✨ LORD🙏. The✨ others✨ must✨ stay✨ back✨, and✨ the✨ people✨ must✨ not✨ come✨ up✨ with✨ him✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Moses✨ came✨ back✨ and✨ told✨ the✨ people✨ everything💯 the✨ LORD🙏 had✨ said✨, including✨ every💯 judgment✨. They✨ answered✨ together✨, one✨ voice✨: \"We’ll✨ do✨ everything💯 the✨ LORD🙏 has✨ said✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Moses✨ wrote✨ down✨ every💯 word✨ the✨ LORD🙏 had✨ spoken✨. Early✨ the✨ next✨ morning✨, he✨ built✨ an✨ altar🙏 at✨ the✨ mountain’s🌍 foot✨ and✨ set✨ up✨ twelve✨ stone✨ pillars✨, one✨ for✨ each✨ tribe✨ of✨ Israel✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "He✨ sent✨ young✨ Israelite✨ men✨ to✨ bring✨ burnt🔥 offerings✨ and✨ sacrifice✨ bulls✨ as✨ peace🕊️ offerings✨ to✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Moses✨ took✨ half✨ the✨ blood😭 and✨ poured✨ it✨ into✨ bowls✨; he✨ sprinkled✨ the✨ other✨ half✨ on✨ the✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "He✨ picked✨ up✨ the✨ covenant🙏 book✨ and✨ read✨ it✨ aloud✨ so✨ everyone💯 could✨ hear✨. The✨ people✨ replied✨, \"We’ll✨ do✨ everything💯 the✨ LORD🙏 has✨ said✨. We’ll✨ obey✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Moses✨ sprinkled✨ the✨ blood😭 on✨ the✨ people✨ and✨ said✨, \"Look👀: this✨ is✨ the✨ blood😭 of✨ the✨ covenant🙏 the✨ LORD🙏 has✨ made✨ with✨ you✨ through✨ all✨ these✨ words✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Then✨ Moses✨, Aaron✨, Nadab✨, Abihu✨, and✨ seventy✨ of✨ Israel’s✨ elders✨ went✨ up✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "They✨ saw✨ the✨ God🙏 of✨ Israel✨. Beneath✨ his✨ feet✨ was✨ something✨ like✨ a✨ floor✨ of✨ sapphire✨ stone✨, as✨ clear✨ as✨ the✨ sky🌍 itself✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "God🙏 did✨ not✨ strike✨ down✨ Israel’s✨ leaders✨. They✨ saw✨ God🙏 there✨, then✨ ate✨ and✨ drank✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "The✨ LORD🙏 told✨ Moses✨, \"Come✨ up✨ to✨ me✨ on✨ the✨ mountain🌍 and✨ stay✨ there✨. I’ll✨ give✨ you✨ stone✨ tablets✨ with✨ the✨ law✨ and✨ commands✨ I’ve✨ written✨, so✨ you✨ can✨ teach✨ the✨ people✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Moses✨ got✨ up✨ with✨ Joshua✨, his✨ helper✨, and✨ Moses✨ went✨ up✨ the✨ mountain🌍 of✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "He✨ told✨ the✨ elders✨, \"Wait✨ here✨ for✨ us✨ until✨ we✨ return✨. Aaron✨ and✨ Hur✨ are✨ with✨ you✨; anyone✨ with✨ a✨ dispute✨ can✨ bring✨ it✨ to✨ them✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Moses✨ went✨ up✨ the✨ mountain🌍, and✨ a✨ cloud✨ covered✨ it✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "The✨ LORD’s🙏 glory✨ settled✨ on✨ Mount✨ Sinai✨. The✨ cloud✨ covered✨ the✨ mountain🌍 for✨ six✨ days✨; on✨ day✨ seven✨, the✨ LORD🙏 called✨ Moses✨ from✨ inside✨ the✨ cloud✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "To✨ the✨ Israelites✨ watching👀 below✨, the✨ LORD’s🙏 glory✨ on✨ the✨ mountaintop🌍 looked👀 like✨ a✨ fire🔥 consuming✨ everything💯.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Moses✨ walked✨ into✨ the✨ cloud✨ and✨ went✨ higher✨ up✨ the✨ mountain🌍. He✨ stayed✨ there✨ forty✨ days✨ and✨ forty✨ nights✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

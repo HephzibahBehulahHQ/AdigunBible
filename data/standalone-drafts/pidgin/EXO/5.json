@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 5,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "2c2d8ee9b7f63cd3b5b751518b25bb4b8c1cdd03126795df7f3ce64489755c27",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify every speech turn, Pharaoh’s rejection and increased quota, overseer hierarchy, officers’ accusations, Moses’s lament, and the threat of plague or sword.",
+    "Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "After✨ that✨, Moses✨ and✨ Aaron✨ go✨ meet✨ Pharaoh✨: 'The✨ LORD🙏, Israel✨ God🙏, talk✨ say✨, Release✨ my✨ people✨ make✨ them✨ hold✨ feast✨ for✨ me✨ for✨ wilderness✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Pharaoh✨ answer✨: 'Who✨ be✨ this✨ LORD🙏 wey✨ I✨ must✨ obey✨ and✨ release✨ Israel✨? I✨ no✨ know✨ the✨ LORD🙏, and✨ I✨ no✨ go✨ let✨ Israel✨ go✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Them✨ say✨: 'The✨ God🙏 of✨ Hebrews✨ don✨ meet✨ us✨. Abeg✨ let✨ us✨ travel✨ three✨ days✨ into✨ wilderness✨, offer✨ sacrifice✨ to✨ the✨ LORD🙏 our✨ God🙏, so✨ e✨ no✨ strike✨ us✨ with✨ plague😭 or✨ sword✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Egypt✨ king✨ snap✨ at✨ them✨: 'Moses✨ and✨ Aaron✨, why✨ una✨ dey✨ pull✨ people✨ away✨ from✨ work✨? Go✨ back✨ to✨ una✨ own✨ heavy✨ loads✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Pharaoh✨ add✨: 'See👀 how✨ plenty💯 these✨ people✨ don✨ become✨, yet✨ una✨ want✨ stop✨ them✨ from✨ carrying✨ their✨ loads✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "That✨ same✨ day✨ Pharaoh✨ give✨ orders✨ to✨ the✨ people✨ work✨ bosses✨ and✨ their✨ officers✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "'Stop✨ giving✨ these✨ people✨ straw✨ for✨ bricks✨ as✨ una✨ use✨ to✨ do✨. Make✨ them✨ go✨ find✨ straw✨ by✨ themselves✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "'Still✨ demand✨ the✨ same✨ number✨ of✨ bricks✨ as✨ before✨; no✨ cut✨ the✨ amount✨. Them✨ dey✨ idle✨, na✨ why✨ them✨ dey✨ shout✨ say✨, Let✨ us✨ go✨ sacrifice✨ to✨ our✨ God🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "'Add✨ more✨ work✨ for✨ the✨ men✨, make✨ them✨ busy✨ with✨ am✨ and✨ no✨ mind✨ those✨ empty✨ words✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "The✨ work✨ bosses✨ and✨ officers✨ go✨ tell✨ the✨ people✨: 'Pharaoh✨ say✨, I✨ no✨ go✨ give✨ una✨ straw✨ again✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "'Go✨ find✨ straw✨ wherever✨ una✨ fit✨. But✨ una✨ brick✨ target✨ no✨ go✨ reduce✨ at✨ all✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "The✨ people✨ scatter✨ across✨ all✨ Egypt✨, gather✨ dry✨ stalks✨ to✨ use✨ instead✨ of✨ straw✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "The✨ bosses✨ keep✨ rushing✨ them✨: 'Finish✨ each✨ day✨ work✨, same✨ amount✨ as✨ when✨ we✨ dey✨ give✨ una✨ straw✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Them✨ beat✨ the✨ Israel✨ officers✨ wey✨ Pharaoh✨ work✨ bosses✨ appoint✨, then✨ demand✨: 'Why✨ una✨ no✨ finish✨ the✨ usual✨ bricks✨ yesterday✨ and✨ today✨ like✨ before✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Those✨ Israel✨ officers✨ go✨ cry😭 to✨ Pharaoh✨: 'Why✨ you✨ dey✨ treat✨ your✨ servants✨ this✨ way✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "'Nobody✨ dey✨ give✨ us✨ straw✨, but✨ your✨ people✨ still✨ order✨ us✨ make✨ bricks✨ and✨ beat✨ us✨. Na✨ your✨ own✨ people✨ get✨ the✨ fault✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Pharaoh✨ answer✨: 'Idle✨! Na✨ idle✨ una✨ dey✨! Na✨ why✨ una✨ dey✨ say✨, Make✨ we✨ go✨ sacrifice✨ to✨ the✨ LORD🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "'Go✨ back✨ to✨ work✨ now✨. We✨ no✨ go✨ give✨ una✨ straw✨, but✨ una✨ must✨ still✨ deliver✨ every💯 brick✨ for✨ the✨ target✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "The✨ Israel✨ officers✨ see👀 say✨ serious✨ trouble😭 don✨ meet✨ them✨ when✨ the✨ bosses✨ say✨: 'Una✨ daily✨ brick✨ count✨ no✨ go✨ reduce✨ one✨ bit✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "As✨ them✨ comot✨ from✨ Pharaoh✨, them✨ meet✨ Moses✨ and✨ Aaron✨ wey✨ stand✨ for✨ road✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Them✨ tell✨ Moses✨ and✨ Aaron✨: 'Make✨ the✨ LORD🙏 see👀 wetin✨ una✨ do✨ and✨ judge✨ una✨! Una✨ make✨ Pharaoh✨ and✨ im✨ servants✨ hate✨ us✨ like✨ bad✨ smell✨; una✨ put✨ sword✨ for✨ their✨ hand✨ to✨ kill😭 us✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Moses✨ go✨ back✨ to✨ the✨ LORD🙏 and✨ cry😭: 'Lord🙏, why✨ you✨ treat✨ these✨ people✨ so✨ badly✨? Why✨ you✨ send✨ me✨ at✨ all✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "'Since✨ I✨ come✨ tell✨ Pharaoh✨ your✨ message✨, e✨ don✨ treat✨ your✨ people✨ worse✨. Yet✨ you✨ never✨ free✨ them✨.'",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

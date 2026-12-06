@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 45,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "639e4556df76417b6cdf31562f9ae282464e6776d8d832b033c8e77fc49f72f2",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify Joseph’s revelation and grief, his God-sent explanation without removing his brothers’ action, two famine years and five remaining, Goshen promise, Pharaoh’s wagons, exact silver/clothing/donkey gifts, Jacob’s shock and revived spirit, Pidgin idiom, emoji context, and rendering.",
+    "Verse 8 “father to Pharaoh,” verse 24 warning not to quarrel, and verse 28 “it is enough” need source/original-language meaning review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Joseph✨ no✨ fit✨ hold✨ him✨ feelings✨ again✨ with✨ all✨ di✨ attendants✨ around✨. E✨ shout✨, \"Everybody💯 comot✨!\" When✨ e✨ tell✨ him✨ brothers🫶 who✨ e✨ be✨, nobody✨ else✨ remain✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "E✨ cry😭 loud✨ sotey✨ Egyptians✨ and✨ Pharaoh✨ household✨ hear✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Joseph✨ tell✨ him✨ brothers🫶, \"Na✨ me✨ be✨ Joseph✨. My✨ papa🫶 still✨ dey✨ alive✨?\" Shock✨ hold✨ dem✨, and✨ dem✨ no✨ fit✨ answer✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Joseph✨ tell✨ dem✨, \"Abeg✨ come✨ close✨.\" Dem✨ move✨ near✨. E✨ say✨, \"Na✨ me✨, una✨ brother🫶 Joseph✨, wey✨ una✨ sell✨ go✨ Egypt✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "\"No✨ grieve✨ or✨ vex✨ for✨ una✨ selves✨ because✨ una✨ sell✨ me✨ here✨. God🙏 send✨ me✨ ahead✨ of✨ una✨ to✨ save✨ lives✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "\"Famine😭 don✨ last✨ two✨ years✨ for✨ dis✨ land🌍, and✨ five✨ more✨ years✨ still✨ dey✨ ahead✨ without✨ planting✨ or✨ harvest✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "\"God🙏 send✨ me✨ ahead✨ to✨ keep✨ una✨ family🫶 line✨ alive✨ for✨ earth🌍 and✨ rescue✨ una✨ lives✨ in✨ big✨ way✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "\"So✨ na✨ God🙏 send✨ me✨ here✨, no✨ be✨ una✨. E✨ make✨ me✨ like✨ papa🫶 to✨ Pharaoh✨, master✨ over✨ him✨ whole💯 house✨, and✨ ruler✨ across✨ Egypt✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "\"Hurry✨ go✨ meet✨ our✨ papa🫶. Tell✨ am✨, 'Your✨ son🫶 Joseph✨ say✨ God🙏 don✨ make✨ am✨ ruler✨ over✨ all✨ Egypt✨. Come✨ meet✨ am✨ quick✨; no✨ delay✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "\"'You✨ go✨ live✨ for✨ Goshen✨ close✨ to✨ me✨, with✨ your✨ pikin🫶 dem✨, grandpikin✨ dem✨, sheep✨, cattle✨, and✨ everything💯 wey✨ you✨ get✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "\"'I✨ go✨ provide✨ food✨ for✨ you✨ there✨. Five✨ years✨ of✨ famine😭 still✨ dey✨; I✨ no✨ wan✨ you✨, your✨ house✨, and✨ all✨ wey✨ you✨ own✨ fall✨ into✨ poverty✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "\"Una✨ and✨ Benjamin✨ dey✨ see👀 am✨ with✨ una✨ own✨ eyes👀: na✨ my✨ own✨ mouth✨ dey✨ talk✨ to✨ una✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "\"Tell✨ our✨ papa🫶 about✨ di✨ honour✨ and✨ power💯 I✨ get✨ for✨ Egypt✨ and✨ everything💯 una✨ see👀. Hurry✨ bring✨ am✨ here✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Joseph✨ embrace✨ Benjamin✨ and✨ cry😭; Benjamin✨ hold✨ am✨ and✨ cry😭 too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Joseph✨ kiss✨ all✨ him✨ brothers🫶 and✨ weep😭 over✨ dem✨. After✨ dat✨, dem✨ begin✨ talk✨ with✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "News✨ reach✨ Pharaoh✨ house✨ say✨ Joseph✨ brothers🫶 don✨ come✨. Pharaoh✨ and✨ him✨ servants✨ glad✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Pharaoh✨ tell✨ Joseph✨, \"Tell✨ your✨ brothers🫶 make✨ dem✨ load✨ dia✨ animals✨ and✨ go✨ back✨ to✨ Canaan✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "\"Make✨ dem✨ bring✨ dia✨ papa🫶 and✨ households✨ come✨ meet✨ me✨. I✨ go✨ give✨ dem✨ di✨ best✨ part✨ of✨ Egypt✨, and✨ dem✨ go✨ enjoy✨ di✨ land🌍 plenty💯.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "\"I✨ command✨ una✨: carry✨ wagons✨ from✨ Egypt✨ for✨ una✨ children🫶 and✨ wives✨. Bring✨ una✨ papa🫶 come✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "\"No✨ worry✨ about✨ una✨ possessions✨; di✨ best✨ of✨ Egypt✨ go✨ be✨ una✨ own✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Israel✨ sons🫶 do✨ as✨ Pharaoh✨ talk✨. Joseph✨ give✨ dem✨ wagons✨, just✨ as✨ Pharaoh✨ command✨, and✨ food✨ for✨ di✨ road✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "E✨ give✨ each✨ brother🫶 fresh✨ changes✨ of✨ clothes✨. Benjamin✨ collect✨ three✨ hundred✨ pieces✨ of✨ silver✨ and✨ five✨ sets✨ of✨ clothes✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "For✨ him✨ papa🫶, Joseph✨ send✨ ten✨ male✨ donkeys✨ loaded✨ with✨ Egypt✨ best✨ goods✨, and✨ ten✨ female✨ donkeys✨ loaded✨ with✨ grain✨, bread✨, and✨ food✨ for✨ di✨ journey✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "As✨ e✨ send✨ him✨ brothers🫶 off✨, e✨ tell✨ dem✨, \"No✨ quarrel✨ on✨ di✨ road✨.\" Dem✨ depart✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Dem✨ leave✨ Egypt✨, reach✨ Canaan✨, and✨ come✨ to✨ dia✨ papa🫶 Jacob✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Dem✨ tell✨ am✨, \"Joseph✨ still✨ dey✨ alive✨! E✨ dey✨ rule✨ all✨ Egypt✨.\" Jacob✨ heart❤️ nearly✨ stop✨ from✨ shock✨; e✨ no✨ believe✨ dem✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Dem✨ repeat✨ everything💯 Joseph✨ tell✨ dem✨. When✨ Jacob✨ see👀 di✨ wagons✨ Joseph✨ send✨ to✨ carry✨ am✨, strength✨ return✨ to✨ him✨ spirit🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Israel✨ say✨, \"E✨ don✨ reach✨ me✨: Joseph✨ my✨ son🫶 still✨ dey✨ alive✨. I✨ go✨ see👀 am✨ before✨ I✨ die😭.\"",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

@@ -8,19 +8,20 @@
   "model": "naija-pidgin-4b",
   "provider": "local",
   "reviewStatus": "pending",
-  "emojiMethod": "automatic-pending-review",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
   "verses": [
     {
       "number": 1,
-      "text": "So✨ the✨ heavens🌍 and✨ the✨ earth🌍 don✨ finish✨, and✨ all✨ the✨ creatures✨ of✨ them✨."
+      "text": "Na✨ so✨ God🙏 finish✨ heaven🌍 and✨ earth🌍, with✨ everything💯 wey✨ dey✨ inside✨ dem✨.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 2,
-      "text": "On✨ di✨ seventh✨ day✨, God🙏 finish✨ di✨ work✨ e✨ don✨ make✨, and✨ e✨ rest✨ for✨ di✨ seventh✨ day✨ from✨ all✨ di✨ work✨ e✨ don✨ make✨."
+      "text": "On✨ di✨ seventh✨ day✨, God🙏 finish✨ di✨ work✨ e✨ don✨ make✨, and✨ e✨ rest🕊️ for✨ di✨ seventh✨ day✨ from✨ all✨ di✨ work✨ e✨ don✨ make✨."
     },
     {
       "number": 3,
-      "text": "God🙏 bless✨ the✨ seventh✨ day✨ and✨ make✨ am✨ holy🕊️, because✨ for✨ that✨ day✨, God🙏 rest✨ from✨ all✨ the✨ work✨ wey✨ God🙏 create✨ and✨ make✨."
+      "text": "God🙏 bless🙏 the✨ seventh✨ day✨ and✨ make✨ am✨ holy🕊️, because✨ for✨ that✨ day✨, God🙏 rest🕊️ from✨ all✨ the✨ work✨ wey✨ God🙏 create✨ and✨ make✨."
     },
     {
       "number": 4,
@@ -28,92 +29,107 @@
     },
     {
       "number": 5,
-      "text": "And✨ all✨ the✨ plants✨ of✨ the✨ field✨ before✨ them✨, and✨ all✨ the✨ herbs✨ of✨ the✨ field✨ before✨ them✨ grow✨, because✨ the✨ Lord🙏 God🙏 no✨ make✨ rain✨ fall✨ on✨ the✨ ground✨, and✨ no✨ man✨ dey✨ till✨ the✨ ground✨."
+      "text": "Before✨ any✨ field🌍 plant✨ show✨ for✨ earth🌍 or✨ any✨ field🌍 herb✨ grow✨, LORD🙏 God🙏 never✨ send✨ rain✨ for✨ earth🌍, and✨ no✨ human✨ dey✨ to✨ work✨ di✨ ground🌍.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 6,
-      "text": "But✨ mist✨ go✨ up✨ from✨ di✨ ground✨, and✨ di✨ water🌍 cover✨ di✨ whole✨ face✨ of✨ di✨ ground✨."
+      "text": "But✨ mist✨ rise✨ from✨ earth🌍 and✨ water🌍 di✨ whole💯 ground🌍.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 7,
-      "text": "And✨ God🙏 dey✨ form✨ man✨ from✨ the✨ dust✨ of✨ the✨ ground✨, and✨ Him✨ dey✨ blow✨ breath🕊️ of✨ life✨ into✨ man✨ nostrils✨, and✨ man✨ don✨ become✨ living✨ soul✨."
+      "text": "And✨ God🙏 dey✨ form✨ man✨ from✨ the✨ dust✨ of✨ the✨ ground🌍, and✨ Him✨ dey✨ blow✨ breath🕊️ of✨ life✨ into✨ man✨ nostrils✨, and✨ man✨ don✨ become✨ living✨ soul✨."
     },
     {
       "number": 8,
-      "text": "And✨ di✨ Lord🙏 God🙏 plant✨ garden✨ east✨ for✨ Eden✨, and✨ di✨ place✨ him✨ put✨ di✨ man✨ wey✨ e✨ form✨."
+      "text": "And✨ di✨ Lord🙏 God🙏 plant✨ garden🌍 east✨ for✨ Eden✨, and✨ di✨ place✨ him✨ put✨ di✨ man✨ wey✨ e✨ form✨."
     },
     {
       "number": 9,
-      "text": "And✨ from✨ the✨ ground✨, the✨ Lord🙏 God🙏 make✨ everything✨ grow✨, like✨ trees✨ that✨ look👀 beautiful✨ and✨ also✨ good✨ for✨ food✨. There✨ also✨ be✨ tree✨ of✨ life✨ inside✨ the✨ garden✨, and✨ tree✨ of✨ knowledge✨ of✨ good✨ and✨ evil✨."
+      "text": "LORD🙏 God🙏 make✨ every💯 tree✨ wey✨ fine✨ to✨ look👀 and✨ good✨ for✨ food✨ grow✨ from✨ di✨ ground🌍. Di✨ tree✨ of✨ life✨ dey✨ middle✨ garden🌍, and✨ tree✨ of✨ knowledge✨ of✨ good✨ and✨ evil😭 dey✨ there✨ too✨.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 10,
-      "text": "A✨ river✨ dey✨ flow✨ from✨ Eden✨ to✨ water🌍 the✨ garden✨, and✨ from✨ there✨, e✨ split✨ into✨ four✨ heads✨."
+      "text": "A✨ river🌍 dey✨ flow✨ from✨ Eden✨ to✨ water🌍 the✨ garden🌍, and✨ from✨ there✨, e✨ split✨ into✨ four✨ heads✨."
     },
     {
       "number": 11,
-      "text": "The✨ first✨ one✨ name✨ be✨ Pison✨, and✨ e✨ dey✨ surround✨ the✨ whole✨ land🌍 of✨ Havilah✨, where✨ gold✨ dey✨."
+      "text": "The✨ first✨ one✨ name✨ be✨ Pison✨, and✨ e✨ dey✨ surround✨ the✨ whole💯 land🌍 of✨ Havilah✨, where✨ gold✨ dey✨."
     },
     {
       "number": 12,
-      "text": "The✨ gold✨ of✨ dat✨ land🌍 sweet✨ well✨ well✨, and✨ you✨ fit✨ find✨ bdellium✨ and✨ onyx✨ stone✨."
+      "text": "Gold✨ for✨ dat✨ land🌍 na✨ good✨ quality✨; bdellium✨ and✨ onyx✨ stone✨ dey✨ there✨ too✨.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 13,
-      "text": "And✨ the✨ name✨ of✨ the✨ second✨ river✨ na✨ Gihon✨; dat✨ one✨ na✨ the✨ one✨ wey✨ dey✨ surround✨ the✨ whole✨ land🌍 of✨ Ethiopia✨."
+      "text": "And✨ the✨ name✨ of✨ the✨ second✨ river🌍 na✨ Gihon✨; dat✨ one✨ na✨ the✨ one✨ wey✨ dey✨ surround✨ the✨ whole💯 land🌍 of✨ Ethiopia✨."
     },
     {
       "number": 14,
-      "text": "The✨ third✨ river✨ name✨ na✨ Hiddekel✨, and✨ e✨ dey✨ flow✨ towards✨ east✨ of✨ Assyria✨. The✨ fourth✨ river✨ na✨ Euphrates✨."
+      "text": "The✨ third✨ river🌍 name✨ na✨ Hiddekel✨, and✨ e✨ dey✨ flow✨ towards✨ east✨ of✨ Assyria✨. The✨ fourth✨ river🌍 na✨ Euphrates✨."
     },
     {
       "number": 15,
-      "text": "And✨ God🙏 don✨ take✨ the✨ man✨, and✨ put✨ am✨ for✨ garden✨ of✨ Eden✨ to✨ make✨ am✨ grow✨ and✨ to✨ watch✨ am✨."
+      "text": "LORD🙏 God🙏 take✨ di✨ man✨ put✨ am✨ for✨ Eden✨ garden🌍 to✨ work✨ am✨ and✨ take✨ care✨ of✨ am✨.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 16,
-      "text": "And✨ the✨ Lord🙏 God🙏 talk✨ say✨, \"You✨ fit✨ eat✨ freely✨ from✨ any✨ tree✨ of✨ the✨ garden✨.\""
+      "text": "And✨ the✨ Lord🙏 God🙏 talk✨ say✨, \"You✨ fit✨ eat✨ freely✨ from✨ any✨ tree✨ of✨ the✨ garden🌍.\""
     },
     {
       "number": 17,
-      "text": "But✨ for✨ the✨ tree✨ of✨ the✨ knowledge✨ of✨ good✨ and✨ evil✨, you✨ no✨ go✨ eat✨ of✨ am✨. Because✨ on✨ the✨ day✨ you✨ go✨ eat✨ of✨ am✨, you✨ go✨ surely✨ die😭."
+      "text": "But✨ no✨ chop✨ from✨ di✨ tree✨ of✨ knowledge✨ of✨ good✨ and✨ evil😭. Di✨ day✨ wey✨ you✨ chop✨ am✨, you✨ go✨ die😭 for✨ sure💯.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 18,
-      "text": "The✨ Lord🙏 God🙏 talk✨ say✨, \"Na✨ no✨ good✨ say✨ man✨ dey✨ alone✨, I✨ go✨ make✨ am✨ help✨ for✨ him✨.\""
+      "text": "LORD🙏 God🙏 talk✨ say✨, \"E✨ no✨ good✨ make✨ di✨ man✨ dey✨ alone✨; I✨ go✨ make✨ helper✨ wey✨ fit✨ am✨ well✨.\"",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 19,
-      "text": "Out✨ of✨ the✨ ground✨, God🙏 form✨ every✨ beast✨ for✨ the✨ field✨ and✨ every✨ bird✨ for✨ the✨ sky🌍, and✨ He✨ bring✨ them✨ to✨ Adam✨ to✨ see👀 what✨ name✨ He✨ go✨ give✨ them✨. And✨ whatever✨ Adam✨ name✨ every✨ living✨ creature✨, dat✨ be✨ the✨ name✨ of✨ dat✨ creature✨."
+      "text": "LORD🙏 God🙏 form✨ every💯 field🌍 beast✨ and✨ every💯 bird✨ from✨ ground🌍, bring✨ dem✨ come✨ Adam✨ to✨ see👀 wetin✨ Adam✨ go✨ call✨ dem✨. Any✨ name✨ wey✨ Adam✨ give✨ each✨ living✨ creature✨, na✨ dat✨ become✨ im✨ name✨.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 20,
-      "text": "Adam✨ give✨ name✨ to✨ all✨ cattle✨, and✨ to✨ the✨ birds✨ wey✨ dey✨ fly✨ in✨ the✨ sky🌍, and✨ to✨ every✨ animal✨ wey✨ dey✨ in✨ the✨ field✨. But✨ for✨ Adam✨, no✨ man✨ or✨ woman✨ find✨ wey✨ fit✨ be✨ his✨ help✨."
+      "text": "Adam✨ give✨ names✨ to✨ all✨ cattle✨, birds✨ for✨ sky🌍 and✨ wild✨ animals✨ for✨ field🌍; but✨ no✨ helper✨ wey✨ fit✨ Adam✨ dey✨ among✨ dem✨.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 21,
-      "text": "And✨ God🙏 send✨ sleep✨ for✨ Adam✨, and✨ him✨ sleep✨ well✨ well✨. Then✨ God🙏 take✨ one✨ of✨ Adam✨ ribs✨, and✨ sew✨ back✨ the✨ flesh✨ instead✨ of✨ that✨ rib✨."
+      "text": "LORD🙏 God🙏 make✨ Adam✨ sleep✨ deep✨. While✨ e✨ sleep✨, God🙏 take✨ one✨ of✨ im✨ ribs✨ and✨ close✨ di✨ flesh✨ for✨ dat✨ place✨.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 22,
-      "text": "And✨ the✨ rib✨, which✨ the✨ LORD🙏 God🙏 had✨ take✨ from✨ man✨, make✨ him✨ woman✨, and✨ bring✨ am✨ to✨ the✨ man✨."
+      "text": "LORD🙏 God🙏 use✨ di✨ rib✨ wey✨ E✨ take✨ from✨ di✨ man✨ make✨ woman✨, den✨ E✨ bring✨ her✨ come✨ di✨ man✨.",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 23,
-      "text": "Adam✨ talk✨ say✨: \"Dis✨ na✨ bone✨ of✨ my✨ bones✨, and✨ flesh✨ of✨ my✨ flesh✨: she✨ go✨ dey✨ call✨ Woman✨, because✨ she✨ come✨ from✨ Man✨.\""
+      "text": "Adam✨ talk✨ say✨, \"Dis✨ one✨ na✨ bone✨ of✨ my✨ bones✨ and✨ flesh✨ from✨ my✨ flesh✨. She✨ go✨ get✨ name✨ Woman✨ because✨ she✨ come✨ out✨ from✨ Man✨.\"",
+      "draftMethod": "editorial-correction"
     },
     {
       "number": 24,
-      "text": "A✨ man✨ go✨ leave✨ his✨ father✨ and✨ mother✨, and✨ join✨ his✨ wife✨, and✨ dem✨ go✨ become✨ one✨ flesh✨."
+      "text": "A✨ man✨ go✨ leave✨ his✨ father🫶 and✨ mother🫶, and✨ join✨ his✨ wife🫶, and✨ dem✨ go✨ become✨ one✨ flesh✨."
     },
     {
       "number": 25,
-      "text": "And✨ dem✨ both✨ be✨ naked✨, the✨ man✨ and✨ im✨ wife✨, and✨ no✨ be✨ dem✨ shame✨."
+      "text": "Both✨ of✨ dem✨ naked✨—di✨ man✨ and✨ im✨ wife🫶—but✨ dem✨ no✨ feel✨ shame✨.",
+      "draftMethod": "editorial-correction"
     }
   ],
   "reviewIssues": [
     "Verse 5 regenerated after Source wording too closely copied at verse 5; review the replacement.",
     "Verse 15 regenerated after Source wording too closely copied at verse 15; review the replacement.",
-    "Verse 5 remains English-heavy despite regeneration; review the whole chapter for natural Pidgin."
+    "Verse 5 remains English-heavy despite regeneration; review the whole chapter for natural Pidgin.",
+    "Source comparison corrected meaning, speaker, natural Pidgin, and relationship issues in verses 1,5,6,9,12,15,17,18,19,20,21,22,23,25; independent full-chapter review remains pending.",
+    "Automatic context-based palette markers refreshed without changing verse words; every emoji still needs independent editorial review."
   ]
 }

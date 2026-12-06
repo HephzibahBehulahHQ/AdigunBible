@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 29,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "e347bc62d7f54e40ec223ac7ca1942f4db8f3137b7189f23ecdc22430d5c91f5",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Verify each animal, offering, garment, blood location, organ and portion, seven-day consecration, daily lamb, grain/oil/wine measure, and final divine promise against reliable source witnesses.",
+    "Exodus 29:20 right ear/thumb/toe blood sequence, 29:22 fat-tail and right-shoulder identity, 29:27–28 priestly portion, 29:33 outsider restriction, and 29:40 tenth measure require independent original-language review.",
+    "Check Pidgin idiom, original Gen Z voice without adding claims, emoji context, complete meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "To✨ set✨ Aaron✨ and✨ im✨ sons🫶 apart✨ as✨ priests🙏 wey✨ go✨ serve✨ me✨, do✨ this✨: carry✨ one✨ young✨ bull✨ and✨ two✨ rams✨ wey✨ no✨ get✨ defect✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Make✨ bread✨ without✨ yeast✨, oil-mixed✨ cakes✨ without✨ yeast✨, and✨ thin✨ bread✨ without✨ yeast✨ wey✨ dem✨ rub✨ with✨ oil✨. Use✨ wheat✨ flour✨ for✨ all✨ of✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Put✨ all✨ that✨ bread✨ for✨ one✨ basket✨; bring✨ am✨ together✨ with✨ the✨ bull✨ and✨ two✨ rams✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Make✨ you✨ carry✨ Aaron✨ and✨ im✨ sons🫶 come✨ meet✨ the✨ meeting✨ tent✨ entrance✨; wash✨ them✨ there✨ with✨ water🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Put✨ tunic✨ on✨ Aaron✨ first✨, then✨ ephod✨ robe✨, ephod✨, and✨ breastpiece✨. Take✨ the✨ ephod✨ woven✨ waistband✨ tie✨ am✨ round✨ Aaron✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Make✨ you✨ put✨ the✨ turban✨ for✨ im✨ head✨, then✨ fix✨ the✨ holy🕊️ crown✨ for✨ top✨ of✨ the✨ turban✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Take✨ the✨ anointing✨ oil✨, pour✨ am✨ for✨ im✨ head✨, and✨ anoint✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Bring✨ im✨ sons🫶 come✨ and✨ put✨ tunics✨ on✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Tie✨ sashes✨ round✨ Aaron✨ and✨ im✨ sons🫶, and✨ put✨ head✨ coverings✨ on✨ the✨ sons🫶. The✨ priest🙏 work✨ go✨ belong✨ to✨ them✨ forever💯 by✨ this✨ rule✨. Set✨ Aaron✨ and✨ im✨ sons🫶 apart✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Bring✨ the✨ bull✨ come✨ for✨ the✨ meeting✨ tent✨ entrance✨; Aaron✨ and✨ im✨ sons🫶 go✨ put✨ their✨ hands✨ for✨ the✨ bull✨ head✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Na✨ for✨ front✨ of✨ the✨ LORD🙏 by✨ the✨ meeting✨ tent✨ entrance✨ you✨ go✨ kill😭 the✨ bull✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Use✨ your✨ finger✨ take✨ small✨ bull✨ blood😭 put✨ am✨ for✨ the✨ altar🙏 horns✨; pour✨ all✨ the✨ rest🕊️ for✨ the✨ altar🙏 base✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Make✨ dem✨ take✨ all✨ the✨ fat✨ wey✨ cover✨ inner✨ organs✨, plus✨ liver✨ covering✨ and✨ the✨ two✨ kidneys✨ with✨ their✨ fat✨; burn🔥 am✨ for✨ the✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "The✨ bull✨ meat✨, skin✨, and✨ dung✨: make✨ dem✨ carry✨ all✨ comot✨ the✨ camp✨ and✨ burn🔥 am✨ there✨. Na✨ sin😭 offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Take✨ the✨ first✨ ram✨. Aaron✨ and✨ im✨ sons🫶 go✨ put✨ their✨ hands✨ for✨ its✨ head✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Make✨ you✨ kill😭 that✨ ram✨, carry✨ its✨ blood😭, and✨ sprinkle✨ am✨ for✨ every💯 side✨ of✨ the✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Cut✨ the✨ ram✨ into✨ pieces✨, wash✨ im✨ inner✨ organs✨ and✨ legs✨, then✨ put✨ those✨ washed✨ parts✨ join✨ the✨ other✨ pieces✨ and✨ head✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Make✨ dem✨ burn🔥 the✨ whole💯 ram✨ finish✨ for✨ the✨ altar🙏. Na✨ burnt🔥 offering✨ to✨ the✨ LORD🙏, aroma✨ wey✨ please✨ am✨, an✨ offering✨ by✨ fire🔥.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Take✨ the✨ second✨ ram✨ too✨. Aaron✨ and✨ im✨ sons🫶 go✨ put✨ their✨ hands✨ for✨ its✨ head✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Make✨ you✨ kill😭 am✨. Put✨ blood😭 for✨ tip✨ of✨ Aaron✨ right✨ ear✨ and✨ each✨ son🫶 right✨ ear✨, for✨ their✨ right✨ thumbs✨ and✨ big✨ toes✨ of✨ their✨ right✨ feet✨. Sprinkle✨ blood😭 round✨ the✨ altar🙏 too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Take✨ blood😭 from✨ the✨ altar🙏 plus✨ anointing✨ oil✨; sprinkle✨ both✨ for✨ Aaron✨ and✨ im✨ clothes✨, then✨ for✨ im✨ sons🫶 and✨ their✨ clothes✨. Na✨ so✨ all✨ of✨ them✨ and✨ their✨ clothes✨ go✨ be✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "From✨ that✨ second✨ ram✨ wey✨ dem✨ use✨ consecrate✨, collect✨ fat✨, fat✨ tail✨, fat✨ round✨ inner✨ organs✨, liver✨ covering✨, both✨ kidneys✨ with✨ their✨ fat✨, and✨ right✨ shoulder✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "From✨ the✨ basket✨ of✨ bread✨ without✨ yeast✨ wey✨ dey✨ before✨ the✨ LORD🙏, take✨ one✨ loaf✨, one✨ oil-mixed✨ cake✨, and✨ one✨ thin✨ bread✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Put✨ all✨ these✨ things✨ for✨ Aaron✨ and✨ im✨ sons🫶 hands✨; make✨ dem✨ lift✨ and✨ wave✨ them✨ before✨ the✨ LORD🙏 as✨ a✨ wave✨ offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Collect✨ those✨ things✨ back✨ from✨ their✨ hands✨, burn🔥 am✨ for✨ the✨ altar🙏 with✨ the✨ burnt🔥 offering✨. The✨ aroma✨ wey✨ rise✨ go✨ please✨ the✨ LORD🙏; na✨ offering✨ by✨ fire🔥.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Take✨ the✨ breast✨ from✨ Aaron✨ consecration✨ ram✨ and✨ wave✨ am✨ before✨ the✨ LORD🙏 as✨ wave✨ offering✨; that✨ portion✨ na✨ your✨ own✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Set✨ apart✨ the✨ breast✨ wey✨ dem✨ wave✨ and✨ the✨ shoulder✨ wey✨ dem✨ lift✨ from✨ the✨ ram✨ of✨ consecration✨ for✨ Aaron✨ and✨ im✨ sons🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Na✨ Aaron✨ and✨ im✨ sons🫶 go✨ own✨ those✨ portions✨ forever💯. Israel✨ people✨ must✨ give✨ them✨ from✨ peace🕊️ offerings✨ as✨ the✨ portion✨ wey✨ dem✨ lift✨ up✨ to✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "When✨ Aaron✨ time✨ pass✨, im✨ holy🕊️ clothes✨ go✨ pass✨ to✨ im✨ sons🫶; dem✨ go✨ wear✨ them✨ when✨ dem✨ anoint✨ and✨ set✨ his✨ successor✨ apart✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "The✨ son🫶 wey✨ take✨ Aaron✨ place✨ as✨ priest🙏 must✨ wear✨ them✨ seven✨ days✨ when✨ e✨ enter✨ the✨ meeting✨ tent✨ to✨ serve✨ for✨ the✨ Holy🕊️ Place✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Na✨ for✨ a✨ holy🕊️ place✨ you✨ go✨ boil✨ meat✨ from✨ that✨ consecration✨ ram✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "For✨ the✨ meeting✨ tent✨ entrance✨, Aaron✨ and✨ im✨ sons🫶 go✨ eat✨ that✨ ram✨ meat✨ and✨ bread✨ from✨ the✨ basket✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "Dem✨ go✨ eat✨ the✨ offerings✨ wey✨ make✨ atonement✨ to✨ set✨ them✨ apart✨ as✨ holy🕊️. No✨ outsider✨ may✨ eat✨ am✨, because✨ the✨ food✨ dey✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "If✨ any✨ consecration✨ meat✨ or✨ bread✨ remain✨ till✨ morning✨, burn🔥 the✨ rest🕊️. No✨ eat✨ am✨, because✨ e✨ dey✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "Do✨ all✨ these✨ things✨ for✨ Aaron✨ and✨ im✨ sons🫶 exactly✨ as✨ I✨ command✨ you✨. Take✨ seven✨ days✨ to✨ set✨ them✨ apart✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "Every💯 day✨, offer✨ one✨ bull✨ as✨ sin😭 offering✨ for✨ atonement✨. Make✨ atonement✨ for✨ the✨ altar🙏, cleanse✨ am✨, then✨ anoint✨ am✨ to✨ make✨ am✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "For✨ seven✨ days✨, make✨ atonement✨ for✨ the✨ altar🙏 and✨ set✨ am✨ apart✨. Then✨ e✨ go✨ be✨ most✨ holy🕊️; anything✨ wey✨ touch✨ the✨ altar🙏 go✨ be✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "Every💯 day✨, continually✨ offer✨ two✨ lambs✨ wey✨ each✨ be✨ one✨ year✨ old✨ on✨ the✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 39,
+      "text": "One✨ lamb✨ go✨ be✨ for✨ morning✨; the✨ other✨ one✨ go✨ be✨ for✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 40,
+      "text": "With✨ the✨ first✨ lamb✨, make✨ you✨ bring✨ one-tenth✨ measure✨ of✨ flour✨ wey✨ dem✨ mix✨ with✨ one-quarter✨ hin✨ of✨ pressed✨ olive✨ oil✨; add✨ one-quarter✨ hin✨ of✨ wine✨ as✨ drink✨ offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 41,
+      "text": "When✨ evening✨ reach✨, offer✨ the✨ second✨ lamb✨; give✨ am✨ same✨ flour✨ and✨ drink✨ offerings✨ wey✨ morning✨ lamb✨ get✨. The✨ aroma✨ go✨ please✨ the✨ LORD🙏; na✨ offering✨ by✨ fire🔥.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 42,
+      "text": "Make✨ that✨ burnt🔥 offering✨ continue✨ for✨ every💯 generation✨ at✨ the✨ meeting✨ tent✨ entrance✨ before✨ the✨ LORD🙏. Na✨ there✨ I✨ go✨ meet✨ you✨ and✨ speak✨ to✨ you✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 43,
+      "text": "Na✨ there✨ I✨ go✨ meet✨ Israel✨ people✨, and✨ my✨ glory✨ go✨ make✨ the✨ tabernacle✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 44,
+      "text": "I✨ go✨ make✨ the✨ meeting✨ tent✨ and✨ altar🙏 holy🕊️; I✨ go✨ also✨ set✨ Aaron✨ and✨ im✨ sons🫶 apart✨ to✨ serve✨ me✨ as✨ priests🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 45,
+      "text": "I✨ go✨ live✨ among✨ Israel✨ people✨, and✨ I✨ go✨ be✨ their✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 46,
+      "text": "Dem✨ go✨ know✨ say✨ na✨ I✨ be✨ the✨ LORD🙏 their✨ God🙏, the✨ One✨ wey✨ bring✨ them✨ out✨ of✨ Egypt✨ so✨ I✨ fit✨ live✨ among✨ them✨. I✨ be✨ the✨ LORD🙏 their✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

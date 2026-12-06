@@ -1,0 +1,303 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 41,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "415a5b7d3ad950fb73f092b414c4783e58a0946c7d334eed1bb732b4d91b9f40",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify both seven-cow and seven-grain dreams and repeated report, seven plenty/famine years, one-fifth collection, Joseph’s authority and age 30, Asenath and sons, grain storage/sales, Pidgin idiom, emoji context, and rendering.",
+    "Verse 16 answer of peace, verse 43 cry before chariot, and verses 51–52 Manasseh/Ephraim explanations need original-language/source meaning review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "After✨ two✨ full✨ years✨, Pharaoh✨ dream✨ say✨ e✨ dey✨ stand✨ by✨ di✨ river🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Seven✨ fine✨, fat✨ cows✨ come✨ out✨ from✨ di✨ river🌍 and✨ dey✨ graze✨ for✨ meadow✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Another✨ seven✨ cows✨, ugly✨ and✨ thin✨, follow✨ dem✨ from✨ di✨ river🌍 and✨ stand✨ beside✨ di✨ fat✨ ones✨ for✨ di✨ bank✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Di✨ ugly✨, thin✨ cows✨ swallow✨ di✨ seven✨ fine✨, fat✨ cows✨. Pharaoh✨ wake✨ up✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "E✨ sleep✨ again✨ and✨ get✨ second✨ dream✨: seven✨ full✨, healthy✨ heads✨ of✨ grain✨ grow✨ from✨ one✨ stalk✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "After✨ dem✨, seven✨ thin✨ heads✨ of✨ grain✨ wey✨ east✨ wind✨ don✨ dry✨ come✨ up✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Di✨ seven✨ thin✨ heads✨ swallow✨ di✨ seven✨ full✨, healthy✨ ones✨. Pharaoh✨ wake✨ up✨ and✨ realise✨ say✨ na✨ dream✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "For✨ morning✨ him✨ mind✨ trouble😭 am✨. E✨ call✨ every💯 Egyptian✨ magician✨ and✨ wise✨ man✨, tell✨ dem✨ di✨ dreams✨, but✨ nobody✨ fit✨ explain✨ dem✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Then✨ di✨ chief✨ cupbearer✨ tell✨ Pharaoh✨, \"Today✨ I✨ remember✨ my✨ own✨ fault✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "\"You✨ vex✨ for✨ us✨ and✨ lock✨ me✨ and✨ di✨ chief✨ baker✨ for✨ di✨ prison✨ inside✨ di✨ captain✨ of✨ di✨ guard✨ house✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "\"For✨ di✨ same✨ night✨, me✨ and✨ di✨ baker✨ dream✨ different✨ dreams✨; each✨ one✨ get✨ him✨ own✨ meaning✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "\"One✨ young✨ Hebrew✨ man✨ dey✨ there✨ with✨ us✨, servant✨ to✨ di✨ captain✨ of✨ di✨ guard✨. We✨ tell✨ am✨ our✨ dreams✨, and✨ e✨ explain✨ each✨ one✨ according✨ to✨ him✨ meaning✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "\"Everything💯 happen✨ just✨ as✨ e✨ talk✨: I✨ get✨ my✨ job✨ back✨, but✨ di✨ baker✨ dem✨ hang✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Pharaoh✨ send✨ for✨ Joseph✨. Dem✨ quickly✨ bring✨ am✨ out✨ from✨ dungeon✨. E✨ shave✨, change✨ clothes✨, and✨ stand✨ before✨ Pharaoh✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Pharaoh✨ tell✨ Joseph✨, \"I✨ get✨ dream✨ wey✨ nobody✨ fit✨ explain✨. I✨ hear✨ say✨ you✨ fit✨ hear✨ dream✨ and✨ tell✨ di✨ meaning✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Joseph✨ answer✨, \"Di✨ power💯 no✨ be✨ my✨ own✨. God🙏 go✨ give✨ Pharaoh✨ answer✨ wey✨ bring✨ peace🕊️.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Pharaoh✨ begin✨: \"For✨ my✨ dream✨, I✨ stand✨ beside✨ di✨ river🌍.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "\"Seven✨ fine✨, fat✨ cows✨ come✨ out✨ from✨ di✨ river🌍 and✨ graze✨ for✨ meadow✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "\"Seven✨ other✨ cows✨ follow✨ dem✨, thin✨ and✨ ugly✨ pass✨ any✨ wey✨ I✨ ever✨ see👀 for✨ Egypt✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "\"Di✨ thin✨, ugly✨ cows✨ swallow✨ di✨ first✨ seven✨ fat✨ cows✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "\"But✨ after✨ dem✨ swallow✨ dem✨, dem✨ still✨ look👀 ugly✨ like✨ before✨; nobody✨ for✨ know✨ say✨ dem✨ don✨ eat✨. Den✨ I✨ wake✨ up✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "\"I✨ see👀 seven✨ full✨, healthy✨ heads✨ of✨ grain✨ grow✨ from✨ one✨ stalk✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "\"After✨ dem✨, seven✨ thin✨, dried✨ heads✨ wey✨ east✨ wind✨ don✨ burn🔥 come✨ up✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "\"Di✨ thin✨ heads✨ swallow✨ di✨ seven✨ good✨ ones✨. I✨ tell✨ di✨ magicians✨, but✨ none✨ fit✨ explain✨ am✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Joseph✨ tell✨ Pharaoh✨, \"Your✨ two✨ dreams✨ carry✨ one✨ message✨. God🙏 don✨ show✨ you✨ wetin✨ E✨ dey✨ about✨ to✨ do✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "\"Di✨ seven✨ good✨ cows✨ mean✨ seven✨ years✨. Di✨ seven✨ good✨ heads✨ of✨ grain✨ mean✨ di✨ same✨ seven✨ years✨. Na✨ one✨ dream✨ message✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "\"Di✨ seven✨ ugly✨, thin✨ cows✨ wey✨ follow✨ mean✨ seven✨ more✨ years✨. Di✨ seven✨ empty✨ heads✨ of✨ grain✨ wey✨ east✨ wind✨ dry✨ mean✨ seven✨ years✨ of✨ famine😭.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "\"Na✨ wetin✨ I✨ tell✨ you✨: God🙏 don✨ show✨ Pharaoh✨ wetin✨ E✨ dey✨ about✨ to✨ do✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "\"Seven✨ years✨ of✨ plenty💯 go✨ come✨ for✨ all✨ Egypt✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "\"After✨ dem✨, seven✨ years✨ of✨ famine😭 go✨ come✨. People✨ go✨ forget✨ di✨ plenty💯 because✨ famine😭 go✨ consume✨ di✨ land🌍.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "\"Di✨ plenty💯 no✨ go✨ even✨ show✨ for✨ memory✨ again✨; di✨ famine😭 wey✨ follow✨ go✨ severe✨ well✨ well✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "\"You✨ see👀 di✨ same✨ message✨ twice✨ because✨ God🙏 don✨ settle✨ di✨ matter✨, and✨ E✨ go✨ soon✨ make✨ am✨ happen✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "\"So✨ Pharaoh✨ suppose✨ choose✨ wise✨ man✨ wey✨ get✨ good✨ judgement✨, put✨ am✨ over✨ Egypt✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "\"Appoint✨ officers✨ across✨ di✨ land🌍. During✨ di✨ seven✨ years✨ of✨ plenty💯, collect✨ one✨ fifth✨ of✨ Egypt✨ produce✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "\"Make✨ dem✨ gather✨ food✨ from✨ di✨ good✨ years✨ ahead✨, store✨ di✨ grain✨ under✨ Pharaoh✨ authority✨, and✨ keep✨ supplies✨ for✨ di✨ cities✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "\"Dat✨ stored✨ food✨ go✨ carry✨ di✨ land🌍 through✨ di✨ seven✨ famine😭 years✨ so✨ hunger✨ no✨ go✨ destroy😭 Egypt✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "Pharaoh✨ and✨ all✨ him✨ servants✨ hear✨ Joseph✨ plan✨, and✨ dem✨ agree✨ say✨ e✨ good✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "Pharaoh✨ ask✨ him✨ servants✨, \"Where✨ we✨ go✨ find✨ another✨ man✨ like✨ dis✨, wey✨ God🙏 Spirit🕊️ dey✨ inside✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 39,
+      "text": "Pharaoh✨ tell✨ Joseph✨, \"God🙏 show✨ you✨ all✨ dis✨, so✨ nobody✨ get✨ wisdom✨ and✨ good✨ judgement✨ pass✨ you✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 40,
+      "text": "\"You✨ go✨ manage✨ my✨ house✨, and✨ all✨ my✨ people✨ go✨ follow✨ your✨ instruction✨. Only✨ my✨ throne✨ go✨ put✨ me✨ above✨ you✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 41,
+      "text": "Pharaoh✨ add✨, \"See👀, I✨ don✨ place✨ you✨ over✨ all✨ Egypt✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 42,
+      "text": "E✨ remove✨ him✨ signet✨ ring✨, put✨ am✨ on✨ Joseph✨ hand✨, dress✨ am✨ with✨ fine✨ linen✨, and✨ hang✨ gold✨ chain✨ for✨ him✨ neck✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 43,
+      "text": "E✨ put✨ Joseph✨ for✨ him✨ second✨ chariot✨. People✨ shout✨ before✨ am✨, \"Bow✨ down✨!\" Na✨ so✨ Pharaoh✨ make✨ am✨ ruler✨ over✨ all✨ Egypt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 44,
+      "text": "Pharaoh✨ tell✨ Joseph✨, \"I✨ be✨ Pharaoh✨. For✨ all✨ Egypt✨, nobody✨ fit✨ move✨ hand✨ or✨ foot✨ without✨ your✨ approval✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 45,
+      "text": "Pharaoh✨ give✨ Joseph✨ di✨ name✨ Zaphnathpaaneah✨ and✨ give✨ am✨ Asenath✨ as✨ wife🫶. She✨ be✨ daughter🫶 of✨ Potipherah✨, priest🙏 of✨ On✨. Joseph✨ travel✨ across✨ all✨ Egypt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 46,
+      "text": "Joseph✨ be✨ thirty✨ years✨ old✨ when✨ e✨ stand✨ before✨ Pharaoh✨, king✨ of✨ Egypt✨. E✨ leave✨ Pharaoh✨ presence✨ and✨ tour✨ di✨ whole💯 land🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 47,
+      "text": "For✨ di✨ seven✨ plentiful✨ years✨, di✨ ground🌍 produce✨ food✨ in✨ huge✨ amounts✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 48,
+      "text": "Joseph✨ gather✨ food✨ through✨ all✨ seven✨ years✨ and✨ store✨ am✨ for✨ di✨ cities✨, each✨ city🌍 keeping✨ produce✨ from✨ fields🌍 around✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 49,
+      "text": "Joseph✨ gather✨ grain✨ plenty💯 like✨ sand✨ beside✨ sea🌍. E✨ stop✨ counting✨ because✨ di✨ amount✨ too✨ much✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 50,
+      "text": "Before✨ famine😭 start🔥, Asenath✨ born🫶 two✨ sons🫶 for✨ Joseph✨. She✨ be✨ daughter🫶 of✨ Potipherah✨, priest🙏 of✨ On✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 51,
+      "text": "Joseph✨ name✨ di✨ first✨ Manasseh✨. E✨ say✨, \"God🙏 don✨ make✨ me✨ forget✨ all✨ my✨ suffering✨ and✨ my✨ papa🫶 house✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 52,
+      "text": "E✨ name✨ di✨ second✨ Ephraim✨. E✨ say✨, \"God🙏 don✨ make✨ me✨ fruitful✨ for✨ di✨ land🌍 where✨ I✨ suffer✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 53,
+      "text": "Di✨ seven✨ years✨ of✨ plenty💯 for✨ Egypt✨ finish✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 54,
+      "text": "Then✨ di✨ seven✨ famine😭 years✨ begin✨, just✨ as✨ Joseph✨ don✨ say✨. Hunger✨ spread✨ to✨ all✨ lands🌍, but✨ Egypt✨ still✨ get✨ food✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 55,
+      "text": "When✨ hunger✨ hit✨ all✨ Egypt✨, di✨ people✨ cry😭 to✨ Pharaoh✨ for✨ food✨. E✨ tell✨ dem✨, \"Go✨ meet✨ Joseph✨. Do✨ wetin✨ e✨ tell✨ una✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 56,
+      "text": "Famine😭 cover✨ everywhere💯. Joseph✨ open✨ di✨ storehouses✨ and✨ sell✨ grain✨ to✨ di✨ Egyptians✨ as✨ di✨ famine😭 grow✨ worse✨ for✨ Egypt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 57,
+      "text": "People✨ from✨ every💯 country🌍 come✨ meet✨ Joseph✨ for✨ Egypt✨ to✨ buy✨ grain✨, because✨ famine😭 strong💯 for✨ all✨ lands🌍.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 5,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "766c0387849adae6598aa4f4640213aa3364ed6d93c55ca1717d4941b55677e6",
+  "model": "qwen3-8b",
+  "provider": "local",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "verses": [
+    {
+      "number": 1,
+      "text": "Here's✨ Adam's✨ family🫶 record✨, fam✨: the✨ day✨ God🙏 created✨ humanity✨, He✨ shaped✨ them✨ in✨ His✨ own✨ likeness✨. For✨ real✨.",
+      "draftMethod": "editorial-correction"
+    },
+    {
+      "number": 2,
+      "text": "God🙏 made✨ them✨ male✨ and✨ female✨, blessed🙏 them✨ right✨ there✨, and✨ named✨ them✨ Adam✨ on✨ the✨ day✨ He✨ created✨ them✨. No✨ cap✨.",
+      "draftMethod": "editorial-correction"
+    },
+    {
+      "number": 3,
+      "text": "At✨ 130✨, Adam✨ became✨ a✨ dad✨. His✨ son🫶 carried✨ his✨ own✨ likeness✨ and✨ image✨, and✨ Adam✨ named✨ him✨ Seth✨. Family🫶 resemblance✨, for✨ real✨.",
+      "draftMethod": "editorial-correction"
+    },
+    {
+      "number": 4,
+      "text": "After✨ Seth✨ was✨ born🫶, Adam✨ kept✨ living✨ for✨ 800✨ more✨ years✨, with✨ other✨ sons🫶 and✨ daughters🫶 joining✨ the✨ family🫶.",
+      "draftMethod": "genesis-five-template"
+    },
+    {
+      "number": 5,
+      "text": "All✨ told✨, Adam's✨ years✨ added✨ up✨ to✨ 930✨. Then✨ he✨ died😭.",
+      "draftMethod": "genesis-five-template"
+    },
+    {
+      "number": 6,
+      "text": "Seth✨ hit✨ 105✨, and✨ Enos✨ was✨ born🫶—his✨ son🫶.",
+      "draftMethod": "genesis-five-template"
+    },
+    {
+      "number": 7,
+      "text": "After✨ Enos✨ was✨ born🫶, Seth✨ kept✨ living✨ for✨ 807✨ more✨ years✨, with✨ other✨ sons🫶 and✨ daughters🫶 joining✨ the✨ family🫶.",
+      "draftMethod": "genesis-five-template"
+    },
+    {
+      "number": 8,
+      "text": "All✨ told✨, Seth's✨ years✨ added✨ up✨ to✨ 912✨. Then✨ he✨ died😭.",
+      "draftMethod": "genesis-five-template"
+    },
+    {
+      "number": 9,
+      "text": "Enos✨ hit✨ 90✨, and✨ Cainan✨ was✨ born🫶—his✨ son🫶.",
+      "draftMethod": "genesis-five-template"
+    },
+    {
+      "number": 10,
+      "text": "After✨ Cainan✨ was✨ born🫶, Enos✨ kept✨ living✨ for✨ 815✨ more✨ years✨, with✨ other✨ sons🫶 and✨ daughters🫶 joining✨ the✨ family🫶.",
+      "draftMethod": "genesis-five-template"
+    },
+    {
+      "number": 11,
+      "text": "All✨ told✨, Enos's✨ years✨ added✨ up✨ to✨ 905✨. Then✨ he✨ died😭.",
+      "draftMethod": "genesis-five-template"
+    },
+    {
+      "number": 12,
+      "text": "Cainan✨ hit✨ 70✨, and✨ Mahalaleel✨ was✨ born🫶—his✨ son🫶.",
+      "draftMethod": "genesis-five-template"
+    },
+    {
+      "number": 13,
+      "text": "After✨ Mahalaleel✨ was✨ born🫶, Cainan✨ kept✨ living✨ for✨ 840✨ more✨ years✨, with✨ other✨ sons🫶 and✨ daughters🫶 joining✨ the✨ family🫶.",
+      "draftMethod": "genesis-five-template"
+    },
+    {
+      "number": 14,
+      "text": "All✨ told✨, Cainan's✨ years✨ added✨ up✨ to✨ 910✨. Then✨ he✨ died😭.",
+      "draftMethod": "genesis-five-template"
+    },
+    {
+      "number": 15,
+      "text": "Mahalaleel✨ hit✨ 65✨, and✨ Jared✨ was✨ born🫶—his✨ son🫶.",
+      "draftMethod": "genesis-five-template"
+    },
+    {
+      "number": 16,
+      "text": "After✨ Jared✨ was✨ born🫶, Mahalaleel✨ kept✨ living✨ for✨ 830✨ more✨ years✨, with✨ other✨ sons🫶 and✨ daughters🫶 joining✨ the✨ family🫶.",
+      "draftMethod": "genesis-five-template"
+    },
+    {
+      "number": 17,
+      "text": "All✨ told✨, Mahalaleel's✨ years✨ added✨ up✨ to✨ 895✨. Then✨ he✨ died😭.",
+      "draftMethod": "genesis-five-template"
+    },
+    {
+      "number": 18,
+      "text": "Jared✨ hit✨ 162✨, and✨ Enoch✨ was✨ born🫶—his✨ son🫶.",
+      "draftMethod": "genesis-five-template"
+    },
+    {
+      "number": 19,
+      "text": "After✨ Enoch✨ was✨ born🫶, Jared✨ kept✨ living✨ for✨ 800✨ more✨ years✨, with✨ other✨ sons🫶 and✨ daughters🫶 joining✨ the✨ family🫶.",
+      "draftMethod": "genesis-five-template"
+    },
+    {
+      "number": 20,
+      "text": "All✨ told✨, Jared's✨ years✨ added✨ up✨ to✨ 962✨. Then✨ he✨ died😭.",
+      "draftMethod": "genesis-five-template"
+    },
+    {
+      "number": 21,
+      "text": "Enoch✨ hit✨ 65✨, and✨ Methuselah✨ was✨ born🫶—his✨ son🫶.",
+      "draftMethod": "genesis-five-template"
+    },
+    {
+      "number": 22,
+      "text": "After✨ Methuselah✨ was✨ born🫶, Enoch✨ kept✨ walking✨ with✨ God🙏 for✨ 300✨ years✨; other✨ sons🫶 and✨ daughters🫶 were✨ born🫶 too✨.",
+      "draftMethod": "genesis-five-template"
+    },
+    {
+      "number": 23,
+      "text": "All✨ told✨, Enoch's✨ years✨ added✨ up✨ to✨ 365✨.",
+      "draftMethod": "genesis-five-template"
+    },
+    {
+      "number": 24,
+      "text": "Enoch✨ kept✨ walking✨ with✨ God🙏. Then✨ he✨ was✨ gone✨—God🙏 took✨ him✨.",
+      "draftMethod": "editorial-correction"
+    },
+    {
+      "number": 25,
+      "text": "Methuselah✨ hit✨ 187✨, and✨ Lamech✨ was✨ born🫶—his✨ son🫶.",
+      "draftMethod": "genesis-five-template"
+    },
+    {
+      "number": 26,
+      "text": "After✨ Lamech✨ was✨ born🫶, Methuselah✨ kept✨ living✨ for✨ 782✨ more✨ years✨, with✨ other✨ sons🫶 and✨ daughters🫶 joining✨ the✨ family🫶.",
+      "draftMethod": "genesis-five-template"
+    },
+    {
+      "number": 27,
+      "text": "All✨ told✨, Methuselah's✨ years✨ added✨ up✨ to✨ 969✨. Then✨ he✨ died😭.",
+      "draftMethod": "genesis-five-template"
+    },
+    {
+      "number": 28,
+      "text": "Lamech✨ hit✨ 182✨, and✨ he✨ became✨ the✨ father🫶 of✨ a✨ son🫶.",
+      "draftMethod": "genesis-five-template"
+    },
+    {
+      "number": 29,
+      "text": "He✨ called✨ him✨ Noah✨ and✨ said✨, “This✨ kid’s✨ gonna✨ give✨ us✨ relief✨ from✨ all✨ the✨ hard✨ labor✨ and✨ the✨ stress✨ of✨ our✨ hands✨ on✨ the✨ land🌍 the✨ LORD🙏 cursed😭.”",
+      "draftInput": "reader-mix-glossed",
+      "draftInputSha256": "6cbeafdd9fb18f6f58954121e9557e0600cb09548426461e633cdd8b336b6634"
+    },
+    {
+      "number": 30,
+      "text": "After✨ Noah✨ was✨ born🫶, Lamech✨ kept✨ living✨ for✨ 595✨ more✨ years✨, with✨ other✨ sons🫶 and✨ daughters🫶 joining✨ the✨ family🫶.",
+      "draftMethod": "genesis-five-template"
+    },
+    {
+      "number": 31,
+      "text": "All✨ told✨, Lamech's✨ years✨ added✨ up✨ to✨ 777✨. Then✨ he✨ died😭.",
+      "draftMethod": "genesis-five-template"
+    },
+    {
+      "number": 32,
+      "text": "Noah✨ hit✨ 500✨; he✨ became✨ the✨ father🫶 of✨ Shem✨, Ham✨, and✨ Japheth✨.",
+      "draftMethod": "genesis-five-template"
+    }
+  ],
+  "reviewIssues": [
+    "Verse 4 regenerated by request; review the replacement.",
+    "Verse 5 regenerated by request; review the replacement.",
+    "Verse 6 regenerated by request; review the replacement.",
+    "Verse 7 regenerated by request; review the replacement.",
+    "Verse 8 regenerated by request; review the replacement.",
+    "Verse 9 regenerated by request; review the replacement.",
+    "Verse 10 regenerated by request; review the replacement.",
+    "Verse 11 regenerated by request; review the replacement.",
+    "Verse 12 regenerated by request; review the replacement.",
+    "Verse 13 regenerated by request; review the replacement.",
+    "Verse 14 regenerated by request; review the replacement.",
+    "Verse 15 regenerated by request; review the replacement.",
+    "Verse 16 regenerated by request; review the replacement.",
+    "Verse 17 regenerated by request; review the replacement.",
+    "Verse 18 regenerated by request; review the replacement.",
+    "Verse 19 regenerated by request; review the replacement.",
+    "Verse 20 regenerated by request; review the replacement.",
+    "Verse 21 regenerated by request; review the replacement.",
+    "Verse 22 regenerated by request; review the replacement.",
+    "Verse 23 regenerated by request; review the replacement.",
+    "Verse 25 regenerated by request; review the replacement.",
+    "Verse 26 regenerated by request; review the replacement.",
+    "Verse 27 regenerated by request; review the replacement.",
+    "Verse 28 regenerated by request; review the replacement.",
+    "Verse 30 regenerated by request; review the replacement.",
+    "Verse 31 regenerated by request; review the replacement.",
+    "Verse 32 regenerated by request; review the replacement.",
+    "Verses 1,2,3,24 received a targeted meaning/voice correction; independent full-chapter review remains pending.",
+    "Automatic context-based palette markers refreshed without changing verse words; every emoji still needs independent editorial review."
+  ]
+}

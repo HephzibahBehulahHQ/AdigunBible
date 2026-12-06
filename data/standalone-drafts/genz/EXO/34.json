@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 34,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "76ab144e11ca6eac22a2eeaaa8423143cb6dff1824c19e738a20ce58803eb17e",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Verify both replacement tablets, the LORD’s name and mercy/justice proclamation, Moses’ prayer, all six named nations, idolatry restrictions, every feast and firstborn rule, forty-day fast, and the radiant face/veil sequence.",
+    "Exodus 34:7 justice across generations, 34:10 fearsome wonders, 34:13 cultic objects, 34:19 firstborn livestock, 34:24 land promise, and 34:28 who writes the tablets require independent original-language and theological review.",
+    "Check Pidgin idiom, original Gen Z voice without adding claims, emoji context, complete meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 told✨ Moses✨, \"Cut✨ two✨ stone✨ tablets✨ like✨ the✨ first✨ ones✨ you✨ broke✨. I✨ will✨ write✨ on✨ them✨ the✨ same✨ words✨ that✨ were✨ on✨ those✨ first✨ tablets✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Be✨ ready✨ by✨ morning✨. Come✨ up✨ Mount✨ Sinai✨ that✨ morning✨ and✨ stand✨ before✨ me✨ at✨ its✨ summit✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "No✨ one✨ may✨ come✨ up✨ with✨ you✨. No✨ one✨ should✨ even✨ be✨ seen👀 anywhere✨ on✨ the✨ mountain🌍, and✨ no✨ flock✨ or✨ herd✨ may✨ graze✨ near✨ it✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Moses✨ cut✨ two✨ stone✨ tablets✨ like✨ the✨ first✨ ones✨. Early✨ next✨ morning✨, he✨ carried✨ both✨ tablets✨ up✨ Mount✨ Sinai✨, just✨ as✨ the✨ LORD🙏 had✨ commanded✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "The✨ LORD🙏 came✨ down✨ in✨ the✨ cloud✨, stood✨ with✨ Moses✨ there✨, and✨ proclaimed✨ the✨ name✨ of✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "As✨ the✨ LORD🙏 passed✨ in✨ front✨ of✨ Moses✨, he✨ proclaimed✨, \"The✨ LORD🙏, the✨ LORD🙏 God🙏: merciful✨ and✨ gracious✨, slow✨ to✨ anger✨, overflowing✨ with✨ faithful🙏 love❤️ and✨ truth💯.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "I✨ show✨ mercy✨ to✨ thousands✨ and✨ forgive✨ wrongdoing✨, rebellion✨, and✨ sin😭. Yet✨ I✨ do✨ not✨ clear✨ the✨ guilty✨; I✨ visit✨ parents🫶’ wrongdoing✨ upon✨ their✨ children🫶 and✨ grandchildren✨, down✨ to✨ the✨ third✨ and✨ fourth✨ generation✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Moses✨ quickly✨ bowed✨ until✨ his✨ face✨ touched✨ the✨ ground🌍 and✨ worshipped🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "He✨ said✨, \"LORD🙏, if✨ I✨ have✨ found✨ favour✨ with✨ you✨, please✨ go✨ among✨ us✨. We✨ are✨ a✨ stubborn✨ people✨, but✨ forgive✨ our✨ wrongdoing✨ and✨ sin😭 and✨ take✨ us✨ as✨ your✨ own✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "The✨ LORD🙏 answered✨, \"Look👀, I✨ am✨ making✨ a✨ covenant🙏. Before✨ all✨ your✨ people✨, I✨ will✨ do✨ wonders✨ no✨ nation✨ anywhere✨ has✨ seen👀. Everyone💯 around✨ you✨ will✨ witness✨ my✨ work✨, the✨ fearsome😭 thing✨ I✨ will✨ do✨ with✨ you✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Follow✨ what✨ I✨ command✨ today✨. I✨ will✨ drive✨ out✨ the✨ Amorites✨, Canaanites✨, Hittites✨, Perizzites✨, Hivites✨, and✨ Jebusites✨ ahead✨ of✨ you✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Watch👀 yourself✨: do✨ not✨ make✨ a✨ covenant🙏 with✨ the✨ people✨ in✨ the✨ land🌍 you✨ are✨ entering✨. That✨ deal✨ would✨ become✨ a✨ trap✨ among✨ you✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Tear✨ down✨ their✨ altars🙏 instead✨, smash✨ their✨ sacred🙏 pillars✨, and✨ cut✨ down✨ their✨ Asherah✨ poles✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Worship🙏 no✨ other✨ god🙏. The✨ LORD’s🙏 name✨ is✨ Jealous✨; he✨ is✨ a✨ God🙏 who✨ will✨ not✨ share✨ worship🙏 with✨ idols✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Do✨ not✨ make✨ a✨ covenant🙏 with✨ those✨ people✨. They✨ will✨ chase✨ after✨ their✨ gods🙏 and✨ sacrifice✨ to✨ them✨, then✨ one✨ of✨ them✨ may✨ invite✨ you✨ to✨ eat✨ that✨ sacrifice✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "If✨ you✨ marry✨ their✨ daughters🫶 to✨ your✨ sons🫶, those✨ daughters🫶 will✨ chase✨ after✨ their✨ gods🙏 and✨ lead✨ your✨ sons🫶 after✨ them✨ too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Do✨ not✨ make✨ any✨ gods🙏 from✨ melted✨ metal✨ for✨ yourselves✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Keep✨ the✨ Feast✨ of✨ Unleavened✨ Bread✨. Eat✨ bread✨ without✨ yeast✨ for✨ seven✨ days✨ in✨ the✨ month✨ of✨ Abib✨, just✨ as✨ I✨ commanded✨; you✨ left✨ Egypt✨ in✨ Abib✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Every💯 firstborn✨ male✨ belongs✨ to✨ me✨, including✨ the✨ first✨ male✨ born🫶 from✨ your✨ cattle✨, oxen✨ and✨ sheep✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Redeem✨ a✨ firstborn✨ donkey✨ with✨ a✨ lamb✨; if✨ you✨ do✨ not✨ redeem✨ it✨, break✨ its✨ neck✨. Redeem✨ every💯 firstborn✨ son🫶 too✨. No✨ one✨ may✨ appear✨ before✨ me✨ empty-handed✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Work✨ for✨ six✨ days✨, but✨ rest🕊️ on✨ day✨ seven✨. Even✨ during✨ ploughing✨ and✨ harvest✨, you✨ must✨ rest🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Celebrate✨ the✨ Feast✨ of✨ Weeks✨ with✨ the✨ first✨ wheat✨ harvest✨, then✨ the✨ Feast✨ of✨ Ingathering✨ at✨ year’s✨ end✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Three✨ times✨ each✨ year✨, all✨ your✨ men✨ must✨ appear✨ before✨ the✨ LORD🙏 God🙏, the✨ God🙏 of✨ Israel✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "I✨ will✨ drive✨ nations✨ out✨ ahead✨ of✨ you✨ and✨ widen✨ your✨ borders✨. When✨ you✨ appear✨ before✨ the✨ LORD🙏 your✨ God🙏 three✨ times✨ a✨ year✨, no✨ one✨ will✨ set✨ their✨ sights👀 on✨ your✨ land🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Do✨ not✨ offer✨ the✨ blood😭 of✨ my✨ sacrifice✨ with✨ bread✨ containing✨ yeast✨. Do✨ not✨ leave✨ any✨ of✨ the✨ Passover✨ feast✨ sacrifice✨ until✨ morning✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Bring✨ the✨ very✨ first✨ of✨ your✨ land’s🌍 firstfruits✨ to✨ the✨ house✨ of✨ the✨ LORD🙏 your✨ God🙏. Do✨ not✨ boil✨ a✨ young✨ goat✨ in✨ its✨ mother’s🫶 milk✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "The✨ LORD🙏 told✨ Moses✨, \"Write✨ these✨ words✨ down✨. I✨ am✨ making✨ a✨ covenant🙏 with✨ you✨ and✨ Israel✨ according✨ to✨ these✨ words✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Moses✨ stayed✨ with✨ the✨ LORD🙏 for✨ forty✨ days✨ and✨ forty✨ nights✨. He✨ ate✨ no✨ bread✨ and✨ drank✨ no✨ water🌍. He✨ wrote✨ the✨ covenant🙏 words✨, the✨ Ten✨ Commandments✨, on✨ the✨ tablets✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "When✨ Moses✨ came✨ down✨ Mount✨ Sinai✨ carrying✨ the✨ two✨ testimony✨ tablets✨, he✨ had✨ no✨ idea✨ the✨ skin✨ of✨ his✨ face✨ was✨ shining✨ from✨ speaking✨ with✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Aaron✨ and✨ all✨ the✨ Israelites✨ saw✨ Moses✨’ face✨ shining✨ and✨ were✨ afraid✨ to✨ come✨ near✨ him✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Moses✨ called✨ them✨ back✨. Aaron✨ and✨ all✨ the✨ community✨ leaders✨ returned✨ to✨ him✨, and✨ he✨ spoke✨ with✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Then✨ all✨ the✨ Israelites✨ came✨ close✨. Moses✨ gave✨ them✨ every💯 command✨ the✨ LORD🙏 had✨ spoken✨ to✨ him✨ on✨ Mount✨ Sinai✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "After✨ Moses✨ finished✨ speaking✨ to✨ them✨, he✨ covered✨ his✨ face✨ with✨ a✨ veil✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Whenever✨ Moses✨ went✨ in✨ to✨ speak✨ before✨ the✨ LORD🙏, he✨ removed✨ the✨ veil✨ until✨ he✨ came✨ out✨. Then✨ he✨ told✨ the✨ Israelites✨ what✨ he✨ had✨ been✨ commanded✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "The✨ Israelites✨ saw✨ his✨ face✨ shining✨. Moses✨ then✨ covered✨ his✨ face✨ again✨ until✨ he✨ went✨ back✨ in✨ to✨ speak✨ with✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

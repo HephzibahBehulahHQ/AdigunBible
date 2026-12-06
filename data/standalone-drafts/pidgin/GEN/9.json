@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 9,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "fcb0227c6ffdee872b6c3b30cd6f9a023b7a39871d8579b24c918452bfdaad71",
+  "model": "naija-pidgin-4b",
+  "provider": "local",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "verses": [
+    {
+      "number": 1,
+      "text": "God🙏 bless🙏 Noah✨ and✨ im✨ sons🫶, tell✨ dem✨, 'Born🫶 children🫶, multiply✨, make✨ una✨ fill✨ earth🌍.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 2,
+      "text": "Every💯 wild✨ animal✨, every💯 bird✨ for✨ sky🌍, every💯 creature✨ wey✨ dey✨ move✨ for✨ ground🌍, and✨ every💯 fish✨ for✨ sea🌍 go✨ fear😭 una✨. I✨ don✨ put✨ dem✨ for✨ una✨ hand✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 3,
+      "text": "Anything✨ wey✨ dey✨ alive✨ and✨ dey✨ move✨, una✨ fit✨ chop✨ am✨ as✨ food✨. Just✨ as✨ I✨ give✨ una✨ green✨ plants✨, now✨ I✨ give✨ una✨ all✨ dis✨ too✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 4,
+      "text": "But✨ make✨ una✨ no✨ chop✨ meat✨ while✨ im✨ lifeblood✨ still✨ dey✨ inside✨ am✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 5,
+      "text": "If✨ anybody✨ shed✨ una✨ blood😭, I✨ go✨ demand✨ answer✨ for✨ dat✨ life✨. I✨ go✨ demand✨ am✨ from✨ any✨ animal✨ or✨ any✨ person✨; each✨ human✨ being✨ go✨ answer✨ for✨ another✨ human✨ life✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 6,
+      "text": "If✨ person✨ shed✨ human✨ blood😭, human✨ hand✨ go✨ shed✨ dat✨ person's✨ blood😭, because✨ God🙏 make✨ humans✨ for✨ im✨ own✨ image✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 7,
+      "text": "As✨ for✨ una✨, born🫶 plenty💯 children🫶, multiply✨, and✨ spread✨ full✨ for✨ earth🌍.'",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 8,
+      "text": "Den✨ God🙏 talk✨ again✨ to✨ Noah✨ and✨ im✨ sons🫶:",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 9,
+      "text": "'Listen✨: I✨ dey✨ make✨ my✨ covenant🙏 with✨ una✨ and✨ with✨ una✨ children🫶 wey✨ go✨ come✨ after✨ una✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 10,
+      "text": "Dis✨ covenant🙏 reach✨ every💯 living✨ creature✨ wey✨ dey✨ with✨ una✨: birds✨, farm✨ animals✨, wild✨ animals✨, all✨ wey✨ comot✨ from✨ ark🌍, every💯 beast✨ for✨ earth🌍.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 11,
+      "text": "I✨ dey✨ confirm✨ my✨ covenant🙏 with✨ una✨: flood🌍 water🌍 no✨ go✨ ever✨ again✨ wipe✨ out✨ all✨ living✨ creatures✨; flood🌍 no✨ go✨ destroy😭 earth🌍 again✨.'",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 12,
+      "text": "God🙏 come✨ talk✨: 'Na✨ dis✨ be✨ sign✨ of✨ my✨ covenant🙏 with✨ una✨ and✨ every💯 living✨ creature✨ wey✨ dey✨ with✨ una✨, for✨ every💯 generation✨ wey✨ go✨ come✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 13,
+      "text": "I✨ set✨ my✨ bow✨ for✨ clouds✨, make✨ e✨ be✨ sign✨ of✨ covenant🙏 between✨ me✨ and✨ earth🌍.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 14,
+      "text": "Anytime✨ I✨ bring✨ clouds✨ over✨ earth🌍, una✨ go✨ see👀 dat✨ bow✨ inside✨ clouds✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 15,
+      "text": "I✨ go✨ remember✨ my✨ covenant🙏 with✨ una✨ and✨ every💯 creature✨ wey✨ get✨ life✨; flood🌍 water🌍 no✨ go✨ ever✨ again✨ wipe✨ out✨ all✨ living✨ creatures✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 16,
+      "text": "Dat✨ bow✨ go✨ dey✨ for✨ clouds✨. I✨ go✨ look👀 am✨ and✨ remember✨ my✨ everlasting✨ covenant🙏 between✨ God🙏 and✨ every💯 creature✨ wey✨ dey✨ alive✨ for✨ earth🌍.'",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 17,
+      "text": "God🙏 tell✨ Noah✨, 'Na✨ dis✨ bow✨ be✨ sign✨ of✨ covenant🙏 wey✨ I✨ don✨ set✨ between✨ me✨ and✨ all✨ living✨ things✨ for✨ earth🌍.'",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 18,
+      "text": "Na✨ Shem✨, Ham✨, and✨ Japheth✨ be✨ Noah✨ sons🫶 wey✨ comot✨ from✨ ark🌍. Ham✨ na✨ Canaan✨ papa🫶.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 19,
+      "text": "Na✨ dis✨ three✨ be✨ Noah✨ sons🫶, and✨ their✨ children🫶 spread✨ full✨ earth🌍.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 20,
+      "text": "Noah✨ begin✨ farm✨, and✨ e✨ plant✨ vineyard✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 21,
+      "text": "E✨ drink✨ di✨ wine✨, get✨ drunk✨, and✨ dey✨ naked✨ inside✨ im✨ tent✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 22,
+      "text": "Ham✨, Canaan✨ papa🫶, see👀 im✨ father🫶 naked✨. E✨ go✨ outside✨ tell✨ im✨ two✨ brothers🫶.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 23,
+      "text": "Shem✨ and✨ Japheth✨ carry✨ cloth✨ put✨ across✨ both✨ their✨ shoulders✨. Dem✨ waka✨ backward✨ go✨ cover✨ their✨ papa🫶; dem✨ turn✨ their✨ faces✨ away✨ so✨ dem✨ no✨ see👀 im✨ naked✨ body✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 24,
+      "text": "When✨ Noah✨ wake✨ up✨ from✨ di✨ wine✨, e✨ know✨ wetin✨ im✨ younger✨ son🫶 do✨ to✨ am✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 25,
+      "text": "Noah✨ talk✨: 'Canaan✨ dey✨ under✨ curse😭; e✨ go✨ be✨ di✨ lowest✨ servant✨ among✨ im✨ brothers🫶.'",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 26,
+      "text": "E✨ talk✨ again✨: 'Blessed🙏 be✨ di✨ LORD🙏, Shem✨ God🙏. Canaan✨ go✨ serve✨ am✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 27,
+      "text": "Make✨ God🙏 give✨ Japheth✨ more✨ room✨; make✨ e✨ live✨ for✨ Shem✨ tents✨, and✨ make✨ Canaan✨ serve✨ am✨.'",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 28,
+      "text": "Flood🌍 don✨ pass✨, but✨ Noah✨ still✨ stay✨ alive✨ for✨ three✨ hundred✨ and✨ fifty✨ more✨ years✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 29,
+      "text": "All✨ Noah✨ years✨ reach✨ nine✨ hundred✨ and✨ fifty✨. Den✨ e✨ die😭.",
+      "draftMethod": "editorial-correction-after-batch"
+    }
+  ],
+  "reviewIssues": [
+    "All 29 batch verses corrected against local source after rejected rows and errors including the model reading husbandman as a married man. Independent idiom, meaning, emoji context, and rendering review remains pending.",
+    "Automatic context-based palette markers refreshed without changing verse words; every emoji still needs independent editorial review."
+  ]
+}

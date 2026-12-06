@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 3,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "de1fc83ac87d7973978a2f2f716a7fedb3768cac49fd03fd0ce518309071d3bc",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check peace-offering animals, hand placement, blood handling, named fat/organs, tail removal, and ban on eating fat or blood.",
+    "Leviticus 3:9 whole rump/fat-tail identity and 3:11,16 food-of-offering idiom need independent meaning review.",
+    "Check natural Pidgin idiom, fresh reverent Gen Z voice, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "If✨ person✨ bring✨ peace🕊️ offering✨ from✨ cattle✨ herd✨, e✨ fit✨ be✨ male✨ or✨ female✨, but✨ make✨ e✨ no✨ get✨ defect✨ before✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Make✨ e✨ put✨ e✨ hand✨ for✨ di✨ animal✨ head✨, slaughter😭 am✨ for✨ di✨ meeting✨ tent✨ entrance✨, and✨ Aaron✨ sons🫶 wey✨ be✨ priests🙏 go✨ sprinkle✨ e✨ blood😭 round✨ di✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "From✨ di✨ peace🕊️ offering✨, make✨ e✨ present✨ part✨ as✨ fire🔥 offering✨ to✨ di✨ LORD🙏: di✨ fat✨ wey✨ cover✨ di✨ inner✨ parts✨ and✨ all✨ di✨ fat✨ wey✨ dey✨ for✨ dem✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "E✨ go✨ remove✨ di✨ two✨ kidneys✨ with✨ dia✨ fat✨ near✨ di✨ loins✨, and✨ di✨ fatty✨ covering✨ over✨ di✨ liver✨ together✨ with✨ di✨ kidneys✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Aaron✨ sons🫶 go✨ burn🔥 dis✨ for✨ di✨ altar🙏, above✨ di✨ burnt🔥 offering✨ wey✨ dey✨ for✨ di✨ wood✨ on✨ di✨ fire🔥: offering✨ by✨ fire🔥, pleasing✨ aroma✨ to✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "If✨ e✨ peace🕊️ offering✨ to✨ di✨ LORD🙏 na✨ from✨ sheep✨ or✨ goat✨ flock✨, e✨ fit✨ bring✨ male✨ or✨ female✨, but✨ make✨ e✨ no✨ get✨ defect✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "If✨ na✨ lamb✨ e✨ bring✨, make✨ e✨ present✨ am✨ before✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Make✨ e✨ put✨ e✨ hand✨ for✨ di✨ lamb✨ head✨, slaughter😭 am✨ before✨ di✨ meeting✨ tent✨, and✨ Aaron✨ sons🫶 go✨ sprinkle✨ e✨ blood😭 round✨ di✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "From✨ dis✨ peace🕊️ offering✨, e✨ go✨ bring✨ fat✨ as✨ fire🔥 offering✨ to✨ di✨ LORD🙏: di✨ whole💯 fat✨ tail✨ cut✨ close✨ to✨ di✨ backbone✨, di✨ fat✨ wey✨ cover✨ di✨ inner✨ parts✨, and✨ all✨ dia✨ fat✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "E✨ go✨ remove✨ di✨ two✨ kidneys✨ and✨ dia✨ fat✨ near✨ di✨ loins✨, plus✨ di✨ fatty✨ covering✨ over✨ di✨ liver✨ with✨ di✨ kidneys✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Di✨ priest🙏 go✨ burn🔥 am✨ for✨ di✨ altar🙏; na✨ food✨ of✨ di✨ fire🔥 offering✨ to✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "If✨ na✨ goat✨ e✨ bring✨, make✨ e✨ present✨ am✨ before✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "E✨ go✨ put✨ e✨ hand✨ for✨ di✨ goat✨ head✨, slaughter😭 am✨ before✨ di✨ meeting✨ tent✨, and✨ Aaron✨ sons🫶 go✨ sprinkle✨ e✨ blood😭 round✨ di✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "From✨ di✨ goat✨, e✨ go✨ bring✨ fire🔥 offering✨ to✨ di✨ LORD🙏: di✨ fat✨ wey✨ cover✨ di✨ inner✨ parts✨ and✨ all✨ di✨ fat✨ wey✨ dey✨ for✨ dem✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "E✨ go✨ remove✨ di✨ two✨ kidneys✨ with✨ dia✨ fat✨ near✨ di✨ loins✨, plus✨ di✨ fatty✨ covering✨ over✨ di✨ liver✨ with✨ di✨ kidneys✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Di✨ priest🙏 go✨ burn🔥 dem✨ for✨ di✨ altar🙏 as✨ food✨ of✨ di✨ fire🔥 offering✨, pleasing✨ aroma✨. All✨ di✨ fat✨ belong✨ to✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Dis✨ rule✨ go✨ remain✨ for✨ all✨ una✨ generations✨, anywhere✨ una✨ live✨: no✨ eat✨ fat✨ or✨ blood😭.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

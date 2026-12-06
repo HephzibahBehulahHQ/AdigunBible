@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 20,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "0606a995216164721ce4088561584c174132b79d46d54b4a9ddfbd0086c57eda",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify every command’s scope, the third/fourth-generation and thousands clauses, Sabbath work exclusions, murder/kill lexical issue, coveting list, God’s test, and altar details.",
+    "Keep God’s speech authoritative. Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "God🙏 speak✨ all✨ these✨ words✨ to✨ the✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "'I✨ be✨ the✨ LORD🙏 una✨ God🙏. Na✨ me✨ bring✨ una✨ out✨ of✨ Egypt✨, from✨ the✨ house✨ of✨ slavery✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "'Una✨ must✨ no✨ put✨ any✨ other✨ god🙏 before✨ me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "'No✨ carve✨ idol✨ for✨ yourself✨ or✨ make✨ image✨ of✨ anything✨ wey✨ dey✨ up✨ for✨ heaven🌍, down✨ for✨ earth🌍, or✨ inside✨ water🌍 under✨ earth🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "'No✨ bow✨ to✨ those✨ images✨ or✨ serve✨ them✨. I✨, the✨ LORD🙏 una✨ God🙏, demand✨ undivided✨ loyalty✨. For✨ people✨ wey✨ hate✨ me✨, I✨ visit✨ the✨ fathers🫶 wrongdoing✨ on✨ their✨ children🫶 down✨ to✨ third✨ and✨ fourth✨ generation✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "'But✨ to✨ thousands✨ wey✨ love❤️ me✨ and✨ keep✨ my✨ commands✨, I✨ show✨ faithful🙏 mercy✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "'No✨ use✨ the✨ name✨ of✨ the✨ LORD🙏 una✨ God🙏 anyhow✨ or✨ for✨ empty✨ talk✨. The✨ LORD🙏 no✨ go✨ hold✨ person✨ guiltless✨ wey✨ misuse✨ im✨ name✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "'Remember✨ the✨ Sabbath✨ day✨ and✨ keep✨ am✨ holy🕊️.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "'Six✨ days✨ una✨ fit✨ work✨ and✨ finish✨ all✨ una✨ tasks✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "'But✨ day✨ seven✨ na✨ Sabbath✨ for✨ the✨ LORD🙏 una✨ God🙏. Nobody✨ must✨ work✨: not✨ you✨, your✨ son🫶 or✨ daughter🫶, male✨ or✨ female✨ servant✨, your✨ animals✨, or✨ the✨ outsider✨ wey✨ live✨ inside✨ una✨ gates✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "'For✨ six✨ days✨ the✨ LORD🙏 make✨ heaven🌍, earth🌍, sea🌍, and✨ everything💯 inside✨ them✨. E✨ rest🕊️ on✨ day✨ seven✨. Na✨ why✨ e✨ bless🙏 the✨ Sabbath✨ day✨ and✨ make✨ am✨ holy🕊️.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "'Honour✨ your✨ papa🫶 and✨ mama✨, so✨ your✨ days✨ go✨ long✨ for✨ the✨ land🌍 wey✨ the✨ LORD🙏 una✨ God🙏 dey✨ give✨ you✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "'No✨ kill😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "'No✨ commit✨ adultery✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "'No✨ steal✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "'No✨ give✨ false✨ testimony✨ against✨ your✨ neighbour✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "'No✨ covet✨ your✨ neighbour✨ house✨ or✨ im✨ wife🫶, male✨ servant✨, female✨ servant✨, ox✨, donkey✨, or✨ anything✨ else✨ wey✨ belong✨ to✨ am✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "The✨ people✨ see👀 thunder✨ and✨ lightning🔥, hear✨ trumpet✨ blast✨, and✨ see👀 smoke✨ on✨ mountain🌍. Fear😭 make✨ them✨ shift✨ back✨ and✨ stand✨ far✨ away✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Them✨ tell✨ Moses✨: 'You✨ talk✨ to✨ us✨, we✨ go✨ listen✨. But✨ make✨ God🙏 no✨ speak✨ to✨ us✨ directly✨, before✨ we✨ die😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Moses✨ tell✨ them✨: 'No✨ panic✨. God🙏 come✨ test✨ una✨, so✨ reverent✨ fear😭 of✨ am✨ go✨ stay✨ before✨ una✨ and✨ keep✨ una✨ from✨ sin😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "The✨ people✨ remain✨ far✨ away✨, but✨ Moses✨ draw✨ near✨ the✨ thick✨ darkness👀 where✨ God🙏 dey✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "The✨ LORD🙏 tell✨ Moses✨: 'Tell✨ Israel✨ children🫶: Una✨ don✨ see👀 say✨ I✨ speak✨ to✨ una✨ from✨ heaven🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "'No✨ make✨ silver✨ gods🙏 to✨ stand✨ beside✨ me✨, and✨ no✨ make✨ gold✨ gods🙏 for✨ yourselves✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "'Build✨ altar🙏 of✨ earth🌍 for✨ me✨. Offer✨ burnt🔥 offerings✨ and✨ peace🕊️ offerings✨ there✨, with✨ sheep✨ and✨ cattle✨. Wherever✨ I✨ make✨ my✨ name✨ remembered✨, I✨ go✨ come✨ to✨ una✨ and✨ bless🙏 una✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "'If✨ una✨ build✨ altar🙏 of✨ stone✨ for✨ me✨, no✨ use✨ stone✨ wey✨ tool✨ don✨ cut✨. The✨ moment✨ una✨ raise✨ tool✨ on✨ am✨, una✨ defile✨ am✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "'No✨ climb✨ steps✨ go✨ my✨ altar🙏, so✨ una✨ nakedness✨ no✨ go✨ show✨ there✨.'",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 15,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "b3203a55779c40ac2dfb2833ef5dcccde8e44fb77247c2eb122d65661e087541",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check distinct ongoing male discharge, semen emission, menstruation, and prolonged female bleeding cases, including contact, washing, waiting, and offerings.",
+    "Leviticus 15 concerns ritual purity, not moral blame; 15:3 blocked discharge, 15:18 intercourse phrasing, 15:24 blood transfer, and 15:31 tabernacle consequence need sensitive independent meaning review.",
+    "Check Pidgin idiom, fresh reverent Gen Z voice without stigma, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Di✨ LORD🙏 speak✨ to✨ Moses✨ and✨ Aaron✨, say✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Tell✨ Israel✨ people✨: If✨ man✨ get✨ ongoing✨ discharge✨ from✨ e✨ body✨, e✨ ritually✨ unclean✨ because✨ of✨ dat✨ discharge✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Whether✨ di✨ discharge✨ still✨ dey✨ flow✨ or✨ e✨ don✨ block✨ inside✨, e✨ remain✨ ritually✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Any✨ bed✨ wey✨ e✨ lie✨ for✨ become✨ unclean✨; anything✨ wey✨ e✨ sit✨ for✨ become✨ unclean✨ too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Anybody✨ wey✨ touch✨ e✨ bed✨ must✨ wash✨ e✨ clothes✨, bathe✨ with✨ water🌍, and✨ stay✨ unclean✨ till✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Anybody✨ wey✨ sit✨ for✨ something✨ wey✨ di✨ man✨ don✨ sit✨ for✨ must✨ wash✨ e✨ clothes✨, bathe✨, and✨ stay✨ unclean✨ till✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Anybody✨ wey✨ touch✨ di✨ man✨ body✨ must✨ wash✨ e✨ clothes✨, bathe✨, and✨ stay✨ unclean✨ till✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "If✨ di✨ man✨ spit✨ for✨ clean✨ person✨, dat✨ person✨ must✨ wash✨ e✨ clothes✨, bathe✨, and✨ stay✨ unclean✨ till✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Any✨ saddle✨ wey✨ di✨ man✨ ride✨ for✨ become✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Anybody✨ wey✨ touch✨ anything✨ wey✨ dey✨ under✨ am✨ stay✨ unclean✨ till✨ evening✨. If✨ e✨ carry✨ any✨ of✨ dose✨ things✨, e✨ must✨ wash✨ e✨ clothes✨, bathe✨, and✨ stay✨ unclean✨ till✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "If✨ di✨ man✨ touch✨ somebody✨ without✨ first✨ washing✨ e✨ hands✨, dat✨ person✨ must✨ wash✨ e✨ clothes✨, bathe✨, and✨ stay✨ unclean✨ till✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Break✨ any✨ clay✨ pot✨ wey✨ di✨ man✨ touch✨; wash✨ any✨ wooden✨ vessel✨ with✨ water🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "When✨ di✨ discharge✨ stop✨, di✨ man✨ go✨ count✨ seven✨ days✨ for✨ cleansing✨, wash✨ e✨ clothes✨, bathe✨ with✨ fresh✨ running✨ water🌍, and✨ become✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "For✨ day✨ eight✨, e✨ go✨ bring✨ two✨ turtledoves✨ or✨ two✨ young✨ pigeons✨ to✨ di✨ priest🙏 for✨ di✨ meeting✨ tent✨ entrance✨ before✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Di✨ priest🙏 go✨ offer✨ one✨ bird✨ for✨ sin😭 offering✨ and✨ di✨ oda✨ for✨ burnt🔥 offering✨, make✨ atonement✨ for✨ di✨ man✨ before✨ di✨ LORD🙏 because✨ of✨ e✨ discharge✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "If✨ semen✨ come✨ out✨ from✨ man✨, make✨ e✨ wash✨ e✨ whole💯 body✨ with✨ water🌍 and✨ stay✨ unclean✨ till✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Any✨ cloth✨ or✨ leather✨ wey✨ semen✨ touch✨ must✨ be✨ washed✨ with✨ water🌍 and✨ stay✨ unclean✨ till✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "If✨ man✨ and✨ woman✨ have✨ sex✨ and✨ semen✨ come✨ out✨, both✨ of✨ dem✨ must✨ bathe✨ with✨ water🌍 and✨ stay✨ unclean✨ till✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "If✨ woman✨ dey✨ bleed✨ for✨ her✨ monthly✨ period✨, she✨ go✨ stay✨ apart✨ seven✨ days✨. Anybody✨ wey✨ touch✨ her✨ stay✨ unclean✨ till✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Any✨ bed✨ wey✨ she✨ lie✨ for✨ during✨ dat✨ time✨ become✨ unclean✨. Anything✨ wey✨ she✨ sit✨ for✨ become✨ unclean✨ too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Anybody✨ wey✨ touch✨ her✨ bed✨ must✨ wash✨ e✨ clothes✨, bathe✨, and✨ stay✨ unclean✨ till✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Anybody✨ wey✨ touch✨ something✨ wey✨ she✨ don✨ sit✨ for✨ must✨ wash✨ e✨ clothes✨, bathe✨, and✨ stay✨ unclean✨ till✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "If✨ person✨ touch✨ her✨ bed✨ or✨ anything✨ she✨ sit✨ for✨, e✨ stay✨ unclean✨ till✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "If✨ man✨ have✨ sex✨ with✨ her✨ and✨ her✨ menstrual✨ blood😭 touch✨ am✨, e✨ stay✨ unclean✨ seven✨ days✨. Any✨ bed✨ wey✨ e✨ lie✨ for✨ become✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "If✨ woman✨ bleed✨ for✨ many✨ days✨ outside✨ her✨ monthly✨ period✨, or✨ di✨ bleeding✨ continue✨ past✨ dat✨ period✨, she✨ stay✨ ritually✨ unclean✨ for✨ all✨ di✨ days✨ wey✨ e✨ continue✨, just✨ like✨ during✨ her✨ period✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Every💯 bed✨ wey✨ she✨ lie✨ for✨ during✨ dat✨ bleeding✨ become✨ unclean✨ like✨ her✨ period✨ bed✨. Anything✨ wey✨ she✨ sit✨ for✨ become✨ unclean✨ too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Anybody✨ wey✨ touch✨ dose✨ things✨ become✨ unclean✨, must✨ wash✨ e✨ clothes✨, bathe✨ with✨ water🌍, and✨ stay✨ unclean✨ till✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "When✨ di✨ bleeding✨ stop✨, she✨ go✨ count✨ seven✨ days✨; after✨ dat✨ she✨ become✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "For✨ day✨ eight✨, she✨ go✨ bring✨ two✨ turtledoves✨ or✨ two✨ young✨ pigeons✨ to✨ di✨ priest🙏 for✨ di✨ meeting✨ tent✨ entrance✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Di✨ priest🙏 go✨ offer✨ one✨ bird✨ for✨ sin😭 offering✨ and✨ di✨ oda✨ for✨ burnt🔥 offering✨, make✨ atonement✨ for✨ her✨ before✨ di✨ LORD🙏 because✨ of✨ di✨ discharge✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Keep✨ Israel✨ people✨ separate✨ from✨ dia✨ ritual✨ uncleanness✨, so✨ dem✨ no✨ die😭 by✨ making✨ my✨ tabernacle✨ among✨ dem✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Dis✨ na✨ di✨ law✨ for✨ man✨ wey✨ get✨ discharge✨ and✨ man✨ wey✨ semen✨ come✨ out✨ from✨, making✨ am✨ ritually✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "E✨ also✨ cover✨ woman✨ during✨ her✨ period✨, any✨ man✨ or✨ woman✨ with✨ ongoing✨ discharge✨, and✨ man✨ wey✨ sleep✨ with✨ woman✨ wey✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

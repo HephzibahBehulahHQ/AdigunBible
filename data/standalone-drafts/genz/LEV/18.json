@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 18,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "aba9e2394fbefca9c4af4c34a9a4df9f12d71b8cb4f9ffbf275cb8308efaeb80",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check divine speech, Egypt/Canaan contrast, each distinct kinship prohibition, wife-sister timing, menstruation, adultery, Molech, same-sex act, bestiality, land judgment, and cut-off consequence.",
+    "Leviticus 18:7 father/mother nakedness, 18:10 own nakedness idiom, 18:18 rivalry, 18:21 Molech fire rite, and 18:22–23 sensitive wording need independent source/theological review without adding claims about people.",
+    "Check Pidgin idiom, fresh reverent Gen Z voice without mockery, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 spoke✨ to✨ Moses✨. He✨ said✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Tell✨ Israel's✨ people✨: I✨ am✨ the✨ LORD🙏 your✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Do✨ not✨ copy✨ the✨ ways✨ of✨ Egypt✨, where✨ you✨ lived✨, or✨ Canaan✨, where✨ I✨ am✨ taking✨ you✨. Their✨ customs✨ are✨ not✨ your✨ path✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Do✨ what✨ I✨ judge✨ right✨, keep✨ my✨ rules✨, and✨ walk✨ by✨ them✨. I✨ am✨ the✨ LORD🙏 your✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Hold✨ to✨ my✨ laws✨ and✨ judgments✨. The✨ one✨ who✨ lives✨ by✨ them✨ will✨ live✨. I✨ am✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "None✨ of✨ you✨ may✨ approach✨ a✨ close✨ family🫶 member✨ for✨ sexual✨ relations✨. I✨ am✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Do✨ not✨ violate✨ your✨ father🫶 or✨ mother🫶 by✨ exposing✨ her✨ nakedness✨. She✨ is✨ your✨ mother🫶. Her✨ bed✨ is✨ off✨ limits✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Do✨ not✨ have✨ sexual✨ relations✨ with✨ your✨ father's🫶 wife🫶. That✨ dishonors✨ your✨ father🫶 too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Your✨ sister🫶 is✨ off✨ limits✨, whether✨ she✨ is✨ your✨ father's🫶 daughter🫶 or✨ your✨ mother's🫶, born🫶 at✨ home✨ or✨ elsewhere✨. Do✨ not✨ have✨ sexual✨ relations✨ with✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Do✨ not✨ have✨ sexual✨ relations✨ with✨ your✨ son's✨ daughter🫶 or✨ your✨ daughter's🫶 daughter🫶. Their✨ nakedness✨ is✨ bound✨ to✨ your✨ own✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Your✨ father's🫶 daughter🫶 by✨ his✨ wife🫶 is✨ your✨ sister🫶. Do✨ not✨ have✨ sexual✨ relations✨ with✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Do✨ not✨ have✨ sexual✨ relations✨ with✨ your✨ father's🫶 sister🫶. She✨ is✨ his✨ close✨ relative✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Do✨ not✨ have✨ sexual✨ relations✨ with✨ your✨ mother's🫶 sister🫶. She✨ is✨ her✨ close✨ relative✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Your✨ father's🫶 brother🫶? His✨ wife🫶 is✨ your✨ aunt✨. Do✨ not✨ approach✨ her✨ for✨ sex✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Your✨ daughter-in-law🫶 is✨ your✨ son's✨ wife🫶. Do✨ not✨ have✨ sexual✨ relations✨ with✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Do✨ not✨ have✨ sexual✨ relations✨ with✨ your✨ brother's🫶 wife🫶. That✨ dishonors✨ your✨ brother🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Do✨ not✨ have✨ sexual✨ relations✨ with✨ a✨ woman✨ and✨ her✨ daughter🫶. Nor✨ may✨ you✨ take✨ her✨ son's✨ daughter🫶 or✨ daughter's🫶 daughter🫶 for✨ sex✨; they✨ are✨ her✨ close✨ family🫶. It✨ is✨ wickedness😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Do✨ not✨ marry✨ your✨ wife's🫶 sister🫶 as✨ a✨ rival✨ while✨ your✨ wife🫶 is✨ still✨ alive✨, bringing✨ distress✨ by✨ having✨ sexual✨ relations✨ with✨ both✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Do✨ not✨ approach✨ a✨ woman✨ for✨ sexual✨ relations✨ during✨ her✨ monthly✨ bleeding✨, while✨ she✨ is✨ ritually✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Do✨ not✨ have✨ sex✨ with✨ your✨ neighbor's✨ wife🫶 and✨ make✨ yourself✨ unclean✨ with✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Never✨ send✨ your✨ child🫶 through✨ fire🔥 to✨ Molech✨; that✨ profanes✨ the✨ name✨ of✨ your✨ God🙏. I✨ am✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "A✨ man✨ must✨ not✨ have✨ sex✨ with✨ a✨ man✨ as✨ with✨ a✨ woman✨. The✨ act✨ is✨ detestable✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Do✨ not✨ have✨ sex✨ with✨ an✨ animal✨ and✨ make✨ yourself✨ unclean✨. A✨ woman✨ must✨ not✨ present✨ herself✨ to✨ an✨ animal✨ for✨ sex✨ either✨. It✨ is✨ perversion✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Keep✨ clear✨ of✨ every💯 one✨ of✨ these✨ acts✨. They✨ made✨ the✨ nations✨ I✨ am✨ driving✨ out✨ unclean✨; do✨ not✨ become✨ unclean✨ with✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "The✨ land🌍 itself✨ became✨ unclean✨. So✨ I✨ am✨ judging✨ its✨ wrongdoing✨, and✨ the✨ land🌍 is✨ vomiting✨ out✨ its✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Keep✨ my✨ laws✨ and✨ judgments✨. No✨ one✨ among✨ you✨, native✨ born🫶 or✨ foreigner✨ living✨ with✨ you✨, may✨ do✨ these✨ detestable✨ acts✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "The✨ people✨ living✨ in✨ the✨ land🌍 before✨ you✨ did✨ all✨ these✨ things✨ and✨ made✨ the✨ land🌍 unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Do✨ not✨ let✨ the✨ land🌍 vomit✨ you✨ out✨ for✨ making✨ it✨ unclean✨, as✨ it✨ vomited✨ out✨ the✨ nations✨ before✨ you✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Anyone✨ who✨ does✨ any✨ of✨ these✨ detestable✨ acts✨ must✨ be✨ cut✨ off✨ from✨ the✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Keep✨ my✨ command✨. Do✨ not✨ copy✨ the✨ detestable✨ customs✨ of✨ those✨ before✨ you✨ or✨ make✨ yourselves✨ unclean✨ by✨ them✨. I✨ am✨ the✨ LORD🙏 your✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

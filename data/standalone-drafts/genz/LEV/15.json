@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 15,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "b3203a55779c40ac2dfb2833ef5dcccde8e44fb77247c2eb122d65661e087541",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check distinct ongoing male discharge, semen emission, menstruation, and prolonged female bleeding cases, including contact, washing, waiting, and offerings.",
+    "Leviticus 15 concerns ritual purity, not moral blame; 15:3 blocked discharge, 15:18 intercourse phrasing, 15:24 blood transfer, and 15:31 tabernacle consequence need sensitive independent meaning review.",
+    "Check Pidgin idiom, fresh reverent Gen Z voice without stigma, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 spoke✨ to✨ Moses✨ and✨ Aaron✨. He✨ said✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Tell✨ Israel's✨ people✨: a✨ man✨ with✨ an✨ ongoing✨ bodily✨ discharge✨ is✨ ritually✨ unclean✨ because✨ of✨ it✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Whether✨ it✨ keeps✨ flowing✨ or✨ is✨ blocked✨, the✨ discharge✨ leaves✨ him✨ ritually✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Any✨ bed✨ he✨ lies✨ on✨ becomes✨ unclean✨. Anything✨ he✨ sits✨ on✨ becomes✨ unclean✨ too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Touch✨ his✨ bed✨, and✨ you✨ must✨ wash✨ your✨ clothes✨, bathe✨ in✨ water🌍, and✨ stay✨ unclean✨ until✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Sit✨ on✨ something✨ he✨ sat✨ on✨, and✨ the✨ same✨ rule✨ applies✨: wash✨ your✨ clothes✨, bathe✨, and✨ stay✨ unclean✨ until✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Touch✨ his✨ body✨, and✨ you✨ must✨ wash✨ your✨ clothes✨, bathe✨, and✨ stay✨ unclean✨ until✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "If✨ he✨ spits✨ on✨ someone✨ clean✨, that✨ person✨ must✨ wash✨ their✨ clothes✨, bathe✨, and✨ stay✨ unclean✨ until✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Any✨ saddle✨ he✨ rides✨ on✨ becomes✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Touch✨ anything✨ that✨ was✨ under✨ him✨, and✨ you✨ stay✨ unclean✨ until✨ evening✨. Carry✨ it✨, and✨ you✨ must✨ wash✨ your✨ clothes✨, bathe✨, and✨ stay✨ unclean✨ until✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "If✨ he✨ touches✨ someone✨ without✨ first✨ rinsing✨ his✨ hands✨, that✨ person✨ must✨ wash✨ their✨ clothes✨, bathe✨, and✨ stay✨ unclean✨ until✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Break✨ any✨ clay✨ pot✨ he✨ touches✨. Rinse✨ any✨ wooden✨ vessel✨ with✨ water🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "When✨ the✨ discharge✨ stops✨, he✨ counts✨ seven✨ cleansing✨ days✨, washes✨ his✨ clothes✨, and✨ bathes✨ in✨ fresh✨ running✨ water🌍. Then✨ he✨ is✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "On✨ day✨ eight✨ he✨ brings✨ two✨ turtledoves✨ or✨ two✨ young✨ pigeons✨ to✨ the✨ priest🙏 at✨ the✨ meeting✨ tent✨ entrance✨ before✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "The✨ priest🙏 offers✨ one✨ bird✨ as✨ a✨ sin😭 offering✨ and✨ the✨ other✨ as✨ a✨ burnt🔥 offering✨, making✨ atonement✨ for✨ him✨ before✨ the✨ LORD🙏 because✨ of✨ the✨ discharge✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "If✨ semen✨ comes✨ out✨ from✨ a✨ man✨, he✨ washes✨ his✨ whole💯 body✨ in✨ water🌍 and✨ stays✨ unclean✨ until✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Any✨ cloth✨ or✨ leather✨ touched✨ by✨ semen✨ must✨ be✨ washed✨ in✨ water🌍 and✨ stay✨ unclean✨ until✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "If✨ a✨ man✨ and✨ woman✨ have✨ sex✨ and✨ semen✨ comes✨ out✨, both✨ must✨ bathe✨ in✨ water🌍 and✨ stay✨ unclean✨ until✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "If✨ a✨ woman✨ has✨ her✨ monthly✨ bleeding✨, she✨ remains✨ apart✨ for✨ seven✨ days✨. Anyone✨ touching✨ her✨ stays✨ unclean✨ until✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Any✨ bed✨ she✨ lies✨ on✨ during✨ that✨ time✨ becomes✨ unclean✨. Anything✨ she✨ sits✨ on✨ becomes✨ unclean✨ too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Touch✨ her✨ bed✨, and✨ you✨ must✨ wash✨ your✨ clothes✨, bathe✨, and✨ stay✨ unclean✨ until✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Touch✨ something✨ she✨ sat✨ on✨, and✨ you✨ must✨ wash✨ your✨ clothes✨, bathe✨, and✨ stay✨ unclean✨ until✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Even✨ touching✨ her✨ bed✨ or✨ seat🌍 leaves✨ a✨ person✨ unclean✨ until✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "If✨ a✨ man✨ has✨ sex✨ with✨ her✨ and✨ her✨ menstrual✨ blood😭 touches✨ him✨, he✨ stays✨ unclean✨ seven✨ days✨. Every💯 bed✨ he✨ lies✨ on✨ becomes✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "If✨ a✨ woman✨ bleeds✨ for✨ many✨ days✨ outside✨ her✨ monthly✨ period✨, or✨ bleeding✨ lasts✨ beyond✨ it✨, she✨ remains✨ ritually✨ unclean✨ throughout✨ that✨ discharge✨, as✨ during✨ her✨ period✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Every💯 bed✨ she✨ lies✨ on✨ during✨ the✨ bleeding✨ is✨ unclean✨, just✨ as✨ in✨ her✨ period✨. Anything✨ she✨ sits✨ on✨ is✨ unclean✨ too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Touch✨ those✨ things✨, and✨ you✨ become✨ unclean✨. Wash✨ your✨ clothes✨, bathe✨ in✨ water🌍, and✨ stay✨ unclean✨ until✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Once✨ the✨ bleeding✨ stops✨, her✨ seven-day✨ count✨ begins✨. After✨ those✨ days✨, she✨ is✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "On✨ day✨ eight✨ she✨ brings✨ two✨ turtledoves✨ or✨ two✨ young✨ pigeons✨ to✨ the✨ priest🙏 at✨ the✨ meeting✨ tent✨ entrance✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "The✨ priest🙏 offers✨ one✨ as✨ a✨ sin😭 offering✨ and✨ the✨ other✨ as✨ a✨ burnt🔥 offering✨, making✨ atonement✨ for✨ her✨ before✨ the✨ LORD🙏 because✨ of✨ the✨ discharge✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Keep✨ Israel's✨ people✨ separate✨ from✨ their✨ ritual✨ uncleanness✨ so✨ they✨ do✨ not✨ die😭 by✨ defiling✨ my✨ tabernacle✨ among✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "So✨ these✨ are✨ the✨ rules✨: one✨ for✨ a✨ man✨ with✨ an✨ ongoing✨ discharge✨, another✨ for✨ a✨ man✨ whose✨ semen✨ release✨ makes✨ him✨ ritually✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "It✨ also✨ covers✨ a✨ woman✨ during✨ her✨ period✨, a✨ man✨ or✨ woman✨ with✨ an✨ ongoing✨ discharge✨, and✨ a✨ man✨ who✨ sleeps✨ with✨ a✨ woman✨ who✨ is✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

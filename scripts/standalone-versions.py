@@ -17,7 +17,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import zipfile
-from collections import defaultdict
+from collections import Counter, defaultdict
 from difflib import SequenceMatcher
 from pathlib import Path
 
@@ -36,6 +36,15 @@ CANONICAL_BOOKS = (
 CANONICAL_INDEX = {book: index for index, book in enumerate(CANONICAL_BOOKS)}
 PALETTE = ('❤️', '🙏', '✨', '🔥', '🫶', '🌍', '😭', '👀', '💯', '🕊️')
 WORD = re.compile(r"[^\W_]+(?:['’\-][^\W_]+)*", re.UNICODE)
+ARCHAIC_SOURCE_SYNTAX = re.compile(
+    r'\b(?:thou|thee|thine|shalt|hath|doth|thereof|wherewith|foursquare)\b|\bround about\b',
+    re.IGNORECASE,
+)
+PIDGIN_SOURCE_SYNTAX = re.compile(
+    r'^And you go\b|\bgo you\b|'
+    r'\b(?:length|breadth|height|horns|crown) of am\b',
+    re.IGNORECASE,
+)
 LINE = re.compile(r'^(.+?) (\d+):(\d+) --> (.+)$')
 ENTRY = re.compile(r'^bible/(.+)/Chapter (\d+)\.txt$')
 DAY_MARKER = re.compile(r'^And the evening and the morning were the (first|second|third|fourth|fifth|sixth) day\.$')
@@ -119,18 +128,37 @@ def emojify_draft(text):
         value = word.casefold()
         if value.startswith(('god', 'lord', 'jesus', 'christ', 'olúwa')):
             return '🙏'
-        if value.startswith(('spirit', 'holy', 'breath')):
+        if value.startswith(('bless', 'pray', 'worship', 'altar', 'covenant', 'faith',
+                             'sacred', 'promis', 'priest', 'temple')):
+            return '🙏'
+        if value.startswith(('spirit', 'holy', 'breath', 'dove', 'peace', 'rest')):
             return '🕊️'
-        if value.startswith(('earth', 'heaven', 'sky', 'water', 'land', 'sea')):
+        if value.startswith(('earth', 'heaven', 'sky', 'water', 'land', 'sea', 'river',
+                             'mountain', 'country', 'city', 'world', 'garden', 'plain',
+                             'field', 'ground', 'ark', 'flood', 'livestock')):
             return '🌍'
-        if value.startswith(('light', 'fire', 'sun', 'star')):
+        if value.startswith(('light', 'fire', 'sun', 'star', 'burn', 'flame', 'heat')):
             return '🔥'
-        if value.startswith(('dark', 'see', 'look', 'eye')):
+        if value.startswith(('dark', 'see', 'look', 'eye', 'watch', 'behold', 'notice',
+                             'glance', 'sight')):
             return '👀'
-        if value.startswith(('love', 'heart', 'friend', 'family')):
+        if value.startswith(('love', 'heart', 'friend', 'kindness')):
             return '❤️'
-        if value.startswith(('death', 'die', 'weep', 'cry', 'sorrow')):
+        if value.startswith(('family', 'father', 'mother', 'brother', 'sister', 'wife',
+                             'husband', 'child', 'daughter', 'parent', 'papa', 'pikin')):
+            return '🫶'
+        if value in ('son', 'sons', 'born', 'birth', 'kin'):
+            return '🫶'
+        if value.startswith(('death', 'die', 'weep', 'cry', 'sorrow', 'kill', 'murder',
+                             'curse', 'plague', 'famine', 'wicked', 'evil', 'blood',
+                             'fear', 'dread', 'trouble', 'fight', 'strife', 'destroy',
+                             'attack', 'battle', 'captive', 'slaughter', 'wound')):
             return '😭'
+        if value in ('sin', 'sins', 'sinned', 'sinner', 'sinners', 'war', 'wars'):
+            return '😭'
+        if value.startswith(('great', 'mighty', 'strong', 'plenty', 'forever',
+                             'every', 'whole', 'sure', 'truth', 'power', 'abundant')):
+            return '💯'
         return '✨'
 
     return WORD.sub(lambda match: match.group() if text[match.end():].startswith(PALETTE)
@@ -161,13 +189,124 @@ def pidgin_genealogy_template(original):
     return emojify_draft('; '.join(f'{parent} na {child} papa' for parent, child in pairs) + '.')
 
 
-def prompt_for(mode):
+def genesis_five_age(phrase):
+    """Read the limited English number forms used in Genesis 5 and 11."""
+    units = {'a': 1, 'an': 1, 'one': 1, 'two': 2, 'three': 3, 'four': 4,
+             'five': 5, 'six': 6, 'seven': 7, 'eight': 8, 'nine': 9,
+             'ten': 10, 'eleven': 11, 'twelve': 12, 'thirteen': 13,
+             'fourteen': 14, 'fifteen': 15, 'sixteen': 16, 'seventeen': 17,
+             'eighteen': 18, 'nineteen': 19}
+    tens = {'twenty': 20, 'thirty': 30, 'forty': 40, 'fifty': 50,
+            'sixty': 60, 'seventy': 70, 'eighty': 80, 'ninety': 90}
+    words = [word for word in phrase.split() if word != 'and']
+    if not words:
+        return None
+    if (len(words) == 2 and words[0] in units and 0 < units[words[0]] < 10
+            and words[1] in tens):
+        return units[words[0]] + tens[words[1]]
+    result = 0
+    if 'hundred' in words:
+        if words.index('hundred') != 1 or words[0] not in units or units[words[0]] > 9:
+            return None
+        result = 100 * units[words[0]]
+        words = words[2:]
+    if words and words[0] in tens:
+        result += tens[words.pop(0)]
+    if words and words[0] in units and words[0] not in ('a', 'an'):
+        result += units[words.pop(0)]
+    return result if not words and 0 < result < 1000 else None
+
+
+def pidgin_genesis_five_template(original):
+    """Draft exact repeated Genesis 5 and 11 age/parentage sentence forms."""
+    name = r'[A-Z][a-z]+'
+    years = r'[a-z ]+'
+    born = re.fullmatch(
+        rf'And (?P<father>{name}) lived (?P<age>{years}) years,? and (?:he )?begat (?P<child>{name}|a son)[:.]',
+        original)
+    if born and (age := genesis_five_age(born['age'])) is not None:
+        ending = (f"e become {born['child']} papa" if born['child'] != 'a son'
+                  else 'e get one son')
+        return emojify_draft(f"{born['father']} live {age} years before {ending}.")
+    after = re.fullmatch(
+        rf'And (?P<father>{name}) lived after he begat (?P<child>{name}) (?P<age>{years}) years, and begat sons and daughters[:.]',
+        original)
+    if not after:
+        after = re.fullmatch(
+            rf'And the days of (?P<father>{name}) after he had begotten (?P<child>{name}) were (?P<age>{years}) years: and he begat sons and daughters:',
+            original)
+    if after and (age := genesis_five_age(after['age'])) is not None:
+        return emojify_draft(f"After {after['father']} become {after['child']} papa, e still live {age} years and get sons and daughters.")
+    lifetime = re.fullmatch(
+        rf'And all the days (?:of (?P<father>{name})|that (?P<other>{name}) lived) were (?P<age>{years}) years:(?P<death> and he died\.)?',
+        original)
+    if lifetime and (age := genesis_five_age(lifetime['age'])) is not None:
+        father = lifetime['father'] or lifetime['other']
+        plain = (f'{father} live {age} years altogether, den e die.' if lifetime['death']
+                 else f'Na {age} years {father} live altogether.')
+        return emojify_draft(plain)
+    walked = re.fullmatch(
+        rf'And Enoch walked with God after he begat Methuselah (?P<age>{years}) years, and begat sons and daughters:',
+        original)
+    if walked and (age := genesis_five_age(walked['age'])) is not None:
+        return emojify_draft(f'After Enoch become Methuselah papa, e still walk with God for {age} years and get sons and daughters.')
+    noah = re.fullmatch(
+        rf'And Noah was (?P<age>{years}) years old: and Noah begat Shem, Ham, and Japheth\.',
+        original)
+    if noah and (age := genesis_five_age(noah['age'])) is not None:
+        return emojify_draft(f'Noah reach {age} years old; e become Shem, Ham, and Japheth papa.')
+    return None
+
+
+def genz_genesis_five_template(original):
+    """Keep Genesis 5 and 11 repeated genealogy facts in a modern draft."""
+    name = r'[A-Z][a-z]+'
+    years = r'[a-z ]+'
+    born = re.fullmatch(
+        rf'And (?P<father>{name}) lived (?P<age>{years}) years,? and (?:he )?begat (?P<child>{name}|a son)[:.]',
+        original)
+    if born and (age := genesis_five_age(born['age'])) is not None:
+        detail = (f"{born['child']} was born—his son" if born['child'] != 'a son'
+                  else 'he became the father of a son')
+        return emojify_draft(f"{born['father']} hit {age}, and {detail}.")
+    after = re.fullmatch(
+        rf'And (?P<father>{name}) lived after he begat (?P<child>{name}) (?P<age>{years}) years, and begat sons and daughters[:.]',
+        original)
+    if not after:
+        after = re.fullmatch(
+            rf'And the days of (?P<father>{name}) after he had begotten (?P<child>{name}) were (?P<age>{years}) years: and he begat sons and daughters:',
+            original)
+    if after and (age := genesis_five_age(after['age'])) is not None:
+        return emojify_draft(f"After {after['child']} was born, {after['father']} kept living for {age} more years, with other sons and daughters joining the family.")
+    lifetime = re.fullmatch(
+        rf'And all the days (?:of (?P<father>{name})|that (?P<other>{name}) lived) were (?P<age>{years}) years:(?P<death> and he died\.)?',
+        original)
+    if lifetime and (age := genesis_five_age(lifetime['age'])) is not None:
+        father = lifetime['father'] or lifetime['other']
+        ending = ' Then he died.' if lifetime['death'] else ''
+        return emojify_draft(f"All told, {father}'s years added up to {age}.{ending}")
+    walked = re.fullmatch(
+        rf'And Enoch walked with God after he begat Methuselah (?P<age>{years}) years, and begat sons and daughters:',
+        original)
+    if walked and (age := genesis_five_age(walked['age'])) is not None:
+        return emojify_draft(f'After Methuselah was born, Enoch kept walking with God for {age} years; other sons and daughters were born too.')
+    noah = re.fullmatch(
+        rf'And Noah was (?P<age>{years}) years old: and Noah begat Shem, Ham, and Japheth\.',
+        original)
+    if noah and (age := genesis_five_age(noah['age'])) is not None:
+        return emojify_draft(f'Noah hit {age}; he became the father of Shem, Ham, and Japheth.')
+    return None
+
+
+def prompt_for(mode, automatic_emojis=False):
+    emoji_instruction = ('Return plain verse text; the caller adds provisional emojis for editorial review.'
+                         if automatic_emojis else
+                         'Pair every word with one fitting emoji from ❤️ 🙏 ✨ 🔥 🫶 🌍 😭 👀 💯 🕊️.')
     common = ('Preserve every claim, negation, condition, name, speaker, command, promise, image, '
               'and verse boundary. Do not invent speech, events, or commentary. '
               'Use the provided source verses for meaning only; do not copy any existing Pidgin Bible '
               'or another Gen Z Bible edition. Return JSON: {"verses":[{"number":1,"text":"..."}]}. '
-              'Keep exactly the input verse numbers and order. Pair every word with one fitting emoji '
-              'from ❤️ 🙏 ✨ 🔥 🫶 🌍 😭 👀 💯 🕊️.')
+              'Keep exactly the input verse numbers and order. ' + emoji_instruction)
     if mode == 'pidgin':
         return ('Write fresh, idiomatic Nigerian Pidgin English Scripture for a standalone reading view. '
                 'Use natural Pidgin grammar and vocabulary throughout each whole verse, not English '
@@ -187,9 +326,13 @@ def validate_rows(rows, wanted, originals, mode):
         if not isinstance(text, str) or not text.strip() or len(text) > 4000:
             raise ValueError(f'Empty or oversized generated verse {number}')
         text = text.strip()
+        if '{' in text or '}' in text:
+            raise ValueError(f'JSON fragment in generated verse {number}')
         plain = text
         for emoji in PALETTE:
             plain = plain.replace(emoji, '')
+        if ARCHAIC_SOURCE_SYNTAX.search(plain) or (mode == 'pidgin' and PIDGIN_SOURCE_SYNTAX.search(plain)):
+            raise ValueError(f'Source-like syntax in generated verse {number}')
         if plain.casefold() == originals[number].casefold():
             raise ValueError(f'Source text copied at verse {number}')
         if SequenceMatcher(None, plain.casefold(), originals[number].casefold()).ratio() >= 0.88:
@@ -199,6 +342,10 @@ def validate_rows(rows, wanted, originals, mode):
         words = list(WORD.finditer(text))
         if not words or any(not text[match.end():].startswith(PALETTE) for match in words):
             raise ValueError(f'Word-level emoji coverage failed at verse {number}')
+        tokens = [match.group().casefold() for match in words]
+        repeated_phrases = Counter(zip(tokens, tokens[1:], tokens[2:]))
+        if repeated_phrases and max(repeated_phrases.values()) >= 8:
+            raise ValueError(f'Repetitive output loop at verse {number}')
         if re.search(r'[\u0590-\u05ff\u0600-\u06ff]', text):
             raise ValueError(f'Unexpected foreign script in standalone verse {number}')
         cleaned.append({'number': number, 'text': text})
@@ -272,7 +419,8 @@ def run_local(url, model, mode, number, original, feedback='', previous='', foll
         raise ValueError('Local model URL must use loopback HTTP')
     if mode == 'pidgin':
         instruction = ('You are a fluent Nigerian Pidgin Bible editor. Preserve Scripture meaning, '
-                       'speaker, negations, and every action. Use natural Pidgin grammar throughout, '
+                       'speaker, negations, every action, and every number. Never borrow a fact from '
+                       'a neighboring verse. Use natural Pidgin grammar throughout, '
                        'including quoted speech. Rewrite formal English phrases; for example, '
                        '"the evening came" becomes "evening come". For a long source verse, '
                        'use several short Pidgin clauses in the same verse, keeping every claim. '
@@ -286,6 +434,8 @@ def run_local(url, model, mode, number, original, feedback='', previous='', foll
                        'contain only the source speaker’s actual claims; never add slang, addresses, '
                        'interjections, or extra commands inside a quotation. God’s speech stays authoritative. '
                        'Render death as death, not as “done” or “game over”. Preserve serious emotion. '
+                       'For a father who begat a child, say he became the father; never imply he gave birth. '
+                       'Do not use sexualized slang such as “hot” for beauty, or borrow facts from adjacent verses. '
                        'Use vivid contemporary Gen Z rhythm outside quotations, without filler or jokes. '
                        'Use English only, never Nigerian Pidgin or wording from another edition. '
                        'Return the verse without a label or explanation.')
@@ -322,6 +472,31 @@ def run_local(url, model, mode, number, original, feedback='', previous='', foll
     return {'number': number, 'text': emojify_draft(output)}
 
 
+def run_local_batch(url, model, mode, verses):
+    parsed = urllib.parse.urlparse(url)
+    if parsed.scheme != 'http' or parsed.hostname not in ('127.0.0.1', 'localhost'):
+        raise ValueError('Local model URL must use loopback HTTP')
+    body = json.dumps({
+        'model': model,
+        'messages': [
+            {'role': 'system', 'content': prompt_for(mode, automatic_emojis=True)},
+            {'role': 'user', 'content': json.dumps(verses, ensure_ascii=False)},
+        ],
+        'max_tokens': 3600,
+        'temperature': 0.2,
+        'response_format': {'type': 'json_object'},
+        'chat_template_kwargs': {'enable_thinking': False},
+    }).encode('utf-8')
+    request = urllib.request.Request(url, data=body, headers={'Content-Type': 'application/json'})
+    with urllib.request.urlopen(request, timeout=360) as response:
+        payload = json.load(response)
+    rows = parse_model_output(payload['choices'][0]['message']['content'])
+    if not isinstance(rows, list) or any(not isinstance(row, dict) or
+                                         not isinstance(row.get('text'), str) for row in rows):
+        raise ValueError('Local model returned malformed batch verses')
+    return [{'number': row.get('number'), 'text': emojify_draft(row['text'])} for row in rows]
+
+
 def save_draft(path, document):
     path.parent.mkdir(parents=True, exist_ok=True)
     pending = path.with_suffix('.json.tmp')
@@ -355,8 +530,6 @@ def main(argv=None):
         args.chunk_size = 1 if args.provider == 'local' else 6
     if args.max_requests < 1 or not 1 <= args.chunk_size <= 8:
         parser.error('max-requests must be positive and chunk-size must be 1..8')
-    if args.provider == 'local' and args.chunk_size != 1:
-        parser.error('local drafting requires one verse per request')
     if args.provider != 'local' and args.continue_on_error:
         parser.error('--continue-on-error requires the local provider')
     if args.retry_failed and not args.continue_on_error:
@@ -432,20 +605,107 @@ def main(argv=None):
         completed = [row['number'] for row in existing]
         missing = [number for number in sorted(originals) if number not in completed and
                    (not args.continue_on_error or args.retry_failed or str(number) not in failed)]
+        if args.provider == 'local':
+            templated = []
+            for number in missing:
+                original = originals[number]
+                day = pidgin_day_marker(original) if args.mode == 'pidgin' else None
+                genealogy = pidgin_genealogy_template(original) if args.mode == 'pidgin' else None
+                genesis = ((pidgin_genesis_five_template if args.mode == 'pidgin'
+                            else genz_genesis_five_template)(original)
+                           if book == 'GEN' and chapter in (5, 11) else None)
+                template = day or genealogy or genesis
+                if template:
+                    row = validate_rows([{'number': number, 'text': template}],
+                                        [number], originals, args.mode)[0]
+                    row['draftMethod'] = ('day-marker-template' if day else
+                                          'genealogy-template' if genealogy else
+                                          'genesis-five-template' if chapter == 5 else
+                                          'genesis-eleven-template')
+                    document['verses'].append(row)
+                    failed.pop(str(number), None)
+                    templated.append(number)
+            if templated:
+                document['verses'].sort(key=lambda row: row['number'])
+                if failed:
+                    document['failedVerses'] = failed
+                else:
+                    document.pop('failedVerses', None)
+                save_draft(path, document)
+                templated_set = set(templated)
+                missing = [number for number in missing if number not in templated_set]
         for offset in range(0, len(missing), args.chunk_size):
             batch = missing[offset:offset + args.chunk_size]
             payload = [{'number': number, 'text': originals[number]} for number in batch]
+            if args.provider == 'local' and len(batch) > 1:
+                if requests >= args.max_requests:
+                    print(json.dumps({'requests_used': requests, 'next': f'{book} {chapter}:{batch[0]}',
+                                      'status': 'request cap reached'}))
+                    return 0
+                model_payload = [{'number': number,
+                                  'text': mix_sources.get((book, chapter, number), originals[number])}
+                                 for number in batch]
+                try:
+                    requests += 1
+                    generated = run_local_batch(args.local_url, model, args.mode, model_payload)
+                    if [row.get('number') for row in generated] != batch:
+                        raise ValueError('Model changed the verse numbers or order')
+                except (ValueError, KeyError) as error:
+                    if not args.continue_on_error:
+                        raise ValueError(f'Local batch failed {book} {chapter}:{batch[0]}–{batch[-1]}: {error}') from error
+                    for number in batch:
+                        failed[str(number)] = str(error)
+                    document['failedVerses'] = failed
+                    save_draft(path, document)
+                    print(json.dumps({'book': book, 'chapter': chapter, 'verses': batch,
+                                      'status': 'rejected batch', 'reason': str(error)}))
+                    continue
+                cleaned, rejected_batch = [], {}
+                for row in generated:
+                    number = row['number']
+                    try:
+                        candidate = validate_rows([row], [number], originals, args.mode)[0]
+                        model_input = mix_sources.get((book, chapter, number))
+                        if model_input is not None:
+                            reject_copied_mix(candidate, model_input)
+                            candidate['draftInput'] = 'reader-mix-glossed'
+                            candidate['draftInputSha256'] = hashlib.sha256(model_input.encode('utf-8')).hexdigest()
+                        candidate['draftMethod'] = 'local-batch-pending-review'
+                        cleaned.append(candidate)
+                        failed.pop(str(number), None)
+                    except ValueError as error:
+                        if not args.continue_on_error:
+                            raise ValueError(f'Local batch failed {book} {chapter}:{number}: {error}') from error
+                        failed[str(number)] = str(error)
+                        rejected_batch[number] = str(error)
+                if failed:
+                    document['failedVerses'] = failed
+                else:
+                    document.pop('failedVerses', None)
+                document['verses'].extend(cleaned)
+                document['verses'].sort(key=lambda row: row['number'])
+                save_draft(path, document)
+                if rejected_batch:
+                    print(json.dumps({'book': book, 'chapter': chapter,
+                                      'status': 'rejected batch rows', 'verses': rejected_batch}))
+                continue
             day_template = (pidgin_day_marker(originals[batch[0]])
                             if args.provider == 'local' and args.mode == 'pidgin' else None)
             genealogy_template = (pidgin_genealogy_template(originals[batch[0]])
                                   if args.provider == 'local' and args.mode == 'pidgin' else None)
-            template = day_template or genealogy_template
+            genesis_five_template = (
+                (pidgin_genesis_five_template if args.mode == 'pidgin'
+                 else genz_genesis_five_template)(originals[batch[0]])
+                if args.provider == 'local' and book == 'GEN' and chapter in (5, 11) else None)
+            template = day_template or genealogy_template or genesis_five_template
             if args.provider == 'local':
                 number = batch[0]
                 model_input = mix_sources.get((book, chapter, number), originals[number])
                 if template:
                     cleaned = validate_rows([{'number': number, 'text': template}], batch, originals, args.mode)
-                    cleaned[0]['draftMethod'] = ('day-marker-template' if day_template else 'genealogy-template')
+                    cleaned[0]['draftMethod'] = ('day-marker-template' if day_template else
+                                                 'genealogy-template' if genealogy_template else
+                                                 'genesis-five-template')
                 else:
                     feedback = ''
                     for attempt in range(3):

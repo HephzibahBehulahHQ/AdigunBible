@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 32,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "29c9686981101ddb8e8fd41f12b8b1077327d3189e8be98c2bc9b857ba75c72b",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Verify Aaron’s making the calf and later account, all calf and offering details, Moses’ intercession and covenant appeal, tablet destruction, Levite violence and its number, Moses’ book plea, and the final plague.",
+    "Exodus 32:4 casting/carving sequence, 32:14 divine relenting, 32:25 naked/unrestrained, 32:27 the command’s speaker and scope, and 32:29 consecration/blessing need independent original-language and theological review.",
+    "Keep divine speech and the three-thousand deaths serious; check Pidgin idiom, original Gen Z voice, emoji context, complete meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ people✨ saw✨ that✨ Moses✨ was✨ taking✨ a✨ long✨ time✨ to✨ come✨ down✨ the✨ mountain🌍, so✨ they✨ crowded✨ around✨ Aaron✨. \"Get✨ up✨,\" they✨ said✨. \"Make✨ gods🙏 to✨ lead✨ us✨. That✨ Moses✨ who✨ brought✨ us✨ out✨ of✨ Egypt✨? We✨ have✨ no✨ idea✨ what✨ happened✨ to✨ him✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Aaron✨ told✨ them✨, \"Take✨ the✨ gold✨ earrings✨ off✨ your✨ wives✨, sons🫶, and✨ daughters🫶, and✨ bring✨ them✨ to✨ me✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "So✨ the✨ people✨ pulled✨ off✨ the✨ gold✨ earrings✨ they✨ were✨ wearing✨ and✨ brought✨ them✨ to✨ Aaron✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Aaron✨ took✨ their✨ gold✨, cast✨ it✨ into✨ the✨ shape✨ of✨ a✨ calf✨, and✨ worked✨ it✨ with✨ a✨ tool✨. Then✨ the✨ people✨ said✨, \"Israel✨, these✨ are✨ your✨ gods🙏 who✨ brought✨ you✨ out✨ of✨ Egypt✨!\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "When✨ Aaron✨ saw✨ the✨ calf✨, he✨ built✨ an✨ altar🙏 in✨ front✨ of✨ it✨ and✨ announced✨, \"Tomorrow✨ we✨ are✨ holding✨ a✨ feast✨ to✨ the✨ LORD🙏.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Early✨ the✨ next✨ morning✨ they✨ brought✨ burnt🔥 offerings✨ and✨ peace🕊️ offerings✨. Then✨ the✨ people✨ sat✨ down✨ to✨ eat✨ and✨ drink✨ before✨ getting✨ up✨ to✨ play✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "The✨ LORD🙏 told✨ Moses✨, \"Go✨ down✨. Your✨ people✨, whom✨ you✨ brought✨ out✨ of✨ Egypt✨, have✨ corrupted✨ themselves✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "They✨ have✨ abandoned✨ my✨ command✨ so✨ fast✨. They✨ made✨ a✨ metal✨ calf✨, bowed✨ to✨ it✨, sacrificed✨ to✨ it✨, and✨ said✨, ‘Israel✨, these✨ are✨ your✨ gods🙏 who✨ brought✨ you✨ out✨ of✨ Egypt✨.’",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "I✨ have✨ seen👀 these✨ people✨. They✨ are✨ stubborn✨ to✨ the✨ core✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Now✨ leave✨ me✨ alone✨. My✨ anger✨ will✨ burn🔥 against✨ them✨ until✨ I✨ destroy😭 them✨; then✨ I✨ will✨ make✨ a✨ great💯 nation✨ from✨ you✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "But✨ Moses✨ pleaded✨ with✨ the✨ LORD🙏 his✨ God🙏: \"LORD🙏, why✨ is✨ your✨ anger✨ burning🔥 against✨ your✨ own✨ people✨? You✨ brought✨ them✨ out✨ of✨ Egypt✨ with✨ great💯 power💯 and✨ a✨ mighty💯 hand✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Why✨ let✨ the✨ Egyptians✨ say✨ you✨ led✨ them✨ out✨ with✨ evil😭 plans✨, only✨ to✨ kill😭 them✨ in✨ the✨ mountains🌍 and✨ wipe✨ them✨ off✨ the✨ earth🌍? Turn✨ from✨ your✨ fierce✨ anger✨; do✨ not✨ bring✨ this✨ disaster✨ on✨ your✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Remember✨ your✨ servants✨ Abraham✨, Isaac✨, and✨ Israel✨. You✨ swore✨ by✨ your✨ own✨ self✨ to✨ make✨ their✨ descendants✨ as✨ many✨ as✨ the✨ stars🔥 in✨ heaven🌍, give✨ them✨ all✨ the✨ land🌍 you✨ promised🙏, and✨ let✨ them✨ inherit✨ it✨ forever💯.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "So✨ the✨ LORD🙏 held✨ back✨ the✨ disaster✨ he✨ had✨ said✨ he✨ would✨ bring✨ on✨ his✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Moses✨ turned✨ and✨ came✨ down✨ the✨ mountain🌍 carrying✨ the✨ two✨ testimony✨ tablets✨. Both✨ sides✨ of✨ the✨ tablets✨ were✨ covered✨ in✨ writing✨, front✨ and✨ back✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "God🙏 himself✨ had✨ made✨ the✨ tablets✨, and✨ God🙏 himself✨ had✨ engraved✨ the✨ words✨ on✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Joshua✨ heard✨ the✨ people✨ shouting✨ in✨ the✨ camp✨ and✨ told✨ Moses✨, \"It✨ sounds✨ like✨ a✨ battle😭 down✨ there✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Moses✨ said✨, \"Those✨ are✨ not✨ victory✨ shouts✨ or✨ cries✨ of✨ defeat✨. What✨ I✨ hear✨ is✨ singing✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "As✨ soon✨ as✨ Moses✨ reached✨ the✨ camp✨ and✨ saw✨ the✨ calf✨ and✨ the✨ dancing✨, anger✨ surged✨ through✨ him✨. He✨ threw✨ the✨ tablets✨ from✨ his✨ hands✨ and✨ shattered✨ them✨ at✨ the✨ foot✨ of✨ the✨ mountain🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "He✨ took✨ the✨ calf✨ they✨ had✨ made✨, burned🔥 it✨, ground🌍 it✨ into✨ powder✨, scattered✨ the✨ powder✨ over✨ water🌍, and✨ made✨ the✨ Israelites✨ drink✨ it✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Moses✨ asked✨ Aaron✨, \"What✨ did✨ these✨ people✨ do✨ to✨ you✨ that✨ you✨ brought✨ such✨ a✨ terrible✨ sin😭 on✨ them✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Aaron✨ answered✨, \"My✨ lord🙏, please✨ do✨ not✨ be✨ angry✨. You✨ know✨ how✨ ready✨ these✨ people✨ are✨ for✨ trouble😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "They✨ told✨ me✨, ‘Make✨ gods🙏 to✨ lead✨ us✨. That✨ Moses✨ who✨ brought✨ us✨ out✨ of✨ Egypt✨? We✨ do✨ not✨ know✨ what✨ happened✨ to✨ him✨.’",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "So✨ I✨ said✨, ‘Anyone✨ with✨ gold✨, take✨ it✨ off✨.’ They✨ handed✨ me✨ the✨ gold✨, I✨ threw✨ it✨ into✨ the✨ fire🔥, and✨ out✨ came✨ this✨ calf✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Moses✨ saw✨ that✨ the✨ people✨ were✨ out✨ of✨ control✨ and✨ exposed✨ to✨ shame✨ before✨ their✨ enemies✨ because✨ Aaron✨ had✨ let✨ them✨ run✨ wild✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "He✨ stood✨ at✨ the✨ camp✨ entrance✨ and✨ called✨, \"Who✨ is✨ on✨ the✨ LORD’s🙏 side✨? Come✨ to✨ me✨!\" All✨ the✨ sons🫶 of✨ Levi✨ gathered✨ around✨ him✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Moses✨ told✨ them✨, \"This✨ is✨ what✨ the✨ LORD🙏, Israel’s✨ God🙏, says✨: each✨ man✨ strap✨ on✨ his✨ sword✨, move✨ through✨ the✨ camp✨ from✨ gate✨ to✨ gate✨, and✨ kill😭 his✨ brother🫶, friend❤️, and✨ neighbour✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "The✨ Levites✨ did✨ as✨ Moses✨ said✨. About✨ three✨ thousand✨ men✨ died😭 that✨ day✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Moses✨ had✨ told✨ them✨, \"Set✨ yourselves✨ apart✨ for✨ the✨ LORD🙏 today✨, even✨ against✨ your✨ sons🫶 and✨ brothers🫶. May✨ he✨ give✨ you✨ a✨ blessing🙏 today✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "The✨ next✨ day✨ Moses✨ told✨ the✨ people✨, \"You✨ have✨ committed✨ a✨ huge✨ sin😭. I✨ am✨ going✨ back✨ up✨ to✨ the✨ LORD🙏; perhaps✨ I✨ can✨ make✨ atonement✨ for✨ your✨ sin😭.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Moses✨ returned✨ to✨ the✨ LORD🙏 and✨ said✨, \"Oh✨, these✨ people✨ have✨ committed✨ a✨ terrible✨ sin😭. They✨ made✨ gods🙏 out✨ of✨ gold✨ for✨ themselves✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Now✨, if✨ you✨ will✨ forgive✨ their✨ sin😭... But✨ if✨ you✨ will✨ not✨, please✨ erase✨ my✨ name✨ from✨ the✨ book✨ you✨ have✨ written✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "The✨ LORD🙏 answered✨ Moses✨, \"Whoever✨ has✨ sinned😭 against✨ me✨ is✨ the✨ one✨ I✨ will✨ erase✨ from✨ my✨ book✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Now✨ lead✨ the✨ people✨ to✨ the✨ place✨ I✨ told✨ you✨ about✨. My✨ Angel✨ will✨ go✨ ahead✨ of✨ you✨. But✨ when✨ the✨ time✨ comes✨, I✨ will✨ punish✨ them✨ for✨ their✨ sin😭.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "The✨ LORD🙏 struck✨ the✨ people✨ with✨ a✨ plague😭 because✨ of✨ the✨ calf✨ they✨ had✨ made✨, the✨ one✨ Aaron✨ had✨ formed✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 1,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "53f80efe343a697fd59a4286c7458a3cc26c64b2089348ceb3eac18af64c18f4",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify names, seventy-person count, the new king’s speech and political claims, oppression and city names, midwife dialogue, God’s response, and Pharaoh’s orders.",
+    "Treat the infanticide threat with full gravity. Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "These✨ are✨ the✨ names✨ of✨ Israel's✨ sons🫶 who✨ came✨ into✨ Egypt✨ with✨ Jacob✨, each✨ bringing✨ his✨ household✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Reuben✨, Simeon✨, Levi✨, and✨ Judah✨ were✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "So✨ were✨ Issachar✨, Zebulun✨, and✨ Benjamin✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Dan✨, Naphtali✨, Gad✨, and✨ Asher✨ came✨ too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Jacob's✨ direct✨ descendants✨ numbered✨ seventy✨ people✨ in✨ all✨; Joseph✨ was✨ already✨ living✨ in✨ Egypt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Years✨ moved✨ on✨. Joseph✨ died😭, then✨ all✨ his✨ brothers🫶 and✨ everyone💯 else✨ from✨ that✨ generation✨ died😭 too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "But✨ Israel's✨ children🫶 kept✨ having✨ children🫶. Their✨ families✨ multiplied✨ fast✨, grew✨ very✨ strong💯, and✨ filled✨ the✨ land🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "A✨ new✨ king✨ took✨ power💯 in✨ Egypt✨, and✨ he✨ knew✨ nothing✨ about✨ Joseph✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "He✨ told✨ his✨ people✨: 'Look👀 at✨ the✨ Israelites✨. There✨ are✨ more✨ of✨ them✨ now✨, and✨ they✨ are✨ stronger💯 than✨ we✨ are✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "'We✨ need✨ a✨ plan✨ to✨ hold✨ them✨ down✨ before✨ they✨ multiply✨ even✨ more✨. If✨ war😭 starts🔥, they✨ could✨ side✨ with✨ our✨ enemies✨, fight😭 us✨, and✨ leave✨ this✨ country🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "So✨ they✨ put✨ brutal✨ overseers✨ over✨ the✨ Israelites✨ and✨ crushed✨ them✨ with✨ heavy✨ labour✨. For✨ Pharaoh✨, they✨ built✨ the✨ supply✨ cities✨ Pithom✨ and✨ Raamses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "But✨ the✨ harder✨ the✨ Egyptians✨ pressed✨ them✨, the✨ more✨ the✨ Israelites✨ multiplied✨ and✨ spread✨. Egypt's✨ people✨ grew✨ afraid✨ of✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "The✨ Egyptians✨ forced✨ Israel's✨ children🫶 to✨ work✨ under✨ brutal✨ conditions✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Life✨ turned✨ bitter✨ for✨ them✨: gruelling✨ work✨ with✨ mortar✨ and✨ bricks✨, and✨ every💯 kind✨ of✨ labour✨ out✨ in✨ the✨ fields🌍. They✨ were✨ pushed✨ hard✨ at✨ every💯 job✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Then✨ Egypt's✨ king✨ called✨ in✨ two✨ Hebrew✨ midwives✨, Shiphrah✨ and✨ Puah✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "He✨ told✨ them✨: 'When✨ you✨ help✨ a✨ Hebrew✨ woman✨ give✨ birth🫶 and✨ see👀 the✨ baby✨ on✨ the✨ birth🫶 stool✨, kill😭 him✨ if✨ he✨ is✨ a✨ boy✨. If✨ she✨ is✨ a✨ girl✨, let✨ her✨ live✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "But✨ the✨ midwives✨ feared😭 God🙏. They✨ refused✨ the✨ king's✨ command✨ and✨ let✨ the✨ baby✨ boys✨ live✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "The✨ king✨ summoned✨ them✨ back✨: 'Why✨ did✨ you✨ do✨ that✨? Why✨ are✨ the✨ boys✨ still✨ alive✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "The✨ midwives✨ told✨ Pharaoh✨: 'Hebrew✨ women✨ are✨ not✨ like✨ Egyptian✨ women✨. They✨ give✨ birth🫶 so✨ quickly✨ that✨ the✨ babies✨ arrive✨ before✨ we✨ can✨ get✨ there✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "God🙏 was✨ good✨ to✨ the✨ midwives✨, while✨ the✨ Israelites✨ kept✨ multiplying✨ and✨ grew✨ very✨ strong💯.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Because✨ those✨ midwives✨ feared😭 God🙏, he✨ gave✨ them✨ households✨ of✨ their✨ own✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Pharaoh✨ then✨ ordered✨ all✨ his✨ people✨: 'Throw✨ every💯 newborn✨ boy✨ into✨ the✨ river🌍. Let✨ every💯 girl✨ live✨.'",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

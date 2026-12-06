@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 18,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "1cc02f7b24afe1fa7a28bb078f8fe222e58ed8d8690bbe19a8f9eefd1f3b3174",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify Gershom/Eliezer explanations, Zipporah’s return, Jethro’s worship and claim about other gods, judicial hierarchy, all group sizes, and the God-command qualification in verse 23.",
+    "Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Jethro✨, Midian✨ priest🙏 and✨ Moses✨ father-in-law🫶, hear✨ everything💯 God🙏 do✨ for✨ Moses✨ and✨ Israel✨, and✨ how✨ the✨ LORD🙏 bring✨ Israel✨ out✨ of✨ Egypt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "So✨ Jethro✨ carry✨ Zipporah✨, Moses✨ wife🫶, wey✨ Moses✨ don✨ send✨ back✨ before✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "E✨ carry✨ her✨ two✨ sons🫶 too✨. First✨ one✨ na✨ Gershom✨, because✨ Moses✨ talk✨: 'I✨ don✨ live✨ as✨ stranger✨ for✨ land🌍 wey✨ no✨ be✨ my✨ own✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "The✨ second✨ son🫶 na✨ Eliezer✨, because✨ Moses✨ talk✨: 'My✨ papa🫶 God🙏 help✨ me✨ and✨ save✨ me✨ from✨ Pharaoh✨ sword✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Jethro✨ bring✨ Moses✨ wife🫶 and✨ sons🫶 come✨ meet✨ am✨ for✨ wilderness✨, where✨ Moses✨ camp✨ by✨ God🙏 mountain🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Jethro✨ send✨ word✨ to✨ Moses✨: 'Na✨ me✨, your✨ father-in-law🫶 Jethro✨, dey✨ come✨. Your✨ wife🫶 and✨ her✨ two✨ sons🫶 dey✨ with✨ me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Moses✨ go✨ out✨ meet✨ im✨ father-in-law🫶, bow✨ before✨ am✨ and✨ kiss✨ am✨. Them✨ ask✨ after✨ each✨ other✨ well-being✨, then✨ enter✨ the✨ tent✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Moses✨ tell✨ Jethro✨ everything💯 the✨ LORD🙏 do✨ to✨ Pharaoh✨ and✨ Egypt✨ for✨ Israel✨ sake✨, all✨ the✨ trouble😭 on✨ their✨ journey✨, and✨ how✨ the✨ LORD🙏 save✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Jethro✨ glad✨ well-well✨ for✨ all✨ the✨ good✨ wey✨ the✨ LORD🙏 do✨ for✨ Israel✨ when✨ e✨ free✨ them✨ from✨ Egypt✨ hand✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Jethro✨ talk✨: 'Bless🙏 the✨ LORD🙏! E✨ deliver✨ una✨ from✨ Egypt✨ people✨ and✨ Pharaoh✨, and✨ free✨ the✨ people✨ from✨ Egypt✨ grip✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "'Now✨ I✨ know✨ say✨ the✨ LORD🙏 greater💯 pass✨ all✨ gods🙏. When✨ Egypt✨ people✨ act✨ with✨ pride✨, e✨ show✨ im✨ power💯 over✨ them✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Jethro✨ bring✨ burnt🔥 offering✨ and✨ other✨ sacrifices✨ to✨ God🙏. Aaron✨ and✨ all✨ Israel✨ elders✨ come✨ eat✨ with✨ am✨ before✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Next✨ day✨ Moses✨ sit✨ to✨ judge✨ the✨ people✨. Them✨ stand✨ waiting✨ for✨ am✨ from✨ morning✨ till✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Jethro✨ see👀 am✨ and✨ ask✨: 'Wetin✨ you✨ dey✨ do✨ to✨ the✨ people✨? Why✨ na✨ only✨ you✨ sit✨ to✨ judge✨ while✨ everybody💯 stand✨ from✨ morning✨ till✨ night✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Moses✨ answer✨: 'The✨ people✨ come✨ meet✨ me✨ because✨ them✨ want✨ ask✨ God🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "'When✨ two✨ people✨ get✨ matter✨, them✨ bring✨ am✨ meet✨ me✨. I✨ judge✨ their✨ case✨ and✨ show✨ them✨ God🙏 rules✨ and✨ laws✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Jethro✨ tell✨ Moses✨: 'This✨ way✨ wey✨ you✨ dey✨ do✨ am✨ no✨ good✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "'You✨ and✨ these✨ people✨ go✨ wear✨ out✨. This✨ load✨ too✨ heavy✨ for✨ only✨ you✨ to✨ carry✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "'Listen✨ to✨ my✨ advice✨, and✨ make✨ God🙏 dey✨ with✨ you✨. Stand✨ for✨ the✨ people✨ before✨ God🙏 and✨ carry✨ their✨ cases✨ to✨ am✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "'Teach✨ them✨ God🙏 rules✨ and✨ laws✨; show✨ them✨ the✨ way✨ to✨ live✨ and✨ the✨ work✨ them✨ must✨ do✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "'From✨ all✨ the✨ people✨ choose✨ capable✨ men✨ wey✨ fear😭 God🙏, tell✨ truth💯, and✨ hate✨ dishonest✨ gain✨. Put✨ them✨ over✨ groups✨ of✨ thousands✨, hundreds✨, fifties✨, and✨ tens✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "'Make✨ them✨ settle✨ the✨ people✨ matters✨ every💯 day✨. Hard✨ cases✨ them✨ go✨ bring✨ meet✨ you✨; smaller✨ ones✨ them✨ go✨ handle✨. Na✨ so✨ your✨ load✨ go✨ light🔥 because✨ them✨ go✨ share✨ am✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "'If✨ you✨ do✨ this✨, and✨ God🙏 command✨ am✨ too✨, you✨ go✨ endure✨, and✨ all✨ these✨ people✨ go✨ return✨ to✨ their✨ places✨ with✨ peace🕊️.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Moses✨ listen✨ to✨ im✨ father-in-law🫶 and✨ do✨ everything💯 wey✨ e✨ advise✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "So✨ Moses✨ choose✨ men✨ wey✨ fit✨ handle✨ the✨ work✨ from✨ Israel✨ and✨ put✨ them✨ over✨ groups✨ of✨ thousands✨, hundreds✨, fifties✨, and✨ tens✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Anytime✨ cases✨ come✨, na✨ them✨ judge✨ the✨ people✨. Hard✨ cases✨ them✨ carry✨ go✨ Moses✨; smaller✨ matters✨ them✨ settle✨ by✨ themselves✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Then✨ Moses✨ send✨ im✨ father-in-law🫶 go✨, and✨ Jethro✨ return✨ to✨ im✨ own✨ land🌍.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

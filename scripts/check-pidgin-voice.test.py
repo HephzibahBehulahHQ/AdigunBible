@@ -1,5 +1,4 @@
 import json
-import hashlib
 import runpy
 import unittest
 from pathlib import Path
@@ -42,8 +41,12 @@ class PidginVoiceAuditTests(unittest.TestCase):
         self.assertEqual(report['reviewStatus'], 'voice-triage-only')
         self.assertEqual(report['draftVerses'], total)
         self.assertEqual(report['englishLikeFlags'], flags)
-        self.assertEqual(report['glossesSha256'], hashlib.sha256(
-            (ROOT / 'data/base/adigunbible_glosses.json').read_bytes()).hexdigest())
+        self.assertEqual(report['glossesSha256'], module['gloss_source_sha256'](
+            (ROOT / 'data/base/adigunbible_glosses.json').read_bytes()))
+
+    def test_gloss_hash_is_checkout_newline_independent(self):
+        self.assertEqual(module['gloss_source_sha256'](b'{"a":1}\n'),
+                         module['gloss_source_sha256'](b'{"a":1}\r\n'))
 
 
 if __name__ == '__main__':

@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 6,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "9891d01e0617fa7752013dc85b99eca147fde97ad1b26d41f9314c1fc1f71f3a",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check restitution plus one-fifth, priestly atonement, perpetual fire, ash disposal, grain-offering portions, and sin-offering handling against reliable sources.",
+    "Leviticus 6:2 transaction wording, 6:18 touching holy things, 6:20 ongoing anointed-priest grain offering, and 6:30 sanctuary blood require independent meaning review.",
+    "Check Pidgin idiom, fresh reverent Gen Z voice, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Di✨ LORD🙏 speak✨ to✨ Moses✨, say✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "If✨ person✨ sin😭 against✨ di✨ LORD🙏 by✨ lying✨ to✨ e✨ neighbor✨ about✨ something✨ wey✨ di✨ neighbor✨ give✨ am✨ to✨ keep✨, business✨ matter✨, something✨ wey✨ e✨ force✨ take✨, or✨ if✨ e✨ cheat✨ e✨ neighbor✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "or✨ if✨ e✨ find✨ lost✨ property✨, lie✨ about✨ am✨, and✨ swear✨ false✨ oath✨, any✨ of✨ dis✨ actions✨ na✨ sin😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Since✨ e✨ don✨ sin😭 and✨ get✨ guilt✨, make✨ e✨ return✨ wetin✨ e✨ force✨ take✨, wetin✨ e✨ cheat✨ person✨ get✨, wetin✨ dem✨ give✨ am✨ to✨ keep✨, or✨ di✨ lost✨ thing✨ wey✨ e✨ find✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Anything✨ wey✨ e✨ swear✨ lie✨ about✨, e✨ go✨ pay✨ back✨ di✨ full✨ amount✨ plus✨ one-fifth✨ extra✨. E✨ go✨ give✨ am✨ to✨ di✨ owner✨ on✨ di✨ day✨ e✨ bring✨ e✨ guilt✨ offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "E✨ go✨ bring✨ to✨ di✨ priest🙏 one✨ ram✨ wey✨ no✨ get✨ defect✨ from✨ di✨ flock✨, valued✨ as✨ required✨, for✨ guilt✨ offering✨ to✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Di✨ priest🙏 go✨ make✨ atonement✨ for✨ am✨ before✨ di✨ LORD🙏, and✨ e✨ go✨ receive✨ forgiveness✨ for✨ any✨ of✨ dis✨ guilty✨ actions✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Di✨ LORD🙏 speak✨ to✨ Moses✨ again✨, say✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Command✨ Aaron✨ and✨ e✨ sons🫶: Dis✨ na✨ di✨ rule✨ for✨ burnt🔥 offering✨. Make✨ di✨ offering✨ burn🔥 for✨ di✨ altar🙏 through✨ di✨ night✨ until✨ morning✨, while✨ di✨ altar🙏 fire🔥 keep✨ burning🔥.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Di✨ priest🙏 go✨ wear✨ e✨ linen✨ robe✨ and✨ linen✨ underwear✨, gather✨ di✨ ashes✨ wey✨ di✨ fire🔥 leave✨ from✨ di✨ burnt🔥 offering✨, and✨ put✨ dem✨ beside✨ di✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Den✨ e✨ go✨ change✨ into✨ oda✨ clothes✨ and✨ carry✨ di✨ ashes✨ outside✨ di✨ camp✨ to✨ clean✨ place✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Di✨ altar🙏 fire🔥 must✨ keep✨ burning🔥; no✨ let✨ am✨ die😭. Every💯 morning✨ di✨ priest🙏 go✨ add✨ wood✨, arrange✨ di✨ burnt🔥 offering✨ for✨ top✨, and✨ burn🔥 di✨ peace-offering🕊️ fat✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Make✨ di✨ fire🔥 burn🔥 steady✨ for✨ di✨ altar🙏. E✨ must✨ never✨ go✨ out✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Dis✨ na✨ di✨ grain-offering✨ rule✨: Aaron✨ sons🫶 go✨ present✨ am✨ before✨ di✨ LORD🙏 for✨ front✨ of✨ di✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "One✨ priest🙏 go✨ take✨ handful✨ of✨ di✨ grain-offering✨ flour✨ and✨ oil✨ with✨ all✨ di✨ frankincense✨, then✨ burn🔥 dat✨ reminder✨ portion✨ for✨ di✨ altar🙏 as✨ pleasing✨ aroma✨ to✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Aaron✨ and✨ e✨ sons🫶 go✨ eat✨ di✨ rest🕊️ as✨ bread✨ without✨ yeast✨ for✨ di✨ holy🕊️ place✨, inside✨ di✨ meeting✨ tent✨ courtyard✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "No✨ bake✨ am✨ with✨ yeast✨. I✨ give✨ dem✨ dis✨ portion✨ from✨ my✨ fire🔥 offerings✨. E✨ most✨ holy🕊️, like✨ di✨ sin😭 and✨ guilt✨ offerings✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Every💯 male✨ among✨ Aaron✨ descendants✨ fit✨ eat✨ am✨. Dis✨ rule✨ go✨ last✨ through✨ una✨ generations✨ for✨ di✨ LORD🙏 fire🔥 offerings✨. Anybody✨ wey✨ touch✨ dem✨ must✨ be✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Di✨ LORD🙏 speak✨ to✨ Moses✨, say✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Dis✨ na✨ di✨ offering✨ Aaron✨ and✨ e✨ sons🫶 must✨ bring✨ to✨ di✨ LORD🙏 for✨ di✨ day✨ one✨ of✨ dem✨ receive✨ anointing✨: one-tenth✨ ephah✨ of✨ fine✨ flour✨ as✨ ongoing✨ grain✨ offering✨, half✨ for✨ morning✨ and✨ half✨ for✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Make✨ dem✨ prepare✨ am✨ with✨ oil✨ for✨ pan✨. After✨ baking✨, bring✨ am✨ as✨ pieces✨ of✨ grain✨ offering✨, pleasing✨ aroma✨ to✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Di✨ anointed✨ priest🙏 wey✨ succeed✨ am✨ from✨ among✨ e✨ sons🫶 go✨ keep✨ offering✨ am✨. Na✨ permanent✨ rule✨ before✨ di✨ LORD🙏: burn🔥 everything💯.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Any✨ grain✨ offering✨ wey✨ priest🙏 bring✨ must✨ burn🔥 completely✨; nobody✨ go✨ eat✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Di✨ LORD🙏 speak✨ to✨ Moses✨ again✨, say✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Tell✨ Aaron✨ and✨ e✨ sons🫶: Dis✨ na✨ di✨ sin-offering✨ rule✨. Slaughter😭 am✨ before✨ di✨ LORD🙏 for✨ di✨ same✨ place✨ dem✨ dey✨ slaughter😭 burnt🔥 offering✨. E✨ most✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Di✨ priest🙏 wey✨ present✨ di✨ sin😭 offering✨ go✨ eat✨ am✨ inside✨ di✨ holy🕊️ place✨, for✨ di✨ meeting✨ tent✨ courtyard✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Anything✨ wey✨ touch✨ di✨ meat✨ become✨ holy🕊️. If✨ any✨ blood😭 splash✨ for✨ cloth✨, wash✨ di✨ stained✨ part✨ inside✨ di✨ holy🕊️ place✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Break✨ any✨ clay✨ pot✨ wey✨ dem✨ use✨ boil✨ di✨ meat✨. If✨ na✨ bronze✨ pot✨, scrub✨ am✨ well✨ and✨ rinse✨ am✨ with✨ water🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Every💯 male✨ priest🙏 fit✨ eat✨ from✨ am✨; e✨ most✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "But✨ if✨ dem✨ carry✨ any✨ sin-offering✨ blood😭 enter✨ di✨ meeting✨ tent✨ to✨ make✨ atonement✨ for✨ di✨ holy🕊️ place✨, nobody✨ go✨ eat✨ dat✨ offering✨. Burn🔥 am✨ with✨ fire🔥.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

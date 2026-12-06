@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 42,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "a126efdc99faea4dd1feae6a71222e877d925400cdb8fce22ac6ff0b6e77ab5a",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify ten brothers go while Benjamin stays, Joseph’s recognition and interpreter, three days’ imprisonment, Simeon detained, grain/money return, Reuben’s offer and Jacob’s refusal, Gen Z voice, emoji context, and rendering.",
+    "Verse 9 nakedness/weak points of the land, verse 21 anguish and pleas, verse 34 trading rights, and verse 38 only remaining son need original-language/source meaning review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Jacob✨ heard✨ there✨ was✨ grain✨ in✨ Egypt✨. \"Why✨ are✨ you✨ just✨ staring🔥 at✨ each✨ other✨?\" he✨ asked✨ his✨ sons🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "\"I've✨ heard✨ there's✨ grain✨ in✨ Egypt✨. Go✨ buy✨ some✨ for✨ us✨, so✨ we✨ can✨ live✨ instead✨ of✨ dying✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "So✨ Joseph's✨ ten✨ brothers🫶 went✨ down✨ to✨ Egypt✨ to✨ buy✨ grain✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Jacob✨ kept✨ Benjamin✨, Joseph's✨ brother🫶, at✨ home✨. He✨ feared😭 something✨ might✨ happen✨ to✨ him✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Israel's✨ sons🫶 joined✨ the✨ other✨ buyers✨ because✨ the✨ famine😭 had✨ reached✨ Canaan✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Joseph✨ ruled✨ Egypt✨ and✨ sold✨ grain✨ to✨ the✨ people✨. His✨ brothers🫶 came✨ and✨ bowed✨ before✨ him✨, their✨ faces✨ to✨ the✨ ground🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Joseph✨ recognized✨ them✨ at✨ once✨, but✨ acted✨ like✨ a✨ stranger✨ and✨ spoke✨ harshly✨. \"Where✨ are✨ you✨ from✨?\" he✨ asked✨. \"Canaan✨,\" they✨ said✨. \"We're✨ here✨ to✨ buy✨ food✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Joseph✨ knew✨ his✨ brothers🫶. They✨ didn't✨ know✨ him✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "The✨ dreams✨ he'd✨ once✨ had✨ about✨ them✨ came✨ back✨ to✨ him✨. \"You're✨ spies✨!\" he✨ said✨. \"You've✨ come✨ to✨ look👀 for✨ weak✨ points✨ in✨ this✨ land🌍.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "\"No✨, my✨ lord🙏,\" they✨ answered✨. \"Your✨ servants✨ have✨ only✨ come✨ to✨ buy✨ food✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "\"We're✨ all✨ sons🫶 of✨ one✨ man✨. We're✨ honest✨ men✨, not✨ spies✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Joseph✨ pushed✨ back✨: \"No✨. You're✨ here✨ to✨ find✨ this✨ land's🌍 weak✨ spots✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "They✨ said✨, \"Your✨ servants✨ are✨ twelve✨ brothers🫶 from✨ one✨ father🫶 in✨ Canaan✨. Our✨ youngest✨ is✨ with✨ him✨ today✨, and✨ one✨ is✨ no✨ longer✨ with✨ us✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Joseph✨ replied✨, \"That's✨ exactly✨ what✨ I✨ said✨: you're✨ spies✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "\"Here's✨ how✨ I'll✨ test✨ you✨. As✨ Pharaoh✨ lives✨, none✨ of✨ you✨ will✨ leave✨ unless✨ your✨ youngest✨ brother🫶 comes✨ here✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "\"Send✨ one✨ man✨ to✨ fetch✨ him✨. The✨ rest🕊️ of✨ you✨ will✨ stay✨ in✨ prison✨ while✨ I✨ check✨ your✨ story✨. If✨ it✨ isn't✨ true✨, as✨ Pharaoh✨ lives✨, you're✨ spies✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Joseph✨ held✨ them✨ together✨ in✨ prison✨ for✨ three✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "On✨ the✨ third✨ day✨ he✨ told✨ them✨, \"Do✨ this✨ and✨ live✨, because✨ I✨ fear😭 God🙏.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "\"If✨ you're✨ honest✨, leave✨ one✨ brother🫶 bound✨ in✨ prison✨. The✨ others✨ can✨ take✨ grain✨ home✨ to✨ your✨ hungry✨ families✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "\"But✨ bring✨ your✨ youngest✨ brother🫶 to✨ me✨. Then✨ I'll✨ know✨ you're✨ telling✨ the✨ truth💯, and✨ you✨ won't✨ die😭.\" They✨ agreed✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "The✨ brothers🫶 told✨ each✨ other✨, \"We're✨ guilty✨ over✨ our✨ brother🫶. We✨ watched👀 him✨ suffer✨ and✨ beg✨ us✨, but✨ we✨ wouldn't✨ listen✨. That's✨ why✨ this✨ trouble😭 has✨ reached✨ us✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Reuben✨ answered✨, \"Didn't✨ I✨ tell✨ you✨ not✨ to✨ sin😭 against✨ the✨ boy✨? You✨ didn't✨ listen✨. Now✨ we're✨ being✨ held✨ to✨ account✨ for✨ his✨ blood😭.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "They✨ had✨ no✨ idea✨ Joseph✨ understood✨ every💯 word✨; he✨ had✨ been✨ speaking✨ with✨ them✨ through✨ an✨ interpreter✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Joseph✨ turned✨ away✨ and✨ wept✨. Then✨ he✨ came✨ back✨, spoke✨ with✨ them✨, singled✨ out✨ Simeon✨, and✨ bound✨ him✨ where✨ they✨ could✨ see👀.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Joseph✨ ordered✨ his✨ men✨ to✨ fill✨ each✨ sack✨ with✨ grain✨, put✨ each✨ brother's🫶 payment✨ back✨ in✨ his✨ sack✨, and✨ give✨ them✨ food✨ for✨ the✨ road✨. They✨ did✨ it✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "The✨ brothers🫶 loaded✨ their✨ donkeys✨ with✨ grain✨ and✨ left✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "At✨ a✨ stopping✨ place✨, one✨ brother🫶 opened✨ his✨ sack✨ to✨ feed✨ his✨ donkey✨. His✨ money✨ was✨ right✨ there✨ at✨ the✨ sack's✨ opening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "\"My✨ money's✨ back✨!\" he✨ told✨ them✨. \"Look👀, it's✨ in✨ my✨ sack✨!\" Their✨ hearts❤️ sank✨ with✨ fear😭. \"What✨ has✨ God🙏 done✨ to✨ us✨?\" they✨ asked✨ each✨ other✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "They✨ reached✨ their✨ father🫶 Jacob✨ in✨ Canaan✨ and✨ told✨ him✨ everything💯 that✨ had✨ happened✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "\"The✨ man✨ who✨ rules✨ that✨ land🌍 spoke✨ harshly✨ to✨ us✨. He✨ accused✨ us✨ of✨ spying✨ on✨ the✨ country🌍.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "\"We✨ told✨ him✨ we're✨ honest✨ men✨, not✨ spies✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "\"We're✨ twelve✨ brothers🫶 from✨ one✨ father🫶. One✨ is✨ gone✨, and✨ the✨ youngest✨ is✨ with✨ our✨ father🫶 in✨ Canaan✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "\"The✨ ruler✨ said✨, 'I'll✨ know✨ you're✨ honest✨ if✨ you✨ leave✨ one✨ brother🫶 with✨ me✨. Take✨ food✨ to✨ your✨ hungry✨ households✨ and✨ go✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "\"'Bring✨ your✨ youngest✨ brother🫶 here✨. Then✨ I'll✨ know✨ you✨ aren't✨ spies✨. I'll✨ release✨ your✨ brother🫶, and✨ you✨ can✨ trade✨ in✨ this✨ land🌍.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "As✨ they✨ emptied✨ the✨ sacks✨, each✨ man's✨ bundle✨ of✨ money✨ appeared✨. Their✨ father🫶 saw✨ it✨ too✨, and✨ fear😭 swept✨ over✨ all✨ of✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "Jacob✨ told✨ them✨, \"You've✨ taken✨ my✨ children🫶 from✨ me✨. Joseph✨ is✨ gone✨, Simeon✨ is✨ gone✨, and✨ now✨ you✨ want✨ Benjamin✨. Everything💯 is✨ against✨ me✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "Reuben✨ told✨ his✨ father🫶, \"If✨ I✨ don't✨ bring✨ Benjamin✨ back✨, you✨ may✨ kill😭 my✨ two✨ sons🫶. Put✨ him✨ in✨ my✨ care✨, and✨ I'll✨ return✨ him✨ to✨ you✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "Jacob✨ refused✨. \"My✨ son🫶 won't✨ go✨ with✨ you✨. His✨ brother🫶 is✨ dead✨; he's✨ all✨ I✨ have✨ left✨ of✨ them✨. If✨ harm✨ comes✨ to✨ him✨ on✨ the✨ road✨, you'll✨ send✨ me✨, an✨ old✨ man✨, to✨ the✨ grave✨ in✨ sorrow😭.\"",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

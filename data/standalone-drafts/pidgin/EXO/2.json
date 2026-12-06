@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 2,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "629c479b8caeadf3ab6320a7cbec58cb494119f4289700c8a1d63b84883dea15",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify unnamed family roles, basket materials and placement, Pharaoh’s daughter’s speech, Moses’s killing and flight, Reuel and Zipporah, the Gershom explanation, and the covenant ending.",
+    "Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "One✨ man✨ from✨ Levi✨ family🫶 marry✨ one✨ woman✨ wey✨ also✨ come✨ from✨ Levi✨ family🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "The✨ woman✨ get✨ belle✨ and✨ born🫶 son🫶. When✨ she✨ see👀 say✨ the✨ baby✨ fine✨ well-well✨, she✨ hide✨ am✨ for✨ three✨ months✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "When✨ she✨ no✨ fit✨ hide✨ am✨ again✨, she✨ weave✨ basket✨ with✨ river🌍 reeds✨, seal🌍 am✨ with✨ tar✨ and✨ pitch✨, put✨ the✨ baby✨ inside✨, then✨ lay✨ the✨ basket✨ among✨ tall✨ grasses✨ by✨ river🌍 edge✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "The✨ baby✨ sister🫶 stand✨ far✨ small✨, dey✨ watch👀 to✨ see👀 wetin✨ go✨ happen✨ to✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Pharaoh✨ daughter🫶 come✨ river🌍 to✨ bathe✨ while✨ her✨ maids✨ walk✨ by✨ the✨ water🌍. She✨ see👀 the✨ basket✨ among✨ reeds✨ and✨ send✨ one✨ maid✨ go✨ bring✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "She✨ open✨ the✨ basket✨ and✨ see👀 the✨ baby✨ crying😭. Pity✨ touch✨ her✨ heart❤️. She✨ talk✨: 'Na✨ one✨ Hebrew✨ child🫶 be✨ this✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Then✨ the✨ baby✨ sister🫶 ask✨ Pharaoh✨ daughter🫶: 'Make✨ I✨ go✨ find✨ Hebrew✨ woman✨ wey✨ fit✨ nurse✨ this✨ baby✨ for✨ you✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Pharaoh✨ daughter🫶 answer✨: 'Go✨.' So✨ the✨ girl✨ go✨ call✨ the✨ baby✨ own✨ mama✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Pharaoh✨ daughter🫶 tell✨ the✨ woman✨: 'Carry✨ this✨ baby✨, nurse✨ am✨ for✨ me✨, and✨ I✨ go✨ pay✨ you✨.' The✨ woman✨ carry✨ am✨ and✨ nurse✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "When✨ the✨ boy✨ grow✨, im✨ mama✨ bring✨ am✨ to✨ Pharaoh✨ daughter🫶, and✨ e✨ become✨ her✨ son🫶. She✨ name✨ am✨ Moses✨, because✨ she✨ say✨: 'Na✨ from✨ water🌍 I✨ draw✨ am✨ out✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Years✨ later✨, Moses✨ don✨ grow✨. E✨ go✨ see👀 im✨ Hebrew✨ brothers🫶 and✨ the✨ heavy✨ work✨ them✨ dey✨ suffer✨. Then✨ e✨ see👀 one✨ Egyptian✨ dey✨ beat✨ one✨ Hebrew✨ man✨, one✨ of✨ im✨ own✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Moses✨ look👀 left✨ and✨ right✨; when✨ e✨ see👀 nobody✨, e✨ kill😭 the✨ Egyptian✨ and✨ hide✨ the✨ body✨ for✨ sand✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Next✨ day✨ e✨ go✨ out✨ again✨ and✨ see👀 two✨ Hebrew✨ men✨ dey✨ fight😭. E✨ ask✨ the✨ one✨ wey✨ do✨ wrong✨: 'Why✨ you✨ dey✨ hit✨ your✨ brother🫶?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "The✨ man✨ fire🔥 back✨: 'Who✨ put✨ you✨ as✨ ruler✨ and✨ judge✨ over✨ us✨? You✨ wan✨ kill😭 me✨ like✨ you✨ kill😭 that✨ Egyptian✨?' Fear😭 catch✨ Moses✨: 'So✨ people✨ don✨ hear✨ about✨ this✨ thing✨!'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "When✨ Pharaoh✨ hear✨, e✨ seek👀 to✨ kill😭 Moses✨. Moses✨ run✨ away✨ from✨ am✨, settle✨ for✨ Midian✨ land🌍, and✨ sit✨ down✨ by✨ one✨ well✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "The✨ priest🙏 for✨ Midian✨ get✨ seven✨ daughters🫶. Them✨ come✨ draw✨ water🌍 and✨ fill✨ the✨ troughs✨ so✨ their✨ papa🫶 flock✨ fit✨ drink✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Some✨ shepherds✨ come✨ drive✨ the✨ daughters🫶 away✨. But✨ Moses✨ stand✨ up✨, help✨ them✨, and✨ give✨ their✨ flock✨ water🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "When✨ the✨ daughters🫶 reach✨ their✨ papa🫶 Reuel✨, e✨ ask✨: 'How✨ una✨ take✨ come✨ back✨ so✨ early✨ today✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Them✨ answer✨: 'One✨ Egyptian✨ man✨ save✨ us✨ from✨ the✨ shepherds✨. E✨ even✨ draw✨ water🌍 for✨ us✨ and✨ give✨ the✨ flock✨ drink✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Their✨ papa🫶 ask✨: 'Where✨ that✨ man✨ dey✨? Why✨ una✨ leave✨ am✨ there✨? Call✨ am✨ come✨ make✨ e✨ eat✨ with✨ us✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Moses✨ agree✨ to✨ stay✨ with✨ the✨ man✨, and✨ Reuel✨ give✨ Moses✨ im✨ daughter🫶 Zipporah✨ as✨ wife🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Zipporah✨ born🫶 son🫶 for✨ Moses✨; e✨ name✨ the✨ boy✨ Gershom✨, because✨ e✨ say✨: 'I✨ don✨ live✨ as✨ stranger✨ for✨ land🌍 wey✨ no✨ be✨ my✨ own✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Long✨ time✨ pass✨, and✨ Egypt✨ king✨ die😭. Israel✨ children🫶 groan✨ under✨ slavery✨ and✨ cry😭 for✨ help✨; their✨ cry😭 about✨ that✨ bondage✨ reach✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "God🙏 hear✨ their✨ groaning✨ and✨ remember✨ the✨ covenant🙏 wey✨ e✨ make✨ with✨ Abraham✨, Isaac✨, and✨ Jacob✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "God🙏 look👀 upon✨ Israel✨ children🫶 and✨ take✨ notice👀 of✨ their✨ suffering✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

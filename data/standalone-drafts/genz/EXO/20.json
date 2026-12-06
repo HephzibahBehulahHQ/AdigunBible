@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 20,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "0606a995216164721ce4088561584c174132b79d46d54b4a9ddfbd0086c57eda",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify every command’s scope, the third/fourth-generation and thousands clauses, Sabbath work exclusions, murder/kill lexical issue, coveting list, God’s test, and altar details.",
+    "Keep God’s speech authoritative. Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "God🙏 spoke✨ all✨ these✨ words✨ to✨ the✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "'I✨ am✨ the✨ LORD🙏 your✨ God🙏. I✨ brought✨ you✨ out✨ of✨ Egypt✨, out✨ of✨ the✨ house✨ of✨ slavery✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "'Do✨ not✨ put✨ any✨ other✨ god🙏 before✨ me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "'Do✨ not✨ carve✨ an✨ idol✨ or✨ make✨ an✨ image✨ of✨ anything✨ up✨ in✨ heaven🌍, down✨ on✨ earth🌍, or✨ in✨ the✨ waters🌍 beneath✨ it✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "'Do✨ not✨ bow✨ to✨ those✨ images✨ or✨ serve✨ them✨. I✨, the✨ LORD🙏 your✨ God🙏, require✨ undivided✨ loyalty✨. For✨ those✨ who✨ hate✨ me✨, I✨ visit✨ the✨ fathers🫶' wrongdoing✨ on✨ their✨ children🫶 to✨ the✨ third✨ and✨ fourth✨ generation✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "'But✨ I✨ show✨ faithful🙏 mercy✨ to✨ thousands✨ who✨ love❤️ me✨ and✨ keep✨ my✨ commands✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "'Do✨ not✨ use✨ the✨ name✨ of✨ the✨ LORD🙏 your✨ God🙏 for✨ empty✨ or✨ careless✨ purposes✨. The✨ LORD🙏 will✨ not✨ call✨ anyone✨ innocent✨ who✨ misuses✨ his✨ name✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "'Keep✨ the✨ Sabbath✨ day✨ in✨ mind✨ and✨ treat✨ it✨ as✨ holy🕊️.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "'You✨ have✨ six✨ days✨ to✨ work✨ and✨ finish✨ your✨ tasks✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "'But✨ day✨ seven✨ is✨ a✨ Sabbath✨ for✨ the✨ LORD🙏 your✨ God🙏. No✨ one✨ may✨ work✨: not✨ you✨, your✨ son🫶 or✨ daughter🫶, your✨ male✨ or✨ female✨ servant✨, your✨ animals✨, or✨ the✨ outsider✨ living✨ within✨ your✨ gates✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "'The✨ LORD🙏 made✨ heaven🌍, earth🌍, sea🌍, and✨ everything💯 in✨ them✨ in✨ six✨ days✨, then✨ rested🕊️ on✨ day✨ seven✨. That✨ is✨ why✨ he✨ blessed🙏 the✨ Sabbath✨ and✨ set✨ it✨ apart✨ as✨ holy🕊️.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "'Treat✨ your✨ father🫶 and✨ mother🫶 with✨ honour✨ so✨ your✨ days✨ may✨ be✨ long✨ in✨ the✨ land🌍 the✨ LORD🙏 your✨ God🙏 is✨ giving✨ you✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "'Do✨ not✨ kill😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "'Do✨ not✨ commit✨ adultery✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "'Do✨ not✨ steal✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "'Do✨ not✨ give✨ false✨ testimony✨ against✨ your✨ neighbour✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "'Do✨ not✨ crave✨ your✨ neighbour's✨ house✨ or✨ wife🫶, his✨ male✨ servant✨ or✨ female✨ servant✨, his✨ ox✨ or✨ donkey✨, or✨ anything✨ else✨ that✨ belongs✨ to✨ him✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "The✨ people✨ saw✨ thunder✨ and✨ lightning🔥, heard✨ the✨ trumpet✨, and✨ watched👀 smoke✨ rise✨ from✨ the✨ mountain🌍. They✨ backed✨ away✨ and✨ stood✨ at✨ a✨ distance✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "They✨ told✨ Moses✨: 'You✨ speak✨ to✨ us✨, and✨ we✨ will✨ listen✨. But✨ do✨ not✨ let✨ God🙏 speak✨ straight✨ to✨ us✨, or✨ we✨ might✨ die😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Moses✨ told✨ them✨: 'Do✨ not✨ panic✨. God🙏 has✨ come✨ to✨ test✨ you✨, so✨ reverence✨ for✨ him✨ stays✨ before✨ you✨ and✨ keeps✨ you✨ from✨ sin😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "The✨ people✨ stayed✨ far✨ away✨ while✨ Moses✨ stepped✨ toward✨ the✨ thick✨ darkness👀 where✨ God🙏 was✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "The✨ LORD🙏 told✨ Moses✨: 'Tell✨ Israel's✨ children🫶: You✨ have✨ seen👀 that✨ I✨ spoke✨ to✨ you✨ from✨ heaven🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "'Do✨ not✨ make✨ silver✨ gods🙏 to✨ stand✨ beside✨ me✨, or✨ gold✨ gods🙏 for✨ yourselves✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "'Build✨ me✨ an✨ altar🙏 from✨ earth🌍. Offer✨ burnt🔥 offerings✨ and✨ peace🕊️ offerings✨ there✨, sheep✨ and✨ cattle✨. Wherever✨ I✨ cause✨ my✨ name✨ to✨ be✨ remembered✨, I✨ will✨ come✨ to✨ you✨ and✨ bless🙏 you✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "'If✨ you✨ build✨ me✨ a✨ stone✨ altar🙏, do✨ not✨ use✨ stone✨ cut✨ by✨ tools✨. Raising✨ a✨ tool✨ against✨ it✨ makes✨ it✨ unclean✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "'Do✨ not✨ climb✨ to✨ my✨ altar🙏 by✨ steps✨, so✨ your✨ nakedness✨ will✨ not✨ be✨ exposed✨ there✨.'",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

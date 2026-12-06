@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 11,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "0fa5ea2cacf3560e41882ab8db065f90abdb3cefdcfedb3428f7af67bee619a3",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check clean/unclean criteria, every listed animal group, edible insect exceptions, carcass contact and washing, wet versus dry seed, and holiness commands.",
+    "Leviticus 11:5–6 cud wording, 11:13–19 bird identities, 11:22 insect names, 11:29–30 crawler identities, and 11:34 contaminated water require independent meaning and language review.",
+    "Check Pidgin idiom, fresh reverent Gen Z voice, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Di✨ LORD🙏 speak✨ to✨ Moses✨ and✨ Aaron✨, say✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Tell✨ Israel✨ people✨ which✨ land🌍 animals✨ dem✨ fit✨ eat✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Any✨ animal✨ wey✨ get✨ hoof✨ split✨ into✨ two✨ and✨ dey✨ chew✨ cud✨, una✨ fit✨ eat✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "But✨ if✨ e✨ chew✨ cud✨ or✨ get✨ split✨ hoof✨ without✨ both✨ signs✨, no✨ eat✨ am✨. Camel✨ dey✨ chew✨ cud✨ but✨ e✨ hoof✨ no✨ split✨; e✨ unclean✨ to✨ una✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Coney✨ dey✨ chew✨ cud✨ but✨ e✨ hoof✨ no✨ split✨; e✨ unclean✨ to✨ una✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Hare✨ too✨ dey✨ chew✨ cud✨ but✨ e✨ hoof✨ no✨ split✨; e✨ unclean✨ to✨ una✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Pig✨ get✨ hoof✨ wey✨ split✨ into✨ two✨, but✨ e✨ no✨ chew✨ cud✨; e✨ unclean✨ to✨ una✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "No✨ eat✨ dia✨ meat✨ or✨ touch✨ dia✨ dead✨ bodies✨. Dem✨ unclean✨ to✨ una✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "For✨ water🌍 animals✨, una✨ fit✨ eat✨ di✨ ones✨ wey✨ get✨ both✨ fins✨ and✨ scales✨, whether✨ dem✨ dey✨ sea🌍 or✨ river🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Anything✨ wey✨ move✨ or✨ live✨ inside✨ sea🌍 or✨ river🌍 without✨ both✨ fins✨ and✨ scales✨, una✨ must✨ treat✨ am✨ as✨ detestable✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Dem✨ detestable✨ to✨ una✨. No✨ eat✨ dia✨ meat✨, and✨ make✨ dia✨ dead✨ bodies✨ remain✨ detestable✨ to✨ una✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Any✨ water🌍 creature✨ wey✨ no✨ get✨ fins✨ and✨ scales✨, treat✨ am✨ as✨ detestable✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "From✨ di✨ birds✨, dis✨ ones✨ detestable✨; no✨ eat✨ dem✨: eagle✨, ossifrage✨, and✨ osprey✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Vulture✨ and✨ all✨ di✨ kite✨ kinds✨ join✨ di✨ list✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Every💯 kind✨ of✨ raven✨ join✨ dem✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Owl✨, night✨ hawk✨, cuckoo✨, and✨ every💯 kind✨ of✨ hawk✨ join✨ dem✨ too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Little✨ owl✨, cormorant✨, and✨ great💯 owl✨ dey✨ inside✨ too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Swan✨, pelican✨, and✨ gier✨ eagle✨ join✨ di✨ list✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Stork✨, every💯 kind✨ of✨ heron✨, lapwing✨, and✨ bat✨ join✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Flying✨ insects✨ wey✨ crawl✨ on✨ four✨ legs✨, una✨ must✨ treat✨ dem✨ as✨ detestable✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "But✨ if✨ di✨ flying✨ insect✨ get✨ extra✨ legs✨ above✨ e✨ feet✨ for✨ jumping✨ for✨ ground🌍, una✨ fit✨ eat✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Una✨ fit✨ eat✨ di✨ locust✨, bald✨ locust✨, beetle✨, and✨ grasshopper✨ kinds✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Every💯 oda✨ four-legged✨ flying✨ insect✨ remain✨ detestable✨ to✨ una✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Dis✨ dead✨ animals✨ go✨ make✨ una✨ unclean✨: anybody✨ wey✨ touch✨ dia✨ dead✨ body✨ stay✨ unclean✨ till✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Anybody✨ wey✨ carry✨ part✨ of✨ dia✨ dead✨ body✨ must✨ wash✨ e✨ clothes✨ and✨ stay✨ unclean✨ till✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Any✨ animal✨ wey✨ hoof✨ no✨ fully✨ split✨ or✨ wey✨ no✨ chew✨ cud✨, e✨ dead✨ body✨ unclean✨ to✨ una✨. Anybody✨ wey✨ touch✨ am✨ become✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Every💯 four-legged✨ animal✨ wey✨ dey✨ walk✨ on✨ paws✨ unclean✨ to✨ una✨. Anybody✨ wey✨ touch✨ e✨ dead✨ body✨ stay✨ unclean✨ till✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Anybody✨ wey✨ carry✨ dat✨ dead✨ body✨ must✨ wash✨ e✨ clothes✨ and✨ stay✨ unclean✨ till✨ evening✨; dem✨ unclean✨ to✨ una✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Among✨ ground-crawling🌍 things✨, dis✨ ones✨ unclean✨: weasel✨, mouse✨, and✨ every💯 tortoise✨ kind✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Ferret✨, chameleon✨, lizard✨, snail✨, and✨ mole✨ join✨ di✨ list✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "All✨ dis✨ crawling✨ creatures✨ unclean✨ to✨ una✨. Anybody✨ wey✨ touch✨ dem✨ after✨ dem✨ die😭 stay✨ unclean✨ till✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "If✨ any✨ dead✨ one✨ fall✨ for✨ wooden✨ vessel✨, cloth✨, leather✨, sack✨, or✨ work✨ tool✨, dat✨ thing✨ become✨ unclean✨. Put✨ am✨ inside✨ water🌍; e✨ remain✨ unclean✨ till✨ evening✨, then✨ e✨ clean✨ again✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "If✨ one✨ fall✨ inside✨ clay✨ pot✨, everything💯 inside✨ am✨ become✨ unclean✨. Break✨ di✨ pot✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Any✨ food✨ wey✨ di✨ water🌍 from✨ dat✨ pot✨ touch✨ become✨ unclean✨, and✨ any✨ drink✨ inside✨ dat✨ pot✨ become✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "Anything✨ wey✨ part✨ of✨ dia✨ dead✨ body✨ touch✨ become✨ unclean✨. Break✨ down✨ oven✨ or✨ cooking✨ stove✨ wey✨ e✨ fall✨ on✨; e✨ remain✨ unclean✨ to✨ una✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "But✨ spring✨ or✨ water-filled🌍 pit✨ remain✨ clean✨. Still✨, wetin✨ touch✨ di✨ dead✨ body✨ become✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "If✨ part✨ of✨ di✨ dead✨ body✨ fall✨ for✨ dry✨ seed👀 wey✨ dem✨ go✨ plant✨, di✨ seed👀 remain✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "But✨ if✨ dem✨ put✨ water🌍 for✨ di✨ seed👀 first✨, then✨ part✨ of✨ di✨ dead✨ body✨ fall✨ on✨ am✨, di✨ seed👀 become✨ unclean✨ to✨ una✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 39,
+      "text": "If✨ animal✨ wey✨ una✨ fit✨ eat✨ die😭 by✨ itself✨, anybody✨ wey✨ touch✨ e✨ dead✨ body✨ stay✨ unclean✨ till✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 40,
+      "text": "Anybody✨ wey✨ eat✨ from✨ dat✨ dead✨ body✨ must✨ wash✨ e✨ clothes✨ and✨ stay✨ unclean✨ till✨ evening✨. Anybody✨ wey✨ carry✨ am✨ must✨ do✨ same✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 41,
+      "text": "Every💯 ground-crawling🌍 creature✨ detestable✨; no✨ eat✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 42,
+      "text": "No✨ eat✨ any✨ ground-crawling🌍 thing✨ wey✨ move✨ for✨ belly✨, on✨ four✨ legs✨, or✨ with✨ plenty💯 legs✨. Dem✨ detestable✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 43,
+      "text": "No✨ make✨ unaself✨ detestable✨ or✨ unclean✨ by✨ touching✨ or✨ eating✨ any✨ crawling✨ creature✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 44,
+      "text": "I✨ be✨ di✨ LORD🙏 una✨ God🙏. Set✨ unaself✨ apart✨ and✨ stay✨ holy🕊️, because✨ I✨ be✨ holy🕊️. No✨ let✨ any✨ ground-crawling🌍 creature✨ make✨ una✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 45,
+      "text": "Na✨ me✨ be✨ di✨ LORD🙏 wey✨ bring✨ una✨ come✨ out✨ from✨ Egypt✨ to✨ be✨ una✨ God🙏. So✨ stay✨ holy🕊️, because✨ I✨ be✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 46,
+      "text": "Dis✨ na✨ di✨ law✨ about✨ land🌍 animals✨, birds✨, living✨ things✨ inside✨ water🌍, and✨ ground-crawling🌍 creatures✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 47,
+      "text": "E✨ show✨ una✨ how✨ to✨ separate✨ unclean✨ from✨ clean✨, and✨ animals✨ wey✨ una✨ fit✨ eat✨ from✨ animals✨ wey✨ una✨ no✨ fit✨ eat✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

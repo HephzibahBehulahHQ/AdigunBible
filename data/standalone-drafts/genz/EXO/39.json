@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 39,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "2555f84aefeaaa4e1bd307190b45b6ae42218b9b89c7d9d3be4436f34f37e02e",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check priestly garment construction, each color and material, the four gemstone rows, twelve tribe names, and attachment placement against reliable sources.",
+    "Exodus 39:1 service clothes, 39:10-13 gemstone identifications, 39:23 neck opening, and 39:34 outer-hide identity require independent meaning review.",
+    "Check Pidgin idiom, fresh Gen Z voice without added claims, emoji context, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "They✨ worked✨ blue✨, purple✨, and✨ scarlet✨ into✨ clothes✨ for✨ holy-place🕊️ service✨ and✨ into✨ Aaron's✨ sacred🙏 garments✨, exactly✨ as✨ the✨ LORD🙏 told✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "For✨ the✨ ephod✨, he✨ brought✨ gold✨ together✨ with✨ blue✨, purple✨, scarlet✨, and✨ fine✨ twisted✨ linen✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "They✨ hammered✨ gold✨ into✨ thin✨ sheets✨, sliced✨ it✨ into✨ threads✨, and✨ wove✨ it✨ through✨ the✨ blue✨, purple✨, scarlet✨, and✨ fine✨ linen✨. Skilled✨ hands✨ at✨ work✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "They✨ made✨ shoulder✨ pieces✨ and✨ joined✨ them✨ at✨ both✨ edges✨, bringing✨ the✨ ephod✨ together✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Its✨ woven✨ waistband✨ matched✨ the✨ ephod✨: gold✨, blue✨, purple✨, scarlet✨, fine✨ twisted✨ linen✨. Just✨ as✨ the✨ LORD🙏 told✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "They✨ set✨ onyx✨ stones✨ in✨ gold✨ and✨ engraved✨ them✨ like✨ seals🌍 with✨ the✨ names✨ of✨ Israel's✨ children🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "He✨ placed✨ those✨ stones✨ on✨ the✨ ephod's✨ shoulders✨, a✨ reminder✨ of✨ Israel's✨ children🫶, as✨ the✨ LORD🙏 told✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "He✨ crafted✨ the✨ breastpiece✨ with✨ the✨ same✨ skilled✨ work✨ as✨ the✨ ephod✨: gold✨, blue✨, purple✨, scarlet✨, and✨ fine✨ twisted✨ linen✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "They✨ folded✨ the✨ breastpiece✨ double✨ into✨ a✨ square✨, one✨ span✨ long✨ and✨ one✨ span✨ wide✨ when✨ folded✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Four✨ rows✨ of✨ stones✨ went✨ in✨. For✨ row✨ one✨, he✨ set✨ sardius✨, topaz✨, and✨ carbuncle✨ in✨ place✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Next✨ row✨ held✨ three✨ more✨: emerald✨, sapphire✨, and✨ diamond✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Look👀 at✨ row✨ three✨: ligure✨, agate✨, and✨ amethyst✨ set✨ together✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Row✨ four✨: beryl✨, onyx✨, and✨ jasper✨, each✨ held✨ in✨ a✨ gold✨ setting✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Twelve✨ stones✨, twelve✨ names✨ of✨ Israel's✨ children🫶. Each✨ tribe's✨ name✨ was✨ engraved✨ on✨ its✨ own✨ stone✨ like✨ a✨ seal🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "They✨ twisted✨ pure✨ gold✨ into✨ chains✨ for✨ the✨ breastpiece's✨ ends✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "They✨ made✨ two✨ gold✨ settings✨ and✨ two✨ gold✨ rings✨, fixing✨ a✨ ring✨ at✨ each✨ end✨ of✨ the✨ breastpiece✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "The✨ two✨ twisted✨ gold✨ chains✨ went✨ through✨ those✨ rings✨ at✨ the✨ breastpiece's✨ ends✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "They✨ fastened✨ the✨ chains✨' other✨ ends✨ to✨ the✨ gold✨ settings✨ on✨ the✨ front✨ of✨ the✨ ephod's✨ shoulder✨ pieces✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Two✨ more✨ gold✨ rings✨ went✨ on✨ the✨ breastpiece's✨ inner✨ edge✨, against✨ the✨ ephod✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Another✨ two✨ gold✨ rings✨ went✨ low✨ on✨ the✨ ephod's✨ front✨, near✨ its✨ join✨ and✨ just✨ above✨ its✨ woven✨ waistband✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "A✨ blue✨ cord✨ tied✨ breastpiece✨ rings✨ to✨ ephod✨ rings✨. That✨ kept✨ the✨ breastpiece✨ above✨ the✨ waistband✨ and✨ firmly✨ on✨ the✨ ephod✨, as✨ the✨ LORD🙏 told✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "He✨ wove✨ the✨ robe✨ for✨ the✨ ephod✨, all✨ in✨ blue✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Its✨ neck✨ opening✨ sat✨ in✨ the✨ middle✨, like✨ an✨ armor✨ shirt's✨, with✨ a✨ reinforced✨ edge✨ so✨ it✨ would✨ not✨ tear✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Around✨ the✨ robe's✨ hem✨ they✨ stitched✨ pomegranate✨ shapes✨ in✨ blue✨, purple✨, scarlet✨, and✨ twisted✨ linen✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Pure-gold✨ bells✨ went✨ between✨ those✨ pomegranates✨, all✨ around✨ the✨ hem✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Bell✨, pomegranate✨, bell✨, pomegranate✨: that✨ pattern✨ ran✨ around✨ the✨ robe's✨ hem✨ for✨ priestly🙏 service✨, as✨ the✨ LORD🙏 told✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Aaron✨ and✨ his✨ sons🫶 got✨ woven✨ tunics✨, all✨ made✨ from✨ fine✨ linen✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "A✨ fine-linen✨ turban✨, fine-linen✨ caps✨, and✨ underwear✨ of✨ fine✨ twisted✨ linen✨ came✨ next✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "They✨ embroidered✨ the✨ sash✨ with✨ fine✨ twisted✨ linen✨, blue✨, purple✨, and✨ scarlet✨, just✨ as✨ the✨ LORD🙏 told✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "They✨ made✨ the✨ holy🕊️ crown's✨ plate✨ from✨ pure✨ gold✨ and✨ engraved✨ it✨ like✨ a✨ seal🌍: HOLINESS✨ TO✨ THE✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "A✨ blue✨ cord✨ fastened✨ the✨ plate✨ high✨ on✨ the✨ turban✨, exactly✨ as✨ the✨ LORD🙏 told✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "And✨ that✨ was✨ the✨ tabernacle✨ of✨ the✨ meeting✨ tent✨ finished✨. Israel's✨ people✨ had✨ done✨ everything💯 the✨ LORD🙏 commanded✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "They✨ brought✨ the✨ tabernacle✨ to✨ Moses✨: the✨ tent✨ and✨ all✨ its✨ parts✨, clasps✨, frames✨, crossbars✨, pillars✨, bases✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "They✨ brought✨ the✨ red-dyed✨ ram-skin✨ cover✨, the✨ outer✨ hide✨ cover✨, and✨ the✨ dividing✨ curtain✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "They✨ brought✨ the✨ ark🌍 of✨ the✨ testimony✨, its✨ carrying✨ poles✨, and✨ the✨ mercy✨ seat🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "They✨ brought✨ the✨ table✨, all✨ its✨ gear✨, and✨ the✨ bread✨ set✨ before✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "They✨ brought✨ the✨ pure-gold✨ lampstand✨, its✨ arranged✨ lamps✨, all✨ its✨ gear✨, and✨ the✨ oil✨ for✨ its✨ light🔥.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "They✨ brought✨ the✨ gold✨ altar🙏, anointing✨ oil✨, fragrant✨ incense✨, and✨ the✨ curtain✨ for✨ the✨ tabernacle✨ entrance✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 39,
+      "text": "They✨ brought✨ the✨ bronze✨ altar🙏, its✨ bronze✨ grate✨, carrying✨ poles✨ and✨ gear✨, plus✨ the✨ bronze✨ basin✨ and✨ its✨ stand✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 40,
+      "text": "They✨ brought✨ the✨ courtyard✨ curtains✨, pillars✨, bases✨, gate✨ curtain✨, ropes✨, pegs✨, and✨ every💯 tool✨ for✨ meeting-tent✨ service✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 41,
+      "text": "One✨ more✨ set✨ to✨ bring✨: clothes✨ for✨ holy-place🕊️ service✨, Aaron's✨ sacred🙏 priestly🙏 garments✨, and✨ garments✨ for✨ his✨ sons🫶 to✨ serve✨ as✨ priests🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 42,
+      "text": "Israel's✨ people✨ made✨ all✨ of✨ it✨, just✨ as✨ the✨ LORD🙏 commanded✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 43,
+      "text": "Moses✨ looked👀 it✨ all✨ over✨. Every💯 part✨ matched✨ what✨ the✨ LORD🙏 commanded✨. Then✨ he✨ blessed🙏 them✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

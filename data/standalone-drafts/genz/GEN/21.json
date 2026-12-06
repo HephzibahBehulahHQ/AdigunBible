@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 21,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "065aaf586b0bff5ad35c4c94f87a9ee18d76a7955a956dfff44f6fced6646879",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify Isaac’s birth and age, Sarah’s speech, Hagar and her son’s distress and rescue, the two nations, Abimelech/Phichol treaty and seven lambs, voice, emoji context, and rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 came✨ through✨ for✨ Sarah✨ exactly✨ as✨ he✨ had✨ promised🙏. What✨ he✨ said✨ he✨ would✨ do✨ for✨ her✨, he✨ did✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Sarah✨ conceived✨ and✨ gave✨ Abraham✨ a✨ son🫶 in✨ his✨ old✨ age✨, right✨ at✨ the✨ time✨ God🙏 had✨ named✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Abraham✨ named✨ the✨ son🫶 Sarah✨ bore✨ him✨ Isaac✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "When✨ Isaac✨ was✨ eight✨ days✨ old✨, Abraham✨ circumcised✨ him✨ as✨ God🙏 had✨ commanded✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Abraham✨ was✨ one✨ hundred✨ years✨ old✨ when✨ Isaac✨ was✨ born🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Sarah✨ said✨, 'God🙏 has✨ given✨ me✨ laughter✨. Everyone💯 who✨ hears✨ this✨ will✨ laugh✨ with✨ me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "She✨ added✨, 'Who✨ would✨ have✨ told✨ Abraham✨ I✨ would✨ nurse✨ a✨ child🫶? Yet✨ here✨ I✨ am✨, bearing✨ him✨ a✨ son🫶 in✨ his✨ old✨ age✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Isaac✨ grew✨ and✨ was✨ weaned✨. Abraham✨ threw✨ a✨ big✨ feast✨ on✨ the✨ day✨ that✨ happened✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Then✨ Sarah✨ saw✨ Hagar✨ the✨ Egyptian's✨ son🫶, whom✨ Hagar✨ had✨ borne✨ to✨ Abraham✨, mocking✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Sarah✨ told✨ Abraham✨, 'Send✨ this✨ enslaved✨ woman✨ and✨ her✨ son🫶 away✨. Her✨ son🫶 will✨ not✨ share✨ an✨ inheritance✨ with✨ my✨ son🫶 Isaac✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "That✨ hit✨ Abraham✨ hard✨, because✨ the✨ boy✨ was✨ his✨ son🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "God🙏 told✨ Abraham✨, 'Do✨ not✨ let✨ this✨ distress✨ you✨ over✨ the✨ boy✨ or✨ the✨ servant✨ woman✨. Listen✨ to✨ Sarah✨, because✨ the✨ family🫶 line✨ I✨ have✨ named✨ for✨ you✨ will✨ come✨ through✨ Isaac✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "I✨ will✨ also✨ make✨ a✨ nation✨ from✨ the✨ servant✨ woman's✨ son🫶, because✨ he✨ is✨ your✨ son🫶.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Early✨ the✨ next✨ morning✨, Abraham✨ gave✨ Hagar✨ bread✨ and✨ a✨ skin✨ of✨ water🌍, placed✨ them✨ on✨ her✨ shoulder✨, and✨ sent✨ her✨ away✨ with✨ the✨ boy✨. She✨ wandered✨ in✨ the✨ wilderness✨ of✨ Beersheba✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "When✨ the✨ water🌍 ran✨ out✨, Hagar✨ placed✨ the✨ boy✨ beneath✨ a✨ shrub✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "She✨ sat✨ across✨ from✨ him✨, about✨ a✨ bowshot✨ away✨. 'I✨ cannot✨ watch👀 my✨ child🫶 die😭,' she✨ said✨. From✨ that✨ distance✨ she✨ broke✨ down✨ and✨ cried✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "God🙏 heard✨ the✨ boy's✨ voice✨. An✨ angel✨ of✨ God🙏 called✨ to✨ Hagar✨ from✨ heaven🌍: 'What✨ is✨ wrong✨, Hagar✨? Do✨ not✨ be✨ afraid✨. God🙏 has✨ heard✨ the✨ boy✨ right✨ where✨ he✨ is✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Get✨ up✨, lift✨ him✨ and✨ take✨ hold✨ of✨ him✨. I✨ will✨ make✨ him✨ a✨ great💯 nation✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "God🙏 opened✨ Hagar's✨ eyes👀, and✨ she✨ saw✨ a✨ well✨. She✨ filled✨ her✨ water🌍 skin✨ there✨ and✨ gave✨ the✨ boy✨ a✨ drink✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "God🙏 stayed✨ with✨ the✨ boy✨ as✨ he✨ grew✨. He✨ lived✨ in✨ the✨ wilderness✨ and✨ became✨ an✨ archer✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "He✨ settled✨ in✨ the✨ wilderness✨ of✨ Paran✨, and✨ his✨ mother🫶 found✨ him✨ a✨ wife🫶 from✨ Egypt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Around✨ then✨, Abimelech✨ and✨ Phichol✨, commander✨ of✨ his✨ army✨, told✨ Abraham✨, 'God🙏 is✨ with✨ you✨ in✨ everything💯 you✨ do✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "So✨ swear✨ to✨ me✨ here✨ by✨ God🙏: do✨ not✨ deceive✨ me✨, my✨ son🫶, or✨ my✨ grandson✨. Treat✨ me✨ and✨ the✨ land🌍 where✨ you✨ live✨ with✨ the✨ same✨ kindness❤️ I✨ have✨ shown✨ you✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Abraham✨ answered✨, 'I✨ swear✨ it✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "But✨ Abraham✨ confronted✨ Abimelech✨ over✨ a✨ well✨ of✨ water🌍 that✨ Abimelech's✨ servants✨ had✨ taken✨ by✨ force✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Abimelech✨ said✨, 'I✨ do✨ not✨ know✨ who✨ did✨ that✨. You✨ never✨ told✨ me✨, and✨ I✨ heard✨ nothing✨ about✨ it✨ until✨ today✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Abraham✨ gave✨ Abimelech✨ sheep✨ and✨ cattle✨, and✨ the✨ two✨ men✨ made✨ a✨ covenant🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Then✨ Abraham✨ separated✨ seven✨ female✨ lambs✨ from✨ the✨ rest🕊️ of✨ the✨ flock✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Abimelech✨ asked✨ him✨, 'What✨ is✨ the✨ point✨ of✨ those✨ seven✨ lambs✨ you✨ set✨ apart✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Abraham✨ answered✨, 'Take✨ these✨ seven✨ lambs✨ from✨ me✨ as✨ a✨ witness✨ that✨ I✨ dug✨ this✨ well✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "They✨ both✨ swore✨ an✨ oath✨ there✨. That✨ is✨ why✨ Abraham✨ called✨ the✨ place✨ Beersheba✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "After✨ making✨ the✨ covenant🙏 at✨ Beersheba✨, Abimelech✨ and✨ Phichol✨, commander✨ of✨ his✨ army✨, went✨ back✨ to✨ the✨ land🌍 of✨ the✨ Philistines✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "At✨ Beersheba✨, Abraham✨ planted✨ a✨ grove✨. There✨ he✨ called✨ upon✨ the✨ LORD🙏, the✨ God🙏 who✨ lives✨ forever💯.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Abraham✨ lived✨ as✨ a✨ foreign✨ resident✨ in✨ the✨ Philistines✨' land🌍 for✨ many✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

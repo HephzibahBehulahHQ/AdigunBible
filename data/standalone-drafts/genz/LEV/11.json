@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 11,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "0fa5ea2cacf3560e41882ab8db065f90abdb3cefdcfedb3428f7af67bee619a3",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check clean/unclean criteria, every listed animal group, edible insect exceptions, carcass contact and washing, wet versus dry seed, and holiness commands.",
+    "Leviticus 11:5–6 cud wording, 11:13–19 bird identities, 11:22 insect names, 11:29–30 crawler identities, and 11:34 contaminated water require independent meaning and language review.",
+    "Check Pidgin idiom, fresh reverent Gen Z voice, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 spoke✨ to✨ Moses✨ and✨ Aaron✨. He✨ said✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Tell✨ Israel's✨ people✨ which✨ land🌍 animals✨ they✨ may✨ eat✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "An✨ animal✨ is✨ on✨ the✨ menu✨ if✨ its✨ hoof✨ is✨ fully✨ split✨ and✨ it✨ chews✨ the✨ cud✨. Both✨ signs✨ matter✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "But✨ an✨ animal✨ with✨ only✨ one✨ of✨ those✨ signs✨ is✨ off✨ the✨ menu✨. The✨ camel✨ chews✨ the✨ cud✨ but✨ has✨ no✨ split✨ hoof✨; it✨ is✨ unclean✨ for✨ you✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "The✨ coney✨ chews✨ the✨ cud✨ but✨ has✨ no✨ split✨ hoof✨. It✨ is✨ unclean✨ for✨ you✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "The✨ hare✨ also✨ chews✨ the✨ cud✨ but✨ has✨ no✨ split✨ hoof✨. It✨ is✨ unclean✨ for✨ you✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "The✨ pig✨ has✨ a✨ fully✨ split✨ hoof✨ but✨ does✨ not✨ chew✨ the✨ cud✨. It✨ is✨ unclean✨ for✨ you✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Do✨ not✨ eat✨ their✨ meat✨ or✨ touch✨ their✨ dead✨ bodies✨. They✨ are✨ unclean✨ for✨ you✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "For✨ creatures✨ in✨ the✨ water🌍, you✨ may✨ eat✨ those✨ with✨ both✨ fins✨ and✨ scales✨, whether✨ they✨ live✨ in✨ sea🌍 or✨ river🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Anything✨ moving✨ or✨ living✨ in✨ sea🌍 or✨ river🌍 without✨ fins✨ and✨ scales✨ is✨ detestable✨ to✨ you✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Treat✨ them✨ as✨ detestable✨. Do✨ not✨ eat✨ their✨ meat✨; even✨ their✨ dead✨ bodies✨ must✨ be✨ detestable✨ to✨ you✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Any✨ water🌍 creature✨ missing✨ fins✨ or✨ scales✨ is✨ detestable✨ to✨ you✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "These✨ birds✨ are✨ off✨ limits✨: eagle✨, ossifrage✨, osprey✨. Treat✨ them✨ as✨ detestable✨; do✨ not✨ eat✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Add✨ the✨ vulture✨ and✨ every💯 kind✨ of✨ kite✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Every💯 kind✨ of✨ raven✨ belongs✨ on✨ the✨ list✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "The✨ owl✨, night✨ hawk✨, cuckoo✨, and✨ every💯 kind✨ of✨ hawk✨ belong✨ there✨ too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "So✨ do✨ the✨ little✨ owl✨, cormorant✨, and✨ great💯 owl✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "The✨ swan✨, pelican✨, and✨ gier✨ eagle✨ are✨ on✨ that✨ list✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "The✨ stork✨, every💯 kind✨ of✨ heron✨, lapwing✨, and✨ bat✨ are✨ there✨ as✨ well✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Flying✨ insects✨ that✨ crawl✨ on✨ four✨ legs✨ are✨ detestable✨ to✨ you✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "But✨ flying✨ insects✨ with✨ legs✨ above✨ their✨ feet✨ for✨ leaping✨ on✨ the✨ ground🌍 are✨ allowed✨ to✨ eat✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "You✨ may✨ eat✨ the✨ locust✨, bald✨ locust✨, beetle✨, and✨ grasshopper✨ kinds✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Every💯 other✨ four-legged✨ flying✨ insect✨ is✨ detestable✨ to✨ you✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "These✨ dead✨ animals✨ make✨ you✨ unclean✨: whoever✨ touches✨ their✨ body✨ stays✨ unclean✨ until✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Whoever✨ carries✨ part✨ of✨ the✨ dead✨ body✨ must✨ wash✨ their✨ clothes✨ and✨ stay✨ unclean✨ until✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "An✨ animal✨ without✨ a✨ fully✨ split✨ hoof✨ or✨ without✨ cud✨ chewing✨ has✨ an✨ unclean✨ carcass✨. Anyone✨ touching✨ it✨ becomes✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Every💯 four-legged✨ animal✨ walking✨ on✨ paws✨ is✨ unclean✨ for✨ you✨. Touch✨ its✨ dead✨ body✨, and✨ you✨ stay✨ unclean✨ until✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Carry✨ that✨ dead✨ body✨, and✨ you✨ must✨ wash✨ your✨ clothes✨ and✨ stay✨ unclean✨ until✨ evening✨. Those✨ animals✨ are✨ unclean✨ for✨ you✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Among✨ ground-crawling🌍 creatures✨, these✨ are✨ unclean✨: weasel✨, mouse✨, and✨ every💯 tortoise✨ kind✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "The✨ ferret✨, chameleon✨, lizard✨, snail✨, and✨ mole✨? They're✨ in✨ that✨ unclean✨ group✨ too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "All✨ those✨ crawlers✨ are✨ unclean✨ for✨ you✨. Touch✨ one✨ after✨ it✨ dies😭, and✨ you✨ stay✨ unclean✨ until✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "If✨ a✨ dead✨ one✨ falls✨ on✨ a✨ wooden✨ vessel✨, clothing✨, leather✨, a✨ sack✨, or✨ a✨ work✨ tool✨, that✨ item✨ becomes✨ unclean✨. Put✨ it✨ in✨ water🌍. It✨ stays✨ unclean✨ until✨ evening✨, then✨ it✨ is✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "If✨ one✨ falls✨ into✨ a✨ clay✨ pot✨, everything💯 inside✨ becomes✨ unclean✨. Break✨ the✨ pot✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Any✨ food✨ touched✨ by✨ water🌍 from✨ that✨ pot✨ becomes✨ unclean✨. So✨ does✨ any✨ drink✨ in✨ that✨ pot✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "Anything✨ touched✨ by✨ part✨ of✨ its✨ dead✨ body✨ becomes✨ unclean✨. Break✨ down✨ an✨ oven✨ or✨ cooking✨ stove✨ it✨ falls✨ on✨; it✨ remains✨ unclean✨ for✨ you✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "A✨ spring✨ or✨ water-filled🌍 pit✨ stays✨ clean✨. Still✨, anything✨ that✨ touches✨ the✨ dead✨ body✨ becomes✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "If✨ part✨ of✨ the✨ dead✨ body✨ falls✨ on✨ dry✨ seed👀 meant✨ for✨ planting✨, the✨ seed👀 stays✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "But✨ wet✨ the✨ seed👀 first✨, and✨ if✨ part✨ of✨ the✨ dead✨ body✨ falls✨ on✨ it✨, the✨ seed👀 becomes✨ unclean✨ for✨ you✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 39,
+      "text": "If✨ an✨ animal✨ you✨ are✨ allowed✨ to✨ eat✨ dies😭 by✨ itself✨, touching✨ its✨ dead✨ body✨ leaves✨ you✨ unclean✨ until✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 40,
+      "text": "Eat✨ from✨ that✨ dead✨ body✨, and✨ you✨ must✨ wash✨ your✨ clothes✨ and✨ stay✨ unclean✨ until✨ evening✨. Carry✨ it✨, and✨ the✨ same✨ rule✨ applies✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 41,
+      "text": "Every💯 ground-crawling🌍 creature✨ is✨ detestable✨. Do✨ not✨ eat✨ one✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 42,
+      "text": "Do✨ not✨ eat✨ crawlers✨ that✨ move✨ on✨ their✨ belly✨, on✨ four✨ legs✨, or✨ on✨ many✨ legs✨. They✨ are✨ detestable✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 43,
+      "text": "Do✨ not✨ make✨ yourselves✨ detestable✨ or✨ unclean✨ through✨ any✨ crawling✨ creature✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 44,
+      "text": "I✨ am✨ the✨ LORD🙏 your✨ God🙏. Set✨ yourselves✨ apart✨ and✨ be✨ holy🕊️, because✨ I✨ am✨ holy🕊️. Do✨ not✨ let✨ any✨ ground-crawling🌍 creature✨ defile✨ you✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 45,
+      "text": "I✨ am✨ the✨ LORD🙏 who✨ brought✨ you✨ up✨ from✨ Egypt✨ to✨ be✨ your✨ God🙏. Be✨ holy🕊️, because✨ I✨ am✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 46,
+      "text": "This✨ is✨ the✨ law✨ about✨ land🌍 animals✨, birds✨, living✨ things✨ in✨ the✨ water🌍, and✨ creatures✨ crawling✨ on✨ the✨ ground🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 47,
+      "text": "It✨ marks✨ the✨ line✨ between✨ unclean✨ and✨ clean✨, between✨ animals✨ you✨ may✨ eat✨ and✨ those✨ you✨ must✨ not✨ eat✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

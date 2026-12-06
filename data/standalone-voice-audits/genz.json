@@ -1,0 +1,986 @@
+{
+  "schemaVersion": 1,
+  "reviewStatus": "voice-triage-only",
+  "model": "owned-ai-style-versus-kjv-naive-bayes-v1",
+  "referenceFingerprintSha256": "a18051469a73ac21372dd3cf5fd482f9fdff918a9e8a1b2828cb9ae4d9b62701",
+  "referencePairs": 30693,
+  "trainingPairs": 5414,
+  "holdoutPairs": 1592,
+  "holdoutBooks": [
+    "2PE",
+    "3JN",
+    "AMO",
+    "DAN",
+    "EXO",
+    "GEN",
+    "JDG",
+    "LAM",
+    "MAL",
+    "MAT",
+    "NUM",
+    "PHP",
+    "ROM",
+    "SNG"
+  ],
+  "holdoutMetrics": {
+    "genzStyleRecall": 0.9692,
+    "formalSourceRecall": 0.978
+  },
+  "threshold": 0,
+  "draftVerses": 3282,
+  "formalLikeFlags": [
+    {
+      "book": "EXO",
+      "chapter": 1,
+      "verse": 7,
+      "score": -0.0565,
+      "draftSha256": "330c839f34e158344aed10c88187e72b47e33d36e67a16ec09427a244ad21119"
+    },
+    {
+      "book": "EXO",
+      "chapter": 1,
+      "verse": 17,
+      "score": -0.0135,
+      "draftSha256": "75aa5b0e28e522909f5d82a11b79504f809932a74f0d58b06978302572970de1"
+    },
+    {
+      "book": "EXO",
+      "chapter": 10,
+      "verse": 20,
+      "score": -0.3755,
+      "draftSha256": "a4690f95f2d295af6ac275527f4ce00c8cbc9c901aef6c8888820f3a95db45a7"
+    },
+    {
+      "book": "EXO",
+      "chapter": 10,
+      "verse": 27,
+      "score": -0.0369,
+      "draftSha256": "93975d272aa540f945dcaee175e50fd69df022ff64e730a606cb71a03246a2ae"
+    },
+    {
+      "book": "EXO",
+      "chapter": 11,
+      "verse": 2,
+      "score": -0.0073,
+      "draftSha256": "95a51f13eeb31ef1c04291990cb6f44c41da5cb32d3e41565c13df05e49da03d"
+    },
+    {
+      "book": "EXO",
+      "chapter": 11,
+      "verse": 10,
+      "score": -0.2273,
+      "draftSha256": "be4ee1730d6dcb9985f3091409f56720e9bde8351dc7117e168018b4b53eab6a"
+    },
+    {
+      "book": "EXO",
+      "chapter": 12,
+      "verse": 9,
+      "score": -0.0147,
+      "draftSha256": "9f260bd3a2d7bb7907f2baa7bbbceb93a3cf0976f501e4b7f76c7a930c1473c0"
+    },
+    {
+      "book": "EXO",
+      "chapter": 13,
+      "verse": 20,
+      "score": -0.026,
+      "draftSha256": "ae3dfecaed707e6c1a73dd6785bc916e944c981516b166bb3296b3e414defd69"
+    },
+    {
+      "book": "EXO",
+      "chapter": 15,
+      "verse": 2,
+      "score": -0.041,
+      "draftSha256": "ad5bcfb78f2d68d335f0a9f8229375bb73f2f9a4b4f67db9e0b27de345ee1da0"
+    },
+    {
+      "book": "EXO",
+      "chapter": 15,
+      "verse": 23,
+      "score": -0.1397,
+      "draftSha256": "9890a3f0c2b04fe47f1ac12a1a55f3fc724e2ffd3e2250deb36f417cb752428f"
+    },
+    {
+      "book": "EXO",
+      "chapter": 16,
+      "verse": 24,
+      "score": -0.3346,
+      "draftSha256": "f297af60c89b5fd776b43d95eef850a6143f3fa2a2a3c5e9c16112f4699f99b9"
+    },
+    {
+      "book": "EXO",
+      "chapter": 16,
+      "verse": 26,
+      "score": -0.1024,
+      "draftSha256": "6a9899c4ba105b1405ae96cf1b82df0ea95256c73e96c24f46ff39282495da77"
+    },
+    {
+      "book": "EXO",
+      "chapter": 16,
+      "verse": 36,
+      "score": -0.0217,
+      "draftSha256": "8d4e2d437691d546867f1cc09049b99cc925c3c57d455cf6480efdb28d20058d"
+    },
+    {
+      "book": "EXO",
+      "chapter": 18,
+      "verse": 3,
+      "score": -0.1249,
+      "draftSha256": "ffbdd6ab8bbba78284e3f82814a233c5d73369e7149f4cf88719a86b16259325"
+    },
+    {
+      "book": "EXO",
+      "chapter": 18,
+      "verse": 27,
+      "score": -0.0099,
+      "draftSha256": "b600c40c984a3b615b82a856f6d1a5311d0b0b0216102d8f394f341708b10265"
+    },
+    {
+      "book": "EXO",
+      "chapter": 19,
+      "verse": 7,
+      "score": -0.042,
+      "draftSha256": "4fafc98cdbac7407849eeb1f905a5806d66d8549a34aecc204cbe7405a130ce2"
+    },
+    {
+      "book": "EXO",
+      "chapter": 2,
+      "verse": 16,
+      "score": -0.0232,
+      "draftSha256": "269fdeb59205ce73ba0d29b1ba0231d504685068936af8a58b3a25cc569b6c7d"
+    },
+    {
+      "book": "EXO",
+      "chapter": 2,
+      "verse": 19,
+      "score": -0.0101,
+      "draftSha256": "c75130a13fac0c8eee403b336410a3e3e6a549e1df1a26665fe536658f1e706c"
+    },
+    {
+      "book": "EXO",
+      "chapter": 2,
+      "verse": 22,
+      "score": -0.352,
+      "draftSha256": "d1e842dcae6e2a9fe12757fabfee6b037621eb8cc9b8104e860d21f026099926"
+    },
+    {
+      "book": "EXO",
+      "chapter": 20,
+      "verse": 3,
+      "score": -0.3455,
+      "draftSha256": "2e59947ce8c1e11ca3da0bf003befbbcaddd278e6053bbff15d24607301b36f3"
+    },
+    {
+      "book": "EXO",
+      "chapter": 20,
+      "verse": 13,
+      "score": -0.482,
+      "draftSha256": "3613bf5f29659e653a4df0108c7101dea6711b95be2650ebc743f15b14091950"
+    },
+    {
+      "book": "EXO",
+      "chapter": 20,
+      "verse": 14,
+      "score": -0.7044,
+      "draftSha256": "d66a44a95ee7d5005aab645cf4fb17f82ba344252e1d52a3a73dbdd29e71cd05"
+    },
+    {
+      "book": "EXO",
+      "chapter": 20,
+      "verse": 15,
+      "score": -0.72,
+      "draftSha256": "2d33b15fed356a21c01b8e6b995e018e480f51454a52bd6f6fb0592399cb5230"
+    },
+    {
+      "book": "EXO",
+      "chapter": 20,
+      "verse": 16,
+      "score": -0.319,
+      "draftSha256": "9761f01ede344af20abc7ac3a98c1f9768bb8ab5fba58a2b43f0243f0d9c4f7c"
+    },
+    {
+      "book": "EXO",
+      "chapter": 20,
+      "verse": 26,
+      "score": -0.1221,
+      "draftSha256": "9347c5dbcd85b1f90308da5e72ee40d6a6e8c1b0c01d71da5a0d94e2da638603"
+    },
+    {
+      "book": "EXO",
+      "chapter": 21,
+      "verse": 21,
+      "score": -0.0258,
+      "draftSha256": "039f7cf6ded6475031cb92785ae3545b0535eaecab802bdf8eae02d74878e6d2"
+    },
+    {
+      "book": "EXO",
+      "chapter": 21,
+      "verse": 24,
+      "score": -0.0453,
+      "draftSha256": "babade449f43265259b1a11446654f28a78b4ae9a83a8638b96a80192ed12389"
+    },
+    {
+      "book": "EXO",
+      "chapter": 21,
+      "verse": 25,
+      "score": -0.0256,
+      "draftSha256": "f41c50fdc401f6bf23bcba1d88776fbec91f1005053156242c60a585b9ff2406"
+    },
+    {
+      "book": "EXO",
+      "chapter": 22,
+      "verse": 8,
+      "score": -0.1259,
+      "draftSha256": "8b4d812b660a7d3c3ecbd63d0417953bb7038bf37f52d9a77989c3964893f3cb"
+    },
+    {
+      "book": "EXO",
+      "chapter": 22,
+      "verse": 11,
+      "score": -0.0121,
+      "draftSha256": "e8a431ff07ad1f779b340e8e4e8cf0e3134f169e171d07ab5a67bc8054c1bf8d"
+    },
+    {
+      "book": "EXO",
+      "chapter": 25,
+      "verse": 7,
+      "score": -0.1102,
+      "draftSha256": "018de44c8508eb045f9259040615160e7716424462c7c21915f4d9a0ba1f660c"
+    },
+    {
+      "book": "EXO",
+      "chapter": 25,
+      "verse": 15,
+      "score": -0.078,
+      "draftSha256": "0045ca27a77191fb1f5674e62ddcdb5812845a83c31c213dfd1222e4c380c802"
+    },
+    {
+      "book": "EXO",
+      "chapter": 26,
+      "verse": 15,
+      "score": -0.344,
+      "draftSha256": "21d8deee6b4726d4a2752cce7c3fb9c0d0a00e4ebd29bcccfb63cf32badde16f"
+    },
+    {
+      "book": "EXO",
+      "chapter": 26,
+      "verse": 26,
+      "score": -0.0454,
+      "draftSha256": "804c1eef8a9349a9cb7a0e003500f599580a5c155863df3d0867c729a1e40e56"
+    },
+    {
+      "book": "EXO",
+      "chapter": 27,
+      "verse": 15,
+      "score": -0.0295,
+      "draftSha256": "8b3232357d4ebb807e43932737b0fa82ad2286c328f3490bd2748913d1b012f1"
+    },
+    {
+      "book": "EXO",
+      "chapter": 28,
+      "verse": 13,
+      "score": -0.0284,
+      "draftSha256": "93fd1449dbe1c3da5a449c6a37ad6707d50cba77f54904ae7698a1ca21c3e7b7"
+    },
+    {
+      "book": "EXO",
+      "chapter": 28,
+      "verse": 17,
+      "score": -0.0601,
+      "draftSha256": "f64de84f7597bc2a77002c4890ea6bf82626ff0dc1a1610a6d890e7f10e85d6b"
+    },
+    {
+      "book": "EXO",
+      "chapter": 28,
+      "verse": 19,
+      "score": -0.0555,
+      "draftSha256": "2f050cffbd775d0e0140070c6ad6224ab4e3ff11c0fbb9e64b89f94d7e09734b"
+    },
+    {
+      "book": "EXO",
+      "chapter": 29,
+      "verse": 27,
+      "score": -0.0304,
+      "draftSha256": "003a5107afaf9c4a92cf2756b2819837f944e84b15b697aec25ba303e812aeed"
+    },
+    {
+      "book": "EXO",
+      "chapter": 29,
+      "verse": 34,
+      "score": -0.1679,
+      "draftSha256": "99cf185717d37060ef3d9d43c9a9dce6439e0af207c70eae57c8a8a59cbf3eed"
+    },
+    {
+      "book": "EXO",
+      "chapter": 29,
+      "verse": 39,
+      "score": -0.0423,
+      "draftSha256": "fc949b852531fdf9566e877d772ce8da2dc8223cb4b3bd27a3f9377f9bad11c8"
+    },
+    {
+      "book": "EXO",
+      "chapter": 3,
+      "verse": 3,
+      "score": -0.026,
+      "draftSha256": "12d8f85d80bcd1dd65756490b0a7a939ec3aa6c81752d289c2173a47a94b9ce4"
+    },
+    {
+      "book": "EXO",
+      "chapter": 30,
+      "verse": 24,
+      "score": -0.0413,
+      "draftSha256": "fe40ddd322de84f8e52354562d37effedf4f9b123dbb4cf47f8c5a78c3a288bf"
+    },
+    {
+      "book": "EXO",
+      "chapter": 33,
+      "verse": 19,
+      "score": -0.0879,
+      "draftSha256": "ade8b800e3a05aca32239356641454c400e17479c65c58e9e3d4de11e2999580"
+    },
+    {
+      "book": "EXO",
+      "chapter": 34,
+      "verse": 5,
+      "score": -0.1245,
+      "draftSha256": "8f892ec51879a45823ec32f8c9d10e68de538f8e7bbb847feb35702db44949ed"
+    },
+    {
+      "book": "EXO",
+      "chapter": 34,
+      "verse": 17,
+      "score": -0.2718,
+      "draftSha256": "1b55a97ac7f382839f26dd02699f16fca64ad138f321b32a0f7edf7daa1dd339"
+    },
+    {
+      "book": "EXO",
+      "chapter": 34,
+      "verse": 25,
+      "score": -0.2074,
+      "draftSha256": "4dcf52620ae1ee003e87bc0a29458380e248bad1f4656cff5a898f6a211a93fc"
+    },
+    {
+      "book": "EXO",
+      "chapter": 35,
+      "verse": 9,
+      "score": -0.0554,
+      "draftSha256": "70de68035f55fe12ab92a7ab4f85715a2fded2f9b6cbd7b5d1345e539026541f"
+    },
+    {
+      "book": "EXO",
+      "chapter": 35,
+      "verse": 19,
+      "score": -0.081,
+      "draftSha256": "91ecde0776da90817126dc5ec93bc6207b94a6e932117ff730ad0d9712d04523"
+    },
+    {
+      "book": "EXO",
+      "chapter": 36,
+      "verse": 20,
+      "score": -0.3086,
+      "draftSha256": "2e80b9a8676c84d01c1552bdab1cc75c990443cbff643df76dadc47e2f357120"
+    },
+    {
+      "book": "EXO",
+      "chapter": 36,
+      "verse": 31,
+      "score": -0.169,
+      "draftSha256": "16db68469e1b25bd31bbdea8d60bd45247a2dd0f7bfa22a13ab3e7722078f470"
+    },
+    {
+      "book": "EXO",
+      "chapter": 36,
+      "verse": 36,
+      "score": -0.2197,
+      "draftSha256": "356c04c94c092b0bb5ab2fb92f6d206122d3de7aeff963b5d289bf6059bea345"
+    },
+    {
+      "book": "EXO",
+      "chapter": 4,
+      "verse": 26,
+      "score": -0.0627,
+      "draftSha256": "2e325e2869009eb111bdb2f386313836c1c0be78a2ec6a10cba57d325d4e23fa"
+    },
+    {
+      "book": "EXO",
+      "chapter": 6,
+      "verse": 3,
+      "score": -0.1449,
+      "draftSha256": "1d5a32c90784f5cb5307df19b29d9a7599f16cba7b12fe3e8fa553abdf36fdbc"
+    },
+    {
+      "book": "EXO",
+      "chapter": 7,
+      "verse": 3,
+      "score": -0.0788,
+      "draftSha256": "73dac5cb27984d7aa7adf911f330468c3bc53a3565997bceb37ded78fcadb5d7"
+    },
+    {
+      "book": "EXO",
+      "chapter": 8,
+      "verse": 31,
+      "score": -0.1711,
+      "draftSha256": "8a679e4381b37a953602b37ad06e2a01f5cd73b90e7f004d56453c5a443a5f45"
+    },
+    {
+      "book": "EXO",
+      "chapter": 8,
+      "verse": 32,
+      "score": -0.2551,
+      "draftSha256": "346c8a254143b98eccae0f0700b5219defadfc82b8c198bf2ff8ba62fc32b6b0"
+    },
+    {
+      "book": "EXO",
+      "chapter": 9,
+      "verse": 31,
+      "score": -0.0525,
+      "draftSha256": "96bcd8dd2c178b1b685d9b4e93affeac34c5f07ba8f817531d653514678b6430"
+    },
+    {
+      "book": "EXO",
+      "chapter": 9,
+      "verse": 32,
+      "score": -0.3135,
+      "draftSha256": "d8b0721fd4dcb5876d1fc58553b32594d7cb9758ef9c9a3c0100feee00b01dcf"
+    },
+    {
+      "book": "GEN",
+      "chapter": 1,
+      "verse": 3,
+      "score": -0.0333,
+      "draftSha256": "d20fabbdf1727d02fdbe54b5fe4cffb24f36549578b752b9c1d1e4922f137a84"
+    },
+    {
+      "book": "GEN",
+      "chapter": 11,
+      "verse": 30,
+      "score": -0.578,
+      "draftSha256": "38d962f152698e1b6ec03c45acbd1154b23d1a1546b33626bde351a844e361f3"
+    },
+    {
+      "book": "GEN",
+      "chapter": 14,
+      "verse": 2,
+      "score": -0.0144,
+      "draftSha256": "70ee86e344ef18a538ba6c0945038458aaa8b5c0d65af184fd43307f3ae903c8"
+    },
+    {
+      "book": "GEN",
+      "chapter": 14,
+      "verse": 10,
+      "score": -0.0123,
+      "draftSha256": "de36c570b106d91c4132baa6ab15932ccd5404816b288ceab6fbc842c6e3ca4d"
+    },
+    {
+      "book": "GEN",
+      "chapter": 15,
+      "verse": 6,
+      "score": -0.1159,
+      "draftSha256": "8f8905592ce4c906ff13a245a62934576920dd27bdfe1e0573c27c435e024727"
+    },
+    {
+      "book": "GEN",
+      "chapter": 15,
+      "verse": 21,
+      "score": -0.1061,
+      "draftSha256": "0457d8ec87e1fd1c78d51efd81c9a9755b2acce4bc547e724cdae2bce1169fd3"
+    },
+    {
+      "book": "GEN",
+      "chapter": 17,
+      "verse": 1,
+      "score": -0.0488,
+      "draftSha256": "01bd7829e21b35de1a43cb250575a89f8626e2a73895097d3840aa7e69dd2d11"
+    },
+    {
+      "book": "GEN",
+      "chapter": 17,
+      "verse": 2,
+      "score": -0.0654,
+      "draftSha256": "00f7db5f0974874e95c0e8d5f4bd9bb55dc3daf6d475b64c03f1ee30a899c643"
+    },
+    {
+      "book": "GEN",
+      "chapter": 17,
+      "verse": 11,
+      "score": -0.1639,
+      "draftSha256": "516f34c106fc7b9fd98bb4f7086f83efeece2204c8d2426e1982d4beb9b2fb73"
+    },
+    {
+      "book": "GEN",
+      "chapter": 17,
+      "verse": 20,
+      "score": -0.0898,
+      "draftSha256": "e03450300dbc8078103aaae51436814342357f9805ea2bd9cfee0764f819dd5c"
+    },
+    {
+      "book": "GEN",
+      "chapter": 17,
+      "verse": 24,
+      "score": -0.0771,
+      "draftSha256": "c1d1f433a8aa7b4e09a2f816e4ba5011b8d981761e907cf48d3810adf41f743a"
+    },
+    {
+      "book": "GEN",
+      "chapter": 17,
+      "verse": 25,
+      "score": -0.051,
+      "draftSha256": "b31d963f9a589b13613df167b36a726d1d2168848cf8801f199c9894403aeba4"
+    },
+    {
+      "book": "GEN",
+      "chapter": 17,
+      "verse": 26,
+      "score": -0.148,
+      "draftSha256": "fa231cbb59923cebea652aa5a2ee35e741d4ce9c7314751bf474e172577524e7"
+    },
+    {
+      "book": "GEN",
+      "chapter": 18,
+      "verse": 20,
+      "score": -0.0818,
+      "draftSha256": "2c59024fb33d60b2a17a13a481a6cdd78cdaa13b3a00cf75ed7f79d20692d181"
+    },
+    {
+      "book": "GEN",
+      "chapter": 18,
+      "verse": 27,
+      "score": -0.1064,
+      "draftSha256": "0ac4fc1d6b4c568b8a29a0ac47b62610d3940e6760b1a2f1f9a126ea335e9ee8"
+    },
+    {
+      "book": "GEN",
+      "chapter": 18,
+      "verse": 29,
+      "score": -0.0165,
+      "draftSha256": "89dd18a6e2a46b0262307ae64353864303d18c6e756181f0ca691439e20d1c98"
+    },
+    {
+      "book": "GEN",
+      "chapter": 18,
+      "verse": 30,
+      "score": -0.0078,
+      "draftSha256": "01c8ca4b1add9c9525fc5f8a271805c5a392f39f8db002e4057c0adb8ddaed62"
+    },
+    {
+      "book": "GEN",
+      "chapter": 18,
+      "verse": 31,
+      "score": -0.0835,
+      "draftSha256": "60b6e1033582abdba72265b0dd7882fd11b532fe308ef55b803f6bf09d3e46e2"
+    },
+    {
+      "book": "GEN",
+      "chapter": 18,
+      "verse": 32,
+      "score": -0.066,
+      "draftSha256": "fa998b18e465d2880336f962ca3d74b6455d992d8c980ef25cb4e552dc8684ed"
+    },
+    {
+      "book": "GEN",
+      "chapter": 19,
+      "verse": 18,
+      "score": -0.0565,
+      "draftSha256": "efed537b0fcf3e516f79dd9af690712b068ee311ccea41242cfaaa7bbe0c9203"
+    },
+    {
+      "book": "GEN",
+      "chapter": 19,
+      "verse": 23,
+      "score": -0.0321,
+      "draftSha256": "2ea88ed7b7c441b45cf8f5b431ba6577cb1eff3c9c2677359e91d2536ac95909"
+    },
+    {
+      "book": "GEN",
+      "chapter": 19,
+      "verse": 24,
+      "score": -0.0434,
+      "draftSha256": "e57245c85180f28549b6be782709b3d2a50cb9f330cba9c206400897d1a0a56d"
+    },
+    {
+      "book": "GEN",
+      "chapter": 19,
+      "verse": 29,
+      "score": -0.1593,
+      "draftSha256": "b85c18c0e66d7b46595aea85233c94318258927280cc2f1c18c312189f39b582"
+    },
+    {
+      "book": "GEN",
+      "chapter": 2,
+      "verse": 8,
+      "score": -0.0727,
+      "draftSha256": "2fd3683f44ab72c97b4b40f6265c4b94e0c3e03e15be9a55ff2349261665e92f"
+    },
+    {
+      "book": "GEN",
+      "chapter": 2,
+      "verse": 12,
+      "score": -0.2573,
+      "draftSha256": "6cbf0cab4d42a155854c92173d1f2cb8d8ff2036c1b72edcb3660f8cc43b6025"
+    },
+    {
+      "book": "GEN",
+      "chapter": 2,
+      "verse": 18,
+      "score": -0.1954,
+      "draftSha256": "407bbe576ee9f1e37bbf6f94853688106656d7264077fe024ad878c8c712ea9e"
+    },
+    {
+      "book": "GEN",
+      "chapter": 2,
+      "verse": 22,
+      "score": -0.0072,
+      "draftSha256": "1db03d0307d8f0ae45028ad2cd770966b731ba6edb0fc0c7eb5c0277a0cfe225"
+    },
+    {
+      "book": "GEN",
+      "chapter": 2,
+      "verse": 23,
+      "score": -0.02,
+      "draftSha256": "b67e59fe488698174c2e365922a106686a2a52391b508b6da93d79e43dc0d400"
+    },
+    {
+      "book": "GEN",
+      "chapter": 2,
+      "verse": 25,
+      "score": -0.1691,
+      "draftSha256": "21a12bb260e881cbbdb4caecd815bb1dafd439d768a547367e37a118000c33c5"
+    },
+    {
+      "book": "GEN",
+      "chapter": 20,
+      "verse": 11,
+      "score": -0.0887,
+      "draftSha256": "5c4df8ab211f486ba0220da76621409a545e052c5adfe2fa2f279461f50af0f6"
+    },
+    {
+      "book": "GEN",
+      "chapter": 21,
+      "verse": 9,
+      "score": -0.1093,
+      "draftSha256": "6d1421557fd97a73fab79ac76d418457fed4e8f9d050c4ae2bf3b306e4a96b68"
+    },
+    {
+      "book": "GEN",
+      "chapter": 21,
+      "verse": 13,
+      "score": -0.0653,
+      "draftSha256": "8ae3ab1f2b5e1ba7d482df7ce34addbb91c6356621685a00d710910fe0e617a9"
+    },
+    {
+      "book": "GEN",
+      "chapter": 21,
+      "verse": 27,
+      "score": -0.0118,
+      "draftSha256": "fe8d5f63ceff232b55952f7f80f1ff5e9783b5946d898e2868ccd788a31670cb"
+    },
+    {
+      "book": "GEN",
+      "chapter": 22,
+      "verse": 6,
+      "score": -0.0522,
+      "draftSha256": "57bcd4f83649c85b6da6729e393807846dea0279ac6db2f9a8d5053155720774"
+    },
+    {
+      "book": "GEN",
+      "chapter": 22,
+      "verse": 7,
+      "score": -0.0349,
+      "draftSha256": "14fcad11f9a64d27d88331ac2ef373eddac8dc85aee16910a499f0a316bb95ce"
+    },
+    {
+      "book": "GEN",
+      "chapter": 22,
+      "verse": 21,
+      "score": -0.0419,
+      "draftSha256": "e4ff22dee3c34950431e7d91356118b218990f4685361cc5ab33a57b428eca48"
+    },
+    {
+      "book": "GEN",
+      "chapter": 22,
+      "verse": 22,
+      "score": -0.4059,
+      "draftSha256": "dc6845e5b27d6529d989266434ac6f5c3af9ce69fe77eda1d37a359937a03da7"
+    },
+    {
+      "book": "GEN",
+      "chapter": 22,
+      "verse": 24,
+      "score": -0.3211,
+      "draftSha256": "0839ab99e7423a06a8cf9350757f383dcaeac80a8701b828df5e49626bf9cd52"
+    },
+    {
+      "book": "GEN",
+      "chapter": 23,
+      "verse": 1,
+      "score": -0.0962,
+      "draftSha256": "90cb2e998884a9fa458013faa0093dc16b7db06db03ad6fc8ea4dc606e2ebcd6"
+    },
+    {
+      "book": "GEN",
+      "chapter": 23,
+      "verse": 12,
+      "score": -0.0844,
+      "draftSha256": "307ebc6a60a7616ca10c862f32df77d922cc3de378122f0ccb430f3819d45d50"
+    },
+    {
+      "book": "GEN",
+      "chapter": 23,
+      "verse": 19,
+      "score": -0.1012,
+      "draftSha256": "b721ee2541d2478814db77b306c5c49b59a0b36ff9e3092380ba8c96ebd298d3"
+    },
+    {
+      "book": "GEN",
+      "chapter": 24,
+      "verse": 3,
+      "score": -0.014,
+      "draftSha256": "f344519d6b828548553f24e3744f1d5a8a717d9219b8c981be88a2c3e508c845"
+    },
+    {
+      "book": "GEN",
+      "chapter": 24,
+      "verse": 26,
+      "score": -0.1689,
+      "draftSha256": "885b72ff9668558220ec6d03e7dd72ac08fedb1ba1c5809755224f7768a9252d"
+    },
+    {
+      "book": "GEN",
+      "chapter": 24,
+      "verse": 32,
+      "score": -0.0396,
+      "draftSha256": "e9bc8f3a3e1eeada40c454c033ee3059b9414aacd3153a48e238cd7e665f1877"
+    },
+    {
+      "book": "GEN",
+      "chapter": 24,
+      "verse": 33,
+      "score": -0.1346,
+      "draftSha256": "1b365fe651e48f617b560d7699a87c746d8a2ae07d1c44b81cb06d4633a0c32f"
+    },
+    {
+      "book": "GEN",
+      "chapter": 24,
+      "verse": 47,
+      "score": -0.0336,
+      "draftSha256": "e801c1cd449a01df42cf589a4a36211cf4f4b10d5205f47dce64efb290b33f37"
+    },
+    {
+      "book": "GEN",
+      "chapter": 24,
+      "verse": 67,
+      "score": -0.0909,
+      "draftSha256": "45b4969f9029788174919a93c7c284b3fdc13a17416abd5f8df332ea8af84619"
+    },
+    {
+      "book": "GEN",
+      "chapter": 25,
+      "verse": 9,
+      "score": -0.0156,
+      "draftSha256": "3eaf942601dc7084bfb93979df3eb59612fe1046e656d5f891bcf02f32db6bed"
+    },
+    {
+      "book": "GEN",
+      "chapter": 25,
+      "verse": 14,
+      "score": -0.1002,
+      "draftSha256": "1e072f254f456901d3e3798a4eb20ff5843183dd57aaf9319e17ade05c63b8b7"
+    },
+    {
+      "book": "GEN",
+      "chapter": 25,
+      "verse": 15,
+      "score": -0.0983,
+      "draftSha256": "d7d0f1440c280fbc6b6f18c221bd546060a83cde08e75d611418288f60334515"
+    },
+    {
+      "book": "GEN",
+      "chapter": 25,
+      "verse": 21,
+      "score": -0.2956,
+      "draftSha256": "d8fdc65c0de8278f75cc30f98e93eb414f97ed1310de92cba8e6cada47650d10"
+    },
+    {
+      "book": "GEN",
+      "chapter": 26,
+      "verse": 17,
+      "score": -0.1042,
+      "draftSha256": "25b674fe1c1f9c08cb25e84f834280baea215cbcd9d875b9505155c649a89705"
+    },
+    {
+      "book": "GEN",
+      "chapter": 27,
+      "verse": 2,
+      "score": -0.313,
+      "draftSha256": "4c61fc11ac273acff75198dd22af8f99ce2953ef4742e3f6789142d3526cce4d"
+    },
+    {
+      "book": "GEN",
+      "chapter": 27,
+      "verse": 17,
+      "score": -0.041,
+      "draftSha256": "2fdcc7541ae6a0ed6898da2f2a22856a79190aa22d3ad111ff280216350fa182"
+    },
+    {
+      "book": "GEN",
+      "chapter": 28,
+      "verse": 8,
+      "score": -0.0821,
+      "draftSha256": "9f57e9cfc9ef96fc8eebfec9f054880a019b80242ce80c15bbc109d1e612aadd"
+    },
+    {
+      "book": "GEN",
+      "chapter": 28,
+      "verse": 16,
+      "score": -0.0693,
+      "draftSha256": "67c292ed0caf2bdb6a07a6668ebd0aea6c083df72120adb286fc197e72038b31"
+    },
+    {
+      "book": "GEN",
+      "chapter": 28,
+      "verse": 21,
+      "score": -0.0828,
+      "draftSha256": "6563aaf486ef08292633f5b3bfb384e65335ba6ab3c0ddf268c52b29aa45ae0e"
+    },
+    {
+      "book": "GEN",
+      "chapter": 29,
+      "verse": 10,
+      "score": -0.0449,
+      "draftSha256": "de3ad0ce49f07098aa6232a3eb7d408faeb83ca840942fd418e5dff850e9943c"
+    },
+    {
+      "book": "GEN",
+      "chapter": 29,
+      "verse": 11,
+      "score": -0.4654,
+      "draftSha256": "8ad7a10cff002265d0989d30f246b685cf0315fd88bb7c315796e62bc1a1bdc3"
+    },
+    {
+      "book": "GEN",
+      "chapter": 29,
+      "verse": 31,
+      "score": -0.1197,
+      "draftSha256": "56428ccc104a1c9441ce2d4310747ff97d68038e8b3697ce8f5ac51ddfe26a50"
+    },
+    {
+      "book": "GEN",
+      "chapter": 29,
+      "verse": 34,
+      "score": -0.0634,
+      "draftSha256": "d07529776aca5c2b3ce8fb80de82e0e4437e13b94ca8269752fada9d812b942e"
+    },
+    {
+      "book": "GEN",
+      "chapter": 3,
+      "verse": 4,
+      "score": -0.1951,
+      "draftSha256": "627c4e6896efe3c4ffc57a5c17955d260388fc214bb5b55eae62f973c27deac9"
+    },
+    {
+      "book": "GEN",
+      "chapter": 3,
+      "verse": 8,
+      "score": -0.0379,
+      "draftSha256": "f6a8bd2b8dadd5ca69627cd67935f0cee49faa6e116396254ed5769b30e3bdc7"
+    },
+    {
+      "book": "GEN",
+      "chapter": 3,
+      "verse": 23,
+      "score": -0.0239,
+      "draftSha256": "77581303f7d05183b98946fbc458fd11820a90001f2abb4ef346b114b53fac6c"
+    },
+    {
+      "book": "GEN",
+      "chapter": 31,
+      "verse": 47,
+      "score": -0.065,
+      "draftSha256": "dafc3c570a2e890f6845b9097a4780c1b14cc3cb206ef7ca9ea192c3be0a729e"
+    },
+    {
+      "book": "GEN",
+      "chapter": 33,
+      "verse": 20,
+      "score": -0.0367,
+      "draftSha256": "5c7f94c516110a6af546654aba6b43c01bdebb1c0169a24c01e10ed1e76cfe07"
+    },
+    {
+      "book": "GEN",
+      "chapter": 34,
+      "verse": 1,
+      "score": -0.0528,
+      "draftSha256": "6644a3ddf8e913941c374571dd08b0fa58631c6e791b92cb3a85db26affbbb16"
+    },
+    {
+      "book": "GEN",
+      "chapter": 34,
+      "verse": 27,
+      "score": -0.2683,
+      "draftSha256": "ba9b3344f6825ecbbf28d5385fb7a04741537742b581e6d0f8a402de2ceb72da"
+    },
+    {
+      "book": "GEN",
+      "chapter": 36,
+      "verse": 27,
+      "score": -0.1488,
+      "draftSha256": "fe627071a3b5ed1001cde7df5ac52c58bc36c4def7f07555c08fe03e4b24d9de"
+    },
+    {
+      "book": "GEN",
+      "chapter": 36,
+      "verse": 28,
+      "score": -0.0792,
+      "draftSha256": "5f15e2f261044436d1750445c072f3f34434cc955bc2a773c243df1dc1c654f4"
+    },
+    {
+      "book": "GEN",
+      "chapter": 38,
+      "verse": 26,
+      "score": -0.1745,
+      "draftSha256": "d8339c3efa6ff38e30a2f943bd03940e087412f5cd9777ac72c464bda2af5bbb"
+    },
+    {
+      "book": "GEN",
+      "chapter": 4,
+      "verse": 21,
+      "score": -0.0481,
+      "draftSha256": "a9a029c9e50e57f835169a79625b3419f2f6344899a8bff1758eb14c72e79871"
+    },
+    {
+      "book": "GEN",
+      "chapter": 4,
+      "verse": 23,
+      "score": -0.1125,
+      "draftSha256": "e003fb3e1818af05f5897d774bcea9bcafd41fa26b7ea3294a45668c306ddeb9"
+    },
+    {
+      "book": "GEN",
+      "chapter": 40,
+      "verse": 20,
+      "score": -0.1225,
+      "draftSha256": "6563261ac08ded7cec63efbe66be56affaecf05f5ea0e17b93356dda91bed612"
+    },
+    {
+      "book": "GEN",
+      "chapter": 41,
+      "verse": 16,
+      "score": -0.2014,
+      "draftSha256": "8eeb2c4662e323dccb578812998efc33ac8014e378cc3bb2797f22acee22e958"
+    },
+    {
+      "book": "GEN",
+      "chapter": 49,
+      "verse": 12,
+      "score": -0.1068,
+      "draftSha256": "a4bd52295efe9dc663b523863651ac7a17608ede2e34528ccb108680a6e1ae5a"
+    },
+    {
+      "book": "LEV",
+      "chapter": 10,
+      "verse": 2,
+      "score": -0.1194,
+      "draftSha256": "e30b6cbc7582e7301510cdd5dca3e3dd42bbd0cee11954cc4d616345451b8383"
+    }
+  ],
+  "note": "The separate AI Bible supplies style examples only. A positive score never approves original wording, meaning, or emoji choices."
+}

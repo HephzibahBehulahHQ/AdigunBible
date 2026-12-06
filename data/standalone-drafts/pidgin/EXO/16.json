@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 16,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "2a1eb4a65bc9032e02a08e1e331b6f90a631eda115ef6ae2452a849eee3f91ce",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify travel date/location, complaint speech, meat and bread timing, dew/quail/manna details, one/two omer amounts, Sabbath exceptions, the jar before the Testimony, forty years, and omer-ephah ratio. Compare the manna question/statement in verse 15 across source witnesses.",
+    "Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Israel✨ people✨ leave✨ Elim✨ and✨ reach✨ the✨ wilderness✨ of✨ Sin😭 between✨ Elim✨ and✨ Sinai✨ on✨ day✨ fifteen✨ of✨ the✨ second✨ month✨ after✨ them✨ comot✨ from✨ Egypt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "For✨ that✨ wilderness✨, all✨ Israel✨ people✨ begin✨ complain✨ against✨ Moses✨ and✨ Aaron✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Them✨ cry😭: 'If✨ only✨ the✨ LORD🙏 hand✨ kill😭 us✨ for✨ Egypt✨! There✨ we✨ sit✨ by✨ pots✨ of✨ meat✨ and✨ chop✨ bread✨ till✨ belle✨ full✨. Una✨ bring✨ us✨ here✨ make✨ hunger✨ kill😭 this✨ whole💯 gathering✨!'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "The✨ LORD🙏 tell✨ Moses✨: 'See👀, I✨ go✨ rain✨ bread✨ from✨ heaven🌍 for✨ una✨. Each✨ day✨ the✨ people✨ go✨ gather✨ just✨ the✨ amount✨ for✨ that✨ day✨; na✨ so✨ I✨ go✨ test✨ whether✨ them✨ go✨ obey✨ my✨ law✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "'On✨ day✨ six✨, make✨ them✨ prepare✨ wetin✨ them✨ gather✨; e✨ go✨ be✨ twice✨ their✨ usual✨ daily✨ amount✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Moses✨ and✨ Aaron✨ tell✨ all✨ Israel✨ children🫶: 'By✨ evening✨ una✨ go✨ know✨ say✨ na✨ the✨ LORD🙏 bring✨ una✨ out✨ of✨ Egypt✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "'By✨ morning✨ una✨ go✨ see👀 the✨ LORD🙏 glory✨, because✨ e✨ hear✨ una✨ complaints✨ against✨ am✨. Who✨ we✨ be✨ that✨ una✨ dey✨ complain✨ to✨ us✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Moses✨ add✨: 'The✨ LORD🙏 go✨ give✨ una✨ meat✨ for✨ evening✨ and✨ enough✨ bread✨ for✨ morning✨, because✨ e✨ don✨ hear✨ una✨ complaints✨. Who✨ we✨ be✨? Una✨ no✨ dey✨ complain✨ against✨ us✨; na✨ the✨ LORD🙏 una✨ dey✨ challenge✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Moses✨ tell✨ Aaron✨: 'Call✨ all✨ Israel✨ people✨ come✨ near✨ the✨ LORD🙏, because✨ e✨ don✨ hear✨ their✨ complaints✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "As✨ Aaron✨ speak✨ to✨ everybody💯, them✨ face✨ wilderness✨ and✨ see👀 the✨ LORD🙏 glory✨ appear✨ inside✨ cloud✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "The✨ LORD🙏 speak✨ to✨ Moses✨ again✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "'I✨ hear✨ Israel✨ people✨ complaints✨. Tell✨ them✨: For✨ evening✨ una✨ go✨ eat✨ meat✨; by✨ morning✨ bread✨ go✨ fill✨ una✨. Then✨ una✨ go✨ know✨ say✨ I✨ be✨ the✨ LORD🙏 una✨ God🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "As✨ evening✨ land🌍, quails✨ come✨ cover✨ the✨ whole💯 camp✨. By✨ morning✨ dew✨ don✨ settle✨ all✨ around✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "When✨ dew✨ lift✨, small✨ round✨ things✨ lie✨ on✨ wilderness✨ ground🌍, fine✨ like✨ frost✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Israel✨ people✨ see👀 am✨ and✨ ask✨ one✨ another✨: 'Na✨ manna✨ be✨ this✨?' Them✨ no✨ know✨ wetin✨ e✨ be✨. Moses✨ tell✨ them✨: 'Na✨ the✨ bread✨ wey✨ the✨ LORD🙏 give✨ una✨ to✨ eat✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "'The✨ LORD🙏 command✨ this✨: gather✨ according✨ to✨ how✨ much✨ each✨ person✨ fit✨ eat✨, one✨ omer✨ per✨ person✨. Count✨ everybody💯 for✨ your✨ tent✨ and✨ carry✨ their✨ share✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Israel✨ children🫶 do✨ so✨. Some✨ gather✨ plenty💯, others✨ gather✨ less✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "But✨ when✨ them✨ measure✨ with✨ omer✨, person✨ wey✨ gather✨ plenty💯 get✨ no✨ extra✨, and✨ person✨ wey✨ gather✨ small✨ no✨ lack✨. Everybody💯 get✨ wetin✨ e✨ need✨ to✨ eat✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Moses✨ warn✨ them✨: 'Nobody✨ should✨ leave✨ any✨ of✨ this✨ food✨ till✨ morning✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "But✨ some✨ no✨ listen✨ to✨ Moses✨. Them✨ keep✨ some✨ till✨ morning✨; worms✨ enter✨, e✨ begin✨ stink✨, and✨ Moses✨ vex✨ for✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Every💯 morning✨ each✨ person✨ gather✨ wetin✨ e✨ need✨. When✨ sun🔥 heat🔥 rise✨, the✨ manna✨ melt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "On✨ day✨ six✨, them✨ gather✨ twice✨ the✨ bread✨, two✨ omers✨ per✨ person✨. All✨ the✨ leaders✨ come✨ tell✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Moses✨ answer✨: 'Na✨ wetin✨ the✨ LORD🙏 don✨ say✨. Tomorrow✨ na✨ holy🕊️ Sabbath✨ rest🕊️ for✨ am✨. Bake✨ today✨ wetin✨ una✨ want✨ bake✨, boil✨ today✨ wetin✨ una✨ want✨ boil✨, and✨ keep✨ the✨ rest🕊️ till✨ morning✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Them✨ keep✨ the✨ food✨ as✨ Moses✨ tell✨ them✨. By✨ morning✨ e✨ no✨ stink✨, and✨ no✨ worm✨ dey✨ inside✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Moses✨ say✨: 'Eat✨ am✨ today✨. Today✨ na✨ Sabbath✨ for✨ the✨ LORD🙏; una✨ no✨ go✨ find✨ any✨ for✨ field🌍 today✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "'Gather✨ am✨ for✨ six✨ days✨. But✨ day✨ seven✨ na✨ Sabbath✨, and✨ no✨ manna✨ go✨ dey✨ that✨ day✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Still✨, some✨ people✨ go✨ out✨ to✨ gather✨ on✨ day✨ seven✨. Them✨ find✨ nothing✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "The✨ LORD🙏 ask✨ Moses✨: 'How✨ long✨ una✨ go✨ refuse✨ to✨ keep✨ my✨ commands✨ and✨ laws✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "'See👀, na✨ the✨ LORD🙏 give✨ una✨ Sabbath✨. Na✨ why✨ e✨ give✨ two✨ days✨ food✨ on✨ day✨ six✨. Everybody💯 must✨ stay✨ for✨ im✨ place✨; nobody✨ should✨ go✨ out✨ on✨ day✨ seven✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Na✨ so✨ everybody💯 rest🕊️ for✨ day✨ seven✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Israel✨ people✨ name✨ that✨ food✨ Manna✨. E✨ white✨ like✨ coriander✨ seed👀, and✨ im✨ taste✨ sweet✨ like✨ honey✨ wafer✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Moses✨ say✨: 'The✨ LORD🙏 command✨ this✨: keep✨ one✨ omer✨ full✨ for✨ una✨ descendants✨, so✨ them✨ fit✨ see👀 the✨ bread✨ wey✨ I✨ feed✨ una✨ for✨ wilderness✨ after✨ I✨ bring✨ una✨ out✨ of✨ Egypt✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "Moses✨ tell✨ Aaron✨: 'Take✨ one✨ jar✨, fill✨ am✨ with✨ one✨ omer✨ of✨ manna✨, and✨ set✨ am✨ before✨ the✨ LORD🙏 for✨ future✨ generations✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Aaron✨ obey✨ the✨ LORD🙏 command✨ to✨ Moses✨; e✨ put✨ the✨ manna✨ before✨ the✨ Testimony✨, to✨ keep✨ am✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "Israel✨ children🫶 eat✨ manna✨ for✨ forty✨ years✨ until✨ them✨ reach✨ settled✨ land🌍, all✨ the✨ way✨ to✨ Canaan✨ border✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "One✨ omer✨ na✨ one✨ tenth✨ of✨ one✨ ephah✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

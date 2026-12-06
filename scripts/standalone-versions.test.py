@@ -44,6 +44,86 @@ class StandaloneVersionTests(unittest.TestCase):
         pidgin_in_genz = [{'number': 1, 'text': 'Na✨ so✨ God🙏 make✨ earth🌍.'}]
         with self.assertRaisesRegex(ValueError, 'Pidgin wording'):
             module['validate_rows'](pidgin_in_genz, [1], original, 'genz')
+        broken_json = [{'number': 1, 'text': module['emojify_draft']('Na God make sky Nah}, {')}]
+        with self.assertRaisesRegex(ValueError, 'JSON fragment'):
+            module['validate_rows'](broken_json, [1], original, 'pidgin')
+
+    def test_repetitive_model_output_is_rejected(self):
+        original = {14: 'I shall be a fugitive and a vagabond in the earth.'}
+        loop = [{'number': 14, 'text': module['emojify_draft']('I don chop, ' * 12)}]
+        with self.assertRaisesRegex(ValueError, 'Repetitive output loop'):
+            module['validate_rows'](loop, [14], original, 'pidgin')
+
+    def test_local_pidgin_trial_rejects_source_like_syntax(self):
+        original = {1: 'Build an incense altar from acacia wood.'}
+        source_like = (
+            'And you go make altar to burn incense on.',
+            'One cubit go be the length of am.',
+            'Cover the top of am round about.',
+            'Two golden rings go you make to am.',
+            'Thou shalt build am.',
+        )
+        for draft in source_like:
+            with self.subTest(draft=draft), self.assertRaisesRegex(ValueError, 'Source-like syntax'):
+                module['validate_rows']([{'number': 1, 'text': module['emojify_draft'](draft)}],
+                                        [1], original, 'pidgin')
+        natural = [{'number': 1, 'text': module['emojify_draft']('Make dem use acacia wood build altar for incense.')}]
+        self.assertEqual(module['validate_rows'](natural, [1], original, 'pidgin'), natural)
+        natural_position = [{'number': 1, 'text': module['emojify_draft']('Make dem put the cover for top of am.')}]
+        self.assertEqual(module['validate_rows'](natural_position, [1], original, 'pidgin'), natural_position)
+
+    def test_provisional_emojis_follow_core_scripture_context(self):
+        text = module['emojify_draft']('The LORD blessed the family; flood water rose, and fear spread.')
+        self.assertIn('LORD🙏 blessed🙏', text)
+        self.assertIn('family🫶', text)
+        self.assertIn('flood🌍 water🌍', text)
+        self.assertIn('fear😭', text)
+
+    def test_local_batch_drafts_multiple_verses_without_approval(self):
+        originals = {1: 'God made the sky.', 2: 'Noah entered the ark.'}
+        source = {('GEN', 1): originals}
+        calls = []
+
+        def fake_batch(_url, _model, _mode, verses):
+            calls.append([row['number'] for row in verses])
+            return [{'number': 1, 'text': module['emojify_draft']('Na God make sky.')},
+                    {'number': 2, 'text': module['emojify_draft']('Noah don carry body enter ark.')}]
+
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / 'data/standalone-drafts/pidgin/GEN/1.json'
+            overrides = {'ROOT': Path(directory), 'load_source': lambda: source,
+                         'load_mix_sources': lambda _mode: {}, 'run_local_batch': fake_batch}
+            with patch.dict(module['main'].__globals__, overrides):
+                with redirect_stdout(io.StringIO()):
+                    self.assertEqual(module['main'](['--mode', 'pidgin', '--book', 'GEN', '--chapter', '1',
+                                                     '--chunk-size', '2', '--max-requests', '1']), 0)
+            document = json.loads(path.read_text(encoding='utf-8'))
+            self.assertEqual(calls, [[1, 2]])
+            self.assertEqual([row['number'] for row in document['verses']], [1, 2])
+            self.assertEqual(document['reviewStatus'], 'pending')
+            self.assertTrue(all(row['draftMethod'] == 'local-batch-pending-review'
+                                for row in document['verses']))
+
+    def test_local_batch_keeps_valid_rows_when_one_is_rejected(self):
+        originals = {1: 'God made the sky.', 2: 'Noah entered the ark.'}
+        source = {('GEN', 1): originals}
+
+        def fake_batch(_url, _model, _mode, _verses):
+            return [{'number': 1, 'text': module['emojify_draft'](originals[1])},
+                    {'number': 2, 'text': module['emojify_draft']('Noah don carry body enter ark.')}]
+
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / 'data/standalone-drafts/pidgin/GEN/1.json'
+            overrides = {'ROOT': Path(directory), 'load_source': lambda: source,
+                         'load_mix_sources': lambda _mode: {}, 'run_local_batch': fake_batch}
+            with patch.dict(module['main'].__globals__, overrides):
+                with redirect_stdout(io.StringIO()):
+                    self.assertEqual(module['main'](['--mode', 'pidgin', '--book', 'GEN', '--chapter', '1',
+                                                     '--chunk-size', '2', '--continue-on-error',
+                                                     '--max-requests', '1']), 0)
+            document = json.loads(path.read_text(encoding='utf-8'))
+            self.assertEqual([row['number'] for row in document['verses']], [2])
+            self.assertIn('Source text copied', document['failedVerses']['1'])
 
     def test_repeated_day_marker_keeps_morning_and_day_number(self):
         source = module['load_source']()[('GEN', 1)]
@@ -64,6 +144,82 @@ class StandaloneVersionTests(unittest.TestCase):
         module['validate_rows']([{'number': 18, 'text': text}], [18], source, 'pidgin')
         self.assertIsNone(module['pidgin_genealogy_template'](
             'And unto Enoch was born Irad: and someone else begat Mehujael.'))
+
+    def test_genesis_five_templates_preserve_ages_and_death_claims(self):
+        source = module['load_source']()[('GEN', 5)]
+        template = module['pidgin_genesis_five_template']
+        covered = [number for number, original in source.items() if template(original)]
+        self.assertEqual(covered, [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17,
+                                   18, 19, 20, 21, 22, 23, 25, 26, 27, 28, 30, 31, 32])
+        for number in covered:
+            module['validate_rows']([{'number': number, 'text': template(source[number])}],
+                                    [number], source, 'pidgin')
+        def plain(text):
+            for emoji in module['PALETTE']:
+                text = text.replace(emoji, '')
+            return text
+        self.assertIn('105 years before e become Enos papa', plain(template(source[6])))
+        self.assertIn('840 years and get sons and daughters', plain(template(source[13])))
+        self.assertIn('895 years altogether, den e die', plain(template(source[17])))
+        self.assertNotIn('die', plain(template(source[23])))
+        self.assertIn('Na 365 years Enoch live', plain(template(source[23])))
+        self.assertIn('walk with God for 300 years', plain(template(source[22])))
+        self.assertIn('Shem, Ham, and Japheth papa', plain(template(source[32])))
+        self.assertIsNone(template('And Seth lived some years, and begat Enos:'))
+        self.assertIsNone(module['genesis_five_age']('a thousand'))
+
+    def test_genesis_five_templates_draft_without_model_requests(self):
+        full = module['load_source']()[('GEN', 5)]
+        source = {('GEN', 5): {number: full[number] for number in (6, 7, 8)}}
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / 'data/standalone-drafts/pidgin/GEN/5.json'
+            overrides = {'ROOT': Path(directory), 'load_source': lambda: source,
+                         'run_local': lambda *args: self.fail('model should not be called')}
+            with patch.dict(module['main'].__globals__, overrides):
+                with redirect_stdout(io.StringIO()):
+                    self.assertEqual(module['main']([
+                        '--mode', 'pidgin', '--book', 'GEN', '--chapter', '5',
+                        '--max-requests', '1']), 0)
+            document = json.loads(path.read_text(encoding='utf-8'))
+            self.assertEqual([row['number'] for row in document['verses']], [6, 7, 8])
+            self.assertEqual({row['draftMethod'] for row in document['verses']},
+                             {'genesis-five-template'})
+
+    def test_genesis_eleven_templates_precede_local_batches(self):
+        full = module['load_source']()[('GEN', 11)]
+        source = {('GEN', 11): {number: full[number] for number in range(11, 15)}}
+        self.assertEqual(module['genesis_five_age']('five and thirty'), 35)
+        for mode in ('pidgin', 'genz'):
+            template = module['pidgin_genesis_five_template' if mode == 'pidgin'
+                              else 'genz_genesis_five_template']
+            self.assertEqual([number for number, original in full.items() if template(original)],
+                             list(range(11, 26)))
+            with tempfile.TemporaryDirectory() as directory:
+                path = Path(directory) / f'data/standalone-drafts/{mode}/GEN/11.json'
+                overrides = {'ROOT': Path(directory), 'load_source': lambda: source,
+                             'run_local': lambda *args: self.fail('model should not be called'),
+                             'run_local_batch': lambda *args: self.fail('batch model should not be called')}
+                with patch.dict(module['main'].__globals__, overrides):
+                    with redirect_stdout(io.StringIO()):
+                        self.assertEqual(module['main']([
+                            '--mode', mode, '--book', 'GEN', '--chapter', '11',
+                            '--chunk-size', '4', '--max-requests', '1']), 0)
+                document = json.loads(path.read_text(encoding='utf-8'))
+                self.assertEqual([row['number'] for row in document['verses']], [11, 12, 13, 14])
+                self.assertEqual({row['draftMethod'] for row in document['verses']},
+                                 {'genesis-eleven-template'})
+
+    def test_genz_genesis_five_templates_keep_named_children_and_deaths(self):
+        source = module['load_source']()[('GEN', 5)]
+        template = module['genz_genesis_five_template']
+        covered = [number for number, original in source.items() if template(original)]
+        self.assertEqual(len(covered), 27)
+        for number in covered:
+            module['validate_rows']([{'number': number, 'text': template(source[number])}],
+                                    [number], source, 'genz')
+        self.assertIn('Methuselah', template(source[22]))
+        self.assertIn('Shem', template(source[32]))
+        self.assertNotIn('died', template(source[23]))
 
     def test_invalid_pending_rows_are_repaired_only_when_requested(self):
         source = module['load_source']()[('GEN', 1)]
@@ -128,6 +284,27 @@ class StandaloneVersionTests(unittest.TestCase):
             counts = merger['import_reviewed_standalone'](base, root)
             self.assertEqual(counts['pidgin']['verses'], len(source))
             self.assertEqual(base[('GEN', 1)][1]['versions']['pidgin'], 'Draft✨ 1💯.')
+
+    def test_owner_provisional_import_keeps_pending_status_distinct(self):
+        source = module['load_source']()[('GEN', 1)]
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            path = root / 'pidgin/GEN/1.json'
+            path.parent.mkdir(parents=True)
+            document = {'book': 'GEN', 'chapter': 1, 'mode': 'pidgin',
+                        'sourceSha256': module['source_hash'](source),
+                        'reviewStatus': 'pending', 'reviewIssues': ['Meaning review pending'],
+                        'verses': [{'number': number, 'text': f'Draft✨ {number}💯.'}
+                                   for number in sorted(source)]}
+            path.write_text(json.dumps(document), encoding='utf-8')
+            base = {('GEN', 1): {number: {'versions': {'pidgin': None}} for number in source}}
+            provisional = {'pidgin': {'chapters': 0, 'verses': 0},
+                           'genz': {'chapters': 0, 'verses': 0}}
+            counts = merger['import_reviewed_standalone'](base, root, True, provisional)
+            self.assertEqual(counts['pidgin']['verses'], 0)
+            self.assertEqual(provisional['pidgin']['verses'], len(source))
+            self.assertEqual(base[('GEN', 1)][1]['versions']['pidgin'], 'Draft✨ 1💯.')
+            self.assertEqual(json.loads(path.read_text(encoding='utf-8'))['reviewStatus'], 'pending')
 
     def test_batch_continues_after_rejection_and_can_retry_it(self):
         originals = {1: 'In the beginning God created heaven.',

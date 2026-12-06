@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 21,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "0342cbf0351cf3050664a5ed95858d93528d5975613d05a2fece4ea90895308f",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify every condition and penalty, servant and betrothal law, intentional versus unplanned killing, pregnancy outcome in verses 22–23, proportional penalties, ox liability, pit ownership, and all amounts.",
+    "Do not sanitize or endorse the historical property language. Compare verse 21:8 betrothal and verse 21:22 pregnancy terms against reliable original-language sources before approval.",
+    "Keep divine legal speech authoritative. Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "'These✨ are✨ the✨ laws✨ you✨ must✨ set✨ before✨ the✨ people✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "'If✨ you✨ buy✨ a✨ Hebrew✨ servant✨, he✨ serves✨ for✨ six✨ years✨. In✨ year✨ seven✨ he✨ goes✨ free✨ without✨ paying✨ a✨ thing✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "'If✨ he✨ came✨ in✨ alone✨, he✨ leaves✨ alone✨. If✨ he✨ was✨ married✨ when✨ he✨ came✨, his✨ wife🫶 leaves✨ with✨ him✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "'But✨ if✨ his✨ master✨ gave✨ him✨ a✨ wife🫶 and✨ she✨ bore✨ sons🫶 or✨ daughters🫶, the✨ wife🫶 and✨ children🫶 remain✨ with✨ the✨ master✨. The✨ man✨ leaves✨ on✨ his✨ own✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "'If✨ the✨ servant✨ clearly✨ says✨, I✨ love❤️ my✨ master✨, my✨ wife🫶, and✨ my✨ children🫶; I✨ do✨ not✨ want✨ to✨ go✨ free✨,'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "'his✨ master✨ must✨ bring✨ him✨ before✨ the✨ judges✨, then✨ to✨ the✨ door✨ or✨ its✨ post✨. The✨ master✨ pierces✨ his✨ ear✨ with✨ an✨ awl✨, and✨ he✨ serves✨ for✨ life✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "'If✨ a✨ man✨ sells✨ his✨ daughter🫶 as✨ a✨ female✨ servant✨, she✨ does✨ not✨ leave✨ under✨ the✨ same✨ rule✨ as✨ male✨ servants✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "'If✨ the✨ master✨ who✨ chose✨ her✨ for✨ himself✨ rejects✨ her✨, he✨ must✨ let✨ her✨ family🫶 redeem✨ her✨. He✨ may✨ not✨ sell✨ her✨ to✨ a✨ foreign✨ nation✨; he✨ has✨ betrayed✨ her✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "'If✨ he✨ chooses✨ her✨ for✨ his✨ son🫶 instead✨, he✨ must✨ treat✨ her✨ as✨ a✨ daughter🫶.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "'If✨ he✨ takes✨ another✨ wife🫶, he✨ must✨ not✨ cut✨ back✨ the✨ first✨ woman's✨ food✨, clothing✨, or✨ marriage✨ rights✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "'If✨ he✨ fails✨ to✨ provide✨ those✨ three✨ things✨, she✨ leaves✨ free✨, with✨ no✨ payment✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "'Anyone✨ who✨ strikes✨ another✨ person✨ and✨ kills😭 them✨ must✨ be✨ put✨ to✨ death😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "'But✨ if✨ the✨ killing😭 was✨ not✨ planned✨ and✨ God🙏 allowed✨ the✨ person✨ to✨ fall✨ into✨ his✨ hands✨, I✨ will✨ appoint✨ a✨ place✨ where✨ the✨ killer😭 can✨ flee✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "'If✨ a✨ person✨ plots✨ and✨ kills😭 a✨ neighbour✨ deliberately✨, take✨ the✨ killer😭 even✨ from✨ my✨ altar🙏 to✨ face✨ death😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "'Anyone✨ who✨ strikes✨ father🫶 or✨ mother🫶 must✨ be✨ put✨ to✨ death😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "'Anyone✨ who✨ kidnaps✨ a✨ person✨, whether✨ selling✨ them✨ or✨ still✨ holding✨ them✨, must✨ be✨ put✨ to✨ death😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "'Anyone✨ who✨ curses😭 father🫶 or✨ mother🫶 must✨ be✨ put✨ to✨ death😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "'If✨ two✨ men✨ fight😭 and✨ one✨ hits✨ the✨ other✨ with✨ a✨ stone✨ or✨ his✨ fist✨, and✨ the✨ injured✨ man✨ survives✨ but✨ stays✨ in✨ bed✨,'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "'once✨ he✨ can✨ get✨ up✨ and✨ walk✨ with✨ a✨ staff✨, the✨ man✨ who✨ struck✨ him✨ is✨ cleared✨ of✨ the✨ death😭 charge✨. But✨ he✨ must✨ pay✨ for✨ lost✨ work✨ time✨ and✨ full✨ healing✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "'If✨ a✨ master✨ beats✨ a✨ male✨ or✨ female✨ servant✨ with✨ a✨ rod✨ and✨ the✨ servant✨ dies😭 under✨ his✨ hand✨, the✨ master✨ must✨ be✨ punished✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "'But✨ if✨ the✨ servant✨ survives✨ a✨ day✨ or✨ two✨, the✨ master✨ is✨ not✨ punished✨, because✨ the✨ servant✨ is✨ counted✨ as✨ his✨ property✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "'If✨ men✨ fight😭 and✨ injure✨ a✨ pregnant✨ woman✨ so✨ her✨ child🫶 comes✨ out✨, but✨ no✨ further✨ harm✨ follows✨, the✨ responsible✨ man✨ must✨ pay✨ the✨ fine✨ her✨ husband🫶 demands✨, as✨ the✨ judges✨ decide✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "'If✨ further✨ harm✨ does✨ follow✨, the✨ penalty✨ is✨ life✨ for✨ life✨,'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "'An✨ eye👀 is✨ answered✨ by✨ an✨ eye👀, a✨ tooth✨ by✨ a✨ tooth✨, a✨ hand✨ by✨ a✨ hand✨, a✨ foot✨ by✨ a✨ foot✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "'A✨ burn🔥 is✨ answered✨ by✨ a✨ burn🔥, a✨ wound😭 by✨ a✨ wound😭, a✨ stripe✨ by✨ a✨ stripe✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "'If✨ a✨ master✨ strikes✨ a✨ male✨ or✨ female✨ servant's✨ eye👀 and✨ destroys😭 it✨, he✨ must✨ free✨ that✨ servant✨ because✨ of✨ the✨ eye👀.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "'If✨ he✨ knocks✨ out✨ a✨ male✨ or✨ female✨ servant's✨ tooth✨, he✨ must✨ free✨ that✨ servant✨ because✨ of✨ the✨ tooth✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "'If✨ an✨ ox✨ gores✨ a✨ man✨ or✨ woman✨ to✨ death😭, stone✨ the✨ ox✨ and✨ do✨ not✨ eat✨ its✨ meat✨. The✨ owner✨ bears✨ no✨ penalty✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "'But✨ if✨ the✨ ox✨ had✨ a✨ history✨ of✨ goring✨ and✨ the✨ owner✨ was✨ warned✨ yet✨ failed✨ to✨ keep✨ it✨ in✨, then✨ if✨ it✨ kills😭 a✨ man✨ or✨ woman✨, stone✨ the✨ ox✨ and✨ put✨ the✨ owner✨ to✨ death😭 too✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "'If✨ a✨ ransom✨ is✨ allowed✨ for✨ the✨ owner's✨ life✨, he✨ must✨ pay✨ whatever✨ amount✨ is✨ set✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "'If✨ the✨ victim✨ is✨ a✨ son🫶 or✨ daughter🫶, apply✨ the✨ same✨ judgment✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "'If✨ the✨ ox✨ gores✨ a✨ male✨ or✨ female✨ servant✨, pay✨ the✨ servant's✨ master✨ thirty✨ shekels✨ of✨ silver✨ and✨ stone✨ the✨ ox✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "'If✨ someone✨ opens✨ or✨ digs✨ a✨ pit✨ and✨ leaves✨ it✨ uncovered✨, and✨ an✨ ox✨ or✨ donkey✨ falls✨ in✨,'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "'the✨ pit✨ owner✨ must✨ repay✨ the✨ animal's✨ owner✨. The✨ dead✨ animal✨ then✨ belongs✨ to✨ the✨ pit✨ owner✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "'If✨ one✨ person's✨ ox✨ injures✨ another's✨ so✨ it✨ dies😭, sell✨ the✨ live✨ ox✨ and✨ split✨ the✨ money✨. Split✨ the✨ dead✨ ox✨ too✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "'But✨ if✨ the✨ ox✨ was✨ known✨ to✨ gore✨ before✨ and✨ its✨ owner✨ failed✨ to✨ keep✨ it✨ in✨, he✨ must✨ pay✨ back✨ an✨ ox✨ for✨ the✨ dead✨ one✨. The✨ dead✨ animal✨ becomes✨ his✨.'",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

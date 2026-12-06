@@ -28,8 +28,8 @@
     "yoruba": 30514,
     "german": 31102,
     "hebrew": 28014,
-    "pidgin": 0,
-    "genz": 0
+    "pidgin": 3282,
+    "genz": 3282
   },
   "mismatched_chapters": {
     "yoruba": [
@@ -1455,5 +1455,25 @@
         "extra_verses": []
       }
     ]
+  },
+  "reviewed_standalone": {
+    "pidgin": {
+      "chapters": 0,
+      "verses": 0
+    },
+    "genz": {
+      "chapters": 0,
+      "verses": 0
+    }
+  },
+  "provisional_standalone": {
+    "pidgin": {
+      "chapters": 108,
+      "verses": 3282
+    },
+    "genz": {
+      "chapters": 108,
+      "verses": 3282
+    }
   }
 }

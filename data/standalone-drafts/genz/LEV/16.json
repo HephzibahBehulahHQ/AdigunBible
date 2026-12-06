@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 16,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "78bc8671cfcb35ebf4d5762fe3c2d9e7ef06c97efae2f3ae24ca68fc3c1d222e",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check post-death setting, restricted entry and cloud, priest and community offerings, lots for the two goats, blood/sprinkling locations and counts, confession, release, washing, and annual observance.",
+    "Leviticus 16:8–10 scapegoat/Azazel wording, 16:14 eastward blood, 16:21 appointed man, 16:29 afflict souls, and 16:34 final actor require independent theological/source review.",
+    "Check Pidgin idiom, fresh reverent Gen Z voice, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "After✨ Aaron's✨ two✨ sons🫶 died😭 when✨ they✨ approached✨ the✨ LORD🙏 with✨ their✨ offering✨, the✨ LORD🙏 spoke✨ to✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "He✨ said✨, 'Tell✨ your✨ brother🫶 Aaron✨ not✨ to✨ enter✨ the✨ holy🕊️ place✨ behind✨ the✨ curtain✨, before✨ the✨ mercy✨ seat🌍 on✨ the✨ ark🌍, whenever✨ he✨ chooses✨. He✨ could✨ die😭, because✨ I✨ will✨ appear✨ in✨ the✨ cloud✨ above✨ the✨ mercy✨ seat🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "'Aaron✨ may✨ enter✨ that✨ holy🕊️ place✨ with✨ a✨ young✨ bull✨ for✨ a✨ sin😭 offering✨ and✨ a✨ ram✨ for✨ a✨ burnt🔥 offering✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "'He✨ must✨ wear✨ the✨ holy🕊️ linen✨ tunic✨, linen✨ underwear✨, linen✨ sash✨, and✨ linen✨ turban✨. These✨ are✨ sacred🙏 clothes✨; he✨ must✨ bathe✨ in✨ water🌍 before✨ putting✨ them✨ on✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "'From✨ Israel's✨ community✨ he✨ takes✨ two✨ young✨ goats✨ for✨ a✨ sin😭 offering✨ and✨ one✨ ram✨ for✨ a✨ burnt🔥 offering✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "'Aaron✨ presents✨ his✨ own✨ sin-offering✨ bull✨ to✨ make✨ atonement✨ for✨ himself✨ and✨ his✨ household✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "'He✨ brings✨ the✨ two✨ goats✨ before✨ the✨ LORD🙏 at✨ the✨ meeting✨ tent✨ entrance✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "'He✨ casts✨ lots✨ for✨ them✨: one✨ lot✨ for✨ the✨ LORD🙏, the✨ other✨ for✨ the✨ scapegoat✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "'The✨ goat✨ chosen✨ for✨ the✨ LORD🙏 becomes✨ the✨ sin😭 offering✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "'The✨ other✨ goat✨ is✨ different✨: keep✨ it✨ alive✨ before✨ the✨ LORD🙏 for✨ atonement✨, then✨ send✨ it✨ as✨ the✨ scapegoat✨ into✨ the✨ wilderness✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "'Aaron✨ brings✨ his✨ own✨ sin-offering✨ bull✨, makes✨ atonement✨ for✨ himself✨ and✨ his✨ household✨, then✨ slaughters😭 it✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "'He✨ fills✨ a✨ fire🔥 pan✨ with✨ burning🔥 coals✨ from✨ the✨ altar🙏 before✨ the✨ LORD🙏. With✨ two✨ handfuls✨ of✨ finely✨ crushed✨ fragrant✨ incense✨, he✨ goes✨ behind✨ the✨ curtain✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "'He✨ puts✨ incense✨ on✨ those✨ coals✨ before✨ the✨ LORD🙏. Its✨ cloud✨ must✨ cover✨ the✨ mercy✨ seat🌍 over✨ the✨ testimony✨ so✨ he✨ does✨ not✨ die😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "'With✨ his✨ finger✨ he✨ sprinkles✨ bull✨ blood😭 on✨ the✨ mercy✨ seat's🌍 east✨ side✨, then✨ seven✨ times✨ in✨ front✨ of✨ it✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "'Next✨ he✨ slaughters😭 the✨ people's✨ sin-offering✨ goat✨ and✨ takes✨ its✨ blood😭 behind✨ the✨ curtain✨. He✨ sprinkles✨ it✨ on✨ and✨ before✨ the✨ mercy✨ seat🌍 just✨ as✨ he✨ did✨ the✨ bull's✨ blood😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "'He✨ makes✨ atonement✨ for✨ the✨ holy🕊️ place✨ because✨ of✨ Israel's✨ uncleanness✨, rebellion✨, and✨ sins😭. He✨ does✨ the✨ same✨ for✨ the✨ meeting✨ tent✨ standing✨ among✨ them✨ despite✨ their✨ uncleanness✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "'No✨ one✨ else✨ may✨ be✨ inside✨ the✨ meeting✨ tent✨ while✨ Aaron✨ enters✨ the✨ holy🕊️ place✨ for✨ atonement✨. He✨ must✨ come✨ out✨ after✨ making✨ atonement✨ for✨ himself✨, his✨ household✨, and✨ all✨ Israel✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "'Then✨ he✨ goes✨ out✨ to✨ the✨ altar🙏 before✨ the✨ LORD🙏 and✨ makes✨ atonement✨ for✨ it✨. Bull✨ blood😭 and✨ goat✨ blood😭 go✨ on✨ all✨ its✨ horns✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "'He✨ sprinkles✨ blood😭 on✨ the✨ altar🙏 seven✨ times✨ with✨ his✨ finger✨, cleansing✨ and✨ setting✨ it✨ apart✨ from✨ Israel's✨ uncleanness✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "'Once✨ atonement✨ for✨ the✨ holy🕊️ place✨, meeting✨ tent✨, and✨ altar🙏 is✨ finished✨, he✨ brings✨ the✨ living✨ goat✨ forward✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "'Aaron✨ lays✨ both✨ hands✨ on✨ its✨ head✨ and✨ confesses✨ every💯 wrong✨, rebellion✨, and✨ sin😭 of✨ Israel's✨ people✨ over✨ it✨, placing✨ them✨ on✨ the✨ goat's✨ head✨. An✨ appointed✨ man✨ leads✨ it✨ into✨ the✨ wilderness✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "'The✨ goat✨ carries✨ all✨ their✨ wrongs✨ to✨ an✨ empty✨ land🌍; the✨ man✨ releases✨ it✨ there✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "'Aaron✨ enters✨ the✨ meeting✨ tent✨, takes✨ off✨ the✨ linen✨ clothes✨ he✨ wore✨ in✨ the✨ holy🕊️ place✨, and✨ leaves✨ them✨ there✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "'He✨ bathes✨ in✨ the✨ holy🕊️ place✨, puts✨ on✨ his✨ other✨ priestly🙏 clothes✨, then✨ comes✨ out✨ to✨ offer✨ his✨ own✨ burnt🔥 offering✨ and✨ the✨ people's✨, making✨ atonement✨ for✨ himself✨ and✨ them✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "'He✨ burns🔥 the✨ sin-offering✨ fat✨ on✨ the✨ altar🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "'The✨ man✨ who✨ releases✨ the✨ scapegoat✨ must✨ wash✨ his✨ clothes✨ and✨ bathe✨ before✨ returning✨ to✨ camp✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "'The✨ sin-offering✨ bull✨ and✨ goat✨, whose✨ blood😭 went✨ into✨ the✨ holy🕊️ place✨, are✨ taken✨ outside✨ the✨ camp✨. Their✨ skins✨, flesh✨, and✨ dung✨ are✨ burned🔥 there✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "'Whoever✨ burns🔥 them✨ must✨ wash✨ their✨ clothes✨ and✨ bathe✨ before✨ returning✨ to✨ camp✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "'This✨ rule✨ stands✨: on✨ day✨ ten✨ of✨ month✨ seven✨, humble✨ yourselves✨ and✨ do✨ no✨ work✨, whether✨ you✨ are✨ native✨ born🫶 or✨ a✨ foreigner✨ living✨ among✨ you✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "'That✨ day✨ the✨ priest🙏 makes✨ atonement✨ to✨ cleanse✨ you✨. You✨ will✨ be✨ clean✨ from✨ all✨ your✨ sins😭 before✨ the✨ LORD🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "'It✨ is✨ a✨ full✨ Sabbath✨ of✨ rest🕊️ for✨ you✨. Humble✨ yourselves✨; this✨ rule✨ stands✨ through✨ your✨ generations✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "'The✨ priest🙏 anointed✨ and✨ set✨ apart✨ to✨ take✨ his✨ father's🫶 place✨ makes✨ the✨ atonement✨. He✨ wears✨ the✨ holy🕊️ linen✨ clothes✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "'He✨ makes✨ atonement✨ for✨ the✨ holy🕊️ sanctuary✨, the✨ meeting✨ tent✨, and✨ the✨ altar🙏, and✨ for✨ the✨ priests🙏 and✨ all✨ the✨ people✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "'Once✨ every💯 year✨, atonement✨ must✨ be✨ made✨ for✨ all✨ Israel's✨ sins😭. This✨ rule✨ stands✨.' Aaron✨ did✨ as✨ the✨ LORD🙏 commanded✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 16,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "085409b55ebf7af7fa3307fcc65783df7d01a6dbc3d65ede58e38726178a4cbc",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently check Sarai and Hagar agency, treatment, dialogue, the angel’s commands and promises, names, geography, meaning, voice, emoji context, and rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Sarai✨, Abram✨ wife🫶, never✨ born🫶 pikin🫶 for✨ am✨. She✨ get✨ one✨ Egyptian✨ servant✨ woman✨ wey✨ dem✨ dey✨ call✨ Hagar✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Sarai✨ tell✨ Abram✨, 'Di✨ LORD🙏 no✨ allow✨ me✨ born🫶 pikin🫶. Abeg✨, sleep✨ with✨ my✨ servant✨; maybe✨ through✨ her✨ I✨ go✨ fit✨ get✨ children🫶.' Abram✨ listen✨ to✨ Sarai✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "After✨ Abram✨ don✨ stay✨ ten✨ years✨ for✨ Canaan✨, Sarai✨ take✨ her✨ Egyptian✨ servant✨ Hagar✨ give✨ Abram✨, her✨ husband🫶, as✨ wife🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Abram✨ sleep✨ with✨ Hagar✨, and✨ she✨ get✨ belle✨. When✨ Hagar✨ see👀 say✨ she✨ don✨ get✨ belle✨, she✨ begin✨ look👀 down✨ on✨ Sarai✨, her✨ madam✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Sarai✨ tell✨ Abram✨, 'Na✨ you✨ I✨ blame✨ for✨ dis✨ pain✨. I✨ give✨ you✨ my✨ servant✨, but✨ now✨ wey✨ she✨ don✨ get✨ belle✨, she✨ dey✨ look👀 down✨ on✨ me✨. Make✨ di✨ LORD🙏 judge✨ between✨ you✨ and✨ me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Abram✨ answer✨, 'Your✨ servant✨ dey✨ for✨ your✨ hand✨. Do✨ wetin✨ you✨ like✨ with✨ her✨.' Sarai✨ treat✨ Hagar✨ harshly✨, so✨ Hagar✨ run✨ away✨ from✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Di✨ angel✨ of✨ di✨ LORD🙏 find✨ Hagar✨ beside✨ one✨ spring✨ of✨ water🌍 for✨ wilderness✨, on✨ di✨ road✨ wey✨ dey✨ go✨ Shur✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "E✨ ask✨, 'Hagar✨, Sarai✨ servant✨, where✨ you✨ dey✨ come✨ from✨, and✨ where✨ you✨ dey✨ go✨?' Hagar✨ answer✨, 'I✨ dey✨ run✨ from✨ Sarai✨, my✨ madam✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Di✨ angel✨ of✨ di✨ LORD🙏 tell✨ her✨, 'Go✨ back✨ to✨ your✨ madam✨ and✨ put✨ yourself✨ under✨ her✨ authority✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Di✨ angel✨ also✨ tell✨ her✨, 'I✨ go✨ make✨ your✨ descendants✨ plenty💯 well-well✨; nobody✨ go✨ fit✨ count✨ all✨ of✨ dem✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Di✨ angel✨ tell✨ Hagar✨, 'You✨ get✨ belle✨ now✨, and✨ you✨ go✨ born🫶 son🫶. Name✨ am✨ Ishmael✨, because✨ di✨ LORD🙏 don✨ hear✨ your✨ suffering✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "'Di✨ boy✨ go✨ be✨ wild✨ man✨. E✨ go✨ fight😭 against✨ everybody💯, and✨ everybody💯 go✨ fight😭 against✨ am✨; e✨ go✨ live✨ among✨ all✨ im✨ brothers🫶.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Hagar✨ call✨ di✨ LORD🙏 wey✨ speak✨ to✨ her✨ 'God🙏 wey✨ see👀 me✨.' She✨ wonder✨, 'I✨ really✨ don✨ see👀 di✨ One✨ wey✨ dey✨ see👀 me✨ for✨ dis✨ place✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Na✨ why✨ dem✨ call✨ dat✨ well✨ Beerlahairoi✨. E✨ dey✨ between✨ Kadesh✨ and✨ Bered✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Hagar✨ born🫶 son🫶 for✨ Abram✨, and✨ Abram✨ name✨ di✨ boy✨ wey✨ Hagar✨ born🫶 Ishmael✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Abram✨ don✨ reach✨ eighty-six✨ years✨ old✨ when✨ Hagar✨ born🫶 Ishmael✨ for✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

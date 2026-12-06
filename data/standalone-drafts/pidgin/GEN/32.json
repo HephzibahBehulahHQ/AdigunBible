@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 32,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "c0c1f38e9bba351add27ec65546abe9a2002bd244dac5b159db7c7632f4a1c48",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify Esau’s four hundred men, exact livestock gift counts, Jacob’s prayer and promise, two camps and Jabbok crossing, wrestling speaker identity and hip injury, Israel/Peniel names and the dietary custom, idiom, emoji context, and rendering.",
+    "Verses 25, 28–30 and 32 need original-language meaning review, especially the opponent’s identity, Jacob’s prevailing, and the tendon reference."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Jacob✨ continue✨ him✨ journey✨, den✨ God🙏 angels✨ meet✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "As✨ Jacob✨ see👀 dem✨, e✨ talk✨, \"Na✨ God🙏 camp✨ dis✨!\" E✨ name✨ dat✨ place✨ Mahanaim✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Jacob✨ send✨ messengers✨ go✨ ahead✨ to✨ meet✨ him✨ brother🫶 Esau✨ for✨ Seir✨, di✨ land🌍 of✨ Edom✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "E✨ tell✨ dem✨, \"Tell✨ my✨ lord🙏 Esau✨ say✨, 'Your✨ servant✨ Jacob✨ talk✨ dis✨: I✨ don✨ stay✨ with✨ Laban✨ until✨ now✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "\"'I✨ get✨ cattle✨, donkeys✨, sheep✨, male✨ servants✨, and✨ female✨ servants✨. I✨ send✨ dis✨ message✨ to✨ my✨ lord🙏 so✨ I✨ fit✨ find✨ favour✨ with✨ you✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Di✨ messengers✨ return✨ tell✨ Jacob✨, \"We✨ meet✨ your✨ brother🫶 Esau✨. E✨ dey✨ come✨ meet✨ you✨, and✨ four✨ hundred✨ men✨ dey✨ with✨ am✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Fear😭 and✨ distress✨ grip✨ Jacob✨. E✨ divide✨ di✨ people✨, sheep✨, cattle✨, and✨ camels✨ with✨ am✨ into✨ two✨ groups✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "E✨ reason✨, \"If✨ Esau✨ attack😭 one✨ group✨, di✨ other✨ group✨ fit✨ escape✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Jacob✨ pray🙏, \"O✨ God🙏 of✨ my✨ papa🫶 Abraham✨, God🙏 of✨ my✨ papa🫶 Isaac✨, LORD🙏 wey✨ tell✨ me✨, 'Go✨ back✨ to✨ your✨ country🌍 and✨ your✨ people✨, and✨ I✨ go✨ do✨ you✨ good✨,'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "\"I✨ no✨ deserve✨ even✨ di✨ smallest✨ of✨ di✨ mercy✨ and✨ faithfulness🙏 wey✨ you✨ show✨ your✨ servant✨. I✨ cross✨ dis✨ Jordan✨ with✨ only✨ my✨ staff✨; now✨ my✨ people✨ plenty💯 reach✨ two✨ camps✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "\"Abeg✨ save✨ me✨ from✨ my✨ brother🫶 Esau✨ hand✨. I✨ dey✨ fear😭 say✨ e✨ go✨ attack😭 me✨, di✨ mothers🫶, and✨ dia✨ children🫶.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "\"You✨ promise🙏 say✨ you✨ go✨ do✨ me✨ good✨ and✨ make✨ my✨ descendants✨ plenty💯 like✨ sand✨ for✨ seashore🌍, too✨ many✨ to✨ count✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Jacob✨ spend✨ dat✨ night✨ there✨. E✨ pick✨ animals✨ from✨ wetin✨ e✨ get✨ as✨ gift✨ for✨ him✨ brother🫶 Esau✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "For✨ goats✨: two✨ hundred✨ female✨ ones✨ plus✨ twenty✨ male✨ ones✨. For✨ sheep✨: two✨ hundred✨ ewes✨ plus✨ twenty✨ rams✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Thirty✨ female✨ camels✨ wey✨ dey✨ give✨ milk✨, with✨ dia✨ young✨ ones✨; forty✨ cows✨ and✨ ten✨ bulls✨; twenty✨ female✨ donkeys✨ and✨ ten✨ young✨ donkeys✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "E✨ hand✨ each✨ group✨ of✨ animals✨ to✨ servants✨ separately✨. \"Go✨ ahead✨ of✨ me✨,\" e✨ tell✨ dem✨, \"and✨ leave✨ space✨ between✨ each✨ group✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "E✨ tell✨ di✨ first✨ servant✨, \"When✨ my✨ brother🫶 Esau✨ meet✨ you✨ and✨ ask✨, 'Who✨ you✨ belong✨ to✨? Where✨ you✨ dey✨ go✨? Who✨ own✨ dis✨ animals✨ before✨ you✨?'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "\"Answer✨ am✨, 'Dem✨ belong✨ to✨ your✨ servant✨ Jacob✨. Na✨ gift✨ for✨ my✨ lord🙏 Esau✨, and✨ Jacob✨ dey✨ come✨ behind✨ us✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "E✨ give✨ di✨ same✨ instruction✨ to✨ di✨ second✨, third✨, and✨ all✨ di✨ other✨ servants✨ wey✨ dey✨ follow✨ di✨ animals✨: \"When✨ una✨ meet✨ Esau✨, talk✨ like✨ dis✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "\"Add✨ say✨, 'Your✨ servant✨ Jacob✨ dey✨ come✨ behind✨ us✨.'\" Jacob✨ reason✨, \"I✨ go✨ calm✨ him✨ anger✨ with✨ di✨ gifts✨ ahead✨ of✨ me✨. After✨ dat✨ I✨ go✨ meet✨ am✨ face✨ to✨ face✨; maybe✨ e✨ go✨ accept✨ me✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "So✨ di✨ gift✨ go✨ ahead✨, while✨ Jacob✨ spend✨ dat✨ night✨ with✨ him✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Dat✨ same✨ night✨, e✨ get✨ up✨ with✨ him✨ two✨ wives✨, two✨ female✨ servants✨, and✨ eleven✨ sons🫶; dem✨ cross✨ di✨ Jabbok✨ ford✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Jacob✨ send✨ dem✨ across✨ di✨ stream✨ and✨ carry✨ everything💯 wey✨ e✨ own✨ go✨ across✨ too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Jacob✨ remain✨ alone✨. One✨ man✨ come✨ wrestle✨ with✨ am✨ until✨ daybreak✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "When✨ di✨ man✨ see👀 say✨ e✨ no✨ fit✨ overpower✨ Jacob✨, e✨ touch✨ Jacob✨ hip✨ joint✨. Di✨ joint✨ shift✨ as✨ dem✨ dey✨ wrestle✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Di✨ man✨ say✨, \"Leave✨ me✨; day✨ dey✨ break✨.\" Jacob✨ answer✨, \"I✨ no✨ go✨ leave✨ you✨ unless✨ you✨ bless🙏 me✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Di✨ man✨ ask✨, \"Wetin✨ be✨ your✨ name✨?\" E✨ answer✨, \"Jacob✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Di✨ man✨ tell✨ am✨, \"Your✨ name✨ no✨ go✨ be✨ Jacob✨ again✨. Na✨ Israel✨, because✨ you✨ don✨ struggle✨ with✨ God🙏 and✨ people✨ and✨ prevail✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Jacob✨ ask✨, \"Abeg✨, tell✨ me✨ your✨ name✨.\" Di✨ man✨ reply✨, \"Why✨ you✨ ask✨ my✨ name✨?\" E✨ bless🙏 Jacob✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Jacob✨ name✨ di✨ place✨ Peniel✨. E✨ talk✨, \"I✨ don✨ see👀 God🙏 face✨ to✨ face✨, yet✨ my✨ life✨ still✨ dey✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "As✨ Jacob✨ pass✨ Penuel✨, sunrise🔥 meet✨ am✨, and✨ e✨ dey✨ limp✨ because✨ of✨ him✨ hip✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Na✨ why✨ Israel✨ people✨ no✨ dey✨ eat✨ di✨ tendon✨ for✨ di✨ hip✨ joint✨ to✨ dis✨ day✨: di✨ man✨ touch✨ Jacob✨ hip✨ for✨ dat✨ tendon✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

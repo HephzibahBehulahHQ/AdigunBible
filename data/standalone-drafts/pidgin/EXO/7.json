@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 7,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "f1858541a00e50a0bf0d85df8a389e41f7281c38527506abab503acd36e4eee4",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify Moses-as-god and Aaron-as-prophet language, Pharaoh’s hardening, the staff/snake signs, ages, river-to-blood sequence, every water source and vessel, and seven-day timing.",
+    "Exodus 7:17 and 7:20 have nested/ambiguous staff and pronoun wording; review the speech referents against reliable original-language sources.",
+    "Keep divine speech authoritative. Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 tell✨ Moses✨: 'See👀, I✨ don✨ make✨ you✨ like✨ a✨ god🙏 before✨ Pharaoh✨, and✨ your✨ brother🫶 Aaron✨ go✨ speak✨ for✨ you✨ like✨ prophet✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "'Tell✨ Aaron✨ every💯 word✨ wey✨ I✨ command✨ you✨. Aaron✨ go✨ tell✨ Pharaoh✨ make✨ e✨ release✨ Israel✨ children🫶 from✨ im✨ land🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "'But✨ I✨ go✨ harden✨ Pharaoh✨ heart❤️, and✨ I✨ go✨ do✨ plenty💯 signs✨ and✨ wonders✨ for✨ Egypt✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "'Pharaoh✨ still✨ no✨ go✨ listen✨ to✨ una✨. Then✨ I✨ go✨ stretch✨ my✨ hand✨ against✨ Egypt✨, bring✨ out✨ Israel✨ children🫶, my✨ people✨ in✨ their✨ ordered✨ groups✨, with✨ mighty💯 judgments✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "'Egypt✨ people✨ go✨ know✨ say✨ I✨ be✨ the✨ LORD🙏 when✨ I✨ stretch✨ my✨ hand✨ over✨ Egypt✨ and✨ lead✨ Israel✨ children🫶 out✨ from✨ among✨ them✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Moses✨ and✨ Aaron✨ do✨ every💯 single✨ thing✨ the✨ LORD🙏 command✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Moses✨ don✨ reach✨ eighty✨ years✨, Aaron✨ eighty-three✨, when✨ them✨ speak✨ to✨ Pharaoh✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "The✨ LORD🙏 speak✨ to✨ Moses✨ and✨ Aaron✨ again✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "'When✨ Pharaoh✨ tell✨ una✨, Show✨ me✨ miracle✨, Moses✨ must✨ tell✨ Aaron✨: Take✨ your✨ staff✨, throw✨ am✨ down✨ before✨ Pharaoh✨, and✨ e✨ go✨ turn✨ snake✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Moses✨ and✨ Aaron✨ go✨ meet✨ Pharaoh✨ and✨ follow✨ the✨ LORD🙏 order✨. Aaron✨ throw✨ im✨ staff✨ before✨ Pharaoh✨ and✨ im✨ servants✨; the✨ staff✨ turn✨ snake✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Pharaoh✨ call✨ im✨ wise✨ men✨ and✨ sorcerers✨. Egypt✨ magicians✨ use✨ their✨ secret✨ arts✨ do✨ the✨ same✨ kind✨ sign✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Each✨ one✨ throw✨ im✨ staff✨ down✨, and✨ the✨ staffs✨ turn✨ snakes✨. But✨ Aaron✨ staff✨ swallow✨ every💯 one✨ of✨ their✨ staffs✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Pharaoh✨ heart❤️ still✨ hard✨, and✨ e✨ no✨ listen✨ to✨ them✨, just✨ as✨ the✨ LORD🙏 don✨ say✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "The✨ LORD🙏 tell✨ Moses✨: 'Pharaoh✨ heart❤️ don✨ harden✨; e✨ refuse✨ to✨ release✨ the✨ people✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "'Go✨ meet✨ Pharaoh✨ tomorrow✨ morning✨ by✨ river🌍 as✨ e✨ come✨ out✨ to✨ water🌍. Stand✨ for✨ bank✨ and✨ hold✨ the✨ staff✨ wey✨ turn✨ snake✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "'Tell✨ am✨: The✨ LORD🙏, God🙏 of✨ Hebrews✨, send✨ me✨ to✨ you✨. E✨ say✨, Let✨ my✨ people✨ go✨ make✨ them✨ serve✨ me✨ for✨ wilderness✨. Till✨ now✨ you✨ no✨ listen✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "'The✨ LORD🙏 talk✨ say✨: Na✨ this✨ go✨ show✨ you✨ say✨ I✨ be✨ the✨ LORD🙏. With✨ the✨ staff✨ for✨ my✨ hand✨, I✨ go✨ strike✨ river🌍 water🌍, and✨ e✨ go✨ turn✨ blood😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "'Fish✨ inside✨ the✨ river🌍 go✨ die😭; the✨ water🌍 go✨ stink✨, and✨ Egypt✨ people✨ no✨ go✨ want✨ drink✨ am✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "The✨ LORD🙏 tell✨ Moses✨: 'Tell✨ Aaron✨ make✨ e✨ take✨ im✨ staff✨, stretch✨ hand✨ over✨ Egypt✨ waters🌍, their✨ streams✨, rivers🌍, ponds✨, and✨ every💯 pool✨. All✨ go✨ turn✨ blood😭, even✨ water🌍 inside✨ wood✨ and✨ stone✨ containers✨ across✨ Egypt✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Moses✨ and✨ Aaron✨ obey✨ the✨ LORD🙏. The✨ staff✨ rise✨ and✨ strike✨ the✨ river🌍 before✨ Pharaoh✨ and✨ im✨ servants✨; all✨ river🌍 water🌍 turn✨ blood😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "The✨ fish✨ inside✨ river🌍 die😭, and✨ the✨ river🌍 begin✨ stink✨. Egypt✨ people✨ no✨ fit✨ drink✨ the✨ water🌍; blood😭 dey✨ throughout✨ Egypt✨ land🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Egypt✨ magicians✨ use✨ their✨ secret✨ arts✨ do✨ the✨ same✨. Pharaoh✨ heart❤️ stay✨ hard✨; e✨ no✨ listen✨, just✨ as✨ the✨ LORD🙏 don✨ say✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Pharaoh✨ turn✨ go✨ im✨ house✨ and✨ no✨ give✨ this✨ thing✨ attention✨ either✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Egypt✨ people✨ dig✨ around✨ the✨ river🌍 to✨ find✨ water🌍 wey✨ them✨ fit✨ drink✨, since✨ river🌍 water🌍 no✨ fit✨ serve✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Seven✨ days✨ pass✨ after✨ the✨ LORD🙏 strike✨ the✨ river🌍.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 46,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "2595749f3ed170a14bde695f089ee12914911b7e6b013292adcb374b9e053db5",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify every family name, mother, household count (33, 16, 14, 7, 66, 70), migration order, God’s promise, reunion, Joseph’s instructions for Goshen, Pidgin idiom, emoji context, and rendering.",
+    "Verse 4 bring Jacob up again and Joseph closing his eyes, verse 15 inclusion of Dinah/33 count, verse 26 66 versus verse 27 70, and verse 34 Egyptian aversion to shepherds need original-language/source meaning review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Israel✨ pack✨ everything💯 e✨ get✨ and✨ travel✨ reach✨ Beersheba✨. There✨ e✨ offer✨ sacrifice✨ to✨ di✨ God🙏 of✨ him✨ papa🫶 Isaac✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "For✨ night✨ vision✨ God🙏 call✨ am✨, \"Jacob✨! Jacob✨!\" E✨ answer✨, \"I✨ dey✨ here✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "God🙏 tell✨ am✨, \"Na✨ me✨ be✨ God🙏, di✨ God🙏 of✨ your✨ papa🫶. No✨ fear😭 to✨ go✨ Egypt✨; for✨ there✨ I✨ go✨ make✨ you✨ great💯 nation✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "\"I✨ go✨ follow✨ you✨ go✨ Egypt✨, and✨ I✨ go✨ surely💯 bring✨ you✨ up✨ again✨. Joseph✨ go✨ put✨ him✨ hand✨ on✨ your✨ eyes👀.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Jacob✨ leave✨ Beersheba✨. Him✨ sons🫶 carry✨ am✨, dia✨ wives✨, and✨ dia✨ small✨ pikin🫶 dem✨ for✨ di✨ wagons✨ Pharaoh✨ send✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Dem✨ carry✨ dia✨ livestock🌍 and✨ all✨ di✨ property✨ wey✨ dem✨ gather✨ for✨ Canaan✨. Jacob✨ and✨ him✨ descendants✨ go✨ Egypt✨ together✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Him✨ sons🫶, grandsons✨, daughters🫶, granddaughters✨, and✨ all✨ him✨ family🫶 line✨ follow✨ am✨ enter✨ Egypt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Dis✨ na✨ di✨ names✨ of✨ Israel✨ pikin🫶 dem✨ wey✨ go✨ Egypt✨ with✨ Jacob✨. Reuben✨ na✨ him✨ firstborn✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Reuben✨ sons🫶 na✨ Hanoch✨, Phallu✨, Hezron✨, and✨ Carmi✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Simeon✨ sons🫶 na✨ Jemuel✨, Jamin✨, Ohad✨, Jachin✨, Zohar✨, and✨ Shaul✨; Shaul✨ mama✨ be✨ Canaanite✨ woman✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Levi✨ sons🫶 na✨ Gershon✨, Kohath✨, and✨ Merari✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Judah✨ sons🫶 na✨ Er✨, Onan✨, Shelah✨, Pharez✨, and✨ Zarah✨. But✨ Er✨ and✨ Onan✨ die😭 for✨ Canaan✨. Pharez✨ sons🫶 na✨ Hezron✨ and✨ Hamul✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Issachar✨ sons🫶 na✨ Tola✨, Phuvah✨, Job✨, and✨ Shimron✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Zebulun✨ sons🫶 na✨ Sered✨, Elon✨, and✨ Jahleel✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Leah✨ born🫶 dese✨ sons🫶 for✨ Jacob✨ for✨ Padanaram✨, and✨ dem✨ get✨ Dinah✨ as✨ daughter🫶 too✨. Altogether✨ di✨ sons🫶 and✨ daughters🫶 for✨ dis✨ family🫶 group✨ na✨ thirty-three✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Gad✨ sons🫶 na✨ Ziphion✨, Haggi✨, Shuni✨, Ezbon✨, Eri✨, Arodi✨, and✨ Areli✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Asher✨ sons🫶 na✨ Jimnah✨, Ishuah✨, Isui✨, and✨ Beriah✨, with✨ dia✨ sister🫶 Serah✨. Beriah✨ sons🫶 na✨ Heber✨ and✨ Malchiel✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Dese✨ na✨ descendants✨ from✨ Zilpah✨, wey✨ Laban✨ give✨ him✨ daughter🫶 Leah✨. Zilpah✨ born🫶 dem✨ for✨ Jacob✨; di✨ group✨ na✨ sixteen✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Rachel✨, Jacob✨ wife🫶, born🫶 Joseph✨ and✨ Benjamin✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "For✨ Egypt✨, Asenath✨ born🫶 Manasseh✨ and✨ Ephraim✨ for✨ Joseph✨. She✨ be✨ daughter🫶 of✨ Potipherah✨, priest🙏 of✨ On✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Benjamin✨ sons🫶 na✨ Belah✨, Becher✨, Ashbel✨, Gera✨, Naaman✨, Ehi✨, Rosh✨, Muppim✨, Huppim✨, and✨ Ard✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Rachel✨ family🫶 line✨ wey✨ come✨ from✨ Jacob✨ na✨ fourteen✨ people✨ altogether✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Dan✨ son🫶 na✨ Hushim✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Naphtali✨ sons🫶 na✨ Jahzeel✨, Guni✨, Jezer✨, and✨ Shillem✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Dese✨ na✨ descendants✨ from✨ Bilhah✨, wey✨ Laban✨ give✨ him✨ daughter🫶 Rachel✨. Bilhah✨ born🫶 dem✨ for✨ Jacob✨; di✨ group✨ na✨ seven✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Count✨ only✨ Jacob✨ own✨ descendants✨ wey✨ travel✨ with✨ am✨ go✨ Egypt✨, no✨ include✨ him✨ sons🫶 wives✨: dem✨ be✨ sixty-six✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Joseph✨ get✨ two✨ sons🫶 wey✨ dem✨ born🫶 for✨ Egypt✨. When✨ dem✨ count✨ Jacob✨ whole💯 household✨ wey✨ come✨ Egypt✨, dem✨ be✨ seventy✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Jacob✨ send✨ Judah✨ ahead✨ to✨ Joseph✨ make✨ e✨ guide✨ dem✨ to✨ Goshen✨. Dem✨ reach✨ di✨ land🌍 of✨ Goshen✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Joseph✨ prepare✨ him✨ chariot✨ and✨ go✨ meet✨ him✨ papa🫶 Israel✨ for✨ Goshen✨. E✨ embrace✨ am✨ and✨ cry😭 on✨ him✨ neck✨ for✨ long✨ time✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Israel✨ tell✨ Joseph✨, \"Now✨ I✨ fit✨ die😭, because✨ I✨ don✨ see👀 your✨ face✨ and✨ know✨ say✨ you✨ still✨ dey✨ alive✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Joseph✨ tell✨ him✨ brothers🫶 and✨ him✨ papa🫶 household✨, \"I✨ go✨ tell✨ Pharaoh✨ say✨ my✨ brothers🫶 and✨ papa🫶 family🫶 don✨ come✨ meet✨ me✨ from✨ Canaan✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "\"I✨ go✨ tell✨ am✨ say✨ una✨ be✨ shepherds✨, una✨ dey✨ care✨ for✨ livestock🌍 for✨ living✨, and✨ una✨ bring✨ una✨ sheep✨, cattle✨, and✨ everything💯 una✨ own✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "\"When✨ Pharaoh✨ call✨ una✨ and✨ ask✨, 'Wetin✨ be✨ una✨ work✨?'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "\"Tell✨ am✨, 'Your✨ servants✨ don✨ dey✨ look👀 after✨ livestock🌍 from✨ our✨ young✨ days✨, like✨ our✨ fathers🫶 before✨ us✨.' Den✨ una✨ fit✨ settle✨ for✨ Goshen✨, because✨ Egyptians✨ see👀 every💯 shepherd✨ as✨ abomination✨.\"",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

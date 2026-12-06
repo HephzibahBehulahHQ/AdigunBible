@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 6,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "0db11f9116786a1688756b753a801aca7cb350e20396395054ddea0212dd1b3c",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify divine-name wording in verse 3 across source witnesses, covenant speech, the uncircumcised-lips metaphor, the full genealogy, all ages and kinship, and divisions in verse 26.",
+    "Keep divine speech authoritative. Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 told✨ Moses✨: 'Now✨ you✨ will✨ see👀 what✨ I✨ do✨ to✨ Pharaoh✨. A✨ mighty💯 hand✨ will✨ make✨ him✨ release✨ them✨; a✨ mighty💯 hand✨ will✨ make✨ him✨ drive✨ them✨ from✨ his✨ land🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "God🙏 spoke✨ again✨ to✨ Moses✨: 'I✨ am✨ the✨ LORD🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "'I✨ appeared✨ to✨ Abraham✨, Isaac✨, and✨ Jacob✨ as✨ God🙏 Almighty✨. But✨ they✨ did✨ not✨ know✨ me✨ by✨ my✨ name✨ JEHOVAH✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "'I✨ also✨ made✨ my✨ covenant🙏 with✨ them✨: Canaan✨, the✨ land🌍 where✨ they✨ lived✨ as✨ strangers✨, would✨ become✨ theirs✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "'I✨ have✨ heard✨ Israel's✨ children🫶 groaning✨ as✨ Egypt✨ holds✨ them✨ in✨ slavery✨, and✨ I✨ have✨ remembered✨ my✨ covenant🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "'So✨ tell✨ Israel's✨ children🫶: I✨ am✨ the✨ LORD🙏. I✨ will✨ lift✨ Egypt's✨ heavy✨ loads✨ off✨ you✨, free✨ you✨ from✨ their✨ slavery✨, and✨ redeem✨ you✨ with✨ my✨ arm✨ stretched✨ out✨ and✨ with✨ powerful💯 judgments✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "'I✨ will✨ claim✨ you✨ as✨ my✨ people✨, and✨ I✨ will✨ be✨ your✨ God🙏. Then✨ you✨ will✨ know✨ that✨ I✨ am✨ the✨ LORD🙏 your✨ God🙏, the✨ one✨ who✨ lifted✨ Egypt's✨ crushing✨ loads✨ off✨ you✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "'I✨ will✨ lead✨ you✨ into✨ the✨ land🌍 I✨ swore✨ to✨ give✨ Abraham✨, Isaac✨, and✨ Jacob✨. I✨ will✨ hand✨ it✨ over✨ as✨ your✨ inheritance✨. I✨ am✨ the✨ LORD🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Moses✨ told✨ Israel's✨ children🫶 all✨ of✨ this✨, but✨ their✨ spirits🕊️ were✨ crushed✨ by✨ cruel✨ slavery✨. They✨ could✨ not✨ listen✨ to✨ him✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "The✨ LORD🙏 spoke✨ to✨ Moses✨ again✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "'Go✨ tell✨ Pharaoh✨, Egypt's✨ king✨, to✨ let✨ Israel's✨ children🫶 leave✨ his✨ land🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Moses✨ answered✨ the✨ LORD🙏: 'Look👀, even✨ Israel's✨ children🫶 would✨ not✨ listen✨ to✨ me✨. Why✨ would✨ Pharaoh✨ listen✨ when✨ my✨ lips✨ are✨ unfit✨ to✨ speak✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "The✨ LORD🙏 gave✨ Moses✨ and✨ Aaron✨ their✨ charge✨ for✨ Israel's✨ children🫶 and✨ Pharaoh✨, Egypt's✨ king✨: lead✨ Israel's✨ children🫶 out✨ of✨ Egypt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Here✨ are✨ the✨ heads✨ of✨ their✨ family🫶 lines✨. Reuben✨, Israel's✨ firstborn✨, had✨ Hanoch✨, Pallu✨, Hezron✨, and✨ Carmi✨; their✨ lines✨ became✨ Reuben's✨ families✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Simeon's✨ sons🫶 were✨ Jemuel✨, Jamin✨, Ohad✨, Jachin✨, Zohar✨, and✨ Shaul✨, whose✨ mother🫶 was✨ a✨ Canaanite✨ woman✨. These✨ lines✨ became✨ Simeon's✨ families✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Levi's✨ sons🫶 by✨ generation✨ were✨ Gershon✨, Kohath✨, and✨ Merari✨. Levi✨ lived✨ one✨ hundred✨ and✨ thirty-seven✨ years✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Gershon's✨ sons🫶 were✨ Libni✨ and✨ Shimi✨, each✨ with✨ his✨ family🫶 line✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Kohath's✨ sons🫶 were✨ Amram✨, Izhar✨, Hebron✨, and✨ Uzziel✨. Kohath✨ lived✨ one✨ hundred✨ and✨ thirty-three✨ years✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Merari's✨ sons🫶 were✨ Mahali✨ and✨ Mushi✨. These✨ were✨ Levi's✨ family🫶 lines✨ through✨ the✨ generations✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Amram✨ married✨ Jochebed✨, his✨ father's🫶 sister🫶. She✨ gave✨ birth🫶 to✨ Aaron✨ and✨ Moses✨. Amram✨ lived✨ one✨ hundred✨ and✨ thirty-seven✨ years✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Izhar's✨ sons🫶 were✨ Korah✨, Nepheg✨, and✨ Zichri✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Uzziel's✨ sons🫶 were✨ Mishael✨, Elzaphan✨, and✨ Zithri✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Aaron✨ married✨ Elisheba✨, Amminadab's✨ daughter🫶 and✨ Naashon's✨ sister🫶. She✨ gave✨ birth🫶 to✨ Nadab✨, Abihu✨, Eleazar✨, and✨ Ithamar✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Korah's✨ sons🫶 were✨ Assir✨, Elkanah✨, and✨ Abiasaph✨; their✨ lines✨ formed✨ the✨ Korhite✨ families✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Eleazar✨, Aaron's✨ son🫶, married✨ one✨ of✨ Putiel's✨ daughters🫶. She✨ gave✨ birth🫶 to✨ Phinehas✨. These✨ were✨ the✨ heads✨ of✨ Levi's✨ family🫶 lines✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "This✨ was✨ the✨ very✨ Aaron✨ and✨ Moses✨ whom✨ the✨ LORD🙏 told✨: 'Bring✨ Israel's✨ children🫶 out✨ of✨ Egypt✨ in✨ their✨ organised✨ groups✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "These✨ same✨ Moses✨ and✨ Aaron✨ were✨ the✨ ones✨ who✨ spoke✨ to✨ Pharaoh✨, Egypt's✨ king✨, about✨ bringing✨ Israel's✨ children🫶 out✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "On✨ the✨ day✨ the✨ LORD🙏 spoke✨ to✨ Moses✨ in✨ Egypt✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "he✨ said✨: 'I✨ am✨ the✨ LORD🙏. Tell✨ Pharaoh✨, Egypt's✨ king✨, every💯 word✨ I✨ give✨ you✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Moses✨ answered✨ the✨ LORD🙏: 'My✨ lips✨ are✨ unfit✨ to✨ speak✨. How✨ will✨ Pharaoh✨ listen✨ to✨ me✨?'",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

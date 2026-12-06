@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 42,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "a126efdc99faea4dd1feae6a71222e877d925400cdb8fce22ac6ff0b6e77ab5a",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify ten brothers go while Benjamin stays, Joseph’s recognition and interpreter, three days’ imprisonment, Simeon detained, grain/money return, Reuben’s offer and Jacob’s refusal, Pidgin idiom, emoji context, and rendering.",
+    "Verse 9 nakedness/weak points of the land, verse 21 anguish and pleas, verse 34 trading rights, and verse 38 only remaining son need original-language/source meaning review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Jacob✨ hear✨ say✨ grain✨ dey✨ for✨ Egypt✨. E✨ ask✨ him✨ sons🫶, \"Why✨ una✨ just✨ dey✨ look👀 each✨ other✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "\"I✨ hear✨ say✨ grain✨ dey✨ Egypt✨. Go✨ there✨ buy✨ food✨ for✨ us✨ so✨ we✨ fit✨ live✨ and✨ no✨ die😭.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "So✨ Joseph✨ ten✨ brothers🫶 go✨ Egypt✨ to✨ buy✨ grain✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "But✨ Jacob✨ no✨ send✨ Benjamin✨, Joseph✨ full✨ brother🫶, with✨ dem✨. E✨ fear😭 say✨ harm✨ fit✨ happen✨ to✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Israel✨ sons🫶 join✨ di✨ other✨ buyers✨, because✨ famine😭 don✨ reach✨ Canaan✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Joseph✨ na✨ ruler✨ for✨ Egypt✨, and✨ na✨ him✨ dey✨ sell✨ grain✨ to✨ di✨ people✨. Him✨ brothers🫶 come✨ bow✨ before✨ am✨, face✨ reach✨ ground🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Joseph✨ see👀 dem✨ and✨ know✨ say✨ na✨ him✨ brothers🫶. But✨ e✨ act✨ like✨ stranger✨ and✨ talk✨ harshly✨: \"Where✨ una✨ come✨ from✨?\" Dem✨ answer✨, \"From✨ Canaan✨; we✨ come✨ buy✨ food✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Joseph✨ recognise✨ him✨ brothers🫶, but✨ dem✨ no✨ recognise✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "E✨ remember✨ di✨ dreams✨ wey✨ e✨ dream✨ about✨ dem✨. E✨ accuse✨ dem✨: \"Una✨ be✨ spies✨! Una✨ come✨ inspect✨ where✨ dis✨ land🌍 weak✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Dem✨ answer✨, \"No✨, my✨ lord🙏. Your✨ servants✨ just✨ come✨ buy✨ food✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "\"All✨ of✨ us✨ na✨ one✨ man✨ sons🫶. We✨ be✨ honest✨ men✨, no✨ be✨ spies✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Joseph✨ insist✨, \"No✨! Una✨ come✨ look👀 for✨ weak✨ places✨ for✨ dis✨ land🌍.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Dem✨ say✨, \"Your✨ servants✨ be✨ twelve✨ brothers🫶 from✨ one✨ papa🫶 for✨ Canaan✨. Di✨ youngest✨ dey✨ with✨ our✨ papa🫶 now✨, and✨ one✨ no✨ dey✨ again✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Joseph✨ answer✨, \"Na✨ wetin✨ I✨ talk✨: una✨ be✨ spies✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "\"I✨ go✨ test✨ una✨. As✨ Pharaoh✨ dey✨ live✨, una✨ no✨ go✨ leave✨ dis✨ place✨ unless✨ una✨ bring✨ una✨ youngest✨ brother🫶 here✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "\"Send✨ one✨ man✨ among✨ una✨ go✨ fetch✨ am✨. Di✨ rest🕊️ go✨ stay✨ for✨ prison✨ while✨ I✨ check✨ if✨ una✨ words✨ true✨. If✨ una✨ no✨ prove✨ am✨, as✨ Pharaoh✨ dey✨ live✨, una✨ be✨ spies✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Joseph✨ lock✨ all✨ of✨ dem✨ together✨ for✨ three✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "For✨ di✨ third✨ day✨ e✨ tell✨ dem✨, \"Do✨ dis✨ and✨ live✨, because✨ I✨ fear😭 God🙏.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "\"If✨ una✨ be✨ honest✨ men✨, leave✨ one✨ brother🫶 bound✨ for✨ prison✨. Di✨ rest🕊️ fit✨ carry✨ grain✨ go✨ feed✨ una✨ hungry✨ households✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "\"But✨ bring✨ una✨ youngest✨ brother🫶 to✨ me✨. Den✨ I✨ go✨ know✨ say✨ una✨ talk✨ true✨, and✨ una✨ no✨ go✨ die😭.\" Dem✨ agree✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Dem✨ tell✨ each✨ other✨, \"We✨ get✨ guilt✨ because✨ of✨ our✨ brother🫶 Joseph✨. We✨ see👀 how✨ e✨ suffer✨ and✨ beg✨ us✨, but✨ we✨ no✨ listen✨. Na✨ why✨ dis✨ trouble😭 reach✨ us✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Reuben✨ answer✨, \"I✨ tell✨ una✨ no✨ sin😭 against✨ di✨ boy✨, but✨ una✨ no✨ listen✨. Now✨ we✨ dey✨ answer✨ for✨ him✨ blood😭.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Dem✨ no✨ know✨ say✨ Joseph✨ understand✨ every💯 word✨; e✨ dey✨ use✨ interpreter✨ to✨ talk✨ with✨ dem✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Joseph✨ turn✨ away✨ and✨ cry😭. E✨ come✨ back✨, speak✨ with✨ dem✨, then✨ choose✨ Simeon✨ and✨ tie✨ am✨ up✨ for✨ dia✨ front✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Joseph✨ order✨ him✨ men✨ make✨ dem✨ fill✨ each✨ sack✨ with✨ grain✨, put✨ each✨ man✨ money✨ back✨ inside✨ him✨ sack✨, and✨ give✨ dem✨ food✨ for✨ di✨ road✨. Dem✨ do✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Di✨ brothers🫶 load✨ dia✨ donkeys✨ with✨ grain✨ and✨ leave✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "At✨ di✨ resting🕊️ place✨, one✨ brother🫶 open✨ him✨ sack✨ to✨ feed✨ him✨ donkey✨. E✨ see👀 him✨ money✨ for✨ di✨ mouth✨ of✨ di✨ sack✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "E✨ tell✨ di✨ others✨, \"Dem✨ return✨ my✨ money✨! See👀 am✨ here✨ inside✨ my✨ sack✨!\" Fear😭 grip✨ all✨ of✨ dem✨. Dem✨ ask✨ each✨ other✨, \"Wetin✨ God🙏 don✨ do✨ to✨ us✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Dem✨ reach✨ dia✨ papa🫶 Jacob✨ for✨ Canaan✨ and✨ tell✨ am✨ everything💯 wey✨ happen✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "\"Di✨ man✨ wey✨ rule✨ dat✨ land🌍 speak✨ harshly✨ to✨ us✨. E✨ accuse✨ us✨ say✨ we✨ be✨ spies✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "\"We✨ tell✨ am✨ say✨ we✨ be✨ honest✨ men✨, no✨ be✨ spies✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "\"We✨ be✨ twelve✨ brothers🫶 from✨ one✨ papa🫶. One✨ no✨ dey✨ again✨, and✨ di✨ youngest✨ dey✨ with✨ you✨ for✨ Canaan✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "\"Di✨ ruler✨ tell✨ us✨, 'I✨ go✨ know✨ say✨ una✨ honest✨ if✨ una✨ leave✨ one✨ brother🫶 here✨ with✨ me✨. Take✨ food✨ for✨ una✨ hungry✨ households✨ and✨ go✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "\"'Bring✨ una✨ youngest✨ brother🫶 to✨ me✨. Den✨ I✨ go✨ know✨ say✨ una✨ no✨ be✨ spies✨; I✨ go✨ free✨ una✨ brother🫶, and✨ una✨ fit✨ trade✨ for✨ dis✨ land🌍.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "As✨ dem✨ empty✨ dia✨ sacks✨, every💯 man✨ see👀 him✨ bundle✨ of✨ money✨ inside✨. Dia✨ papa🫶 see👀 di✨ money✨ too✨, and✨ fear😭 grip✨ all✨ of✨ dem✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "Jacob✨ tell✨ dem✨, \"Una✨ don✨ make✨ me✨ lose✨ my✨ children🫶. Joseph✨ no✨ dey✨, Simeon✨ no✨ dey✨, and✨ now✨ una✨ wan✨ take✨ Benjamin✨. Everything💯 dey✨ against✨ me✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "Reuben✨ tell✨ him✨ papa🫶, \"If✨ I✨ no✨ bring✨ Benjamin✨ back✨, you✨ fit✨ kill😭 my✨ two✨ sons🫶. Put✨ am✨ for✨ my✨ hand✨; I✨ go✨ bring✨ am✨ back✨ to✨ you✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "Jacob✨ refuse✨: \"My✨ son🫶 no✨ go✨ follow✨ una✨. Him✨ brother🫶 don✨ die😭; na✨ only✨ am✨ remain✨. If✨ harm✨ reach✨ am✨ for✨ di✨ journey✨, una✨ go✨ send✨ my✨ old✨ head✨ to✨ di✨ grave✨ with✨ sorrow😭.\"",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

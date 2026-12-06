@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 33,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "209d4724148d02fd2f855077090dd6de6e64211a69db80dd8fa5277a41ae9156",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify family placement, Jacob’s seven bows, Esau’s reconciliation and gift exchange, journey to Seir/Succoth/Shechem, land purchase, altar name, Pidgin idiom, emoji context, and rendering.",
+    "Verse 10 seeing Esau’s face as God’s face and verse 18 Shalem/Shechem place or manner need original-language/source meaning review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Jacob✨ look👀 up✨, see👀 Esau✨ dey✨ come✨ with✨ four✨ hundred✨ men✨. E✨ divide✨ di✨ pikin🫶 dem✨ among✨ Leah✨, Rachel✨, and✨ di✨ two✨ maidservants✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "E✨ put✨ di✨ maidservants✨ and✨ dia✨ pikin🫶 dem✨ for✨ front✨, Leah✨ and✨ her✨ pikin🫶 dem✨ behind✨, Rachel✨ and✨ Joseph✨ for✨ very✨ back✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Jacob✨ himself✨ go✨ ahead✨ of✨ dem✨. E✨ bow✨ reach✨ ground🌍 seven✨ times✨ as✨ e✨ approach✨ him✨ brother🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "But✨ Esau✨ run✨ meet✨ am✨, embrace✨ am✨, hold✨ am✨ close✨, kiss✨ am✨. Both✨ of✨ dem✨ cry😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Esau✨ look👀 up✨ see👀 di✨ women✨ and✨ pikin🫶 dem✨. E✨ ask✨, \"Who✨ be✨ all✨ dis✨ people✨ with✨ you✨?\" Jacob✨ answer✨, \"Na✨ di✨ pikin🫶 dem✨ wey✨ God🙏 graciously✨ give✨ your✨ servant✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Di✨ maidservants✨ and✨ dia✨ pikin🫶 dem✨ come✨ forward✨ and✨ bow✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Leah✨ and✨ her✨ pikin🫶 dem✨ come✨ bow✨ too✨. After✨ dem✨, Joseph✨ and✨ Rachel✨ come✨ bow✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Esau✨ ask✨, \"Wetin✨ be✨ di✨ meaning✨ of✨ all✨ dose✨ animals✨ wey✨ I✨ meet✨?\" Jacob✨ answer✨, \"Na✨ to✨ find✨ favour✨ for✨ your✨ eye👀, my✨ lord🙏.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Esau✨ tell✨ am✨, \"My✨ brother🫶, I✨ get✨ enough✨. Keep✨ your✨ own✨ things✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Jacob✨ beg✨, \"No✨, abeg✨. If✨ I✨ find✨ favour✨ with✨ you✨, collect✨ dis✨ gift✨ from✨ my✨ hand✨. Seeing👀 your✨ face✨ now✨ be✨ like✨ seeing👀 God🙏 face✨, because✨ you✨ welcome✨ me✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "\"Abeg✨ collect✨ di✨ gift✨ wey✨ I✨ bring✨ you✨. God🙏 don✨ bless🙏 me✨ well✨, and✨ I✨ get✨ enough✨.\" Jacob✨ press✨ am✨ until✨ Esau✨ accept✨ di✨ gift✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Esau✨ say✨, \"Make✨ we✨ continue✨ di✨ journey✨ together✨. I✨ go✨ lead✨ di✨ way✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Jacob✨ answer✨, \"My✨ lord🙏 know✨ say✨ di✨ pikin🫶 dem✨ still✨ young✨. Di✨ sheep✨ and✨ cattle✨ wey✨ dey✨ nurse✨ dia✨ young✨ dey✨ with✨ me✨. If✨ we✨ drive✨ dem✨ too✨ hard✨ even✨ one✨ day✨, all✨ di✨ flock✨ go✨ die😭.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "\"Abeg✨ go✨ ahead✨ of✨ your✨ servant✨. I✨ go✨ move✨ gently✨, at✨ di✨ speed✨ wey✨ di✨ animals✨ and✨ pikin🫶 dem✨ fit✨ manage✨, until✨ I✨ reach✨ you✨ for✨ Seir✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Esau✨ offer✨, \"Make✨ I✨ leave✨ some✨ of✨ my✨ people✨ with✨ you✨.\" Jacob✨ say✨, \"Wetin✨ for✨? Just✨ let✨ me✨ keep✨ your✨ favour✨, my✨ lord🙏.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Dat✨ day✨ Esau✨ turn✨ back✨ toward✨ Seir✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Jacob✨ travel✨ go✨ Succoth✨. E✨ build✨ house✨ for✨ himself✨ and✨ shelters✨ for✨ him✨ livestock🌍; na✨ why✨ dem✨ call✨ di✨ place✨ Succoth✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "From✨ Padanaram✨ Jacob✨ reach✨ Shalem✨, di✨ city🌍 of✨ Shechem✨ for✨ Canaan✨, and✨ pitch✨ him✨ tent✨ outside✨ di✨ city🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "E✨ buy✨ di✨ piece✨ of✨ land🌍 where✨ him✨ tent✨ stand✨ from✨ di✨ sons🫶 of✨ Hamor✨, Shechem✨ papa🫶, for✨ one✨ hundred✨ pieces✨ of✨ money✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "E✨ build✨ altar🙏 there✨ and✨ name✨ am✨ EleloheIsrael✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

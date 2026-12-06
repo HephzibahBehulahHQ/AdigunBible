@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 14,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "04f7565d47e3fce8e4fa8599afb9eeec54e0e38e668f0f9bea031a8f3b59f94f",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify the three camp locations, six hundred chosen chariots, divine hardening, Israel’s confident exit, the angel/cloud move, darkness versus light, wind and dry ground, wheel failure, sea return, and the scope of Egyptian deaths.",
+    "Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 spoke✨ to✨ Moses✨ again✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "'Tell✨ Israel's✨ children🫶 to✨ turn✨ back✨ and✨ camp✨ by✨ the✨ sea🌍, before✨ Pihahiroth✨, between✨ Migdol✨ and✨ the✨ water🌍, across✨ from✨ Baalzephon✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "'Pharaoh✨ will✨ think✨ Israel✨ has✨ boxed✨ itself✨ in✨, with✨ the✨ wilderness✨ closing✨ off✨ every💯 way✨ out✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "'I✨ will✨ harden✨ Pharaoh's✨ heart❤️, and✨ he✨ will✨ chase✨ them✨. What✨ happens✨ to✨ him✨ and✨ his✨ whole💯 army✨ will✨ display✨ my✨ glory✨, and✨ the✨ Egyptians✨ will✨ know✨ I✨ am✨ the✨ LORD🙏.' Israel✨ did✨ as✨ told✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Word✨ reached✨ Egypt's✨ king✨ that✨ the✨ people✨ had✨ fled✨. Pharaoh✨ and✨ his✨ servants✨ turned✨ against✨ them✨: 'Why✨ did✨ we✨ let✨ Israel✨ leave✨ our✨ service✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Pharaoh✨ prepared✨ his✨ chariot✨ and✨ took✨ his✨ people✨ with✨ him✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "He✨ brought✨ six✨ hundred✨ of✨ his✨ best✨ chariots✨, along✨ with✨ every💯 other✨ Egyptian✨ chariot✨ and✨ officers✨ over✨ them✨ all✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "The✨ LORD🙏 hardened✨ the✨ heart❤️ of✨ Pharaoh✨, Egypt's✨ king✨, and✨ he✨ chased✨ Israel's✨ children🫶. They✨ had✨ left✨ with✨ bold✨ confidence✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Pharaoh's✨ horses✨, chariots✨, riders✨, and✨ army✨ pursued✨ them✨ and✨ caught✨ up✨ while✨ Israel✨ camped✨ by✨ the✨ sea🌍 near✨ Pihahiroth✨, across✨ from✨ Baalzephon✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "When✨ Pharaoh✨ drew✨ close✨, Israel's✨ children🫶 looked👀 up✨ and✨ saw✨ the✨ Egyptian✨ army✨ coming✨. Fear😭 hit✨ them✨ hard✨, and✨ they✨ cried✨ to✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "They✨ confronted✨ Moses✨: 'Were✨ there✨ no✨ graves✨ in✨ Egypt✨, so✨ you✨ brought✨ us✨ into✨ the✨ wilderness✨ to✨ die😭? Why✨ did✨ you✨ lead✨ us✨ out✨ of✨ Egypt✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "'Didn't✨ we✨ tell✨ you✨ in✨ Egypt✨ to✨ leave✨ us✨ alone✨ to✨ serve✨ the✨ Egyptians✨? Serving✨ them✨ would✨ have✨ been✨ better✨ than✨ dying✨ out✨ here✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Moses✨ told✨ the✨ people✨: 'Do✨ not✨ be✨ afraid✨. Stand✨ firm✨ and✨ watch👀 the✨ LORD🙏 save✨ you✨ today✨. The✨ Egyptians✨ you✨ see👀 now✨ will✨ never✨ be✨ seen👀 by✨ you✨ again✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "'The✨ LORD🙏 will✨ fight😭 for✨ you✨. You✨ only✨ need✨ to✨ be✨ still✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "The✨ LORD🙏 told✨ Moses✨: 'Why✨ are✨ you✨ crying😭 to✨ me✨? Tell✨ Israel's✨ children🫶 to✨ move✨ forward✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "'Raise✨ your✨ staff✨ and✨ stretch✨ your✨ hand✨ over✨ the✨ sea🌍 to✨ split✨ it✨. Israel's✨ children🫶 will✨ cross✨ through✨ the✨ middle✨ on✨ dry✨ ground🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "'I✨ will✨ harden✨ the✨ Egyptians✨' hearts❤️ so✨ they✨ follow✨. My✨ glory✨ will✨ be✨ displayed✨ through✨ Pharaoh✨, his✨ army✨, chariots✨, and✨ riders✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "'When✨ my✨ glory✨ is✨ displayed✨ through✨ Pharaoh✨ and✨ his✨ chariots✨ and✨ riders✨, Egypt's✨ people✨ will✨ know✨ I✨ am✨ the✨ LORD🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "The✨ angel✨ of✨ God🙏, who✨ had✨ been✨ leading✨ Israel's✨ camp✨, moved✨ behind✨ them✨. The✨ cloud✨ pillar✨ shifted✨ from✨ in✨ front✨ to✨ their✨ rear✨ too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "It✨ stood✨ between✨ the✨ Egyptian✨ camp✨ and✨ Israel's✨. Egypt's✨ side✨ was✨ dark👀 while✨ Israel's✨ side✨ had✨ light🔥 through✨ the✨ night✨. Neither✨ camp✨ reached✨ the✨ other✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Moses✨ stretched✨ his✨ hand✨ over✨ the✨ sea🌍. The✨ LORD🙏 sent✨ a✨ strong💯 east✨ wind✨ all✨ night✨, pushing✨ the✨ water🌍 back✨ until✨ the✨ seabed🌍 was✨ dry✨ and✨ the✨ waters🌍 stood✨ apart✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Israel's✨ children🫶 walked✨ right✨ into✨ the✨ sea🌍 on✨ dry✨ ground🌍, with✨ water🌍 rising✨ like✨ a✨ wall✨ on✨ each✨ side✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "The✨ Egyptians✨ went✨ after✨ them✨ into✨ the✨ sea's🌍 middle✨, every💯 one✨ of✨ Pharaoh's✨ horses✨, chariots✨, and✨ riders✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "During✨ the✨ morning✨ watch👀, the✨ LORD🙏 looked👀 at✨ Egypt's✨ army✨ through✨ the✨ pillar✨ of✨ fire🔥 and✨ cloud✨ and✨ threw✨ them✨ into✨ confusion✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "He✨ pulled✨ their✨ chariot✨ wheels✨ loose✨, making✨ them✨ struggle✨ to✨ drive✨. 'Let's✨ get✨ away✨ from✨ Israel✨,' the✨ Egyptians✨ said✨. 'The✨ LORD🙏 is✨ fighting😭 for✨ them✨ against✨ us✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "The✨ LORD🙏 told✨ Moses✨: 'Stretch✨ your✨ hand✨ over✨ the✨ sea🌍 so✨ the✨ water🌍 returns✨ on✨ the✨ Egyptians✨, their✨ chariots✨, and✨ their✨ riders✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Moses✨ stretched✨ his✨ hand✨ over✨ the✨ sea🌍. At✨ daybreak✨ it✨ surged✨ back✨ to✨ its✨ usual✨ place✨. The✨ Egyptians✨ tried✨ to✨ run✨ from✨ it✨, but✨ the✨ LORD🙏 overthrew✨ them✨ in✨ the✨ sea🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "The✨ returning✨ water🌍 covered✨ the✨ chariots✨, riders✨, and✨ all✨ Pharaoh's✨ army✨ who✨ had✨ chased✨ Israel✨ into✨ the✨ sea🌍. Not✨ one✨ of✨ them✨ survived✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "But✨ Israel's✨ children🫶 crossed✨ on✨ dry✨ ground🌍 through✨ the✨ sea🌍, water🌍 standing✨ like✨ a✨ wall✨ to✨ their✨ right✨ and✨ left✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "That✨ day✨ the✨ LORD🙏 saved✨ Israel✨ from✨ Egypt's✨ grip✨. Israel✨ saw✨ the✨ dead✨ Egyptians✨ along✨ the✨ shore✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Israel✨ saw✨ the✨ great💯 work✨ the✨ LORD🙏 had✨ done✨ against✨ Egypt✨. Reverent✨ fear😭 filled✨ them✨; they✨ trusted✨ the✨ LORD🙏 and✨ his✨ servant✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

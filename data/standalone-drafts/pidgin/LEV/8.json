@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 8,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "59dc86dd69fcdcaf3c9604fbf3cfb39689c70f4417cfb57105a19dca1ef09868",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check divine speech, public assembly, every garment, all three animals and their distinct blood/fat/body handling, wave offering, and seven-day ordination.",
+    "Leviticus 8:15 altar atonement, 8:25 tail/right shoulder, 8:30 oil and blood, 8:33–35 repeated rite and death warning require independent meaning review.",
+    "Check Pidgin idiom, fresh reverent Gen Z voice, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Di✨ LORD🙏 speak✨ to✨ Moses✨, say✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Bring✨ Aaron✨ and✨ e✨ sons🫶, di✨ priest🙏 garments✨, anointing✨ oil✨, one✨ bull✨ for✨ sin😭 offering✨, two✨ rams✨, and✨ basket✨ of✨ bread✨ without✨ yeast✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Gather✨ all✨ Israel✨ community✨ for✨ di✨ meeting✨ tent✨ entrance✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Moses✨ do✨ wetin✨ di✨ LORD🙏 command✨, and✨ di✨ whole💯 community✨ gather✨ for✨ di✨ meeting✨ tent✨ entrance✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Moses✨ tell✨ di✨ people✨: Dis✨ na✨ wetin✨ di✨ LORD🙏 command✨ us✨ to✨ do✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Moses✨ bring✨ Aaron✨ and✨ e✨ sons🫶 come✨ forward✨ and✨ wash✨ dem✨ with✨ water🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "E✨ dress✨ Aaron✨ with✨ tunic✨ and✨ sash✨, add✨ di✨ robe✨ and✨ ephod✨, then✨ tie✨ di✨ ephod✨ woven✨ waistband✨ round✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "E✨ put✨ di✨ breastpiece✨ for✨ Aaron✨ chest✨ and✨ place✨ di✨ Urim✨ and✨ Thummim✨ inside✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "E✨ put✨ turban✨ for✨ Aaron✨ head✨ and✨ fix✨ di✨ gold✨ plate✨, di✨ holy🕊️ crown✨, for✨ e✨ forehead✨, as✨ di✨ LORD🙏 command✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Moses✨ take✨ di✨ anointing✨ oil✨, anoint✨ di✨ tabernacle✨ and✨ everything💯 inside✨, and✨ set✨ dem✨ apart✨ as✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "E✨ sprinkle✨ di✨ oil✨ seven✨ times✨ for✨ di✨ altar🙏, then✨ anoint✨ di✨ altar🙏, all✨ e✨ tools✨, di✨ basin✨, and✨ e✨ stand✨ to✨ set✨ dem✨ apart✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "E✨ pour✨ some✨ anointing✨ oil✨ for✨ Aaron✨ head✨ and✨ anoint✨ am✨ to✨ set✨ am✨ apart✨ as✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Moses✨ bring✨ Aaron✨ sons🫶, dress✨ dem✨ with✨ tunics✨, tie✨ sashes✨ round✨ dem✨, and✨ put✨ caps✨ for✨ dia✨ heads✨, as✨ di✨ LORD🙏 command✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "E✨ bring✨ di✨ sin-offering✨ bull✨, and✨ Aaron✨ with✨ e✨ sons🫶 put✨ dia✨ hands✨ for✨ di✨ bull✨ head✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Moses✨ slaughter😭 di✨ bull✨, use✨ e✨ finger✨ rub✨ e✨ blood😭 round✨ di✨ altar🙏 horns✨ to✨ cleanse✨ di✨ altar🙏, then✨ pour✨ di✨ rest🕊️ for✨ di✨ base✨. E✨ set✨ di✨ altar🙏 apart✨ to✨ make✨ atonement✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "E✨ take✨ di✨ fat✨ for✨ di✨ inner✨ parts✨, di✨ fatty✨ covering✨ over✨ di✨ liver✨, and✨ di✨ two✨ kidneys✨ with✨ dia✨ fat✨, then✨ burn🔥 dem✨ for✨ di✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "But✨ e✨ carry✨ di✨ bull✨ body✨, skin✨, meat✨, and✨ dung✨ outside✨ di✨ camp✨ and✨ burn🔥 dem✨ there✨, as✨ di✨ LORD🙏 command✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "E✨ bring✨ di✨ ram✨ for✨ burnt🔥 offering✨, and✨ Aaron✨ with✨ e✨ sons🫶 put✨ dia✨ hands✨ for✨ di✨ ram✨ head✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Moses✨ slaughter😭 am✨ and✨ sprinkle✨ di✨ blood😭 round✨ di✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "E✨ cut✨ di✨ ram✨ into✨ pieces✨, then✨ burn🔥 di✨ head✨, pieces✨, and✨ fat✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "E✨ wash✨ di✨ inner✨ parts✨ and✨ legs✨ with✨ water🌍, then✨ burn🔥 di✨ whole💯 ram✨ for✨ di✨ altar🙏 as✨ burnt🔥 offering✨ by✨ fire🔥, pleasing✨ aroma✨ to✨ di✨ LORD🙏, just✨ as✨ di✨ LORD🙏 command✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "E✨ bring✨ di✨ second✨ ram✨, di✨ ordination✨ ram✨, and✨ Aaron✨ with✨ e✨ sons🫶 put✨ dia✨ hands✨ for✨ e✨ head✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Moses✨ slaughter😭 am✨, then✨ rub✨ some✨ blood😭 for✨ Aaron✨ right✨ ear✨ tip✨, right✨ thumb✨, and✨ right✨ big✨ toe✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "E✨ bring✨ Aaron✨ sons🫶 and✨ rub✨ blood😭 for✨ each✨ right✨ ear✨ tip✨, right✨ thumb✨, and✨ right✨ big✨ toe✨. Den✨ e✨ sprinkle✨ di✨ blood😭 round✨ di✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "E✨ take✨ di✨ fat✨, di✨ fat✨ tail✨, di✨ inner-parts✨ fat✨, di✨ fatty✨ covering✨ over✨ di✨ liver✨, di✨ two✨ kidneys✨ with✨ dia✨ fat✨, and✨ di✨ right✨ shoulder✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "From✨ di✨ basket✨ of✨ bread✨ without✨ yeast✨ before✨ di✨ LORD🙏, e✨ take✨ one✨ plain🌍 cake✨, one✨ oil-mixed✨ cake✨, and✨ one✨ wafer✨, come✨ place✨ dem✨ on✨ di✨ fat✨ and✨ right✨ shoulder✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "E✨ put✨ all✨ dis✨ for✨ Aaron✨ hands✨ and✨ e✨ sons🫶 hands✨, and✨ dem✨ wave✨ am✨ before✨ di✨ LORD🙏 as✨ wave✨ offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Moses✨ collect✨ dem✨ from✨ dia✨ hands✨ and✨ burn🔥 dem✨ for✨ di✨ altar🙏 on✨ top✨ di✨ burnt🔥 offering✨. Dis✨ ordination✨ offering✨ by✨ fire🔥 give✨ pleasing✨ aroma✨ to✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Moses✨ take✨ di✨ breast✨ and✨ wave✨ am✨ before✨ di✨ LORD🙏. Na✨ e✨ own✨ share✨ from✨ di✨ ordination✨ ram✨, as✨ di✨ LORD🙏 command✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Moses✨ take✨ some✨ anointing✨ oil✨ and✨ blood😭 from✨ di✨ altar🙏, sprinkle✨ am✨ on✨ Aaron✨ and✨ e✨ clothes✨, e✨ sons🫶 and✨ dia✨ clothes✨. Na✨ so✨ e✨ set✨ all✨ of✨ dem✨ and✨ dia✨ clothes✨ apart✨ as✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Moses✨ tell✨ Aaron✨ and✨ e✨ sons🫶: Boil✨ di✨ meat✨ for✨ di✨ meeting✨ tent✨ entrance✨ and✨ eat✨ am✨ there✨ with✨ di✨ bread✨ from✨ di✨ ordination✨ basket✨, as✨ I✨ tell✨ una✨: Aaron✨ and✨ e✨ sons🫶 must✨ eat✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Any✨ meat✨ or✨ bread✨ wey✨ remain✨, burn🔥 am✨ with✨ fire🔥.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "No✨ leave✨ di✨ meeting✨ tent✨ entrance✨ for✨ seven✨ days✨, until✨ una✨ ordination✨ days✨ finish✨. E✨ go✨ take✨ seven✨ days✨ to✨ set✨ una✨ apart✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Wetin✨ we✨ do✨ today✨, di✨ LORD🙏 command✨ make✨ we✨ do✨ to✨ make✨ atonement✨ for✨ una✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "Stay✨ for✨ di✨ meeting✨ tent✨ entrance✨ day✨ and✨ night✨ for✨ seven✨ days✨. Keep✨ di✨ LORD🙏 command✨ so✨ una✨ no✨ die😭; na✨ wetin✨ e✨ tell✨ me✨ to✨ do✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "Aaron✨ and✨ e✨ sons🫶 do✨ everything💯 wey✨ di✨ LORD🙏 command✨ through✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 31,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "fba47dd21ab1323651cdeec856260694e820fae765843fa850e4b7e8c1ec2251",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Verify both artisans’ names, patronymics, tribes, every entrusted furnishing and garment, the two distinct Sabbath penalties, the sign and covenant, and two stone tablets written by God.",
+    "Exodus 31:3 Spirit of God, 31:10 service garments, 31:14 death/cut-off relationship, and 31:17 divine rest and refreshment require independent meaning review.",
+    "Check Pidgin idiom, original Gen Z voice without adding claims, emoji context, complete meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 spoke✨ to✨ Moses✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "\"Look👀, I✨ have✨ called✨ Bezaleel✨ by✨ name✨: he✨ is✨ Uri’s✨ son🫶, Hur’s✨ grandson✨, from✨ the✨ tribe✨ of✨ Judah✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "I✨ have✨ filled✨ him✨ with✨ God’s🙏 Spirit🕊️, giving✨ him✨ wisdom✨, understanding✨, knowledge✨, and✨ skill✨ in✨ every💯 kind✨ of✨ craft✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "He✨ can✨ plan✨ intricate✨ designs✨ and✨ work✨ in✨ gold✨, silver✨, and✨ bronze✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "He✨ can✨ cut✨ and✨ mount✨ stones✨, carve✨ wood✨, and✨ handle✨ every💯 kind✨ of✨ skilled✨ work✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "I✨ have✨ also✨ appointed✨ Aholiab✨, Ahisamach’s✨ son🫶 from✨ Dan’s✨ tribe✨, to✨ work✨ beside✨ him✨. I✨ have✨ put✨ wisdom✨ in✨ every💯 skilled✨ worker’s✨ heart❤️, so✨ they✨ can✨ make✨ everything💯 I✨ commanded✨ you✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "the✨ meeting✨ tent✨, the✨ testimony✨ ark🌍 with✨ the✨ mercy✨ seat🌍 over✨ it✨, and✨ every💯 piece✨ of✨ tent✨ furniture✨;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "the✨ table✨ with✨ all✨ its✨ tools✨, the✨ pure-gold✨ lampstand✨ with✨ its✨ tools✨, and✨ the✨ incense✨ altar🙏;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "the✨ burnt-offering🔥 altar🙏 with✨ all✨ its✨ tools✨, and✨ the✨ washbasin✨ with✨ its✨ stand✨;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "They✨ must✨ also✨ make✨ the✨ service✨ clothes✨, Aaron✨ the✨ priest’s🙏 holy🕊️ garments✨, and✨ garments✨ for✨ his✨ sons🫶 to✨ wear✨ while✨ serving✨ as✨ priests🙏;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "the✨ anointing✨ oil✨ and✨ the✨ fragrant✨ incense✨ for✨ the✨ Holy🕊️ Place✨. They✨ must✨ make✨ all✨ of✨ it✨ exactly✨ as✨ I✨ commanded✨ you✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "The✨ LORD🙏 spoke✨ to✨ Moses✨ again✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "\"Tell✨ the✨ Israelites✨: Keep✨ my✨ Sabbaths✨. They✨ are✨ a✨ sign✨ between✨ me✨ and✨ you✨ through✨ every💯 generation✨, so✨ you✨ know✨ that✨ I✨ am✨ the✨ LORD🙏 who✨ makes✨ you✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Keep✨ the✨ Sabbath✨ because✨ it✨ is✨ holy🕊️ to✨ you✨. Anyone✨ who✨ dishonours✨ it✨ must✨ be✨ put✨ to✨ death😭; anyone✨ who✨ works✨ on✨ it✨ must✨ be✨ cut✨ off✨ from✨ the✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "You✨ may✨ work✨ for✨ six✨ days✨, but✨ day✨ seven✨ is✨ a✨ Sabbath✨ of✨ complete✨ rest🕊️, holy🕊️ to✨ the✨ LORD🙏. Anyone✨ working✨ on✨ that✨ day✨ must✨ be✨ put✨ to✨ death😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "The✨ Israelites✨ must✨ keep✨ the✨ Sabbath✨ through✨ every💯 generation✨ as✨ a✨ lasting✨ covenant🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "It✨ is✨ a✨ sign✨ between✨ me✨ and✨ the✨ Israelites✨ forever💯: the✨ LORD🙏 made✨ heaven🌍 and✨ earth🌍 in✨ six✨ days✨; on✨ day✨ seven✨ he✨ rested🕊️ and✨ was✨ refreshed✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "When✨ the✨ LORD🙏 finished✨ speaking✨ with✨ Moses✨ on✨ Mount✨ Sinai✨, he✨ gave✨ him✨ two✨ stone✨ tablets✨ of✨ the✨ testimony✨, written✨ by✨ God’s🙏 own✨ finger✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 8,
+  "mode": "genz",
+  "source": "local bible.zip plus owned AdigunBible mix candidate",
+  "sourceSha256": "a2d7a7e206b5507d2db898d6b41403579b8d15668fd174d34060a61db4081056",
+  "model": "editorial-from-owned-mix",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Original Gen Z wording drafted against the local Scripture source and owned mixed-text candidate. Independent meaning, voice, emoji context, and rendering review remains pending.",
+    "God’s speech spans verses 21–22; quotation boundary corrected. Independent review remains pending.",
+    "Automatic context-based palette markers refreshed without changing verse words; every emoji still needs independent editorial review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "God🙏 remembered✨ Noah✨, every💯 living✨ creature✨, and✨ all✨ the✨ livestock🌍 with✨ him✨ in✨ the✨ ark🌍. God🙏 sent✨ wind✨ sweeping✨ across✨ the✨ earth🌍, and✨ the✨ floodwaters🌍 began✨ to✨ ease✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 2,
+      "text": "The✨ deep's✨ springs✨ shut✨ down✨, heaven's🌍 floodgates🌍 closed✨, and✨ rain✨ from✨ above✨ finally✨ stopped✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 3,
+      "text": "Water🌍 kept✨ draining✨ back✨ from✨ the✨ earth🌍. By✨ the✨ end✨ of✨ one✨ hundred✨ and✨ fifty✨ days✨, the✨ flood🌍 had✨ dropped✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 4,
+      "text": "On✨ the✨ seventeenth✨ day✨ of✨ month✨ seven✨, the✨ ark🌍 finally✨ settled✨ onto✨ the✨ mountains🌍 of✨ Ararat✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 5,
+      "text": "The✨ water🌍 kept✨ sinking✨. By✨ month✨ ten✨, day✨ one✨, mountain🌍 peaks✨ broke✨ into✨ view✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 6,
+      "text": "Forty✨ days✨ later✨, Noah✨ opened✨ the✨ window✨ he'd✨ built✨ into✨ the✨ ark🌍.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 7,
+      "text": "He✨ sent✨ out✨ a✨ raven✨. It✨ kept✨ flying✨ back✨ and✨ forth✨ until✨ the✨ earth's🌍 water🌍 dried✨ up✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 8,
+      "text": "Then✨ Noah✨ sent✨ out✨ a✨ dove🕊️, checking✨ whether✨ water🌍 had✨ finally✨ cleared✨ from✨ the✨ ground🌍.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 9,
+      "text": "No✨ landing🌍 spot✨. The✨ dove🕊️ couldn't✨ rest🕊️ even✨ one✨ foot✨; water🌍 still✨ covered✨ the✨ whole💯 earth🌍. She✨ came✨ back✨ to✨ the✨ ark🌍, and✨ Noah✨ reached✨ out✨, took✨ her✨, and✨ pulled✨ her✨ in✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 10,
+      "text": "Noah✨ waited✨ seven✨ more✨ days✨, then✨ sent✨ the✨ dove🕊️ out✨ from✨ the✨ ark🌍 again✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 11,
+      "text": "That✨ evening✨, the✨ dove🕊️ came✨ back✨. In✨ her✨ beak✨: a✨ freshly✨ picked✨ olive✨ leaf✨. Noah✨ knew✨ the✨ floodwater🌍 had✨ receded✨ from✨ the✨ earth🌍.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 12,
+      "text": "Seven✨ more✨ days✨. Noah✨ sent✨ the✨ dove🕊️ out✨ again✨, and✨ this✨ time✨ she✨ didn't✨ come✨ back✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 13,
+      "text": "Noah✨ was✨ in✨ his✨ six-hundred-and-first✨ year✨, month✨ one✨, day✨ one✨, when✨ water🌍 finally✨ dried✨ off✨ the✨ earth🌍. He✨ lifted✨ the✨ ark's🌍 covering✨, looked👀 out✨, and✨ saw✨ dry✨ ground🌍.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 14,
+      "text": "By✨ day✨ twenty-seven✨ of✨ month✨ two✨, the✨ whole💯 earth🌍 was✨ dry✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 15,
+      "text": "Then✨ God🙏 spoke✨ to✨ Noah✨:",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 16,
+      "text": "'Come✨ out✨ of✨ the✨ ark🌍, all✨ of✨ you✨: your✨ wife🫶, your✨ sons🫶, and✨ your✨ sons🫶' wives✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 17,
+      "text": "Bring✨ every💯 living✨ creature✨ out✨ with✨ you✨: birds✨, livestock🌍, and✨ everything💯 that✨ crawls✨ across✨ earth🌍. Let✨ them✨ spread✨, have✨ offspring✨, and✨ multiply✨ all✨ over✨ earth🌍.'",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 18,
+      "text": "Noah✨ stepped✨ out✨, with✨ his✨ sons🫶, his✨ wife🫶, and✨ his✨ sons🫶' wives✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 19,
+      "text": "Every💯 kind✨ came✨ out✨ of✨ the✨ ark🌍 together✨: wild✨ animals✨, ground-crawling🌍 creatures✨, birds✨, and✨ every💯 other✨ creature✨ that✨ crawls✨ across✨ earth🌍, each✨ by✨ its✨ kind✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 20,
+      "text": "Noah✨ built✨ an✨ altar🙏 to✨ the✨ LORD🙏. He✨ chose✨ from✨ every💯 clean✨ kind✨ of✨ animal✨ and✨ bird✨ and✨ offered✨ them✨ as✨ burnt🔥 offerings✨ on✨ that✨ altar🙏.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 21,
+      "text": "The✨ LORD🙏 took✨ in✨ the✨ pleasing✨ scent✨ and✨ said✨ within✨ himself✨, 'I✨ will✨ never✨ again✨ curse😭 the✨ ground🌍 because✨ of✨ humans✨. Human✨ hearts❤️ dream✨ up✨ evil😭 from✨ youth✨, yet✨ I✨ will✨ never✨ again✨ strike✨ down✨ every💯 living✨ thing✨ as✨ I✨ have✨ just✨ done✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 22,
+      "text": "As✨ long✨ as✨ earth🌍 lasts✨, planting✨ and✨ harvest✨, cold✨ and✨ heat🔥, summer✨ and✨ winter✨, day✨ and✨ night✨: none✨ of✨ these✨ rhythms✨ will✨ stop✨.'",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    }
+  ]
+}

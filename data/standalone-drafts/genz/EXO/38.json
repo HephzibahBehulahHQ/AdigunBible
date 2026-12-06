@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 38,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "85c8b33e50ae9c892b152c6c60177cada573ca04d63425c112e25b361ded7241",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check every courtyard size, pillar/base count, donated weight, census total, metal, and use of materials against reliable sources.",
+    "Exodus 38:4 grate height, 38:8 women and mirrors, 38:17 pillar bands/tops, 38:21 counting role, 38:26 census phrasing, and 38:28 silver allocation require independent meaning review.",
+    "Check Pidgin idiom, fresh Gen Z voice without added claims, emoji context, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "He✨ built✨ the✨ burnt-offering🔥 altar🙏 from✨ acacia✨ wood✨: five✨ cubits✨ long✨, five✨ wide✨, square✨ all✨ across✨, and✨ three✨ cubits✨ high✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "A✨ horn✨ rose✨ from✨ each✨ of✨ its✨ four✨ corners✨, all✨ made✨ as✨ one✨ with✨ the✨ altar🙏. He✨ covered✨ it✨ in✨ bronze✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Every💯 altar🙏 tool✨ came✨ in✨ bronze✨: pots✨, shovels✨, bowls✨, meat✨ forks✨, and✨ fire🔥 pans✨. The✨ whole💯 set✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "He✨ made✨ a✨ bronze✨ mesh✨ grate✨ for✨ the✨ altar🙏, set✨ beneath✨ its✨ rim✨ and✨ reaching✨ halfway✨ down✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Four✨ rings✨ were✨ cast✨ for✨ the✨ bronze✨ grate's✨ four✨ ends✨, ready✨ to✨ hold✨ the✨ carrying✨ poles✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "He✨ shaped✨ the✨ carrying✨ poles✨ from✨ acacia✨ wood✨ and✨ coated✨ them✨ in✨ bronze✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "The✨ poles✨ went✨ through✨ rings✨ on✨ the✨ altar's🙏 sides✨ so✨ it✨ could✨ be✨ carried✨. The✨ altar🙏 itself✨ was✨ hollow✨, built✨ from✨ boards✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "He✨ made✨ the✨ bronze✨ basin✨ and✨ its✨ bronze✨ stand✨ from✨ mirrors✨ brought✨ by✨ women✨ serving✨ at✨ the✨ meeting✨ tent's✨ entrance✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Then✨ the✨ courtyard✨ took✨ shape✨. On✨ its✨ south✨ side✨, fine✨ twisted-linen✨ curtains✨ stretched✨ one✨ hundred✨ cubits✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Count✨ that✨ south✨ side✨: twenty✨ pillars✨, twenty✨ bronze✨ bases✨. Silver✨ hooks✨ and✨ silver✨ bands✨ connected✨ the✨ pillars✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "On✨ the✨ north✨ side✨, the✨ curtains✨ stretched✨ one✨ hundred✨ cubits✨, with✨ twenty✨ pillars✨ and✨ twenty✨ bronze✨ bases✨; hooks✨ and✨ bands✨ were✨ silver✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Across✨ the✨ west✨ side✨, fifty✨ cubits✨ of✨ curtains✨ stood✨ with✨ ten✨ pillars✨ and✨ ten✨ bases✨; hooks✨ and✨ bands✨ were✨ silver✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "The✨ courtyard's✨ east✨ side✨ measured✨ fifty✨ cubits✨ across✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Look👀 at✨ the✨ gate's✨ first✨ side✨: fifteen✨ cubits✨ of✨ curtain✨, three✨ pillars✨, three✨ bases✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Across✨ the✨ courtyard✨ gate✨, the✨ same✨ count✨: a✨ fifteen-cubit✨ curtain✨, three✨ pillars✨, three✨ bases✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Every💯 curtain✨ around✨ the✨ courtyard✨ was✨ fine✨ twisted✨ linen✨. All✨ the✨ way✨ around✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "The✨ pillar✨ bases✨ were✨ bronze✨; hooks✨ and✨ bands✨ were✨ silver✨. Silver✨ covered✨ the✨ pillar✨ tops✨ and✨ linked✨ every💯 courtyard✨ pillar✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "The✨ gate✨ curtain✨ carried✨ blue✨, purple✨, and✨ scarlet✨ embroidery✨ on✨ fine✨ twisted✨ linen✨: twenty✨ cubits✨ long✨, five✨ high✨, matching✨ the✨ courtyard✨ curtains✨' height✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Four✨ pillars✨ and✨ four✨ bronze✨ bases✨ held✨ the✨ gate✨. Its✨ hooks✨ were✨ silver✨, and✨ silver✨ covered✨ the✨ pillar✨ tops✨ and✨ bands✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Every💯 tent✨ peg✨ for✨ the✨ tabernacle✨ and✨ its✨ surrounding✨ courtyard✨ was✨ bronze✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Here✨ is✨ the✨ count✨ for✨ the✨ tabernacle✨ of✨ testimony✨, recorded✨ as✨ Moses✨ commanded✨. Ithamar✨, Aaron✨ the✨ priest's🙏 son🫶, directed✨ the✨ Levites✨ doing✨ the✨ count✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Bezaleel✨, son🫶 of✨ Uri✨, grandson✨ of✨ Hur✨, from✨ Judah's✨ tribe✨, made✨ everything💯 the✨ LORD🙏 commanded✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Aholiab✨ worked✨ with✨ him✨: Ahisamach's✨ son🫶 from✨ Dan✨, skilled✨ at✨ carving✨, fine✨ work✨, and✨ embroidery✨ in✨ blue✨, purple✨, scarlet✨, and✨ fine✨ linen✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "The✨ donated✨ gold✨ used✨ for✨ all✨ the✨ holy-place🕊️ work✨ came✨ to✨ twenty-nine✨ talents✨ and✨ seven✨ hundred✨ thirty✨ shekels✨, measured✨ by✨ the✨ sanctuary✨ shekel✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "The✨ counted✨ congregation's✨ silver✨ came✨ to✨ one✨ hundred✨ talents✨ and✨ one✨ thousand✨ seven✨ hundred✨ seventy-five✨ shekels✨, by✨ the✨ sanctuary✨ shekel✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Each✨ person✨ gave✨ one✨ bekah✨, half✨ a✨ sanctuary✨ shekel✨. The✨ count✨ covered✨ men✨ twenty✨ and✨ older✨: six✨ hundred✨ three✨ thousand✨ five✨ hundred✨ fifty✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "One✨ talent✨ per✨ base✨: the✨ hundred✨ silver✨ talents✨ became✨ one✨ hundred✨ bases✨ for✨ the✨ sanctuary✨ and✨ curtain✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "What✨ about✨ the✨ other✨ one✨ thousand✨ seven✨ hundred✨ seventy-five✨ shekels✨? He✨ made✨ pillar✨ hooks✨, covered✨ the✨ pillar✨ tops✨, and✨ fitted✨ the✨ bands✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "The✨ donated✨ bronze✨ came✨ to✨ seventy✨ talents✨ and✨ two✨ thousand✨ four✨ hundred✨ shekels✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "From✨ that✨ bronze✨ he✨ made✨ bases✨ for✨ the✨ meeting✨ tent✨ entrance✨, the✨ bronze✨ altar🙏, its✨ mesh✨ grate✨, and✨ every💯 altar🙏 tool✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "He✨ also✨ made✨ the✨ bases✨ for✨ the✨ surrounding✨ courtyard✨ and✨ its✨ gate✨, plus✨ every💯 tent✨ peg✨ for✨ the✨ tabernacle✨ and✨ courtyard✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

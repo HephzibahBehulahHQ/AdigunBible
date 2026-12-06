@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 30,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "0f00dcb58451e3c57237b55caa2f7ea63c5c7ee06c44ccc199cf237e822b0d82",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify Rachel and Leah rivalry, Bilhah and Zilpah as wives, birth sequence and names, mandrake arrangement, wages, animal markings and branch methods, voice, idiom, emoji context, and rendering.",
+    "Verse 11 Gad troop/good fortune, verse 18 Issachar wages, verse 20 Zebulun honour/dwelling, and verse 37 tree species need original-language/source meaning review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "When✨ Rachel✨ see👀 say✨ she✨ never✨ born🫶 Jacob✨ any✨ pikin🫶, jealousy✨ grip✨ her✨ over✨ Leah✨. She✨ tell✨ Jacob✨, \"Give✨ me✨ children🫶, or✨ I✨ go✨ die😭.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Jacob✨ vex✨ for✨ Rachel✨: \"I✨ be✨ God🙏? Na✨ Him✨ hold✨ back✨ your✨ womb✨ from✨ bearing✨ pikin🫶.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Rachel✨ answer✨, \"See👀 my✨ maid✨ Bilhah✨. Take✨ her✨ as✨ wife🫶; if✨ she✨ born🫶 pikin🫶, I✨ go✨ receive✨ am✨ as✨ my✨ own✨, so✨ I✨ too✨ go✨ get✨ children🫶 through✨ her✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "So✨ Rachel✨ give✨ Bilhah✨, her✨ maid✨, to✨ Jacob✨ as✨ wife🫶, and✨ Jacob✨ sleep✨ with✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Bilhah✨ get✨ belle✨ and✨ born🫶 one✨ son🫶 for✨ Jacob✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Rachel✨ talk✨, \"God🙏 don✨ judge✨ my✨ matter✨, hear✨ my✨ cry😭, and✨ give✨ me✨ son🫶.\" Na✨ why✨ she✨ name✨ am✨ Dan✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Bilhah✨, Rachel✨ maid✨, get✨ belle✨ again✨ and✨ born🫶 Jacob✨ second✨ son🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Rachel✨ talk✨, \"I✨ don✨ wrestle✨ hard✨ with✨ my✨ sister🫶, and✨ I✨ win✨.\" She✨ name✨ am✨ Naphtali✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "When✨ Leah✨ notice👀 say✨ she✨ no✨ dey✨ born🫶 again✨, she✨ give✨ her✨ maid✨ Zilpah✨ to✨ Jacob✨ as✨ wife🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Zilpah✨, Leah✨ maid✨, born🫶 Jacob✨ one✨ son🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Leah✨ cry😭, \"A✨ troop✨ don✨ come✨!\" She✨ name✨ am✨ Gad✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Zilpah✨, Leah✨ maid✨, born🫶 Jacob✨ another✨ son🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Leah✨ rejoice✨: \"I✨ dey✨ happy✨! Women✨ go✨ call✨ me✨ blessed🙏.\" She✨ name✨ am✨ Asher✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "During✨ wheat✨ harvest✨, Reuben✨ find✨ mandrakes✨ for✨ field🌍 and✨ carry✨ dem✨ give✨ him✨ mama✨ Leah✨. Rachel✨ beg✨ Leah✨, \"Abeg✨, give✨ me✨ some✨ of✨ your✨ son🫶 mandrakes✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Leah✨ answer✨, \"You✨ take✨ my✨ husband🫶, and✨ now✨ you✨ wan✨ take✨ my✨ son🫶 mandrakes✨ too✨?\" Rachel✨ say✨, \"For✨ the✨ mandrakes✨, Jacob✨ go✨ sleep✨ with✨ you✨ tonight✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "That✨ evening✨ Jacob✨ return✨ from✨ field🌍. Leah✨ meet✨ am✨: \"You✨ must✨ come✨ to✨ me✨ tonight✨; I✨ don✨ pay✨ for✨ your✨ time✨ with✨ my✨ son🫶 mandrakes✨.\" So✨ Jacob✨ sleep✨ with✨ Leah✨ that✨ night✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "God🙏 hear✨ Leah✨; she✨ get✨ belle✨ and✨ born🫶 Jacob✨ her✨ fifth✨ son🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Leah✨ say✨, \"God🙏 don✨ pay✨ me✨ back✨ because✨ I✨ give✨ my✨ maid✨ to✨ my✨ husband🫶.\" She✨ name✨ the✨ boy✨ Issachar✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Leah✨ get✨ belle✨ again✨ and✨ born🫶 Jacob✨ her✨ sixth✨ son🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Leah✨ say✨, \"God🙏 don✨ give✨ me✨ fine✨ gift✨. Now✨ my✨ husband🫶 go✨ stay✨ with✨ me✨, because✨ I✨ don✨ born🫶 six✨ sons🫶 for✨ am✨.\" She✨ name✨ am✨ Zebulun✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "After✨ dat✨ one✨, Leah✨ still✨ born🫶 one✨ girl✨ pikin🫶; na✨ Dinah✨ she✨ call✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "But✨ God🙏 no✨ forget✨ Rachel✨. E✨ hear✨ her✨ and✨ open✨ her✨ womb✨ make✨ she✨ fit✨ get✨ belle✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Rachel✨ get✨ belle✨ and✨ born🫶 son🫶. She✨ say✨, \"God🙏 don✨ remove✨ the✨ shame✨ wey✨ weigh✨ me✨ down✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "She✨ name✨ di✨ boy✨ Joseph✨. She✨ talk✨, \"Make✨ di✨ LORD🙏 add✨ another✨ son🫶 join✨ for✨ me✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "After✨ Rachel✨ born🫶 Joseph✨, Jacob✨ tell✨ Laban✨, \"Release✨ me✨. Make✨ I✨ go✨ back✨ to✨ my✨ own✨ home✨ and✨ country🌍.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "\"Give✨ me✨ my✨ wives✨ and✨ pikin🫶 dem✨ wey✨ I✨ don✨ work✨ for✨, make✨ I✨ comot✨. You✨ sabi✨ how✨ I✨ don✨ serve✨ you✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Laban✨ reply✨, \"Abeg✨ stay✨ if✨ I✨ find✨ favour✨ with✨ you✨. I✨ don✨ learn✨ from✨ experience✨ say✨ the✨ LORD🙏 bless🙏 me✨ because✨ of✨ you✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Laban✨ add✨, \"Name✨ the✨ pay✨ you✨ want✨; I✨ go✨ give✨ am✨ to✨ you✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Jacob✨ tell✨ am✨, \"You✨ sabi✨ di✨ work✨ wey✨ I✨ do✨ for✨ you✨, and✨ how✨ your✨ animals✨ take✨ prosper✨ for✨ my✨ hand✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "\"Before✨ I✨ come✨, your✨ stock✨ small✨. Now✨ e✨ don✨ multiply✨ well✨ well✨; the✨ LORD🙏 bless🙏 you✨ through✨ my✨ work✨. But✨ when✨ I✨ go✨ provide✨ for✨ my✨ own✨ household✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Laban✨ ask✨, \"What✨ I✨ go✨ give✨ you✨?\" Jacob✨ answer✨, \"No✨ give✨ me✨ anything✨ now✨. Do✨ this✨ one✨ thing✨, and✨ I✨ go✨ continue✨ to✨ tend✨ your✨ flock✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "\"Today✨ I✨ go✨ pass✨ through✨ all✨ your✨ flock✨. I✨ go✨ separate✨ every💯 speckled✨ and✨ spotted✨ animal✨, every💯 brown✨ sheep✨, and✨ every💯 spotted✨ or✨ speckled✨ goat✨. Those✨ ones✨ go✨ be✨ my✨ pay✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "\"Later✨, when✨ you✨ check✨ my✨ wages✨, my✨ honesty✨ go✨ speak✨ for✨ me✨. Any✨ goat✨ with✨ me✨ wey✨ no✨ get✨ spots✨ or✨ speckles✨, or✨ any✨ sheep✨ wey✨ no✨ brown✨, count✨ am✨ as✨ stolen✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Laban✨ reply✨, \"Okay✨, make✨ e✨ be✨ exactly✨ as✨ you✨ talk✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "But✨ dat✨ very✨ day✨, Laban✨ comot✨ all✨ di✨ he-goats✨ wey✨ get✨ stripes✨ or✨ spots✨, all✨ di✨ she-goats✨ wey✨ get✨ speckles✨, spots✨, or✨ any✨ white✨ mark✨, plus✨ all✨ di✨ brown✨ sheep✨. E✨ put✨ dem✨ for✨ him✨ sons🫶 hand✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "Laban✨ put✨ three✨ days✨ journey✨ between✨ him✨ and✨ Jacob✨. Jacob✨ still✨ dey✨ look👀 after✨ di✨ other✨ flocks✨ wey✨ belong✨ to✨ Laban✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "Jacob✨ cut✨ fresh✨ branches✨ from✨ poplar✨, hazel✨, and✨ chestnut✨ trees✨. E✨ peel✨ dia✨ bark✨ for✨ strips✨ so✨ white✨ lines✨ show✨ for✨ di✨ wood✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "E✨ set✨ di✨ peeled✨ branches✨ near✨ di✨ water🌍 troughs✨ where✨ di✨ flocks✨ dey✨ come✨ drink✨ and✨ mate✨, make✨ di✨ animals✨ see👀 dem✨ while✨ dem✨ dey✨ mate✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 39,
+      "text": "Di✨ flocks✨ mate✨ for✨ front✨ of✨ di✨ branches✨, come✨ born🫶 animals✨ wey✨ get✨ stripes✨, speckles✨, and✨ spots✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 40,
+      "text": "Jacob✨ separate✨ di✨ lambs✨, den✨ turn✨ di✨ flocks✨ face✨ di✨ striped✨ and✨ dark👀 animals✨ wey✨ be✨ Laban✨ own✨. E✨ keep✨ him✨ own✨ flocks✨ separate✨ from✨ Laban✨ animals✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 41,
+      "text": "Anytime✨ di✨ strong💯 animals✨ wan✨ mate✨, Jacob✨ go✨ put✨ di✨ branches✨ for✨ dia✨ front✨ by✨ di✨ troughs✨, so✨ dem✨ go✨ mate✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 42,
+      "text": "But✨ when✨ di✨ weak✨ animals✨ wan✨ mate✨, e✨ no✨ put✨ any✨ branch✨. Na✨ so✨ di✨ weak✨ ones✨ be✨ Laban✨ own✨, while✨ di✨ strong💯 ones✨ be✨ Jacob✨ own✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 43,
+      "text": "Na✨ so✨ Jacob✨ wealth✨ come✨ plenty💯 well✨ well✨: plenty💯 animals✨, women✨ and✨ men✨ servants✨, camels✨, and✨ donkeys✨ dey✨ him✨ house✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

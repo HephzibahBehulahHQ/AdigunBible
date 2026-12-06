@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 23,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "4e0a347603b61d81fdb20f38fe3837d78fb5a6faeb42d82d161d79e9219ff073",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify Sarah’s age and burial, Heth/Ephron/Zohar identities, cave and field boundaries, four hundred shekels and witnessed transfer, grief, voice, emoji context, and rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Sarah✨ live✨ reach✨ one✨ hundred✨ and✨ twenty-seven✨ years✨. Na✨ di✨ full✨ years✨ wey✨ she✨ live✨ be✨ dat✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "She✨ die😭 for✨ Kirjatharba✨, wey✨ dem✨ dey✨ call✨ Hebron✨, for✨ Canaan✨ land🌍. Abraham✨ come✨ mourn✨ Sarah✨ and✨ cry😭 for✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Abraham✨ stand✨ up✨ from✨ beside✨ Sarah✨ body✨ and✨ talk✨ to✨ di✨ people✨ of✨ Heth✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "'I✨ be✨ stranger✨ wey✨ dey✨ stay✨ among✨ una✨. Abeg✨ give✨ me✨ burial✨ place✨ wey✨ go✨ belong✨ to✨ me✨ here✨, make✨ I✨ bury✨ my✨ dead✨ comot✨ from✨ my✨ sight👀.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Di✨ people✨ of✨ Heth✨ answer✨ Abraham✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "'Listen✨, my✨ lord🙏. You✨ be✨ mighty💯 prince✨ among✨ us✨. Choose✨ any✨ of✨ our✨ best✨ tombs✨ bury✨ your✨ dead✨. Nobody✨ among✨ us✨ go✨ refuse✨ you✨ im✨ tomb✨ for✨ her✨ burial✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Abraham✨ stand✨ and✨ bow✨ before✨ di✨ people✨ of✨ di✨ land🌍, di✨ people✨ of✨ Heth✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "E✨ tell✨ dem✨, 'If✨ una✨ agree✨ make✨ I✨ bury✨ my✨ dead✨, abeg✨ talk✨ to✨ Ephron✨, Zohar✨ son🫶, for✨ me✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Make✨ e✨ give✨ me✨ di✨ Machpelah✨ cave✨ wey✨ dey✨ for✨ di✨ end✨ of✨ im✨ field🌍. I✨ go✨ pay✨ di✨ full✨ price✨ so✨ di✨ place✨ go✨ belong✨ to✨ me✨ for✨ burial✨ among✨ una✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Ephron✨ di✨ Hittite✨ dey✨ there✨ among✨ di✨ people✨ of✨ Heth✨. For✨ city🌍 gate✨, as✨ everybody💯 dey✨ hear✨, e✨ answer✨ Abraham✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "'No✨, my✨ lord🙏, hear✨ me✨. I✨ give✨ you✨ di✨ field🌍 and✨ di✨ cave✨ inside✨ am✨. Before✨ my✨ people✨, I✨ give✨ both✨ to✨ you✨. Bury✨ your✨ dead✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Abraham✨ bow✨ again✨ before✨ di✨ people✨ of✨ di✨ land🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "As✨ everybody💯 dey✨ listen✨, e✨ tell✨ Ephron✨, 'Abeg✨ hear✨ me✨. I✨ go✨ pay✨ for✨ di✨ field🌍. Take✨ di✨ money✨, make✨ I✨ bury✨ my✨ dead✨ there✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Ephron✨ answer✨ Abraham✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "'My✨ lord🙏, listen✨. Di✨ land🌍 worth✨ four✨ hundred✨ shekels✨ of✨ silver✨. Wetin✨ be✨ dat✨ between✨ me✨ and✨ you✨? Go✨ bury✨ your✨ dead✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Abraham✨ agree✨ to✨ Ephron✨ price✨. Before✨ di✨ people✨ of✨ Heth✨, e✨ weigh✨ four✨ hundred✨ shekels✨ of✨ silver✨ according✨ to✨ di✨ standard✨ wey✨ merchants✨ dey✨ use✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "So✨ Ephron✨ field🌍 for✨ Machpelah✨, in✨ front✨ of✨ Mamre✨, become✨ Abraham✨ own✨: di✨ field🌍, di✨ cave✨ inside✨ am✨, and✨ every💯 tree✨ within✨ di✨ borders✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Di✨ transfer✨ happen✨ before✨ di✨ people✨ of✨ Heth✨ and✨ everybody💯 wey✨ gather✨ for✨ city🌍 gate✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "After✨ dat✨ Abraham✨ bury✨ Sarah✨ im✨ wife🫶 for✨ di✨ cave✨ of✨ Machpelah✨ field🌍 near✨ Mamre✨, wey✨ dem✨ dey✨ call✨ Hebron✨, for✨ Canaan✨ land🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Di✨ people✨ of✨ Heth✨ confirm✨ di✨ field🌍 and✨ di✨ cave✨ as✨ Abraham✨ property✨ for✨ burial✨ place✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

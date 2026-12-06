@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 36,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "84035a4db4f1220b57aee62522cf57b2a49e70e8772da0cb8cfaa5ba9c85319b",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Verify the halted offerings, every curtain/loop/clasp/frame/bar/pillar count, dimensions, materials, and construction order against reliable source witnesses.",
+    "Exodus 36:6 prohibition covers preparing more gifts, 36:19 outer-skin identity, 36:22 tenon construction, 36:29 corner fastening, and 36:38 pillar tops/bands require independent meaning review.",
+    "Check Pidgin idiom, original Gen Z voice without adding claims, emoji context, complete meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Bezaleel✨, Aholiab✨, and✨ every💯 skilled✨ worker✨ the✨ LORD🙏 had✨ given✨ wisdom✨ and✨ understanding✨ began✨ all✨ the✨ sanctuary✨ work✨ just✨ as✨ he✨ commanded✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Moses✨ called✨ Bezaleel✨ and✨ Aholiab✨, along✨ with✨ every💯 skilled✨ person✨ the✨ LORD🙏 had✨ given✨ wisdom✨ and✨ whose✨ heart❤️ moved✨ them✨ to✨ work✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "They✨ received✨ from✨ Moses✨ all✨ the✨ gifts✨ the✨ Israelites✨ brought✨ for✨ the✨ sanctuary✨ work✨. Yet✨ every💯 morning✨, people✨ kept✨ bringing✨ more✨ free✨ offerings✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "The✨ skilled✨ workers✨ all✨ stepped✨ away✨ from✨ the✨ sanctuary✨ tasks✨ they✨ were✨ doing✨ and✨ came✨ to✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "They✨ told✨ him✨, \"The✨ people✨ are✨ bringing✨ far✨ more✨ than✨ we✨ need✨ for✨ the✨ work✨ the✨ LORD🙏 commanded✨!\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Moses✨ sent✨ word✨ across✨ the✨ camp✨: \"No✨ man✨ or✨ woman✨ should✨ prepare✨ any✨ more✨ gifts✨ for✨ the✨ sanctuary✨.\" That✨ stopped✨ the✨ stream✨ of✨ offerings✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "They✨ already✨ had✨ enough✨ materials✨ for✨ all✨ the✨ work✨, with✨ more✨ to✨ spare✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "The✨ skilled✨ workers✨ made✨ ten✨ tabernacle✨ curtains✨ from✨ finely✨ twisted✨ linen✨ and✨ blue✨, purple✨, and✨ scarlet✨ yarn✨, weaving✨ cherubim✨ into✨ the✨ designs✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Every💯 curtain✨ measured✨ twenty-eight✨ cubits✨ long✨ and✨ four✨ wide✨. All✨ ten✨ matched✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "They✨ joined✨ five✨ curtains✨ into✨ one✨ set✨ and✨ the✨ other✨ five✨ into✨ a✨ second✨ set✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "They✨ sewed✨ blue✨ loops✨ along✨ the✨ outer✨ edge✨ of✨ one✨ set✨ and✨ along✨ the✨ facing✨ edge✨ of✨ the✨ second✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "They✨ made✨ fifty✨ loops✨ on✨ each✨ facing✨ edge✨, lining✨ the✨ two✨ sets✨ up✨ to✨ connect✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "They✨ cast✨ fifty✨ gold✨ clasps✨ and✨ clipped✨ the✨ curtain✨ sets✨ together✨, making✨ one✨ complete✨ tabernacle✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "They✨ made✨ eleven✨ goat-hair✨ curtains✨ to✨ cover✨ the✨ tabernacle✨ as✨ a✨ tent✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Each✨ of✨ those✨ eleven✨ curtains✨ measured✨ thirty✨ cubits✨ long✨ and✨ four✨ wide✨. They✨ all✨ matched✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Five✨ curtains✨ became✨ one✨ joined✨ set✨; the✨ other✨ six✨ became✨ the✨ second✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "On✨ the✨ outer✨ edge✨ of✨ one✨ set✨, they✨ made✨ fifty✨ loops✨; on✨ the✨ facing✨ edge✨ of✨ the✨ second✨, another✨ fifty✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "They✨ cast✨ fifty✨ bronze✨ clasps✨ and✨ used✨ them✨ to✨ join✨ the✨ tent✨ covering✨ into✨ one✨ piece✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "They✨ added✨ a✨ tent✨ covering✨ of✨ red-dyed✨ ram✨ skins✨, then✨ a✨ second✨ outer✨ covering✨ of✨ durable✨ skins✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "For✨ the✨ tabernacle✨ walls✨, they✨ stood✨ acacia-wood✨ frames✨ upright✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Each✨ frame✨ was✨ ten✨ cubits✨ long✨ and✨ one✨ and✨ a✨ half✨ wide✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Every💯 frame✨ had✨ two✨ pegs✨ aligned✨ with✨ each✨ other✨. They✨ built✨ all✨ the✨ frames✨ that✨ way✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "They✨ stood✨ twenty✨ frames✨ along✨ the✨ tabernacle’s✨ south✨ side✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Beneath✨ those✨ twenty✨ frames✨, they✨ placed✨ forty✨ silver✨ bases✨: two✨ holding✨ the✨ pegs✨ of✨ each✨ frame✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "For✨ the✨ tabernacle’s✨ north✨ side✨, they✨ built✨ another✨ twenty✨ frames✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "They✨ gave✨ the✨ north-side✨ frames✨ forty✨ silver✨ bases✨ too✨, two✨ beneath✨ each✨ frame✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "At✨ the✨ back✨ of✨ the✨ tabernacle✨, facing✨ west✨, they✨ made✨ six✨ frames✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "They✨ made✨ two✨ additional✨ frames✨ for✨ its✨ two✨ back✨ corners✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Each✨ corner✨ frame✨ joined✨ from✨ bottom✨ to✨ top✨, fastened✨ by✨ one✨ ring✨ at✨ the✨ top✨. They✨ built✨ both✨ corners✨ this✨ way✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "That✨ made✨ eight✨ frames✨ at✨ the✨ west✨ end✨, with✨ sixteen✨ silver✨ bases✨, two✨ under✨ each✨ frame✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "They✨ cut✨ five✨ acacia-wood✨ crossbars✨ for✨ the✨ frames✨ on✨ one✨ side✨ of✨ the✨ tabernacle✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "five✨ for✨ the✨ frames✨ on✨ the✨ opposite✨ side✨, and✨ five✨ for✨ those✨ across✨ the✨ west✨ end✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "They✨ ran✨ one✨ middle✨ bar✨ through✨ the✨ frames✨ from✨ one✨ end✨ all✨ the✨ way✨ to✨ the✨ other✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "They✨ coated✨ the✨ frames✨ in✨ gold✨, fitted✨ gold✨ rings✨ to✨ hold✨ the✨ bars✨, and✨ coated✨ the✨ bars✨ in✨ gold✨ too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "They✨ wove✨ a✨ veil✨ from✨ blue✨, purple✨, and✨ scarlet✨ yarn✨ with✨ finely✨ twisted✨ linen✨, working✨ cherubim✨ into✨ the✨ design✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "For✨ that✨ veil✨, they✨ built✨ four✨ acacia✨ pillars✨, coated✨ them✨ in✨ gold✨, fitted✨ gold✨ hooks✨, and✨ cast✨ four✨ silver✨ bases✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "They✨ embroidered✨ the✨ tabernacle’s✨ entrance✨ curtain✨ from✨ blue✨, purple✨, and✨ scarlet✨ yarn✨ with✨ finely✨ twisted✨ linen✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "They✨ made✨ five✨ pillars✨ with✨ hooks✨ for✨ it✨. They✨ coated✨ the✨ pillar✨ tops✨ and✨ bands✨ in✨ gold✨, but✨ made✨ the✨ five✨ bases✨ from✨ bronze✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

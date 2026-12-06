@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 7,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "f1858541a00e50a0bf0d85df8a389e41f7281c38527506abab503acd36e4eee4",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify Moses-as-god and Aaron-as-prophet language, Pharaoh’s hardening, the staff/snake signs, ages, river-to-blood sequence, every water source and vessel, and seven-day timing.",
+    "Exodus 7:17 and 7:20 have nested/ambiguous staff and pronoun wording; review the speech referents against reliable original-language sources.",
+    "Keep divine speech authoritative. Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 told✨ Moses✨: 'See👀, I✨ have✨ made✨ you✨ like✨ a✨ god🙏 before✨ Pharaoh✨, and✨ your✨ brother🫶 Aaron✨ will✨ speak✨ for✨ you✨ as✨ your✨ prophet✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "'Give✨ Aaron✨ every💯 word✨ I✨ command✨ you✨. He✨ will✨ tell✨ Pharaoh✨ to✨ let✨ Israel's✨ children🫶 leave✨ his✨ land🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "'But✨ I✨ will✨ harden✨ Pharaoh's✨ heart❤️, and✨ I✨ will✨ fill✨ Egypt✨ with✨ my✨ signs✨ and✨ wonders✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "'Pharaoh✨ still✨ will✨ not✨ listen✨. Then✨ I✨ will✨ lay✨ my✨ hand✨ on✨ Egypt✨ and✨ bring✨ Israel's✨ children🫶, my✨ people✨ in✨ their✨ ordered✨ groups✨, out✨ through✨ great💯 judgments✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "'The✨ Egyptians✨ will✨ know✨ that✨ I✨ am✨ the✨ LORD🙏 when✨ I✨ reach✨ out✨ my✨ hand✨ against✨ Egypt✨ and✨ bring✨ Israel's✨ children🫶 out✨ from✨ among✨ them✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Moses✨ and✨ Aaron✨ followed✨ every💯 command✨ the✨ LORD🙏 gave✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Moses✨ was✨ eighty✨ and✨ Aaron✨ was✨ eighty-three✨ when✨ they✨ spoke✨ to✨ Pharaoh✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "The✨ LORD🙏 spoke✨ to✨ Moses✨ and✨ Aaron✨ again✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "'When✨ Pharaoh✨ demands✨ a✨ miracle✨, tell✨ Aaron✨: Take✨ your✨ staff✨ and✨ throw✨ it✨ down✨ in✨ front✨ of✨ Pharaoh✨. It✨ will✨ become✨ a✨ snake✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Moses✨ and✨ Aaron✨ went✨ to✨ Pharaoh✨ and✨ did✨ what✨ the✨ LORD🙏 had✨ said✨. Aaron✨ threw✨ down✨ his✨ staff✨ before✨ Pharaoh✨ and✨ his✨ servants✨, and✨ it✨ became✨ a✨ snake✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Pharaoh✨ called✨ in✨ his✨ wise✨ men✨ and✨ sorcerers✨. Egypt's✨ magicians✨ used✨ their✨ secret✨ arts✨ to✨ do✨ the✨ same✨ kind✨ of✨ sign✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Each✨ man✨ threw✨ down✨ his✨ staff✨, and✨ each✨ became✨ a✨ snake✨. But✨ Aaron's✨ staff✨ swallowed✨ theirs✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Pharaoh's✨ heart❤️ stayed✨ hard✨, and✨ he✨ would✨ not✨ listen✨ to✨ them✨, exactly✨ as✨ the✨ LORD🙏 had✨ said✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "The✨ LORD🙏 told✨ Moses✨: 'Pharaoh's✨ heart❤️ is✨ hard✨. He✨ refuses✨ to✨ release✨ the✨ people✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "'Go✨ to✨ Pharaoh✨ in✨ the✨ morning✨ when✨ he✨ comes✨ to✨ the✨ water🌍. Stand✨ by✨ the✨ riverbank🌍 with✨ the✨ staff✨ that✨ turned✨ into✨ a✨ snake✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "'Tell✨ him✨: The✨ LORD🙏, the✨ Hebrews✨' God🙏, sent✨ me✨ to✨ you✨. He✨ says✨, Let✨ my✨ people✨ go✨ so✨ they✨ can✨ serve✨ me✨ in✨ the✨ wilderness✨. Until✨ now✨ you✨ have✨ refused✨ to✨ listen✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "'The✨ LORD🙏 says✨: Here✨ is✨ how✨ you✨ will✨ know✨ I✨ am✨ the✨ LORD🙏. I✨ will✨ strike✨ the✨ river🌍 water🌍 with✨ the✨ staff✨ in✨ my✨ hand✨, and✨ it✨ will✨ turn✨ to✨ blood😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "'The✨ river🌍 fish✨ will✨ die😭, the✨ water🌍 will✨ stink✨, and✨ the✨ Egyptians✨ will✨ dread😭 drinking✨ it✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "The✨ LORD🙏 told✨ Moses✨: 'Tell✨ Aaron✨ to✨ take✨ his✨ staff✨ and✨ stretch✨ his✨ hand✨ over✨ Egypt's✨ streams✨, rivers🌍, ponds✨, and✨ every💯 pool✨. All✨ that✨ water🌍 will✨ turn✨ to✨ blood😭, even✨ water🌍 kept✨ in✨ wooden✨ and✨ stone✨ containers✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Moses✨ and✨ Aaron✨ obeyed✨ the✨ LORD🙏. The✨ staff✨ was✨ lifted✨ and✨ struck✨ the✨ river🌍 before✨ Pharaoh✨ and✨ his✨ servants✨. Every💯 bit✨ of✨ river🌍 water🌍 turned✨ to✨ blood😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "The✨ river🌍 fish✨ died😭, and✨ the✨ river🌍 stank✨. Egypt's✨ people✨ could✨ not✨ drink✨ from✨ it✨; blood😭 was✨ throughout✨ the✨ land🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Egypt's✨ magicians✨ did✨ the✨ same✨ with✨ their✨ secret✨ arts✨. Pharaoh's✨ heart❤️ remained✨ hard✨, and✨ he✨ would✨ not✨ listen✨, as✨ the✨ LORD🙏 had✨ said✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Pharaoh✨ turned✨, went✨ home✨, and✨ refused✨ to✨ take✨ this✨ to✨ heart❤️ either✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "The✨ Egyptians✨ dug✨ around✨ the✨ river🌍 looking👀 for✨ water🌍 they✨ could✨ drink✨, because✨ river🌍 water🌍 was✨ no✨ use✨ to✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Seven✨ days✨ passed✨ after✨ the✨ LORD🙏 struck✨ the✨ river🌍.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

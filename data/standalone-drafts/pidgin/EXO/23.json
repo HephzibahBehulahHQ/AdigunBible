@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 23,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "55c6b1a238d102c9986dbaa905d54a5f11415f08c7dd6e154a9614a188c7d550",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify unbiased justice for poor and foreigner, enemy property help, seventh-year/Sabbath rules, all three feasts, sacrifice requirements, the Angel and divine name, conquest promises, nations, hornets, and borders.",
+    "Exodus 23:17 men/males, 23:18 sacrifice fat, 23:19 firstfruits, 23:26 miscarriage wording, and 23:31 river name need original-language/source-witness review before approval.",
+    "Keep divine speech authoritative. Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "'No✨ spread✨ false✨ report✨. No✨ join✨ wicked😭 person✨ to✨ testify✨ lie✨ against✨ somebody✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "'No✨ follow✨ crowd✨ go✨ do✨ evil😭. For✨ court✨, no✨ bend✨ your✨ testimony✨ just✨ because✨ plenty💯 people✨ dey✨ one✨ side✨; e✨ go✨ twist✨ justice✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "'No✨ favour✨ poor✨ person✨ unfairly✨ just✨ because✨ e✨ poor✨ when✨ im✨ case✨ dey✨ court✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "'If✨ you✨ see👀 your✨ enemy✨ ox✨ or✨ donkey✨ wey✨ don✨ stray✨, carry✨ the✨ animal✨ back✨ to✨ am✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "'If✨ the✨ donkey✨ of✨ person✨ wey✨ hate✨ you✨ collapse✨ under✨ im✨ load✨, no✨ turn✨ your✨ back✨. Join✨ am✨ lift✨ the✨ animal✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "'No✨ deny✨ poor✨ person✨ fair✨ judgment✨ for✨ im✨ case✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "'Stay✨ far✨ from✨ false✨ accusation✨. No✨ kill😭 innocent✨ or✨ righteous✨ person✨; I✨ no✨ go✨ declare✨ wicked😭 person✨ innocent✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "'No✨ accept✨ bribe✨. Bribe✨ fit✨ blind✨ even✨ wise✨ person✨ and✨ twist✨ the✨ words✨ of✨ those✨ wey✨ want✨ do✨ right✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "'No✨ oppress✨ foreigner✨ among✨ una✨. Una✨ know✨ how✨ stranger✨ heart❤️ dey✨ feel✨, because✨ una✨ once✨ be✨ strangers✨ for✨ Egypt✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "'For✨ six✨ years✨, plant✨ una✨ land🌍 and✨ gather✨ im✨ harvest✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "'But✨ for✨ year✨ seven✨, leave✨ land🌍 to✨ rest🕊️. Poor✨ people✨ fit✨ eat✨ wetin✨ grow✨; wild✨ animals✨ go✨ eat✨ wetin✨ remain✨. Do✨ the✨ same✨ for✨ vineyard✨ and✨ olive✨ grove✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "'Work✨ for✨ six✨ days✨; on✨ day✨ seven✨, rest🕊️. Then✨ your✨ ox✨, donkey✨, servant✨ woman✨ son🫶, and✨ foreigner✨ fit✨ rest🕊️ and✨ recover✨ too✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "'Pay✨ close✨ attention✨ to✨ everything💯 I✨ tell✨ una✨. No✨ call✨ the✨ names✨ of✨ other✨ gods🙏 or✨ let✨ those✨ names✨ pass✨ from✨ una✨ mouths✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "'Three✨ times✨ each✨ year✨ una✨ must✨ hold✨ feast✨ for✨ me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "'Keep✨ the✨ Feast✨ of✨ Unleavened✨ Bread✨. Eat✨ bread✨ without✨ yeast✨ seven✨ days✨ for✨ appointed✨ time✨ in✨ Abib✨ month✨, as✨ I✨ command✨; na✨ that✨ month✨ una✨ leave✨ Egypt✨. Nobody✨ must✨ come✨ before✨ me✨ empty-handed✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "'Keep✨ Feast✨ of✨ Harvest✨ with✨ firstfruits✨ of✨ wetin✨ una✨ plant✨ for✨ field🌍. Keep✨ Feast✨ of✨ Ingathering✨ at✨ year✨ end✨, when✨ una✨ bring✨ all✨ field🌍 produce✨ home✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "'Three✨ times✨ each✨ year✨ all✨ una✨ males✨ must✨ come✨ before✨ the✨ LORD🙏 God🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "'No✨ offer✨ blood😭 of✨ my✨ sacrifice✨ together✨ with✨ bread✨ wey✨ get✨ yeast✨. No✨ leave✨ fat✨ of✨ my✨ festival✨ sacrifice✨ till✨ morning✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "'Bring✨ the✨ very✨ first✨ and✨ best✨ fruits✨ of✨ una✨ land🌍 to✨ the✨ house✨ of✨ the✨ LORD🙏 una✨ God🙏. No✨ boil✨ young✨ goat✨ inside✨ im✨ mama✨ milk✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "'See👀, I✨ dey✨ send✨ my✨ Angel✨ ahead✨ of✨ una✨. E✨ go✨ guard✨ una✨ for✨ road✨ and✨ bring✨ una✨ to✨ the✨ place✨ wey✨ I✨ prepare✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "'Take✨ care✨ around✨ am✨, obey✨ im✨ voice✨, no✨ rebel✨ against✨ am✨. E✨ no✨ go✨ forgive✨ una✨ wrongdoing✨, because✨ my✨ name✨ dey✨ inside✨ am✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "'But✨ if✨ una✨ truly✨ heed✨ im✨ voice✨ and✨ do✨ every💯 word✨ I✨ speak✨, I✨ go✨ stand✨ against✨ una✨ enemies✨ and✨ fight😭 those✨ wey✨ fight😭 una✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "'My✨ Angel✨ go✨ lead✨ una✨ into✨ the✨ lands🌍 of✨ Amorites✨, Hittites✨, Perizzites✨, Canaanites✨, Hivites✨, and✨ Jebusites✨; I✨ go✨ cut✨ them✨ off✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Una✨ no✨ suppose✨ bow✨ for✨ their✨ gods🙏, serve✨ them✨, or✨ copy✨ wetin✨ dem✨ dey✨ do✨. Scatter✨ their✨ idols✨ finish✨ and✨ break✨ their✨ carved✨ images✨ down✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "'Serve✨ the✨ LORD🙏 una✨ God🙏. E✨ go✨ bless🙏 una✨ bread✨ and✨ water🌍, and✨ I✨ go✨ remove✨ sickness✨ from✨ among✨ una✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "'For✨ una✨ land🌍, no✨ animal✨ go✨ lose✨ im✨ young✨ and✨ nobody✨ go✨ remain✨ barren✨. I✨ go✨ give✨ una✨ full✨ length✨ of✨ days✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "'I✨ go✨ send✨ fear😭 of✨ me✨ ahead✨ of✨ una✨, throw✨ the✨ peoples✨ una✨ meet✨ into✨ panic✨, and✨ make✨ all✨ una✨ enemies✨ turn✨ and✨ run✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "'I✨ go✨ send✨ hornets✨ ahead✨ of✨ una✨ to✨ drive✨ Hivites✨, Canaanites✨, and✨ Hittites✨ away✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "'I✨ no✨ go✨ drive✨ them✨ all✨ out✨ in✨ one✨ year✨. If✨ I✨ do✨, land🌍 go✨ become✨ empty✨ and✨ wild✨ beasts✨ go✨ multiply✨ against✨ una✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "I✨ go✨ drive✨ them✨ comot✨ small✨ small✨, until✨ una✨ don✨ plenty💯 enough✨ to✨ take✨ the✨ land🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "'I✨ go✨ set✨ una✨ border✨ from✨ Red✨ Sea🌍 to✨ Philistines✨ sea🌍, and✨ from✨ wilderness✨ to✨ the✨ river🌍. I✨ go✨ hand✨ the✨ land🌍 people✨ over✨ to✨ una✨, and✨ una✨ go✨ drive✨ them✨ out✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "'No✨ make✨ covenant🙏 with✨ those✨ people✨ or✨ their✨ gods🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "'No✨ let✨ them✨ settle✨ for✨ una✨ land🌍. Them✨ fit✨ lead✨ una✨ into✨ sin😭 against✨ me✨. If✨ una✨ serve✨ their✨ gods🙏, e✨ go✨ become✨ trap✨ for✨ una✨.'",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
