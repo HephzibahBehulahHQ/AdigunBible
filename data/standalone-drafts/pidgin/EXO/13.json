@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 13,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "abcb4863e82697ebab1982a2e743ebb52fb8cd5f7d4b6aa4205b5ba7d5fccd42",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify all firstborn redemption rules, the hand/eye signs, Abib timing, the five named peoples, Philistine-road reason, harnessed/armed wording, Red Sea name, Joseph’s oath, and cloud/fire guidance.",
+    "Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 speak✨ to✨ Moses✨ again✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "'Set✨ apart✨ every💯 firstborn✨ for✨ me✨: the✨ first✨ child🫶 wey✨ open✨ womb✨ among✨ Israel✨ people✨, and✨ the✨ firstborn✨ animal✨ too✨. Them✨ belong✨ to✨ me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Moses✨ tell✨ the✨ people✨: 'Remember✨ this✨ day✨ wey✨ una✨ comot✨ from✨ Egypt✨, that✨ house✨ of✨ slavery✨. Na✨ with✨ mighty💯 hand✨ the✨ LORD🙏 bring✨ una✨ out✨. No✨ eat✨ bread✨ with✨ yeast✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "'Na✨ this✨ day✨ for✨ the✨ month✨ of✨ Abib✨ una✨ comot✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "'When✨ the✨ LORD🙏 bring✨ una✨ to✨ the✨ land🌍 of✨ Canaanites✨, Hittites✨, Amorites✨, Hivites✨, and✨ Jebusites✨, the✨ land🌍 of✨ milk✨ and✨ honey✨ wey✨ e✨ promise🙏 una✨ fathers🫶, keep✨ this✨ service✨ for✨ this✨ same✨ month✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "'For✨ seven✨ days✨, na✨ bread✨ wey✨ no✨ get✨ yeast✨ una✨ go✨ eat✨. On✨ day✨ seven✨, hold✨ feast✨ for✨ the✨ LORD🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "'For✨ all✨ seven✨ days✨ na✨ unleavened✨ bread✨ una✨ must✨ eat✨. No✨ leavened✨ bread✨ or✨ yeast✨ should✨ show✨ anywhere✨ among✨ una✨ or✨ inside✨ una✨ land🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "'Tell✨ your✨ son🫶 that✨ day✨: We✨ do✨ this✨ because✨ of✨ wetin✨ the✨ LORD🙏 do✨ for✨ me✨ when✨ I✨ comot✨ from✨ Egypt✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "'Make✨ this✨ remembrance✨ be✨ like✨ sign✨ for✨ your✨ hand✨ and✨ mark✨ between✨ your✨ eyes👀, so✨ the✨ LORD🙏 law✨ go✨ stay✨ for✨ your✨ mouth✨. Na✨ im✨ mighty💯 hand✨ bring✨ you✨ out✨ of✨ Egypt✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "'Keep✨ this✨ command✨ for✨ im✨ appointed✨ time✨, every💯 year✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "'When✨ the✨ LORD🙏 give✨ una✨ Canaan✨ land🌍, as✨ e✨ swear✨ to✨ una✨ and✨ una✨ fathers🫶,'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "'set✨ apart✨ for✨ the✨ LORD🙏 every💯 firstborn✨ wey✨ open✨ womb✨. Every💯 male✨ firstborn✨ animal✨ wey✨ belong✨ to✨ you✨ na✨ the✨ LORD🙏 own✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "'Redeem✨ the✨ firstborn✨ donkey✨ with✨ one✨ lamb✨. If✨ you✨ no✨ redeem✨ am✨, break✨ im✨ neck✨. Redeem✨ every💯 firstborn✨ son🫶 among✨ your✨ children🫶 too✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "'When✨ your✨ son🫶 ask✨ you✨ later✨, Wetin✨ this✨ mean✨? Tell✨ am✨: With✨ mighty💯 hand✨ the✨ LORD🙏 bring✨ us✨ out✨ of✨ Egypt✨, that✨ house✨ of✨ slavery✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "'When✨ Pharaoh✨ stubbornly✨ refuse✨ to✨ release✨ us✨, the✨ LORD🙏 kill😭 all✨ Egypt✨ firstborn✨, people✨ and✨ animals✨. Na✨ why✨ I✨ offer✨ every💯 male✨ firstborn✨ animal✨ to✨ the✨ LORD🙏, but✨ I✨ redeem✨ my✨ own✨ firstborn✨ sons🫶.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "'Make✨ this✨ remembrance✨ be✨ like✨ sign✨ for✨ your✨ hand✨ and✨ mark✨ between✨ your✨ eyes👀, because✨ the✨ LORD🙏 mighty💯 hand✨ carry✨ us✨ out✨ of✨ Egypt✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "When✨ Pharaoh✨ finally✨ release✨ the✨ people✨, God🙏 no✨ lead✨ them✨ by✨ the✨ short✨ road✨ through✨ Philistine✨ land🌍. God🙏 talk✨ say✨: 'If✨ them✨ see👀 war😭, them✨ fit✨ change✨ mind✨ and✨ go✨ back✨ Egypt✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "So✨ God🙏 carry✨ them✨ go✨ round✨ by✨ wilderness✨ road✨ toward✨ Red✨ Sea🌍. Israel✨ children🫶 comot✨ from✨ Egypt✨ in✨ ordered✨ ranks✨, ready✨ for✨ the✨ journey✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Moses✨ carry✨ Joseph✨ bones✨ along✨. Joseph✨ don✨ make✨ Israel✨ children🫶 swear✨: 'God🙏 go✨ surely💯 come✨ help✨ una✨; when✨ e✨ do✨, carry✨ my✨ bones✨ comot✨ with✨ una✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Them✨ leave✨ Succoth✨ and✨ set✨ camp✨ for✨ Etham✨, at✨ the✨ edge✨ of✨ wilderness✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Na✨ the✨ LORD🙏 dey✨ lead✨ them✨ ahead✨ by✨ day✨ inside✨ pillar✨ of✨ cloud✨ to✨ show✨ road✨. By✨ night✨ e✨ lead✨ them✨ with✨ pillar✨ of✨ fire🔥 to✨ give✨ light🔥, so✨ them✨ fit✨ travel✨ day✨ and✨ night✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "For✨ daytime✨, that✨ cloud✨ pillar✨ no✨ shift✨ from✨ their✨ front✨; for✨ nighttime✨, the✨ fire🔥 pillar✨ still✨ dey✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
