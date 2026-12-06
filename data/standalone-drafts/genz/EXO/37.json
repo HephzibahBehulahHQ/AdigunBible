@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 37,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "a11023735f24a2ac13c0037e6f7dfe6df9548459cd1d16ed17276d918545fcbe",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check every ark, mercy-seat, table, lampstand, and altar measurement, material, count, position, and construction relationship against reliable sources.",
+    "Exodus 37:16 vessel names and use, 37:21 bud placement, 37:23 wick tools, 37:27 ring placement, and 37:29 perfumer wording need independent meaning review.",
+    "Check natural Pidgin idiom, fresh Gen Z voice without added claims, emoji context, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Bezaleel✨ built✨ the✨ ark🌍 from✨ acacia✨ wood✨: two✨ and✨ a✨ half✨ cubits✨ long✨, one✨ and✨ a✨ half✨ wide✨, one✨ and✨ a✨ half✨ tall✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "He✨ covered✨ it✨ in✨ pure✨ gold✨, inside✨ and✨ out✨, then✨ finished✨ the✨ edge✨ with✨ a✨ gold✨ rim✨ all✨ the✨ way✨ around✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Four✨ gold✨ rings✨ were✨ cast✨ for✨ its✨ corners✨: two✨ on✨ one✨ side✨, two✨ on✨ the✨ other✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "He✨ shaped✨ carrying✨ poles✨ from✨ acacia✨ wood✨ and✨ coated✨ them✨ with✨ gold✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "The✨ poles✨ went✨ through✨ the✨ rings✨ along✨ the✨ ark's🌍 sides✨, ready✨ for✨ the✨ ark🌍 to✨ be✨ carried✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "He✨ made✨ the✨ mercy✨ seat🌍 from✨ pure✨ gold✨: two✨ and✨ a✨ half✨ cubits✨ long✨ and✨ one✨ and✨ a✨ half✨ cubits✨ wide✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Then✨ came✨ two✨ gold✨ cherubim✨, hammered✨ into✨ one✨ piece✨ with✨ the✨ mercy✨ seat🌍, one✨ at✨ each✨ end✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "One✨ cherub✨ stood✨ at✨ this✨ end✨, the✨ other✨ at✨ that✨ end✨. Both✨ rose✨ from✨ the✨ same✨ piece✨ as✨ the✨ mercy✨ seat🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Their✨ wings✨ stretched✨ up✨ and✨ over✨ the✨ mercy✨ seat🌍; they✨ faced✨ each✨ other✨, their✨ gaze✨ turned✨ down✨ toward✨ it✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "He✨ made✨ the✨ table✨ from✨ acacia✨ wood✨: two✨ cubits✨ long✨, one✨ cubit✨ wide✨, and✨ one✨ and✨ a✨ half✨ cubits✨ high✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "He✨ covered✨ the✨ table✨ in✨ pure✨ gold✨ and✨ gave✨ it✨ a✨ gold✨ rim✨ all✨ around✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "A✨ border✨ one✨ handbreadth✨ wide✨ ran✨ around✨ the✨ table✨, with✨ another✨ gold✨ rim✨ around✨ that✨ border✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "He✨ cast✨ four✨ gold✨ rings✨ and✨ set✨ them✨ at✨ the✨ table's✨ four✨ corners✨, right✨ by✨ its✨ four✨ legs✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "The✨ rings✨ sat✨ near✨ the✨ border✨, ready✨ to✨ hold✨ the✨ poles✨ that✨ would✨ carry✨ the✨ table✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "He✨ made✨ those✨ carrying✨ poles✨ from✨ acacia✨ wood✨, coated✨ them✨ in✨ gold✨, and✨ had✨ the✨ table✨ ready✨ to✨ move✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "He✨ made✨ the✨ table's✨ pure-gold✨ gear✨ too✨: plates✨, spoons✨, bowls✨, and✨ vessels✨ for✨ pouring✨ offerings✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "The✨ lampstand✨ was✨ hammered✨ from✨ pure✨ gold✨. Stem✨, branches✨, cups✨, buds✨, flowers✨: all✨ one✨ joined✨ piece✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Six✨ branches✨ reached✨ out✨ from✨ its✨ sides✨: three✨ on✨ one✨ side✨, three✨ on✨ the✨ other✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Each✨ of✨ the✨ six✨ branches✨ had✨ three✨ almond-shaped✨ cups✨, with✨ a✨ bud✨ and✨ a✨ flower✨. The✨ pattern✨ ran✨ through✨ them✨ all✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "The✨ lampstand's✨ central✨ stem✨ carried✨ four✨ almond-shaped✨ cups✨, along✨ with✨ its✨ buds✨ and✨ flowers✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "One✨ bud✨ sat✨ below✨ the✨ first✨ pair✨ of✨ branches✨, another✨ below✨ the✨ second✨, another✨ below✨ the✨ third✨. Six✨ branches✨, three✨ pairs✨, all✨ connected✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Buds✨ and✨ branches✨ belonged✨ to✨ that✨ same✨ piece✨. The✨ whole💯 lampstand✨ was✨ hammered✨ from✨ pure✨ gold✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "He✨ made✨ seven✨ lamps✨ for✨ it✨, with✨ wick✨ trimmers✨ and✨ trays✨ too✨, all✨ of✨ pure✨ gold✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "One✨ talent✨ of✨ pure✨ gold✨ went✨ into✨ the✨ lampstand✨ and✨ every💯 piece✨ of✨ its✨ gear✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "He✨ built✨ the✨ incense✨ altar🙏 from✨ acacia✨ wood✨: one✨ cubit✨ long✨, one✨ wide✨, square✨ at✨ the✨ base✨, two✨ cubits✨ high✨. Its✨ horns✨ were✨ part✨ of✨ the✨ same✨ piece✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Pure✨ gold✨ covered✨ its✨ top✨, sides✨, and✨ horns✨. A✨ gold✨ rim✨ went✨ all✨ around✨ it✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "He✨ fitted✨ two✨ gold✨ rings✨ below✨ the✨ rim✨, at✨ two✨ corners✨ on✨ opposite✨ sides✨, to✨ hold✨ the✨ poles✨ that✨ would✨ carry✨ it✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "He✨ made✨ the✨ carrying✨ poles✨ from✨ acacia✨ wood✨ and✨ covered✨ them✨ with✨ gold✨. The✨ altar🙏 could✨ now✨ be✨ lifted✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "He✨ prepared✨ the✨ holy🕊️ anointing✨ oil✨ and✨ the✨ pure✨, fragrant✨ incense✨ with✨ a✨ skilled✨ perfumer's✨ care✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

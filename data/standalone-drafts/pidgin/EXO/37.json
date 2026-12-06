@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 37,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "a11023735f24a2ac13c0037e6f7dfe6df9548459cd1d16ed17276d918545fcbe",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check every ark, mercy-seat, table, lampstand, and altar measurement, material, count, position, and construction relationship against reliable sources.",
+    "Exodus 37:16 vessel names and use, 37:21 bud placement, 37:23 wick tools, 37:27 ring placement, and 37:29 perfumer wording need independent meaning review.",
+    "Check natural Pidgin idiom, fresh Gen Z voice without added claims, emoji context, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Bezaleel✨ come✨ build✨ di✨ ark🌍 with✨ acacia✨ wood✨. E✨ length✨ na✨ two✨ and✨ half✨ cubits✨; e✨ width✨ and✨ height✨ na✨ one✨ and✨ half✨ cubits✨ each✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "E✨ cover✨ di✨ ark🌍 with✨ pure✨ gold✨ inside✨ and✨ outside✨, come✨ put✨ gold✨ rim✨ all✨ round✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "E✨ cast✨ four✨ gold✨ rings✨ for✨ di✨ four✨ corners✨: two✨ rings✨ for✨ one✨ side✨, two✨ for✨ di✨ oda✨ side✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "E✨ make✨ carrying✨ poles✨ with✨ acacia✨ wood✨, come✨ cover✨ dem✨ with✨ gold✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "E✨ slide✨ di✨ poles✨ through✨ di✨ rings✨ for✨ di✨ ark🌍 sides✨, so✨ dem✨ fit✨ carry✨ di✨ ark🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "E✨ make✨ di✨ mercy✨ seat🌍 with✨ pure✨ gold✨. E✨ length✨ na✨ two✨ and✨ half✨ cubits✨, e✨ width✨ na✨ one✨ and✨ half✨ cubits✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "E✨ hammer✨ two✨ gold✨ cherubim✨ into✨ shape✨ from✨ one✨ piece✨ with✨ di✨ mercy✨ seat🌍, one✨ for✨ each✨ end✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "One✨ cherub✨ dey✨ for✨ dis✨ end✨, di✨ oda✨ one✨ for✨ dat✨ end✨; di✨ cherubim✨ and✨ mercy✨ seat🌍 na✨ one✨ piece✨ for✨ both✨ ends✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Di✨ cherubim✨ spread✨ dia✨ wings✨ upward✨, cover✨ di✨ mercy✨ seat🌍 with✨ dia✨ wings✨, face✨ each✨ oda✨, and✨ look👀 toward✨ di✨ seat🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "E✨ build✨ di✨ table✨ with✨ acacia✨ wood✨. E✨ length✨ na✨ two✨ cubits✨, e✨ width✨ na✨ one✨ cubit✨, e✨ height✨ na✨ one✨ and✨ half✨ cubits✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "E✨ cover✨ di✨ table✨ with✨ pure✨ gold✨, come✨ give✨ am✨ gold✨ rim✨ all✨ round✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "E✨ add✨ one✨ handbreadth-wide✨ border✨ round✨ di✨ table✨, come✨ put✨ gold✨ rim✨ round✨ dat✨ border✨ too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "E✨ cast✨ four✨ gold✨ rings✨ for✨ di✨ table✨ and✨ fix✨ dem✨ for✨ di✨ four✨ corners✨ by✨ e✨ four✨ legs✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Di✨ rings✨ dey✨ close✨ to✨ di✨ border✨; na✨ dere✨ di✨ carrying✨ poles✨ go✨ enter✨ to✨ lift✨ di✨ table✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "E✨ make✨ poles✨ with✨ acacia✨ wood✨, cover✨ dem✨ with✨ gold✨, so✨ dem✨ fit✨ carry✨ di✨ table✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "E✨ make✨ all✨ di✨ pure-gold✨ things✨ for✨ di✨ table✨: plates✨, spoons✨, bowls✨, and✨ jars✨ for✨ pouring✨ offerings✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "E✨ hammer✨ di✨ lampstand✨ from✨ pure✨ gold✨. E✨ stem✨, branches✨, cups✨, buds✨, and✨ flowers✨ all✨ join✨ as✨ one✨ piece✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Six✨ branches✨ stretch✨ from✨ di✨ lampstand✨ sides✨: three✨ from✨ one✨ side✨, three✨ from✨ di✨ oda✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Each✨ of✨ di✨ six✨ branches✨ get✨ three✨ almond-shaped✨ cups✨, with✨ bud✨ and✨ flower✨; na✨ dis✨ same✨ pattern✨ run✨ through✨ all✨ six✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Di✨ lampstand✨ main✨ stem✨ get✨ four✨ almond-shaped✨ cups✨, plus✨ e✨ buds✨ and✨ flowers✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "One✨ bud✨ sit✨ under✨ di✨ first✨ pair✨ of✨ branches✨, one✨ under✨ di✨ second✨ pair✨, one✨ under✨ di✨ third✨ pair✨: all✨ six✨ branches✨ join✨ like✨ dat✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Di✨ buds✨ and✨ branches✨ join✨ as✨ one✨; di✨ whole💯 lampstand✨ na✨ one✨ hammered✨ piece✨ of✨ pure✨ gold✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "E✨ make✨ seven✨ lamps✨ for✨ am✨, plus✨ e✨ wick✨ trimmers✨ and✨ trays✨, all✨ with✨ pure✨ gold✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "E✨ use✨ one✨ talent✨ of✨ pure✨ gold✨ to✨ make✨ di✨ lampstand✨ and✨ all✨ e✨ tools✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "E✨ build✨ di✨ incense✨ altar🙏 with✨ acacia✨ wood✨: one✨ cubit✨ long✨, one✨ cubit✨ wide✨, square✨ for✨ base✨, two✨ cubits✨ high✨; e✨ horns✨ join✨ as✨ one✨ piece✨ with✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "E✨ cover✨ di✨ altar🙏 top✨, sides✨, and✨ horns✨ with✨ pure✨ gold✨, come✨ add✨ gold✨ rim✨ all✨ round✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "E✨ make✨ two✨ gold✨ rings✨ under✨ di✨ rim✨, one✨ by✨ each✨ of✨ two✨ corners✨ on✨ opposite✨ sides✨, so✨ carrying✨ poles✨ fit✨ pass✨ through✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "E✨ make✨ di✨ carrying✨ poles✨ with✨ acacia✨ wood✨, come✨ cover✨ dem✨ with✨ gold✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "E✨ mix✨ di✨ holy🕊️ anointing✨ oil✨ and✨ di✨ pure✨ sweet-smelling✨ incense✨ with✨ di✨ skill✨ of✨ one✨ wey✨ sabi✨ blend✨ perfume✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
