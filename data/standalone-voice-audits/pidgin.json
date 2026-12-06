@@ -14,27 +14,6 @@
   "englishLikeFlags": [
     {
       "book": "GEN",
-      "chapter": 1,
-      "verse": 14,
-      "score": -0.1454,
-      "draftSha256": "3c92fd5c1504a1d4835dcaceaa686d3bf535b612a5d6bf502d6a536ae01497bc"
-    },
-    {
-      "book": "GEN",
-      "chapter": 1,
-      "verse": 18,
-      "score": -0.4173,
-      "draftSha256": "0e95d41d5d4e563016658a06057e389bdfbdc4059ad198096615dc06de7f5bc5"
-    },
-    {
-      "book": "GEN",
-      "chapter": 1,
-      "verse": 24,
-      "score": -0.6285,
-      "draftSha256": "7912a4ca3f3df13dcb70c9153a3a37c3ce2b374aaa1965390309a0994669968f"
-    },
-    {
-      "book": "GEN",
       "chapter": 2,
       "verse": 1,
       "score": -0.5401,
