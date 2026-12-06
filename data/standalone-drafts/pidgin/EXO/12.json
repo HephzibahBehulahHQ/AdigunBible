@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 12,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "f717fb066606bb11cef4a53fc56606cd78e3f3e58002a430273733395f0874c1",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify all Passover dates, blood placement, lamb requirements, unleavened-bread rules, the destroyer, firstborn deaths, household and foreigner rules, population, 430-year claim, and exodus chronology. Review borrowed/lent versus asked/given wording in verses 35–36.",
+    "Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Na✨ for✨ Egypt✨ land🌍 the✨ LORD🙏 talk✨ to✨ Moses✨ and✨ Aaron✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "'This✨ month✨ go✨ be✨ the✨ start🔥 of✨ months✨ for✨ una✨; count✨ am✨ as✨ first✨ month✨ of✨ una✨ year✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "'Tell✨ all✨ Israel✨ people✨: on✨ the✨ tenth✨ day✨ of✨ this✨ month✨, each✨ household✨ must✨ choose✨ one✨ lamb✨ for✨ im✨ family🫶.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "'If✨ one✨ family🫶 too✨ small✨ to✨ finish✨ one✨ lamb✨, make✨ them✨ join✨ neighbour✨ beside✨ them✨. Count✨ how✨ many✨ people✨ go✨ eat✨, and✨ divide✨ the✨ lamb✨ according✨ to✨ wetin✨ each✨ person✨ fit✨ eat✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "'Choose✨ male✨ animal✨ wey✨ one✨ year✨ old✨ and✨ no✨ get✨ any✨ defect✨. E✨ fit✨ come✨ from✨ sheep✨ or✨ goats✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "'Keep✨ am✨ till✨ day✨ fourteen✨. That✨ evening✨, make✨ all✨ Israel✨ people✨ kill😭 the✨ lambs✨ for✨ their✨ households✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "'Take✨ some✨ blood😭 and✨ mark✨ both✨ sideposts✨ and✨ top✨ doorframe✨ of✨ the✨ houses✨ where✨ una✨ go✨ eat✨ am✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "'That✨ night✨ una✨ must✨ roast✨ the✨ meat✨ over✨ fire🔥 and✨ eat✨ am✨ with✨ bread✨ wey✨ no✨ get✨ yeast✨ and✨ bitter✨ herbs✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "'No✨ eat✨ am✨ raw✨ or✨ boil✨ am✨ for✨ water🌍. Roast✨ am✨ over✨ fire🔥, head✨, legs✨, and✨ inner✨ parts✨ together✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "'No✨ leave✨ any✨ meat✨ till✨ morning✨. If✨ anything✨ remain✨ by✨ morning✨, burn🔥 am✨ with✨ fire🔥.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "'Eat✨ am✨ ready✨ for✨ travel✨: tie✨ una✨ clothes✨ around✨ waist✨, put✨ sandals✨ for✨ feet✨, hold✨ staff✨ for✨ hand✨, and✨ eat✨ quickly✨. Na✨ the✨ LORD🙏 Passover✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "'That✨ night✨ I✨ go✨ pass✨ through✨ Egypt✨ and✨ strike✨ every💯 firstborn✨, person✨ and✨ animal✨. I✨ go✨ judge✨ all✨ Egypt✨ gods🙏. I✨ be✨ the✨ LORD🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "'The✨ blood😭 on✨ una✨ houses✨ go✨ be✨ sign✨ for✨ una✨. When✨ I✨ see👀 am✨, I✨ go✨ pass✨ over✨ una✨. The✨ deadly✨ plague😭 no✨ go✨ destroy😭 una✨ when✨ I✨ strike✨ Egypt✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "'Remember✨ this✨ day✨ and✨ keep✨ am✨ as✨ feast✨ for✨ the✨ LORD🙏 in✨ every💯 generation✨; na✨ lasting✨ rule✨ for✨ una✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "'For✨ seven✨ days✨, eat✨ bread✨ wey✨ no✨ get✨ yeast✨. From✨ the✨ first✨ day✨, remove✨ all✨ yeast✨ from✨ una✨ houses✨. Anybody✨ wey✨ eat✨ leavened✨ bread✨ between✨ day✨ one✨ and✨ day✨ seven✨ must✨ be✨ cut✨ off✨ from✨ Israel✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "'On✨ day✨ one✨ and✨ day✨ seven✨, gather✨ together✨ for✨ holy🕊️ worship🙏. No✨ do✨ work✨ those✨ days✨, apart✨ from✨ preparing✨ food✨ wey✨ each✨ person✨ need✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "'Keep✨ the✨ Feast✨ of✨ Unleavened✨ Bread✨, because✨ on✨ this✨ very✨ day✨ I✨ bring✨ una✨ ordered✨ groups✨ out✨ of✨ Egypt✨. Una✨ descendants✨ must✨ keep✨ this✨ day✨ under✨ a✨ lasting✨ rule✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "'Start🔥 from✨ evening✨ of✨ day✨ fourteen✨ for✨ the✨ first✨ month✨. Till✨ evening✨ of✨ day✨ twenty-one✨, na✨ bread✨ without✨ yeast✨ una✨ go✨ eat✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "'For✨ those✨ seven✨ days✨, no✨ yeast✨ must✨ dey✨ for✨ una✨ houses✨. Anyone✨ who✨ eats✨ leavened✨ food✨ must✨ be✨ cut✨ off✨ from✨ Israel✨ gathering✨, whether✨ na✨ stranger✨ or✨ person✨ born🫶 for✨ land🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "'No✨ eat✨ anything✨ with✨ yeast✨. Everywhere💯 una✨ dey✨ live✨, eat✨ only✨ bread✨ without✨ yeast✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Moses✨ call✨ all✨ Israel✨ elders✨: 'Choose✨ one✨ lamb✨ for✨ each✨ family🫶 and✨ kill😭 am✨ for✨ Passover✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "'Dip✨ bunch✨ of✨ hyssop✨ inside✨ the✨ blood😭 for✨ basin✨. Use✨ am✨ mark✨ top✨ doorframe✨ and✨ both✨ sideposts✨. Nobody✨ must✨ step✨ outside✨ im✨ house✨ till✨ morning✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "'The✨ LORD🙏 go✨ pass✨ through✨ to✨ strike✨ Egypt✨ people✨. When✨ e✨ see👀 blood😭 for✨ top✨ and✨ sides✨ of✨ door✨, e✨ go✨ pass✨ over✨ that✨ house✨ and✨ no✨ allow✨ the✨ destroyer😭 enter✨ to✨ strike✨ una✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "'Una✨ and✨ una✨ children🫶 must✨ keep✨ this✨ command✨ as✨ lasting✨ rule✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "'When✨ una✨ enter✨ the✨ land🌍 wey✨ the✨ LORD🙏 promise🙏 to✨ give✨ una✨, continue✨ this✨ Passover✨ service✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "'If✨ una✨ children🫶 ask✨, Wetin✨ this✨ service✨ mean✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "'Tell✨ them✨: Na✨ Passover✨ sacrifice✨ for✨ the✨ LORD🙏. When✨ e✨ strike✨ Egypt✨ people✨, e✨ pass✨ over✨ Israel✨ houses✨ and✨ spare✨ our✨ homes✨.' The✨ people✨ bow✨ their✨ heads✨ and✨ worship🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Israel✨ children🫶 go✨ do✨ exactly✨ wetin✨ the✨ LORD🙏 command✨ Moses✨ and✨ Aaron✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "At✨ midnight✨ the✨ LORD🙏 strike✨ every💯 firstborn✨ for✨ Egypt✨: from✨ Pharaoh✨ firstborn✨, Pharaoh✨ wey✨ sit✨ on✨ throne✨, to✨ captive😭 firstborn✨ for✨ dungeon✨, plus✨ all✨ cattle✨ firstborn✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Pharaoh✨ wake✨ that✨ night✨, with✨ all✨ im✨ servants✨ and✨ Egypt✨ people✨. Loud✨ crying😭 fill✨ Egypt✨; every💯 house✨ get✨ somebody✨ wey✨ don✨ die😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "That✨ night✨ Pharaoh✨ call✨ Moses✨ and✨ Aaron✨: 'Get✨ up✨! Comot✨ from✨ my✨ people✨, una✨ and✨ all✨ Israel✨ children🫶. Go✨ serve✨ the✨ LORD🙏, as✨ una✨ talk✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "'Carry✨ una✨ sheep✨, goats✨, and✨ cattle✨ as✨ una✨ ask✨. Go✨ now✨, and✨ bless🙏 me✨ too✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "Egypt✨ people✨ press✨ Israel✨ people✨ make✨ them✨ leave✨ quick✨. Them✨ talk✨: 'If✨ una✨ stay✨, all✨ of✨ us✨ go✨ die😭!'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Israel✨ people✨ carry✨ dough✨ before✨ yeast✨ fit✨ rise✨. Them✨ wrap✨ their✨ kneading✨ bowls✨ inside✨ cloth✨ and✨ carry✨ am✨ on✨ their✨ shoulders✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "Israel✨ children🫶 do✨ wetin✨ Moses✨ tell✨ them✨: them✨ ask✨ Egypt✨ people✨ for✨ silver✨, gold✨, and✨ clothes✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "The✨ LORD🙏 make✨ Egypt✨ people✨ favour✨ them✨, so✨ them✨ give✨ Israel✨ people✨ wetin✨ them✨ ask✨. Na✨ so✨ Israel✨ people✨ carry✨ Egypt✨ wealth✨ away✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "Israel✨ children🫶 travel✨ from✨ Rameses✨ go✨ Succoth✨: about✨ six✨ hundred✨ thousand✨ men✨ on✨ foot✨, apart✨ from✨ children🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "Plenty💯 other✨ people✨ wey✨ no✨ be✨ Israel✨ join✨ follow✨ them✨ too✨, with✨ plenty💯 sheep✨, goats✨, and✨ cattle✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 39,
+      "text": "Na✨ dough✨ wey✨ them✨ carry✨ from✨ Egypt✨ them✨ bake✨ into✨ bread✨ without✨ yeast✨. Egypt✨ people✨ drive✨ them✨ comot✨ fast✨; no✨ time✨ for✨ dough✨ to✨ rise✨ or✨ for✨ them✨ pack✨ food✨ for✨ road✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 40,
+      "text": "Israel✨ children🫶 live✨ as✨ strangers✨ for✨ Egypt✨ for✨ four✨ hundred✨ and✨ thirty✨ years✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 41,
+      "text": "Na✨ exactly✨ the✨ day✨ those✨ four✨ hundred✨ and✨ thirty✨ years✨ finish✨, all✨ the✨ LORD🙏 people✨ comot✨ from✨ Egypt✨, group✨ by✨ group✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 42,
+      "text": "Na✨ night✨ wey✨ belong✨ to✨ the✨ LORD🙏 for✨ watch👀 and✨ remembrance✨, because✨ e✨ bring✨ them✨ out✨ of✨ Egypt✨. Every💯 generation✨ of✨ Israel✨ children🫶 must✨ keep✨ that✨ night✨ before✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 43,
+      "text": "The✨ LORD🙏 tell✨ Moses✨ and✨ Aaron✨: 'Na✨ this✨ be✨ Passover✨ rule✨: outsider✨ no✨ fit✨ eat✨ the✨ meal✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 44,
+      "text": "'But✨ servant✨ wey✨ somebody✨ buy✨ fit✨ eat✨ am✨ after✨ una✨ circumcise✨ am✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 45,
+      "text": "'Visitor✨ from✨ abroad✨ or✨ hired✨ worker✨ no✨ fit✨ eat✨ am✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 46,
+      "text": "'Eat✨ the✨ meal✨ inside✨ one✨ house✨. No✨ carry✨ any✨ meat✨ outside✨, and✨ no✨ break✨ even✨ one✨ bone✨ of✨ the✨ animal✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 47,
+      "text": "'All✨ Israel✨ gathering✨ must✨ keep✨ the✨ Passover✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 48,
+      "text": "'If✨ stranger✨ wey✨ dey✨ live✨ among✨ una✨ want✨ keep✨ Passover✨ for✨ the✨ LORD🙏, every💯 male✨ for✨ im✨ household✨ must✨ first✨ be✨ circumcised✨. Then✨ e✨ fit✨ join✨ like✨ person✨ born🫶 for✨ land🌍. Nobody✨ wey✨ no✨ circumcise✨ fit✨ eat✨ am✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 49,
+      "text": "'One✨ law✨ go✨ apply✨ both✨ to✨ person✨ born🫶 for✨ land🌍 and✨ stranger✨ wey✨ live✨ among✨ una✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 50,
+      "text": "All✨ Israel✨ children🫶 obey✨ exactly✨ wetin✨ the✨ LORD🙏 command✨ Moses✨ and✨ Aaron✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 51,
+      "text": "Na✨ that✨ same✨ day✨ the✨ LORD🙏 carry✨ Israel✨ children🫶 comot✨ from✨ Egypt✨, group✨ by✨ group✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
