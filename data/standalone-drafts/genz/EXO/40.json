@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 40,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "dcc4a9757c0292e1deb469dc6194dd96a6e1486a846caf09866654710b604b6f",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check divine speech, assembly order, time markers, priestly anointing, washings, and cloud/fire guidance against reliable sources.",
+    "Exodus 40:15 enduring priesthood, 40:20 testimony identity, 40:21 curtain placement, and 40:38 cloud/fire relation require independent meaning review.",
+    "Check Pidgin idiom, fresh reverent Gen Z voice, emoji context, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 spoke✨ to✨ Moses✨. These✨ were✨ his✨ words✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "On✨ day✨ one✨ of✨ the✨ first✨ month✨, put✨ up✨ the✨ tabernacle✨, the✨ meeting✨ tent✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Bring✨ the✨ ark🌍 of✨ the✨ testimony✨ inside✨, then✨ hang✨ the✨ curtain✨ to✨ screen✨ it✨ off✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Bring✨ in✨ the✨ table✨ and✨ set✨ everything💯 on✨ it✨ in✨ order✨. Bring✨ in✨ the✨ lampstand✨ too✨, and✨ light🔥 its✨ lamps✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "In✨ front✨ of✨ the✨ ark🌍 of✨ the✨ testimony✨, set✨ the✨ gold✨ altar🙏 for✨ incense✨. At✨ the✨ tabernacle✨ entrance✨, hang✨ the✨ curtain✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Place✨ the✨ burnt-offering🔥 altar🙏 in✨ front✨ of✨ the✨ meeting✨ tent's✨ entrance✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Set✨ the✨ basin✨ between✨ the✨ meeting✨ tent✨ and✨ the✨ altar🙏, and✨ fill✨ it✨ with✨ water🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Put✨ up✨ the✨ courtyard✨ all✨ around✨, then✨ hang✨ the✨ curtain✨ at✨ its✨ gate✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Take✨ the✨ anointing✨ oil✨ and✨ anoint✨ the✨ tabernacle✨ and✨ everything💯 in✨ it✨. Set✨ it✨ all✨ apart✨ as✨ holy🕊️, including✨ its✨ gear✨; it✨ will✨ be✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Anoint✨ the✨ burnt-offering🔥 altar🙏 and✨ all✨ its✨ gear✨. Set✨ that✨ altar🙏 apart✨; it✨ will✨ be✨ most✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Anoint✨ the✨ basin✨ and✨ its✨ stand✨, and✨ set✨ them✨ apart✨ as✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Bring✨ Aaron✨ and✨ his✨ sons🫶 to✨ the✨ meeting✨ tent's✨ entrance✨ and✨ wash✨ them✨ with✨ water🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Dress✨ Aaron✨ in✨ the✨ sacred🙏 garments✨, anoint✨ him✨, and✨ set✨ him✨ apart✨ so✨ he✨ can✨ serve✨ me✨ as✨ priest🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Bring✨ his✨ sons🫶 in✨ too✨, and✨ dress✨ them✨ in✨ tunics✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Anoint✨ them✨ as✨ you✨ anointed✨ their✨ father🫶 so✨ they✨ can✨ serve✨ me✨ as✨ priests🙏. Their✨ anointing✨ establishes✨ a✨ priesthood🙏 that✨ endures✨ through✨ every💯 generation✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Moses✨ followed✨ through✨ on✨ everything💯 the✨ LORD🙏 commanded✨ him✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Year✨ two✨. First✨ month✨. First✨ day✨. That's✨ when✨ the✨ tabernacle✨ went✨ up✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Moses✨ put✨ it✨ together✨: bases✨ fixed✨, frames✨ raised✨, crossbars✨ slotted✨ in✨, pillars✨ standing✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "He✨ spread✨ the✨ tent✨ over✨ the✨ tabernacle✨ and✨ laid✨ its✨ outer✨ cover✨ on✨ top✨, just✨ as✨ the✨ LORD🙏 commanded✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "He✨ placed✨ the✨ testimony✨ inside✨ the✨ ark🌍, fixed✨ its✨ carrying✨ poles✨, and✨ set✨ the✨ mercy✨ seat🌍 on✨ top✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "He✨ brought✨ the✨ ark🌍 inside✨ the✨ tabernacle✨ and✨ hung✨ the✨ dividing✨ curtain✨ to✨ screen✨ it✨ off✨, as✨ the✨ LORD🙏 commanded✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "The✨ table✨ went✨ into✨ the✨ meeting✨ tent✨ on✨ the✨ tabernacle's✨ north✨ side✨, outside✨ the✨ dividing✨ curtain✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "He✨ arranged✨ the✨ bread✨ on✨ that✨ table✨ before✨ the✨ LORD🙏, exactly✨ as✨ the✨ LORD🙏 commanded✨ him✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "He✨ set✨ the✨ lampstand✨ across✨ from✨ the✨ table✨, on✨ the✨ meeting✨ tent's✨ south✨ side✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "He✨ lit✨ its✨ lamps✨ before✨ the✨ LORD🙏, just✨ as✨ the✨ LORD🙏 commanded✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "The✨ gold✨ altar🙏 went✨ into✨ the✨ meeting✨ tent✨, in✨ front✨ of✨ the✨ dividing✨ curtain✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "He✨ burned🔥 fragrant✨ incense✨ on✨ it✨, just✨ as✨ the✨ LORD🙏 commanded✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "He✨ hung✨ the✨ curtain✨ at✨ the✨ tabernacle✨ entrance✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "He✨ set✨ the✨ burnt-offering🔥 altar🙏 by✨ the✨ meeting✨ tent✨ entrance✨ and✨ offered✨ the✨ burnt🔥 offering✨ and✨ grain✨ offering✨ on✨ it✨, as✨ the✨ LORD🙏 commanded✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "He✨ set✨ the✨ basin✨ between✨ the✨ meeting✨ tent✨ and✨ the✨ altar🙏, then✨ filled✨ it✨ with✨ water🌍 for✨ washing✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "At✨ that✨ basin✨, Moses✨, Aaron✨, and✨ Aaron's✨ sons🫶 washed✨ both✨ hands✨ and✨ feet✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Every💯 time✨ they✨ entered✨ the✨ meeting✨ tent✨ or✨ approached✨ the✨ altar🙏, they✨ washed✨, as✨ the✨ LORD🙏 commanded✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "He✨ put✨ up✨ the✨ courtyard✨ around✨ the✨ tabernacle✨ and✨ altar🙏 and✨ hung✨ the✨ gate✨ curtain✨. Moses✨ had✨ finished✨ the✨ work✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Then✨ a✨ cloud✨ covered✨ the✨ meeting✨ tent✨, and✨ the✨ LORD's🙏 glory✨ filled✨ the✨ tabernacle✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "Moses✨ could✨ not✨ go✨ inside✨. The✨ cloud✨ rested🕊️ over✨ the✨ meeting✨ tent✨, and✨ the✨ LORD's🙏 glory✨ filled✨ the✨ tabernacle✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "Whenever✨ the✨ cloud✨ lifted✨ from✨ the✨ tabernacle✨, Israel's✨ people✨ moved✨ on✨ in✨ their✨ journeys✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "When✨ it✨ did✨ not✨ lift✨, they✨ stayed✨ right✨ there✨ until✨ the✨ day✨ it✨ rose✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "By✨ day✨, the✨ LORD's🙏 cloud✨ stood✨ over✨ the✨ tabernacle✨; by✨ night✨, fire🔥 was✨ there✨. All✨ Israel✨ could✨ see👀 it✨ through✨ every💯 stage✨ of✨ their✨ journeys✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
