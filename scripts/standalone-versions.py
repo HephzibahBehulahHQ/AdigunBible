@@ -17,7 +17,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import zipfile
-from collections import defaultdict
+from collections import Counter, defaultdict
 from difflib import SequenceMatcher
 from pathlib import Path
 
@@ -305,6 +305,10 @@ def validate_rows(rows, wanted, originals, mode):
         words = list(WORD.finditer(text))
         if not words or any(not text[match.end():].startswith(PALETTE) for match in words):
             raise ValueError(f'Word-level emoji coverage failed at verse {number}')
+        tokens = [match.group().casefold() for match in words]
+        repeated_phrases = Counter(zip(tokens, tokens[1:], tokens[2:]))
+        if repeated_phrases and max(repeated_phrases.values()) >= 8:
+            raise ValueError(f'Repetitive output loop at verse {number}')
         if re.search(r'[\u0590-\u05ff\u0600-\u06ff]', text):
             raise ValueError(f'Unexpected foreign script in standalone verse {number}')
         cleaned.append({'number': number, 'text': text})

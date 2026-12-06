@@ -45,6 +45,12 @@ class StandaloneVersionTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Pidgin wording'):
             module['validate_rows'](pidgin_in_genz, [1], original, 'genz')
 
+    def test_repetitive_model_output_is_rejected(self):
+        original = {14: 'I shall be a fugitive and a vagabond in the earth.'}
+        loop = [{'number': 14, 'text': module['emojify_draft']('I don chop, ' * 12)}]
+        with self.assertRaisesRegex(ValueError, 'Repetitive output loop'):
+            module['validate_rows'](loop, [14], original, 'pidgin')
+
     def test_repeated_day_marker_keeps_morning_and_day_number(self):
         source = module['load_source']()[('GEN', 1)]
         text = module['pidgin_day_marker'](source[13])

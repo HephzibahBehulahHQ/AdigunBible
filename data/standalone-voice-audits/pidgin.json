@@ -43,13 +43,6 @@
     {
       "book": "GEN",
       "chapter": 4,
-      "verse": 15,
-      "score": -0.3225,
-      "draftSha256": "9bf7cdcb97621c4707387dfb27f6b2b097680e9090e577a4587c42780855e313"
-    },
-    {
-      "book": "GEN",
-      "chapter": 4,
       "verse": 16,
       "score": -0.1228,
       "draftSha256": "9696d2e445a7755b3ff9b2b7493610554f7ab2db2c7c239e03a513da5953f6b7"
