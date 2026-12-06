@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "reviewStatus": "voice-triage-only",
   "model": "paired-gloss-naive-bayes-v1",
-  "glossesSha256": "9d317d9ac8ad3e632b49a7d53fae48439db5e54518e42b0b6f5a972b11c7be3e",
+  "glossesSha256": "00f9859e19c42b86c29172dff4b4bf56e57502537183b1d24aa8f3941567dc58",
   "trainingPairs": 6473,
   "holdoutPairs": 1749,
   "holdoutMetrics": {
@@ -10,7 +10,7 @@
     "englishRecall": 0.96
   },
   "threshold": 0,
-  "draftVerses": 138,
+  "draftVerses": 160,
   "englishLikeFlags": [
     {
       "book": "GEN",

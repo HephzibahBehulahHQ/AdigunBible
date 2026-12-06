@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 6,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "150020ea7ed631559666b3761abe0ab015bc871de7f475ddd42a5552938a3280",
+  "model": "naija-pidgin-4b",
+  "provider": "local",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-pending-review",
+  "verses": [
+    {
+      "number": 1,
+      "text": "People✨ dey✨ come✨ plenty✨ across✨ di✨ whole✨ world✨, and✨ dem✨ dey✨ give✨ birth✨ to✨ plenty✨ daughters✨ for✨ di✨ humans✨.",
+      "draftInput": "reader-mix-glossed",
+      "draftInputSha256": "cac3a27279ebb4975311633ecd568fb504becaa4bb5f022d184d596d0545b310"
+    },
+    {
+      "number": 2,
+      "text": "The✨ sons✨ of✨ God🙏 see👀 say✨ the✨ human✨ daughters✨ dey✨ beautiful✨. Dem✨ choose✨ who✨ dem✨ like✨ and✨ marry✨ am✨.",
+      "draftInput": "reader-mix-glossed",
+      "draftInputSha256": "d98eff666cd0d5c1d705c9b312ac663691bb5ad2d903e667f5d6723156b7b481"
+    },
+    {
+      "number": 3,
+      "text": "LORD🙏 talk✨ say✨, \"My✨ Spirit🕊️ no✨ go✨ keep✨ dey✨ struggle✨ with✨ humans✨ forever✨, because✨ dem✨ be✨ flesh✨. Their✨ days✨ go✨ be✨ 120✨ years✨.\"",
+      "draftMethod": "editorial-correction"
+    },
+    {
+      "number": 4,
+      "text": "For✨ dat✨ time✨, giants✨ dey✨ for✨ earth🌍, and✨ dem✨ still✨ dey✨ after✨ dat✨. When✨ sons✨ of✨ God🙏 come✨ meet✨ daughters✨ of✨ humans✨ and✨ dem✨ born✨ children✨, those✨ children✨ become✨ mighty✨ men✨ from✨ old✨ time✨, men✨ wey✨ people✨ sabi✨ well-well✨.",
+      "draftMethod": "editorial-correction"
+    },
+    {
+      "number": 5,
+      "text": "The✨ Lord🙏 see👀 how✨ deep✨ the✨ wickedness✨ dey✨ on✨ earth🌍. Every✨ plan✨ people✨ dey✨ cook✨ up✨ for✨ their✨ mind✨, na✨ only✨ evil✨, day✨ in✨ and✨ day✨ out✨.",
+      "draftInput": "reader-mix-glossed",
+      "draftInputSha256": "19ed92cc88be2f1243038ce32977e4ea55e138f0a268f96c83180dfc601bbeaf"
+    },
+    {
+      "number": 6,
+      "text": "LORD🙏 regret✨ say✨ E✨ make✨ humans✨ for✨ earth🌍; grief✨ heavy✨ for✨ im✨ heart❤️.",
+      "draftMethod": "editorial-correction"
+    },
+    {
+      "number": 7,
+      "text": "The✨ LORD🙏 talk✨ say✨, \"I✨ go✨ remove✨ all✨ the✨ people✨ I✨ create✨ from✨ the✨ face✨ of✨ the✨ earth🌍, together✨ with✨ the✨ animals✨, the✨ creatures✨ wey✨ dey✨ crawl✨, and✨ the✨ birds✨ wey✨ dey✨ fly✨. I✨ dey✨ sorry✨ about✨ making✨ them✨.\"",
+      "draftInput": "reader-mix-glossed",
+      "draftInputSha256": "c286aa35db5a47815c7d8113100db9866d6f7b71b2c349bf89427821584c00c6"
+    },
+    {
+      "number": 8,
+      "text": "But✨ na✨ Noah✨ wey✨ find✨ grace✨ for✨ the✨ LORD🙏 eye👀.",
+      "draftMethod": "editorial-correction"
+    },
+    {
+      "number": 9,
+      "text": "Na✨ dis✨ be✨ Noah✨ family❤️ account✨: Noah✨ na✨ just✨ man✨, blameless✨ among✨ people✨ of✨ im✨ time✨, and✨ e✨ walk✨ with✨ God🙏.",
+      "draftMethod": "editorial-correction"
+    },
+    {
+      "number": 10,
+      "text": "Na✨ Shem✨, Ham✨ and✨ Japheth✨ be✨ di✨ three✨ sons✨ wey✨ Noah✨ get✨.",
+      "draftMethod": "editorial-correction"
+    },
+    {
+      "number": 11,
+      "text": "Before✨ God🙏, di✨ earth🌍 don✨ corrupt✨, and✨ violence✨ full✨ everywhere✨.",
+      "draftMethod": "editorial-correction"
+    },
+    {
+      "number": 12,
+      "text": "God🙏 see👀 the✨ ground✨ and✨ notice✨ how✨ far✨ the✨ rot✨ don✨ spread✨. Everything✨ don✨ spoil✨ its✨ way✨ on✨ earth🌍.",
+      "draftInput": "reader-mix-glossed",
+      "draftInputSha256": "9c04b3e021d243e02f3aee1e01ffaf50df98bbc59182c5056de078f6560c5d6d"
+    },
+    {
+      "number": 13,
+      "text": "God🙏 tell✨ Noah✨, \"I✨ don✨ decide✨ to✨ kill✨ all✨ flesh✨. Dem✨ pack✨ the✨ earth🌍 with✨ plenty✨ violence✨. I✨ go✨ destroy✨ dem✨ along✨ with✨ the✨ earth🌍.\"",
+      "draftInput": "reader-mix-glossed",
+      "draftInputSha256": "8702434aa375dd2d9068bcac194cb4bcc7a67857e9b3d42fe07bc497be06afea"
+    },
+    {
+      "number": 14,
+      "text": "Make✨ ark✨ with✨ gopher✨ wood✨. Put✨ rooms✨ inside✨ am✨, and✨ cover✨ am✨ with✨ pitch✨ both✨ inside✨ and✨ outside✨.",
+      "draftMethod": "editorial-correction"
+    },
+    {
+      "number": 15,
+      "text": "Build✨ di✨ ark✨ dis✨ way✨: e✨ length✨ na✨ 300✨ cubits✨, e✨ width✨ na✨ 50✨ cubits✨, and✨ e✨ height✨ na✨ 30✨ cubits✨.",
+      "draftMethod": "editorial-correction"
+    },
+    {
+      "number": 16,
+      "text": "Make✨ one✨ opening✨ for✨ light🔥 for✨ di✨ ark✨, finish✨ am✨ one✨ cubit✨ upward✨; put✨ di✨ door✨ for✨ di✨ side✨, and✨ make✨ lower✨, second✨, and✨ third✨ levels✨.",
+      "draftMethod": "editorial-correction"
+    },
+    {
+      "number": 17,
+      "text": "See👀, na✨ Me✨ Myself✨ go✨ bring✨ flood✨ water🌍 over✨ di✨ earth🌍 to✨ destroy✨ all✨ flesh✨ wey✨ get✨ breath🕊️ of✨ life✨ under✨ heaven🌍; everything✨ for✨ earth🌍 go✨ die😭.",
+      "draftMethod": "editorial-correction"
+    },
+    {
+      "number": 18,
+      "text": "But✨ I✨ go✨ make✨ My✨ covenant✨ stand✨ with✨ you✨; you✨, your✨ sons✨, your✨ wife✨ and✨ your✨ sons✨ wives✨ go✨ enter✨ di✨ ark✨ together✨.",
+      "draftMethod": "editorial-correction"
+    },
+    {
+      "number": 19,
+      "text": "Carry✨ two✨ from✨ every✨ kind✨ of✨ living✨ thing✨ enter✨ di✨ ark✨, so✨ dem✨ go✨ stay✨ alive✨ with✨ you✨; each✨ pair✨ must✨ be✨ male✨ and✨ female✨.",
+      "draftMethod": "editorial-correction"
+    },
+    {
+      "number": 20,
+      "text": "Dem✨ go✨ come✨ meet✨ you✨, two✨ of✨ every✨ kind✨ of✨ bird✨, domesticated✨ animal✨, and✨ animal✨ wey✨ dey✨ crawl✨ on✨ ground✨, so✨ dem✨ fit✨ dey✨ alive✨.",
+      "draftInput": "reader-mix-glossed",
+      "draftInputSha256": "7f10af8033003e1e12dc256adb5fd2878e13014bad8437c46616b756981e35ac"
+    },
+    {
+      "number": 21,
+      "text": "Make✨ you✨ gather✨ all✨ the✨ food✨ wey✨ people✨ and✨ animals✨ dey✨ eat✨. Store✨ am✨ well✨. Dis✨ go✨ be✨ food✨ for✨ you✨ and✨ for✨ dem✨.",
+      "draftInput": "reader-mix-glossed",
+      "draftInputSha256": "7f750c48d0233669ea0abdc6c47bad6779498e65ae42174ec6b5bdb41187143e"
+    },
+    {
+      "number": 22,
+      "text": "Na✨ so✨ Noah✨ do✨ am✨; e✨ follow✨ every✨ command✨ wey✨ God🙏 give✨ am✨, exactly✨ as✨ God🙏 talk✨.",
+      "draftMethod": "editorial-correction"
+    }
+  ],
+  "reviewIssues": [
+    "Targeted corrections fixed three rejected rows and obvious meaning/voice errors; independently review all 22 verses and all automatic emoji choices before approval.",
+    "Verses 8 and 18 received Pidgin voice revisions; verify their meaning and divine speech before approval."
+  ]
+}
