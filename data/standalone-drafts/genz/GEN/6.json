@@ -8,33 +8,33 @@
   "model": "qwen3-14b",
   "provider": "local",
   "reviewStatus": "pending",
-  "emojiMethod": "automatic-pending-review",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
   "verses": [
     {
       "number": 1,
-      "text": "People✨ started🔥 multiplying✨ all✨ over✨ the✨ planet✨, and✨ human✨ daughters✨ were✨ born✨ into✨ the✨ world✨.",
+      "text": "People✨ started🔥 multiplying✨ all✨ over✨ the✨ planet✨, and✨ human✨ daughters🫶 were✨ born🫶 into✨ the✨ world🌍.",
       "draftInput": "reader-mix-glossed",
       "draftInputSha256": "38dbc88c29560b7406b5c80339b04aff2b1e2e104942251d2dd478670f9b7a27"
     },
     {
       "number": 2,
-      "text": "The✨ sons✨ of✨ God🙏 saw✨ how✨ beautiful✨ the✨ human✨ daughters✨ were✨. Their✨ beauty✨ caught✨ their✨ eye👀, and✨ they✨ took✨ as✨ wives✨ whichever✨ women✨ they✨ chose✨.",
+      "text": "The✨ sons🫶 of✨ God🙏 saw✨ how✨ beautiful✨ the✨ human✨ daughters🫶 were✨. Their✨ beauty✨ caught✨ their✨ eye👀, and✨ they✨ took✨ as✨ wives✨ whichever✨ women✨ they✨ chose✨.",
       "draftMethod": "editorial-correction"
     },
     {
       "number": 3,
-      "text": "Then✨ the✨ LORD🙏 said✨, \"My✨ Spirit🕊️ won't✨ keep✨ fighting✨ humans✨ forever✨. They're✨ flesh✨, and✨ their✨ days✨ will✨ be✨ 120✨ years✨.\"",
+      "text": "Then✨ the✨ LORD🙏 said✨, \"My✨ Spirit🕊️ won't✨ keep✨ fighting😭 humans✨ forever💯. They're✨ flesh✨, and✨ their✨ days✨ will✨ be✨ 120✨ years✨.\"",
       "draftInput": "reader-mix-glossed",
       "draftInputSha256": "98ab9d22a20b6d315058aef9b0d067f5fa3b5b75e789c4e0db2412bb3906afdb"
     },
     {
       "number": 4,
-      "text": "Giants✨ were✨ on✨ the✨ earth🌍 in✨ those✨ days✨, and✨ they✨ were✨ there✨ afterward✨ too✨. When✨ the✨ sons✨ of✨ God🙏 came✨ to✨ the✨ human✨ daughters✨ and✨ had✨ children✨ with✨ them✨, those✨ children✨ became✨ the✨ mighty✨ men✨ of✨ old✨, people✨ with✨ names✨ everyone✨ knew✨.",
+      "text": "Giants✨ were✨ on✨ the✨ earth🌍 in✨ those✨ days✨, and✨ they✨ were✨ there✨ afterward✨ too✨. When✨ the✨ sons🫶 of✨ God🙏 came✨ to✨ the✨ human✨ daughters🫶 and✨ had✨ children🫶 with✨ them✨, those✨ children🫶 became✨ the✨ mighty💯 men✨ of✨ old✨, people✨ with✨ names✨ everyone💯 knew✨.",
       "draftMethod": "editorial-correction"
     },
     {
       "number": 5,
-      "text": "The✨ LORD🙏 saw✨ how✨ bad✨ things✨ had✨ gotten✨ on✨ earth🌍. Every✨ scheme✨ people✨ came✨ up✨ with✨ in✨ their✨ hearts❤️ was✨ evil✨, all✨ the✨ time✨.",
+      "text": "The✨ LORD🙏 saw✨ how✨ bad✨ things✨ had✨ gotten✨ on✨ earth🌍. Every💯 scheme✨ people✨ came✨ up✨ with✨ in✨ their✨ hearts❤️ was✨ evil😭, all✨ the✨ time✨.",
       "draftInput": "reader-mix-glossed",
       "draftInputSha256": "296d674634b1fa812efe31e9f62680eee0ab8de33db617c4bef29e0e1022ee2d"
     },
@@ -46,7 +46,7 @@
     },
     {
       "number": 7,
-      "text": "The✨ LORD🙏 said✨, “I’m✨ gonna✨ erase✨ every✨ human✨ I✨ created✨ from✨ the✨ face✨ of✨ the✨ earth🌍, along✨ with✨ the✨ animals✨, the✨ creatures✨ that✨ crawl✨, and✨ the✨ birds✨ in✨ the✨ sky🌍. I’m✨ sorry✨ I✨ made✨ them✨.”",
+      "text": "The✨ LORD🙏 said✨, “I’m✨ gonna✨ erase✨ every💯 human✨ I✨ created✨ from✨ the✨ face✨ of✨ the✨ earth🌍, along✨ with✨ the✨ animals✨, the✨ creatures✨ that✨ crawl✨, and✨ the✨ birds✨ in✨ the✨ sky🌍. I’m✨ sorry✨ I✨ made✨ them✨.”",
       "draftInput": "reader-mix-glossed",
       "draftInputSha256": "0cb0d18a3ce15208735e6373f8c84d9b17ec09f7b6a032f7b1bd3017739cd306"
     },
@@ -75,51 +75,51 @@
     },
     {
       "number": 12,
-      "text": "God🙏 checked✨ out✨ the✨ earth🌍 and✨ saw✨ how✨ deep✨ the✨ corruption✨ had✨ gotten✨. Every✨ living✨ thing✨ had✨ gone✨ off✨ the✨ rails✨.",
+      "text": "God🙏 checked✨ out✨ the✨ earth🌍 and✨ saw✨ how✨ deep✨ the✨ corruption✨ had✨ gotten✨. Every💯 living✨ thing✨ had✨ gone✨ off✨ the✨ rails✨.",
       "draftInput": "reader-mix-glossed",
       "draftInputSha256": "3e06b9fe89d82f9acf66725b7b24015e3a353b83d16eac5ebd9108b58265afd5"
     },
     {
       "number": 13,
-      "text": "God🙏 told✨ Noah✨, \"The✨ end✨ of✨ all✨ flesh✨ has✨ come✨ before✨ Me✨. Violence✨ fills✨ the✨ earth🌍 because✨ of✨ them✨. Look👀, I✨ will✨ destroy✨ them✨ along✨ with✨ the✨ earth🌍.\"",
+      "text": "God🙏 told✨ Noah✨, \"The✨ end✨ of✨ all✨ flesh✨ has✨ come✨ before✨ Me✨. Violence✨ fills✨ the✨ earth🌍 because✨ of✨ them✨. Look👀, I✨ will✨ destroy😭 them✨ along✨ with✨ the✨ earth🌍.\"",
       "draftMethod": "editorial-correction"
     },
     {
       "number": 14,
-      "text": "Use✨ gopher✨ wood✨ for✨ the✨ ark✨; build✨ rooms✨ inside✨ and✨ coat✨ the✨ whole✨ thing✨ with✨ pitch✨, inside✨ and✨ out✨.",
+      "text": "Use✨ gopher✨ wood✨ for✨ the✨ ark🌍; build✨ rooms✨ inside✨ and✨ coat✨ the✨ whole💯 thing✨ with✨ pitch✨, inside✨ and✨ out✨.",
       "draftMethod": "editorial-correction"
     },
     {
       "number": 15,
-      "text": "Here's✨ how✨ it's✨ gonna✨ go✨ down✨. The✨ ark✨ needs✨ to✨ be✨ 300✨ cubits✨ long✨, 50✨ cubits✨ wide✨, and✨ 30✨ cubits✨ tall✨.",
+      "text": "Here's✨ how✨ it's✨ gonna✨ go✨ down✨. The✨ ark🌍 needs✨ to✨ be✨ 300✨ cubits✨ long✨, 50✨ cubits✨ wide✨, and✨ 30✨ cubits✨ tall✨.",
       "draftInput": "reader-mix-glossed",
       "draftInputSha256": "747ea87927e3d36babbbf731c5c34e61134c498291ac5fe58075d9b27a37386f"
     },
     {
       "number": 16,
-      "text": "Make✨ a✨ hatch✨ for✨ the✨ ark✨ and✨ leave✨ one✨ cubit✨ open✨ at✨ the✨ top✨. Install✨ the✨ door✨ on✨ the✨ side✨. Build✨ it✨ with✨ three✨ levels✨—one✨ on✨ the✨ bottom✨, one✨ in✨ the✨ middle✨, and✨ one✨ on✨ top✨.",
+      "text": "Make✨ a✨ hatch✨ for✨ the✨ ark🌍 and✨ leave✨ one✨ cubit✨ open✨ at✨ the✨ top✨. Install✨ the✨ door✨ on✨ the✨ side✨. Build✨ it✨ with✨ three✨ levels✨—one✨ on✨ the✨ bottom✨, one✨ in✨ the✨ middle✨, and✨ one✨ on✨ top✨.",
       "draftInput": "reader-mix-glossed",
       "draftInputSha256": "53ca32e0189d99381e5f4b3e4756a771265cbe2e9f2fc8df0088bfa2b52685c6"
     },
     {
       "number": 17,
-      "text": "Look👀, I✨ Myself✨ will✨ send✨ floodwaters✨ over✨ the✨ earth🌍 to✨ destroy✨ all✨ flesh✨ with✨ the✨ breath🕊️ of✨ life✨ under✨ heaven🌍. Everything✨ on✨ the✨ earth🌍 will✨ die😭.",
+      "text": "Look👀, I✨ Myself✨ will✨ send✨ floodwaters🌍 over✨ the✨ earth🌍 to✨ destroy😭 all✨ flesh✨ with✨ the✨ breath🕊️ of✨ life✨ under✨ heaven🌍. Everything💯 on✨ the✨ earth🌍 will✨ die😭.",
       "draftMethod": "editorial-correction"
     },
     {
       "number": 18,
-      "text": "But✨ with✨ you✨ I✨ will✨ establish✨ My✨ covenant✨—solid✨ and✨ sure✨. Come✨ into✨ the✨ ark✨ with✨ your✨ sons✨, your✨ wife✨, and✨ your✨ sons✨' wives✨.",
+      "text": "But✨ with✨ you✨ I✨ will✨ establish✨ My✨ covenant🙏—solid✨ and✨ sure💯. Come✨ into✨ the✨ ark🌍 with✨ your✨ sons🫶, your✨ wife🫶, and✨ your✨ sons🫶' wives✨.",
       "draftMethod": "editorial-correction"
     },
     {
       "number": 19,
-      "text": "Take✨ two✨ of✨ every✨ living✨ creature✨ and✨ bring✨ them✨ onto✨ the✨ ark✨. Keep✨ them✨ safe✨ with✨ you✨—one✨ male✨, one✨ female✨.",
+      "text": "Take✨ two✨ of✨ every💯 living✨ creature✨ and✨ bring✨ them✨ onto✨ the✨ ark🌍. Keep✨ them✨ safe✨ with✨ you✨—one✨ male✨, one✨ female✨.",
       "draftInput": "reader-mix-glossed",
       "draftInputSha256": "d198057de6e30bf1a33d336e943748c1ba33b4359a8bdab0969ba0a49c18f0c3"
     },
     {
       "number": 20,
-      "text": "They’ll✨ show✨ up✨ at✨ your✨ place✨—two✨ of✨ every✨ kind✨ of✨ bird✨, every✨ kind✨ of✨ tame✨ animal✨, and✨ every✨ kind✨ of✨ creature✨ that✨ slithers✨ or✨ crawls✨ on✨ the✨ ground✨—so✨ they✨ can✨ keep✨ living✨.",
+      "text": "They’ll✨ show✨ up✨ at✨ your✨ place✨—two✨ of✨ every💯 kind✨ of✨ bird✨, every💯 kind✨ of✨ tame✨ animal✨, and✨ every💯 kind✨ of✨ creature✨ that✨ slithers✨ or✨ crawls✨ on✨ the✨ ground🌍—so✨ they✨ can✨ keep✨ living✨.",
       "draftInput": "reader-mix-glossed",
       "draftInputSha256": "32db528555dfd8280e5118fb706c79dca297ee217d222196c3a9aaaaec5ec8fe"
     },
@@ -131,11 +131,12 @@
     },
     {
       "number": 22,
-      "text": "Noah✨ followed✨ every✨ command✨ God🙏 gave✨ him✨—every✨ last✨ one✨. He✨ did✨ it✨ exactly✨ as✨ God🙏 said✨.",
+      "text": "Noah✨ followed✨ every💯 command✨ God🙏 gave✨ him✨—every💯 last✨ one✨. He✨ did✨ it✨ exactly✨ as✨ God🙏 said✨.",
       "draftMethod": "editorial-correction"
     }
   ],
   "reviewIssues": [
-    "Targeted revisions removed sexualized wording, planet destruction, an absolute flood claim, and a trivialized covenant; independently review all 22 verses, especially the ark roof/window measurement in verse 16 and Gen Z voice."
+    "Targeted revisions removed sexualized wording, planet destruction, an absolute flood claim, and a trivialized covenant; independently review all 22 verses, especially the ark roof/window measurement in verse 16 and Gen Z voice.",
+    "Automatic context-based palette markers refreshed without changing verse words; every emoji still needs independent editorial review."
   ]
 }

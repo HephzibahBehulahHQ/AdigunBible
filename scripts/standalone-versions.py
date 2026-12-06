@@ -119,18 +119,36 @@ def emojify_draft(text):
         value = word.casefold()
         if value.startswith(('god', 'lord', 'jesus', 'christ', 'olúwa')):
             return '🙏'
-        if value.startswith(('spirit', 'holy', 'breath')):
+        if value.startswith(('bless', 'pray', 'worship', 'altar', 'covenant', 'faith',
+                             'sacred', 'promis', 'priest', 'temple')):
+            return '🙏'
+        if value.startswith(('spirit', 'holy', 'breath', 'dove', 'peace', 'rest')):
             return '🕊️'
-        if value.startswith(('earth', 'heaven', 'sky', 'water', 'land', 'sea')):
+        if value.startswith(('earth', 'heaven', 'sky', 'water', 'land', 'sea', 'river',
+                             'mountain', 'country', 'city', 'world', 'garden', 'plain',
+                             'field', 'ground', 'ark', 'flood', 'livestock')):
             return '🌍'
-        if value.startswith(('light', 'fire', 'sun', 'star')):
+        if value.startswith(('light', 'fire', 'sun', 'star', 'burn', 'flame', 'heat')):
             return '🔥'
-        if value.startswith(('dark', 'see', 'look', 'eye')):
+        if value.startswith(('dark', 'see', 'look', 'eye', 'watch', 'behold', 'notice',
+                             'glance', 'sight')):
             return '👀'
-        if value.startswith(('love', 'heart', 'friend', 'family')):
+        if value.startswith(('love', 'heart', 'friend', 'kindness')):
             return '❤️'
-        if value.startswith(('death', 'die', 'weep', 'cry', 'sorrow')):
+        if value.startswith(('family', 'father', 'mother', 'brother', 'sister', 'wife',
+                             'husband', 'child', 'daughter', 'parent', 'papa', 'pikin')):
+            return '🫶'
+        if value in ('son', 'sons', 'born', 'birth', 'kin'):
+            return '🫶'
+        if value.startswith(('death', 'die', 'weep', 'cry', 'sorrow', 'kill', 'murder',
+                             'curse', 'plague', 'famine', 'wicked', 'evil', 'blood',
+                             'fear', 'dread', 'trouble', 'fight', 'strife', 'destroy')):
             return '😭'
+        if value in ('sin', 'sins', 'sinned', 'sinner', 'sinners', 'war', 'wars'):
+            return '😭'
+        if value.startswith(('great', 'mighty', 'strong', 'plenty', 'forever',
+                             'every', 'whole', 'sure', 'truth', 'power', 'abundant')):
+            return '💯'
         return '✨'
 
     return WORD.sub(lambda match: match.group() if text[match.end():].startswith(PALETTE)

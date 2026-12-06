@@ -10,21 +10,21 @@
     "englishRecall": 0.96
   },
   "threshold": 0,
-  "draftVerses": 319,
+  "draftVerses": 337,
   "englishLikeFlags": [
     {
       "book": "GEN",
       "chapter": 2,
       "verse": 24,
       "score": -0.302,
-      "draftSha256": "77e7baaeff622049a410057572f68ab6290566190ea39bc71b740922fbe86c05"
+      "draftSha256": "196f692745b94d29441705712b10eee3fa958a5e2f4879dfb8090546311086ae"
     },
     {
       "book": "GEN",
       "chapter": 4,
       "verse": 3,
       "score": -1.6139,
-      "draftSha256": "7a58d04cbb52c8eed6cd91e1081d0b572caac7f8d7120f09b7ab34be9018cbaf"
+      "draftSha256": "f26fffddbf2c6e547d1914a2c2a478ee26930ad0ec64b807244d9760fb96e9b2"
     },
     {
       "book": "GEN",
@@ -59,21 +59,21 @@
       "chapter": 4,
       "verse": 22,
       "score": -0.1477,
-      "draftSha256": "8a5f090e9ae4dbeacac85d3ab5841e606a33ebb7be2f10c625527f99a8e29587"
+      "draftSha256": "b95a27dcc50a6fac97b73e97aa956794f128f52a9fcde3c5019cbced43b69449"
     },
     {
       "book": "GEN",
       "chapter": 4,
       "verse": 23,
       "score": -0.8021,
-      "draftSha256": "64e37446d61149fc9445e7a7aed4dba3d9717b93660fabe8573700f432cabbd5"
+      "draftSha256": "4ad08389c0377d190e645200bbfab6045f7e635115d9c4a91a3891a855f769ae"
     },
     {
       "book": "GEN",
       "chapter": 4,
       "verse": 26,
       "score": -0.6546,
-      "draftSha256": "f50c508b138ccf3705b160cb9720b461253f27a09c4aaa253676384d9b7535ce"
+      "draftSha256": "d3ba30903942cc1261e316209337532779c30c73152caea54daadbfb0d4a2650"
     }
   ],
   "note": "Flags prioritize human voice review; a positive score never approves a verse."

@@ -8,51 +8,51 @@
   "model": "naija-pidgin-4b",
   "provider": "local",
   "reviewStatus": "pending",
-  "emojiMethod": "automatic-pending-review",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
   "verses": [
     {
       "number": 1,
-      "text": "Na✨ dis✨ be✨ family❤️ line✨ of✨ Noah✨ sons✨, Shem✨, Ham✨, and✨ Japheth✨. After✨ flood✨, dem✨ get✨ sons✨.",
+      "text": "Na✨ dis✨ be✨ family🫶 line✨ of✨ Noah✨ sons🫶, Shem✨, Ham✨, and✨ Japheth✨. After✨ flood🌍, dem✨ get✨ sons🫶.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 2,
-      "text": "Japheth✨ get✨ seven✨ sons✨: Gomer✨, Magog✨, Madai✨, Javan✨, Tubal✨, Meshech✨, and✨ Tiras✨.",
+      "text": "Japheth✨ get✨ seven✨ sons🫶: Gomer✨, Magog✨, Madai✨, Javan✨, Tubal✨, Meshech✨, and✨ Tiras✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 3,
-      "text": "Gomer✨ pikin✨ dem✨ na✨ Ashkenaz✨, Riphath✨, and✨ Togarmah✨.",
+      "text": "Gomer✨ pikin🫶 dem✨ na✨ Ashkenaz✨, Riphath✨, and✨ Togarmah✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 4,
-      "text": "For✨ Javan✨ own✨ line✨, im✨ sons✨ na✨ Elishah✨, Tarshish✨, Kittim✨, and✨ Dodanim✨.",
+      "text": "For✨ Javan✨ own✨ line✨, im✨ sons🫶 na✨ Elishah✨, Tarshish✨, Kittim✨, and✨ Dodanim✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 5,
-      "text": "Na✨ from✨ dis✨ families✨ island✨ peoples✨ scatter✨ for✨ their✨ lands🌍, each✨ one✨ get✨ im✨ own✨ language✨, family❤️, and✨ nation✨.",
+      "text": "Na✨ from✨ dis✨ families✨ island✨ peoples✨ scatter✨ for✨ their✨ lands🌍, each✨ one✨ get✨ im✨ own✨ language✨, family🫶, and✨ nation✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 6,
-      "text": "Ham✨ get✨ sons✨: Cush✨, Mizraim✨, Phut✨, and✨ Canaan✨.",
+      "text": "Ham✨ get✨ sons🫶: Cush✨, Mizraim✨, Phut✨, and✨ Canaan✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 7,
-      "text": "Cush✨ sons✨ na✨ Seba✨, Havilah✨, Sabtah✨, Raamah✨, and✨ Sabtechah✨. Raamah✨ get✨ sons✨ Sheba✨ and✨ Dedan✨.",
+      "text": "Cush✨ sons🫶 na✨ Seba✨, Havilah✨, Sabtah✨, Raamah✨, and✨ Sabtechah✨. Raamah✨ get✨ sons🫶 Sheba✨ and✨ Dedan✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 8,
-      "text": "Cush✨ come✨ be✨ Nimrod✨ papa✨. Nimrod✨ begin✨ show✨ power✨ for✨ earth🌍.",
+      "text": "Cush✨ come✨ be✨ Nimrod✨ papa🫶. Nimrod✨ begin✨ show✨ power💯 for✨ earth🌍.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 9,
-      "text": "Nimrod✨ na✨ mighty✨ hunter✨ before✨ di✨ LORD🙏. Na✨ why✨ people✨ dey✨ talk✨, 'Like✨ Nimrod✨, di✨ mighty✨ hunter✨ before✨ di✨ LORD🙏.'",
+      "text": "Nimrod✨ na✨ mighty💯 hunter✨ before✨ di✨ LORD🙏. Na✨ why✨ people✨ dey✨ talk✨, 'Like✨ Nimrod✨, di✨ mighty💯 hunter✨ before✨ di✨ LORD🙏.'",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
@@ -62,12 +62,12 @@
     },
     {
       "number": 11,
-      "text": "From✨ dat✨ land🌍, Asshur✨ comot✨ go✨ build✨ Nineveh✨, city✨ Rehoboth✨, and✨ Calah✨,",
+      "text": "From✨ dat✨ land🌍, Asshur✨ comot✨ go✨ build✨ Nineveh✨, city🌍 Rehoboth✨, and✨ Calah✨,",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 12,
-      "text": "plus✨ Resen✨, di✨ big✨ city✨ wey✨ dey✨ between✨ Nineveh✨ and✨ Calah✨.",
+      "text": "plus✨ Resen✨, di✨ big✨ city🌍 wey✨ dey✨ between✨ Nineveh✨ and✨ Calah✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
@@ -82,7 +82,7 @@
     },
     {
       "number": 15,
-      "text": "Canaan✨ first✨ son✨ na✨ Sidon✨, and✨ e✨ get✨ Heth✨ too✨,",
+      "text": "Canaan✨ first✨ son🫶 na✨ Sidon✨, and✨ e✨ get✨ Heth✨ too✨,",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
@@ -92,7 +92,7 @@
     },
     {
       "number": 17,
-      "text": "di✨ Hivite✨ people✨, Arkite✨ people✨, and✨ Sinite✨ people✨,",
+      "text": "di✨ Hivite✨ people✨, Arkite🌍 people✨, and✨ Sinite✨ people✨,",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
@@ -107,37 +107,37 @@
     },
     {
       "number": 20,
-      "text": "Na✨ dis✨ be✨ Ham✨ sons✨ and✨ family❤️ groups✨, each✨ with✨ im✨ language✨, land🌍, and✨ nation✨.",
+      "text": "Na✨ dis✨ be✨ Ham✨ sons🫶 and✨ family🫶 groups✨, each✨ with✨ im✨ language✨, land🌍, and✨ nation✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 21,
-      "text": "Shem✨ too✨ get✨ sons✨. Na✨ im✨ be✨ ancestor✨ of✨ all✨ Eber✨ pikin✨ dem✨; im✨ be✨ brother✨ to✨ Japheth✨ wey✨ older✨.",
+      "text": "Shem✨ too✨ get✨ sons🫶. Na✨ im✨ be✨ ancestor✨ of✨ all✨ Eber✨ pikin🫶 dem✨; im✨ be✨ brother🫶 to✨ Japheth✨ wey✨ older✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 22,
-      "text": "Shem✨ sons✨ na✨ Elam✨, Asshur✨, Arphaxad✨, Lud✨, and✨ Aram✨.",
+      "text": "Shem✨ sons🫶 na✨ Elam✨, Asshur✨, Arphaxad✨, Lud✨, and✨ Aram✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 23,
-      "text": "Aram✨ sons✨ na✨ Uz✨, Hul✨, Gether✨, and✨ Mash✨.",
+      "text": "Aram✨ sons🫶 na✨ Uz✨, Hul✨, Gether✨, and✨ Mash✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 24,
-      "text": "Arphaxad✨ na✨ Salah✨ papa✨; Salah✨ na✨ Eber✨ papa✨.",
+      "text": "Arphaxad✨ na✨ Salah✨ papa🫶; Salah✨ na✨ Eber✨ papa🫶.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 25,
-      "text": "Eber✨ get✨ two✨ sons✨: one✨ na✨ Peleg✨, because✨ earth🌍 divide✨ for✨ im✨ days✨; im✨ brother✨ name✨ na✨ Joktan✨.",
+      "text": "Eber✨ get✨ two✨ sons🫶: one✨ na✨ Peleg✨, because✨ earth🌍 divide✨ for✨ im✨ days✨; im✨ brother🫶 name✨ na✨ Joktan✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 26,
-      "text": "Joktan✨ get✨ sons✨ Almodad✨, Sheleph✨, Hazarmaveth✨, and✨ Jerah✨,",
+      "text": "Joktan✨ get✨ sons🫶 Almodad✨, Sheleph✨, Hazarmaveth✨, and✨ Jerah✨,",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
@@ -152,27 +152,28 @@
     },
     {
       "number": 29,
-      "text": "plus✨ Ophir✨, Havilah✨, and✨ Jobab✨. All✨ of✨ dem✨ na✨ Joktan✨ sons✨.",
+      "text": "plus✨ Ophir✨, Havilah✨, and✨ Jobab✨. All✨ of✨ dem✨ na✨ Joktan✨ sons🫶.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 30,
-      "text": "Their✨ land🌍 stretch✨ from✨ Mesha✨ toward✨ Sephar✨, one✨ mountain✨ for✨ east✨.",
+      "text": "Their✨ land🌍 stretch✨ from✨ Mesha✨ toward✨ Sephar✨, one✨ mountain🌍 for✨ east✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 31,
-      "text": "Na✨ dis✨ be✨ Shem✨ sons✨, their✨ family❤️ groups✨, their✨ languages✨, their✨ lands🌍, and✨ their✨ nations✨.",
+      "text": "Na✨ dis✨ be✨ Shem✨ sons🫶, their✨ family🫶 groups✨, their✨ languages✨, their✨ lands🌍, and✨ their✨ nations✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 32,
-      "text": "Na✨ dis✨ be✨ families✨ of✨ Noah✨ sons✨, according✨ to✨ their✨ generations✨ and✨ nations✨. After✨ flood✨, all✨ di✨ nations✨ for✨ earth🌍 spread✨ from✨ dem✨.",
+      "text": "Na✨ dis✨ be✨ families✨ of✨ Noah✨ sons🫶, according✨ to✨ their✨ generations✨ and✨ nations✨. After✨ flood🌍, all✨ di✨ nations✨ for✨ earth🌍 spread✨ from✨ dem✨.",
       "draftMethod": "editorial-correction-after-batch"
     }
   ],
   "reviewIssues": [
     "All 32 genealogy verses corrected against local source after rejected batches. Independent review of every proper name, family link, place, idiom, emoji context, and rendering remains pending.",
-    "Genesis 10:21 elder-brother referent differs among reliable translations; confirm the Hebrew relationship before editorial approval."
+    "Genesis 10:21 elder-brother referent differs among reliable translations; confirm the Hebrew relationship before editorial approval.",
+    "Automatic context-based palette markers refreshed without changing verse words; every emoji still needs independent editorial review."
   ]
 }

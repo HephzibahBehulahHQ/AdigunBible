@@ -54,6 +54,13 @@ class StandaloneVersionTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Repetitive output loop'):
             module['validate_rows'](loop, [14], original, 'pidgin')
 
+    def test_provisional_emojis_follow_core_scripture_context(self):
+        text = module['emojify_draft']('The LORD blessed the family; flood water rose, and fear spread.')
+        self.assertIn('LORD🙏 blessed🙏', text)
+        self.assertIn('family🫶', text)
+        self.assertIn('flood🌍 water🌍', text)
+        self.assertIn('fear😭', text)
+
     def test_local_batch_drafts_multiple_verses_without_approval(self):
         originals = {1: 'God made the sky.', 2: 'Noah entered the ark.'}
         source = {('GEN', 1): originals}

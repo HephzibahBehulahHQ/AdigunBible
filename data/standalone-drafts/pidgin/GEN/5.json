@@ -8,28 +8,28 @@
   "model": "naija-pidgin-4b",
   "provider": "local",
   "reviewStatus": "pending",
-  "emojiMethod": "automatic-pending-review",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
   "verses": [
     {
       "number": 1,
-      "text": "Na✨ dis✨ be✨ the✨ book✨ of✨ Adam’s✨ family❤️ line✨. When✨ God🙏 form✨ humans✨, Him✨ make✨ dem✨ in✨ His✨ own✨ image✨.",
+      "text": "Na✨ dis✨ be✨ the✨ book✨ of✨ Adam’s✨ family🫶 line✨. When✨ God🙏 form✨ humans✨, Him✨ make✨ dem✨ in✨ His✨ own✨ image✨.",
       "draftInput": "reader-mix-glossed",
       "draftInputSha256": "e33e82e0c90928b4cb3145920cb0b513c2074fa37a127d64a7dfd3d5337a12c0"
     },
     {
       "number": 2,
-      "text": "God🙏 make✨ dem✨ male✨ and✨ female✨, bless✨ dem✨, and✨ call✨ dem✨ Adam✨ on✨ the✨ very✨ day✨ wey✨ E✨ create✨ dem✨.",
+      "text": "God🙏 make✨ dem✨ male✨ and✨ female✨, bless🙏 dem✨, and✨ call✨ dem✨ Adam✨ on✨ the✨ very✨ day✨ wey✨ E✨ create✨ dem✨.",
       "draftMethod": "editorial-correction"
     },
     {
       "number": 3,
-      "text": "Adam✨ don✨ birth✨ one✨ son✨ when✨ him✨ be✨ 130✨ years✨ old✨. The✨ child✨ face✨ like✨ am✨ and✨ dey✨ look👀 like✨ am✨. Adam✨ name✨ am✨ Seth✨.",
+      "text": "Adam✨ don✨ birth🫶 one✨ son🫶 when✨ him✨ be✨ 130✨ years✨ old✨. The✨ child🫶 face✨ like✨ am✨ and✨ dey✨ look👀 like✨ am✨. Adam✨ name✨ am✨ Seth✨.",
       "draftInput": "reader-mix-glossed",
       "draftInputSha256": "ae65e0c7e02671697105ec2ed06fe816feacb7af43e1b8f328d97ee8a3e7e517"
     },
     {
       "number": 4,
-      "text": "After✨ Adam✨ become✨ Seth✨ papa✨, e✨ still✨ live✨ 800✨ years✨ and✨ get✨ sons✨ and✨ daughters✨.",
+      "text": "After✨ Adam✨ become✨ Seth✨ papa🫶, e✨ still✨ live✨ 800✨ years✨ and✨ get✨ sons🫶 and✨ daughters🫶.",
       "draftMethod": "genesis-five-template"
     },
     {
@@ -39,12 +39,12 @@
     },
     {
       "number": 6,
-      "text": "Seth✨ live✨ 105✨ years✨ before✨ e✨ become✨ Enos✨ papa✨.",
+      "text": "Seth✨ live✨ 105✨ years✨ before✨ e✨ become✨ Enos✨ papa🫶.",
       "draftMethod": "genesis-five-template"
     },
     {
       "number": 7,
-      "text": "After✨ Seth✨ become✨ Enos✨ papa✨, e✨ still✨ live✨ 807✨ years✨ and✨ get✨ sons✨ and✨ daughters✨.",
+      "text": "After✨ Seth✨ become✨ Enos✨ papa🫶, e✨ still✨ live✨ 807✨ years✨ and✨ get✨ sons🫶 and✨ daughters🫶.",
       "draftMethod": "genesis-five-template"
     },
     {
@@ -54,12 +54,12 @@
     },
     {
       "number": 9,
-      "text": "Enos✨ live✨ 90✨ years✨ before✨ e✨ become✨ Cainan✨ papa✨.",
+      "text": "Enos✨ live✨ 90✨ years✨ before✨ e✨ become✨ Cainan✨ papa🫶.",
       "draftMethod": "genesis-five-template"
     },
     {
       "number": 10,
-      "text": "After✨ Enos✨ become✨ Cainan✨ papa✨, e✨ still✨ live✨ 815✨ years✨ and✨ get✨ sons✨ and✨ daughters✨.",
+      "text": "After✨ Enos✨ become✨ Cainan✨ papa🫶, e✨ still✨ live✨ 815✨ years✨ and✨ get✨ sons🫶 and✨ daughters🫶.",
       "draftMethod": "genesis-five-template"
     },
     {
@@ -69,12 +69,12 @@
     },
     {
       "number": 12,
-      "text": "Cainan✨ live✨ 70✨ years✨ before✨ e✨ become✨ Mahalaleel✨ papa✨.",
+      "text": "Cainan✨ live✨ 70✨ years✨ before✨ e✨ become✨ Mahalaleel✨ papa🫶.",
       "draftMethod": "genesis-five-template"
     },
     {
       "number": 13,
-      "text": "After✨ Cainan✨ become✨ Mahalaleel✨ papa✨, e✨ still✨ live✨ 840✨ years✨ and✨ get✨ sons✨ and✨ daughters✨.",
+      "text": "After✨ Cainan✨ become✨ Mahalaleel✨ papa🫶, e✨ still✨ live✨ 840✨ years✨ and✨ get✨ sons🫶 and✨ daughters🫶.",
       "draftMethod": "genesis-five-template"
     },
     {
@@ -84,12 +84,12 @@
     },
     {
       "number": 15,
-      "text": "Mahalaleel✨ live✨ 65✨ years✨ before✨ e✨ become✨ Jared✨ papa✨.",
+      "text": "Mahalaleel✨ live✨ 65✨ years✨ before✨ e✨ become✨ Jared✨ papa🫶.",
       "draftMethod": "genesis-five-template"
     },
     {
       "number": 16,
-      "text": "After✨ Mahalaleel✨ become✨ Jared✨ papa✨, e✨ still✨ live✨ 830✨ years✨ and✨ get✨ sons✨ and✨ daughters✨.",
+      "text": "After✨ Mahalaleel✨ become✨ Jared✨ papa🫶, e✨ still✨ live✨ 830✨ years✨ and✨ get✨ sons🫶 and✨ daughters🫶.",
       "draftMethod": "genesis-five-template"
     },
     {
@@ -99,12 +99,12 @@
     },
     {
       "number": 18,
-      "text": "Jared✨ live✨ 162✨ years✨ before✨ e✨ become✨ Enoch✨ papa✨.",
+      "text": "Jared✨ live✨ 162✨ years✨ before✨ e✨ become✨ Enoch✨ papa🫶.",
       "draftMethod": "genesis-five-template"
     },
     {
       "number": 19,
-      "text": "After✨ Jared✨ become✨ Enoch✨ papa✨, e✨ still✨ live✨ 800✨ years✨ and✨ get✨ sons✨ and✨ daughters✨.",
+      "text": "After✨ Jared✨ become✨ Enoch✨ papa🫶, e✨ still✨ live✨ 800✨ years✨ and✨ get✨ sons🫶 and✨ daughters🫶.",
       "draftMethod": "genesis-five-template"
     },
     {
@@ -114,12 +114,12 @@
     },
     {
       "number": 21,
-      "text": "Enoch✨ live✨ 65✨ years✨ before✨ e✨ become✨ Methuselah✨ papa✨.",
+      "text": "Enoch✨ live✨ 65✨ years✨ before✨ e✨ become✨ Methuselah✨ papa🫶.",
       "draftMethod": "genesis-five-template"
     },
     {
       "number": 22,
-      "text": "After✨ Enoch✨ become✨ Methuselah✨ papa✨, e✨ still✨ walk✨ with✨ God🙏 for✨ 300✨ years✨ and✨ get✨ sons✨ and✨ daughters✨.",
+      "text": "After✨ Enoch✨ become✨ Methuselah✨ papa🫶, e✨ still✨ walk✨ with✨ God🙏 for✨ 300✨ years✨ and✨ get✨ sons🫶 and✨ daughters🫶.",
       "draftMethod": "genesis-five-template"
     },
     {
@@ -134,12 +134,12 @@
     },
     {
       "number": 25,
-      "text": "Methuselah✨ live✨ 187✨ years✨ before✨ e✨ become✨ Lamech✨ papa✨.",
+      "text": "Methuselah✨ live✨ 187✨ years✨ before✨ e✨ become✨ Lamech✨ papa🫶.",
       "draftMethod": "genesis-five-template"
     },
     {
       "number": 26,
-      "text": "After✨ Methuselah✨ become✨ Lamech✨ papa✨, e✨ still✨ live✨ 782✨ years✨ and✨ get✨ sons✨ and✨ daughters✨.",
+      "text": "After✨ Methuselah✨ become✨ Lamech✨ papa🫶, e✨ still✨ live✨ 782✨ years✨ and✨ get✨ sons🫶 and✨ daughters🫶.",
       "draftMethod": "genesis-five-template"
     },
     {
@@ -149,18 +149,18 @@
     },
     {
       "number": 28,
-      "text": "Lamech✨ live✨ 182✨ years✨ before✨ e✨ get✨ one✨ son✨.",
+      "text": "Lamech✨ live✨ 182✨ years✨ before✨ e✨ get✨ one✨ son🫶.",
       "draftMethod": "genesis-five-template"
     },
     {
       "number": 29,
-      "text": "He✨ call✨ am✨ Noah✨ and✨ tell✨ am✨ say✨, \"Dis✨ boy✨ go✨ comfort✨ us✨ from✨ our✨ work✨ and✨ the✨ hardship✨ we✨ dey✨ face✨ on✨ the✨ land🌍 wey✨ God🙏 curse✨.\"",
+      "text": "He✨ call✨ am✨ Noah✨ and✨ tell✨ am✨ say✨, \"Dis✨ boy✨ go✨ comfort✨ us✨ from✨ our✨ work✨ and✨ the✨ hardship✨ we✨ dey✨ face✨ on✨ the✨ land🌍 wey✨ God🙏 curse😭.\"",
       "draftInput": "reader-mix-glossed",
       "draftInputSha256": "2dbe1d31607125b93beb702f671e57d192254541273d8d3857baf13210931c2b"
     },
     {
       "number": 30,
-      "text": "After✨ Lamech✨ become✨ Noah✨ papa✨, e✨ still✨ live✨ 595✨ years✨ and✨ get✨ sons✨ and✨ daughters✨.",
+      "text": "After✨ Lamech✨ become✨ Noah✨ papa🫶, e✨ still✨ live✨ 595✨ years✨ and✨ get✨ sons🫶 and✨ daughters🫶.",
       "draftMethod": "genesis-five-template"
     },
     {
@@ -170,7 +170,7 @@
     },
     {
       "number": 32,
-      "text": "Noah✨ reach✨ 500✨ years✨ old✨; e✨ become✨ Shem✨, Ham✨, and✨ Japheth✨ papa✨.",
+      "text": "Noah✨ reach✨ 500✨ years✨ old✨; e✨ become✨ Shem✨, Ham✨, and✨ Japheth✨ papa🫶.",
       "draftMethod": "genesis-five-template"
     }
   ],
@@ -200,6 +200,7 @@
     "Verse 31 regenerated by request; review the replacement.",
     "Verse 4 regenerated by request; review the replacement.",
     "Verse 23 regenerated by request; review the replacement.",
-    "Verses 2,24 received a targeted meaning/voice correction; independent full-chapter review remains pending."
+    "Verses 2,24 received a targeted meaning/voice correction; independent full-chapter review remains pending.",
+    "Automatic context-based palette markers refreshed without changing verse words; every emoji still needs independent editorial review."
   ]
 }

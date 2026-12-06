@@ -8,19 +8,20 @@
   "model": "editorial-with-genealogy-templates",
   "provider": "editorial",
   "reviewStatus": "pending",
-  "emojiMethod": "automatic-pending-review",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
   "reviewIssues": [
-    "Genesis 11:11–25 use exact source-pattern genealogy templates; all verses still need independent meaning, speaker, voice, emoji context, and rendering review."
+    "Genesis 11:11–25 use exact source-pattern genealogy templates; all verses still need independent meaning, speaker, voice, emoji context, and rendering review.",
+    "Automatic context-based palette markers refreshed without changing verse words; every emoji still needs independent editorial review."
   ],
   "verses": [
     {
       "number": 1,
-      "text": "Across✨ the✨ whole✨ earth🌍, everyone✨ spoke✨ the✨ same✨ language✨. One✨ set✨ of✨ words✨, everywhere✨.",
+      "text": "Across✨ the✨ whole💯 earth🌍, everyone💯 spoke✨ the✨ same✨ language✨. One✨ set✨ of✨ words✨, everywhere💯.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 2,
-      "text": "As✨ the✨ people✨ moved✨ from✨ the✨ east✨, they✨ found✨ level✨ ground✨ in✨ Shinar✨ and✨ settled✨ there✨.",
+      "text": "As✨ the✨ people✨ moved✨ from✨ the✨ east✨, they✨ found✨ level✨ ground🌍 in✨ Shinar✨ and✨ settled✨ there✨.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
@@ -30,12 +31,12 @@
     },
     {
       "number": 4,
-      "text": "Then✨ they✨ said✨, 'Let's✨ build✨ a✨ city✨ and✨ a✨ tower✨ with✨ its✨ top✨ reaching✨ toward✨ heaven🌍. Let's✨ make✨ a✨ name✨ for✨ ourselves✨ so✨ we✨ won't✨ be✨ scattered✨ across✨ the✨ earth🌍.'",
+      "text": "Then✨ they✨ said✨, 'Let's✨ build✨ a✨ city🌍 and✨ a✨ tower✨ with✨ its✨ top✨ reaching✨ toward✨ heaven🌍. Let's✨ make✨ a✨ name✨ for✨ ourselves✨ so✨ we✨ won't✨ be✨ scattered✨ across✨ the✨ earth🌍.'",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 5,
-      "text": "The✨ LORD🙏 came✨ down✨ to✨ see👀 the✨ city✨ and✨ tower✨ the✨ people✨ had✨ built✨.",
+      "text": "The✨ LORD🙏 came✨ down✨ to✨ see👀 the✨ city🌍 and✨ tower✨ the✨ people✨ had✨ built✨.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
@@ -50,122 +51,122 @@
     },
     {
       "number": 8,
-      "text": "So✨ the✨ LORD🙏 scattered✨ them✨ from✨ that✨ place✨ across✨ the✨ whole✨ earth🌍. The✨ city✨ project✨ stopped✨.",
+      "text": "So✨ the✨ LORD🙏 scattered✨ them✨ from✨ that✨ place✨ across✨ the✨ whole💯 earth🌍. The✨ city🌍 project✨ stopped✨.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 9,
-      "text": "That✨ is✨ how✨ the✨ city✨ got✨ the✨ name✨ Babel✨: the✨ LORD🙏 mixed✨ up✨ the✨ language✨ of✨ the✨ whole✨ earth🌍 there✨ and✨ scattered✨ the✨ people✨ across✨ the✨ earth🌍 from✨ that✨ very✨ place✨.",
+      "text": "That✨ is✨ how✨ the✨ city🌍 got✨ the✨ name✨ Babel✨: the✨ LORD🙏 mixed✨ up✨ the✨ language✨ of✨ the✨ whole💯 earth🌍 there✨ and✨ scattered✨ the✨ people✨ across✨ the✨ earth🌍 from✨ that✨ very✨ place✨.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 10,
-      "text": "Here✨ is✨ Shem's✨ family❤️ line✨: two✨ years✨ after✨ the✨ flood✨, he✨ was✨ one✨ hundred✨ years✨ old✨ when✨ he✨ became✨ Arphaxad's✨ father✨.",
+      "text": "Here✨ is✨ Shem's✨ family🫶 line✨: two✨ years✨ after✨ the✨ flood🌍, he✨ was✨ one✨ hundred✨ years✨ old✨ when✨ he✨ became✨ Arphaxad's✨ father🫶.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 11,
-      "text": "After✨ Arphaxad✨ was✨ born✨, Shem✨ kept✨ living✨ for✨ 500✨ more✨ years✨, with✨ other✨ sons✨ and✨ daughters✨ joining✨ the✨ family❤️.",
+      "text": "After✨ Arphaxad✨ was✨ born🫶, Shem✨ kept✨ living✨ for✨ 500✨ more✨ years✨, with✨ other✨ sons🫶 and✨ daughters🫶 joining✨ the✨ family🫶.",
       "draftMethod": "genesis-eleven-template-pending-review"
     },
     {
       "number": 12,
-      "text": "Arphaxad✨ hit✨ 35✨, and✨ Salah✨ was✨ born✨—his✨ son✨.",
+      "text": "Arphaxad✨ hit✨ 35✨, and✨ Salah✨ was✨ born🫶—his✨ son🫶.",
       "draftMethod": "genesis-eleven-template-pending-review"
     },
     {
       "number": 13,
-      "text": "After✨ Salah✨ was✨ born✨, Arphaxad✨ kept✨ living✨ for✨ 403✨ more✨ years✨, with✨ other✨ sons✨ and✨ daughters✨ joining✨ the✨ family❤️.",
+      "text": "After✨ Salah✨ was✨ born🫶, Arphaxad✨ kept✨ living✨ for✨ 403✨ more✨ years✨, with✨ other✨ sons🫶 and✨ daughters🫶 joining✨ the✨ family🫶.",
       "draftMethod": "genesis-eleven-template-pending-review"
     },
     {
       "number": 14,
-      "text": "Salah✨ hit✨ 30✨, and✨ Eber✨ was✨ born✨—his✨ son✨.",
+      "text": "Salah✨ hit✨ 30✨, and✨ Eber✨ was✨ born🫶—his✨ son🫶.",
       "draftMethod": "genesis-eleven-template-pending-review"
     },
     {
       "number": 15,
-      "text": "After✨ Eber✨ was✨ born✨, Salah✨ kept✨ living✨ for✨ 403✨ more✨ years✨, with✨ other✨ sons✨ and✨ daughters✨ joining✨ the✨ family❤️.",
+      "text": "After✨ Eber✨ was✨ born🫶, Salah✨ kept✨ living✨ for✨ 403✨ more✨ years✨, with✨ other✨ sons🫶 and✨ daughters🫶 joining✨ the✨ family🫶.",
       "draftMethod": "genesis-eleven-template-pending-review"
     },
     {
       "number": 16,
-      "text": "Eber✨ hit✨ 34✨, and✨ Peleg✨ was✨ born✨—his✨ son✨.",
+      "text": "Eber✨ hit✨ 34✨, and✨ Peleg✨ was✨ born🫶—his✨ son🫶.",
       "draftMethod": "genesis-eleven-template-pending-review"
     },
     {
       "number": 17,
-      "text": "After✨ Peleg✨ was✨ born✨, Eber✨ kept✨ living✨ for✨ 430✨ more✨ years✨, with✨ other✨ sons✨ and✨ daughters✨ joining✨ the✨ family❤️.",
+      "text": "After✨ Peleg✨ was✨ born🫶, Eber✨ kept✨ living✨ for✨ 430✨ more✨ years✨, with✨ other✨ sons🫶 and✨ daughters🫶 joining✨ the✨ family🫶.",
       "draftMethod": "genesis-eleven-template-pending-review"
     },
     {
       "number": 18,
-      "text": "Peleg✨ hit✨ 30✨, and✨ Reu✨ was✨ born✨—his✨ son✨.",
+      "text": "Peleg✨ hit✨ 30✨, and✨ Reu✨ was✨ born🫶—his✨ son🫶.",
       "draftMethod": "genesis-eleven-template-pending-review"
     },
     {
       "number": 19,
-      "text": "After✨ Reu✨ was✨ born✨, Peleg✨ kept✨ living✨ for✨ 209✨ more✨ years✨, with✨ other✨ sons✨ and✨ daughters✨ joining✨ the✨ family❤️.",
+      "text": "After✨ Reu✨ was✨ born🫶, Peleg✨ kept✨ living✨ for✨ 209✨ more✨ years✨, with✨ other✨ sons🫶 and✨ daughters🫶 joining✨ the✨ family🫶.",
       "draftMethod": "genesis-eleven-template-pending-review"
     },
     {
       "number": 20,
-      "text": "Reu✨ hit✨ 32✨, and✨ Serug✨ was✨ born✨—his✨ son✨.",
+      "text": "Reu✨ hit✨ 32✨, and✨ Serug✨ was✨ born🫶—his✨ son🫶.",
       "draftMethod": "genesis-eleven-template-pending-review"
     },
     {
       "number": 21,
-      "text": "After✨ Serug✨ was✨ born✨, Reu✨ kept✨ living✨ for✨ 207✨ more✨ years✨, with✨ other✨ sons✨ and✨ daughters✨ joining✨ the✨ family❤️.",
+      "text": "After✨ Serug✨ was✨ born🫶, Reu✨ kept✨ living✨ for✨ 207✨ more✨ years✨, with✨ other✨ sons🫶 and✨ daughters🫶 joining✨ the✨ family🫶.",
       "draftMethod": "genesis-eleven-template-pending-review"
     },
     {
       "number": 22,
-      "text": "Serug✨ hit✨ 30✨, and✨ Nahor✨ was✨ born✨—his✨ son✨.",
+      "text": "Serug✨ hit✨ 30✨, and✨ Nahor✨ was✨ born🫶—his✨ son🫶.",
       "draftMethod": "genesis-eleven-template-pending-review"
     },
     {
       "number": 23,
-      "text": "After✨ Nahor✨ was✨ born✨, Serug✨ kept✨ living✨ for✨ 200✨ more✨ years✨, with✨ other✨ sons✨ and✨ daughters✨ joining✨ the✨ family❤️.",
+      "text": "After✨ Nahor✨ was✨ born🫶, Serug✨ kept✨ living✨ for✨ 200✨ more✨ years✨, with✨ other✨ sons🫶 and✨ daughters🫶 joining✨ the✨ family🫶.",
       "draftMethod": "genesis-eleven-template-pending-review"
     },
     {
       "number": 24,
-      "text": "Nahor✨ hit✨ 29✨, and✨ Terah✨ was✨ born✨—his✨ son✨.",
+      "text": "Nahor✨ hit✨ 29✨, and✨ Terah✨ was✨ born🫶—his✨ son🫶.",
       "draftMethod": "genesis-eleven-template-pending-review"
     },
     {
       "number": 25,
-      "text": "After✨ Terah✨ was✨ born✨, Nahor✨ kept✨ living✨ for✨ 119✨ more✨ years✨, with✨ other✨ sons✨ and✨ daughters✨ joining✨ the✨ family❤️.",
+      "text": "After✨ Terah✨ was✨ born🫶, Nahor✨ kept✨ living✨ for✨ 119✨ more✨ years✨, with✨ other✨ sons🫶 and✨ daughters🫶 joining✨ the✨ family🫶.",
       "draftMethod": "genesis-eleven-template-pending-review"
     },
     {
       "number": 26,
-      "text": "Terah✨ was✨ seventy✨ when✨ he✨ became✨ father✨ to✨ Abram✨, Nahor✨, and✨ Haran✨.",
+      "text": "Terah✨ was✨ seventy✨ when✨ he✨ became✨ father🫶 to✨ Abram✨, Nahor✨, and✨ Haran✨.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 27,
-      "text": "Here✨ comes✨ Terah's✨ branch✨: Abram✨, Nahor✨, and✨ Haran✨ were✨ his✨ sons✨, and✨ Haran✨ became✨ Lot's✨ father✨.",
+      "text": "Here✨ comes✨ Terah's✨ branch✨: Abram✨, Nahor✨, and✨ Haran✨ were✨ his✨ sons🫶, and✨ Haran✨ became✨ Lot's✨ father🫶.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 28,
-      "text": "Haran✨ died😭 while✨ his✨ father✨ Terah✨ was✨ still✨ alive✨, back✨ in✨ his✨ birthplace✨, Ur✨ of✨ the✨ Chaldees✨.",
+      "text": "Haran✨ died😭 while✨ his✨ father🫶 Terah✨ was✨ still✨ alive✨, back✨ in✨ his✨ birthplace✨, Ur✨ of✨ the✨ Chaldees✨.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 29,
-      "text": "Abram✨ and✨ Nahor✨ married✨. Abram's✨ wife✨ was✨ Sarai✨; Nahor's✨ wife✨ was✨ Milcah✨, daughter✨ of✨ Haran✨. Haran✨ was✨ father✨ to✨ Milcah✨ and✨ Iscah✨.",
+      "text": "Abram✨ and✨ Nahor✨ married✨. Abram's✨ wife🫶 was✨ Sarai✨; Nahor's✨ wife🫶 was✨ Milcah✨, daughter🫶 of✨ Haran✨. Haran✨ was✨ father🫶 to✨ Milcah✨ and✨ Iscah✨.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 30,
-      "text": "Sarai✨ could✨ not✨ bear✨ children✨. She✨ had✨ none✨.",
+      "text": "Sarai✨ could✨ not✨ bear✨ children🫶. She✨ had✨ none✨.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 31,
-      "text": "Terah✨ took✨ his✨ son✨ Abram✨, his✨ grandson✨ Lot✨, Haran's✨ son✨, and✨ Sarai✨, his✨ daughter-in-law✨ and✨ Abram's✨ wife✨. They✨ left✨ Ur✨ of✨ the✨ Chaldees✨ for✨ Canaan✨, but✨ settled✨ in✨ Haran✨ when✨ they✨ got✨ there✨.",
+      "text": "Terah✨ took✨ his✨ son🫶 Abram✨, his✨ grandson✨ Lot✨, Haran's✨ son🫶, and✨ Sarai✨, his✨ daughter-in-law🫶 and✨ Abram's✨ wife🫶. They✨ left✨ Ur✨ of✨ the✨ Chaldees✨ for✨ Canaan✨, but✨ settled✨ in✨ Haran✨ when✨ they✨ got✨ there✨.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {

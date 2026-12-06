@@ -8,61 +8,61 @@
   "model": "naija-pidgin-4b",
   "provider": "local",
   "reviewStatus": "pending",
-  "emojiMethod": "automatic-pending-review",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
   "verses": [
     {
       "number": 1,
-      "text": "Na✨ the✨ LORD🙏 tell✨ Noah✨, 'Enter✨ the✨ ark✨ with✨ everybody✨ for✨ your✨ house✨, because✨ na✨ you✨ I✨ see👀 say✨ dey✨ do✨ wetin✨ right✨ before✨ me✨ for✨ this✨ generation✨.'",
+      "text": "Na✨ the✨ LORD🙏 tell✨ Noah✨, 'Enter✨ the✨ ark🌍 with✨ everybody💯 for✨ your✨ house✨, because✨ na✨ you✨ I✨ see👀 say✨ dey✨ do✨ wetin✨ right✨ before✨ me✨ for✨ this✨ generation✨.'",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 2,
-      "text": "For✨ every✨ clean✨ animal✨, carry✨ seven✨, male✨ and✨ female✨; for✨ animal✨ wey✨ no✨ clean✨, carry✨ two✨, male✨ and✨ female✨.",
+      "text": "For✨ every💯 clean✨ animal✨, carry✨ seven✨, male✨ and✨ female✨; for✨ animal✨ wey✨ no✨ clean✨, carry✨ two✨, male✨ and✨ female✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 3,
-      "text": "Birds✨ for✨ sky🌍 too✨, carry✨ seven✨ of✨ each✨ kind✨, male✨ and✨ female✨, so✨ their✨ kind✨ go✨ survive✨ everywhere✨ for✨ earth🌍.",
+      "text": "Birds✨ for✨ sky🌍 too✨, carry✨ seven✨ of✨ each✨ kind✨, male✨ and✨ female✨, so✨ their✨ kind✨ go✨ survive✨ everywhere💯 for✨ earth🌍.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 4,
-      "text": "Seven✨ more✨ days✨ remain✨; after✨ dat✨, I✨ go✨ make✨ rain✨ fall✨ for✨ earth🌍 forty✨ days✨ and✨ forty✨ nights✨. Every✨ living✨ thing✨ wey✨ I✨ make✨, I✨ go✨ wipe✨ am✨ comot✨ for✨ face✨ of✨ earth🌍.",
+      "text": "Seven✨ more✨ days✨ remain✨; after✨ dat✨, I✨ go✨ make✨ rain✨ fall✨ for✨ earth🌍 forty✨ days✨ and✨ forty✨ nights✨. Every💯 living✨ thing✨ wey✨ I✨ make✨, I✨ go✨ wipe✨ am✨ comot✨ for✨ face✨ of✨ earth🌍.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 5,
-      "text": "Noah✨ do✨ every✨ single✨ thing✨ wey✨ the✨ LORD🙏 tell✨ am✨ to✨ do✨.",
+      "text": "Noah✨ do✨ every💯 single✨ thing✨ wey✨ the✨ LORD🙏 tell✨ am✨ to✨ do✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 6,
-      "text": "Noah✨ don✨ reach✨ six✨ hundred✨ years✨ when✨ flood✨ water🌍 come✨ upon✨ earth🌍.",
+      "text": "Noah✨ don✨ reach✨ six✨ hundred✨ years✨ when✨ flood🌍 water🌍 come✨ upon✨ earth🌍.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 7,
-      "text": "As✨ flood✨ water🌍 dey✨ come✨, Noah✨ enter✨ ark✨ with✨ im✨ sons✨, im✨ wife✨, and✨ im✨ sons✨' wives✨.",
+      "text": "As✨ flood🌍 water🌍 dey✨ come✨, Noah✨ enter✨ ark🌍 with✨ im✨ sons🫶, im✨ wife🫶, and✨ im✨ sons🫶' wives✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 8,
-      "text": "Clean✨ animals✨, animals✨ wey✨ no✨ clean✨, birds✨, and✨ every✨ creature✨ wey✨ dey✨ crawl✨ for✨ ground✨,",
+      "text": "Clean✨ animals✨, animals✨ wey✨ no✨ clean✨, birds✨, and✨ every💯 creature✨ wey✨ dey✨ crawl✨ for✨ ground🌍,",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 9,
-      "text": "dem✨ enter✨ ark✨ go✨ meet✨ Noah✨ two✨ by✨ two✨, male✨ and✨ female✨, just✨ as✨ God🙏 tell✨ Noah✨.",
+      "text": "dem✨ enter✨ ark🌍 go✨ meet✨ Noah✨ two✨ by✨ two✨, male✨ and✨ female✨, just✨ as✨ God🙏 tell✨ Noah✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 10,
-      "text": "When✨ seven✨ days✨ pass✨, flood✨ water🌍 begin✨ cover✨ earth🌍.",
+      "text": "When✨ seven✨ days✨ pass✨, flood🌍 water🌍 begin✨ cover✨ earth🌍.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 11,
-      "text": "Na✨ Noah✨ six-hundredth✨ year✨, second✨ month✨, day✨ seventeen✨: dat✨ same✨ day✨, springs✨ from✨ the✨ great✨ deep✨ burst✨ open✨, and✨ heaven🌍 open✨ like✨ windows✨.",
+      "text": "Na✨ Noah✨ six-hundredth✨ year✨, second✨ month✨, day✨ seventeen✨: dat✨ same✨ day✨, springs✨ from✨ the✨ great💯 deep✨ burst✨ open✨, and✨ heaven🌍 open✨ like✨ windows✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
@@ -72,66 +72,67 @@
     },
     {
       "number": 13,
-      "text": "Na✨ dat✨ very✨ day✨ Noah✨ enter✨ ark✨ with✨ im✨ sons✨ Shem✨, Ham✨, and✨ Japheth✨, im✨ wife✨, plus✨ all✨ three✨ wives✨ of✨ im✨ sons✨.",
+      "text": "Na✨ dat✨ very✨ day✨ Noah✨ enter✨ ark🌍 with✨ im✨ sons🫶 Shem✨, Ham✨, and✨ Japheth✨, im✨ wife🫶, plus✨ all✨ three✨ wives✨ of✨ im✨ sons🫶.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 14,
-      "text": "All✨ dem✨ join✨: wild✨ animals✨ by✨ their✨ kinds✨, cattle✨ by✨ their✨ kinds✨, every✨ crawling✨ creature✨ by✨ im✨ kind✨, and✨ every✨ kind✨ of✨ bird✨.",
+      "text": "All✨ dem✨ join✨: wild✨ animals✨ by✨ their✨ kinds✨, cattle✨ by✨ their✨ kinds✨, every💯 crawling✨ creature✨ by✨ im✨ kind✨, and✨ every💯 kind✨ of✨ bird✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 15,
-      "text": "Every✨ creature✨ wey✨ carry✨ breath🕊️ of✨ life✨ enter✨ ark✨ go✨ meet✨ Noah✨, two✨ by✨ two✨.",
+      "text": "Every💯 creature✨ wey✨ carry✨ breath🕊️ of✨ life✨ enter✨ ark🌍 go✨ meet✨ Noah✨, two✨ by✨ two✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 16,
-      "text": "Male✨ and✨ female✨ of✨ every✨ living✨ kind✨ enter✨, just✨ as✨ God🙏 tell✨ Noah✨. Na✨ the✨ LORD🙏 himself✨ shut✨ Noah✨ inside✨.",
+      "text": "Male✨ and✨ female✨ of✨ every💯 living✨ kind✨ enter✨, just✨ as✨ God🙏 tell✨ Noah✨. Na✨ the✨ LORD🙏 himself✨ shut✨ Noah✨ inside✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 17,
-      "text": "Flood✨ last✨ forty✨ days✨ for✨ earth🌍; water🌍 rise✨ plenty✨, lift✨ ark✨ up✨ till✨ e✨ float✨ above✨ ground✨.",
+      "text": "Flood🌍 last✨ forty✨ days✨ for✨ earth🌍; water🌍 rise✨ plenty💯, lift✨ ark🌍 up✨ till✨ e✨ float✨ above✨ ground🌍.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 18,
-      "text": "Water🌍 keep✨ rising✨ and✨ spreading✨ plenty✨ for✨ earth🌍, while✨ ark✨ dey✨ float✨ on✨ top✨ the✨ water🌍.",
+      "text": "Water🌍 keep✨ rising✨ and✨ spreading✨ plenty💯 for✨ earth🌍, while✨ ark🌍 dey✨ float✨ on✨ top✨ the✨ water🌍.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 19,
-      "text": "Flood✨ water🌍 rise✨ so✨ high✨ for✨ everywhere✨ under✨ sky🌍, e✨ cover✨ every✨ high✨ hill✨.",
+      "text": "Flood🌍 water🌍 rise✨ so✨ high✨ for✨ everywhere💯 under✨ sky🌍, e✨ cover✨ every💯 high✨ hill✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 20,
-      "text": "Water🌍 rise✨ fifteen✨ cubits✨ higher✨ still✨, till✨ even✨ mountains✨ dey✨ under✨ am✨.",
+      "text": "Water🌍 rise✨ fifteen✨ cubits✨ higher✨ still✨, till✨ even✨ mountains🌍 dey✨ under✨ am✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 21,
-      "text": "Every✨ creature✨ wey✨ dey✨ move✨ for✨ land🌍 die😭: birds✨, cattle✨, wild✨ animals✨, crawling✨ things✨, and✨ every✨ human✨ being✨.",
+      "text": "Every💯 creature✨ wey✨ dey✨ move✨ for✨ land🌍 die😭: birds✨, cattle✨, wild✨ animals✨, crawling✨ things✨, and✨ every💯 human✨ being✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 22,
-      "text": "Everything✨ wey✨ live✨ for✨ dry✨ land🌍 and✨ get✨ breath🕊️ for✨ nostrils✨ die😭.",
+      "text": "Everything💯 wey✨ live✨ for✨ dry✨ land🌍 and✨ get✨ breath🕊️ for✨ nostrils✨ die😭.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 23,
-      "text": "Every✨ living✨ thing✨ for✨ face✨ of✨ ground✨ perish✨: human✨ beings✨, cattle✨, crawling✨ creatures✨, and✨ birds✨ for✨ sky🌍. Dem✨ all✨ comot✨ from✨ earth🌍; na✨ only✨ Noah✨ and✨ di✨ people✨ wey✨ dey✨ with✨ am✨ inside✨ ark✨ survive✨.",
+      "text": "Every💯 living✨ thing✨ for✨ face✨ of✨ ground🌍 perish✨: human✨ beings✨, cattle✨, crawling✨ creatures✨, and✨ birds✨ for✨ sky🌍. Dem✨ all✨ comot✨ from✨ earth🌍; na✨ only✨ Noah✨ and✨ di✨ people✨ wey✨ dey✨ with✨ am✨ inside✨ ark🌍 survive✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 24,
-      "text": "For✨ one✨ hundred✨ and✨ fifty✨ days✨, flood✨ water🌍 still✨ dey✨ high✨ all✨ over✨ earth🌍.",
+      "text": "For✨ one✨ hundred✨ and✨ fifty✨ days✨, flood🌍 water🌍 still✨ dey✨ high✨ all✨ over✨ earth🌍.",
       "draftMethod": "editorial-correction-after-batch"
     }
   ],
   "reviewIssues": [
-    "All 24 batch drafts were corrected against the source for changed numbers, wrong participants, borrowed neighboring claims, and formal English. Independent idiom, meaning, emoji context, and rendering review remains pending."
+    "All 24 batch drafts were corrected against the source for changed numbers, wrong participants, borrowed neighboring claims, and formal English. Independent idiom, meaning, emoji context, and rendering review remains pending.",
+    "Automatic context-based palette markers refreshed without changing verse words; every emoji still needs independent editorial review."
   ]
 }

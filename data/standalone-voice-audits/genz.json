@@ -27,7 +27,7 @@
     "formalSourceRecall": 0.978
   },
   "threshold": 0,
-  "draftVerses": 319,
+  "draftVerses": 337,
   "formalLikeFlags": [
     {
       "book": "GEN",
@@ -41,14 +41,14 @@
       "chapter": 11,
       "verse": 30,
       "score": -0.578,
-      "draftSha256": "ff41232f788a1e98a4982027c6c2366dbabd443fc660b070970972374566392e"
+      "draftSha256": "38d962f152698e1b6ec03c45acbd1154b23d1a1546b33626bde351a844e361f3"
     },
     {
       "book": "GEN",
       "chapter": 2,
       "verse": 8,
       "score": -0.0727,
-      "draftSha256": "d561349b6b70e4a4beb1abd57ae8deb0e52e0f25e52bfa2fe3ae9e397d095128"
+      "draftSha256": "2fd3683f44ab72c97b4b40f6265c4b94e0c3e03e15be9a55ff2349261665e92f"
     },
     {
       "book": "GEN",
@@ -83,7 +83,7 @@
       "chapter": 2,
       "verse": 25,
       "score": -0.1691,
-      "draftSha256": "c4e5be6ea09b8809ba9d9909f3688844176b8999170bfe49b19c9968436793a9"
+      "draftSha256": "21a12bb260e881cbbdb4caecd815bb1dafd439d768a547367e37a118000c33c5"
     },
     {
       "book": "GEN",
@@ -97,28 +97,28 @@
       "chapter": 3,
       "verse": 8,
       "score": -0.0379,
-      "draftSha256": "55db75d9fb2b2b0ba0964106409b33f657b4d04f7836f4e4c9d899c6f83b0881"
+      "draftSha256": "f6a8bd2b8dadd5ca69627cd67935f0cee49faa6e116396254ed5769b30e3bdc7"
     },
     {
       "book": "GEN",
       "chapter": 3,
       "verse": 23,
       "score": -0.0239,
-      "draftSha256": "efabb1ba4de04d288d950230fca229efa33b5845c04d363b8f6602d6af0f057b"
+      "draftSha256": "77581303f7d05183b98946fbc458fd11820a90001f2abb4ef346b114b53fac6c"
     },
     {
       "book": "GEN",
       "chapter": 4,
       "verse": 21,
       "score": -0.0481,
-      "draftSha256": "07356170ea2eb9882db900aced06dc241a7bd6c1cb98445ffef6418d48ecb998"
+      "draftSha256": "a9a029c9e50e57f835169a79625b3419f2f6344899a8bff1758eb14c72e79871"
     },
     {
       "book": "GEN",
       "chapter": 4,
       "verse": 23,
       "score": -0.1125,
-      "draftSha256": "b56cb0425f69bdebc445a2cde3b11c8a55b8af0bd7f63810c541b44ebd45e412"
+      "draftSha256": "e003fb3e1818af05f5897d774bcea9bcafd41fa26b7ea3294a45668c306ddeb9"
     }
   ],
   "note": "The separate AI Bible supplies style examples only. A positive score never approves original wording, meaning, or emoji choices."

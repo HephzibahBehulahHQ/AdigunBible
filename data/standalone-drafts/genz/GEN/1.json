@@ -8,11 +8,12 @@
   "model": "qwen3-8b",
   "provider": "local",
   "reviewStatus": "pending",
-  "emojiMethod": "automatic-pending-review",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
   "reviewIssues": [
     "Verse 4 omits God's judgment that the light was good and adds that God lit the light.",
     "Verses 1 and 2 need review for accurate meaning and a full Gen Z voice; these are sampled issues, not an exhaustive review.",
-    "Source comparison corrected meaning, speaker, code-switch, or voice issues in verses 1,2,4,5,7,8,9,10,12,13,24,27,31; independent full-chapter review remains pending."
+    "Source comparison corrected meaning, speaker, code-switch, or voice issues in verses 1,2,4,5,7,8,9,10,12,13,24,27,31; independent full-chapter review remains pending.",
+    "Automatic context-based palette markers refreshed without changing verse words; every emoji still needs independent editorial review."
   ],
   "verses": [
     {
@@ -91,7 +92,7 @@
     },
     {
       "number": 17,
-      "text": "And✨ God🙏 put✨ those✨ lights🔥 in✨ the✨ sky🌍 to✨ shine✨ bright✨ over✨ the✨ earth🌍, giving✨ light🔥 to✨ the✨ world✨."
+      "text": "And✨ God🙏 put✨ those✨ lights🔥 in✨ the✨ sky🌍 to✨ shine✨ bright✨ over✨ the✨ earth🌍, giving✨ light🔥 to✨ the✨ world🌍."
     },
     {
       "number": 18,
@@ -107,11 +108,11 @@
     },
     {
       "number": 21,
-      "text": "God🙏 made✨ big✨ sea🌍 creatures✨ and✨ all✨ the✨ living✨ things✨ in✨ the✨ water🌍, each✨ in✨ their✨ own✨ category✨. He✨ made✨ every✨ kind✨ of✨ flying✨ bird✨ too✨. God🙏 checked✨ it✨ out✨, and✨ it✨ was✨ good✨."
+      "text": "God🙏 made✨ big✨ sea🌍 creatures✨ and✨ all✨ the✨ living✨ things✨ in✨ the✨ water🌍, each✨ in✨ their✨ own✨ category✨. He✨ made✨ every💯 kind✨ of✨ flying✨ bird✨ too✨. God🙏 checked✨ it✨ out✨, and✨ it✨ was✨ good✨."
     },
     {
       "number": 22,
-      "text": "And✨ God🙏 blessed✨ them✨, saying✨, “Be✨ fruitful✨, multiply✨, fill✨ the✨ seas🌍 with✨ life✨, and✨ let✨ birds✨ spread✨ and✨ multiply✨ across✨ the✨ Earth🌍.”"
+      "text": "And✨ God🙏 blessed🙏 them✨, saying✨, “Be✨ fruitful✨, multiply✨, fill✨ the✨ seas🌍 with✨ life✨, and✨ let✨ birds✨ spread✨ and✨ multiply✨ across✨ the✨ Earth🌍.”"
     },
     {
       "number": 23,
@@ -124,11 +125,11 @@
     },
     {
       "number": 25,
-      "text": "And✨ God🙏 made✨ every✨ kind✨ of✨ wild✨ animal✨, every✨ kind✨ of✨ livestock✨, and✨ every✨ kind✨ of✨ creature✨ that✨ crawls✨ on✨ the✨ ground✨. He✨ looked👀 at✨ it✨ all✨ and✨ saw✨ it✨ was✨ good✨."
+      "text": "And✨ God🙏 made✨ every💯 kind✨ of✨ wild✨ animal✨, every💯 kind✨ of✨ livestock🌍, and✨ every💯 kind✨ of✨ creature✨ that✨ crawls✨ on✨ the✨ ground🌍. He✨ looked👀 at✨ it✨ all✨ and✨ saw✨ it✨ was✨ good✨."
     },
     {
       "number": 26,
-      "text": "And✨ God🙏 said✨, “Let’s✨ make✨ humans✨ in✨ Our✨ image✨, in✨ Our✨ likeness✨. They’ll✨ rule✨ over✨ the✨ fish✨ of✨ the✨ sea🌍, the✨ birds✨ of✨ the✨ air✨, the✨ cattle✨, the✨ whole✨ earth🌍, and✨ every✨ creeping✨ thing✨ that✨ crawls✨ on✨ the✨ earth🌍.”"
+      "text": "And✨ God🙏 said✨, “Let’s✨ make✨ humans✨ in✨ Our✨ image✨, in✨ Our✨ likeness✨. They’ll✨ rule✨ over✨ the✨ fish✨ of✨ the✨ sea🌍, the✨ birds✨ of✨ the✨ air✨, the✨ cattle✨, the✨ whole💯 earth🌍, and✨ every💯 creeping✨ thing✨ that✨ crawls✨ on✨ the✨ earth🌍.”"
     },
     {
       "number": 27,
@@ -137,19 +138,19 @@
     },
     {
       "number": 28,
-      "text": "God🙏 blessed✨ them✨ and✨ said✨, “Be✨ fruitful✨, multiply✨, fill✨ the✨ Earth🌍, and✨ take✨ charge✨. Rule✨ over✨ the✨ fish✨ in✨ the✨ sea🌍, the✨ birds✨ in✨ the✨ sky🌍, and✨ every✨ living✨ thing✨ that✨ moves✨ on✨ the✨ ground✨.”"
+      "text": "God🙏 blessed🙏 them✨ and✨ said✨, “Be✨ fruitful✨, multiply✨, fill✨ the✨ Earth🌍, and✨ take✨ charge✨. Rule✨ over✨ the✨ fish✨ in✨ the✨ sea🌍, the✨ birds✨ in✨ the✨ sky🌍, and✨ every💯 living✨ thing✨ that✨ moves✨ on✨ the✨ ground🌍.”"
     },
     {
       "number": 29,
-      "text": "And✨ God🙏 said✨, \"Look👀, I’m✨ giving✨ you✨ every✨ plant✨ on✨ Earth🌍 that✨ makes✨ seeds👀 and✨ every✨ tree✨ that✨ grows✨ fruit✨ with✨ its✨ own✨ seed👀 inside✨. That’s✨ your✨ food✨.\""
+      "text": "And✨ God🙏 said✨, \"Look👀, I’m✨ giving✨ you✨ every💯 plant✨ on✨ Earth🌍 that✨ makes✨ seeds👀 and✨ every💯 tree✨ that✨ grows✨ fruit✨ with✨ its✨ own✨ seed👀 inside✨. That’s✨ your✨ food✨.\""
     },
     {
       "number": 30,
-      "text": "I’m✨ giving✨ every✨ wild✨ animal✨, every✨ bird✨ in✨ the✨ sky🌍, and✨ every✨ creature✨ crawling✨ on✨ the✨ ground✨ that✨ breathes🕊️ life✨—green✨ plants✨ to✨ eat✨ as✨ food✨. And✨ it✨ was✨ so✨."
+      "text": "I’m✨ giving✨ every💯 wild✨ animal✨, every💯 bird✨ in✨ the✨ sky🌍, and✨ every💯 creature✨ crawling✨ on✨ the✨ ground🌍 that✨ breathes🕊️ life✨—green✨ plants✨ to✨ eat✨ as✨ food✨. And✨ it✨ was✨ so✨."
     },
     {
       "number": 31,
-      "text": "God🙏 looked👀 over✨ everything✨ He✨ had✨ made✨, and✨ there✨ it✨ was✨: very✨ good✨. Evening✨ passed✨, morning✨ arrived✨—day✨ six✨.",
+      "text": "God🙏 looked👀 over✨ everything💯 He✨ had✨ made✨, and✨ there✨ it✨ was✨: very✨ good✨. Evening✨ passed✨, morning✨ arrived✨—day✨ six✨.",
       "draftMethod": "editorial-correction"
     }
   ]

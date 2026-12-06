@@ -8,16 +8,16 @@
   "model": "qwen3-8b",
   "provider": "local",
   "reviewStatus": "pending",
-  "emojiMethod": "automatic-pending-review",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
   "verses": [
     {
       "number": 1,
-      "text": "Then✨ the✨ LORD🙏 spoke✨ to✨ Noah✨: 'Bring✨ your✨ whole✨ household✨ into✨ the✨ ark✨. In✨ this✨ generation✨, I've✨ seen👀 you✨ living✨ right✨ before✨ me✨.'",
+      "text": "Then✨ the✨ LORD🙏 spoke✨ to✨ Noah✨: 'Bring✨ your✨ whole💯 household✨ into✨ the✨ ark🌍. In✨ this✨ generation✨, I've✨ seen👀 you✨ living✨ right✨ before✨ me✨.'",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 2,
-      "text": "From✨ every✨ clean✨ animal✨, take✨ seven✨, male✨ and✨ female✨; from✨ every✨ unclean✨ kind✨, take✨ two✨, male✨ and✨ female✨.",
+      "text": "From✨ every💯 clean✨ animal✨, take✨ seven✨, male✨ and✨ female✨; from✨ every💯 unclean✨ kind✨, take✨ two✨, male✨ and✨ female✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
@@ -27,42 +27,42 @@
     },
     {
       "number": 4,
-      "text": "Seven✨ more✨ days✨. Then✨ I'll✨ make✨ it✨ rain✨ on✨ the✨ earth🌍 for✨ forty✨ days✨ and✨ forty✨ nights✨. Every✨ living✨ thing✨ I've✨ made✨, I'll✨ wipe✨ off✨ the✨ face✨ of✨ the✨ earth🌍.",
+      "text": "Seven✨ more✨ days✨. Then✨ I'll✨ make✨ it✨ rain✨ on✨ the✨ earth🌍 for✨ forty✨ days✨ and✨ forty✨ nights✨. Every💯 living✨ thing✨ I've✨ made✨, I'll✨ wipe✨ off✨ the✨ face✨ of✨ the✨ earth🌍.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 5,
-      "text": "Noah✨ carried✨ out✨ every✨ command✨ the✨ LORD🙏 gave✨ him✨. Every✨ single✨ one✨.",
+      "text": "Noah✨ carried✨ out✨ every💯 command✨ the✨ LORD🙏 gave✨ him✨. Every💯 single✨ one✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 6,
-      "text": "Noah✨ was✨ six✨ hundred✨ years✨ old✨ when✨ the✨ floodwaters✨ hit✨ the✨ earth🌍.",
+      "text": "Noah✨ was✨ six✨ hundred✨ years✨ old✨ when✨ the✨ floodwaters🌍 hit✨ the✨ earth🌍.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 7,
-      "text": "The✨ floodwaters✨ were✨ coming✨. Noah✨ went✨ into✨ the✨ ark✨ with✨ his✨ sons✨, his✨ wife✨, and✨ his✨ sons✨' wives✨.",
+      "text": "The✨ floodwaters🌍 were✨ coming✨. Noah✨ went✨ into✨ the✨ ark🌍 with✨ his✨ sons🫶, his✨ wife🫶, and✨ his✨ sons🫶' wives✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 8,
-      "text": "Clean✨ animals✨, unclean✨ animals✨, birds✨, and✨ every✨ ground-crawling✨ creature✨—",
+      "text": "Clean✨ animals✨, unclean✨ animals✨, birds✨, and✨ every💯 ground-crawling🌍 creature✨—",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 9,
-      "text": "they✨ came✨ to✨ Noah✨ in✨ the✨ ark✨ two✨ by✨ two✨, male✨ and✨ female✨, exactly✨ as✨ God🙏 had✨ commanded✨ Noah✨.",
+      "text": "they✨ came✨ to✨ Noah✨ in✨ the✨ ark🌍 two✨ by✨ two✨, male✨ and✨ female✨, exactly✨ as✨ God🙏 had✨ commanded✨ Noah✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 10,
-      "text": "Seven✨ days✨ passed✨. Then✨ floodwater✨ swept✨ across✨ the✨ earth🌍.",
+      "text": "Seven✨ days✨ passed✨. Then✨ floodwater🌍 swept✨ across✨ the✨ earth🌍.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 11,
-      "text": "In✨ Noah's✨ six-hundredth✨ year✨, on✨ day✨ seventeen✨ of✨ month✨ two✨, the✨ great✨ deep's✨ springs✨ burst✨ open✨. Heaven's🌍 windows✨ opened✨ too✨.",
+      "text": "In✨ Noah's✨ six-hundredth✨ year✨, on✨ day✨ seventeen✨ of✨ month✨ two✨, the✨ great💯 deep's✨ springs✨ burst✨ open✨. Heaven's🌍 windows✨ opened✨ too✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
@@ -72,17 +72,17 @@
     },
     {
       "number": 13,
-      "text": "That✨ same✨ day✨, Noah✨ stepped✨ into✨ the✨ ark✨. His✨ sons✨ Shem✨, Ham✨, and✨ Japheth✨ went✨ with✨ him✨, along✨ with✨ Noah's✨ wife✨ and✨ all✨ three✨ of✨ his✨ sons✨' wives✨.",
+      "text": "That✨ same✨ day✨, Noah✨ stepped✨ into✨ the✨ ark🌍. His✨ sons🫶 Shem✨, Ham✨, and✨ Japheth✨ went✨ with✨ him✨, along✨ with✨ Noah's✨ wife🫶 and✨ all✨ three✨ of✨ his✨ sons🫶' wives✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 14,
-      "text": "They✨ went✨ in✨ together✨ with✨ wild✨ animals✨ of✨ every✨ kind✨, cattle✨ of✨ every✨ kind✨, every✨ ground-crawling✨ creature✨ by✨ its✨ kind✨, and✨ birds✨ of✨ every✨ kind✨.",
+      "text": "They✨ went✨ in✨ together✨ with✨ wild✨ animals✨ of✨ every💯 kind✨, cattle✨ of✨ every💯 kind✨, every💯 ground-crawling🌍 creature✨ by✨ its✨ kind✨, and✨ birds✨ of✨ every💯 kind✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 15,
-      "text": "Two✨ by✨ two✨, every✨ creature✨ with✨ life's✨ breath🕊️ came✨ into✨ the✨ ark✨ with✨ Noah✨.",
+      "text": "Two✨ by✨ two✨, every💯 creature✨ with✨ life's✨ breath🕊️ came✨ into✨ the✨ ark🌍 with✨ Noah✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
@@ -92,27 +92,27 @@
     },
     {
       "number": 17,
-      "text": "For✨ forty✨ days✨, floodwater✨ kept✨ rising✨ across✨ the✨ earth🌍. It✨ lifted✨ the✨ ark✨ until✨ it✨ rose✨ clear✨ above✨ the✨ ground✨.",
+      "text": "For✨ forty✨ days✨, floodwater🌍 kept✨ rising✨ across✨ the✨ earth🌍. It✨ lifted✨ the✨ ark🌍 until✨ it✨ rose✨ clear✨ above✨ the✨ ground🌍.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 18,
-      "text": "The✨ water🌍 surged✨ higher✨ and✨ higher✨, spreading✨ over✨ the✨ earth🌍. The✨ ark✨ floated✨ across✨ its✨ surface✨.",
+      "text": "The✨ water🌍 surged✨ higher✨ and✨ higher✨, spreading✨ over✨ the✨ earth🌍. The✨ ark🌍 floated✨ across✨ its✨ surface✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 19,
-      "text": "The✨ water🌍 climbed✨ until✨ every✨ high✨ hill✨ beneath✨ the✨ sky🌍 disappeared✨ under✨ it✨.",
+      "text": "The✨ water🌍 climbed✨ until✨ every💯 high✨ hill✨ beneath✨ the✨ sky🌍 disappeared✨ under✨ it✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 20,
-      "text": "The✨ water🌍 rose✨ fifteen✨ cubits✨ higher✨, covering✨ even✨ the✨ mountains✨.",
+      "text": "The✨ water🌍 rose✨ fifteen✨ cubits✨ higher✨, covering✨ even✨ the✨ mountains🌍.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 21,
-      "text": "Death😭 reached✨ every✨ living✨ thing✨ that✨ moved✨ on✨ land🌍: birds✨, cattle✨, wild✨ animals✨, ground-crawling✨ creatures✨, and✨ every✨ human✨ being✨.",
+      "text": "Death😭 reached✨ every💯 living✨ thing✨ that✨ moved✨ on✨ land🌍: birds✨, cattle✨, wild✨ animals✨, ground-crawling🌍 creatures✨, and✨ every💯 human✨ being✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
@@ -122,16 +122,17 @@
     },
     {
       "number": 23,
-      "text": "Every✨ living✨ thing✨ on✨ the✨ ground✨ was✨ wiped✨ out✨: people✨, cattle✨, crawling✨ creatures✨, and✨ birds✨ in✨ the✨ sky🌍. All✨ were✨ gone✨ from✨ the✨ earth🌍. Only✨ Noah✨ and✨ those✨ with✨ him✨ in✨ the✨ ark✨ survived✨.",
+      "text": "Every💯 living✨ thing✨ on✨ the✨ ground🌍 was✨ wiped✨ out✨: people✨, cattle✨, crawling✨ creatures✨, and✨ birds✨ in✨ the✨ sky🌍. All✨ were✨ gone✨ from✨ the✨ earth🌍. Only✨ Noah✨ and✨ those✨ with✨ him✨ in✨ the✨ ark🌍 survived✨.",
       "draftMethod": "editorial-correction-after-batch"
     },
     {
       "number": 24,
-      "text": "For✨ one✨ hundred✨ and✨ fifty✨ days✨, the✨ floodwaters✨ held✨ their✨ ground✨ across✨ the✨ earth🌍.",
+      "text": "For✨ one✨ hundred✨ and✨ fifty✨ days✨, the✨ floodwaters🌍 held✨ their✨ ground🌍 across✨ the✨ earth🌍.",
       "draftMethod": "editorial-correction-after-batch"
     }
   ],
   "reviewIssues": [
-    "Batch model copied source wording and changed details. All 24 verses were rewritten against local source; independent meaning, voice, emoji context, and rendering review remains pending."
+    "Batch model copied source wording and changed details. All 24 verses were rewritten against local source; independent meaning, voice, emoji context, and rendering review remains pending.",
+    "Automatic context-based palette markers refreshed without changing verse words; every emoji still needs independent editorial review."
   ]
 }

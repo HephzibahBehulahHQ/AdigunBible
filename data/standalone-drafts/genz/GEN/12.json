@@ -8,24 +8,25 @@
   "model": "editorial-from-owned-mix",
   "provider": "editorial",
   "reviewStatus": "pending",
-  "emojiMethod": "automatic-pending-review",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
   "reviewIssues": [
-    "Original Gen Z wording drafted against the local Scripture source and owned mixed-text candidate. Verse 19 preserves Pharaoh’s unrealized possibility of taking Sarai as wife, not a completed marriage. Independent meaning, voice, emoji context, and rendering review remains pending."
+    "Original Gen Z wording drafted against the local Scripture source and owned mixed-text candidate. Verse 19 preserves Pharaoh’s unrealized possibility of taking Sarai as wife, not a completed marriage. Independent meaning, voice, emoji context, and rendering review remains pending.",
+    "Automatic context-based palette markers refreshed without changing verse words; every emoji still needs independent editorial review."
   ],
   "verses": [
     {
       "number": 1,
-      "text": "The✨ LORD🙏 had✨ spoken✨ to✨ Abram✨: 'Leave✨ your✨ country✨, your✨ relatives✨, even✨ your✨ father's✨ household✨. Head✨ for✨ the✨ land🌍 I✨ will✨ show✨ you✨.",
+      "text": "The✨ LORD🙏 had✨ spoken✨ to✨ Abram✨: 'Leave✨ your✨ country🌍, your✨ relatives✨, even✨ your✨ father's🫶 household✨. Head✨ for✨ the✨ land🌍 I✨ will✨ show✨ you✨.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 2,
-      "text": "I✨ will✨ build✨ a✨ great✨ nation✨ from✨ you✨. I✨ will✨ bless✨ you✨, make✨ your✨ name✨ great✨, and✨ make✨ you✨ a✨ blessing✨.",
+      "text": "I✨ will✨ build✨ a✨ great💯 nation✨ from✨ you✨. I✨ will✨ bless🙏 you✨, make✨ your✨ name✨ great💯, and✨ make✨ you✨ a✨ blessing🙏.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 3,
-      "text": "I✨ will✨ bless✨ whoever✨ blesses✨ you✨ and✨ curse✨ whoever✨ curses✨ you✨. Through✨ you✨, every✨ family❤️ on✨ earth🌍 will✨ receive✨ blessing✨.'",
+      "text": "I✨ will✨ bless🙏 whoever✨ blesses🙏 you✨ and✨ curse😭 whoever✨ curses😭 you✨. Through✨ you✨, every💯 family🫶 on✨ earth🌍 will✨ receive✨ blessing🙏.'",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
@@ -35,22 +36,22 @@
     },
     {
       "number": 5,
-      "text": "Sarai✨, his✨ wife✨, came✨ with✨ him✨, along✨ with✨ Lot✨, his✨ brother's✨ son✨. They✨ carried✨ everything✨ they'd✨ gathered✨ and✨ brought✨ the✨ people✨ they'd✨ acquired✨ in✨ Haran✨. Their✨ destination✨ was✨ Canaan✨, and✨ they✨ reached✨ it✨.",
+      "text": "Sarai✨, his✨ wife🫶, came✨ with✨ him✨, along✨ with✨ Lot✨, his✨ brother's🫶 son🫶. They✨ carried✨ everything💯 they'd✨ gathered✨ and✨ brought✨ the✨ people✨ they'd✨ acquired✨ in✨ Haran✨. Their✨ destination✨ was✨ Canaan✨, and✨ they✨ reached✨ it✨.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 6,
-      "text": "Abram✨ crossed✨ the✨ land🌍 to✨ Sichem✨, to✨ the✨ plain✨ of✨ Moreh✨. Canaanites✨ were✨ living✨ there✨ then✨.",
+      "text": "Abram✨ crossed✨ the✨ land🌍 to✨ Sichem✨, to✨ the✨ plain🌍 of✨ Moreh✨. Canaanites✨ were✨ living✨ there✨ then✨.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 7,
-      "text": "The✨ LORD🙏 appeared✨ to✨ Abram✨ and✨ said✨, 'I✨ will✨ give✨ this✨ land🌍 to✨ your✨ descendants✨.' Right✨ there✨, Abram✨ built✨ an✨ altar✨ to✨ the✨ LORD🙏 who✨ had✨ appeared✨ to✨ him✨.",
+      "text": "The✨ LORD🙏 appeared✨ to✨ Abram✨ and✨ said✨, 'I✨ will✨ give✨ this✨ land🌍 to✨ your✨ descendants✨.' Right✨ there✨, Abram✨ built✨ an✨ altar🙏 to✨ the✨ LORD🙏 who✨ had✨ appeared✨ to✨ him✨.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 8,
-      "text": "From✨ there✨ he✨ moved✨ to✨ a✨ mountain✨ east✨ of✨ Bethel✨ and✨ pitched✨ his✨ tent✨: Bethel✨ lay✨ west✨, Hai✨ east✨. He✨ built✨ another✨ altar✨ to✨ the✨ LORD🙏 and✨ called✨ on✨ his✨ name✨.",
+      "text": "From✨ there✨ he✨ moved✨ to✨ a✨ mountain🌍 east✨ of✨ Bethel✨ and✨ pitched✨ his✨ tent✨: Bethel✨ lay✨ west✨, Hai✨ east✨. He✨ built✨ another✨ altar🙏 to✨ the✨ LORD🙏 and✨ called✨ on✨ his✨ name✨.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
@@ -60,22 +61,22 @@
     },
     {
       "number": 10,
-      "text": "Then✨ famine✨ hit✨ the✨ land🌍 hard✨. Abram✨ went✨ down✨ to✨ Egypt✨ to✨ stay✨ for✨ a✨ while✨ because✨ the✨ famine✨ was✨ severe✨.",
+      "text": "Then✨ famine😭 hit✨ the✨ land🌍 hard✨. Abram✨ went✨ down✨ to✨ Egypt✨ to✨ stay✨ for✨ a✨ while✨ because✨ the✨ famine😭 was✨ severe✨.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 11,
-      "text": "Near✨ Egypt✨, Abram✨ turned✨ to✨ Sarai✨, his✨ wife✨: 'Look👀, I✨ know✨ you're✨ a✨ beautiful✨ woman✨.",
+      "text": "Near✨ Egypt✨, Abram✨ turned✨ to✨ Sarai✨, his✨ wife🫶: 'Look👀, I✨ know✨ you're✨ a✨ beautiful✨ woman✨.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 12,
-      "text": "When✨ the✨ Egyptians✨ see👀 you✨, they'll✨ say✨, “She✨ is✨ his✨ wife✨.” They'll✨ kill✨ me✨ and✨ keep✨ you✨ alive✨.",
+      "text": "When✨ the✨ Egyptians✨ see👀 you✨, they'll✨ say✨, “She✨ is✨ his✨ wife🫶.” They'll✨ kill😭 me✨ and✨ keep✨ you✨ alive✨.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 13,
-      "text": "Please✨ tell✨ them✨ you're✨ my✨ sister✨. Then✨ things✨ will✨ go✨ well✨ for✨ me✨ because✨ of✨ you✨, and✨ my✨ life✨ will✨ be✨ spared✨.'",
+      "text": "Please✨ tell✨ them✨ you're✨ my✨ sister🫶. Then✨ things✨ will✨ go✨ well✨ for✨ me✨ because✨ of✨ you✨, and✨ my✨ life✨ will✨ be✨ spared✨.'",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
@@ -95,22 +96,22 @@
     },
     {
       "number": 17,
-      "text": "But✨ the✨ LORD🙏 struck✨ Pharaoh✨ and✨ his✨ whole✨ house✨ with✨ severe✨ plagues✨, because✨ Sarai✨ was✨ Abram's✨ wife✨.",
+      "text": "But✨ the✨ LORD🙏 struck✨ Pharaoh✨ and✨ his✨ whole💯 house✨ with✨ severe✨ plagues😭, because✨ Sarai✨ was✨ Abram's✨ wife🫶.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 18,
-      "text": "Pharaoh✨ summoned✨ Abram✨: 'What✨ have✨ you✨ done✨ to✨ me✨? Why✨ didn't✨ you✨ tell✨ me✨ she✨ was✨ your✨ wife✨?",
+      "text": "Pharaoh✨ summoned✨ Abram✨: 'What✨ have✨ you✨ done✨ to✨ me✨? Why✨ didn't✨ you✨ tell✨ me✨ she✨ was✨ your✨ wife🫶?",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 19,
-      "text": "Why✨ did✨ you✨ say✨, “She✨ is✨ my✨ sister✨,” so✨ that✨ I✨ might✨ have✨ taken✨ her✨ as✨ my✨ wife✨? Here✨ she✨ is✨, your✨ wife✨. Take✨ her✨ and✨ leave✨.'",
+      "text": "Why✨ did✨ you✨ say✨, “She✨ is✨ my✨ sister🫶,” so✨ that✨ I✨ might✨ have✨ taken✨ her✨ as✨ my✨ wife🫶? Here✨ she✨ is✨, your✨ wife🫶. Take✨ her✨ and✨ leave✨.'",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 20,
-      "text": "Then✨ Pharaoh✨ ordered✨ his✨ men✨ to✨ send✨ Abram✨ away✨. They✨ sent✨ him✨ off✨ with✨ his✨ wife✨ and✨ everything✨ he✨ owned✨.",
+      "text": "Then✨ Pharaoh✨ ordered✨ his✨ men✨ to✨ send✨ Abram✨ away✨. They✨ sent✨ him✨ off✨ with✨ his✨ wife🫶 and✨ everything💯 he✨ owned✨.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     }
   ]

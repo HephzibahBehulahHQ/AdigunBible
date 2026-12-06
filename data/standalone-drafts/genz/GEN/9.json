@@ -8,24 +8,25 @@
   "model": "editorial-from-owned-mix",
   "provider": "editorial",
   "reviewStatus": "pending",
-  "emojiMethod": "automatic-pending-review",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
   "reviewIssues": [
-    "Original Gen Z wording drafted against the local Scripture source and owned mixed-text candidate. Independent meaning, voice, emoji context, and rendering review remains pending."
+    "Original Gen Z wording drafted against the local Scripture source and owned mixed-text candidate. Independent meaning, voice, emoji context, and rendering review remains pending.",
+    "Automatic context-based palette markers refreshed without changing verse words; every emoji still needs independent editorial review."
   ],
   "verses": [
     {
       "number": 1,
-      "text": "God🙏 blessed✨ Noah✨ and✨ his✨ sons✨, then✨ spoke✨: 'Have✨ children✨, multiply✨, and✨ fill✨ the✨ earth🌍 again✨.",
+      "text": "God🙏 blessed🙏 Noah✨ and✨ his✨ sons🫶, then✨ spoke✨: 'Have✨ children🫶, multiply✨, and✨ fill✨ the✨ earth🌍 again✨.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 2,
-      "text": "Every✨ wild✨ animal✨, every✨ bird✨ overhead✨, every✨ creature✨ moving✨ on✨ land🌍, and✨ every✨ fish✨ in✨ the✨ sea🌍 will✨ fear✨ you✨. I✨ place✨ them✨ in✨ your✨ hands✨.",
+      "text": "Every💯 wild✨ animal✨, every💯 bird✨ overhead✨, every💯 creature✨ moving✨ on✨ land🌍, and✨ every💯 fish✨ in✨ the✨ sea🌍 will✨ fear😭 you✨. I✨ place✨ them✨ in✨ your✨ hands✨.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 3,
-      "text": "Every✨ living✨ creature✨ that✨ moves✨ can✨ be✨ food✨ for✨ you✨. I✨ gave✨ you✨ green✨ plants✨; now✨ I✨ give✨ you✨ these✨ too✨.",
+      "text": "Every💯 living✨ creature✨ that✨ moves✨ can✨ be✨ food✨ for✨ you✨. I✨ gave✨ you✨ green✨ plants✨; now✨ I✨ give✨ you✨ these✨ too✨.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
@@ -35,47 +36,47 @@
     },
     {
       "number": 5,
-      "text": "For✨ your✨ own✨ lifeblood✨, I✨ will✨ demand✨ an✨ account✨. From✨ every✨ animal✨ and✨ every✨ human✨, I✨ will✨ demand✨ it✨; each✨ person✨ must✨ answer✨ for✨ another✨ human✨ life✨.",
+      "text": "For✨ your✨ own✨ lifeblood✨, I✨ will✨ demand✨ an✨ account✨. From✨ every💯 animal✨ and✨ every💯 human✨, I✨ will✨ demand✨ it✨; each✨ person✨ must✨ answer✨ for✨ another✨ human✨ life✨.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 6,
-      "text": "Whoever✨ spills✨ a✨ human's✨ blood✨, a✨ human✨ will✨ spill✨ theirs✨. God🙏 made✨ human✨ beings✨ in✨ his✨ own✨ image✨.",
+      "text": "Whoever✨ spills✨ a✨ human's✨ blood😭, a✨ human✨ will✨ spill✨ theirs✨. God🙏 made✨ human✨ beings✨ in✨ his✨ own✨ image✨.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 7,
-      "text": "As✨ for✨ you✨, have✨ children✨ and✨ multiply✨. Spread✨ far✨ across✨ the✨ earth🌍; fill✨ it✨ with✨ life✨.'",
+      "text": "As✨ for✨ you✨, have✨ children🫶 and✨ multiply✨. Spread✨ far✨ across✨ the✨ earth🌍; fill✨ it✨ with✨ life✨.'",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 8,
-      "text": "Then✨ God🙏 spoke✨ again✨ to✨ Noah✨ and✨ his✨ sons✨:",
+      "text": "Then✨ God🙏 spoke✨ again✨ to✨ Noah✨ and✨ his✨ sons🫶:",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 9,
-      "text": "'Listen✨: I'm✨ making✨ my✨ covenant✨ with✨ you✨ and✨ with✨ everyone✨ who✨ comes✨ after✨ you✨.",
+      "text": "'Listen✨: I'm✨ making✨ my✨ covenant🙏 with✨ you✨ and✨ with✨ everyone💯 who✨ comes✨ after✨ you✨.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 10,
-      "text": "It✨ reaches✨ every✨ living✨ creature✨ with✨ you✨: birds✨, livestock✨, all✨ the✨ wild✨ animals✨ that✨ came✨ out✨ of✨ the✨ ark✨, and✨ every✨ animal✨ on✨ earth🌍.",
+      "text": "It✨ reaches✨ every💯 living✨ creature✨ with✨ you✨: birds✨, livestock🌍, all✨ the✨ wild✨ animals✨ that✨ came✨ out✨ of✨ the✨ ark🌍, and✨ every💯 animal✨ on✨ earth🌍.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 11,
-      "text": "I✨ establish✨ this✨ covenant✨ with✨ you✨: Never✨ again✨ will✨ floodwater✨ wipe✨ out✨ all✨ living✨ flesh✨. Never✨ again✨ will✨ a✨ flood✨ destroy✨ the✨ earth🌍.'",
+      "text": "I✨ establish✨ this✨ covenant🙏 with✨ you✨: Never✨ again✨ will✨ floodwater🌍 wipe✨ out✨ all✨ living✨ flesh✨. Never✨ again✨ will✨ a✨ flood🌍 destroy😭 the✨ earth🌍.'",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 12,
-      "text": "Then✨ God🙏 said✨: 'This✨ is✨ the✨ sign✨ of✨ the✨ covenant✨ I✨ make✨ with✨ you✨ and✨ every✨ living✨ creature✨ beside✨ you✨, for✨ generation✨ after✨ generation✨.",
+      "text": "Then✨ God🙏 said✨: 'This✨ is✨ the✨ sign✨ of✨ the✨ covenant🙏 I✨ make✨ with✨ you✨ and✨ every💯 living✨ creature✨ beside✨ you✨, for✨ generation✨ after✨ generation✨.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 13,
-      "text": "I✨ set✨ my✨ bow✨ among✨ the✨ clouds✨. It✨ will✨ stand✨ as✨ the✨ sign✨ of✨ my✨ covenant✨ with✨ the✨ earth🌍.",
+      "text": "I✨ set✨ my✨ bow✨ among✨ the✨ clouds✨. It✨ will✨ stand✨ as✨ the✨ sign✨ of✨ my✨ covenant🙏 with✨ the✨ earth🌍.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
@@ -85,27 +86,27 @@
     },
     {
       "number": 15,
-      "text": "I✨ will✨ remember✨ my✨ covenant✨ with✨ you✨ and✨ every✨ creature✨ that✨ lives✨. Floodwater✨ will✨ never✨ again✨ become✨ a✨ flood✨ that✨ wipes✨ out✨ all✨ living✨ flesh✨.",
+      "text": "I✨ will✨ remember✨ my✨ covenant🙏 with✨ you✨ and✨ every💯 creature✨ that✨ lives✨. Floodwater🌍 will✨ never✨ again✨ become✨ a✨ flood🌍 that✨ wipes✨ out✨ all✨ living✨ flesh✨.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 16,
-      "text": "The✨ bow✨ will✨ be✨ there✨ in✨ the✨ clouds✨. I✨ will✨ see👀 it✨ and✨ remember✨ the✨ everlasting✨ covenant✨ between✨ God🙏 and✨ every✨ living✨ creature✨ on✨ earth🌍.'",
+      "text": "The✨ bow✨ will✨ be✨ there✨ in✨ the✨ clouds✨. I✨ will✨ see👀 it✨ and✨ remember✨ the✨ everlasting✨ covenant🙏 between✨ God🙏 and✨ every💯 living✨ creature✨ on✨ earth🌍.'",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 17,
-      "text": "God🙏 told✨ Noah✨: 'That✨ bow✨ is✨ the✨ sign✨ of✨ the✨ covenant✨ I✨ established✨ with✨ every✨ living✨ thing✨ on✨ earth🌍.'",
+      "text": "God🙏 told✨ Noah✨: 'That✨ bow✨ is✨ the✨ sign✨ of✨ the✨ covenant🙏 I✨ established✨ with✨ every💯 living✨ thing✨ on✨ earth🌍.'",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 18,
-      "text": "Noah's✨ sons✨ stepped✨ out✨ of✨ the✨ ark✨: Shem✨, Ham✨, and✨ Japheth✨. Ham✨ was✨ Canaan's✨ father✨.",
+      "text": "Noah's✨ sons🫶 stepped✨ out✨ of✨ the✨ ark🌍: Shem✨, Ham✨, and✨ Japheth✨. Ham✨ was✨ Canaan's✨ father🫶.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 19,
-      "text": "Those✨ three✨ were✨ Noah's✨ sons✨. Their✨ families✨ spread✨ until✨ the✨ earth🌍 was✨ populated✨.",
+      "text": "Those✨ three✨ were✨ Noah's✨ sons🫶. Their✨ families✨ spread✨ until✨ the✨ earth🌍 was✨ populated✨.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
@@ -120,27 +121,27 @@
     },
     {
       "number": 22,
-      "text": "Ham✨, Canaan's✨ father✨, saw✨ his✨ father✨ Noah✨ naked✨. He✨ went✨ outside✨ and✨ told✨ his✨ two✨ brothers✨.",
+      "text": "Ham✨, Canaan's✨ father🫶, saw✨ his✨ father🫶 Noah✨ naked✨. He✨ went✨ outside✨ and✨ told✨ his✨ two✨ brothers🫶.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 23,
-      "text": "Shem✨ and✨ Japheth✨ took✨ a✨ garment✨ and✨ carried✨ it✨ across✨ their✨ shoulders✨. Walking✨ backward✨, faces✨ turned✨ away✨, they✨ covered✨ their✨ father✨ without✨ seeing👀 his✨ nakedness✨.",
+      "text": "Shem✨ and✨ Japheth✨ took✨ a✨ garment✨ and✨ carried✨ it✨ across✨ their✨ shoulders✨. Walking✨ backward✨, faces✨ turned✨ away✨, they✨ covered✨ their✨ father🫶 without✨ seeing👀 his✨ nakedness✨.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 24,
-      "text": "When✨ Noah✨ woke✨ from✨ the✨ wine✨, he✨ learned✨ what✨ his✨ younger✨ son✨ had✨ done✨ to✨ him✨.",
+      "text": "When✨ Noah✨ woke✨ from✨ the✨ wine✨, he✨ learned✨ what✨ his✨ younger✨ son🫶 had✨ done✨ to✨ him✨.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 25,
-      "text": "He✨ spoke✨: 'Canaan✨ is✨ cursed✨. He✨ will✨ be✨ the✨ lowest✨ servant✨ among✨ his✨ brothers✨.'",
+      "text": "He✨ spoke✨: 'Canaan✨ is✨ cursed😭. He✨ will✨ be✨ the✨ lowest✨ servant✨ among✨ his✨ brothers🫶.'",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
       "number": 26,
-      "text": "Noah✨ went✨ on✨: 'Blessed✨ be✨ the✨ LORD🙏, Shem's✨ God🙏! Canaan✨ will✨ serve✨ him✨.",
+      "text": "Noah✨ went✨ on✨: 'Blessed🙏 be✨ the✨ LORD🙏, Shem's✨ God🙏! Canaan✨ will✨ serve✨ him✨.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
@@ -150,7 +151,7 @@
     },
     {
       "number": 28,
-      "text": "Noah✨ lived✨ another✨ three✨ hundred✨ and✨ fifty✨ years✨ after✨ the✨ flood✨.",
+      "text": "Noah✨ lived✨ another✨ three✨ hundred✨ and✨ fifty✨ years✨ after✨ the✨ flood🌍.",
       "draftMethod": "editorial-from-source-and-owned-mix"
     },
     {
