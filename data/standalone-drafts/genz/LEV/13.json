@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 13,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "c73aca788a441b6e2cb800d3f94e8a495d0424ce2602fcfefe83961999cd2771",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check every distinct skin, scalp/beard, burn, boil, baldness, and garment case with its symptom, waiting period, clean/unclean ruling, washing, or burning.",
+    "Leviticus 13 is ritual diagnosis, not a modern medical diagnosis; ancient disease terms, 13:13 complete whitening, 13:45–46 isolation, and garment warp/woof terms require independent source review.",
+    "Check Pidgin idiom, fresh reverent Gen Z voice without stigma, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 spoke✨ to✨ Moses✨ and✨ Aaron✨. He✨ said✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "A✨ swelling✨, scab✨, or✨ bright✨ mark✨ on✨ someone's✨ skin✨ might✨ be✨ a✨ serious✨ skin✨ disease✨. Bring✨ that✨ person✨ to✨ Aaron✨ the✨ priest🙏 or✨ one✨ of✨ his✨ priestly🙏 sons🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "The✨ priest🙏 examines✨ the✨ mark✨. White✨ hair✨ growing✨ there✨, with✨ the✨ mark✨ appearing✨ deeper✨ than✨ the✨ skin✨, means✨ a✨ serious✨ skin✨ disease✨. He✨ declares✨ the✨ person✨ ritually✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "A✨ white✨ mark✨ that✨ does✨ not✨ look👀 deeper✨ than✨ the✨ skin✨, with✨ no✨ white✨ hair✨ in✨ it✨? The✨ priest🙏 keeps✨ the✨ person✨ apart✨ for✨ seven✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "On✨ day✨ seven✨ he✨ checks✨ again✨. If✨ the✨ mark✨ has✨ held✨ steady✨ and✨ not✨ spread✨, he✨ keeps✨ the✨ person✨ apart✨ for✨ seven✨ more✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "At✨ the✨ next✨ day-seven✨ check✨, if✨ the✨ mark✨ has✨ faded✨ and✨ still✨ has✨ not✨ spread✨, he✨ declares✨ the✨ person✨ clean✨. It✨ was✨ only✨ a✨ scab✨; they✨ wash✨ their✨ clothes✨ and✨ are✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "But✨ if✨ the✨ scab✨ spreads✨ after✨ the✨ priest's🙏 first✨ clearance✨ check✨, the✨ person✨ must✨ come✨ back✨ to✨ him✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "If✨ the✨ priest🙏 sees👀 that✨ spread✨, he✨ declares✨ the✨ person✨ unclean✨. It✨ is✨ a✨ serious✨ skin✨ disease✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "If✨ a✨ person✨ has✨ that✨ skin✨ disease✨, bring✨ them✨ to✨ the✨ priest🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "The✨ priest🙏 looks👀 closely✨: a✨ white✨ swelling✨, hair✨ turned✨ white✨, and✨ raw✨ flesh✨ inside✨ the✨ swelling✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "That✨ is✨ a✨ longstanding✨ skin✨ disease✨. He✨ declares✨ the✨ person✨ unclean✨ right✨ away✨; no✨ waiting✨ period✨ is✨ needed✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "But✨ suppose✨ the✨ disease✨ breaks✨ out✨ across✨ the✨ skin✨, covering✨ the✨ person✨ from✨ head✨ to✨ foot✨ wherever✨ the✨ priest🙏 can✨ see👀.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "If✨ the✨ priest🙏 finds✨ the✨ whole💯 body✨ covered✨ and✨ turned✨ white✨, he✨ declares✨ the✨ person✨ clean✨. The✨ person✨ is✨ ritually✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "The✨ moment✨ raw✨ flesh✨ appears✨, though✨, that✨ person✨ is✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "The✨ priest🙏 examines✨ the✨ raw✨ flesh✨ and✨ declares✨ the✨ person✨ unclean✨. That✨ raw✨ flesh✨ signals✨ the✨ disease✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "If✨ the✨ raw✨ flesh✨ heals✨ over✨ and✨ turns✨ white✨ again✨, the✨ person✨ returns✨ to✨ the✨ priest🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "He✨ examines✨ them✨. If✨ the✨ diseased✨ area✨ has✨ turned✨ white✨, he✨ declares✨ the✨ person✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Now✨ suppose✨ someone✨ had✨ a✨ boil✨ on✨ the✨ skin✨ and✨ it✨ healed✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "If✨ a✨ white✨ swelling✨ or✨ reddish-white✨ bright✨ mark✨ appears✨ where✨ the✨ boil✨ was✨, show✨ it✨ to✨ the✨ priest🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "If✨ the✨ mark✨ looks👀 deeper✨ than✨ the✨ skin✨ and✨ its✨ hair✨ has✨ turned✨ white✨, the✨ priest🙏 declares✨ the✨ person✨ unclean✨. The✨ disease✨ has✨ broken✨ out✨ from✨ the✨ boil✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "No✨ white✨ hair✨, no✨ deeper✨ mark✨, and✨ some✨ fading✨? The✨ priest🙏 keeps✨ the✨ person✨ apart✨ for✨ seven✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "If✨ the✨ mark✨ spreads✨ across✨ the✨ skin✨, he✨ declares✨ the✨ person✨ unclean✨. It✨ is✨ the✨ disease✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "If✨ the✨ mark✨ stays✨ put✨ and✨ does✨ not✨ spread✨, it✨ is✨ the✨ old✨ boil's✨ scar✨. The✨ priest🙏 declares✨ the✨ person✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Or✨ suppose✨ a✨ burn🔥 on✨ someone's✨ skin✨ leaves✨ a✨ reddish-white✨ or✨ white✨ bright✨ mark✨ in✨ the✨ raw✨ area✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "The✨ priest🙏 examines✨ it✨. White✨ hair✨ and✨ a✨ mark✨ appearing✨ deeper✨ than✨ the✨ skin✨ mean✨ serious✨ skin✨ disease✨ has✨ broken✨ out✨ from✨ the✨ burn🔥. He✨ declares✨ the✨ person✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "If✨ there✨ is✨ no✨ white✨ hair✨, the✨ mark✨ is✨ not✨ deeper✨, and✨ it✨ has✨ faded✨, he✨ keeps✨ the✨ person✨ apart✨ seven✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "On✨ day✨ seven✨, if✨ the✨ mark✨ has✨ spread✨ across✨ the✨ skin✨, he✨ declares✨ the✨ person✨ unclean✨. It✨ is✨ serious✨ skin✨ disease✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "If✨ it✨ stays✨ put✨, does✨ not✨ spread✨, and✨ fades✨, it✨ is✨ swelling✨ from✨ the✨ burn🔥. The✨ priest🙏 declares✨ the✨ person✨ clean✨; the✨ burn🔥 caused✨ it✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "If✨ a✨ man✨ or✨ woman✨ has✨ a✨ diseased✨ patch✨ on✨ the✨ head✨ or✨ beard✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "the✨ priest🙏 examines✨ it✨. A✨ deeper-looking✨ patch✨ with✨ thin✨ yellow✨ hair✨ means✨ a✨ dry✨, scaly✨ disease✨ of✨ the✨ head✨ or✨ beard✨. He✨ declares✨ the✨ person✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "If✨ the✨ scaly✨ patch✨ is✨ not✨ deeper✨ than✨ the✨ skin✨ and✨ has✨ no✨ black✨ hair✨, the✨ priest🙏 keeps✨ the✨ person✨ apart✨ for✨ seven✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "On✨ day✨ seven✨ he✨ checks✨: has✨ the✨ patch✨ stayed✨ put✨, with✨ no✨ yellow✨ hair✨ and✨ no✨ deeper-looking✨ area✨?",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "If✨ so✨, shave✨ the✨ hair✨ but✨ leave✨ the✨ patch✨ unshaved✨. The✨ priest🙏 then✨ keeps✨ the✨ person✨ apart✨ another✨ seven✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "At✨ the✨ next✨ day-seven✨ check✨, no✨ spread✨ and✨ no✨ deeper-looking✨ patch✨ mean✨ the✨ priest🙏 declares✨ the✨ person✨ clean✨. They✨ wash✨ their✨ clothes✨ and✨ are✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "But✨ if✨ the✨ scaly✨ patch✨ spreads✨ after✨ the✨ person✨ was✨ declared✨ clean✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "the✨ priest🙏 checks✨ it✨. Once✨ he✨ sees👀 the✨ spread✨, he✨ does✨ not✨ need✨ to✨ look👀 for✨ yellow✨ hair✨; the✨ person✨ is✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "If✨ the✨ patch✨ stays✨ put✨ and✨ black✨ hair✨ grows✨ in✨ it✨, it✨ has✨ healed✨. The✨ person✨ is✨ clean✨, and✨ the✨ priest🙏 declares✨ it✨ so✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "If✨ a✨ man✨ or✨ woman✨ has✨ bright✨ white✨ spots✨ on✨ the✨ skin✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 39,
+      "text": "the✨ priest🙏 checks✨ them✨. Pale✨ white✨ spots✨ are✨ just✨ skin✨ spots✨; the✨ person✨ is✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 40,
+      "text": "A✨ man✨ whose✨ hair✨ falls✨ out✨ is✨ bald✨. That✨ alone✨ leaves✨ him✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 41,
+      "text": "Hair✨ gone✨ at✨ the✨ front✨ of✨ his✨ head✨ means✨ a✨ bald✨ forehead✨. That✨ alone✨ leaves✨ him✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 42,
+      "text": "But✨ a✨ reddish-white✨ sore✨ on✨ the✨ bald✨ head✨ or✨ forehead✨ is✨ serious✨ skin✨ disease✨ breaking✨ out✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 43,
+      "text": "The✨ priest🙏 looks👀 at✨ the✨ raised✨ reddish-white✨ sore✨ on✨ the✨ bald✨ head✨ or✨ forehead✨, comparing✨ it✨ with✨ the✨ disease✨ on✨ other✨ skin✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 44,
+      "text": "If✨ it✨ is✨ that✨ disease✨, the✨ person✨ is✨ unclean✨. The✨ priest🙏 declares✨ him✨ unclean✨; the✨ mark✨ is✨ on✨ his✨ head✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 45,
+      "text": "A✨ person✨ with✨ the✨ disease✨ must✨ tear✨ their✨ clothes✨, leave✨ their✨ head✨ uncovered✨, cover✨ their✨ upper✨ lip✨, and✨ call✨ out✨, 'Unclean✨! Unclean✨!'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 46,
+      "text": "As✨ long✨ as✨ the✨ disease✨ remains✨, the✨ person✨ is✨ unclean✨. They✨ live✨ alone✨ outside✨ the✨ camp✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 47,
+      "text": "The✨ same✨ kind✨ of✨ mark✨ can✨ show✨ up✨ in✨ wool✨ or✨ linen✨ clothing✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 48,
+      "text": "whether✨ in✨ lengthwise✨ or✨ crosswise✨ threads✨, or✨ in✨ leather✨ or✨ anything✨ made✨ from✨ leather✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 49,
+      "text": "If✨ it✨ turns✨ greenish✨ or✨ reddish✨ in✨ cloth✨, threads✨, leather✨, or✨ a✨ leather✨ item✨, take✨ it✨ to✨ the✨ priest🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 50,
+      "text": "The✨ priest🙏 examines✨ the✨ mark✨ and✨ keeps✨ the✨ marked✨ item✨ apart✨ for✨ seven✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 51,
+      "text": "On✨ day✨ seven✨, if✨ the✨ mark✨ has✨ spread✨ through✨ cloth✨, its✨ threads✨, or✨ leather✨, it✨ is✨ a✨ spreading✨ contamination✨. The✨ item✨ is✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 52,
+      "text": "Burn🔥 that✨ marked✨ wool✨, linen✨, or✨ leather✨ item✨, threads✨ included✨. The✨ contamination✨ is✨ spreading✨, so✨ it✨ must✨ go✨ into✨ the✨ fire🔥.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 53,
+      "text": "But✨ if✨ the✨ priest🙏 sees👀 no✨ spread✨ in✨ the✨ cloth✨, its✨ threads✨, or✨ the✨ leather✨ item✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 54,
+      "text": "he✨ orders✨ the✨ marked✨ thing✨ washed✨ and✨ kept✨ apart✨ for✨ another✨ seven✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 55,
+      "text": "After✨ the✨ washing✨, he✨ checks✨ again✨. If✨ the✨ color✨ has✨ not✨ changed✨, even✨ without✨ spread✨, the✨ item✨ is✨ still✨ unclean✨. Burn🔥 it✨; the✨ mark✨ has✨ eaten✨ through✨ inside✨ or✨ outside✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 56,
+      "text": "If✨ the✨ mark✨ has✨ faded✨ after✨ washing✨, he✨ tears✨ that✨ marked✨ section✨ from✨ the✨ cloth✨, leather✨, or✨ threads✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 57,
+      "text": "If✨ the✨ mark✨ shows✨ up✨ again✨ in✨ cloth✨, threads✨, or✨ leather✨, it✨ is✨ spreading✨. Burn🔥 the✨ marked✨ thing✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 58,
+      "text": "If✨ the✨ mark✨ disappears✨ from✨ the✨ washed✨ cloth✨, threads✨, or✨ leather✨, wash✨ it✨ a✨ second✨ time✨. Then✨ it✨ is✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 59,
+      "text": "These✨ are✨ the✨ rules✨ for✨ the✨ diseased✨ mark✨ in✨ wool✨, linen✨, their✨ threads✨, or✨ leather✨: when✨ to✨ declare✨ an✨ item✨ clean✨ or✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
