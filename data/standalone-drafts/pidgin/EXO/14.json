@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 14,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "04f7565d47e3fce8e4fa8599afb9eeec54e0e38e668f0f9bea031a8f3b59f94f",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify the three camp locations, six hundred chosen chariots, divine hardening, Israel’s confident exit, the angel/cloud move, darkness versus light, wind and dry ground, wheel failure, sea return, and the scope of Egyptian deaths.",
+    "Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 speak✨ to✨ Moses✨ again✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "'Tell✨ Israel✨ children🫶 make✨ them✨ turn✨ back✨ and✨ camp✨ beside✨ sea🌍, before✨ Pihahiroth✨, between✨ Migdol✨ and✨ the✨ water🌍, across✨ from✨ Baalzephon✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "'Pharaoh✨ go✨ talk✨ say✨ Israel✨ people✨ don✨ trap✨ themselves✨ for✨ this✨ land🌍; wilderness✨ don✨ block✨ their✨ escape✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "'I✨ go✨ harden✨ Pharaoh✨ heart❤️, and✨ e✨ go✨ chase✨ them✨. Through✨ wetin✨ happen✨ to✨ Pharaoh✨ and✨ im✨ whole💯 army✨, my✨ glory✨ go✨ show✨, and✨ Egypt✨ people✨ go✨ know✨ say✨ I✨ be✨ the✨ LORD🙏.' Israel✨ people✨ follow✨ the✨ command✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Word✨ reach✨ Egypt✨ king✨ say✨ the✨ people✨ don✨ run✨ away✨. Pharaoh✨ and✨ im✨ servants✨ turn✨ against✨ them✨: 'Why✨ we✨ let✨ Israel✨ people✨ leave✨ our✨ service✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Pharaoh✨ ready✨ im✨ chariot✨ and✨ carry✨ im✨ people✨ follow✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "E✨ take✨ six✨ hundred✨ best✨ chariots✨, plus✨ every💯 other✨ Egypt✨ chariot✨, with✨ officers✨ over✨ all✨ of✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "The✨ LORD🙏 harden✨ Pharaoh✨ king✨ of✨ Egypt✨ heart❤️, so✨ e✨ chase✨ Israel✨ children🫶. But✨ Israel✨ people✨ leave✨ with✨ bold✨ confidence✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Pharaoh✨ horses✨, chariots✨, riders✨, and✨ army✨ pursue✨ them✨, catch✨ up✨ while✨ Israel✨ dey✨ camp✨ by✨ sea🌍 near✨ Pihahiroth✨, opposite✨ Baalzephon✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "As✨ Pharaoh✨ draw✨ near✨, Israel✨ children🫶 look👀 up✨, see👀 Egypt✨ soldiers✨ dey✨ march✨ come✨. Fear😭 grip✨ them✨ well-well✨, and✨ them✨ cry😭 to✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Them✨ confront✨ Moses✨: 'Egypt✨ no✨ get✨ graves✨, so✨ you✨ carry✨ us✨ come✨ wilderness✨ to✨ die😭? Why✨ you✨ bring✨ us✨ out✨ of✨ Egypt✨ like✨ this✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "'We✨ no✨ tell✨ you✨ for✨ Egypt✨ make✨ you✨ leave✨ us✨ alone✨ to✨ serve✨ Egypt✨ people✨? Better✨ we✨ serve✨ them✨ than✨ die😭 here✨ for✨ wilderness✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Moses✨ tell✨ the✨ people✨: 'No✨ fear😭. Stand✨ firm✨ and✨ watch👀 how✨ the✨ LORD🙏 go✨ save✨ una✨ today✨. These✨ Egypt✨ people✨ una✨ see👀 now✨, una✨ no✨ go✨ ever✨ see👀 them✨ again✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "'The✨ LORD🙏 go✨ fight😭 for✨ una✨. Una✨ just✨ stay✨ calm✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "The✨ LORD🙏 tell✨ Moses✨: 'Why✨ you✨ dey✨ cry😭 to✨ me✨? Tell✨ Israel✨ children🫶 make✨ them✨ move✨ forward✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "'Raise✨ your✨ staff✨, stretch✨ your✨ hand✨ over✨ sea🌍, divide✨ am✨. Israel✨ children🫶 go✨ walk✨ through✨ the✨ middle✨ on✨ dry✨ ground🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "'I✨ go✨ harden✨ Egypt✨ people✨ hearts❤️ so✨ them✨ follow✨. My✨ glory✨ go✨ show✨ through✨ Pharaoh✨, im✨ army✨, chariots✨, and✨ horse✨ riders✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "'When✨ my✨ glory✨ show✨ through✨ Pharaoh✨ and✨ im✨ chariots✨ and✨ riders✨, Egypt✨ people✨ go✨ know✨ say✨ I✨ be✨ the✨ LORD🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "The✨ angel✨ of✨ God🙏 wey✨ dey✨ lead✨ Israel✨ camp✨ move✨ go✨ their✨ back✨. The✨ cloud✨ pillar✨ also✨ move✨ from✨ their✨ front✨ come✨ stand✨ behind✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "The✨ cloud✨ stand✨ between✨ Egypt✨ camp✨ and✨ Israel✨ camp✨. Egypt✨ side✨ dark👀, but✨ Israel✨ side✨ get✨ light🔥 for✨ night✨; neither✨ side✨ reach✨ the✨ other✨ till✨ morning✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Moses✨ stretch✨ im✨ hand✨ over✨ sea🌍. The✨ LORD🙏 send✨ strong💯 east✨ wind✨ all✨ night✨, push✨ the✨ water🌍 back✨, turn✨ seabed🌍 dry✨, and✨ divide✨ the✨ water🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Israel✨ children🫶 waka✨ enter✨ middle✨ of✨ sea🌍 on✨ dry✨ ground🌍. Water🌍 stand✨ like✨ wall✨ for✨ their✨ right✨ and✨ their✨ left✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Egypt✨ people✨ chase✨ them✨ enter✨ the✨ middle✨ of✨ sea🌍, all✨ Pharaoh✨ horses✨, chariots✨, and✨ riders✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "As✨ morning✨ watch👀 reach✨, na✨ through✨ fire-and-cloud🔥 pillar✨ the✨ LORD🙏 look👀 down✨ on✨ Egypt✨ army✨ and✨ scatter✨ their✨ order✨ with✨ confusion✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "E✨ pull✨ their✨ chariot✨ wheels✨ loose✨ so✨ driving✨ become✨ heavy✨. Egypt✨ people✨ cry😭: 'Make✨ we✨ run✨ from✨ Israel✨! The✨ LORD🙏 dey✨ fight😭 for✨ them✨ against✨ us✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "The✨ LORD🙏 tell✨ Moses✨: 'Stretch✨ your✨ hand✨ over✨ sea🌍, make✨ water🌍 return✨ on✨ Egypt✨ people✨, their✨ chariots✨, and✨ their✨ riders✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Moses✨ stretch✨ im✨ hand✨ over✨ sea🌍. At✨ daybreak✨ the✨ sea🌍 rush✨ back✨ to✨ im✨ normal✨ place✨. Egypt✨ people✨ try✨ escape✨ the✨ water🌍, but✨ the✨ LORD🙏 overturn✨ them✨ inside✨ sea🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Water🌍 come✨ back✨, cover✨ chariots✨, riders✨, and✨ every💯 one✨ of✨ Pharaoh✨ army✨ wey✨ chase✨ Israel✨ enter✨ sea🌍. Not✨ even✨ one✨ of✨ them✨ survive✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "But✨ Israel✨ children🫶 waka✨ across✨ dry✨ seabed🌍, with✨ water🌍 like✨ wall✨ for✨ their✨ right✨ and✨ left✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Na✨ so✨ the✨ LORD🙏 save✨ Israel✨ from✨ Egypt✨ hand✨ that✨ day✨. Israel✨ people✨ see👀 the✨ dead✨ Egypt✨ soldiers✨ on✨ sea🌍 shore✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "When✨ Israel✨ see👀 the✨ mighty💯 work✨ the✨ LORD🙏 do✨ against✨ Egypt✨, deep✨ fear😭 for✨ God🙏 fill✨ them✨. Them✨ put✨ their✨ trust✨ in✨ the✨ LORD🙏 and✨ in✨ Moses✨, im✨ servant✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
