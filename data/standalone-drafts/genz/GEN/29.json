@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 29,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "c0248b03103d068ebcfbb9760dc73c1494939859d8637a07ad232a87c25d5a4b",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify Laban/Rebekah/Jacob/Rachel/Leah relationships, seven-year and wedding-week timing, Zilpah/Bilhah, the four sons and Leah’s speech, voice, emoji context, and rendering.",
+    "Verse 17 tender eyes and verse 31 hated/rejected need original-language meaning review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Jacob✨ kept✨ traveling✨ until✨ he✨ reached✨ the✨ land🌍 of✨ the✨ eastern✨ peoples✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "In✨ a✨ field🌍 he✨ spotted✨ a✨ well✨. Three✨ flocks✨ of✨ sheep✨ were✨ resting🕊️ beside✨ it✨, and✨ a✨ huge✨ stone✨ covered✨ its✨ opening✨. The✨ flocks✨ drank✨ from✨ that✨ well✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "The✨ shepherds✨ waited✨ for✨ all✨ the✨ flocks✨ to✨ gather✨, then✨ rolled✨ away✨ the✨ stone✨, watered🌍 the✨ sheep✨, and✨ put✨ the✨ stone✨ back✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Jacob✨ asked✨ them✨, 'Friends❤️, where✨ are✨ you✨ from✨?' They✨ answered✨, 'Haran✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "He✨ asked✨, 'Do✨ you✨ know✨ Laban✨, Nahor's✨ son🫶?' They✨ said✨, 'We✨ know✨ him✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "'Is✨ he✨ well✨?' Jacob✨ asked✨. 'He✨ is✨,' they✨ answered✨. 'Look👀, his✨ daughter🫶 Rachel✨ is✨ coming✨ with✨ the✨ sheep✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Jacob✨ said✨, 'It✨ is✨ still✨ broad✨ daylight✨. This✨ is✨ not✨ the✨ time✨ to✨ gather✨ the✨ livestock🌍. Water🌍 the✨ sheep✨ and✨ take✨ them✨ back✨ out✨ to✨ graze✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "They✨ replied✨, 'We✨ cannot✨ until✨ all✨ the✨ flocks✨ are✨ here✨ and✨ the✨ stone✨ is✨ rolled✨ off✨ the✨ well✨. Then✨ we✨ can✨ water🌍 the✨ sheep✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "While✨ they✨ were✨ still✨ talking✨, Rachel✨ arrived✨ with✨ her✨ father's🫶 sheep✨. She✨ was✨ the✨ one✨ tending✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Jacob✨ saw✨ Rachel✨, daughter🫶 of✨ Laban✨, his✨ mother's🫶 brother🫶. He✨ went✨ to✨ the✨ well✨, rolled✨ away✨ the✨ stone✨, and✨ watered🌍 Laban's✨ flock✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Then✨ Jacob✨ kissed✨ Rachel✨ and✨ began✨ to✨ weep😭 aloud✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "He✨ told✨ her✨ he✨ was✨ related✨ to✨ her✨ father🫶 and✨ was✨ Rebekah's✨ son🫶. Rachel✨ ran✨ to✨ tell✨ Laban✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Laban✨ heard✨ his✨ sister's🫶 son🫶 Jacob✨ had✨ come✨ and✨ ran✨ to✨ meet✨ him✨. He✨ embraced✨ and✨ kissed✨ him✨, brought✨ him✨ home✨, and✨ heard✨ everything💯 Jacob✨ had✨ to✨ say✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "'You✨ really✨ are✨ my✨ own✨ flesh✨ and✨ blood😭,' Laban✨ said✨. Jacob✨ stayed✨ with✨ him✨ for✨ a✨ month✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Then✨ Laban✨ told✨ Jacob✨, 'You✨ are✨ family🫶, but✨ that✨ does✨ not✨ mean✨ you✨ should✨ work✨ for✨ me✨ without✨ pay✨. What✨ wages✨ do✨ you✨ want✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Laban✨ had✨ two✨ daughters🫶: Leah✨ was✨ older✨, and✨ Rachel✨ was✨ younger✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Leah✨ had✨ tender✨ eyes👀, while✨ Rachel✨ was✨ beautiful✨ in✨ appearance✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Jacob✨ loved❤️ Rachel✨. He✨ offered✨, 'I✨ will✨ work✨ seven✨ years✨ for✨ Rachel✨, your✨ younger✨ daughter🫶.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Laban✨ answered✨, 'Better✨ I✨ give✨ her✨ to✨ you✨ than✨ to✨ another✨ man✨. Stay✨ here✨ with✨ me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Jacob✨ worked✨ seven✨ years✨ for✨ Rachel✨, but✨ because✨ he✨ loved❤️ her✨, that✨ time✨ felt✨ like✨ just✨ a✨ few✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "When✨ the✨ years✨ were✨ up✨, Jacob✨ told✨ Laban✨, 'Give✨ me✨ my✨ wife🫶. My✨ time✨ is✨ finished✨, and✨ I✨ want✨ to✨ be✨ with✨ her✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Laban✨ gathered✨ the✨ local✨ men✨ and✨ held✨ a✨ feast✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "That✨ evening✨ he✨ brought✨ Leah✨ to✨ Jacob✨ instead✨, and✨ Jacob✨ slept✨ with✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Laban✨ gave✨ Leah✨ his✨ servant✨ Zilpah✨ to✨ serve✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Morning✨ came✨, and✨ Jacob✨ realized✨ it✨ was✨ Leah✨. 'What✨ have✨ you✨ done✨ to✨ me✨?' he✨ asked✨ Laban✨. 'I✨ worked✨ for✨ Rachel✨. Why✨ did✨ you✨ deceive✨ me✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Laban✨ answered✨, 'Here✨ we✨ do✨ not✨ marry✨ off✨ the✨ younger✨ daughter🫶 before✨ the✨ firstborn✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Finish✨ Leah's✨ wedding✨ week✨. Then✨ we✨ will✨ give✨ you✨ Rachel✨ too✨, in✨ return✨ for✨ seven✨ more✨ years✨ of✨ work✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Jacob✨ completed✨ Leah's✨ week✨, and✨ Laban✨ gave✨ Rachel✨ to✨ him✨ as✨ another✨ wife🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Laban✨ gave✨ his✨ servant✨ Bilhah✨ to✨ Rachel✨ as✨ her✨ attendant✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Jacob✨ slept✨ with✨ Rachel✨ too✨. He✨ loved❤️ her✨ more✨ than✨ Leah✨ and✨ worked✨ for✨ Laban✨ another✨ seven✨ years✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "The✨ LORD🙏 saw✨ Leah✨ was✨ rejected✨, so✨ he✨ enabled✨ her✨ to✨ have✨ children🫶. Rachel✨ could✨ not✨ conceive✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Leah✨ became✨ pregnant✨ and✨ bore✨ a✨ son🫶 named✨ Reuben✨. 'The✨ LORD🙏 has✨ seen👀 my✨ pain✨,' she✨ said✨. 'Now✨ my✨ husband🫶 will✨ love❤️ me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "She✨ bore✨ another✨ son🫶 and✨ named✨ him✨ Simeon✨: 'The✨ LORD🙏 heard✨ that✨ I✨ was✨ unloved✨, so✨ he✨ gave✨ me✨ this✨ son🫶 too✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "A✨ third✨ son🫶 came✨, and✨ Leah✨ said✨, 'Now✨ my✨ husband🫶 will✨ join✨ himself✨ to✨ me✨. I✨ have✨ borne✨ him✨ three✨ sons🫶.' She✨ named✨ him✨ Levi✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "She✨ bore✨ a✨ fourth✨ son🫶 and✨ said✨, 'This✨ time✨ I✨ will✨ praise✨ the✨ LORD🙏.' She✨ named✨ him✨ Judah✨, then✨ stopped✨ having✨ children🫶 for✨ a✨ time✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

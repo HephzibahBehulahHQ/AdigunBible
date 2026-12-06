@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 29,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "c0248b03103d068ebcfbb9760dc73c1494939859d8637a07ad232a87c25d5a4b",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify Laban/Rebekah/Jacob/Rachel/Leah relationships, seven-year and wedding-week timing, Zilpah/Bilhah, the four sons and Leah’s speech, voice, emoji context, and rendering.",
+    "Verse 17 tender eyes and verse 31 hated/rejected need original-language meaning review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Jacob✨ continue✨ im✨ journey✨ until✨ e✨ reach✨ di✨ land🌍 of✨ di✨ eastern✨ peoples✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "For✨ one✨ field🌍 e✨ see👀 well✨. Three✨ flocks✨ of✨ sheep✨ dey✨ rest🕊️ beside✨ am✨, and✨ big✨ stone✨ cover✨ di✨ opening✨. Na✨ dat✨ well✨ dem✨ use✨ give✨ di✨ flocks✨ water🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Di✨ shepherds✨ wait✨ until✨ all✨ di✨ flocks✨ gather✨, den✨ dem✨ roll✨ di✨ stone✨ away✨, water🌍 di✨ sheep✨, and✨ put✨ di✨ stone✨ back✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Jacob✨ ask✨ dem✨, 'My✨ people✨, where✨ una✨ come✨ from✨?' Dem✨ answer✨, 'Haran✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "E✨ ask✨, 'Una✨ know✨ Laban✨, Nahor✨ son🫶?' Dem✨ say✨, 'We✨ know✨ am✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "'E✨ dey✨ well✨?' Jacob✨ ask✨. 'E✨ dey✨ well✨,' dem✨ answer✨. 'See👀, im✨ daughter🫶 Rachel✨ dey✨ come✨ with✨ di✨ sheep✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Jacob✨ talk✨, 'Day✨ still✨ bright✨. E✨ never✨ reach✨ time✨ to✨ gather✨ di✨ animals✨. Give✨ di✨ sheep✨ water🌍 and✨ carry✨ dem✨ go✨ graze✨ again✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Dem✨ answer✨, 'We✨ no✨ fit✨ do✨ am✨ till✨ all✨ di✨ flocks✨ come✨ and✨ dem✨ roll✨ di✨ stone✨ comot✨ from✨ di✨ well✨. Den✨ we✨ go✨ water🌍 di✨ sheep✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "As✨ dem✨ still✨ dey✨ talk✨, Rachel✨ arrive✨ with✨ her✨ papa🫶 sheep✨. Na✨ she✨ dey✨ care✨ for✨ dem✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Jacob✨ see👀 Rachel✨, daughter🫶 of✨ Laban✨ wey✨ be✨ Jacob✨ mama✨ brother🫶. E✨ go✨ di✨ well✨, roll✨ away✨ di✨ stone✨, and✨ give✨ Laban✨ sheep✨ water🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Den✨ Jacob✨ kiss✨ Rachel✨ and✨ begin✨ cry😭 aloud✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "E✨ tell✨ her✨ say✨ e✨ be✨ her✨ papa🫶 relative✨ and✨ Rebekah✨ son🫶. Rachel✨ run✨ go✨ tell✨ Laban✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Laban✨ hear✨ say✨ Jacob✨, im✨ sister🫶 son🫶, don✨ come✨. E✨ run✨ meet✨ am✨, hug✨ and✨ kiss✨ am✨, bring✨ am✨ house✨, and✨ listen✨ to✨ all✨ im✨ story✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "'You✨ truly✨ be✨ my✨ own✨ flesh✨ and✨ blood😭,' Laban✨ talk✨. Jacob✨ stay✨ with✨ am✨ one✨ month✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Den✨ Laban✨ tell✨ Jacob✨, 'You✨ be✨ family🫶, but✨ you✨ no✨ suppose✨ work✨ for✨ me✨ free✨. Wetin✨ you✨ want✨ as✨ pay✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Laban✨ get✨ two✨ daughters🫶: Leah✨ na✨ di✨ elder✨, Rachel✨ na✨ di✨ younger✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Leah✨ eyes👀 dey✨ tender✨, while✨ Rachel✨ fine✨ well-well✨ for✨ appearance✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Jacob✨ love❤️ Rachel✨. E✨ offer✨, 'I✨ go✨ work✨ seven✨ years✨ for✨ Rachel✨, your✨ younger✨ daughter🫶.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Laban✨ answer✨, 'Better✨ make✨ I✨ give✨ her✨ to✨ you✨ than✨ another✨ man✨. Stay✨ here✨ with✨ me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Jacob✨ work✨ seven✨ years✨ for✨ Rachel✨, but✨ because✨ e✨ love❤️ her✨, di✨ time✨ feel✨ like✨ only✨ few✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "When✨ di✨ years✨ finish✨, Jacob✨ tell✨ Laban✨, 'Give✨ me✨ my✨ wife🫶. My✨ time✨ don✨ complete✨, and✨ I✨ wan✨ be✨ with✨ her✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Laban✨ gather✨ di✨ local✨ men✨ and✨ throw✨ feast✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Dat✨ evening✨ e✨ bring✨ Leah✨ to✨ Jacob✨ instead✨, and✨ Jacob✨ sleep✨ with✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Laban✨ give✨ Leah✨ im✨ servant✨ Zilpah✨ to✨ serve✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Morning✨ come✨, Jacob✨ realize✨ say✨ na✨ Leah✨. 'Wetin✨ you✨ do✨ to✨ me✨?' e✨ ask✨ Laban✨. 'I✨ work✨ for✨ Rachel✨. Why✨ you✨ deceive✨ me✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Laban✨ answer✨, 'For✨ our✨ place✨, we✨ no✨ give✨ younger✨ daughter🫶 marry✨ before✨ di✨ firstborn✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Finish✨ Leah✨ wedding✨ week✨. Den✨ we✨ go✨ give✨ you✨ Rachel✨ too✨, if✨ you✨ work✨ another✨ seven✨ years✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Jacob✨ complete✨ Leah✨ week✨, and✨ Laban✨ give✨ Rachel✨ to✨ am✨ as✨ another✨ wife🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Laban✨ give✨ im✨ servant✨ Bilhah✨ to✨ Rachel✨ to✨ serve✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Jacob✨ sleep✨ with✨ Rachel✨ too✨. E✨ love❤️ her✨ pass✨ Leah✨ and✨ work✨ for✨ Laban✨ another✨ seven✨ years✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Di✨ LORD🙏 see👀 say✨ dem✨ reject✨ Leah✨, so✨ e✨ open✨ her✨ womb✨ make✨ she✨ fit✨ get✨ children🫶. Rachel✨ no✨ fit✨ get✨ pikin🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Leah✨ get✨ belle✨ and✨ born🫶 son🫶 wey✨ she✨ name✨ Reuben✨. 'Di✨ LORD🙏 don✨ see👀 my✨ pain✨,' she✨ talk✨. 'Now✨ my✨ husband🫶 go✨ love❤️ me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "She✨ born🫶 another✨ son🫶 and✨ name✨ am✨ Simeon✨: 'Di✨ LORD🙏 hear✨ say✨ dem✨ no✨ love❤️ me✨, so✨ e✨ give✨ me✨ dis✨ son🫶 too✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Third✨ son🫶 come✨, and✨ Leah✨ talk✨, 'Now✨ my✨ husband🫶 go✨ join✨ himself✨ to✨ me✨. I✨ don✨ born🫶 three✨ sons🫶 for✨ am✨.' She✨ name✨ am✨ Levi✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "She✨ born🫶 fourth✨ son🫶 and✨ talk✨, 'Dis✨ time✨ I✨ go✨ praise✨ di✨ LORD🙏.' She✨ name✨ am✨ Judah✨, den✨ she✨ stop✨ to✨ born🫶 children🫶 for✨ some✨ time✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
