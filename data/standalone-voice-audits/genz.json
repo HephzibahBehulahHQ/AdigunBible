@@ -27,7 +27,7 @@
     "formalSourceRecall": 0.978
   },
   "threshold": 0,
-  "draftVerses": 2532,
+  "draftVerses": 2567,
   "formalLikeFlags": [
     {
       "book": "EXO",
@@ -357,6 +357,20 @@
       "verse": 25,
       "score": -0.2074,
       "draftSha256": "4dcf52620ae1ee003e87bc0a29458380e248bad1f4656cff5a898f6a211a93fc"
+    },
+    {
+      "book": "EXO",
+      "chapter": 35,
+      "verse": 9,
+      "score": -0.0554,
+      "draftSha256": "70de68035f55fe12ab92a7ab4f85715a2fded2f9b6cbd7b5d1345e539026541f"
+    },
+    {
+      "book": "EXO",
+      "chapter": 35,
+      "verse": 19,
+      "score": -0.081,
+      "draftSha256": "91ecde0776da90817126dc5ec93bc6207b94a6e932117ff730ad0d9712d04523"
     },
     {
       "book": "EXO",
