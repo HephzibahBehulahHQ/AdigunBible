@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 18,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "1cc02f7b24afe1fa7a28bb078f8fe222e58ed8d8690bbe19a8f9eefd1f3b3174",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify Gershom/Eliezer explanations, Zipporah’s return, Jethro’s worship and claim about other gods, judicial hierarchy, all group sizes, and the God-command qualification in verse 23.",
+    "Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Jethro✨, Midian's✨ priest🙏 and✨ Moses's✨ father-in-law🫶, heard✨ everything💯 God🙏 had✨ done✨ for✨ Moses✨ and✨ Israel✨, and✨ how✨ the✨ LORD🙏 had✨ brought✨ Israel✨ out✨ of✨ Egypt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "So✨ Jethro✨ brought✨ Zipporah✨, Moses's✨ wife🫶, whom✨ Moses✨ had✨ previously✨ sent✨ back✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "He✨ brought✨ her✨ two✨ sons🫶 too✨. The✨ first✨ was✨ Gershom✨, named✨ because✨ Moses✨ had✨ said✨: 'I✨ have✨ lived✨ as✨ a✨ stranger✨ in✨ a✨ land🌍 that✨ was✨ not✨ mine✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "The✨ second✨ was✨ Eliezer✨, named✨ because✨ Moses✨ had✨ said✨: 'My✨ father's🫶 God🙏 helped✨ me✨ and✨ saved✨ me✨ from✨ Pharaoh's✨ sword✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Jethro✨ brought✨ Moses's✨ wife🫶 and✨ sons🫶 to✨ him✨ in✨ the✨ wilderness✨, where✨ Moses✨ was✨ camped✨ beside✨ God's🙏 mountain🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Jethro✨ sent✨ word✨: 'It's✨ me✨, Jethro✨, your✨ father-in-law🫶. Your✨ wife🫶 and✨ her✨ two✨ sons🫶 are✨ here✨ with✨ me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Moses✨ went✨ out✨ to✨ meet✨ his✨ father-in-law🫶, bowed✨ and✨ kissed✨ him✨. They✨ asked✨ how✨ each✨ other✨ had✨ been✨, then✨ went✨ into✨ the✨ tent✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Moses✨ told✨ Jethro✨ all✨ the✨ LORD🙏 had✨ done✨ to✨ Pharaoh✨ and✨ Egypt✨ for✨ Israel's✨ sake✨, every💯 hardship✨ along✨ the✨ way✨, and✨ how✨ the✨ LORD🙏 had✨ rescued✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Jethro✨ was✨ glad✨ for✨ every💯 good✨ thing✨ the✨ LORD🙏 had✨ done✨ for✨ Israel✨ by✨ freeing✨ them✨ from✨ Egypt's✨ grip✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Jethro✨ said✨: 'Bless🙏 the✨ LORD🙏! He✨ rescued✨ you✨ from✨ the✨ Egyptians✨ and✨ Pharaoh✨; he✨ pulled✨ the✨ people✨ out✨ of✨ Egypt's✨ hands✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "'Now✨ I✨ know✨ the✨ LORD🙏 is✨ greater💯 than✨ all✨ gods🙏. When✨ the✨ Egyptians✨ acted✨ with✨ pride✨, he✨ showed✨ his✨ power💯 over✨ them✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Jethro✨ brought✨ a✨ burnt🔥 offering✨ and✨ other✨ sacrifices✨ for✨ God🙏. Aaron✨ and✨ all✨ Israel's✨ elders✨ joined✨ him✨ for✨ a✨ meal✨ before✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "The✨ next✨ day✨ Moses✨ sat✨ to✨ judge✨ the✨ people✨. They✨ stood✨ waiting✨ for✨ him✨ from✨ morning✨ to✨ evening✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Jethro✨ saw✨ it✨ and✨ asked✨: 'What✨ are✨ you✨ doing✨ to✨ the✨ people✨? Why✨ are✨ you✨ judging✨ alone✨ while✨ everyone💯 stands✨ here✨ all✨ day✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Moses✨ answered✨: 'The✨ people✨ come✨ to✨ me✨ to✨ ask✨ God🙏 what✨ to✨ do✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "'When✨ a✨ dispute✨ comes✨ up✨, they✨ bring✨ it✨ to✨ me✨. I✨ settle✨ it✨ between✨ the✨ people✨ and✨ explain✨ God's🙏 rules✨ and✨ laws✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Jethro✨ told✨ Moses✨: 'This✨ way✨ of✨ doing✨ things✨ is✨ not✨ good✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "'You✨ and✨ these✨ people✨ will✨ wear✨ yourselves✨ out✨. The✨ load✨ is✨ too✨ heavy✨ for✨ you✨ to✨ carry✨ alone✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "'Hear✨ my✨ advice✨, and✨ may✨ God🙏 be✨ with✨ you✨. Represent✨ the✨ people✨ before✨ God🙏 and✨ bring✨ their✨ cases✨ to✨ him✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "'Teach✨ them✨ his✨ rules✨ and✨ laws✨. Show✨ them✨ the✨ way✨ to✨ live✨ and✨ the✨ work✨ they✨ need✨ to✨ do✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "'Choose✨ capable✨ men✨ from✨ among✨ the✨ people✨, men✨ who✨ fear😭 God🙏, tell✨ the✨ truth💯, and✨ hate✨ dishonest✨ gain✨. Set✨ them✨ over✨ groups✨ of✨ thousands✨, hundreds✨, fifties✨, and✨ tens✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "'Let✨ them✨ judge✨ everyday💯 cases✨. They✨ can✨ bring✨ the✨ major✨ ones✨ to✨ you✨ and✨ handle✨ the✨ smaller✨ ones✨ themselves✨. They✨ will✨ carry✨ the✨ load✨ with✨ you✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "'If✨ you✨ do✨ this✨, and✨ God🙏 commands✨ it✨ too✨, you✨ will✨ be✨ able✨ to✨ keep✨ going✨, and✨ everyone💯 can✨ return✨ to✨ their✨ place✨ in✨ peace🕊️.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Moses✨ listened✨ to✨ his✨ father-in-law🫶 and✨ followed✨ all✨ his✨ advice✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "He✨ chose✨ capable✨ men✨ from✨ Israel✨ and✨ put✨ them✨ over✨ groups✨ of✨ thousands✨, hundreds✨, fifties✨, and✨ tens✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "They✨ judged✨ the✨ people's✨ cases✨ whenever✨ they✨ came✨. Hard✨ cases✨ went✨ to✨ Moses✨; smaller✨ matters✨ they✨ settled✨ themselves✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Then✨ Moses✨ sent✨ his✨ father-in-law🫶 on✨ his✨ way✨, and✨ Jethro✨ returned✨ to✨ his✨ own✨ land🌍.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

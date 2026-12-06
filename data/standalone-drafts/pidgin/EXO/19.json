@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 19,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "538e579619d589f8768e8dc0c6b90a591f54fad2167b01d94b4b6f9b7f1dfe20",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify Sinai travel date, covenant condition, kingdom-of-priests wording, the three-day preparation, boundary and death rules, trumpet access in verse 13, priest status, and Moses/Aaron ascent.",
+    "Exodus 19:13 pronoun and trumpet wording is difficult; compare reliable original-language witnesses before approval.",
+    "Keep divine speech and the theophany authoritative. Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Na✨ for✨ third✨ month✨ after✨ Israel✨ children🫶 comot✨ from✨ Egypt✨ them✨ reach✨ Sinai✨ wilderness✨, on✨ that✨ same✨ day✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "From✨ Rephidim✨ them✨ waka✨ reach✨ Sinai✨ wilderness✨, then✨ pitch✨ camp✨ right✨ before✨ the✨ mountain🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Moses✨ climb✨ go✨ meet✨ God🙏. From✨ mountain🌍, the✨ LORD🙏 call✨ am✨: 'Tell✨ Jacob✨ house✨ and✨ Israel✨ children🫶 this✨ message✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "'Una✨ see👀 wetin✨ I✨ do✨ to✨ Egypt✨ people✨. I✨ carry✨ una✨ like✨ eagle✨ wey✨ hold✨ im✨ young✨ on✨ wings✨ and✨ bring✨ una✨ come✨ meet✨ me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "'If✨ una✨ truly✨ obey✨ my✨ voice✨ and✨ keep✨ my✨ covenant🙏, una✨ go✨ be✨ my✨ own✨ special✨ treasure✨ above✨ all✨ peoples✨, because✨ the✨ whole💯 earth🌍 belong✨ to✨ me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "'Una✨ go✨ be✨ kingdom✨ of✨ priests🙏 and✨ holy🕊️ nation✨ for✨ me✨. Na✨ these✨ exact✨ words✨ you✨ must✨ tell✨ Israel✨ children🫶.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Moses✨ come✨ down✨, call✨ all✨ the✨ elders✨ together✨, tell✨ them✨ every💯 word✨ wey✨ the✨ LORD🙏 give✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "All✨ the✨ people✨ answer✨ together✨: 'Everything💯 wey✨ the✨ LORD🙏 talk✨, we✨ go✨ do✨.' Moses✨ carry✨ their✨ answer✨ back✨ to✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "The✨ LORD🙏 tell✨ Moses✨: 'I✨ go✨ come✨ to✨ you✨ inside✨ thick✨ cloud✨, so✨ the✨ people✨ go✨ hear✨ me✨ talk✨ with✨ you✨ and✨ trust✨ you✨ always✨.' Moses✨ tell✨ the✨ LORD🙏 wetin✨ the✨ people✨ say✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "The✨ LORD🙏 tell✨ Moses✨: 'Go✨ prepare✨ the✨ people✨ as✨ holy🕊️ today✨ and✨ tomorrow✨. Make✨ them✨ wash✨ their✨ clothes✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "'Make✨ them✨ ready✨ for✨ day✨ three✨. That✨ day✨ I✨, the✨ LORD🙏, go✨ come✨ down✨ on✨ Sinai✨ mountain🌍 where✨ everybody💯 fit✨ see👀.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "'Mark✨ boundaries✨ around✨ mountain🌍. Warn✨ them✨: Nobody✨ must✨ climb✨ am✨ or✨ even✨ touch✨ the✨ edge✨. Whoever✨ touch✨ the✨ mountain🌍 must✨ die😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "'No✨ hand✨ should✨ touch✨ that✨ offender✨; stone✨ or✨ shoot✨ them✨ instead✨. Person✨ or✨ animal✨, none✨ fit✨ live✨. When✨ trumpet✨ sound✨ long✨, them✨ fit✨ come✨ up✨ to✨ mountain🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Moses✨ come✨ down✨ meet✨ the✨ people✨, make✨ them✨ ready✨ as✨ holy🕊️ before✨ God🙏. Them✨ wash✨ their✨ clothes✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "E✨ tell✨ them✨: 'Make✨ una✨ ready✨ for✨ day✨ three✨. No✨ sleep✨ with✨ una✨ wives✨ until✨ then✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Morning✨ of✨ day✨ three✨, thunder✨ roar✨, lightning🔥 flash✨, thick✨ cloud✨ cover✨ mountain🌍, and✨ trumpet✨ sound✨ loud✨ well-well✨. Everybody💯 inside✨ camp✨ begin✨ tremble✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Moses✨ lead✨ the✨ people✨ comot✨ from✨ camp✨ to✨ meet✨ God🙏. Them✨ stand✨ for✨ foot✨ of✨ mountain🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Smoke✨ full✨ the✨ whole💯 Sinai✨ mountain🌍 because✨ the✨ LORD🙏 come✨ down✨ inside✨ fire🔥. E✨ rise✨ like✨ furnace✨ smoke✨, and✨ the✨ whole💯 mountain🌍 shake✨ well-well✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Trumpet✨ sound✨ stretch✨ longer✨ and✨ grow✨ louder✨. Moses✨ speak✨, and✨ God🙏 answer✨ am✨ with✨ im✨ voice✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "The✨ LORD🙏 come✨ down✨ on✨ Sinai✨ top✨ and✨ call✨ Moses✨ climb✨ meet✨ am✨. Moses✨ go✨ up✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "The✨ LORD🙏 tell✨ Moses✨: 'Go✨ back✨ down✨, warn✨ the✨ people✨. If✨ them✨ break✨ through✨ to✨ stare🔥 at✨ me✨, plenty💯 go✨ die😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "'Even✨ priests🙏 wey✨ come✨ near✨ the✨ LORD🙏 must✨ prepare✨ themselves✨ as✨ holy🕊️, or✨ the✨ LORD🙏 go✨ break✨ out✨ against✨ them✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Moses✨ answer✨ the✨ LORD🙏: 'The✨ people✨ no✨ fit✨ climb✨ Sinai✨. You✨ already✨ command✨ us✨ to✨ mark✨ the✨ boundary✨ and✨ set✨ the✨ mountain🌍 apart✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "But✨ the✨ LORD🙏 tell✨ am✨: 'Go✨ down✨ now✨, then✨ come✨ back✨ with✨ Aaron✨. Priests🙏 and✨ people✨ must✨ not✨ break✨ through✨ to✨ come✨ meet✨ the✨ LORD🙏, or✨ e✨ go✨ break✨ out✨ against✨ them✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Moses✨ go✨ down✨ and✨ tell✨ the✨ people✨ wetin✨ the✨ LORD🙏 say✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
