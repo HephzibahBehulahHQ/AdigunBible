@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 20,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "2b8daef218df1ff2d47060f22fda4f1cda6b711dd29b55e3e058a6a9ff1ed24e",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify speakers, Sarah’s relationship to Abraham, Abimelech’s innocence and warning, gifts, prayer and healed household, voice, emoji context, and rendering.",
+    "Verse 16 covering/reproof is interpretively difficult; check original languages and reliable commentaries before approval."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Abraham✨ move✨ from✨ there✨ go✨ south✨. E✨ stay✨ between✨ Kadesh✨ and✨ Shur✨, den✨ e✨ live✨ for✨ Gerar✨ as✨ visitor✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Abraham✨ talk✨ about✨ Sarah✨ im✨ wife🫶, 'She✨ be✨ my✨ sister🫶.' So✨ Abimelech✨, king✨ of✨ Gerar✨, send✨ people✨ bring✨ Sarah✨ to✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "But✨ for✨ night✨ God🙏 come✨ to✨ Abimelech✨ for✨ dream✨: 'You✨ go✨ die😭 because✨ of✨ di✨ woman✨ wey✨ you✨ take✨. She✨ be✨ another✨ man✨ wife🫶.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Abimelech✨ never✨ touch✨ her✨. E✨ ask✨, 'Lord🙏, you✨ go✨ kill😭 nation✨ wey✨ innocent✨ for✨ dis✨ matter✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "'Abraham✨ tell✨ me✨ say✨ she✨ be✨ im✨ sister🫶, and✨ Sarah✨ herself✨ say✨ e✨ be✨ her✨ brother🫶. My✨ heart❤️ clean✨; I✨ act✨ without✨ knowing✨ any✨ wrong✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "God🙏 answer✨ am✨ for✨ dream✨, 'I✨ know✨ say✨ you✨ act✨ with✨ clean✨ heart❤️. Na✨ me✨ stop✨ you✨ from✨ sin😭 against✨ me✨, so✨ I✨ no✨ allow✨ you✨ touch✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Now✨ return✨ di✨ woman✨ to✨ her✨ husband🫶. E✨ be✨ prophet✨; e✨ go✨ pray🙏 for✨ you✨, and✨ you✨ go✨ live✨. But✨ if✨ you✨ no✨ return✨ her✨, know✨ say✨ you✨ and✨ all✨ your✨ people✨ go✨ surely💯 die😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Early✨ next✨ morning✨ Abimelech✨ gather✨ all✨ im✨ servants✨ tell✨ dem✨ everything💯. Serious✨ fear😭 catch✨ all✨ di✨ men✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Abimelech✨ call✨ Abraham✨: 'Wetin✨ you✨ do✨ to✨ us✨? Wetin✨ I✨ do✨ you✨, wey✨ make✨ you✨ bring✨ dis✨ great💯 sin😭 on✨ me✨ and✨ my✨ kingdom✨? Wetin✨ you✨ do✨ no✨ right✨ at✨ all✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "E✨ ask✨ Abraham✨ again✨, 'Wetin✨ you✨ see👀 wey✨ make✨ you✨ choose✨ to✨ do✨ dis✨ thing✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Abraham✨ answer✨, 'I✨ think✨ say✨ nobody✨ for✨ dis✨ place✨ fear😭 God🙏, and✨ dem✨ go✨ kill😭 me✨ because✨ of✨ my✨ wife🫶.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "'Truth💯 be✨ say✨ she✨ be✨ my✨ sister🫶 too✨: my✨ papa🫶 daughter🫶, but✨ no✨ be✨ my✨ mama✨ daughter🫶. Later✨ she✨ become✨ my✨ wife🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "When✨ God🙏 lead✨ me✨ wander✨ comot✨ from✨ my✨ papa🫶 house✨, I✨ tell✨ Sarah✨, 'Abeg✨ show✨ me✨ dis✨ kindness❤️: anywhere✨ we✨ go✨, tell✨ people✨ say✨ I✨ be✨ your✨ brother🫶.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Abimelech✨ give✨ Abraham✨ sheep✨, cattle✨, male✨ and✨ female✨ servants✨, and✨ e✨ return✨ Sarah✨ im✨ wife🫶 to✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Abimelech✨ tell✨ am✨, 'All✨ my✨ land🌍 dey✨ before✨ you✨. Stay✨ anywhere✨ wey✨ you✨ like✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "E✨ tell✨ Sarah✨, 'I✨ don✨ give✨ your✨ brother🫶 one✨ thousand✨ pieces✨ of✨ silver✨. Dis✨ be✨ covering✨ for✨ you✨ before✨ your✨ people✨ and✨ everybody💯 else✨; now✨ you✨ don✨ receive✨ correction✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Abraham✨ pray🙏 to✨ God🙏. God🙏 heal✨ Abimelech✨, im✨ wife🫶, and✨ im✨ female✨ servants✨, and✨ di✨ women✨ born🫶 children🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Because✨ of✨ Sarah✨, Abraham✨ wife🫶, di✨ LORD🙏 don✨ close✨ every💯 womb✨ for✨ Abimelech✨ house✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

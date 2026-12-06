@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 20,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "2b8daef218df1ff2d47060f22fda4f1cda6b711dd29b55e3e058a6a9ff1ed24e",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify speakers, Sarah’s relationship to Abraham, Abimelech’s innocence and warning, gifts, prayer and healed household, voice, emoji context, and rendering.",
+    "Verse 16 covering/reproof is interpretively difficult; check original languages and reliable commentaries before approval."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Abraham✨ moved✨ south✨ from✨ there✨. He✨ lived✨ between✨ Kadesh✨ and✨ Shur✨ for✨ a✨ while✨, then✨ stayed✨ in✨ Gerar✨ as✨ a✨ visitor✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Abraham✨ told✨ people✨ Sarah✨ was✨ his✨ sister🫶, though✨ she✨ was✨ his✨ wife🫶. Abimelech✨, king✨ of✨ Gerar✨, sent✨ for✨ Sarah✨ and✨ took✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "That✨ night✨ God🙏 came✨ to✨ Abimelech✨ in✨ a✨ dream✨: 'You✨ are✨ facing✨ death😭 because✨ the✨ woman✨ you✨ took✨ is✨ another✨ man's✨ wife🫶.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Abimelech✨ had✨ not✨ touched✨ her✨. 'Lord🙏, would✨ you✨ kill😭 a✨ nation✨ innocent✨ in✨ this✨ matter✨?' he✨ asked✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "'Abraham✨ told✨ me✨ she✨ was✨ his✨ sister🫶, and✨ Sarah✨ herself✨ said✨ he✨ was✨ her✨ brother🫶. I✨ did✨ this✨ with✨ a✨ clear✨ heart❤️ and✨ innocent✨ hands✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "God🙏 answered✨ in✨ the✨ dream✨: 'I✨ know✨ you✨ acted✨ with✨ a✨ clear✨ heart❤️. I✨ held✨ you✨ back✨ from✨ sinning✨ against✨ me✨; that✨ is✨ why✨ I✨ did✨ not✨ let✨ you✨ touch✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Now✨ return✨ her✨ to✨ her✨ husband🫶. He✨ is✨ a✨ prophet✨ and✨ will✨ pray🙏 for✨ you✨, and✨ you✨ will✨ live✨. Refuse✨, and✨ you✨ and✨ everyone💯 belonging✨ to✨ you✨ will✨ surely💯 die😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Abimelech✨ got✨ up✨ early✨, gathered✨ all✨ his✨ servants✨, and✨ told✨ them✨ what✨ had✨ happened✨. The✨ men✨ were✨ deeply✨ afraid✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "He✨ called✨ Abraham✨ in✨: 'What✨ have✨ you✨ done✨ to✨ us✨? What✨ did✨ I✨ do✨ to✨ you✨ that✨ you✨ brought✨ such✨ great💯 sin😭 on✨ me✨ and✨ my✨ kingdom✨? You✨ should✨ never✨ have✨ done✨ this✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Abimelech✨ pressed✨ him✨: 'What✨ did✨ you✨ see👀 here✨ that✨ made✨ you✨ do✨ this✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Abraham✨ answered✨, 'I✨ thought✨ there✨ was✨ no✨ fear😭 of✨ God🙏 in✨ this✨ place✨. I✨ believed✨ they✨ would✨ kill😭 me✨ because✨ of✨ my✨ wife🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "And✨ she✨ really✨ is✨ my✨ sister🫶: we✨ share✨ a✨ father🫶, though✨ not✨ a✨ mother🫶. She✨ became✨ my✨ wife🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "When✨ God🙏 led✨ me✨ wandering✨ away✨ from✨ my✨ father's🫶 house✨, I✨ asked✨ her✨ for✨ one✨ kindness❤️. Everywhere💯 we✨ go✨, say✨, 'He✨ is✨ my✨ brother🫶.''",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Abimelech✨ gave✨ Abraham✨ sheep✨, cattle✨, male✨ servants✨, and✨ female✨ servants✨. He✨ also✨ returned✨ Sarah✨, Abraham's✨ wife🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "He✨ told✨ Abraham✨, 'My✨ land🌍 is✨ open✨ to✨ you✨. Settle✨ wherever✨ you✨ please✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "To✨ Sarah✨ he✨ said✨, 'I✨ have✨ given✨ your✨ brother🫶 a✨ thousand✨ pieces✨ of✨ silver✨. This✨ is✨ a✨ covering✨ for✨ you✨ before✨ your✨ people✨ and✨ everyone💯 else✨; you✨ have✨ been✨ corrected✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Abraham✨ prayed🙏 to✨ God🙏. God🙏 healed✨ Abimelech✨, his✨ wife🫶, and✨ his✨ female✨ servants✨, and✨ the✨ women✨ had✨ children🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "The✨ LORD🙏 had✨ closed✨ every💯 womb✨ in✨ Abimelech's✨ household✨ because✨ of✨ Sarah✨, Abraham's✨ wife🫶.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
