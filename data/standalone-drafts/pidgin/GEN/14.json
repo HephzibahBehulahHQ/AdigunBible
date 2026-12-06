@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 14,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "345bb19605ab454664beb11436e5c9d95d30ca7aa7d0aba768e66a59a66da9fc",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Original wording drafted against the local Scripture source. Independently confirm every king, place, battle, participant, rescue, speech, and tithe, plus voice, emoji context, and rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "For✨ dat✨ time✨, Amraphel✨ na✨ king✨ for✨ Shinar✨, Arioch✨ for✨ Ellasar✨, Chedorlaomer✨ for✨ Elam✨, and✨ Tidal✨ na✨ king✨ of✨ nations✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Dis✨ four✨ kings✨ go✨ war😭 against✨ Bera✨ king✨ of✨ Sodom✨, Birsha✨ king✨ of✨ Gomorrah✨, Shinab✨ king✨ of✨ Admah✨, Shemeber✨ king✨ of✨ Zeboiim✨, and✨ di✨ king✨ of✨ Bela✨ wey✨ dem✨ dey✨ call✨ Zoar✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Dem✨ gather✨ together✨ for✨ Siddim✨ valley✨, wey✨ be✨ Salt✨ Sea🌍 area✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Dem✨ serve✨ Chedorlaomer✨ twelve✨ years✨; for✨ thirteenth✨ year✨, dem✨ rebel✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "For✨ fourteenth✨ year✨, Chedorlaomer✨ and✨ kings✨ wey✨ join✨ am✨ attack😭 Rephaim✨ for✨ Ashteroth✨ Karnaim✨, Zuzims✨ for✨ Ham✨, and✨ Emins✨ for✨ Shaveh✨ Kiriathaim✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "plus✨ Horites✨ for✨ their✨ mountain🌍 Seir✨, reach✨ Elparan✨ near✨ wilderness✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Dem✨ turn✨ back✨ reach✨ Enmishpat✨, wey✨ dem✨ dey✨ call✨ Kadesh✨, attack😭 all✨ Amalekite✨ land🌍 and✨ Amorites✨ wey✨ live✨ for✨ Hazezontamar✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Kings✨ of✨ Sodom✨, Gomorrah✨, Admah✨, Zeboiim✨, and✨ Bela✨ wey✨ be✨ Zoar✨ come✨ out✨ fight😭 dem✨ for✨ Siddim✨ valley✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Their✨ opponents✨ na✨ Chedorlaomer✨ king✨ of✨ Elam✨, Tidal✨ king✨ of✨ nations✨, Amraphel✨ king✨ of✨ Shinar✨, and✨ Arioch✨ king✨ of✨ Ellasar✨: four✨ kings✨ against✨ five✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Siddim✨ valley✨ full✨ of✨ tar✨ pits✨. Kings✨ of✨ Sodom✨ and✨ Gomorrah✨ run✨, fall✨ for✨ there✨; di✨ ones✨ wey✨ remain✨ run✨ go✨ mountains🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Winners✨ carry✨ all✨ Sodom✨ and✨ Gomorrah✨ goods✨ and✨ food✨, den✨ dem✨ waka✨ comot✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Dem✨ carry✨ Lot✨ too✨, Abram✨ brother🫶 pikin🫶 wey✨ live✨ for✨ Sodom✨, and✨ all✨ im✨ property✨, den✨ dem✨ leave✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "One✨ person✨ escape✨ come✨ tell✨ Abram✨ di✨ Hebrew✨. Abram✨ dey✨ live✨ for✨ Mamre✨ di✨ Amorite✨ plain🌍; Mamre✨ brothers🫶 na✨ Eshcol✨ and✨ Aner✨, and✨ all✨ three✨ join✨ Abram✨ as✨ allies✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "When✨ Abram✨ hear✨ say✨ dem✨ don✨ capture✨ im✨ relative✨ Lot✨, e✨ arm✨ di✨ three✨ hundred✨ and✨ eighteen✨ trained✨ men✨ wey✨ born🫶 for✨ im✨ house✨, pursue✨ attackers😭 reach✨ Dan✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "For✨ night✨, Abram✨ divide✨ im✨ men✨ into✨ groups✨, attack😭 dem✨, chase✨ dem✨ reach✨ Hobah✨ wey✨ dey✨ left✨ side✨ of✨ Damascus✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Abram✨ bring✨ back✨ all✨ di✨ goods✨, Lot✨ and✨ all✨ im✨ property✨, plus✨ di✨ women✨ and✨ all✨ di✨ other✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "After✨ Abram✨ defeat✨ Chedorlaomer✨ and✨ di✨ kings✨ wey✨ join✨ am✨, Sodom✨ king✨ come✨ meet✨ am✨ for✨ Shaveh✨ valley✨, wey✨ dem✨ dey✨ call✨ King✨ Valley✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Melchizedek✨ king✨ of✨ Salem✨ bring✨ bread✨ and✨ wine✨. E✨ na✨ priest🙏 of✨ God🙏 Most✨ High✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "E✨ bless🙏 Abram✨, talk✨, 'Make✨ God🙏 Most✨ High✨, owner✨ of✨ heaven🌍 and✨ earth🌍, bless🙏 Abram✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Make✨ God🙏 Most✨ High✨ receive✨ blessing🙏 too✨, because✨ na✨ im✨ deliver✨ your✨ enemies✨ into✨ your✨ hand✨.' Abram✨ give✨ Melchizedek✨ one✨ tenth✨ of✨ everything💯.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Sodom✨ king✨ tell✨ Abram✨, 'Give✨ me✨ di✨ people✨, but✨ keep✨ di✨ goods✨ for✨ yourself✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Abram✨ answer✨ am✨, 'I✨ don✨ raise✨ my✨ hand✨ swear✨ to✨ di✨ LORD🙏, God🙏 Most✨ High✨, owner✨ of✨ heaven🌍 and✨ earth🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "I✨ no✨ go✨ take✨ even✨ thread✨ or✨ sandal✨ strap✨, nothing✨ wey✨ belong✨ to✨ you✨, so✨ you✨ no✨ fit✨ talk✨ say✨, “Na✨ me✨ make✨ Abram✨ rich✨.”",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Only✨ wetin✨ di✨ young✨ men✨ don✨ eat✨, plus✨ di✨ share✨ for✨ Aner✨, Eshcol✨, and✨ Mamre✨ wey✨ go✨ with✨ me✨: make✨ dem✨ take✨ their✨ own✨ portion✨.'",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 14,
+  "mode": "genz",
+  "source": "local bible.zip plus owned AdigunBible mix candidate",
+  "sourceSha256": "345bb19605ab454664beb11436e5c9d95d30ca7aa7d0aba768e66a59a66da9fc",
+  "model": "editorial-from-owned-mix",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Original wording drafted against the local Scripture source. Independently confirm every king, place, battle, participant, rescue, speech, and tithe, plus voice, emoji context, and rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Back✨ then✨, four✨ kings✨ ran✨ the✨ scene✨: Amraphel✨ in✨ Shinar✨, Arioch✨ in✨ Ellasar✨, Chedorlaomer✨ in✨ Elam✨, and✨ Tidal✨ over✨ the✨ nations✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 2,
+      "text": "Those✨ four✨ kings✨ came✨ for✨ five✨ rivals✨: Bera✨ of✨ Sodom✨, Birsha✨ of✨ Gomorrah✨, Shinab✨ of✨ Admah✨, Shemeber✨ of✨ Zeboiim✨, and✨ the✨ king✨ of✨ Bela✨, also✨ called✨ Zoar✨. This✨ meant✨ war😭.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 3,
+      "text": "All✨ five✨ linked✨ up✨ in✨ the✨ valley✨ of✨ Siddim✨, in✨ the✨ Salt✨ Sea🌍 area✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 4,
+      "text": "They✨ had✨ served✨ Chedorlaomer✨ for✨ twelve✨ years✨. Year✨ thirteen✨, they✨ rebelled✨; the✨ alliance✨ was✨ over✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 5,
+      "text": "Year✨ fourteen✨, Chedorlaomer✨ and✨ his✨ allied✨ kings✨ hit✨ the✨ Rephaim✨ at✨ Ashteroth✨ Karnaim✨, the✨ Zuzims✨ at✨ Ham✨, and✨ the✨ Emins✨ at✨ Shaveh✨ Kiriathaim✨,",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 6,
+      "text": "then✨ pushed✨ on✨ against✨ the✨ Horites✨ in✨ the✨ mountains🌍 of✨ Seir✨, all✨ the✨ way✨ to✨ Elparan✨ by✨ the✨ wilderness✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 7,
+      "text": "They✨ doubled✨ back✨ to✨ Enmishpat✨, also✨ called✨ Kadesh✨, and✨ attacked😭 the✨ whole💯 Amalekite✨ country🌍 and✨ the✨ Amorites✨ living✨ in✨ Hazezontamar✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 8,
+      "text": "That✨ brought✨ out✨ the✨ kings✨ of✨ Sodom✨, Gomorrah✨, Admah✨, Zeboiim✨, and✨ Bela✨, called✨ Zoar✨. They✨ lined✨ up✨ for✨ battle😭 in✨ Siddim✨ valley✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 9,
+      "text": "Across✨ from✨ them✨ stood✨ Chedorlaomer✨ of✨ Elam✨, Tidal✨ over✨ the✨ nations✨, Amraphel✨ of✨ Shinar✨, and✨ Arioch✨ of✨ Ellasar✨. Four✨ kings✨ against✨ five✨, for✨ real✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 10,
+      "text": "Siddim✨ valley✨ had✨ tar✨ pits✨ all✨ over✨. The✨ kings✨ of✨ Sodom✨ and✨ Gomorrah✨ ran✨ and✨ fell✨ into✨ them✨; the✨ rest🕊️ bolted✨ for✨ the✨ hills✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 11,
+      "text": "The✨ winning✨ side✨ hauled✨ off✨ all✨ the✨ goods✨ and✨ food✨ from✨ Sodom✨ and✨ Gomorrah✨, then✨ left✨ the✨ place✨ behind✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 12,
+      "text": "They✨ grabbed✨ Lot✨ too✨, Abram's✨ nephew✨ who✨ lived✨ in✨ Sodom✨, along✨ with✨ everything💯 he✨ owned✨, and✨ marched✨ away✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 13,
+      "text": "One✨ survivor✨ got✨ out✨ and✨ brought✨ the✨ news✨ to✨ Abram✨ the✨ Hebrew✨. Abram✨ was✨ living✨ on✨ the✨ plain🌍 of✨ Mamre✨ the✨ Amorite✨; Mamre✨ and✨ his✨ brothers🫶 Eshcol✨ and✨ Aner✨ were✨ Abram's✨ allies✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 14,
+      "text": "When✨ Abram✨ heard✨ his✨ relative✨ had✨ been✨ captured✨, he✨ armed✨ all✨ 318✨ trained✨ men✨ born🫶 in✨ his✨ household✨ and✨ chased✨ the✨ raiders✨ as✨ far✨ as✨ Dan✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 15,
+      "text": "At✨ night✨ Abram✨ split✨ his✨ men✨ into✨ groups✨, struck✨ the✨ enemy✨, and✨ kept✨ chasing✨ them✨ to✨ Hobah✨, left✨ of✨ Damascus✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 16,
+      "text": "He✨ brought✨ back✨ all✨ the✨ stolen✨ goods✨, Lot✨ and✨ his✨ possessions✨, the✨ women✨, and✨ the✨ rest🕊️ of✨ the✨ people✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 17,
+      "text": "After✨ Abram✨ defeated✨ Chedorlaomer✨ and✨ the✨ kings✨ with✨ him✨, the✨ king✨ of✨ Sodom✨ came✨ out✨ to✨ meet✨ Abram✨ in✨ the✨ valley✨ of✨ Shaveh✨, the✨ King's✨ Valley✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 18,
+      "text": "Then✨ Melchizedek✨, Salem's✨ king✨, showed✨ up✨ with✨ bread✨ and✨ wine✨. He✨ served✨ as✨ priest🙏 of✨ God🙏 Most✨ High✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 19,
+      "text": "Then✨ Melchizedek✨ blessed🙏 Abram✨: 'May✨ God🙏 Most✨ High✨, owner✨ of✨ heaven🌍 and✨ earth🌍, bless🙏 Abram✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 20,
+      "text": "And✨ may✨ God🙏 Most✨ High✨ be✨ blessed🙏, for✨ he✨ handed✨ your✨ enemies✨ over✨ to✨ you✨.' Abram✨ gave✨ Melchizedek✨ a✨ tenth✨ of✨ everything💯.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 21,
+      "text": "The✨ king✨ of✨ Sodom✨ told✨ Abram✨, 'Give✨ me✨ the✨ people✨; you✨ can✨ keep✨ the✨ goods✨.'",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 22,
+      "text": "Abram✨ stood✨ firm✨ with✨ the✨ king✨ of✨ Sodom✨: 'I✨ raised✨ my✨ hand✨ and✨ swore✨ to✨ the✨ LORD🙏, God🙏 Most✨ High✨, owner✨ of✨ heaven🌍 and✨ earth🌍.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 23,
+      "text": "I✨ will✨ take✨ nothing✨ of✨ yours✨, not✨ even✨ a✨ thread✨ or✨ a✨ sandal✨ strap✨. You✨ will✨ never✨ get✨ to✨ say✨, \"I✨ made✨ Abram✨ rich✨.\"",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 24,
+      "text": "Only✨ what✨ the✨ young✨ men✨ already✨ ate✨ is✨ excepted✨. My✨ allies✨ Aner✨, Eshcol✨, and✨ Mamre✨ can✨ take✨ their✨ own✨ share✨.'",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    }
+  ]
+}

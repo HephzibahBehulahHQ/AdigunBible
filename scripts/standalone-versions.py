@@ -142,7 +142,8 @@ def emojify_draft(text):
             return '🫶'
         if value.startswith(('death', 'die', 'weep', 'cry', 'sorrow', 'kill', 'murder',
                              'curse', 'plague', 'famine', 'wicked', 'evil', 'blood',
-                             'fear', 'dread', 'trouble', 'fight', 'strife', 'destroy')):
+                             'fear', 'dread', 'trouble', 'fight', 'strife', 'destroy',
+                             'attack', 'battle', 'captive', 'slaughter', 'wound')):
             return '😭'
         if value in ('sin', 'sins', 'sinned', 'sinner', 'sinners', 'war', 'wars'):
             return '😭'
