@@ -17,6 +17,8 @@ The existing AdigunBible mixed wording comes from the reader source files throug
 
 The exporter also writes `data/base/adigunbible_glosses.json` from the reader's contextual glosses. `scripts/derive-genz-from-mix.py` replaces glossed phrases in the project's own mixed wording to prepare separate pending Gen Z candidates. Its output is never imported automatically; unmatched glosses and remaining foreign script are flagged per verse, and meaning, voice, and emoji still require editorial checks.
 
+`scripts/check-pidgin-voice.py` trains a small warning classifier from the same reader glosses where `language` is `pcm`, pairing each original Pidgin phrase with its contextual English meaning. No external Pidgin Bible text or model weights are used for that check. Its held-out phrase metrics are a triage measure only; the report never approves or imports a verse.
+
 No complete Nigerian Pidgin or standalone Gen Z corpus is included. Their schema fields are `null`, so the reader uses the mixed verse fallback. Do not copy a source solely because a repository's *software* license is open; Scripture-text rights must be verified separately.
 
 ## Local draft models
