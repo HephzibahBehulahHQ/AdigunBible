@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 4,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "a41af08022854558ed749d6082e52beb629eb46cd7263431f4db73fb3ce2fc66",
+  "model": "naija-pidgin-4b",
+  "provider": "local",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-pending-review",
+  "reviewIssues": [
+    "Verse 2 changes Abel from Cain's brother to Eve's brother; correct the relationship before approval.",
+    "A local AI meaning check missed the verse 2 relationship error; its favorable answer is not approval.",
+    "Verse 3 and other sampled lines retain formal English; review the whole chapter for idiomatic Nigerian Pidgin.",
+    "Verse 18 now uses a genealogy template; check every parent-child link, idiomatic voice, and emojis. Verse 26 uses gloss-sourced input and needs idiomatic Pidgin review. These sampled issues are not exhaustive."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Adam✨ don✨ meet✨ Eve✨, and✨ she✨ don✨ conceive✨, and✨ she✨ don✨ bear✨ Cain✨, and✨ she✨ talk✨ say✨, \"I✨ don✨ get✨ a✨ man✨ from✨ the✨ LORD🙏.\""
+    },
+    {
+      "number": 2,
+      "text": "She✨ again✨ give✨ birth✨ to✨ her✨ brother✨ Abel✨. Abel✨ be✨ person✨ wey✨ dey✨ raise✨ sheep✨, but✨ Cain✨ be✨ person✨ wey✨ dey✨ till✨ the✨ ground✨."
+    },
+    {
+      "number": 3,
+      "text": "And✨ later✨, it✨ happened✨ that✨ Cain✨ brought✨ a✨ fruit✨ from✨ the✨ ground✨ as✨ an✨ offering✨ to✨ the✨ Lord🙏."
+    },
+    {
+      "number": 4,
+      "text": "Abel✨, e✨ also✨ bring✨ of✨ firstlings✨ of✨ his✨ flock✨ and✨ of✨ the✨ fat✨ of✨ am✨. And✨ God🙏 respect✨ to✨ Abel✨ and✨ to✨ his✨ offering✨."
+    },
+    {
+      "number": 5,
+      "text": "But✨ for✨ Cain✨ and✨ for✨ his✨ offering✨, God🙏 no✨ show✨ respect✨. Cain✨ get✨ very✨ angry✨, and✨ his✨ face✨ drop✨."
+    },
+    {
+      "number": 6,
+      "text": "And✨ God🙏 talk✨ to✨ Cain✨ say✨, \"Why✨ you✨ dey✨ angry✨? And✨ why✨ your✨ face✨ fall✨?\""
+    },
+    {
+      "number": 7,
+      "text": "If✨ you✨ do✨ well✨, you✨ no✨ go✨ be✨ accepted✨? If✨ you✨ no✨ do✨ well✨, sin✨ go✨ dey✨ at✨ the✨ door✨. And✨ for✨ you✨, go✨ be✨ the✨ desire✨, and✨ you✨ go✨ rule✨ over✨ am✨."
+    },
+    {
+      "number": 8,
+      "text": "Cain✨ talk✨ with✨ his✨ brother✨ Abel✨, and✨ as✨ dem✨ dey✨ field✨, Cain✨ rise✨ against✨ his✨ brother✨, and✨ kill✨ am✨."
+    },
+    {
+      "number": 9,
+      "text": "And✨ the✨ LORD🙏 talk✨ to✨ Cain✨ say✨, \"Where✨ be✨ Abel✨ your✨ brother✨?\" Cain✨ say✨, \"I✨ no✨ know✨.\" \"Am✨ I✨ my✨ brother's✨ keeper✨?\""
+    },
+    {
+      "number": 10,
+      "text": "And✨ e✨ say✨, \"Wetin✨ you✨ don✨ do✨?\" Dis✨ voice✨ of✨ your✨ brother✨ blood✨ dey✨ cry😭 to✨ me✨ from✨ di✨ ground✨."
+    },
+    {
+      "number": 11,
+      "text": "And✨ now✨ you✨ dey✨ cursed✨ from✨ dis✨ ground✨, wey✨ don✨ open✨ mouth✨ to✨ receive✨ your✨ brother✨ blood✨ from✨ your✨ hand✨;"
+    },
+    {
+      "number": 12,
+      "text": "When✨ you✨ dey✨ till✨ the✨ ground✨, e✨ go✨ no✨ give✨ you✨ strength✨ any✨ more✨, you✨ go✨ become✨ one✨ person✨ wey✨ dey✨ run✨ away✨ and✨ dey✨ wander✨ for✨ the✨ land🌍."
+    },
+    {
+      "number": 13,
+      "text": "Cain✨ talk✨ to✨ the✨ Lord🙏 say✨: \"My✨ punishment✨ no✨ be✨ small✨, I✨ no✨ fit✨ bear✨ am✨.\""
+    },
+    {
+      "number": 14,
+      "text": "I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨ chop✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨ don✨, I✨"
+    },
+    {
+      "number": 15,
+      "text": "And✨ the✨ LORD🙏 talk✨ to✨ him✨, \"So✨ whoever✨ kill✨ Cain✨, him✨ go✨ kill✨ seven✨ times✨.\" And✨ the✨ LORD🙏 put✨ mark✨ on✨ Cain✨, so✨ no✨ man✨ find✨ him✨ and✨ kill✨ him✨."
+    },
+    {
+      "number": 16,
+      "text": "Cain✨ go✨ out✨ from✨ the✨ presence✨ of✨ the✨ LORD🙏, and✨ dey✨ live✨ for✨ land🌍 of✨ Nod✨, on✨ east✨ of✨ Eden✨."
+    },
+    {
+      "number": 17,
+      "text": "Cain✨ know✨ im✨ wife✨, and✨ she✨ conceive✨, and✨ she✨ give✨ birth✨ to✨ Enoch✨. He✨ build✨ city✨, and✨ e✨ name✨ the✨ city✨ after✨ im✨ son✨ Enoch✨."
+    },
+    {
+      "number": 18,
+      "text": "Enoch✨ na✨ Irad✨ papa✨; Irad✨ na✨ Mehujael✨ papa✨; Mehujael✨ na✨ Methusael✨ papa✨; Methusael✨ na✨ Lamech✨ papa✨.",
+      "draftMethod": "genealogy-template"
+    },
+    {
+      "number": 19,
+      "text": "Lamech✨ marry✨ two✨ wives✨: one✨ name✨ be✨ Adah✨, and✨ the✨ other✨ name✨ be✨ Zillah✨."
+    },
+    {
+      "number": 20,
+      "text": "And✨ Adah✨ bear✨ Jabal✨: Jabal✨ be✨ the✨ father✨ of✨ those✨ wey✨ dey✨ live✨ for✨ tents✨, and✨ of✨ those✨ wey✨ dey✨ raise✨ cattle✨."
+    },
+    {
+      "number": 21,
+      "text": "Jubal✨ be✨ the✨ father✨ of✨ all✨ people✨ wey✨ dey✨ play✨ harp✨ and✨ organ✨."
+    },
+    {
+      "number": 22,
+      "text": "And✨ Zillah✨, she✨ also✨ bare✨ Tubalcain✨, a✨ person✨ wey✨ sabi✨ all✨ kind✨ of✨ crafts✨ for✨ brass✨ and✨ iron✨: and✨ the✨ sister✨ of✨ Tubalcain✨ be✨ Naamah✨."
+    },
+    {
+      "number": 23,
+      "text": "I✨ tell✨ my✨ wife✨ Adah✨ and✨ Zillah✨, listen✨ well✨, my✨ wives✨, to✨ my✨ words✨. I✨ have✨ killed✨ a✨ man✨ in✨ pain✨ and✨ a✨ young✨ man✨ in✨ hurt✨."
+    },
+    {
+      "number": 24,
+      "text": "If✨ Cain✨ be✨ avenged✨ sevenfold✨, na✨ Lamech✨ go✨ get✨ seventy✨ and✨ sevenfold✨."
+    },
+    {
+      "number": 25,
+      "text": "Adam✨ know✨ im✨ wife✨ again✨, and✨ she✨ give✨ birth✨ to✨ a✨ son✨, and✨ she✨ name✨ am✨ Seth✨: God🙏, she✨ talk✨, don✨ appoint✨ me✨ another✨ seed👀 instead✨ of✨ Abel✨, who✨ Cain✨ kill✨."
+    },
+    {
+      "number": 26,
+      "text": "Seth✨ also✨ get✨ another✨ child✨, a✨ son✨, and✨ him✨ name✨ Enosh✨. Dis✨ time✨, people✨ start🔥 to✨ call✨ on✨ the✨ name✨ of✨ the✨ LORD🙏.",
+      "draftInput": "reader-mix-glossed",
+      "draftInputSha256": "ce18b193b1a2313ff7573e9cf97b7fa8339b6fb66999c0c771581236b00859d1"
+    }
+  ]
+}

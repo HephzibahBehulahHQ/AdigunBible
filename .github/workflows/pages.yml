@@ -60,6 +60,8 @@ jobs:
       - run: node scripts/edition-coverage.mjs
       - run: node --test scripts/product-access.test.mjs scripts/reader-language-views.test.mjs scripts/reader-version-store.test.mjs
       - run: python3 scripts/derive-genz-from-mix.test.py
+      - run: python3 scripts/standalone-versions.test.py
+      - run: python3 scripts/audit-standalone-drafts.test.py
       - run: node scripts/build-legacy-redirect.mjs
 
   package-pages:

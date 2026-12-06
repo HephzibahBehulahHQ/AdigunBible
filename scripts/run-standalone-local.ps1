@@ -4,6 +4,9 @@ param(
     [int]$Chapter,
     [ValidateRange(1, 100000)][int]$MaxRequests = 1,
     [switch]$RepairInvalid,
+    [switch]$ContinueOnError,
+    [switch]$RetryFailed,
+    [switch]$PreferMixSource,
     [string]$ReviseVerses = '',
     [string]$RevisionHint = '',
     [switch]$Audit,
@@ -24,6 +27,9 @@ if ($Audit -and (-not $Book -or $Chapter -lt 1 -or $RepairInvalid -or $ReviseVer
     throw 'AI audit requires one book and chapter and cannot revise draft text.'
 }
 if ($Verses -and -not $Audit) { throw 'Selecting audit verses requires -Audit.' }
+if ($RetryFailed -and -not $ContinueOnError) { throw 'Retrying rejected verses requires -ContinueOnError.' }
+if ($Audit -and ($ContinueOnError -or $RetryFailed)) { throw 'Draft retry options are unavailable during AI audit.' }
+if ($Audit -and $PreferMixSource) { throw 'Mixed reader source is unavailable during AI audit.' }
 $root = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
 Set-Location $root
 if (-not $ModelFile) {
@@ -71,6 +77,9 @@ try {
         if ($Book) { $generatorArgs += @('--book', $Book.ToUpperInvariant()) }
         if ($Chapter -gt 0) { $generatorArgs += @('--chapter', [string]$Chapter) }
         if ($RepairInvalid) { $generatorArgs += '--repair-invalid' }
+        if ($ContinueOnError) { $generatorArgs += '--continue-on-error' }
+        if ($RetryFailed) { $generatorArgs += '--retry-failed' }
+        if ($PreferMixSource) { $generatorArgs += '--prefer-mix-source' }
         if ($ReviseVerses) { $generatorArgs += @('--revise-verses', $ReviseVerses) }
         if ($RevisionHint) { $generatorArgs += @('--revision-hint', $RevisionHint) }
     }

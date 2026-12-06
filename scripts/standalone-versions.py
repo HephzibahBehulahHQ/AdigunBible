@@ -11,6 +11,7 @@ import hashlib
 import json
 import os
 import re
+import runpy
 import sys
 import urllib.error
 import urllib.parse
@@ -82,6 +83,23 @@ def load_source(base_path=ROOT / 'data/base/adigunbible_mix.json', zip_path=ROOT
     return {key: source[key] for key in expected}
 
 
+def load_mix_sources(base_path=ROOT / 'data/base/adigunbible_mix.json',
+                     gloss_path=ROOT / 'data/base/adigunbible_glosses.json'):
+    """Use owned mixed wording only where every contextual gloss resolves."""
+    replace = runpy.run_path(str(ROOT / 'scripts/derive-genz-from-mix.py'))['replace_glosses']
+    base = json.loads(base_path.read_text(encoding='utf-8'))
+    glosses = json.loads(gloss_path.read_text(encoding='utf-8'))
+    sources = {}
+    for row in base:
+        key = f"{row['bookCode']}:{row['chapter']}:{row['verse']}"
+        if key not in glosses:
+            continue
+        text, unresolved = replace(row['versions']['mix'], glosses[key])
+        if not unresolved and not re.search(r'[\u0590-\u05ff\u0600-\u06ff]', text):
+            sources[(row['bookCode'], row['chapter'], row['verse'])] = text
+    return sources
+
+
 def source_hash(verses):
     canonical = json.dumps(verses, sort_keys=True, ensure_ascii=False, separators=(',', ':'))
     return hashlib.sha256(canonical.encode('utf-8')).hexdigest()
@@ -120,6 +138,25 @@ def emojify_draft(text):
 def pidgin_day_marker(original):
     match = DAY_MARKER.fullmatch(original)
     return emojify_draft(f'Evening come, morning follow; na di {match.group(1)} day.') if match else None
+
+
+def pidgin_genealogy_template(original):
+    """Preserve a complete, unambiguous father-to-child chain in Pidgin."""
+    if not original.endswith('.'):
+        return None
+    segments = re.split(r':\s*and\s+', original[:-1], flags=re.IGNORECASE)
+    if len(segments) < 2:
+        return None
+    first = re.fullmatch(r'And unto ([A-Za-z][A-Za-z\'-]*) was born ([A-Za-z][A-Za-z\'-]*)', segments[0])
+    if not first:
+        return None
+    pairs = [(first.group(1), first.group(2))]
+    for segment in segments[1:]:
+        match = re.fullmatch(r'([A-Za-z][A-Za-z\'-]*) begat ([A-Za-z][A-Za-z\'-]*)', segment)
+        if not match or match.group(1) != pairs[-1][1]:
+            return None
+        pairs.append((match.group(1), match.group(2)))
+    return emojify_draft('; '.join(f'{parent} na {child} papa' for parent, child in pairs) + '.')
 
 
 def prompt_for(mode):
@@ -164,6 +201,14 @@ def validate_rows(rows, wanted, originals, mode):
             raise ValueError(f'Unexpected foreign script in standalone verse {number}')
         cleaned.append({'number': number, 'text': text})
     return cleaned
+
+
+def reject_copied_mix(row, mix_source):
+    plain = row['text']
+    for emoji in PALETTE:
+        plain = plain.replace(emoji, '')
+    if SequenceMatcher(None, plain.casefold(), mix_source.casefold()).ratio() >= 0.88:
+        raise ValueError(f'Input wording too closely copied at verse {row["number"]}')
 
 
 def retain_valid_drafts(rows, originals, mode, repair=False):
@@ -252,7 +297,7 @@ def run_local(url, model, mode, number, original, feedback='', previous='', foll
         task += f'\nEditorial correction to preserve meaning: {revision_hint}'
     if feedback:
         task += f'\nYour previous answer failed validation: {feedback}. Write the whole verse again; obey the language and format requirements.'
-        if feedback.startswith('Source text') or feedback.startswith('Source wording'):
+        if feedback.startswith(('Source text', 'Source wording', 'Input wording')):
             task += (' Recast each formal phrase in your own contemporary words while keeping its '
                      'exact meaning. For example, “thou shalt surely die” means “you will die for sure”. '
                      'Keep the speaker and every source claim; do not copy the source sentence.')
@@ -292,6 +337,12 @@ def main(argv=None):
     parser.add_argument('--dry-run', action='store_true')
     parser.add_argument('--repair-invalid', action='store_true',
                         help='Regenerate pending draft rows that fail structural validation')
+    parser.add_argument('--continue-on-error', action='store_true',
+                        help='Record rejected local verses and continue drafting later verses')
+    parser.add_argument('--retry-failed', action='store_true',
+                        help='Retry verses previously rejected with --continue-on-error')
+    parser.add_argument('--prefer-mix-source', action='store_true',
+                        help='Use owned gloss-resolved mixed text as local model input when available')
     parser.add_argument('--revise-verses', help='Comma-separated verse numbers to regenerate in one selected chapter')
     parser.add_argument('--revision-hint', help='Meaning correction for one revised verse')
     parser.add_argument('--provider', choices=('local', 'cloudflare'), default='local')
@@ -304,6 +355,12 @@ def main(argv=None):
         parser.error('max-requests must be positive and chunk-size must be 1..8')
     if args.provider == 'local' and args.chunk_size != 1:
         parser.error('local drafting requires one verse per request')
+    if args.provider != 'local' and args.continue_on_error:
+        parser.error('--continue-on-error requires the local provider')
+    if args.retry_failed and not args.continue_on_error:
+        parser.error('--retry-failed requires --continue-on-error')
+    if args.prefer_mix_source and args.provider != 'local':
+        parser.error('--prefer-mix-source requires the local provider')
     if args.chapter and not args.book:
         parser.error('--chapter requires --book')
     if args.revise_verses and (not args.book or not args.chapter or
@@ -313,6 +370,7 @@ def main(argv=None):
                                len(args.revision_hint) > 300):
         parser.error('--revision-hint requires exactly one revised verse and at most 300 characters')
     source = load_source()
+    mix_sources = load_mix_sources() if args.prefer_mix_source else {}
     model = args.model or (MODEL if args.provider == 'cloudflare' else LOCAL_MODELS[args.mode])
     book_filter = args.book.upper() if args.book else None
     targets = select_targets(source, book_filter, args.chapter)
@@ -348,10 +406,17 @@ def main(argv=None):
             raise ValueError(f'Stale or wrong-mode draft: {path}')
         existing, rejected = retain_valid_drafts(document.get('verses', []), originals,
                                                  args.mode, args.repair_invalid)
+        failed = document.get('failedVerses', {})
+        if not isinstance(failed, dict) or any(not str(number).isdigit() or
+               int(number) not in originals or not isinstance(reason, str)
+               for number, reason in failed.items()):
+            raise ValueError(f'Invalid failed-verse records: {path}')
         revisions = {int(number) for number in args.revise_verses.split(',')} if args.revise_verses else set()
         if not revisions <= set(originals):
             parser.error('A revision verse number is outside the selected chapter')
         existing = [row for row in existing if row['number'] not in revisions]
+        for number in revisions:
+            failed.pop(str(number), None)
         if rejected or revisions:
             document['verses'] = existing
             document.setdefault('reviewIssues', []).extend(
@@ -363,16 +428,22 @@ def main(argv=None):
             save_draft(path, document)
             print(json.dumps({'book': book, 'chapter': chapter, 'rejected_draft_rows': rejected}))
         completed = [row['number'] for row in existing]
-        missing = [number for number in sorted(originals) if number not in completed]
+        missing = [number for number in sorted(originals) if number not in completed and
+                   (not args.continue_on_error or args.retry_failed or str(number) not in failed)]
         for offset in range(0, len(missing), args.chunk_size):
             batch = missing[offset:offset + args.chunk_size]
             payload = [{'number': number, 'text': originals[number]} for number in batch]
-            template = (pidgin_day_marker(originals[batch[0]])
-                        if args.provider == 'local' and args.mode == 'pidgin' else None)
+            day_template = (pidgin_day_marker(originals[batch[0]])
+                            if args.provider == 'local' and args.mode == 'pidgin' else None)
+            genealogy_template = (pidgin_genealogy_template(originals[batch[0]])
+                                  if args.provider == 'local' and args.mode == 'pidgin' else None)
+            template = day_template or genealogy_template
             if args.provider == 'local':
                 number = batch[0]
+                model_input = mix_sources.get((book, chapter, number), originals[number])
                 if template:
                     cleaned = validate_rows([{'number': number, 'text': template}], batch, originals, args.mode)
+                    cleaned[0]['draftMethod'] = ('day-marker-template' if day_template else 'genealogy-template')
                 else:
                     feedback = ''
                     for attempt in range(3):
@@ -381,17 +452,28 @@ def main(argv=None):
                                               'status': 'request cap reached'}))
                             return 0
                         generated = [run_local(args.local_url, model, args.mode, number,
-                                               originals[number], feedback,
+                                               model_input, feedback,
                                                originals.get(number - 1, ''), originals.get(number + 1, ''),
                                                args.revision_hint or '')]
                         requests += 1
                         try:
                             cleaned = validate_rows(generated, batch, originals, args.mode)
+                            if model_input != originals[number]:
+                                reject_copied_mix(cleaned[0], model_input)
+                                cleaned[0]['draftInput'] = 'reader-mix-glossed'
+                                cleaned[0]['draftInputSha256'] = hashlib.sha256(model_input.encode('utf-8')).hexdigest()
                             break
                         except ValueError as error:
                             feedback = str(error)
                             if attempt == 2:
-                                raise ValueError(f'Local model failed {book} {chapter}:{number} after 3 tries: {feedback}') from error
+                                if not args.continue_on_error:
+                                    raise ValueError(f'Local model failed {book} {chapter}:{number} after 3 tries: {feedback}') from error
+                                failed[str(number)] = feedback
+                                document['failedVerses'] = failed
+                                save_draft(path, document)
+                                print(json.dumps({'book': book, 'chapter': chapter, 'verse': number,
+                                                  'status': 'rejected after 3 tries', 'reason': feedback}))
+                                cleaned = []
             else:
                 if requests >= args.max_requests:
                     print(json.dumps({'requests_used': requests, 'next': f'{book} {chapter}',
@@ -400,6 +482,12 @@ def main(argv=None):
                 generated = run_cloudflare(account, token, model, prompt_for(args.mode), payload)
                 requests += 1
                 cleaned = validate_rows(generated, batch, originals, args.mode)
+            if not cleaned:
+                continue
+            if str(batch[0]) in failed:
+                del failed[str(batch[0])]
+                if not failed:
+                    document.pop('failedVerses', None)
             document['verses'].extend(cleaned)
             document['verses'].sort(key=lambda row: row['number'])
             save_draft(path, document)

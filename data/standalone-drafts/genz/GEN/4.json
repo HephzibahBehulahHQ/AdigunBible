@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 4,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "a41af08022854558ed749d6082e52beb629eb46cd7263431f4db73fb3ce2fc66",
+  "model": "qwen3-8b",
+  "provider": "local",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-pending-review",
+  "reviewIssues": [
+    "Verse 1 uses a flippant euphemism for Adam and Eve; restore the scene's emotional weight.",
+    "Verse 3 retains formal source syntax rather than full original Gen Z voice.",
+    "Verse 8 trivializes Abel's murder and changes the field to the wild.",
+    "Verse 14 distorts Cain's banishment and fear of death with game and system metaphors. These sampled issues are not exhaustive."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Adam✨ got✨ down✨ with✨ Eve✨ his✨ wife✨, and✨ she✨ got✨ pregnant✨, had✨ Cain✨, and✨ said✨, \"I✨ got✨ a✨ man✨ from✨ God🙏.\""
+    },
+    {
+      "number": 2,
+      "text": "She✨ had✨ another✨ kid✨, Cain's✨ brother✨ Abel✨. Abel✨ took✨ care✨ of✨ sheep✨, Cain✨ worked✨ the✨ land🌍."
+    },
+    {
+      "number": 3,
+      "text": "And✨ in✨ the✨ time✨, it✨ happened✨, that✨ Cain✨ brought✨ from✨ the✨ fruit✨ of✨ the✨ ground✨ an✨ offering✨ to✨ the✨ LORD🙏."
+    },
+    {
+      "number": 4,
+      "text": "And✨ Abel✨, he✨ brought✨ the✨ firstborn✨ of✨ his✨ flock✨ and✨ the✨ best✨ parts✨. And✨ the✨ LORD🙏 looked👀 on✨ Abel✨ and✨ his✨ offering✨, yeah✨."
+    },
+    {
+      "number": 5,
+      "text": "But✨ Cain's✨ offering✨ didn't✨ land🌍 with✨ God's🙏 approval✨. Cain✨ got✨ real✨ mad✨, his✨ face✨ dropped✨."
+    },
+    {
+      "number": 6,
+      "text": "And✨ the✨ LORD🙏 said✨ to✨ Cain✨, Why✨ are✨ you✨ mad✨? And✨ why’s✨ your✨ face✨ so✨ down✨?"
+    },
+    {
+      "number": 7,
+      "text": "If✨ you✨ do✨ good✨, will✨ you✨ not✨ be✨ accepted✨? And✨ if✨ you✨ don’t✨ do✨ good✨, sin✨ is✨ waiting✨ at✨ the✨ door✨. It’ll✨ want✨ you✨, and✨ you’ll✨ be✨ in✨ charge✨ of✨ it✨."
+    },
+    {
+      "number": 8,
+      "text": "Cain✨ chatted✨ up✨ Abel✨ his✨ bro✨, then✨ boom✨—out✨ in✨ the✨ wild✨, Cain✨ went✨ off✨ on✨ Abel✨ his✨ bro✨, and✨ popped✨ him✨."
+    },
+    {
+      "number": 9,
+      "text": "And✨ the✨ LORD🙏 said✨ to✨ Cain✨, Where’s✨ Abel✨ your✨ brother✨? Cain✨ replied✨, I✨ don’t✨ know✨. Am✨ I✨ my✨ brother’s✨ keeper✨?"
+    },
+    {
+      "number": 10,
+      "text": "And✨ he✨ said✨, What✨ did✨ you✨ do✨? Your✨ brother’s✨ blood✨ is✨ screaming✨ to✨ me✨ from✨ the✨ ground✨."
+    },
+    {
+      "number": 11,
+      "text": "And✨ now✨ you're✨ cursed✨ by✨ the✨ earth🌍, which✨ just✨ opened✨ up✨ to✨ swallow✨ your✨ brother's✨ blood✨ from✨ your✨ hand✨."
+    },
+    {
+      "number": 12,
+      "text": "When✨ you✨ work✨ the✨ land🌍, it'll✨ stop✨ giving✨ you✨ what✨ you✨ need✨, and✨ you'll✨ be✨ a✨ wanderer✨, living✨ off✨ the✨ scraps✨, moving✨ from✨ place✨ to✨ place✨, never✨ staying✨ put✨."
+    },
+    {
+      "number": 13,
+      "text": "Cain✨ told✨ God🙏, My✨ punishment✨ is✨ bigger✨ than✨ I✨ can✨ handle✨."
+    },
+    {
+      "number": 14,
+      "text": "Yo✨, you✨ just✨ kicked✨ me✨ outta✨ the✨ game✨ today✨, outta✨ your✨ sight✨, and✨ I’m✨ gonna✨ be✨ a✨ ghost✨ in✨ the✨ system✨, moving✨ from✨ place✨ to✨ place✨, and✨ if✨ anyone✨ catches✨ me✨, they’re✨ gonna✨ end✨ my✨ vibe✨ for✨ good✨."
+    },
+    {
+      "number": 15,
+      "text": "And✨ the✨ LORD🙏 said✨ to✨ him✨, Therefore✨ whoever✨ kills✨ Cain✨, vengeance✨ shall✨ be✨ taken✨ on✨ them✨ sevenfold✨. And✨ the✨ LORD🙏 put✨ a✨ mark✨ on✨ Cain✨, so✨ that✨ whoever✨ finds✨ him✨ wouldn’t✨ kill✨ him✨."
+    },
+    {
+      "number": 16,
+      "text": "Cain✨ left✨ God's🙏 face✨ and✨ settled✨ in✨ Nod✨, east✨ of✨ Eden✨."
+    },
+    {
+      "number": 17,
+      "text": "Cain✨ knew✨ his✨ wife✨, she✨ got✨ pregnant✨, had✨ Enoch✨, he✨ built✨ a✨ city✨, named✨ it✨ after✨ his✨ son✨ Enoch✨."
+    },
+    {
+      "number": 18,
+      "text": "Enoch✨ had✨ a✨ kid✨ named✨ Irad✨, Irad✨ had✨ a✨ kid✨ named✨ Mehujael✨, Mehujael✨ had✨ a✨ kid✨ named✨ Methusael✨, Methusael✨ had✨ a✨ kid✨ named✨ Lamech✨."
+    },
+    {
+      "number": 19,
+      "text": "Lamech✨ got✨ two✨ bitches✨, one✨ named✨ Adah✨, the✨ other✨ Zillah✨."
+    },
+    {
+      "number": 20,
+      "text": "And✨ Adah✨ had✨ Jabal✨: he✨ was✨ the✨ dad✨ of✨ the✨ ones✨ who✨ live✨ in✨ tents✨ and✨ the✨ ones✨ who✨ own✨ cows✨."
+    },
+    {
+      "number": 21,
+      "text": "And✨ his✨ brother's✨ name✨ was✨ Jubal✨—man✨, he✨ was✨ the✨ dad✨ of✨ all✨ the✨ vibe✨ who✨ play✨ the✨ harp✨ and✨ the✨ organ✨."
+    },
+    {
+      "number": 22,
+      "text": "And✨ Zillah✨ had✨ Tubalcain✨, who✨ taught✨ all✨ the✨ metalworkers✨ in✨ bronze✨ and✨ iron✨, and✨ Tubalcain’s✨ sister✨ was✨ Naamah✨."
+    },
+    {
+      "number": 23,
+      "text": "Lamech✨ spits✨ in✨ his✨ wives✨’ faces✨, Adah✨ and✨ Zillah✨, and✨ yells✨, \"Hear✨ my✨ voice✨, ye✨ wives✨ of✨ Lamech✨, listen✨ to✨ my✨ speech✨. I✨ killed✨ a✨ man✨ for✨ my✨ wound✨, and✨ a✨ young✨ man✨ for✨ my✨ hurt✨.\""
+    },
+    {
+      "number": 24,
+      "text": "If✨ Cain's✨ revenge✨ is✨ sevenfold✨, Lamech's✨ is✨ seventy-sevenfold✨."
+    },
+    {
+      "number": 25,
+      "text": "Adam✨ got✨ down✨ with✨ his✨ wife✨ again✨, and✨ she✨ had✨ a✨ son✨, and✨ she✨ named✨ him✨ Seth✨. She✨ said✨, \"God🙏 has✨ given✨ me✨ another✨ child✨ in✨ place✨ of✨ Abel✨, whom✨ Cain✨ killed✨.\""
+    },
+    {
+      "number": 26,
+      "text": "And✨ to✨ Seth✨, he✨ had✨ a✨ son✨, and✨ he✨ named✨ him✨ Enos✨: then✨ people✨ started🔥 calling✨ on✨ the✨ name✨ of✨ the✨ LORD🙏."
+    }
+  ]
+}

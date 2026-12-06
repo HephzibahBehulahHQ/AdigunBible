@@ -5,6 +5,7 @@ import json
 import runpy
 import tempfile
 import unittest
+from contextlib import redirect_stdout
 from pathlib import Path
 from unittest.mock import patch
 
@@ -51,6 +52,18 @@ class StandaloneVersionTests(unittest.TestCase):
         self.assertIn('third✨ day✨', text)
         self.assertNotIn('night', text)
         module['validate_rows']([{'number': 13, 'text': text}], [13], source, 'pidgin')
+
+    def test_genealogy_template_preserves_every_parent_child_link(self):
+        source = module['load_source']()[('GEN', 4)]
+        text = module['pidgin_genealogy_template'](source[18])
+        plain = text
+        for emoji in module['PALETTE']:
+            plain = plain.replace(emoji, '')
+        self.assertEqual(plain, 'Enoch na Irad papa; Irad na Mehujael papa; '
+                         'Mehujael na Methusael papa; Methusael na Lamech papa.')
+        module['validate_rows']([{'number': 18, 'text': text}], [18], source, 'pidgin')
+        self.assertIsNone(module['pidgin_genealogy_template'](
+            'And unto Enoch was born Irad: and someone else begat Mehujael.'))
 
     def test_invalid_pending_rows_are_repaired_only_when_requested(self):
         source = module['load_source']()[('GEN', 1)]
@@ -115,6 +128,60 @@ class StandaloneVersionTests(unittest.TestCase):
             counts = merger['import_reviewed_standalone'](base, root)
             self.assertEqual(counts['pidgin']['verses'], len(source))
             self.assertEqual(base[('GEN', 1)][1]['versions']['pidgin'], 'Draft✨ 1💯.')
+
+    def test_batch_continues_after_rejection_and_can_retry_it(self):
+        originals = {1: 'In the beginning God created heaven.',
+                     2: 'Cain tilled the earth near the mountain.',
+                     3: 'Abel looked after the sheep in the field.'}
+        source = {('GEN', 1): originals}
+        calls = []
+        inputs = []
+        retry = False
+
+        def fake_local(_url, _model, _mode, number, _original, *_args):
+            calls.append(number)
+            inputs.append(_original)
+            plain = ({1: 'Na God make sky from start.',
+                      2: 'Cain dey farm land by mountain.',
+                      3: 'Abel dey watch sheep for field.'}[number]
+                     if retry or number != 1 else originals[1])
+            return {'number': number, 'text': module['emojify_draft'](plain)}
+
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / 'data/standalone-drafts/pidgin/GEN/1.json'
+            overrides = {'ROOT': Path(directory), 'load_source': lambda: source,
+                         'load_mix_sources': lambda: {('GEN', 1, 1): 'God made the sky at the start.'},
+                         'run_local': fake_local}
+            argv = ['--mode', 'pidgin', '--book', 'GEN', '--chapter', '1',
+                    '--continue-on-error', '--max-requests', '5']
+            with patch.dict(module['main'].__globals__, overrides):
+                with redirect_stdout(io.StringIO()):
+                    self.assertEqual(module['main'](argv), 0)
+                document = json.loads(path.read_text(encoding='utf-8'))
+                self.assertEqual([row['number'] for row in document['verses']], [2, 3])
+                self.assertIn('1', document['failedVerses'])
+                self.assertEqual(calls, [1, 1, 1, 2, 3])
+                calls.clear()
+                with redirect_stdout(io.StringIO()):
+                    self.assertEqual(module['main'](argv), 0)
+                self.assertEqual(calls, [])
+                retry = True
+                with redirect_stdout(io.StringIO()):
+                    self.assertEqual(module['main'](argv + ['--retry-failed', '--prefer-mix-source']), 0)
+                document = json.loads(path.read_text(encoding='utf-8'))
+                self.assertEqual([row['number'] for row in document['verses']], [1, 2, 3])
+                self.assertEqual(inputs[-1], 'God made the sky at the start.')
+                self.assertEqual(document['verses'][0]['draftInput'], 'reader-mix-glossed')
+                self.assertNotIn('failedVerses', document)
+
+    def test_mix_source_is_contextual_and_near_copies_are_rejected(self):
+        sources = module['load_mix_sources']()
+        self.assertGreater(len(sources), 5000)
+        self.assertIn('father of Irad', sources[('GEN', 4, 18)])
+        self.assertIn('Enosh', sources[('GEN', 4, 26)])
+        copied = {'number': 18, 'text': module['emojify_draft'](sources[('GEN', 4, 18)])}
+        with self.assertRaisesRegex(ValueError, 'Input wording too closely copied'):
+            module['reject_copied_mix'](copied, sources[('GEN', 4, 18)])
 
 
 if __name__ == '__main__':
