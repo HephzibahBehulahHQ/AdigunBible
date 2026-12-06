@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 44,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "4b09c727ad0b03bdcdeccabf46d41e4856a300a86bc50d339522c75c6b478e96",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify Joseph’s cup placement and reported divination claims as speech, search order, brothers’ offered penalties versus steward’s narrower penalty, Judah’s retelling and substitution offer, Gen Z voice, emoji context, and rendering.",
+    "Verse 16 Judah’s guilt may reach beyond the cup; verse 20 only remaining son is from Rachel; verses 30–34 Jacob’s grief and Judah’s responsibility need close meaning review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Joseph✨ told✨ his✨ house✨ steward✨, \"Fill✨ the✨ brothers🫶' sacks✨ with✨ all✨ the✨ food✨ they✨ can✨ carry✨. Put✨ each✨ man's✨ money✨ back✨ at✨ the✨ top✨ of✨ his✨ sack✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "\"Put✨ my✨ silver✨ cup✨ and✨ his✨ grain✨ payment✨ in✨ the✨ youngest✨ brother's🫶 sack✨.\" The✨ steward✨ did✨ exactly✨ as✨ Joseph✨ said✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "At✨ daybreak✨, the✨ brothers🫶 were✨ sent✨ away✨ with✨ their✨ donkeys✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "They✨ had✨ barely✨ left✨ the✨ city🌍 when✨ Joseph✨ told✨ his✨ steward✨, \"Go✨ after✨ them✨. When✨ you✨ catch✨ them✨, ask✨, 'Why✨ repay✨ good✨ with✨ evil😭?'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "\"'Isn't✨ this✨ the✨ cup✨ my✨ master✨ drinks✨ from✨ and✨ uses✨ for✨ divination✨? What✨ you've✨ done✨ is✨ wrong✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "The✨ steward✨ caught✨ up✨ with✨ them✨ and✨ delivered✨ Joseph's✨ message✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "They✨ answered✨, \"Why✨ would✨ you✨ say✨ that✨, my✨ lord🙏? Your✨ servants✨ would✨ never✨ do✨ such✨ a✨ thing✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "\"We✨ brought✨ the✨ money✨ we✨ found✨ in✨ our✨ sacks✨ all✨ the✨ way✨ back✨ from✨ Canaan✨. Why✨ would✨ we✨ steal✨ silver✨ or✨ gold✨ from✨ your✨ master's✨ house✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "\"If✨ you✨ find✨ the✨ cup✨ with✨ any✨ of✨ us✨, let✨ that✨ man✨ die😭. The✨ rest🕊️ of✨ us✨ will✨ become✨ your✨ slaves✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "The✨ steward✨ replied✨, \"All✨ right✨, but✨ only✨ the✨ one✨ holding✨ the✨ cup✨ will✨ be✨ my✨ slave✨. The✨ rest🕊️ of✨ you✨ will✨ be✨ innocent✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "They✨ quickly✨ set✨ their✨ sacks✨ on✨ the✨ ground🌍 and✨ opened✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "He✨ searched🌍 from✨ the✨ oldest✨ brother🫶 to✨ the✨ youngest✨. The✨ cup✨ turned✨ up✨ in✨ Benjamin's✨ sack✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "They✨ tore✨ their✨ clothes✨ in✨ grief✨, loaded✨ their✨ donkeys✨ again✨, and✨ returned✨ to✨ the✨ city🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Judah✨ and✨ his✨ brothers🫶 reached✨ Joseph's✨ house✨ while✨ he✨ was✨ still✨ there✨. They✨ fell✨ before✨ him✨, faces✨ to✨ the✨ ground🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Joseph✨ asked✨, \"What✨ have✨ you✨ done✨? Didn't✨ you✨ know✨ a✨ man✨ like✨ me✨ could✨ discover✨ things✨ through✨ divination✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Judah✨ answered✨, \"What✨ can✨ we✨ tell✨ my✨ lord🙏? How✨ can✨ we✨ defend✨ ourselves✨? God🙏 has✨ uncovered✨ our✨ guilt✨. We✨ all✨ are✨ your✨ slaves✨ now✨, including✨ the✨ one✨ with✨ the✨ cup✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Joseph✨ said✨, \"I✨ won't✨ do✨ that✨. Only✨ the✨ man✨ with✨ the✨ cup✨ will✨ be✨ my✨ slave✨. The✨ rest🕊️ of✨ you✨ may✨ go✨ home✨ to✨ your✨ father🫶 in✨ peace🕊️.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Judah✨ stepped✨ closer✨. \"My✨ lord🙏, please✨ let✨ your✨ servant✨ speak✨. Don't✨ be✨ angry✨ with✨ me✨; you✨ have✨ power💯 like✨ Pharaoh✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "\"My✨ lord🙏 asked✨ us✨ if✨ we✨ had✨ a✨ father🫶 or✨ brother🫶.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "\"We✨ said✨ our✨ father🫶 was✨ old✨, with✨ a✨ young✨ son🫶 born🫶 in✨ his✨ old✨ age✨. That✨ boy's✨ brother🫶 is✨ dead✨; he's✨ the✨ only✨ one✨ left✨ from✨ his✨ mother🫶, and✨ our✨ father🫶 loves❤️ him✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "\"You✨ told✨ us✨, 'Bring✨ him✨ here✨ so✨ I✨ can✨ see👀 him✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "\"We✨ told✨ you✨ the✨ boy✨ couldn't✨ leave✨ his✨ father🫶. If✨ he✨ left✨, our✨ father🫶 might✨ die😭.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "\"But✨ you✨ said✨, 'Unless✨ your✨ youngest✨ brother🫶 comes✨, you✨ won't✨ see👀 me✨ again✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "\"When✨ we✨ got✨ back✨ to✨ our✨ father's🫶 house✨, we✨ told✨ him✨ everything💯 you✨ had✨ said✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "\"Our✨ father🫶 told✨ us✨, 'Go✨ back✨ and✨ buy✨ a✨ little✨ food✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "\"We✨ answered✨, 'We✨ can't✨ go✨ unless✨ our✨ youngest✨ brother🫶 comes✨ with✨ us✨. Without✨ him✨, the✨ man✨ won't✨ see👀 us✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "\"Our✨ father🫶 said✨, 'You✨ know✨ my✨ wife🫶 gave✨ me✨ two✨ sons🫶.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "\"'One✨ left✨ me✨, and✨ I✨ thought✨ a✨ wild✨ animal✨ must✨ have✨ torn✨ him✨ apart✨. I✨ haven't✨ seen👀 him✨ since✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "\"'If✨ you✨ take✨ this✨ one✨ too✨ and✨ harm✨ comes✨ to✨ him✨, sorrow😭 will✨ carry✨ my✨ gray✨ head✨ to✨ the✨ grave✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "\"Now✨, if✨ I✨ return✨ to✨ our✨ father🫶 without✨ the✨ boy✨, his✨ life✨ is✨ bound✨ to✨ the✨ boy's✨ life✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "\"When✨ he✨ sees👀 the✨ boy✨ is✨ missing✨, he'll✨ die😭 from✨ grief✨. We✨ would✨ send✨ our✨ old✨ father🫶 to✨ the✨ grave✨ in✨ sorrow😭.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "\"I✨ promised🙏 our✨ father🫶 I'd✨ be✨ responsible✨ for✨ the✨ boy✨. If✨ I✨ don't✨ bring✨ him✨ back✨, I'll✨ carry✨ the✨ blame✨ forever💯.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "\"So✨ please✨ let✨ me✨ stay✨ here✨ as✨ your✨ slave✨ instead✨ of✨ the✨ boy✨. Let✨ him✨ go✨ home✨ with✨ his✨ brothers🫶.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "\"How✨ could✨ I✨ face✨ my✨ father🫶 without✨ him✨? I✨ can't✨ bear✨ to✨ watch👀 what✨ it✨ would✨ do✨ to✨ my✨ father🫶.\"",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

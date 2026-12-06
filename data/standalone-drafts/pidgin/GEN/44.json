@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 44,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "4b09c727ad0b03bdcdeccabf46d41e4856a300a86bc50d339522c75c6b478e96",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify Joseph’s cup placement and reported divination claims as speech, search order, brothers’ offered penalties versus steward’s narrower penalty, Judah’s retelling and substitution offer, Pidgin idiom, emoji context, and rendering.",
+    "Verse 16 Judah’s guilt may reach beyond the cup; verse 20 only remaining son is from Rachel; verses 30–34 Jacob’s grief and Judah’s responsibility need close meaning review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Joseph✨ tell✨ him✨ house✨ steward✨, \"Fill✨ di✨ brothers🫶 sacks✨ with✨ as✨ much✨ food✨ as✨ dem✨ fit✨ carry✨. Put✨ each✨ man✨ money✨ back✨ for✨ him✨ sack✨ mouth✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "\"Put✨ my✨ silver✨ cup✨ and✨ him✨ grain✨ money✨ for✨ di✨ youngest✨ brother🫶 sack✨ mouth✨.\" Di✨ steward✨ do✨ exactly✨ wetin✨ Joseph✨ talk✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "As✨ day✨ break✨, dem✨ send✨ di✨ brothers🫶 away✨ with✨ dia✨ donkeys✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Dem✨ never✨ travel✨ far✨ from✨ di✨ city🌍 when✨ Joseph✨ tell✨ him✨ steward✨, \"Go✨ chase✨ dem✨. When✨ you✨ catch✨ dem✨, ask✨, 'Why✨ una✨ pay✨ back✨ good✨ with✨ evil😭?'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "\"'Na✨ dis✨ cup✨ my✨ master✨ dey✨ drink✨ from✨ and✨ use✨ for✨ divination✨, abi✨? Wetin✨ una✨ do✨ na✨ evil😭.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Di✨ steward✨ catch✨ dem✨ and✨ deliver✨ Joseph✨ message✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Dem✨ answer✨, \"Why✨ you✨ dey✨ talk✨ like✨ dis✨, my✨ lord🙏? God🙏 forbid✨ say✨ your✨ servants✨ do✨ dat✨ kind✨ thing✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "\"We✨ bring✨ back✨ from✨ Canaan✨ di✨ money✨ we✨ find✨ for✨ our✨ sacks✨. Why✨ we✨ go✨ steal✨ silver✨ or✨ gold✨ from✨ your✨ master✨ house✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "\"If✨ you✨ find✨ di✨ cup✨ with✨ any✨ of✨ us✨, make✨ dat✨ man✨ die😭, and✨ di✨ rest🕊️ of✨ us✨ go✨ be✨ your✨ slaves✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Di✨ steward✨ answer✨, \"Okay✨, but✨ only✨ di✨ one✨ wey✨ get✨ di✨ cup✨ go✨ be✨ my✨ slave✨. Di✨ rest🕊️ una✨ free✨ from✨ blame✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Dem✨ quickly✨ put✨ dia✨ sacks✨ for✨ ground🌍 and✨ open✨ each✨ one✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Di✨ steward✨ search🌍 from✨ oldest✨ brother🫶 reach✨ youngest✨. E✨ find✨ di✨ cup✨ for✨ Benjamin✨ sack✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Dem✨ tear✨ dia✨ clothes✨ in✨ grief✨, load✨ dia✨ donkeys✨ again✨, and✨ return✨ to✨ di✨ city🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Judah✨ and✨ him✨ brothers🫶 reach✨ Joseph✨ house✨ while✨ e✨ still✨ dey✨ there✨. Dem✨ fall✨ before✨ am✨, face✨ to✨ ground🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Joseph✨ ask✨, \"Wetin✨ una✨ do✨? Una✨ no✨ know✨ say✨ man✨ like✨ me✨ fit✨ discover✨ things✨ by✨ divination✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Judah✨ answer✨, \"Wetin✨ we✨ fit✨ tell✨ my✨ lord🙏? How✨ we✨ go✨ defend✨ ourselves✨? God🙏 don✨ expose✨ our✨ guilt✨. We✨ all✨ go✨ be✨ your✨ slaves✨, including✨ di✨ brother🫶 wey✨ hold✨ di✨ cup✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Joseph✨ say✨, \"God🙏 forbid✨ say✨ I✨ do✨ dat✨. Only✨ di✨ man✨ wey✨ get✨ di✨ cup✨ go✨ be✨ my✨ slave✨. Di✨ rest🕊️ una✨ fit✨ return✨ to✨ una✨ papa🫶 for✨ peace🕊️.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Judah✨ move✨ close✨: \"My✨ lord🙏, abeg✨ let✨ your✨ servant✨ talk✨ to✨ you✨. No✨ vex✨ with✨ me✨; you✨ get✨ power💯 like✨ Pharaoh✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "\"My✨ lord🙏 ask✨ us✨ whether✨ we✨ get✨ papa🫶 or✨ brother🫶.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "\"We✨ tell✨ you✨ say✨ our✨ papa🫶 old✨, and✨ e✨ get✨ young✨ son🫶 wey✨ come✨ for✨ him✨ old✨ age✨. Di✨ boy✨ brother🫶 don✨ die😭; na✨ only✨ am✨ remain✨ from✨ him✨ mama✨, and✨ our✨ papa🫶 love❤️ am✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "\"You✨ tell✨ us✨, 'Bring✨ am✨ here✨ make✨ I✨ see👀 am✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "\"We✨ tell✨ you✨ say✨ di✨ boy✨ no✨ fit✨ leave✨ him✨ papa🫶. If✨ e✨ leave✨, our✨ papa🫶 fit✨ die😭.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "\"But✨ you✨ tell✨ us✨, 'Unless✨ una✨ youngest✨ brother🫶 follow✨ una✨, una✨ no✨ go✨ see👀 my✨ face✨ again✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "\"When✨ we✨ reach✨ our✨ papa🫶 house✨, we✨ tell✨ am✨ everything💯 you✨ talk✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "\"Our✨ papa🫶 tell✨ us✨, 'Go✨ back✨ buy✨ small✨ food✨ for✨ us✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "\"We✨ answer✨, 'We✨ no✨ fit✨ go✨ unless✨ our✨ youngest✨ brother🫶 follow✨. Without✨ am✨, di✨ man✨ no✨ go✨ see👀 us✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "\"Our✨ papa🫶 tell✨ us✨, 'Una✨ know✨ say✨ my✨ wife🫶 born🫶 two✨ sons🫶 for✨ me✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "\"'One✨ leave✨ me✨, and✨ I✨ think✨ say✨ wild✨ animal✨ tear✨ am✨ to✨ pieces✨. I✨ never✨ see👀 am✨ again✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "\"'If✨ una✨ carry✨ dis✨ one✨ too✨ and✨ harm✨ happen✨ to✨ am✨, sorrow😭 go✨ follow✨ my✨ gray✨ head✨ reach✨ di✨ grave✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "\"Now✨, if✨ I✨ return✨ to✨ our✨ papa🫶 without✨ di✨ boy✨, him✨ life✨ dey✨ tied✨ to✨ di✨ boy✨ own✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "\"As✨ e✨ see👀 say✨ di✨ boy✨ no✨ dey✨ with✨ us✨, e✨ go✨ die😭 from✨ grief✨. Na✨ us✨ go✨ send✨ our✨ old✨ papa🫶 to✨ di✨ grave✨ with✨ sorrow😭.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "\"I✨ promise🙏 our✨ papa🫶 say✨ I✨ go✨ answer✨ for✨ di✨ boy✨. If✨ I✨ no✨ bring✨ am✨ back✨, I✨ go✨ carry✨ di✨ blame✨ forever💯.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "\"So✨ abeg✨, let✨ me✨ stay✨ here✨ as✨ your✨ slave✨ instead✨ of✨ di✨ boy✨. Let✨ am✨ go✨ home✨ with✨ him✨ brothers🫶.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "\"How✨ I✨ go✨ face✨ my✨ papa🫶 without✨ di✨ boy✨? I✨ no✨ fit✨ watch👀 di✨ harm✨ wey✨ dat✨ go✨ bring✨ am✨.\"",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
