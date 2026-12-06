@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 10,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "6abdcb843030ee4a855aed2af721a14f4fca523b566d0ae5d1a421875eaddb6b",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify divine hardening, the locust scope and timing, Pharaoh’s sarcasm/threat in verses 10–11, the Red Sea name, three days of darkness, and who supplies sacrificial animals in verse 25.",
+    "Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 told✨ Moses✨: 'Go✨ to✨ Pharaoh✨. I✨ have✨ hardened✨ his✨ heart❤️ and✨ his✨ servants✨' hearts❤️ so✨ my✨ signs✨ can✨ be✨ seen👀 before✨ him✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "'Tell✨ your✨ children🫶 and✨ grandchildren✨ what✨ I✨ did✨ in✨ Egypt✨ and✨ the✨ signs✨ I✨ showed✨ there✨. Then✨ you✨ will✨ know✨ that✨ I✨ am✨ the✨ LORD🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Moses✨ and✨ Aaron✨ faced✨ Pharaoh✨: 'The✨ LORD🙏, the✨ Hebrews✨' God🙏, asks✨: How✨ long✨ will✨ you✨ refuse✨ to✨ humble✨ yourself✨ before✨ me✨? Let✨ my✨ people✨ go✨ so✨ they✨ can✨ serve✨ me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "'If✨ you✨ still✨ refuse✨, tomorrow✨ I✨ will✨ send✨ locusts✨ into✨ your✨ land🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "'They✨ will✨ cover✨ the✨ ground🌍 until✨ no✨ one✨ can✨ see👀 it✨. They✨ will✨ eat✨ every💯 plant✨ the✨ hail✨ left✨ behind✨ and✨ every💯 tree✨ still✨ growing✨ in✨ the✨ fields🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "'They✨ will✨ fill✨ your✨ house✨, your✨ servants✨' houses✨, and✨ every💯 home✨ in✨ Egypt✨. Your✨ fathers🫶 and✨ their✨ fathers🫶 never✨ saw✨ anything✨ like✨ this✨ in✨ their✨ lives✨.' Then✨ Moses✨ turned✨ and✨ left✨ Pharaoh✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Pharaoh's✨ servants✨ told✨ him✨: 'How✨ long✨ will✨ this✨ man✨ keep✨ bringing✨ trouble😭 on✨ us✨? Let✨ the✨ men✨ go✨ serve✨ the✨ LORD🙏 their✨ God🙏. Can't✨ you✨ see👀 Egypt✨ is✨ ruined✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "They✨ brought✨ Moses✨ and✨ Aaron✨ back✨ to✨ Pharaoh✨. 'Go✨ serve✨ the✨ LORD🙏 your✨ God🙏,' he✨ said✨. 'But✨ who✨ exactly✨ is✨ going✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Moses✨ answered✨: 'All✨ of✨ us✨: young✨ and✨ old✨, sons🫶 and✨ daughters🫶, flocks✨ and✨ herds✨. We✨ must✨ hold✨ a✨ feast✨ for✨ the✨ LORD🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Pharaoh✨ answered✨ with✨ a✨ warning✨: 'May✨ the✨ LORD🙏 be✨ with✨ you✨ as✨ surely💯 as✨ I✨ let✨ you✨ and✨ your✨ children🫶 go✨! Watch👀 yourselves✨. I✨ can✨ see👀 you✨ mean✨ trouble😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "'No✨. Only✨ the✨ men✨ may✨ go✨ serve✨ the✨ LORD🙏; that's✨ what✨ you✨ asked✨ for✨.' Then✨ Moses✨ and✨ Aaron✨ were✨ driven✨ from✨ his✨ presence✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "The✨ LORD🙏 told✨ Moses✨: 'Stretch✨ your✨ hand✨ over✨ Egypt✨. Locusts✨ will✨ cover✨ the✨ land🌍 and✨ eat✨ every💯 plant✨ the✨ hail✨ left✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Moses✨ stretched✨ his✨ staff✨ over✨ Egypt✨. The✨ LORD🙏 sent✨ an✨ east✨ wind✨ all✨ day✨ and✨ all✨ night✨; by✨ morning✨ the✨ wind✨ carried✨ in✨ the✨ locusts✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Locusts✨ covered✨ all✨ Egypt✨ and✨ settled✨ everywhere💯 in✨ overwhelming✨ numbers✨. No✨ swarm✨ like✨ it✨ had✨ come✨ before✨, and✨ none✨ like✨ it✨ would✨ come✨ again✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "They✨ hid✨ the✨ ground🌍 in✨ darkness👀 and✨ ate✨ every💯 field🌍 plant✨ and✨ every💯 tree✨ fruit✨ left✨ after✨ the✨ hail✨. Nothing✨ green✨ remained✨ on✨ Egypt's✨ trees✨ or✨ in✨ its✨ fields🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Pharaoh✨ called✨ Moses✨ and✨ Aaron✨ back✨ quickly✨: 'I✨ have✨ sinned😭 against✨ the✨ LORD🙏 your✨ God🙏 and✨ against✨ you✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "'Please✨ forgive✨ my✨ sin😭 just✨ this✨ once✨. Ask✨ the✨ LORD🙏 your✨ God🙏 to✨ take✨ this✨ deadly✨ disaster✨ away✨ from✨ me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Moses✨ left✨ Pharaoh✨ and✨ prayed🙏 to✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "The✨ LORD🙏 turned✨ the✨ wind✨ into✨ a✨ strong💯 west✨ wind✨. It✨ swept✨ the✨ locusts✨ into✨ the✨ Red✨ Sea🌍; not✨ one✨ was✨ left✨ anywhere✨ in✨ Egypt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "But✨ the✨ LORD🙏 hardened✨ Pharaoh's✨ heart❤️, and✨ he✨ would✨ not✨ release✨ Israel's✨ children🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "The✨ LORD🙏 told✨ Moses✨: 'Stretch✨ your✨ hand✨ toward✨ the✨ sky🌍. Darkness👀 will✨ cover✨ Egypt✨, a✨ darkness👀 so✨ thick✨ it✨ can✨ be✨ felt✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Moses✨ stretched✨ his✨ hand✨ skyward🌍, and✨ deep✨ darkness👀 covered✨ all✨ Egypt✨ for✨ three✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "For✨ three✨ days✨, the✨ Egyptians✨ could✨ not✨ see👀 each✨ other✨ or✨ rise✨ from✨ their✨ places✨. But✨ Israel's✨ children🫶 had✨ light🔥 in✨ their✨ homes✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Pharaoh✨ summoned✨ Moses✨: 'Go✨ serve✨ the✨ LORD🙏. Your✨ children🫶 may✨ go✨ too✨, but✨ leave✨ your✨ flocks✨ and✨ herds✨ behind✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Moses✨ answered✨: 'You✨ must✨ provide✨ animals✨ for✨ sacrifices✨ and✨ burnt🔥 offerings✨ too✨, so✨ we✨ can✨ offer✨ them✨ to✨ the✨ LORD🙏 our✨ God🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "'All✨ our✨ animals✨ must✨ come✨; not✨ a✨ single✨ hoof✨ stays✨ behind✨. We✨ will✨ need✨ them✨ to✨ serve✨ the✨ LORD🙏 our✨ God🙏, though✨ we✨ will✨ not✨ know✨ which✨ ones✨ he✨ requires✨ until✨ we✨ get✨ there✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "The✨ LORD🙏 hardened✨ Pharaoh's✨ heart❤️ again✨, and✨ he✨ refused✨ to✨ let✨ them✨ go✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Pharaoh✨ told✨ Moses✨: 'Get✨ out✨ of✨ my✨ sight👀. Do✨ not✨ show✨ your✨ face✨ here✨ again✨. The✨ day✨ I✨ see👀 you✨, you✨ will✨ die😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Moses✨ answered✨: 'As✨ you✨ say✨. You✨ will✨ not✨ see👀 my✨ face✨ again✨.'",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

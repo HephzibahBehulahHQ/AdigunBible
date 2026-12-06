@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 8,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "2b89438dab54766e21e3de90978692d4d0bfad4406753776591438a7afcd03c9",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify frog timing, Pharaoh’s chosen day and promise, lice/gnat source variant, magicians’ claim, Goshen separation, the sacrifices called an abomination, and each refusal.",
+    "Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 told✨ Moses✨: 'Go✨ to✨ Pharaoh✨ and✨ say✨, The✨ LORD🙏 says✨, Let✨ my✨ people✨ go✨ so✨ they✨ can✨ serve✨ me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "'If✨ you✨ refuse✨, I✨ will✨ strike✨ every💯 part✨ of✨ your✨ land🌍 with✨ frogs✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "'The✨ river🌍 will✨ spill✨ frogs✨ everywhere💯. They✨ will✨ enter✨ your✨ house✨ and✨ bedroom✨, climb✨ onto✨ your✨ bed✨, invade✨ your✨ servants✨' homes✨, cover✨ your✨ people✨, and✨ fill✨ the✨ ovens✨ and✨ dough✨ bowls✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "'They✨ will✨ climb✨ over✨ you✨, your✨ people✨, and✨ every💯 servant✨ too✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "The✨ LORD🙏 told✨ Moses✨: 'Tell✨ Aaron✨ to✨ stretch✨ his✨ staff✨ and✨ hand✨ over✨ the✨ streams✨, rivers🌍, and✨ ponds✨. Frogs✨ will✨ rise✨ and✨ cover✨ Egypt✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Aaron✨ stretched✨ his✨ hand✨ over✨ Egypt's✨ water🌍, and✨ frogs✨ came✨ up✨ until✨ the✨ land🌍 was✨ covered✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Egypt's✨ magicians✨ used✨ their✨ secret✨ arts✨ to✨ bring✨ up✨ frogs✨ on✨ the✨ land🌍 too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Pharaoh✨ called✨ Moses✨ and✨ Aaron✨: 'Ask✨ the✨ LORD🙏 to✨ take✨ these✨ frogs✨ away✨ from✨ me✨ and✨ my✨ people✨. Then✨ I✨ will✨ let✨ the✨ people✨ go✨ offer✨ sacrifice✨ to✨ him✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Moses✨ told✨ Pharaoh✨: 'You✨ choose✨ when✨ I✨ should✨ pray🙏 for✨ you✨, your✨ servants✨, and✨ your✨ people✨. The✨ frogs✨ will✨ leave✨ your✨ homes✨ and✨ stay✨ only✨ in✨ the✨ river🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "'Tomorrow✨,' Pharaoh✨ said✨. Moses✨ answered✨: 'It✨ will✨ happen✨ when✨ you✨ say✨, so✨ you✨ will✨ know✨ that✨ no✨ one✨ compares✨ with✨ the✨ LORD🙏 our✨ God🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "'The✨ frogs✨ will✨ leave✨ you✨, your✨ homes✨, your✨ servants✨, and✨ your✨ people✨. Only✨ the✨ river🌍 will✨ still✨ have✨ them✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Moses✨ and✨ Aaron✨ left✨ Pharaoh✨. Moses✨ cried✨ to✨ the✨ LORD🙏 about✨ the✨ frogs✨ he✨ had✨ sent✨ against✨ Pharaoh✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "The✨ LORD🙏 answered✨ Moses's✨ prayer🙏. Frogs✨ died😭 in✨ the✨ homes✨, villages✨, and✨ fields🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "People✨ piled✨ them✨ up✨, heap✨ after✨ heap✨, and✨ the✨ land🌍 stank✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "But✨ Pharaoh✨ saw✨ the✨ pressure✨ lift✨ and✨ hardened✨ his✨ own✨ heart❤️. He✨ refused✨ to✨ listen✨, just✨ as✨ the✨ LORD🙏 had✨ said✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "The✨ LORD🙏 told✨ Moses✨: 'Tell✨ Aaron✨ to✨ stretch✨ his✨ staff✨ and✨ strike✨ the✨ ground🌍 dust✨. It✨ will✨ turn✨ into✨ lice✨ throughout✨ Egypt✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "They✨ obeyed✨. Aaron✨ struck✨ the✨ dust✨ with✨ his✨ staff✨, and✨ lice✨ covered✨ people✨ and✨ animals✨. Dust✨ across✨ the✨ land🌍 became✨ lice✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Egypt's✨ magicians✨ tried✨ to✨ bring✨ out✨ lice✨ with✨ their✨ secret✨ arts✨, but✨ they✨ could✨ not✨. The✨ lice✨ stayed✨ on✨ people✨ and✨ animals✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "The✨ magicians✨ told✨ Pharaoh✨: 'This✨ is✨ God's🙏 finger✨ at✨ work✨.' But✨ Pharaoh's✨ heart❤️ stayed✨ hard✨, and✨ he✨ would✨ not✨ listen✨, as✨ the✨ LORD🙏 had✨ said✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "The✨ LORD🙏 told✨ Moses✨: 'Get✨ up✨ early✨ and✨ meet✨ Pharaoh✨ at✨ the✨ water🌍. Tell✨ him✨, The✨ LORD🙏 says✨, Let✨ my✨ people✨ go✨ so✨ they✨ can✨ serve✨ me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "'If✨ you✨ refuse✨, I✨ will✨ send✨ swarms✨ of✨ flies✨ against✨ you✨, your✨ servants✨, and✨ your✨ people✨. They✨ will✨ fill✨ Egyptian✨ homes✨ and✨ the✨ ground🌍 around✨ them✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "'But✨ I✨ will✨ set✨ Goshen✨, where✨ my✨ people✨ live✨, apart✨ that✨ day✨. No✨ swarm✨ will✨ go✨ there✨, so✨ you✨ will✨ know✨ that✨ I✨ am✨ the✨ LORD🙏 here✨ in✨ this✨ land🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "'I✨ will✨ mark✨ a✨ difference✨ between✨ my✨ people✨ and✨ yours✨. Tomorrow✨ you✨ will✨ see👀 this✨ sign✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "The✨ LORD🙏 did✨ it✨. Thick✨ swarms✨ invaded✨ Pharaoh's✨ house✨, his✨ servants✨' homes✨, and✨ Egypt's✨ land🌍; the✨ flies✨ ruined✨ the✨ land🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Pharaoh✨ summoned✨ Moses✨ and✨ Aaron✨: 'Go✨ offer✨ sacrifice✨ to✨ your✨ God🙏, but✨ do✨ it✨ here✨ in✨ the✨ country🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Moses✨ answered✨: 'We✨ cannot✨ do✨ that✨. The✨ Egyptians✨ see👀 what✨ we✨ offer✨ the✨ LORD🙏 our✨ God🙏 as✨ an✨ abomination✨. If✨ we✨ sacrifice✨ in✨ front✨ of✨ them✨, they✨ will✨ stone✨ us✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "'We✨ must✨ travel✨ three✨ days✨ into✨ the✨ wilderness✨ and✨ offer✨ sacrifice✨ to✨ the✨ LORD🙏 our✨ God🙏 as✨ he✨ commands✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Pharaoh✨ said✨: 'I✨ will✨ let✨ you✨ go✨ sacrifice✨ to✨ the✨ LORD🙏 your✨ God🙏 in✨ the✨ wilderness✨. Just✨ do✨ not✨ go✨ far✨. And✨ pray🙏 for✨ me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Moses✨ answered✨: 'When✨ I✨ leave✨, I✨ will✨ pray🙏 to✨ the✨ LORD🙏. Tomorrow✨ the✨ flies✨ will✨ leave✨ you✨, your✨ servants✨, and✨ your✨ people✨. But✨ do✨ not✨ deceive✨ us✨ again✨ by✨ refusing✨ to✨ release✨ the✨ people✨ for✨ sacrifice✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Moses✨ left✨ Pharaoh✨ and✨ prayed🙏 to✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "The✨ LORD🙏 answered✨ Moses✨ and✨ removed✨ every💯 swarm✨ from✨ Pharaoh✨, his✨ servants✨, and✨ his✨ people✨. Not✨ one✨ fly✨ remained✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Still✨ Pharaoh✨ hardened✨ his✨ heart❤️ again✨ and✨ would✨ not✨ let✨ the✨ people✨ go✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

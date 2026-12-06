@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 9,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "65729abe4a26ae5cb0efe02772149d61005c9d72a8e0534de30f0343e5ffdcaf",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify the livestock plague and later surviving field animals, boils, God’s hardening, divine claims in verses 14–16, hail chronology, shelter warning, crop maturity, and Pharaoh’s confession/refusal.",
+    "The murrain and rye terms vary by source; review original-language meaning and agricultural terms before approval.",
+    "Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 told✨ Moses✨: 'Go✨ to✨ Pharaoh✨ and✨ say✨, The✨ LORD🙏, the✨ Hebrews✨' God🙏, says✨, Let✨ my✨ people✨ go✨ so✨ they✨ can✨ serve✨ me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "'If✨ you✨ keep✨ holding✨ them✨ back✨,'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "'the✨ LORD's🙏 hand✨ will✨ strike✨ your✨ animals✨ out✨ in✨ the✨ fields🌍: horses✨, donkeys✨, camels✨, cattle✨, and✨ sheep✨. A✨ severe✨ disease✨ will✨ hit✨ them✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "'But✨ the✨ LORD🙏 will✨ separate✨ Israel's✨ animals✨ from✨ Egypt's✨. Not✨ a✨ single✨ animal✨ belonging✨ to✨ Israel's✨ children🫶 will✨ die😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "The✨ LORD🙏 set✨ a✨ time✨: 'Tomorrow✨ I✨ will✨ do✨ this✨ in✨ the✨ land🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "The✨ next✨ day✨ the✨ LORD🙏 did✨ it✨. Egypt's✨ livestock🌍 died😭, but✨ not✨ one✨ animal✨ belonging✨ to✨ Israel's✨ children🫶 died😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Pharaoh✨ sent✨ someone✨ to✨ check✨. Not✨ one✨ Israelite✨ animal✨ had✨ died😭. Even✨ so✨, his✨ heart❤️ stayed✨ hard✨, and✨ he✨ would✨ not✨ release✨ the✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "The✨ LORD🙏 told✨ Moses✨ and✨ Aaron✨: 'Take✨ handfuls✨ of✨ ash✨ from✨ a✨ furnace✨. Moses✨ must✨ throw✨ it✨ into✨ the✨ air✨ while✨ Pharaoh✨ watches👀.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "'It✨ will✨ become✨ fine✨ dust✨ across✨ Egypt✨, bringing✨ painful✨ boils✨ and✨ blisters✨ onto✨ people✨ and✨ animals✨ everywhere💯.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "They✨ took✨ the✨ ash✨ and✨ stood✨ before✨ Pharaoh✨. Moses✨ scattered✨ it✨ skyward🌍, and✨ boils✨ broke✨ out✨ with✨ blisters✨ on✨ people✨ and✨ animals✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "The✨ magicians✨ could✨ not✨ even✨ stand✨ before✨ Moses✨. They✨ had✨ boils✨, just✨ like✨ the✨ rest🕊️ of✨ the✨ Egyptians✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "But✨ the✨ LORD🙏 hardened✨ Pharaoh's✨ heart❤️, and✨ he✨ would✨ not✨ listen✨ to✨ them✨, exactly✨ as✨ the✨ LORD🙏 had✨ told✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "The✨ LORD🙏 told✨ Moses✨: 'Get✨ up✨ early✨ and✨ stand✨ before✨ Pharaoh✨. Tell✨ him✨, The✨ LORD🙏, the✨ Hebrews✨' God🙏, says✨, Let✨ my✨ people✨ go✨ so✨ they✨ can✨ serve✨ me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "'This✨ time✨ the✨ full✨ force✨ of✨ my✨ plagues😭 will✨ hit✨ your✨ heart❤️, your✨ servants✨, and✨ your✨ people✨, so✨ you✨ know✨ there✨ is✨ no✨ one✨ like✨ me✨ anywhere✨ on✨ earth🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "'I✨ could✨ reach✨ out✨ my✨ hand✨ now✨, strike✨ you✨ and✨ your✨ people✨ with✨ disease✨, and✨ wipe✨ you✨ off✨ the✨ earth🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "'But✨ I✨ raised✨ you✨ up✨ for✨ this✨ very✨ purpose✨: to✨ show✨ my✨ power💯 through✨ you✨ and✨ make✨ my✨ name✨ known✨ throughout✨ the✨ earth🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "'Are✨ you✨ still✨ placing✨ yourself✨ above✨ my✨ people✨ and✨ refusing✨ to✨ release✨ them✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "'Tomorrow✨ around✨ this✨ time✨ I✨ will✨ bring✨ down✨ hail✨ heavier✨ than✨ anything✨ Egypt✨ has✨ seen👀 since✨ its✨ beginning✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "'So✨ send✨ word✨ now✨: bring✨ your✨ animals✨ and✨ everyone💯 in✨ the✨ fields🌍 into✨ shelter✨. Hail✨ will✨ fall✨ on✨ any✨ person✨ or✨ animal✨ left✨ outside✨, and✨ they✨ will✨ die😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Some✨ of✨ Pharaoh's✨ servants✨ feared😭 the✨ LORD's🙏 word✨ and✨ rushed✨ their✨ servants✨ and✨ animals✨ indoors✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Others✨ ignored✨ the✨ LORD's🙏 word✨ and✨ left✨ their✨ servants✨ and✨ animals✨ in✨ the✨ fields🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "The✨ LORD🙏 told✨ Moses✨: 'Stretch✨ your✨ hand✨ toward✨ the✨ sky🌍. Hail✨ will✨ fall✨ across✨ Egypt✨ on✨ its✨ people✨, animals✨, and✨ every💯 plant✨ in✨ the✨ fields🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Moses✨ raised✨ his✨ staff✨ toward✨ the✨ sky🌍. The✨ LORD🙏 sent✨ thunder✨ and✨ hail✨, with✨ fire🔥 running✨ along✨ the✨ ground🌍, and✨ hail✨ rained✨ on✨ Egypt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Hail✨ fell✨ with✨ fire🔥 mixed✨ through✨ it✨, a✨ storm✨ more✨ severe✨ than✨ any✨ Egypt✨ had✨ known✨ since✨ it✨ became✨ a✨ nation✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Across✨ Egypt✨, the✨ hail✨ struck✨ people✨ and✨ animals✨ in✨ the✨ open✨, beat✨ down✨ every💯 field🌍 plant✨, and✨ broke✨ the✨ field🌍 trees✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Only✨ Goshen✨, where✨ Israel's✨ children🫶 lived✨, had✨ no✨ hail✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Pharaoh✨ summoned✨ Moses✨ and✨ Aaron✨: 'I✨ have✨ sinned😭 this✨ time✨. The✨ LORD🙏 is✨ right✨; my✨ people✨ and✨ I✨ have✨ done✨ wrong✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "'Please✨ pray🙏 to✨ the✨ LORD🙏. The✨ thunder✨ and✨ hail✨ are✨ enough✨. I✨ will✨ let✨ you✨ go✨; you✨ will✨ not✨ have✨ to✨ stay✨ any✨ longer✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Moses✨ told✨ him✨: 'Once✨ I✨ leave✨ the✨ city🌍, I✨ will✨ spread✨ out✨ my✨ hands✨ to✨ the✨ LORD🙏. The✨ thunder✨ and✨ hail✨ will✨ stop✨, so✨ you✨ know✨ the✨ earth🌍 belongs✨ to✨ him✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "'But✨ I✨ know✨ you✨ and✨ your✨ servants✨ still✨ do✨ not✨ fear😭 the✨ LORD🙏 God🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "The✨ hail✨ destroyed😭 the✨ flax✨ and✨ barley✨; the✨ barley✨ had✨ formed✨ heads✨ and✨ the✨ flax✨ was✨ budding✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "But✨ the✨ wheat✨ and✨ rye✨ survived✨ because✨ they✨ had✨ not✨ grown✨ that✨ far✨ yet✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "Moses✨ left✨ Pharaoh✨ and✨ the✨ city🌍, then✨ spread✨ his✨ hands✨ to✨ the✨ LORD🙏. Thunder✨ and✨ hail✨ stopped✨, and✨ rain✨ no✨ longer✨ poured✨ down✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "When✨ Pharaoh✨ saw✨ the✨ rain✨, hail✨, and✨ thunder✨ stop✨, he✨ sinned😭 again✨. He✨ and✨ his✨ servants✨ hardened✨ their✨ hearts❤️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "Pharaoh's✨ heart❤️ stayed✨ hard✨; he✨ refused✨ to✨ let✨ Israel's✨ children🫶 go✨, just✨ as✨ the✨ LORD🙏 had✨ said✨ through✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
