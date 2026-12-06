@@ -378,7 +378,8 @@ def run_local(url, model, mode, number, original, feedback='', previous='', foll
         raise ValueError('Local model URL must use loopback HTTP')
     if mode == 'pidgin':
         instruction = ('You are a fluent Nigerian Pidgin Bible editor. Preserve Scripture meaning, '
-                       'speaker, negations, and every action. Use natural Pidgin grammar throughout, '
+                       'speaker, negations, every action, and every number. Never borrow a fact from '
+                       'a neighboring verse. Use natural Pidgin grammar throughout, '
                        'including quoted speech. Rewrite formal English phrases; for example, '
                        '"the evening came" becomes "evening come". For a long source verse, '
                        'use several short Pidgin clauses in the same verse, keeping every claim. '
@@ -392,6 +393,8 @@ def run_local(url, model, mode, number, original, feedback='', previous='', foll
                        'contain only the source speaker’s actual claims; never add slang, addresses, '
                        'interjections, or extra commands inside a quotation. God’s speech stays authoritative. '
                        'Render death as death, not as “done” or “game over”. Preserve serious emotion. '
+                       'For a father who begat a child, say he became the father; never imply he gave birth. '
+                       'Do not use sexualized slang such as “hot” for beauty, or borrow facts from adjacent verses. '
                        'Use vivid contemporary Gen Z rhythm outside quotations, without filler or jokes. '
                        'Use English only, never Nigerian Pidgin or wording from another edition. '
                        'Return the verse without a label or explanation.')
