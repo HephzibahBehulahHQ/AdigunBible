@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 17,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "e15b2d36a30322352dac39f38d957c98f367097e27f4e13cb7dd576c74c9301f",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check slaughter/centralized offering rule, bloodguilt and cut-off consequence, field offerings, goat-demon warning, blood/atonement theology, hunting, and washing.",
+    "Leviticus 17:3–4 scope of slaughter rule, 17:7 goat demons/idolatry metaphor, 17:11 life/atonement wording, and 17:16 guilt need independent theological/source review.",
+    "Check Pidgin idiom, fresh reverent Gen Z voice, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 spoke✨ to✨ Moses✨. He✨ said✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Tell✨ Aaron✨, his✨ sons🫶, and✨ all✨ Israel's✨ people✨: this✨ is✨ the✨ LORD's🙏 command✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "If✨ anyone✨ in✨ Israel✨ slaughters😭 a✨ cow✨, sheep✨, or✨ goat✨, inside✨ the✨ camp✨ or✨ outside✨ it✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "but✨ does✨ not✨ bring✨ it✨ to✨ the✨ meeting✨ tent✨ entrance✨ as✨ an✨ offering✨ before✨ the✨ LORD🙏, that✨ person✨ carries✨ bloodguilt😭. They✨ have✨ shed✨ blood😭 and✨ must✨ be✨ cut✨ off✨ from✨ the✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "The✨ point✨ is✨ for✨ Israel's✨ people✨ to✨ bring✨ sacrifices✨ from✨ the✨ open✨ fields🌍 to✨ the✨ LORD🙏 at✨ the✨ meeting✨ tent✨ entrance✨. The✨ priest🙏 receives✨ them✨ as✨ peace🕊️ offerings✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "The✨ priest🙏 splashes✨ the✨ blood😭 on✨ the✨ LORD's🙏 altar🙏 by✨ the✨ meeting✨ tent✨ entrance✨ and✨ burns🔥 the✨ fat✨ as✨ a✨ pleasing✨ aroma✨ to✨ him✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "They✨ must✨ stop✨ offering✨ sacrifices✨ to✨ goat✨ demons✨ and✨ chasing✨ after✨ them✨ in✨ unfaithfulness✨. This✨ rule✨ stands✨ through✨ their✨ generations✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Tell✨ them✨ this✨ too✨: if✨ an✨ Israelite✨ or✨ a✨ foreigner✨ living✨ among✨ you✨ brings✨ a✨ burnt🔥 offering✨ or✨ sacrifice✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "but✨ does✨ not✨ take✨ it✨ to✨ the✨ meeting✨ tent✨ entrance✨ to✨ offer✨ it✨ to✨ the✨ LORD🙏, that✨ person✨ must✨ be✨ cut✨ off✨ from✨ the✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "If✨ an✨ Israelite✨ or✨ a✨ foreigner✨ living✨ among✨ you✨ eats✨ any✨ blood😭, I✨ will✨ turn✨ my✨ face✨ against✨ that✨ person✨ and✨ cut✨ them✨ off✨ from✨ the✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Life✨ is✨ in✨ the✨ blood😭. I✨ gave✨ you✨ blood😭 for✨ the✨ altar🙏 to✨ make✨ atonement✨ for✨ your✨ lives✨; the✨ blood😭 makes✨ atonement✨ for✨ life✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "That✨ is✨ why✨ I✨ told✨ Israel's✨ people✨: none✨ of✨ you✨, and✨ no✨ foreigner✨ living✨ among✨ you✨, may✨ eat✨ blood😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "If✨ an✨ Israelite✨ or✨ a✨ foreigner✨ living✨ among✨ you✨ hunts✨ an✨ animal✨ or✨ bird✨ allowed✨ for✨ food✨, they✨ must✨ pour✨ out✨ its✨ blood😭 and✨ cover✨ it✨ with✨ soil✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Blood😭 carries✨ the✨ life✨ of✨ every💯 creature✨. That✨ is✨ why✨ I✨ told✨ Israel✨: do✨ not✨ eat✨ blood😭 from✨ any✨ creature✨. Whoever✨ does✨ must✨ be✨ cut✨ off✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "If✨ anyone✨, native✨ born🫶 or✨ foreigner✨, eats✨ an✨ animal✨ that✨ died😭 by✨ itself✨ or✨ was✨ torn✨ by✨ wild✨ animals✨, they✨ must✨ wash✨ their✨ clothes✨, bathe✨, and✨ stay✨ unclean✨ until✨ evening✨. Then✨ they✨ are✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "If✨ they✨ do✨ not✨ wash✨ their✨ clothes✨ and✨ bathe✨, they✨ carry✨ the✨ guilt✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

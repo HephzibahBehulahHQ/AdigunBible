@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 16,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "78bc8671cfcb35ebf4d5762fe3c2d9e7ef06c97efae2f3ae24ca68fc3c1d222e",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check post-death setting, restricted entry and cloud, priest and community offerings, lots for the two goats, blood/sprinkling locations and counts, confession, release, washing, and annual observance.",
+    "Leviticus 16:8–10 scapegoat/Azazel wording, 16:14 eastward blood, 16:21 appointed man, 16:29 afflict souls, and 16:34 final actor require independent theological/source review.",
+    "Check Pidgin idiom, fresh reverent Gen Z voice, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "After✨ Aaron✨ two✨ sons🫶 die😭 when✨ dem✨ bring✨ offering✨ before✨ di✨ LORD🙏, di✨ LORD🙏 speak✨ to✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Di✨ LORD🙏 tell✨ am✨: Tell✨ your✨ brother🫶 Aaron✨ say✨ make✨ e✨ no✨ just✨ enter✨ di✨ holy🕊️ place✨ behind✨ di✨ curtain✨, before✨ di✨ mercy✨ seat🌍 for✨ di✨ ark🌍, any✨ time✨ e✨ like✨. If✨ e✨ do✨ am✨, e✨ fit✨ die😭, because✨ I✨ go✨ appear✨ inside✨ di✨ cloud✨ above✨ di✨ mercy✨ seat🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Na✨ with✨ young✨ bull✨ for✨ sin😭 offering✨ and✨ ram✨ for✨ burnt🔥 offering✨ Aaron✨ fit✨ enter✨ di✨ holy🕊️ place✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Make✨ e✨ wear✨ holy🕊️ linen✨ tunic✨, linen✨ underwear✨, linen✨ sash✨, and✨ linen✨ turban✨. Dem✨ na✨ holy🕊️ clothes✨; first✨ e✨ must✨ bathe✨ with✨ water🌍 before✨ e✨ wear✨ dem✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "E✨ go✨ collect✨ two✨ young✨ goats✨ from✨ Israel✨ people✨ for✨ sin😭 offering✨, and✨ one✨ ram✨ for✨ burnt🔥 offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Aaron✨ go✨ present✨ e✨ own✨ sin-offering✨ bull✨ to✨ make✨ atonement✨ for✨ himself✨ and✨ e✨ family🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "E✨ go✨ bring✨ di✨ two✨ goats✨ before✨ di✨ LORD🙏 for✨ di✨ meeting✨ tent✨ entrance✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Aaron✨ go✨ cast✨ lots✨ for✨ di✨ goats✨: one✨ lot✨ for✨ di✨ LORD🙏, di✨ oda✨ for✨ di✨ scapegoat✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "E✨ go✨ bring✨ di✨ goat✨ wey✨ draw✨ di✨ LORD🙏 lot✨ and✨ offer✨ am✨ for✨ sin😭 offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "But✨ e✨ go✨ present✨ di✨ scapegoat✨ alive✨ before✨ di✨ LORD🙏, to✨ make✨ atonement✨ with✨ am✨, then✨ send✨ am✨ go✨ wilderness✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Aaron✨ go✨ bring✨ e✨ own✨ sin-offering✨ bull✨ again✨, make✨ atonement✨ for✨ himself✨ and✨ e✨ family🫶, then✨ slaughter😭 di✨ bull✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "E✨ go✨ fill✨ fire🔥 pan✨ with✨ burning🔥 coals✨ from✨ di✨ altar🙏 before✨ di✨ LORD🙏, take✨ two✨ handfuls✨ of✨ finely✨ crushed✨ sweet✨ incense✨, and✨ carry✨ dem✨ behind✨ di✨ curtain✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "E✨ go✨ put✨ di✨ incense✨ for✨ di✨ hot✨ coals✨ before✨ di✨ LORD🙏, so✨ di✨ smoke✨ cloud✨ cover✨ di✨ mercy✨ seat🌍 above✨ di✨ testimony✨. Na✨ so✨ e✨ no✨ go✨ die😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "E✨ go✨ take✨ some✨ bull✨ blood😭, use✨ e✨ finger✨ sprinkle✨ am✨ for✨ di✨ east✨ side✨ of✨ di✨ mercy✨ seat🌍, then✨ sprinkle✨ am✨ seven✨ times✨ for✨ front✨ of✨ di✨ seat🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Den✨ e✨ go✨ slaughter😭 di✨ people✨ sin-offering✨ goat✨, carry✨ e✨ blood😭 behind✨ di✨ curtain✨, and✨ sprinkle✨ am✨ for✨ top✨ and✨ front✨ of✨ di✨ mercy✨ seat🌍 like✨ e✨ do✨ with✨ di✨ bull✨ blood😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "E✨ go✨ make✨ atonement✨ for✨ di✨ holy🕊️ place✨ because✨ of✨ Israel✨ people✨ uncleanness✨, rebellion✨, and✨ sins😭. E✨ go✨ do✨ same✨ for✨ di✨ meeting✨ tent✨ wey✨ dey✨ among✨ dem✨ despite✨ dia✨ uncleanness✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Nobody✨ must✨ dey✨ inside✨ di✨ meeting✨ tent✨ while✨ Aaron✨ enter✨ di✨ holy🕊️ place✨ to✨ make✨ atonement✨, until✨ e✨ come✨ out✨ after✨ atonement✨ for✨ himself✨, e✨ family🫶, and✨ all✨ Israel✨ community✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "E✨ go✨ step✨ out✨ to✨ di✨ altar🙏 before✨ di✨ LORD🙏 and✨ make✨ atonement✨ for✨ am✨. E✨ go✨ rub✨ bull✨ blood😭 and✨ goat✨ blood😭 for✨ all✨ di✨ altar🙏 horns✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "E✨ go✨ sprinkle✨ blood😭 for✨ di✨ altar🙏 seven✨ times✨ with✨ e✨ finger✨, cleanse✨ am✨, and✨ set✨ am✨ apart✨ from✨ Israel✨ people✨ uncleanness✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "After✨ e✨ finish✨ atonement✨ for✨ di✨ holy🕊️ place✨, meeting✨ tent✨, and✨ altar🙏, e✨ go✨ bring✨ di✨ live✨ goat✨ forward✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Aaron✨ go✨ put✨ both✨ hands✨ for✨ di✨ live✨ goat✨ head✨, confess✨ all✨ Israel✨ people✨ wrongs✨, rebellion✨, and✨ sins😭 over✨ am✨, and✨ put✨ dia✨ burden✨ for✨ di✨ goat✨ head✨. One✨ appointed✨ man✨ go✨ lead✨ am✨ into✨ wilderness✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Di✨ goat✨ go✨ carry✨ all✨ dia✨ wrongs✨ go✨ empty✨ land🌍; di✨ man✨ go✨ release✨ am✨ for✨ wilderness✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Aaron✨ go✨ enter✨ di✨ meeting✨ tent✨, remove✨ di✨ linen✨ clothes✨ wey✨ e✨ wear✨ for✨ di✨ holy🕊️ place✨, and✨ leave✨ dem✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "E✨ go✨ bathe✨ inside✨ di✨ holy🕊️ place✨, put✨ on✨ e✨ regular✨ priest🙏 clothes✨, then✨ come✨ out✨ and✨ offer✨ e✨ own✨ burnt🔥 offering✨ and✨ di✨ people✨ own✨, making✨ atonement✨ for✨ himself✨ and✨ dem✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "E✨ go✨ burn🔥 di✨ sin-offering✨ fat✨ for✨ di✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Di✨ man✨ wey✨ release✨ di✨ scapegoat✨ must✨ wash✨ e✨ clothes✨ and✨ bathe✨ with✨ water🌍 before✨ e✨ come✨ back✨ inside✨ di✨ camp✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Dem✨ go✨ carry✨ di✨ sin-offering✨ bull✨ and✨ goat✨ wey✨ dia✨ blood😭 enter✨ di✨ holy🕊️ place✨ outside✨ di✨ camp✨. There✨ dem✨ go✨ burn🔥 dia✨ skins✨, meat✨, and✨ dung✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Di✨ person✨ wey✨ burn🔥 dem✨ must✨ wash✨ e✨ clothes✨ and✨ bathe✨ with✨ water🌍 before✨ e✨ come✨ back✨ inside✨ di✨ camp✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Dis✨ rule✨ go✨ remain✨: for✨ di✨ seventh✨ month✨, di✨ tenth✨ day✨, humble✨ una✨ selves✨ and✨ do✨ no✨ work✨, whether✨ una✨ native✨ or✨ stranger✨ wey✨ dey✨ live✨ among✨ una✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "For✨ dat✨ day✨, di✨ priest🙏 go✨ make✨ atonement✨ to✨ cleanse✨ una✨, so✨ una✨ go✨ stand✨ clean✨ from✨ all✨ una✨ sins😭 before✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Na✨ full✨ day✨ of✨ Sabbath✨ rest🕊️ for✨ una✨. Humble✨ una✨ selves✨; dis✨ rule✨ go✨ remain✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Di✨ priest🙏 wey✨ dem✨ anoint✨ and✨ set✨ apart✨ to✨ replace✨ e✨ father🫶 go✨ make✨ di✨ atonement✨. E✨ go✨ wear✨ di✨ holy🕊️ linen✨ clothes✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "E✨ go✨ make✨ atonement✨ for✨ di✨ holy🕊️ sanctuary✨, meeting✨ tent✨, and✨ altar🙏, and✨ for✨ di✨ priests🙏 and✨ all✨ di✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Dis✨ rule✨ go✨ remain✨: once✨ every💯 year✨ dem✨ go✨ make✨ atonement✨ for✨ Israel✨ people✨ for✨ all✨ dia✨ sins😭. Aaron✨ do✨ as✨ di✨ LORD🙏 command✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
