@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 31,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "fba47dd21ab1323651cdeec856260694e820fae765843fa850e4b7e8c1ec2251",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Verify both artisans’ names, patronymics, tribes, every entrusted furnishing and garment, the two distinct Sabbath penalties, the sign and covenant, and two stone tablets written by God.",
+    "Exodus 31:3 Spirit of God, 31:10 service garments, 31:14 death/cut-off relationship, and 31:17 divine rest and refreshment require independent meaning review.",
+    "Check Pidgin idiom, original Gen Z voice without adding claims, emoji context, complete meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 talk✨ to✨ Moses✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "\"See👀, I✨ call✨ Bezaleel✨ by✨ name✨. E✨ be✨ Uri✨ son🫶, Hur✨ grandson✨, from✨ Judah✨ tribe✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "I✨ fill✨ am✨ with✨ the✨ Spirit🕊️ of✨ God🙏, give✨ am✨ wisdom✨, understanding✨, knowledge✨, and✨ skill✨ for✨ every💯 kind✨ of✨ craft✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "E✨ fit✨ plan✨ fine✨ designs✨ and✨ work✨ with✨ gold✨, silver✨, and✨ bronze✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "E✨ fit✨ cut✨ and✨ set✨ stones✨, carve✨ wood✨, and✨ do✨ all✨ kinds✨ of✨ skilled✨ work✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "I✨ also✨ appoint✨ Aholiab✨, Ahisamach✨ son🫶 from✨ Dan✨ tribe✨, to✨ work✨ with✨ am✨. I✨ put✨ wisdom✨ for✨ the✨ hearts❤️ of✨ every💯 skilled✨ worker✨, so✨ dem✨ fit✨ make✨ everything💯 wey✨ I✨ command✨ you✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Na✨ meeting✨ tent✨ dem✨ go✨ make✨, with✨ testimony✨ ark🌍, mercy✨ seat🌍 for✨ top✨ of✨ am✨, and✨ every💯 piece✨ of✨ tent✨ furniture✨;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Dem✨ go✨ also✨ make✨ the✨ table✨ and✨ all✨ im✨ tools✨, the✨ pure-gold✨ lampstand✨ and✨ im✨ tools✨, plus✨ the✨ incense✨ altar🙏;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Make✨ dem✨ build✨ the✨ burnt-offering🔥 altar🙏 and✨ all✨ im✨ tools✨, plus✨ the✨ washbasin✨ and✨ im✨ stand✨;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "the✨ clothes✨ for✨ service✨, Aaron✨ the✨ priest🙏 holy🕊️ clothes✨, and✨ im✨ sons🫶 clothes✨ for✨ their✨ priest🙏 work✨;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Dem✨ go✨ mix✨ the✨ anointing✨ oil✨ and✨ fragrant✨ incense✨ for✨ the✨ Holy🕊️ Place✨. Na✨ exactly✨ as✨ I✨ command✨ you✨ dem✨ must✨ do✨ all✨ this✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "The✨ LORD🙏 talk✨ to✨ Moses✨ again✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "\"Tell✨ Israel✨ people✨: Una✨ must✨ keep✨ my✨ Sabbaths✨. Na✨ sign✨ between✨ me✨ and✨ una✨ through✨ every💯 generation✨, so✨ una✨ go✨ know✨ say✨ na✨ I✨, the✨ LORD🙏, dey✨ make✨ una✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Keep✨ the✨ Sabbath✨ because✨ e✨ dey✨ holy🕊️ for✨ una✨. Anybody✨ wey✨ dishonour✨ am✨ must✨ surely💯 die😭; anybody✨ wey✨ work✨ that✨ day✨ must✨ be✨ cut✨ off✨ from✨ the✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Work✨ fit✨ happen✨ for✨ six✨ days✨, but✨ day✨ seven✨ na✨ Sabbath✨ of✨ complete✨ rest🕊️, holy🕊️ to✨ the✨ LORD🙏. Anybody✨ wey✨ work✨ on✨ Sabbath✨ day✨ must✨ surely💯 die😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Israel✨ people✨ must✨ keep✨ the✨ Sabbath✨ through✨ every💯 generation✨ as✨ covenant🙏 wey✨ no✨ go✨ end✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Na✨ sign✨ forever💯 between✨ me✨ and✨ Israel✨ people✨: the✨ LORD🙏 make✨ heaven🌍 and✨ earth🌍 in✨ six✨ days✨; on✨ day✨ seven✨ e✨ rest🕊️ and✨ refresh✨ imself✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "When✨ the✨ LORD🙏 finish✨ talking✨ with✨ Moses✨ for✨ Mount✨ Sinai✨, e✨ give✨ am✨ two✨ stone✨ tablets✨ of✨ the✨ testimony✨, written✨ with✨ God🙏 own✨ finger✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

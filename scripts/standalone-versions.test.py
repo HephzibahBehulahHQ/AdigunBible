@@ -69,6 +69,8 @@ class StandaloneVersionTests(unittest.TestCase):
                                         [1], original, 'pidgin')
         natural = [{'number': 1, 'text': module['emojify_draft']('Make dem use acacia wood build altar for incense.')}]
         self.assertEqual(module['validate_rows'](natural, [1], original, 'pidgin'), natural)
+        natural_position = [{'number': 1, 'text': module['emojify_draft']('Make dem put the cover for top of am.')}]
+        self.assertEqual(module['validate_rows'](natural_position, [1], original, 'pidgin'), natural_position)
 
     def test_provisional_emojis_follow_core_scripture_context(self):
         text = module['emojify_draft']('The LORD blessed the family; flood water rose, and fear spread.')

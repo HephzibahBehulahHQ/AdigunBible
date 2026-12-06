@@ -42,7 +42,7 @@ ARCHAIC_SOURCE_SYNTAX = re.compile(
 )
 PIDGIN_SOURCE_SYNTAX = re.compile(
     r'^And you go\b|\bgo you\b|'
-    r'\b(?:length|breadth|height|horns|top|sides|corners|crown) of am\b',
+    r'\b(?:length|breadth|height|horns|crown) of am\b',
     re.IGNORECASE,
 )
 LINE = re.compile(r'^(.+?) (\d+):(\d+) --> (.+)$')
