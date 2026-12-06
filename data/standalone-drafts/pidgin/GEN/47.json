@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 47,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "7979416175865d6f090c410712260ed07ca9d2c28adb446156d449f7c751abd3",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify Goshen/Rameses settlement, Jacob’s 130 and 147 years with 17 in Egypt, economic sequence money then livestock then land/people, priests’ exception, one-fifth levy/four-fifths retained, burial oath, Pidgin idiom, emoji context, and rendering.",
+    "Verse 21 relocation to cities has textual variants; verse 31 bed head versus staff needs original-language/source meaning review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Joseph✨ go✨ tell✨ Pharaoh✨, \"My✨ papa🫶, brothers🫶, dia✨ sheep✨, cattle✨, and✨ all✨ dia✨ things✨ don✨ come✨ from✨ Canaan✨. Dem✨ dey✨ Goshen✨ now✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "E✨ choose✨ five✨ of✨ him✨ brothers🫶 and✨ bring✨ dem✨ stand✨ before✨ Pharaoh✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Pharaoh✨ ask✨, \"Wetin✨ be✨ una✨ work✨?\" Dem✨ answer✨, \"Your✨ servants✨ be✨ shepherds✨, just✨ like✨ our✨ fathers🫶.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Dem✨ add✨, \"We✨ come✨ live✨ here✨ as✨ strangers✨. Famine😭 for✨ Canaan✨ strong💯, no✨ grass✨ remain✨ for✨ our✨ sheep✨. Abeg✨ let✨ us✨ settle✨ for✨ Goshen✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Pharaoh✨ tell✨ Joseph✨, \"Your✨ papa🫶 and✨ brothers🫶 don✨ come✨ meet✨ you✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "\"All✨ Egypt✨ open✨ before✨ you✨. Settle✨ dem✨ for✨ di✨ best✨ land🌍, for✨ Goshen✨. If✨ any✨ of✨ dem✨ sabi✨ handle✨ livestock🌍 well✨, put✨ dem✨ over✨ my✨ own✨ animals✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Joseph✨ bring✨ him✨ papa🫶 Jacob✨ before✨ Pharaoh✨, and✨ Jacob✨ bless🙏 Pharaoh✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Pharaoh✨ ask✨ Jacob✨, \"How✨ old✨ you✨ be✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Jacob✨ answer✨, \"My✨ wandering✨ years✨ reach✨ one✨ hundred✨ and✨ thirty✨. My✨ days✨ few✨ and✨ hard✨, no✨ reach✨ di✨ years✨ my✨ fathers🫶 live✨ as✨ wanderers✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Jacob✨ bless🙏 Pharaoh✨ once✨ more✨ before✨ e✨ comot✨ from✨ him✨ presence✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Joseph✨ settle✨ him✨ papa🫶 and✨ brothers🫶 for✨ Egypt✨ best✨ land🌍, di✨ land🌍 of✨ Rameses✨, just✨ as✨ Pharaoh✨ order✨, and✨ give✨ dem✨ property✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Joseph✨ provide✨ food✨ for✨ him✨ papa🫶, brothers🫶, and✨ everybody💯 for✨ him✨ papa🫶 house✨, according✨ to✨ dia✨ family🫶 needs✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Food✨ finish✨ for✨ everywhere💯 because✨ famine😭 severe✨. Egypt✨ and✨ Canaan✨ weak✨ under✨ di✨ hunger✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Joseph✨ collect✨ all✨ di✨ money✨ people✨ pay✨ for✨ grain✨ for✨ Egypt✨ and✨ Canaan✨, and✨ carry✨ di✨ money✨ to✨ Pharaoh✨ house✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "When✨ money✨ finish✨ for✨ both✨ Egypt✨ and✨ Canaan✨, Egyptians✨ come✨ tell✨ Joseph✨, \"Give✨ us✨ food✨. Why✨ we✨ go✨ die😭 before✨ you✨ when✨ our✨ money✨ don✨ finish✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Joseph✨ answer✨, \"If✨ una✨ money✨ don✨ finish✨, bring✨ una✨ animals✨, and✨ I✨ go✨ exchange✨ food✨ for✨ dem✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Dem✨ bring✨ horses✨, sheep✨, cattle✨, and✨ donkeys✨. Joseph✨ give✨ dem✨ food✨ in✨ exchange✨ for✨ all✨ dia✨ livestock🌍 through✨ dat✨ year✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "When✨ dat✨ year✨ finish✨, dem✨ come✨ back✨ di✨ next✨ year✨: \"My✨ lord🙏, we✨ no✨ go✨ hide✨ am✨. Our✨ money✨ don✨ finish✨, and✨ you✨ get✨ our✨ animals✨. Only✨ our✨ bodies✨ and✨ land🌍 remain✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "\"Why✨ we✨ and✨ our✨ land🌍 go✨ perish✨? Buy✨ us✨ and✨ our✨ land🌍 for✨ food✨. We✨ go✨ serve✨ Pharaoh✨. Give✨ us✨ seed👀 so✨ we✨ fit✨ live✨ and✨ plant✨, and✨ di✨ land🌍 no✨ go✨ empty✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Because✨ famine😭 press✨ every💯 Egyptian✨, dem✨ sell✨ dia✨ fields🌍. Joseph✨ buy✨ all✨ di✨ land🌍 for✨ Pharaoh✨, so✨ di✨ land🌍 become✨ Pharaoh✨ own✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "E✨ move✨ di✨ people✨ into✨ cities✨ from✨ one✨ end✨ of✨ Egypt✨ reach✨ di✨ other✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "But✨ Joseph✨ no✨ buy✨ di✨ priests🙏 land🌍. Pharaoh✨ give✨ dem✨ fixed✨ food✨ allowance✨, so✨ dem✨ no✨ need✨ sell✨ dia✨ land🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Joseph✨ tell✨ di✨ people✨, \"Today✨ I✨ don✨ buy✨ una✨ and✨ una✨ land🌍 for✨ Pharaoh✨. See👀 seed👀 here✨; go✨ sow✨ di✨ fields🌍.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "\"When✨ harvest✨ come✨, give✨ Pharaoh✨ one✨ fifth✨. Keep✨ four✨ fifths✨ for✨ seed👀, food✨ for✨ una✨ selves✨, una✨ households✨, and✨ una✨ pikin🫶 dem✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Dem✨ answer✨, \"You✨ save✨ our✨ lives✨. Abeg✨ show✨ us✨ favour✨; we✨ go✨ serve✨ Pharaoh✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Joseph✨ make✨ am✨ law✨ wey✨ still✨ stand✨ for✨ Egypt✨ to✨ dis✨ day✨: Pharaoh✨ go✨ collect✨ one✨ fifth✨ of✨ di✨ harvest✨. Di✨ priests🙏 land🌍 alone✨ no✨ become✨ Pharaoh✨ property✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Israel✨ family🫶 settle✨ for✨ Goshen✨ in✨ Egypt✨, get✨ property✨, and✨ grow✨ plenty💯 well✨ well✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Jacob✨ live✨ seventeen✨ years✨ for✨ Egypt✨; e✨ reach✨ one✨ hundred✨ and✨ forty-seven✨ years✨ old✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "When✨ him✨ death😭 draw✨ near✨, Israel✨ call✨ Joseph✨: \"If✨ I✨ get✨ favour✨ with✨ you✨, put✨ your✨ hand✨ under✨ my✨ thigh✨. Show✨ me✨ kindness❤️ and✨ faithfulness🙏; abeg✨ no✨ bury✨ me✨ for✨ Egypt✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "\"When✨ I✨ die😭 and✨ join✨ my✨ fathers🫶, carry✨ me✨ comot✨ from✨ Egypt✨ and✨ bury✨ me✨ for✨ dia✨ burial✨ place✨.\" Joseph✨ answer✨, \"I✨ go✨ do✨ as✨ you✨ talk✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Jacob✨ say✨, \"Swear✨ am✨ to✨ me✨.\" Joseph✨ swear✨. Israel✨ bow✨ himself✨ for✨ di✨ head✨ of✨ him✨ bed✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

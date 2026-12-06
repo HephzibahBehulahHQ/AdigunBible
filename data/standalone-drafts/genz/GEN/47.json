@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 47,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "7979416175865d6f090c410712260ed07ca9d2c28adb446156d449f7c751abd3",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify Goshen/Rameses settlement, Jacob’s 130 and 147 years with 17 in Egypt, economic sequence money then livestock then land/people, priests’ exception, one-fifth levy/four-fifths retained, burial oath, Gen Z voice, emoji context, and rendering.",
+    "Verse 21 relocation to cities has textual variants; verse 31 bed head versus staff needs original-language/source meaning review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Joseph✨ told✨ Pharaoh✨, \"My✨ father🫶 and✨ brothers🫶 have✨ arrived✨ from✨ Canaan✨ with✨ their✨ flocks✨, herds✨, and✨ everything💯 they✨ own✨. They're✨ in✨ Goshen✨ now✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "He✨ chose✨ five✨ of✨ his✨ brothers🫶 and✨ brought✨ them✨ before✨ Pharaoh✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Pharaoh✨ asked✨, \"What's✨ your✨ work✨?\" They✨ answered✨, \"Your✨ servants✨ are✨ shepherds✨, just✨ as✨ our✨ fathers🫶 were✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "\"We've✨ come✨ to✨ live✨ here✨ as✨ foreigners✨,\" they✨ added✨. \"The✨ famine😭 in✨ Canaan✨ is✨ severe✨; there's✨ no✨ pasture✨ left✨ for✨ our✨ flocks✨. Please✨ let✨ us✨ settle✨ in✨ Goshen✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Pharaoh✨ told✨ Joseph✨, \"Your✨ father🫶 and✨ brothers🫶 have✨ come✨ to✨ you✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "\"Egypt✨ is✨ open✨ before✨ you✨. Settle✨ them✨ on✨ its✨ best✨ land🌍, in✨ Goshen✨. If✨ any✨ of✨ them✨ are✨ skilled✨ with✨ livestock🌍, put✨ them✨ over✨ my✨ animals✨ too✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Joseph✨ led✨ his✨ father🫶 Jacob✨ in✨ to✨ meet✨ Pharaoh✨. Before✨ the✨ ruler✨, Jacob✨ spoke✨ a✨ blessing🙏 over✨ him✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Pharaoh✨ asked✨, \"How✨ old✨ are✨ you✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Jacob✨ answered✨, \"I've✨ lived✨ one✨ hundred✨ and✨ thirty✨ years✨ as✨ a✨ traveler✨. My✨ days✨ have✨ been✨ few✨ and✨ hard✨, far✨ fewer✨ than✨ the✨ years✨ my✨ fathers🫶 traveled✨ this✨ earth🌍.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Jacob✨ blessed🙏 Pharaoh✨ again✨, then✨ left✨ his✨ presence✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Joseph✨ settled✨ his✨ father🫶 and✨ brothers🫶 on✨ Egypt's✨ best✨ land🌍, the✨ land🌍 of✨ Rameses✨, and✨ gave✨ them✨ property✨ there✨ as✨ Pharaoh✨ had✨ ordered✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Joseph✨ provided✨ food✨ for✨ his✨ father🫶, brothers🫶, and✨ the✨ whole💯 household✨, according✨ to✨ their✨ families✨' needs✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Food✨ ran✨ out✨ across✨ the✨ region✨ as✨ famine😭 tightened✨ its✨ grip✨. Egypt✨ and✨ Canaan✨ were✨ exhausted✨ by✨ hunger✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Joseph✨ collected✨ all✨ the✨ money✨ people✨ paid✨ for✨ grain✨ in✨ Egypt✨ and✨ Canaan✨ and✨ brought✨ it✨ into✨ Pharaoh's✨ house✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "When✨ money✨ ran✨ out✨ in✨ Egypt✨ and✨ Canaan✨, the✨ Egyptians✨ came✨ to✨ Joseph✨. \"Give✨ us✨ food✨,\" they✨ said✨. \"Why✨ should✨ we✨ die😭 in✨ front✨ of✨ you✨ just✨ because✨ our✨ money✨ is✨ gone✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Joseph✨ answered✨, \"If✨ your✨ money✨ is✨ gone✨, bring✨ your✨ livestock🌍 and✨ I'll✨ give✨ you✨ food✨ in✨ exchange✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "They✨ brought✨ horses✨, flocks✨, cattle✨, and✨ donkeys✨. Joseph✨ supplied✨ food✨ in✨ return✨ for✨ their✨ livestock🌍 through✨ that✨ year✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "When✨ that✨ year✨ ended✨, they✨ returned✨ the✨ next✨ year✨. \"My✨ lord🙏, we✨ won't✨ hide✨ it✨. Our✨ money✨ is✨ gone✨, and✨ you✨ own✨ our✨ animals✨. Only✨ our✨ bodies✨ and✨ land🌍 remain✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "\"Why✨ should✨ we✨ and✨ our✨ land🌍 perish✨? Buy✨ us✨ and✨ our✨ land🌍 for✨ food✨. We'll✨ serve✨ Pharaoh✨. Give✨ us✨ seed👀 so✨ we✨ can✨ live✨ and✨ plant✨, and✨ the✨ land🌍 won't✨ be✨ abandoned✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "The✨ famine😭 pressed✨ every💯 Egyptian✨ to✨ sell✨ his✨ field🌍. Joseph✨ bought✨ all✨ the✨ land🌍 for✨ Pharaoh✨, and✨ it✨ became✨ Pharaoh's✨ property✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "He✨ moved✨ the✨ people✨ into✨ cities✨ from✨ one✨ end✨ of✨ Egypt✨ to✨ the✨ other✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Joseph✨ didn't✨ buy✨ the✨ priests🙏' land🌍. Pharaoh✨ gave✨ them✨ a✨ fixed✨ food✨ allowance✨, so✨ they✨ didn't✨ need✨ to✨ sell✨ their✨ fields🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Joseph✨ told✨ the✨ people✨, \"Today✨ I've✨ bought✨ you✨ and✨ your✨ land🌍 for✨ Pharaoh✨. Here✨ is✨ seed👀; go✨ plant✨ the✨ fields🌍.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "\"When✨ the✨ harvest✨ comes✨, give✨ Pharaoh✨ one✨ fifth✨. Keep✨ four✨ fifths✨ for✨ seed👀 and✨ for✨ food✨ for✨ yourselves✨, your✨ households✨, and✨ your✨ children🫶.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "They✨ answered✨, \"You've✨ saved✨ our✨ lives✨. Please✨ show✨ us✨ favor✨; we'll✨ serve✨ Pharaoh✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Joseph's✨ one-fifth✨ rule✨ became✨ law✨ in✨ Egypt✨ and✨ remained✨ in✨ force✨ to✨ this✨ day✨. The✨ priests🙏' land🌍 alone✨ stayed✨ outside✨ Pharaoh's✨ ownership✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Israel's✨ family🫶 settled✨ in✨ Goshen✨, Egypt✨. They✨ gained✨ property✨ and✨ grew✨ in✨ number✨ tremendously✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Jacob✨ lived✨ seventeen✨ years✨ in✨ Egypt✨ and✨ reached✨ one✨ hundred✨ and✨ forty-seven✨ years✨ old✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "As✨ death😭 drew✨ near✨, Israel✨ called✨ Joseph✨. \"If✨ you✨ favor✨ me✨, put✨ your✨ hand✨ under✨ my✨ thigh✨. Show✨ me✨ kindness❤️ and✨ faithfulness🙏; please✨ don't✨ bury✨ me✨ in✨ Egypt✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "\"When✨ I✨ die😭 and✨ join✨ my✨ fathers🫶, carry✨ me✨ out✨ of✨ Egypt✨ and✨ bury✨ me✨ where✨ they're✨ buried✨.\" Joseph✨ answered✨, \"I'll✨ do✨ as✨ you've✨ said✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Jacob✨ said✨, \"Swear✨ it✨ to✨ me✨.\" Joseph✨ swore✨. Israel✨ bowed✨ himself✨ at✨ the✨ head✨ of✨ his✨ bed✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
