@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "reviewStatus": "voice-triage-only",
+  "model": "owned-ai-style-versus-kjv-naive-bayes-v1",
+  "referenceFingerprintSha256": "a18051469a73ac21372dd3cf5fd482f9fdff918a9e8a1b2828cb9ae4d9b62701",
+  "referencePairs": 30693,
+  "trainingPairs": 5414,
+  "holdoutPairs": 1592,
+  "holdoutBooks": [
+    "2PE",
+    "3JN",
+    "AMO",
+    "DAN",
+    "EXO",
+    "GEN",
+    "JDG",
+    "LAM",
+    "MAL",
+    "MAT",
+    "NUM",
+    "PHP",
+    "ROM",
+    "SNG"
+  ],
+  "holdoutMetrics": {
+    "genzStyleRecall": 0.9692,
+    "formalSourceRecall": 0.978
+  },
+  "threshold": 0,
+  "draftVerses": 160,
+  "formalLikeFlags": [
+    {
+      "book": "GEN",
+      "chapter": 1,
+      "verse": 3,
+      "score": -0.0333,
+      "draftSha256": "d20fabbdf1727d02fdbe54b5fe4cffb24f36549578b752b9c1d1e4922f137a84"
+    },
+    {
+      "book": "GEN",
+      "chapter": 2,
+      "verse": 8,
+      "score": -0.0727,
+      "draftSha256": "d561349b6b70e4a4beb1abd57ae8deb0e52e0f25e52bfa2fe3ae9e397d095128"
+    },
+    {
+      "book": "GEN",
+      "chapter": 2,
+      "verse": 12,
+      "score": -0.2573,
+      "draftSha256": "6cbf0cab4d42a155854c92173d1f2cb8d8ff2036c1b72edcb3660f8cc43b6025"
+    },
+    {
+      "book": "GEN",
+      "chapter": 2,
+      "verse": 18,
+      "score": -0.1954,
+      "draftSha256": "407bbe576ee9f1e37bbf6f94853688106656d7264077fe024ad878c8c712ea9e"
+    },
+    {
+      "book": "GEN",
+      "chapter": 2,
+      "verse": 22,
+      "score": -0.0072,
+      "draftSha256": "1db03d0307d8f0ae45028ad2cd770966b731ba6edb0fc0c7eb5c0277a0cfe225"
+    },
+    {
+      "book": "GEN",
+      "chapter": 2,
+      "verse": 23,
+      "score": -0.02,
+      "draftSha256": "b67e59fe488698174c2e365922a106686a2a52391b508b6da93d79e43dc0d400"
+    },
+    {
+      "book": "GEN",
+      "chapter": 2,
+      "verse": 25,
+      "score": -0.1691,
+      "draftSha256": "c4e5be6ea09b8809ba9d9909f3688844176b8999170bfe49b19c9968436793a9"
+    },
+    {
+      "book": "GEN",
+      "chapter": 3,
+      "verse": 8,
+      "score": -0.0217,
+      "draftSha256": "195b5c060a6e210452b689a052c4a14145c2a3c3f79dda28124060bcb743455a"
+    },
+    {
+      "book": "GEN",
+      "chapter": 3,
+      "verse": 21,
+      "score": -0.1761,
+      "draftSha256": "e01e2da77809c69046cced1dc3fba75df9e29d57ae191c60ddbfc1d896f006a6"
+    },
+    {
+      "book": "GEN",
+      "chapter": 4,
+      "verse": 21,
+      "score": -0.0481,
+      "draftSha256": "07356170ea2eb9882db900aced06dc241a7bd6c1cb98445ffef6418d48ecb998"
+    },
+    {
+      "book": "GEN",
+      "chapter": 4,
+      "verse": 23,
+      "score": -0.1125,
+      "draftSha256": "b56cb0425f69bdebc445a2cde3b11c8a55b8af0bd7f63810c541b44ebd45e412"
+    }
+  ],
+  "note": "The separate AI Bible supplies style examples only. A positive score never approves original wording, meaning, or emoji choices."
+}

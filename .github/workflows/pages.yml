@@ -31,7 +31,7 @@ jobs:
             git diff --no-ext-diff --no-renames --name-only -z "origin/$GITHUB_BASE_REF...HEAD" > "$RUNNER_TEMP/adigunbible-pr-files"
             while IFS= read -r -d '' changed; do
               case "$changed" in
-                .github/workflows/pages.yml|.github/workflows/draft-standalone-versions.yml|.github/workflows/notify-public-product.yml|.well-known/hb-product.json|.nojekyll|.gitignore|README.md|AGENTS.md|adigun\ bibel\ global\ prompt.md|NEXT_AGENT_HANDOFF.md|download.png|gen\ 6|gen\ 7|gen\ 8\ to\ 12|index.html|source-rights.html|reader-language-views.js|reader-language-genesis-1.js|reader-version-store.js|reader-copilot.js|adigun-bot.config.json|COPILOT.md|scripts/copilot-browser.cjs|merge_bible_versions.py|data/*|scripts/build-legacy-redirect.mjs|scripts/build-product.mjs|scripts/export-reader-corpus.mjs|scripts/derive-genz-from-mix.py|scripts/derive-genz-from-mix.test.py|scripts/check-pidgin-voice.py|scripts/check-pidgin-voice.test.py|scripts/standalone-progress.py|scripts/standalone-progress.test.py|scripts/edition-coverage.mjs|scripts/standalone-versions.py|scripts/standalone-versions.test.py|scripts/run-standalone-local.ps1|scripts/audit-standalone-drafts.py|scripts/audit-standalone-drafts.test.py|scripts/product-access.test.mjs|scripts/reader-language-views.test.mjs|scripts/reader-version-store.test.mjs|studio/index.html|studio/studio.css|studio/studio.js|worker/index.mjs|wrangler.toml|supabase/migrations/??????????????_adigunbible*.sql)
+                .github/workflows/pages.yml|.github/workflows/draft-standalone-versions.yml|.github/workflows/notify-public-product.yml|.well-known/hb-product.json|.nojekyll|.gitignore|README.md|AGENTS.md|adigun\ bibel\ global\ prompt.md|NEXT_AGENT_HANDOFF.md|download.png|gen\ 6|gen\ 7|gen\ 8\ to\ 12|index.html|source-rights.html|reader-language-views.js|reader-language-genesis-1.js|reader-version-store.js|reader-copilot.js|adigun-bot.config.json|COPILOT.md|scripts/copilot-browser.cjs|merge_bible_versions.py|data/*|scripts/build-legacy-redirect.mjs|scripts/build-product.mjs|scripts/export-reader-corpus.mjs|scripts/derive-genz-from-mix.py|scripts/derive-genz-from-mix.test.py|scripts/check-pidgin-voice.py|scripts/check-pidgin-voice.test.py|scripts/check-genz-voice.py|scripts/check-genz-voice.test.py|scripts/standalone-progress.py|scripts/standalone-progress.test.py|scripts/edition-coverage.mjs|scripts/standalone-versions.py|scripts/standalone-versions.test.py|scripts/run-standalone-local.ps1|scripts/audit-standalone-drafts.py|scripts/audit-standalone-drafts.test.py|scripts/product-access.test.mjs|scripts/reader-language-views.test.mjs|scripts/reader-version-store.test.mjs|studio/index.html|studio/studio.css|studio/studio.js|worker/index.mjs|wrangler.toml|supabase/migrations/??????????????_adigunbible*.sql)
                   ;;
                 *)
                   mode=--pr
@@ -63,6 +63,7 @@ jobs:
       - run: python3 scripts/standalone-versions.test.py
       - run: python3 scripts/audit-standalone-drafts.test.py
       - run: python3 scripts/check-pidgin-voice.test.py
+      - run: python3 scripts/check-genz-voice.test.py
       - run: python3 scripts/standalone-progress.test.py
       - run: node scripts/build-legacy-redirect.mjs
 

@@ -15,55 +15,6 @@
     {
       "book": "GEN",
       "chapter": 2,
-      "verse": 1,
-      "score": -0.5401,
-      "draftSha256": "d1f5fb3fd49bf5182b7cd7b449542eb94c96c1ea87ca514b8b747c4a40dd1c51"
-    },
-    {
-      "book": "GEN",
-      "chapter": 2,
-      "verse": 5,
-      "score": -0.5553,
-      "draftSha256": "44073d45bd10c8b9f6071595574b3406ebbcd70e845997deb3e49b621728f1cd"
-    },
-    {
-      "book": "GEN",
-      "chapter": 2,
-      "verse": 9,
-      "score": -0.4521,
-      "draftSha256": "a510fa1578bf986b28383aa10fb20d7755f0f67e74939780f1e1330ee7fb4e5e"
-    },
-    {
-      "book": "GEN",
-      "chapter": 2,
-      "verse": 17,
-      "score": -0.0195,
-      "draftSha256": "b4e083cb00a9e8c9b4469825c9cc7161483594953bb7b65aecac724133a67aa9"
-    },
-    {
-      "book": "GEN",
-      "chapter": 2,
-      "verse": 19,
-      "score": -0.633,
-      "draftSha256": "1cbd2d43219348042208f12a63a796c8351fe0a716e3b6c28480dbdd3269e462"
-    },
-    {
-      "book": "GEN",
-      "chapter": 2,
-      "verse": 21,
-      "score": -0.1419,
-      "draftSha256": "75e79417bcaf51fce54b19e1ad00045557d93c8feb156c9b30f376eb7aca1fc8"
-    },
-    {
-      "book": "GEN",
-      "chapter": 2,
-      "verse": 22,
-      "score": -0.5675,
-      "draftSha256": "8802faed7bf63cab055fde4eb10d2698891bf330aa1aeaac2856aa837a7e29aa"
-    },
-    {
-      "book": "GEN",
-      "chapter": 2,
       "verse": 24,
       "score": -0.302,
       "draftSha256": "77e7baaeff622049a410057572f68ab6290566190ea39bc71b740922fbe86c05"
