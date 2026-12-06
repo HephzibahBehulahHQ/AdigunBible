@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 40,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "b66eb845bffd3867d4ff9fbad5d0b48038f211d1d2e1a454393965ee88f0b565",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify the two officers’ roles, their separate dreams, exactly three days, Joseph’s appeal, restoration versus execution, and the cupbearer’s forgetting, plus Gen Z voice, emoji context, and rendering. Treat the baker’s death with gravity.",
+    "Verse 16 three white baskets, verse 19 lift up thy head from off thee, and verse 20 lift up the head of both officers need source/original-language meaning review.",
+    "Gen Z voice triage flags verse 20, which identifies Pharaoh’s birthday and both officers; review rhythm without weakening the three-day fulfilment."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Later✨, Egypt's✨ king✨ was✨ offended✨ by✨ his✨ chief✨ cupbearer✨ and✨ chief✨ baker✨, two✨ of✨ his✨ own✨ officers✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Pharaoh✨ was✨ angry✨ with✨ both✨ men✨: the✨ head✨ cupbearer✨ and✨ the✨ head✨ baker✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "He✨ locked✨ them✨ in✨ the✨ prison✨ inside✨ the✨ captain✨ of✨ the✨ guard's✨ house✨, where✨ Joseph✨ was✨ held✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "The✨ captain✨ placed✨ them✨ under✨ Joseph's✨ care✨. Joseph✨ served✨ them✨, and✨ they✨ stayed✨ in✨ custody✨ for✨ some✨ time✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "One✨ night✨, the✨ cupbearer✨ and✨ baker✨ each✨ had✨ a✨ different✨ dream✨, each✨ with✨ its✨ own✨ meaning✨, while✨ they✨ were✨ still✨ prisoners✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Joseph✨ came✨ to✨ them✨ the✨ next✨ morning✨ and✨ could✨ see👀 the✨ sadness✨ on✨ their✨ faces✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "\"Why✨ do✨ you✨ look👀 so✨ down✨ today✨?\" he✨ asked✨ Pharaoh's✨ officers✨ in✨ the✨ prison✨ with✨ him✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "\"We✨ both✨ had✨ dreams✨,\" they✨ said✨, \"but✨ no✨ one✨ can✨ tell✨ us✨ what✨ they✨ mean✨.\" Joseph✨ answered✨, \"Doesn't✨ God🙏 hold✨ the✨ meaning✨ of✨ dreams✨? Please✨ tell✨ me✨ yours✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "The✨ chief✨ cupbearer✨ told✨ Joseph✨, \"In✨ my✨ dream✨, a✨ grapevine✨ stood✨ in✨ front✨ of✨ me✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "\"It✨ had✨ three✨ branches✨. They✨ budded✨, flowered✨, and✨ grew✨ clusters✨ of✨ ripe✨ grapes✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "\"Pharaoh's✨ cup✨ was✨ in✨ my✨ hand✨. I✨ squeezed✨ the✨ grapes✨ into✨ it✨ and✨ handed✨ the✨ cup✨ to✨ Pharaoh✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Joseph✨ told✨ him✨, \"Here's✨ the✨ meaning✨: the✨ three✨ branches✨ stand✨ for✨ three✨ days✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "\"Within✨ three✨ days✨ Pharaoh✨ will✨ lift✨ you✨ up✨ and✨ give✨ you✨ your✨ old✨ position✨ back✨. You'll✨ hand✨ him✨ his✨ cup✨ again✨, just✨ as✨ you✨ did✨ before✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "\"When✨ things✨ go✨ well✨ for✨ you✨, please✨ remember✨ me✨. Show✨ me✨ kindness❤️, mention✨ me✨ to✨ Pharaoh✨, and✨ help✨ me✨ out✨ of✨ this✨ prison✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "\"I✨ was✨ carried✨ away✨ by✨ force✨ from✨ the✨ land🌍 of✨ the✨ Hebrews✨. Here✨, too✨, I've✨ done✨ nothing✨ to✨ deserve✨ this✨ dungeon✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "The✨ chief✨ baker✨ heard✨ how✨ good✨ the✨ first✨ interpretation✨ was✨. \"I✨ had✨ a✨ dream✨ too✨,\" he✨ told✨ Joseph✨. \"Three✨ white✨ baskets✨ were✨ on✨ my✨ head✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "\"The✨ top✨ basket✨ held✨ all✨ kinds✨ of✨ baked✨ food✨ for✨ Pharaoh✨, but✨ birds✨ ate✨ from✨ it✨ right✨ above✨ my✨ head✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Joseph✨ answered✨, \"Here's✨ the✨ meaning✨: the✨ three✨ baskets✨ stand✨ for✨ three✨ days✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "\"Within✨ three✨ days✨ Pharaoh✨ will✨ lift✨ your✨ head✨ off✨, hang✨ you✨ on✨ a✨ tree✨, and✨ birds✨ will✨ eat✨ your✨ flesh✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Day✨ three✨ came✨: Pharaoh's✨ birthday✨. He✨ threw✨ a✨ feast✨ for✨ all✨ his✨ servants✨ and✨ brought✨ the✨ chief✨ cupbearer✨ and✨ chief✨ baker✨ before✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "He✨ restored🕊️ the✨ cupbearer✨ to✨ his✨ old✨ job✨. Once✨ again✨, the✨ man✨ handed✨ Pharaoh✨ his✨ cup✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "But✨ Pharaoh✨ hanged✨ the✨ chief✨ baker✨, exactly✨ as✨ Joseph✨ had✨ explained✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "The✨ chief✨ cupbearer✨ didn't✨ remember✨ Joseph✨. He✨ forgot✨ him✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

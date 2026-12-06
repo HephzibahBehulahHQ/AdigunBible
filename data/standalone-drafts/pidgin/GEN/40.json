@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 40,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "b66eb845bffd3867d4ff9fbad5d0b48038f211d1d2e1a454393965ee88f0b565",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify the two officers’ roles, their separate dreams, exactly three days, Joseph’s appeal, restoration versus execution, and the cupbearer’s forgetting, plus Pidgin idiom, emoji context, and rendering. Treat the baker’s death with gravity.",
+    "Verse 16 three white baskets versus baskets of white bread, verse 19 lift up thy head from off thee, and verse 20 lift up the head of both officers need source/original-language meaning review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "After✨ dat✨, di✨ king✨ of✨ Egypt✨ chief✨ cupbearer✨ and✨ chief✨ baker✨ offend✨ Pharaoh✨, dia✨ master✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Pharaoh✨ vex✨ for✨ di✨ two✨ officers✨, di✨ head✨ of✨ di✨ cupbearers✨ and✨ di✨ head✨ of✨ di✨ bakers✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "E✨ lock✨ dem✨ for✨ di✨ prison✨ inside✨ di✨ captain✨ of✨ di✨ guard✨ house✨, di✨ same✨ place✨ where✨ Joseph✨ dey✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Di✨ captain✨ put✨ Joseph✨ in✨ charge✨ of✨ dem✨, and✨ Joseph✨ serve✨ dem✨. Dem✨ stay✨ there✨ for✨ some✨ time✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "One✨ night✨ both✨ di✨ cupbearer✨ and✨ baker✨ dream✨ different✨ dreams✨, each✨ one✨ get✨ him✨ own✨ meaning✨, while✨ dem✨ still✨ dey✨ prison✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Next✨ morning✨ Joseph✨ go✨ meet✨ dem✨ and✨ see👀 sadness✨ for✨ dia✨ faces✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "E✨ ask✨ Pharaoh✨ officers✨ wey✨ dey✨ with✨ am✨ for✨ prison✨, \"Why✨ una✨ faces✨ dey✨ sad✨ today✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Dem✨ answer✨, \"We✨ get✨ dreams✨, but✨ nobody✨ fit✨ tell✨ us✨ dia✨ meaning✨.\" Joseph✨ say✨, \"Na✨ God🙏 own✨ di✨ power💯 to✨ explain✨ dreams✨, abi✨? Abeg✨ tell✨ me✨ una✨ dreams✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Di✨ chief✨ cupbearer✨ tell✨ Joseph✨, \"For✨ my✨ dream✨, one✨ grapevine✨ stand✨ for✨ front✨ of✨ me✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "\"Di✨ vine✨ get✨ three✨ branches✨. E✨ bud✨, flower✨, and✨ produce✨ clusters✨ of✨ ripe✨ grapes✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "\"Pharaoh✨ cup✨ dey✨ my✨ hand✨. I✨ squeeze✨ di✨ grapes✨ inside✨ di✨ cup✨ and✨ hand✨ di✨ cup✨ to✨ Pharaoh✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Joseph✨ tell✨ am✨, \"Dis✨ na✨ di✨ meaning✨: di✨ three✨ branches✨ stand✨ for✨ three✨ days✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "\"Within✨ three✨ days✨ Pharaoh✨ go✨ lift✨ you✨ up✨ and✨ give✨ you✨ back✨ your✨ old✨ job✨. You✨ go✨ hand✨ Pharaoh✨ him✨ cup✨ again✨, just✨ like✨ before✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "\"But✨ when✨ things✨ turn✨ good✨ for✨ you✨, abeg✨ remember✨ me✨. Show✨ me✨ kindness❤️, mention✨ me✨ to✨ Pharaoh✨, and✨ help✨ me✨ comot✨ from✨ dis✨ prison✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "\"Dem✨ carry✨ me✨ away✨ by✨ force✨ from✨ di✨ land🌍 of✨ di✨ Hebrews✨. Here✨ too✨, I✨ no✨ do✨ anything✨ wey✨ deserve✨ dis✨ dungeon✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "When✨ di✨ chief✨ baker✨ hear✨ di✨ good✨ news✨ for✨ di✨ cupbearer✨, e✨ tell✨ Joseph✨, \"I✨ too✨ dream✨. Three✨ white✨ baskets✨ dey✨ on✨ my✨ head✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "\"Di✨ top✨ basket✨ hold✨ all✨ kinds✨ of✨ baked✨ food✨ for✨ Pharaoh✨, but✨ birds✨ dey✨ eat✨ di✨ food✨ from✨ di✨ basket✨ on✨ my✨ head✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Joseph✨ answer✨, \"Dis✨ na✨ di✨ meaning✨: di✨ three✨ baskets✨ stand✨ for✨ three✨ days✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "\"Within✨ three✨ days✨ Pharaoh✨ go✨ lift✨ your✨ head✨ comot✨, hang✨ you✨ on✨ a✨ tree✨, and✨ birds✨ go✨ eat✨ your✨ flesh✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "On✨ di✨ third✨ day✨, Pharaoh✨ birthday✨, e✨ hold✨ feast✨ for✨ all✨ him✨ servants✨. E✨ bring✨ di✨ chief✨ cupbearer✨ and✨ chief✨ baker✨ before✨ di✨ servants✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "E✨ give✨ di✨ cupbearer✨ back✨ him✨ job✨, and✨ di✨ man✨ hand✨ Pharaoh✨ him✨ cup✨ again✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "But✨ e✨ hang✨ di✨ chief✨ baker✨, just✨ as✨ Joseph✨ don✨ explain✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Di✨ chief✨ cupbearer✨ no✨ remember✨ Joseph✨. E✨ forget✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
