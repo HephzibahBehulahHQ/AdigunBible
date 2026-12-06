@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 23,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "4e0a347603b61d81fdb20f38fe3837d78fb5a6faeb42d82d161d79e9219ff073",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify Sarah’s age and burial, Heth/Ephron/Zohar identities, cave and field boundaries, four hundred shekels and witnessed transfer, grief, voice, emoji context, and rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Sarah✨ lived✨ one✨ hundred✨ and✨ twenty-seven✨ years✨. That✨ was✨ the✨ full✨ length✨ of✨ her✨ life✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "She✨ died😭 in✨ Kirjatharba✨, also✨ called✨ Hebron✨, in✨ Canaan✨. Abraham✨ came✨ to✨ grieve✨ for✨ Sarah✨ and✨ cry😭 over✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Abraham✨ rose✨ from✨ beside✨ Sarah's✨ body✨ and✨ spoke✨ to✨ the✨ people✨ of✨ Heth✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "'I✨ live✨ among✨ you✨ as✨ a✨ foreign✨ resident✨. Please✨ grant✨ me✨ a✨ burial✨ place✨ here✨ so✨ I✨ can✨ bury✨ my✨ dead✨ out✨ of✨ my✨ sight👀.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "The✨ people✨ of✨ Heth✨ answered✨ Abraham✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "'Listen✨, my✨ lord🙏. You✨ are✨ a✨ mighty💯 prince✨ among✨ us✨. Choose✨ the✨ best✨ of✨ our✨ tombs✨ for✨ your✨ dead✨. None✨ of✨ us✨ will✨ refuse✨ you✨ a✨ place✨ to✨ bury✨ her✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Abraham✨ stood✨ and✨ bowed✨ before✨ the✨ people✨ of✨ the✨ land🌍, the✨ people✨ of✨ Heth✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "He✨ said✨, 'If✨ you✨ are✨ willing✨ for✨ me✨ to✨ bury✨ my✨ dead✨, please✨ speak✨ for✨ me✨ to✨ Ephron✨, son🫶 of✨ Zohar✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Ask✨ him✨ to✨ let✨ me✨ have✨ his✨ cave✨ of✨ Machpelah✨ at✨ the✨ edge✨ of✨ his✨ field🌍. I✨ will✨ pay✨ its✨ full✨ value✨ and✨ own✨ it✨ as✨ a✨ burial✨ place✨ among✨ you✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Ephron✨ the✨ Hittite✨ was✨ there✨ among✨ the✨ people✨ of✨ Heth✨. At✨ the✨ city🌍 gate✨, where✨ everyone💯 could✨ hear✨, he✨ answered✨ Abraham✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "'No✨, my✨ lord🙏, listen✨. I✨ give✨ you✨ the✨ field🌍 and✨ the✨ cave✨ in✨ it✨. Here✨ before✨ my✨ people✨, I✨ give✨ them✨ to✨ you✨. Bury✨ your✨ dead✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Again✨ Abraham✨ bowed✨ low✨ before✨ the✨ people✨ of✨ that✨ land🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "With✨ everyone💯 listening✨, he✨ told✨ Ephron✨, 'Please✨ hear✨ me✨. I✨ will✨ pay✨ for✨ the✨ field🌍. Take✨ the✨ money✨ so✨ I✨ can✨ bury✨ my✨ dead✨ there✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Ephron✨ answered✨ Abraham✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "'My✨ lord🙏, listen✨ to✨ me✨. The✨ land🌍 is✨ worth✨ four✨ hundred✨ shekels✨ of✨ silver✨. What✨ is✨ that✨ between✨ you✨ and✨ me✨? Go✨ ahead✨ and✨ bury✨ your✨ dead✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Abraham✨ accepted✨ Ephron's✨ price✨. In✨ front✨ of✨ the✨ people✨ of✨ Heth✨, he✨ weighed✨ out✨ four✨ hundred✨ shekels✨ of✨ silver✨, using✨ the✨ standard✨ merchants✨ accepted✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "So✨ Ephron's✨ field🌍 at✨ Machpelah✨, facing✨ Mamre✨, became✨ Abraham's✨: the✨ field🌍, its✨ cave✨, and✨ every💯 tree✨ within✨ its✨ boundaries✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "The✨ transfer✨ happened✨ before✨ the✨ people✨ of✨ Heth✨ and✨ everyone💯 gathered✨ at✨ the✨ city🌍 gate✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Only✨ after✨ that✨ did✨ Abraham✨ lay✨ Sarah✨, his✨ wife🫶, to✨ rest🕊️ in✨ the✨ cave✨ of✨ the✨ Machpelah✨ field🌍 near✨ Mamre✨, also✨ called✨ Hebron✨, in✨ Canaan✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "The✨ people✨ of✨ Heth✨ confirmed✨ the✨ field🌍 and✨ its✨ cave✨ as✨ Abraham's✨ property✨ for✨ a✨ burial✨ place✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
