@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 31,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "5367ca982f2444b085836706685534ad321bd768bb1e1d941c651dbd239951a9",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independent verse-by-verse review required: the first local 4B model pass changed speakers, negations, and claims in multiple verses; all 55 rows were replaced from the source. Verify the twenty-year division and ten wage changes, Rachel theft without Jacob knowing, Laban warning and chase timeline, animal husbandry claims, covenant sites and names, Pidgin idiom, emoji context, and rendering.",
+    "Verses 24 and 29 warning, 35 euphemism, 42 and 53 fear of Isaac, and the witness place names need original-language/source meaning review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Jacob✨ hear✨ Laban✨ sons🫶 dey✨ talk✨: \"Jacob✨ don✨ take✨ everything💯 wey✨ our✨ papa🫶 get✨. Na✨ our✨ papa🫶 property✨ e✨ use✨ gather✨ all✨ dis✨ wealth✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Jacob✨ see👀 say✨ Laban✨ face✨ no✨ dey✨ friendly❤️ toward✨ am✨ like✨ before✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Then✨ di✨ LORD🙏 tell✨ Jacob✨, \"Go✨ back✨ to✨ your✨ papa🫶 people✨ and✨ dia✨ land🌍. I✨ go✨ dey✨ with✨ you✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Jacob✨ send✨ for✨ Rachel✨ and✨ Leah✨ make✨ dem✨ meet✨ am✨ for✨ field🌍 where✨ him✨ flock✨ dey✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "E✨ tell✨ dem✨, \"Una✨ papa🫶 no✨ dey✨ look👀 me✨ with✨ di✨ same✨ eye👀 again✨. But✨ my✨ papa🫶 God🙏 don✨ stay✨ with✨ me✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "\"Una✨ know✨ say✨ I✨ use✨ all✨ my✨ strength✨ serve✨ una✨ papa🫶.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "\"Yet✨ una✨ papa🫶 deceive✨ me✨, change✨ my✨ pay✨ ten✨ times✨. God🙏 no✨ let✨ am✨ harm✨ me✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "\"If✨ e✨ say✨ speckled✨ animals✨ na✨ my✨ pay✨, di✨ flock✨ go✨ born🫶 speckled✨ young✨. If✨ e✨ say✨ striped✨ ones✨ na✨ my✨ pay✨, di✨ flock✨ go✨ born🫶 striped✨ young✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "\"Na✨ so✨ God🙏 take✨ livestock🌍 from✨ una✨ papa🫶 hand✨ give✨ me✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "\"For✨ mating✨ season🌍, I✨ look👀 up✨ for✨ dream✨ and✨ see👀 say✨ di✨ male✨ animals✨ wey✨ dey✨ mate✨ with✨ di✨ flock✨ get✨ stripes✨, speckles✨, and✨ mixed-colour✨ coats✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "\"God🙏 angel✨ call✨ me✨ for✨ di✨ dream✨, 'Jacob✨!' I✨ answer✨, 'I✨ dey✨ here✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "\"E✨ tell✨ me✨, 'Look👀 well✨. All✨ di✨ male✨ animals✨ wey✨ dey✨ mate✨ with✨ di✨ flock✨ get✨ stripes✨, speckles✨, and✨ mixed-colour✨ coats✨. I✨ don✨ see👀 everything💯 Laban✨ dey✨ do✨ to✨ you✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "\"'Na✨ me✨ be✨ di✨ God🙏 of✨ Bethel✨, where✨ you✨ anoint✨ di✨ pillar✨ and✨ promise🙏 me✨ vow✨. Get✨ up✨, comot✨ from✨ dis✨ land🌍, go✨ back✨ to✨ your✨ people✨ land🌍.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Rachel✨ and✨ Leah✨ answer✨, \"Any✨ share✨ or✨ inheritance✨ still✨ dey✨ for✨ us✨ for✨ our✨ papa🫶 house✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "\"E✨ dey✨ treat✨ us✨ like✨ strangers✨. E✨ sell✨ us✨, come✨ finish✨ di✨ money✨ wey✨ e✨ collect✨ for✨ us✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "\"All✨ di✨ wealth✨ wey✨ God🙏 take✨ from✨ our✨ papa🫶 belong✨ to✨ us✨ and✨ our✨ pikin🫶 dem✨. So✨ do✨ wetin✨ God🙏 don✨ tell✨ you✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Jacob✨ no✨ waste✨ time✨: e✨ put✨ him✨ sons🫶 and✨ wives✨ for✨ top✨ camels✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "E✨ carry✨ all✨ him✨ livestock🌍 and✨ property✨, including✨ di✨ animals✨ wey✨ e✨ gain✨ for✨ Padanaram✨, and✨ head✨ to✨ Canaan✨ to✨ meet✨ him✨ papa🫶 Isaac✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "When✨ Laban✨ go✨ shear✨ him✨ sheep✨, Rachel✨ steal✨ di✨ household✨ images✨ wey✨ belong✨ to✨ her✨ papa🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Jacob✨ slip✨ away✨ without✨ telling✨ Laban✨ di✨ Aramean✨ say✨ e✨ dey✨ run✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "E✨ run✨ with✨ everything💯 wey✨ e✨ get✨, cross✨ di✨ river🌍, and✨ face✨ di✨ hills✨ of✨ Gilead✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "After✨ three✨ days✨, news✨ reach✨ Laban✨ say✨ Jacob✨ don✨ run✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Laban✨ gather✨ him✨ relatives✨ pursue✨ Jacob✨ for✨ seven✨ days✨ journey✨, catch✨ am✨ for✨ di✨ hills✨ of✨ Gilead✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "For✨ night✨ God🙏 appear✨ to✨ Laban✨ di✨ Aramean✨ for✨ dream✨: \"Mind✨ wetin✨ you✨ talk✨ to✨ Jacob✨, whether✨ good✨ or✨ bad✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Laban✨ reach✨ Jacob✨ where✨ Jacob✨ don✨ pitch✨ him✨ tent✨ for✨ di✨ hills✨. Laban✨ and✨ him✨ relatives✨ set✨ dia✨ own✨ camp✨ for✨ Gilead✨ hills✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Laban✨ confront✨ Jacob✨: \"Wetin✨ you✨ do✨? You✨ sneak✨ away✨ without✨ telling✨ me✨ and✨ carry✨ my✨ daughters🫶 like✨ war😭 captives😭.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "\"Why✨ you✨ comot✨ for✨ hidey-hidey✨ without✨ tell✨ me✨? I✨ for✨ send✨ una✨ off✨ with✨ happy✨ songs✨, tambourines✨, and✨ harps✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "\"You✨ no✨ even✨ let✨ me✨ kiss✨ my✨ sons🫶 and✨ daughters🫶 goodbye✨. Na✨ foolish✨ thing✨ you✨ do✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "\"I✨ get✨ power💯 to✨ harm✨ una✨. But✨ last✨ night✨ your✨ papa🫶 God🙏 warn✨ me✨: 'Mind✨ wetin✨ you✨ talk✨ to✨ Jacob✨, good✨ or✨ bad✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "\"I✨ know✨ say✨ you✨ long✨ for✨ your✨ papa🫶 house✨, so✨ you✨ wan✨ go✨. But✨ why✨ you✨ steal✨ my✨ gods🙏?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Jacob✨ answer✨ Laban✨, \"Fear😭 catch✨ me✨. I✨ think✨ say✨ you✨ fit✨ use✨ force✨ take✨ your✨ daughters🫶 from✨ me✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "\"If✨ you✨ find✨ your✨ gods🙏 with✨ anybody✨ here✨, dat✨ person✨ no✨ go✨ live✨. Search🌍 my✨ things✨ for✨ front✨ of✨ all✨ our✨ relatives✨; take✨ anything✨ wey✨ be✨ yours✨.\" Jacob✨ no✨ know✨ say✨ na✨ Rachel✨ steal✨ dem✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "Laban✨ search🌍 Jacob✨ tent✨, Leah✨ tent✨, and✨ di✨ tents✨ of✨ di✨ two✨ maidservants✨. E✨ find✨ nothing✨. E✨ comot✨ from✨ Leah✨ tent✨ enter✨ Rachel✨ own✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Rachel✨ don✨ hide✨ di✨ images✨ inside✨ camel✨ saddle✨ and✨ sit✨ on✨ top✨. Laban✨ search🌍 everywhere💯 for✨ di✨ tent✨ but✨ no✨ see👀 dem✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "She✨ tell✨ her✨ papa🫶, \"My✨ lord🙏, abeg✨ no✨ vex✨ say✨ I✨ no✨ fit✨ stand✨ up✨ for✨ you✨; my✨ monthly✨ period✨ dey✨ on✨ me✨.\" E✨ search🌍, still✨ no✨ find✨ di✨ images✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "Jacob✨ vex✨ and✨ challenge✨ Laban✨: \"Wetin✨ be✨ my✨ offence✨? Which✨ sin😭 I✨ commit✨ wey✨ make✨ you✨ chase✨ me✨ like✨ dis✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "\"You✨ don✨ search🌍 all✨ my✨ property✨. Which✨ of✨ your✨ things✨ you✨ find✨? Bring✨ am✨ for✨ front✨ of✨ your✨ relatives✨ and✨ my✨ own✨ make✨ dem✨ judge✨ our✨ matter✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "\"For✨ twenty✨ years✨ wey✨ I✨ stay✨ with✨ you✨, your✨ ewes✨ and✨ she-goats✨ no✨ miscarry✨, and✨ I✨ never✨ chop✨ any✨ ram✨ from✨ your✨ flock✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 39,
+      "text": "\"If✨ wild✨ animal✨ tear✨ one✨, I✨ no✨ bring✨ di✨ remains✨ to✨ you✨. Na✨ me✨ carry✨ di✨ loss✨. You✨ charge✨ me✨ for✨ any✨ wey✨ thief✨ take✨, whether✨ for✨ day✨ or✨ night✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 40,
+      "text": "\"Daytime✨ heat🔥 nearly✨ finish✨ me✨; nighttime✨ cold✨ too✨. Sleep✨ even✨ run✨ from✨ my✨ eyes👀.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 41,
+      "text": "\"I✨ don✨ spend✨ twenty✨ years✨ for✨ your✨ house✨: fourteen✨ years✨ for✨ your✨ two✨ daughters🫶, six✨ for✨ your✨ livestock🌍. Still✨ you✨ change✨ my✨ pay✨ ten✨ times✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 42,
+      "text": "\"If✨ my✨ papa🫶 God🙏, Abraham✨ God🙏, di✨ One✨ wey✨ Isaac✨ fears😭, no✨ dey✨ with✨ me✨, you✨ for✨ send✨ me✨ away✨ empty-hand✨. God🙏 see👀 my✨ trouble😭 and✨ hard✨ work✨, and✨ last✨ night✨ E✨ rebuke✨ you✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 43,
+      "text": "Laban✨ answer✨, \"These✨ daughters🫶 na✨ my✨ daughters🫶, dia✨ children🫶 na✨ my✨ children🫶, di✨ flocks✨ na✨ my✨ flocks✨. Everything💯 you✨ see👀 na✨ my✨ own✨. But✨ wetin✨ I✨ fit✨ do✨ today✨ to✨ my✨ daughters🫶 or✨ di✨ pikin🫶 dem✨ wey✨ dem✨ born🫶?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 44,
+      "text": "\"Come✨, make✨ you✨ and✨ I✨ enter✨ covenant🙏. Make✨ e✨ stand✨ as✨ witness✨ between✨ us✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 45,
+      "text": "Jacob✨ carry✨ one✨ stone✨ stand✨ am✨ upright✨ as✨ pillar✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 46,
+      "text": "E✨ tell✨ him✨ relatives✨, \"Gather✨ stones✨.\" Dem✨ pile✨ di✨ stones✨ together✨, then✨ eat✨ dia✨ meal✨ there✨ by✨ di✨ heap✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 47,
+      "text": "Laban✨ name✨ di✨ heap✨ Jegarsahadutha✨; Jacob✨ call✨ am✨ Galeed✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 48,
+      "text": "Laban✨ say✨, \"Today✨ dis✨ heap✨ stand✨ as✨ witness✨ between✨ us✨.\" Na✨ why✨ dem✨ call✨ am✨ Galeed✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 49,
+      "text": "Dem✨ still✨ call✨ di✨ place✨ Mizpah✨, because✨ Laban✨ say✨, \"Make✨ di✨ LORD🙏 watch👀 between✨ us✨ when✨ we✨ no✨ dey✨ see👀 each✨ other✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 50,
+      "text": "\"If✨ you✨ mistreat✨ my✨ daughters🫶 or✨ marry✨ other✨ women✨ join✨ dem✨, even✨ if✨ nobody✨ dey✨ watch👀 us✨, God🙏 stand✨ as✨ witness✨ between✨ us✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 51,
+      "text": "Laban✨ tell✨ Jacob✨, \"See👀 dis✨ heap✨ and✨ di✨ pillar✨ wey✨ I✨ put✨ between✨ you✨ and✨ me✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 52,
+      "text": "\"Di✨ heap✨ and✨ pillar✨ na✨ witnesses✨: I✨ no✨ go✨ cross✨ dis✨ heap✨ come✨ harm✨ you✨; you✨ too✨ no✨ go✨ cross✨ di✨ heap✨ and✨ pillar✨ come✨ harm✨ me✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 53,
+      "text": "\"Make✨ Abraham✨ God🙏 and✨ Nahor✨ God🙏, di✨ God🙏 of✨ dia✨ papa🫶, judge✨ between✨ us✨.\" Jacob✨ swear✨ by✨ di✨ One✨ wey✨ him✨ papa🫶 Isaac✨ fears😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 54,
+      "text": "Then✨ Jacob✨ offer✨ sacrifice✨ for✨ di✨ hill✨ and✨ invite✨ him✨ relatives✨ to✨ eat✨. Dem✨ share✨ food✨ and✨ stay✨ there✨ through✨ di✨ night✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 55,
+      "text": "Early✨ next✨ morning✨ Laban✨ kiss✨ him✨ sons🫶 and✨ daughters🫶, bless🙏 dem✨, then✨ go✨ back✨ home✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
