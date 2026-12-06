@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 11,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "c41ad1abec24e96d6f71e53f7f89bd1975d66121ed05d2423503040f840dc165",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify the silver/gold request verb, timing and speaker in verses 4–8, the scope of firstborn deaths, the dog image, Pharaoh’s servants’ predicted response, and divine hardening.",
+    "Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 told✨ Moses✨: 'One✨ more✨ plague😭 will✨ hit✨ Pharaoh✨ and✨ Egypt✨. After✨ that✨ he✨ will✨ let✨ you✨ go✨, even✨ drive✨ every💯 one✨ of✨ you✨ out✨ of✨ here✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "'Tell✨ the✨ people✨ now✨: every💯 man✨ and✨ woman✨ should✨ ask✨ their✨ Egyptian✨ neighbours✨ for✨ silver✨ and✨ gold✨ jewellery✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "The✨ LORD🙏 made✨ the✨ Egyptians✨ look👀 favourably✨ on✨ Israel's✨ people✨. Moses✨ himself✨ was✨ deeply✨ respected✨ in✨ Egypt✨ by✨ Pharaoh's✨ servants✨ and✨ by✨ the✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Moses✨ told✨ Pharaoh✨: 'The✨ LORD🙏 says✨: Around✨ midnight✨ I✨ will✨ pass✨ through✨ the✨ middle✨ of✨ Egypt✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "'Every💯 firstborn✨ in✨ Egypt✨ will✨ die😭, from✨ the✨ firstborn✨ of✨ Pharaoh✨, the✨ ruler✨ on✨ the✨ throne✨, to✨ the✨ firstborn✨ of✨ the✨ servant✨ woman✨ at✨ the✨ mill✨, and✨ the✨ firstborn✨ of✨ every💯 animal✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "'A✨ cry😭 of✨ grief✨ will✨ rise✨ across✨ Egypt✨ unlike✨ anything✨ heard✨ before✨ or✨ after✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "'But✨ not✨ even✨ a✨ dog✨ will✨ bark✨ against✨ Israel's✨ children🫶, their✨ people✨ or✨ their✨ animals✨. Then✨ you✨ will✨ know✨ that✨ the✨ LORD🙏 sets✨ Egypt✨ and✨ Israel✨ apart✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "'All✨ your✨ servants✨ will✨ come✨ and✨ bow✨ before✨ me✨, begging✨: Leave✨, you✨ and✨ everyone💯 following✨ you✨. Only✨ then✨ will✨ I✨ go✨.' Moses✨ left✨ Pharaoh✨ burning🔥 with✨ anger✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "The✨ LORD🙏 told✨ Moses✨: 'Pharaoh✨ will✨ not✨ listen✨ to✨ you✨, so✨ I✨ will✨ show✨ even✨ more✨ wonders✨ throughout✨ Egypt✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Moses✨ and✨ Aaron✨ did✨ all✨ these✨ wonders✨ before✨ Pharaoh✨. Yet✨ the✨ LORD🙏 hardened✨ Pharaoh's✨ heart❤️, and✨ he✨ would✨ not✨ let✨ Israel's✨ children🫶 leave✨ his✨ land🌍.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
