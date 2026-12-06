@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 34,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "d4de3990276a7c1886a161f49138506332e2d80714b67721083608b707b77912",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Serious sexual violence, deception, mass killing, and captivity require close meaning and tone review. Independently verify Dinah/Shechem/Hamor/Simeon/Levi roles, speech attribution, circumcision terms, third-day timing, violence and plunder scope, Gen Z voice, emoji context, and rendering.",
+    "Verse 2 defiled/violated, verse 19 Shechem’s status, verse 25 boldly/without resistance, verse 27 sons’ plunder, and verse 31 harlot term need source/original-language meaning review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Dinah✨, the✨ daughter🫶 Leah✨ had✨ borne✨ Jacob✨, went✨ out✨ to✨ meet✨ the✨ young✨ women✨ of✨ that✨ land🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Shechem✨, son🫶 of✨ Hamor✨ the✨ Hivite✨ ruler✨, saw✨ her✨, seized✨ her✨, slept✨ with✨ her✨, and✨ violated✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Afterward✨, Shechem's✨ heart❤️ clung✨ to✨ Dinah✨, Jacob's✨ daughter🫶. He✨ loved❤️ her✨ and✨ spoke✨ gently✨ to✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Shechem✨ told✨ his✨ father🫶 Hamor✨, \"Get✨ this✨ young✨ woman✨ for✨ me✨ as✨ my✨ wife🫶.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Jacob✨ heard✨ that✨ Shechem✨ had✨ violated✨ his✨ daughter🫶 Dinah✨. His✨ sons🫶 were✨ still✨ out✨ in✨ the✨ fields🌍 with✨ the✨ livestock🌍, so✨ he✨ stayed✨ silent✨ until✨ they✨ came✨ back✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Hamor✨, Shechem's✨ father🫶, went✨ to✨ speak✨ with✨ Jacob✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Jacob's✨ sons🫶 heard✨ the✨ news✨ and✨ came✨ in✨ from✨ the✨ fields🌍. They✨ were✨ grieving✨ and✨ furious✨. Shechem✨ had✨ slept✨ with✨ Jacob's✨ daughter🫶, an✨ outrage✨ in✨ Israel✨ that✨ should✨ never✨ have✨ happened✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Hamor✨ appealed✨ to✨ them✨: \"My✨ son🫶 Shechem✨ has✨ his✨ heart❤️ set✨ on✨ your✨ daughter🫶. Please✨ give✨ her✨ to✨ him✨ as✨ a✨ wife🫶.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "\"Let✨ our✨ families✨ intermarry✨. Give✨ us✨ your✨ daughters🫶 and✨ take✨ ours✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "\"You✨ can✨ live✨ among✨ us✨. The✨ land🌍 is✨ open✨ to✨ you✨. Settle✨ here✨, trade✨ here✨, and✨ own✨ property✨ here✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Shechem✨ told✨ Dinah's✨ father🫶 and✨ brothers🫶, \"Please✨ show✨ me✨ favor✨. Name✨ what✨ you✨ want✨, and✨ I'll✨ give✨ it✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "\"Ask✨ for✨ any✨ bride-price✨ and✨ gifts✨ you✨ choose✨. I'll✨ pay✨ what✨ you✨ say✨. Only✨ give✨ me✨ the✨ young✨ woman✨ as✨ my✨ wife🫶.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Jacob's✨ sons🫶 answered✨ Shechem✨ and✨ his✨ father🫶 Hamor✨ with✨ a✨ lie✨, because✨ Shechem✨ had✨ violated✨ their✨ sister🫶 Dinah✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "They✨ said✨, \"We✨ can't✨ give✨ our✨ sister🫶 to✨ an✨ uncircumcised✨ man✨. That✨ would✨ disgrace✨ us✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "\"We'll✨ agree✨ on✨ one✨ condition✨: every💯 male✨ among✨ you✨ must✨ be✨ circumcised✨ like✨ us✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "\"Then✨ we✨ can✨ exchange✨ daughters🫶 in✨ marriage✨, live✨ among✨ you✨, and✨ become✨ one✨ people✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "\"If✨ you✨ refuse✨ circumcision✨, we'll✨ take✨ our✨ sister🫶 and✨ leave✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Hamor✨ and✨ his✨ son🫶 Shechem✨ liked✨ their✨ proposal✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Shechem✨ didn't✨ delay✨. He✨ wanted✨ Jacob's✨ daughter🫶 deeply✨, and✨ he✨ held✨ the✨ highest✨ standing✨ in✨ his✨ father's🫶 household✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Hamor✨ and✨ Shechem✨ went✨ to✨ the✨ city🌍 gate✨ and✨ addressed✨ the✨ men✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "\"These✨ people✨ are✨ peaceful🕊️ with✨ us✨. Let✨ them✨ settle✨ and✨ trade✨ in✨ our✨ land🌍; there's✨ plenty💯 of✨ room✨. We✨ can✨ marry✨ their✨ daughters🫶 and✨ give✨ them✨ ours✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "\"They'll✨ agree✨ to✨ live✨ with✨ us✨ as✨ one✨ people✨ only✨ if✨ every💯 male✨ among✨ us✨ is✨ circumcised✨ as✨ they✨ are✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "\"Won't✨ their✨ livestock🌍 and✨ property✨ end✨ up✨ ours✨? Let's✨ agree✨, and✨ they'll✨ live✨ here✨ with✨ us✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "The✨ men✨ gathered✨ at✨ the✨ city🌍 gate✨ listened✨ to✨ Hamor✨ and✨ Shechem✨. Every💯 male✨ among✨ them✨ was✨ circumcised✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "On✨ the✨ third✨ day✨, while✨ the✨ men✨ were✨ still✨ in✨ pain✨, Dinah's✨ brothers🫶 Simeon✨ and✨ Levi✨, two✨ of✨ Jacob's✨ sons🫶, took✨ their✨ swords✨, entered✨ the✨ city🌍 without✨ resistance✨, and✨ killed😭 every💯 male✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "They✨ killed😭 Hamor✨ and✨ Shechem✨ with✨ their✨ swords✨, took✨ Dinah✨ from✨ Shechem's✨ house✨, and✨ left✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "The✨ other✨ sons🫶 of✨ Jacob✨ came✨ upon✨ the✨ dead✨ and✨ looted✨ the✨ city🌍, because✨ their✨ sister🫶 had✨ been✨ violated✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "They✨ took✨ the✨ sheep✨, cattle✨, and✨ donkeys✨, along✨ with✨ everything💯 in✨ the✨ city🌍 and✨ the✨ fields🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "They✨ took✨ all✨ the✨ wealth✨, carried✨ off✨ the✨ children🫶 and✨ wives✨ as✨ captives😭, and✨ stripped✨ the✨ houses✨ of✨ their✨ possessions✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Jacob✨ told✨ Simeon✨ and✨ Levi✨, \"You've✨ put✨ me✨ in✨ terrible✨ danger✨. The✨ Canaanites✨ and✨ Perizzites✨ living✨ here✨ will✨ despise✨ me✨. There✨ are✨ so✨ few✨ of✨ us✨. If✨ they✨ unite✨ against✨ us✨, they'll✨ kill😭 me✨ and✨ wipe✨ out✨ my✨ household✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "They✨ answered✨, \"Was✨ he✨ supposed✨ to✨ treat✨ our✨ sister🫶 like✨ a✨ prostitute✨?\"",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
