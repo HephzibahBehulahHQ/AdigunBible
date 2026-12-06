@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 6,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "0db11f9116786a1688756b753a801aca7cb350e20396395054ddea0212dd1b3c",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify divine-name wording in verse 3 across source witnesses, covenant speech, the uncircumcised-lips metaphor, the full genealogy, all ages and kinship, and divisions in verse 26.",
+    "Keep divine speech authoritative. Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 tell✨ Moses✨: 'Now✨ you✨ go✨ see👀 wetin✨ I✨ go✨ do✨ to✨ Pharaoh✨. Strong💯 power💯 go✨ make✨ am✨ release✨ them✨; strong💯 power💯 go✨ make✨ am✨ drive✨ them✨ comot✨ for✨ im✨ land🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "God🙏 speak✨ to✨ Moses✨ again✨: 'I✨ be✨ the✨ LORD🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "'I✨ appear✨ to✨ Abraham✨, Isaac✨, and✨ Jacob✨ as✨ God🙏 Almighty✨. But✨ them✨ no✨ know✨ me✨ by✨ my✨ name✨ JEHOVAH✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "'I✨ set✨ my✨ covenant🙏 with✨ them✨ too✨: I✨ go✨ give✨ them✨ Canaan✨ land🌍, where✨ them✨ once✨ live✨ as✨ strangers✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "'I✨ hear✨ Israel✨ children🫶 groan✨ as✨ Egypt✨ people✨ hold✨ them✨ for✨ slavery✨, and✨ I✨ remember✨ my✨ covenant🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "'So✨ tell✨ Israel✨ children🫶: I✨ be✨ the✨ LORD🙏. I✨ go✨ bring✨ una✨ out✨ from✨ Egypt✨ heavy✨ loads✨, free✨ una✨ from✨ slavery✨, and✨ redeem✨ una✨ with✨ my✨ arm✨ stretched✨ out✨ and✨ mighty💯 judgments✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "'I✨ go✨ take✨ una✨ as✨ my✨ own✨ people✨, and✨ I✨ go✨ be✨ una✨ God🙏. Then✨ una✨ go✨ know✨ say✨ na✨ I✨ be✨ the✨ LORD🙏 una✨ God🙏, the✨ one✨ wey✨ bring✨ una✨ comot✨ from✨ Egypt✨ heavy✨ loads✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "'I✨ go✨ bring✨ una✨ enter✨ the✨ land🌍 wey✨ I✨ swear✨ to✨ give✨ Abraham✨, Isaac✨, and✨ Jacob✨. I✨ go✨ give✨ am✨ to✨ una✨ as✨ lasting✨ inheritance✨. I✨ be✨ the✨ LORD🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Moses✨ tell✨ Israel✨ children🫶 all✨ this✨, but✨ them✨ no✨ listen✨. Their✨ spirit🕊️ don✨ break✨ under✨ cruel✨ slavery✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "The✨ LORD🙏 speak✨ to✨ Moses✨ again✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "'Go✨ talk✨ to✨ Pharaoh✨, Egypt✨ king✨: e✨ must✨ let✨ Israel✨ children🫶 leave✨ im✨ land🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Moses✨ answer✨ the✨ LORD🙏: 'See👀, Israel✨ children🫶 no✨ even✨ listen✨ to✨ me✨. How✨ Pharaoh✨ go✨ listen✨ when✨ my✨ lips✨ no✨ fit✨ carry✨ this✨ message✨ well✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "The✨ LORD🙏 give✨ Moses✨ and✨ Aaron✨ clear✨ orders✨ concerning✨ Israel✨ children🫶 and✨ Pharaoh✨, Egypt✨ king✨: them✨ must✨ bring✨ Israel✨ children🫶 out✨ of✨ Egypt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Na✨ these✨ be✨ family🫶 heads✨. Reuben✨, Israel✨ firstborn✨, get✨ sons🫶 Hanoch✨, Pallu✨, Hezron✨, and✨ Carmi✨; their✨ lines✨ form✨ Reuben✨ families✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Simeon✨ sons🫶 na✨ Jemuel✨, Jamin✨, Ohad✨, Jachin✨, Zohar✨, and✨ Shaul✨, whose✨ mama✨ na✨ Canaanite✨ woman✨; na✨ these✨ be✨ Simeon✨ families✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Levi✨ sons🫶 by✨ family🫶 line✨ na✨ Gershon✨, Kohath✨, and✨ Merari✨. Levi✨ live✨ one✨ hundred✨ and✨ thirty-seven✨ years✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Gershon✨ sons🫶 na✨ Libni✨ and✨ Shimi✨, with✨ families✨ from✨ each✨ line✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Kohath✨ sons🫶 na✨ Amram✨, Izhar✨, Hebron✨, and✨ Uzziel✨. Kohath✨ live✨ one✨ hundred✨ and✨ thirty-three✨ years✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Merari✨ sons🫶 na✨ Mahali✨ and✨ Mushi✨. Na✨ these✨ lines✨ form✨ Levi✨ families✨ through✨ generations✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Amram✨ marry✨ Jochebed✨, im✨ papa🫶 sister🫶. She✨ born🫶 Aaron✨ and✨ Moses✨ for✨ am✨. Amram✨ live✨ one✨ hundred✨ and✨ thirty-seven✨ years✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Izhar✨ sons🫶 na✨ Korah✨, Nepheg✨, and✨ Zichri✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Uzziel✨ sons🫶 na✨ Mishael✨, Elzaphan✨, and✨ Zithri✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Aaron✨ marry✨ Elisheba✨, Amminadab✨ daughter🫶 and✨ Naashon✨ sister🫶. She✨ born🫶 Nadab✨, Abihu✨, Eleazar✨, and✨ Ithamar✨ for✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Korah✨ sons🫶 na✨ Assir✨, Elkanah✨, and✨ Abiasaph✨; their✨ lines✨ form✨ Korhite✨ families✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Aaron✨ son🫶 Eleazar✨ marry✨ one✨ of✨ Putiel✨ daughters🫶; she✨ born🫶 Phinehas✨. Na✨ these✨ men✨ be✨ heads✨ of✨ Levi✨ family🫶 lines✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Na✨ this✨ same✨ Aaron✨ and✨ Moses✨ the✨ LORD🙏 tell✨: 'Bring✨ Israel✨ children🫶 out✨ of✨ Egypt✨ in✨ their✨ ordered✨ groups✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Na✨ this✨ same✨ Moses✨ and✨ Aaron✨ speak✨ to✨ Pharaoh✨, Egypt✨ king✨, about✨ bringing✨ Israel✨ children🫶 out✨ of✨ Egypt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "For✨ the✨ day✨ wey✨ the✨ LORD🙏 speak✨ to✨ Moses✨ inside✨ Egypt✨ land🌍,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "e✨ tell✨ Moses✨: 'I✨ be✨ the✨ LORD🙏. Tell✨ Pharaoh✨, Egypt✨ king✨, every💯 word✨ wey✨ I✨ give✨ you✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "But✨ Moses✨ answer✨ the✨ LORD🙏: 'See👀 my✨ lips✨ no✨ fit✨ carry✨ this✨ message✨ well✨; how✨ Pharaoh✨ go✨ listen✨ to✨ me✨?'",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
