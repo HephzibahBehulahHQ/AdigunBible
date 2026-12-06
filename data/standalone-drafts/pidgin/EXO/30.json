@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 30,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "800a0db8a5a089c38586f8ff46d934a61d99049b1bbb4b47dc87c749ff7c71da",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Verify gold incense-altar dimensions and placement, annual atonement, census ransom and equal half-shekel, bronze washbasin, priest washing, oil and incense recipes, and all restrictions against reliable source witnesses.",
+    "Exodus 30:9 unauthorized incense, 30:12 census ransom, 30:15 equality, 30:23–24 spice measures, 30:29 contact holiness, 30:32 ordinary skin, and 30:33/38 cut-off judgment require original-language review.",
+    "Check Pidgin idiom, original Gen Z voice without adding claims, emoji context, complete meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Make✨ dem✨ use✨ acacia✨ wood✨ build✨ altar🙏 wey✨ dem✨ go✨ burn🔥 incense✨ for✨ top✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "That✨ altar🙏 go✨ measure✨ one✨ cubit✨ long✨ and✨ one✨ cubit✨ wide✨, perfect✨ square✨; e✨ go✨ stand✨ two✨ cubits✨ high✨. Shape✨ its✨ horns✨ as✨ part✨ of✨ the✨ same✨ piece✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Make✨ dem✨ coat✨ the✨ top✨, every💯 side✨, and✨ the✨ horns✨ with✨ pure✨ gold✨; put✨ gold✨ border✨ round✨ the✨ altar🙏 too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Under✨ that✨ gold✨ border✨, make✨ dem✨ fix✨ two✨ rings✨, one✨ for✨ each✨ of✨ the✨ two✨ opposite✨ sides✨. Na✨ through✨ those✨ rings✨ dem✨ go✨ pass✨ the✨ carrying✨ poles✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Make✨ dem✨ cut✨ the✨ carrying✨ poles✨ from✨ acacia✨ wood✨ and✨ cover✨ the✨ poles✨ with✨ gold✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Set✨ the✨ altar🙏 for✨ front✨ of✨ the✨ veil✨ wey✨ dey✨ by✨ the✨ testimony✨ ark🌍, before✨ the✨ mercy✨ seat🌍 over✨ the✨ testimony✨. Na✨ there✨ I✨ go✨ meet✨ you✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Every💯 morning✨ when✨ Aaron✨ tend✨ the✨ lamps✨, e✨ must✨ burn🔥 sweet✨ incense✨ for✨ this✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "When✨ evening✨ reach✨ and✨ Aaron✨ light🔥 the✨ lamps✨, e✨ must✨ burn🔥 incense✨ there✨ too✨. Make✨ that✨ incense✨ continue✨ before✨ the✨ LORD🙏 through✨ every💯 generation✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "No✨ put✨ una✨ own✨ kind✨ of✨ incense✨ for✨ that✨ altar🙏. No✨ offer✨ burnt🔥 offering✨ or✨ grain✨ offering✨ there✨, and✨ no✨ pour✨ drink✨ offering✨ on✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Once✨ every💯 year✨ Aaron✨ go✨ use✨ blood😭 from✨ the✨ sin😭 offering✨ of✨ atonement✨ to✨ make✨ atonement✨ for✨ the✨ altar🙏 horns✨. Keep✨ doing✨ am✨ each✨ year✨ through✨ all✨ generations✨; that✨ altar🙏 na✨ most✨ holy🕊️ to✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "The✨ LORD🙏 talk✨ to✨ Moses✨ again✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "When✨ you✨ count✨ Israel✨ people✨, every💯 person✨ wey✨ dem✨ count✨ must✨ give✨ the✨ LORD🙏 a✨ ransom✨ for✨ im✨ life✨. Na✨ so✨ no✨ plague😭 go✨ strike✨ them✨ because✨ of✨ the✨ counting✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Everybody💯 wey✨ enter✨ that✨ count✨ must✨ give✨ half✨ a✨ sanctuary✨ shekel✨ to✨ the✨ LORD🙏. One✨ full✨ shekel✨ na✨ twenty✨ gerahs✨, so✨ half✨ a✨ shekel✨ na✨ the✨ required✨ offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Anybody✨ wey✨ dem✨ count✨ from✨ twenty✨ years✨ old✨ upward✨ must✨ bring✨ that✨ offering✨ to✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Rich✨ person✨ no✨ go✨ give✨ pass✨ half✨ a✨ shekel✨; poor✨ person✨ no✨ go✨ give✨ less✨. Na✨ that✨ same✨ offering✨ dem✨ go✨ give✨ the✨ LORD🙏 for✨ atonement✨ for✨ their✨ lives✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Collect✨ the✨ atonement✨ money✨ from✨ Israel✨ people✨ and✨ use✨ am✨ for✨ the✨ meeting✨ tent✨ work✨. E✨ go✨ stand✨ as✨ reminder✨ before✨ the✨ LORD🙏 for✨ Israel✨, making✨ atonement✨ for✨ their✨ lives✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "The✨ LORD🙏 talk✨ to✨ Moses✨ again✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Make✨ bronze✨ washbasin✨ with✨ bronze✨ stand✨. Put✨ am✨ between✨ the✨ meeting✨ tent✨ and✨ the✨ altar🙏, and✨ fill✨ am✨ with✨ water🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Aaron✨ and✨ im✨ sons🫶 go✨ wash✨ their✨ hands✨ and✨ feet✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "When✨ dem✨ enter✨ the✨ meeting✨ tent✨, dem✨ must✨ wash✨ with✨ water🌍 so✨ dem✨ no✨ die😭. Dem✨ must✨ wash✨ too✨ when✨ dem✨ approach✨ the✨ altar🙏 to✨ serve✨ and✨ burn🔥 offerings✨ to✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Dem✨ must✨ wash✨ hands✨ and✨ feet✨ so✨ dem✨ no✨ die😭. This✨ rule✨ go✨ stand✨ forever💯 for✨ Aaron✨ and✨ im✨ descendants✨ through✨ all✨ generations✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "The✨ LORD🙏 talk✨ to✨ Moses✨ again✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Make✨ you✨ carry✨ the✨ best✨ spices✨: five✨ hundred✨ shekels✨ of✨ pure✨ myrrh✨, two✨ hundred✨ and✨ fifty✨ of✨ fragrant✨ cinnamon✨, plus✨ two✨ hundred✨ and✨ fifty✨ of✨ fragrant✨ calamus✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Add✨ five✨ hundred✨ shekels✨ of✨ cassia✨ too✨, all✨ wey✨ dem✨ measure✨ by✨ sanctuary✨ shekel✨, plus✨ one✨ hin✨ of✨ olive✨ oil✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Make✨ skilled✨ perfumer✨ blend✨ them✨ into✨ oil✨ wey✨ dem✨ go✨ use✨ for✨ holy🕊️ anointing✨. That✨ oil✨ must✨ be✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Use✨ am✨ anoint✨ the✨ meeting✨ tent✨ and✨ testimony✨ ark🌍,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Anoint✨ the✨ table✨ and✨ every💯 tool✨ wey✨ belong✨ to✨ am✨, the✨ lampstand✨ and✨ im✨ tools✨, plus✨ the✨ incense✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Anoint✨ the✨ burnt-offering🔥 altar🙏 and✨ every💯 tool✨ wey✨ belong✨ to✨ am✨, plus✨ the✨ washbasin✨ and✨ im✨ stand✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Make✨ dem✨ set✨ all✨ these✨ things✨ apart✨ as✨ most✨ holy🕊️; anything✨ wey✨ touch✨ them✨ must✨ be✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Make✨ you✨ anoint✨ Aaron✨ and✨ im✨ sons🫶 too✨, set✨ them✨ apart✨ so✨ dem✨ fit✨ serve✨ me✨ as✨ priests🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Tell✨ Israel✨ people✨, \"This✨ oil✨ na✨ my✨ holy🕊️ anointing✨ oil✨ through✨ all✨ your✨ generations✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "No✨ pour✨ am✨ on✨ ordinary✨ person✨ body✨. No✨ copy✨ its✨ recipe✨ to✨ make✨ another✨ batch✨ for✨ una✨. E✨ dey✨ holy🕊️; treat✨ am✨ as✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "Anybody✨ wey✨ blend✨ another✨ oil✨ like✨ am✨, or✨ put✨ this✨ oil✨ on✨ person✨ wey✨ no✨ get✨ permission✨, must✨ be✨ cut✨ off✨ from✨ the✨ people✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "The✨ LORD🙏 tell✨ Moses✨, \"Make✨ you✨ carry✨ equal✨ weights✨ of✨ these✨ sweet✨ spices✨: stacte✨, onycha✨, galbanum✨, plus✨ pure✨ frankincense✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "Make✨ skilled✨ perfumer✨ blend✨ all✨ of✨ them✨ into✨ incense✨ wey✨ dey✨ pure✨ and✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "Grind✨ some✨ of✨ it✨ very✨ fine✨ and✨ put✨ am✨ before✨ the✨ testimony✨ for✨ the✨ meeting✨ tent✨, where✨ I✨ go✨ meet✨ you✨. That✨ incense✨ go✨ be✨ most✨ holy🕊️ to✨ una✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "No✨ use✨ this✨ same✨ incense✨ recipe✨ make✨ perfume✨ for✨ una✨ own✨ use✨. Keep✨ am✨ holy🕊️ for✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "Anybody✨ wey✨ copy✨ am✨ just✨ to✨ smell✨ am✨ must✨ be✨ cut✨ off✨ from✨ the✨ people✨.\"",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
