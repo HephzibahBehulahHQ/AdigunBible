@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 28,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "62cd8ad95b3e39330baf533db7766849846309141559d0245f1f410d588e2910",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify family links, Mahalath and other wives, the dream and promise, directions, Bethel/Luz, vow and tenth, voice, emoji context, and rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Isaac✨ call✨ Jacob✨, bless🙏 am✨, and✨ give✨ am✨ clear✨ command✨: 'No✨ marry✨ woman✨ from✨ Canaan✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Go✨ Padanaram✨, to✨ your✨ grandpapa✨ Bethuel✨ house✨. Choose✨ wife🫶 from✨ di✨ daughters🫶 of✨ Laban✨, your✨ mama✨ brother🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Make✨ God🙏 Almighty✨ bless🙏 you✨, make✨ you✨ fruitful✨, and✨ multiply✨ your✨ family🫶 till✨ dem✨ become✨ plenty💯 peoples✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Make✨ e✨ give✨ you✨ and✨ your✨ descendants✨ Abraham✨ blessing🙏 so✨ una✨ go✨ inherit✨ di✨ land🌍 where✨ you✨ dey✨ now✨ as✨ stranger✨, di✨ land🌍 God🙏 give✨ Abraham✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Isaac✨ send✨ Jacob✨ comot✨. Jacob✨ travel✨ go✨ Padanaram✨ to✨ Laban✨ di✨ Syrian✨, Bethuel✨ son🫶 and✨ Rebekah✨ brother🫶. Rebekah✨ na✨ Jacob✨ and✨ Esau✨ mama✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Esau✨ see👀 Isaac✨ bless🙏 Jacob✨ and✨ send✨ am✨ go✨ Padanaram✨ to✨ find✨ wife🫶. E✨ hear✨ Isaac✨ warn✨ Jacob✨ say✨ make✨ e✨ no✨ marry✨ Canaanite✨ woman✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Jacob✨ obey✨ im✨ papa🫶 and✨ mama✨ and✨ leave✨ for✨ Padanaram✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Esau✨ notice👀 say✨ di✨ women✨ of✨ Canaan✨ no✨ please✨ im✨ papa🫶 Isaac✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "So✨ Esau✨ go✨ Ishmael✨ family🫶 and✨ marry✨ Mahalath✨ alongside✨ im✨ other✨ wives✨. She✨ be✨ Ishmael✨ daughter🫶, Abraham✨ granddaughter✨, and✨ Nebajoth✨ sister🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Jacob✨ comot✨ from✨ Beersheba✨, begin✨ waka✨ on✨ di✨ road✨ go✨ Haran✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "When✨ sun🔥 set✨, e✨ stop✨ for✨ one✨ place✨ sleep✨. E✨ put✨ stone✨ under✨ im✨ head✨ and✨ lie✨ down✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "For✨ dream✨ e✨ see👀 ladder✨ stand✨ from✨ earth🌍 reach✨ heaven🌍. God🙏 angels✨ dey✨ climb✨ up✨ and✨ come✨ down✨ on✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Di✨ LORD🙏 stand✨ above✨ di✨ ladder✨ and✨ talk✨: 'I✨ be✨ di✨ LORD🙏, God🙏 of✨ your✨ papa🫶 Abraham✨ and✨ God🙏 of✨ Isaac✨. Di✨ land🌍 wey✨ you✨ lie✨ on✨, I✨ go✨ give✨ you✨ and✨ your✨ descendants✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Your✨ descendants✨ go✨ plenty💯 like✨ dust✨ for✨ earth🌍. Dem✨ go✨ spread✨ west✨, east✨, north✨, and✨ south✨. Through✨ you✨ and✨ your✨ descendants✨ every💯 family🫶 for✨ earth🌍 go✨ receive✨ blessing🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "I✨ dey✨ with✨ you✨. I✨ go✨ protect✨ you✨ anywhere✨ you✨ go✨ and✨ bring✨ you✨ back✨ to✨ dis✨ land🌍. I✨ no✨ go✨ leave✨ you✨ until✨ I✨ do✨ everything💯 wey✨ I✨ promise🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Jacob✨ wake✨ up✨ talk✨, 'For✨ real✨, di✨ LORD🙏 dey✨ for✨ dis✨ place✨, and✨ I✨ no✨ even✨ know✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Fear😭 and✨ wonder✨ catch✨ am✨: 'Dis✨ place✨ dey✨ make✨ person✨ tremble✨! Na✨ God🙏 house✨ dis✨ be✨, and✨ na✨ heaven🌍 gate✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Early✨ next✨ morning✨ Jacob✨ stand✨ di✨ stone✨ wey✨ e✨ use✨ for✨ pillow✨ upright✨ like✨ pillar✨ and✨ pour✨ oil✨ on✨ top✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "E✨ name✨ di✨ place✨ Bethel✨; before✨ dat✨, dem✨ dey✨ call✨ di✨ city🌍 Luz✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Jacob✨ make✨ vow✨: 'If✨ God🙏 stay✨ with✨ me✨, guard✨ me✨ for✨ dis✨ journey✨, and✨ give✨ me✨ food✨ to✨ chop✨ and✨ clothes✨ to✨ wear✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "and✨ if✨ I✨ come✨ back✨ for✨ peace🕊️ to✨ my✨ papa🫶 house✨, den✨ di✨ LORD🙏 go✨ be✨ my✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Dis✨ stone✨ wey✨ I✨ raise✨ go✨ be✨ God🙏 house✨. From✨ everything💯 wey✨ you✨ give✨ me✨, I✨ go✨ give✨ you✨ one✨ tenth✨.'",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
