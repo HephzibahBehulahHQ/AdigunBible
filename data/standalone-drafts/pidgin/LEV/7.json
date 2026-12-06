@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 7,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "4e2d26f57256abee07419ad71df6f72b077b299a03d7f5d9e8864af1cef464bb",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check priestly portions, thanksgiving/vow/freewill timing, third-day rejection, clean/unclean meat rules, fat/blood prohibitions, and wave/contribution shares.",
+    "Leviticus 7:3 rump/fat-tail identity, 7:14 bread contribution, 7:18 offensive/unacceptable wording, 7:32 right shoulder or thigh, and 7:35 priestly share need independent meaning review.",
+    "Check Pidgin idiom, fresh reverent Gen Z voice, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Dis✨ na✨ di✨ rule✨ for✨ guilt✨ offering✨; e✨ most✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Dem✨ go✨ slaughter😭 di✨ guilt✨ offering✨ where✨ dem✨ dey✨ slaughter😭 burnt🔥 offering✨, and✨ di✨ priest🙏 go✨ sprinkle✨ e✨ blood😭 round✨ di✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Dem✨ go✨ present✨ all✨ e✨ fat✨: di✨ fat✨ tail✨ and✨ di✨ fat✨ wey✨ cover✨ di✨ inner✨ parts✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Dem✨ go✨ take✨ di✨ two✨ kidneys✨ with✨ dia✨ fat✨ near✨ di✨ loins✨, and✨ di✨ fatty✨ covering✨ over✨ di✨ liver✨ together✨ with✨ di✨ kidneys✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Di✨ priest🙏 go✨ burn🔥 dem✨ for✨ di✨ altar🙏 as✨ fire🔥 offering✨ to✨ di✨ LORD🙏. Na✨ guilt✨ offering✨ be✨ dis✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Every💯 male✨ priest🙏 fit✨ eat✨ am✨, but✨ only✨ for✨ holy🕊️ place✨; dis✨ offering✨ most✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Sin😭 offering✨ and✨ guilt✨ offering✨ follow✨ di✨ same✨ rule✨: di✨ priest🙏 wey✨ make✨ atonement✨ with✨ am✨ go✨ get✨ e✨ share✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Di✨ priest🙏 wey✨ present✨ person✨ burnt🔥 offering✨ go✨ keep✨ di✨ skin✨ of✨ dat✨ animal✨ for✨ himself✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Oven-baked✨ grain✨ offerings✨, and✨ di✨ ones✨ from✨ frying✨ pan✨ or✨ pan✨, belong✨ to✨ di✨ priest🙏 wey✨ present✨ dem✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "But✨ every💯 grain✨ offering✨ wey✨ get✨ oil✨, and✨ every💯 dry✨ one✨, belong✨ to✨ all✨ Aaron✨ sons🫶 to✨ share✨ equally✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Dis✨ na✨ di✨ rule✨ for✨ peace🕊️ offering✨ wey✨ person✨ bring✨ to✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "If✨ na✨ thanksgiving✨ offering✨, bring✨ cakes✨ without✨ yeast✨ mixed✨ with✨ oil✨, thin✨ wafers✨ without✨ yeast✨ rubbed✨ with✨ oil✨, and✨ fine-flour✨ cakes✨ wey✨ dem✨ fry✨ with✨ oil✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "With✨ dose✨ cakes✨, bring✨ bread✨ with✨ yeast✨ for✨ di✨ thanksgiving✨ peace🕊️ offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "From✨ di✨ whole💯 bread✨ offering✨, set✨ aside✨ one✨ piece✨ as✨ contribution✨ to✨ di✨ LORD🙏. E✨ belong✨ to✨ di✨ priest🙏 wey✨ sprinkle✨ di✨ peace-offering🕊️ blood😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Eat✨ di✨ meat✨ of✨ di✨ thanksgiving✨ peace🕊️ offering✨ on✨ di✨ same✨ day✨ wey✨ una✨ offer✨ am✨; no✨ leave✨ any✨ till✨ morning✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "But✨ if✨ na✨ vow✨ or✨ freewill✨ peace🕊️ offering✨, eat✨ some✨ on✨ di✨ offering✨ day✨, and✨ una✨ fit✨ eat✨ di✨ rest🕊️ di✨ next✨ day✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Any✨ meat✨ wey✨ remain✨ for✨ di✨ third✨ day✨ must✨ burn🔥 with✨ fire🔥.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "If✨ anybody✨ eat✨ dat✨ peace-offering🕊️ meat✨ for✨ di✨ third✨ day✨, di✨ offering✨ no✨ go✨ count✨ for✨ di✨ giver✨, and✨ dem✨ no✨ go✨ accept✨ am✨. E✨ become✨ foul✨ thing✨, and✨ di✨ person✨ wey✨ eat✨ am✨ carry✨ guilt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "If✨ di✨ meat✨ touch✨ anything✨ unclean✨, no✨ eat✨ am✨; burn🔥 am✨. But✨ clean✨ people✨ fit✨ eat✨ clean✨ meat✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Anybody✨ wey✨ still✨ unclean✨ but✨ eat✨ meat✨ from✨ di✨ LORD🙏 peace🕊️ offering✨ must✨ be✨ cut✨ off✨ from✨ e✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "If✨ person✨ touch✨ human✨ uncleanness✨, unclean✨ animal✨, or✨ any✨ unclean✨ detestable✨ thing✨, then✨ eat✨ di✨ LORD🙏 peace-offering🕊️ meat✨, e✨ must✨ be✨ cut✨ off✨ from✨ e✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Di✨ LORD🙏 speak✨ to✨ Moses✨, say✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Tell✨ Israel✨ people✨: No✨ eat✨ fat✨ from✨ cow✨, sheep✨, or✨ goat✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Fat✨ from✨ animal✨ wey✨ die😭 by✨ itself✨ or✨ wey✨ wild✨ animal✨ tear✨ fit✨ serve✨ oda✨ purpose✨, but✨ no✨ eat✨ am✨ at✨ all✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Anybody✨ wey✨ eat✨ fat✨ from✨ animal✨ wey✨ dem✨ bring✨ as✨ fire🔥 offering✨ to✨ di✨ LORD🙏 must✨ be✨ cut✨ off✨ from✨ e✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "No✨ matter✨ where✨ una✨ live✨, no✨ eat✨ blood😭 from✨ bird✨ or✨ animal✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Anybody✨ wey✨ eat✨ blood😭 must✨ be✨ cut✨ off✨ from✨ e✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Di✨ LORD🙏 speak✨ to✨ Moses✨ again✨, say✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Tell✨ Israel✨ people✨: Whoever✨ bring✨ peace🕊️ offering✨ to✨ di✨ LORD🙏 must✨ bring✨ e✨ own✨ share✨ from✨ dat✨ sacrifice✨ as✨ offering✨ to✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Make✨ e✨ use✨ e✨ own✨ hands✨ bring✨ di✨ LORD🙏 fire-offering🔥 parts✨: di✨ fat✨ and✨ di✨ breast✨. E✨ go✨ wave✨ di✨ breast✨ before✨ di✨ LORD🙏 as✨ wave✨ offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Di✨ priest🙏 go✨ burn🔥 di✨ fat✨ for✨ di✨ altar🙏, but✨ Aaron✨ and✨ e✨ sons🫶 go✨ get✨ di✨ breast✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Give✨ di✨ right✨ shoulder✨ from✨ una✨ peace🕊️ offering✨ to✨ di✨ priest🙏 as✨ contribution✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "Di✨ son🫶 of✨ Aaron✨ wey✨ present✨ di✨ peace-offering🕊️ blood😭 and✨ fat✨ go✨ get✨ di✨ right✨ shoulder✨ as✨ e✨ share✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "I✨ take✨ di✨ waved✨ breast✨ and✨ contributed✨ shoulder✨ from✨ Israel✨ peace🕊️ offerings✨ and✨ give✨ dem✨ to✨ Aaron✨ di✨ priest🙏 and✨ e✨ sons🫶 as✨ dia✨ lasting✨ share✨ from✨ Israel✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "Dis✨ na✨ Aaron✨ and✨ e✨ sons🫶 share✨ from✨ di✨ LORD🙏 fire🔥 offerings✨ on✨ di✨ day✨ dem✨ start🔥 serve✨ di✨ LORD🙏 as✨ priests🙏 after✨ anointing✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "Di✨ LORD🙏 command✨ Israel✨ people✨ to✨ give✨ dem✨ dis✨ share✨ on✨ dia✨ anointing✨ day✨; di✨ rule✨ go✨ remain✨ through✨ dia✨ generations✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "Dis✨ na✨ di✨ rules✨ for✨ burnt🔥 offering✨, grain✨ offering✨, sin😭 offering✨, guilt✨ offering✨, ordination✨ offering✨, and✨ peace🕊️ offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "Na✨ Mount✨ Sinai✨ di✨ LORD🙏 give✨ Moses✨ dis✨ rules✨, when✨ e✨ command✨ Israel✨ people✨ to✨ bring✨ dia✨ offerings✨ to✨ am✨ for✨ di✨ Sinai✨ wilderness✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

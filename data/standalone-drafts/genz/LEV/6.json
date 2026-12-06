@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 6,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "9891d01e0617fa7752013dc85b99eca147fde97ad1b26d41f9314c1fc1f71f3a",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check restitution plus one-fifth, priestly atonement, perpetual fire, ash disposal, grain-offering portions, and sin-offering handling against reliable sources.",
+    "Leviticus 6:2 transaction wording, 6:18 touching holy things, 6:20 ongoing anointed-priest grain offering, and 6:30 sanctuary blood require independent meaning review.",
+    "Check Pidgin idiom, fresh reverent Gen Z voice, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 spoke✨ to✨ Moses✨. He✨ said✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "If✨ someone✨ sins😭 against✨ the✨ LORD🙏 by✨ lying✨ to✨ a✨ neighbor✨ about✨ something✨ left✨ in✨ their✨ care✨, a✨ business✨ deal✨, something✨ taken✨ by✨ force✨, or✨ a✨ scheme✨ to✨ cheat✨ them✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "or✨ if✨ they✨ find✨ lost✨ property✨, lie✨ about✨ it✨, and✨ swear✨ a✨ false✨ oath✨, any✨ of✨ these✨ acts✨ is✨ sin😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Guilty✨ of✨ it✨? They✨ must✨ return✨ what✨ they✨ took✨ by✨ force✨, what✨ they✨ gained✨ by✨ cheating✨, what✨ was✨ left✨ in✨ their✨ care✨, or✨ the✨ lost✨ item✨ they✨ found✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "For✨ anything✨ covered✨ by✨ their✨ false✨ oath✨, they✨ pay✨ back✨ the✨ full✨ amount✨ plus✨ one-fifth✨ more✨. It✨ goes✨ to✨ the✨ owner✨ on✨ the✨ day✨ they✨ bring✨ the✨ guilt✨ offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "They✨ bring✨ the✨ priest🙏 a✨ ram✨ from✨ the✨ flock✨, one✨ without✨ defect✨ and✨ valued✨ as✨ required✨, as✨ a✨ guilt✨ offering✨ to✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "The✨ priest🙏 makes✨ atonement✨ for✨ them✨ before✨ the✨ LORD🙏. They✨ are✨ forgiven✨ for✨ any✨ of✨ these✨ wrongs✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "The✨ LORD🙏 spoke✨ to✨ Moses✨ again✨. He✨ said✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Give✨ Aaron✨ and✨ his✨ sons🫶 this✨ command✨ about✨ the✨ burnt🔥 offering✨: keep✨ it✨ burning🔥 on✨ the✨ altar🙏 through✨ the✨ night✨ until✨ morning✨, with✨ the✨ altar🙏 fire🔥 still✨ going✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "The✨ priest🙏 puts✨ on✨ his✨ linen✨ robe✨ and✨ linen✨ underwear✨, gathers✨ the✨ ashes✨ left✨ by✨ the✨ burnt🔥 offering✨, and✨ sets✨ them✨ beside✨ the✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Then✨ he✨ changes✨ into✨ other✨ clothes✨ and✨ carries✨ those✨ ashes✨ outside✨ the✨ camp✨ to✨ a✨ clean✨ place✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "The✨ altar🙏 fire🔥 has✨ to✨ stay✨ lit✨; do✨ not✨ let✨ it✨ die😭. Every💯 morning✨ the✨ priest🙏 adds✨ wood✨, arranges✨ the✨ burnt🔥 offering✨, and✨ burns🔥 the✨ peace-offering🕊️ fat✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Keep✨ that✨ fire🔥 burning🔥 on✨ the✨ altar🙏. Never✨ let✨ it✨ go✨ out✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Here✨ is✨ the✨ grain-offering✨ rule✨: Aaron's✨ sons🫶 present✨ it✨ before✨ the✨ LORD🙏, in✨ front✨ of✨ the✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "One✨ priest🙏 takes✨ a✨ handful✨ of✨ its✨ flour✨ and✨ oil✨ with✨ all✨ the✨ frankincense✨, then✨ burns🔥 this✨ reminder✨ portion✨ on✨ the✨ altar🙏 as✨ a✨ pleasing✨ aroma✨ to✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Aaron✨ and✨ his✨ sons🫶 eat✨ the✨ rest🕊️ as✨ unleavened✨ bread✨ in✨ the✨ holy🕊️ place✨, inside✨ the✨ meeting✨ tent✨ courtyard✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "No✨ yeast✨ when✨ you✨ bake✨ it✨. I✨ have✨ given✨ them✨ this✨ share✨ of✨ my✨ fire🔥 offerings✨. It✨ is✨ most✨ holy🕊️, like✨ the✨ sin😭 and✨ guilt✨ offerings✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Every💯 male✨ descendant✨ of✨ Aaron✨ may✨ eat✨ it✨. This✨ rule✨ for✨ the✨ LORD's🙏 fire🔥 offerings✨ lasts✨ through✨ your✨ generations✨. Anyone✨ touching✨ them✨ must✨ be✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "The✨ LORD🙏 spoke✨ to✨ Moses✨. He✨ said✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "This✨ is✨ Aaron✨ and✨ his✨ sons🫶' offering✨ to✨ the✨ LORD🙏 on✨ the✨ day✨ one✨ of✨ them✨ is✨ anointed✨: one-tenth✨ ephah✨ of✨ fine✨ flour✨ as✨ a✨ continuing✨ grain✨ offering✨, half✨ in✨ the✨ morning✨ and✨ half✨ at✨ night✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Prepare✨ it✨ with✨ oil✨ in✨ a✨ pan✨. Once✨ baked✨, bring✨ its✨ pieces✨ as✨ a✨ grain✨ offering✨, a✨ pleasing✨ aroma✨ to✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "The✨ anointed✨ priest🙏 who✨ succeeds✨ him✨ from✨ among✨ his✨ sons🫶 must✨ keep✨ offering✨ it✨. This✨ rule✨ stands✨ before✨ the✨ LORD🙏: burn🔥 it✨ all✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Every💯 grain✨ offering✨ a✨ priest🙏 brings✨ must✨ be✨ completely✨ burned🔥. None✨ of✨ it✨ may✨ be✨ eaten✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "The✨ LORD🙏 spoke✨ to✨ Moses✨ again✨. He✨ said✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Tell✨ Aaron✨ and✨ his✨ sons🫶 the✨ sin-offering✨ rule✨: slaughter😭 it✨ before✨ the✨ LORD🙏 where✨ burnt🔥 offerings✨ are✨ slaughtered😭. This✨ offering✨ is✨ most✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "The✨ priest🙏 who✨ presents✨ the✨ sin😭 offering✨ eats✨ it✨ in✨ the✨ holy🕊️ place✨, inside✨ the✨ meeting✨ tent✨ courtyard✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Anything✨ touching✨ its✨ meat✨ becomes✨ holy🕊️. If✨ its✨ blood😭 splashes✨ onto✨ clothing✨, wash✨ the✨ stained✨ part✨ in✨ the✨ holy🕊️ place✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Break✨ a✨ clay✨ pot✨ used✨ to✨ boil✨ it✨. If✨ the✨ pot✨ is✨ bronze✨, scrub✨ it✨ and✨ rinse✨ it✨ with✨ water🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Every💯 male✨ among✨ the✨ priests🙏 may✨ eat✨ from✨ it✨. It✨ is✨ most✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "But✨ if✨ any✨ sin-offering✨ blood😭 goes✨ into✨ the✨ meeting✨ tent✨ to✨ make✨ atonement✨ for✨ the✨ holy🕊️ place✨, nobody✨ may✨ eat✨ that✨ offering✨. Burn🔥 it✨ in✨ fire🔥.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
