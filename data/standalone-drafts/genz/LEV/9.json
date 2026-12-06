@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 9,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "2b7ed0d203d3eadec8f3a853dd8eefe32c9657b9ecd0e457a488ae3e9504b601",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check eighth-day timing, Aaron versus community animals, every offering sequence and organ/blood action, blessings, glory, fire, shout, and prostration.",
+    "Leviticus 9:7 atonement order and 9:19 fat tail from bull/ram require independent meaning review.",
+    "Check Pidgin idiom, fresh reverent Gen Z voice, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "On✨ the✨ eighth✨ day✨, Moses✨ called✨ Aaron✨, his✨ sons🫶, and✨ Israel's✨ elders✨ together✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "He✨ told✨ Aaron✨, 'Bring✨ a✨ young✨ calf✨ for✨ your✨ sin😭 offering✨ and✨ a✨ ram✨ for✨ your✨ burnt🔥 offering✨, both✨ without✨ defect✨. Present✨ them✨ before✨ the✨ LORD🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "'Tell✨ Israel's✨ people✨ to✨ bring✨ a✨ young✨ goat✨ for✨ a✨ sin😭 offering✨, plus✨ a✨ one-year-old✨ calf✨ and✨ lamb✨ without✨ defect✨ for✨ a✨ burnt🔥 offering✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "'They✨ must✨ also✨ bring✨ a✨ bull✨ and✨ ram✨ for✨ peace🕊️ offerings✨ before✨ the✨ LORD🙏 and✨ a✨ grain✨ offering✨ mixed✨ with✨ oil✨. Today✨ the✨ LORD🙏 will✨ appear✨ to✨ you✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "They✨ brought✨ everything💯 Moses✨ commanded✨ to✨ the✨ meeting✨ tent✨. The✨ whole💯 community✨ stood✨ before✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Moses✨ told✨ them✨, 'Do✨ what✨ the✨ LORD🙏 commanded✨. His✨ glory✨ will✨ appear✨ to✨ you✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "He✨ told✨ Aaron✨, 'Go✨ to✨ the✨ altar🙏. Present✨ your✨ sin😭 offering✨ and✨ burnt🔥 offering✨ to✨ make✨ atonement✨ for✨ yourself✨ and✨ the✨ people✨. Then✨ present✨ the✨ people's✨ offerings✨ and✨ make✨ atonement✨ for✨ them✨, as✨ the✨ LORD🙏 commanded✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Aaron✨ stepped✨ up✨ to✨ the✨ altar🙏 and✨ slaughtered😭 the✨ calf✨ for✨ his✨ own✨ sin😭 offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "His✨ sons🫶 brought✨ him✨ the✨ blood😭. He✨ dipped✨ a✨ finger✨ in✨ it✨, put✨ some✨ on✨ the✨ altar's🙏 horns✨, and✨ poured✨ the✨ rest🕊️ at✨ the✨ base✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "The✨ sin-offering✨ fat✨, kidneys✨, and✨ fatty✨ covering✨ over✨ the✨ liver✨? Aaron✨ burned🔥 them✨ on✨ the✨ altar🙏, as✨ the✨ LORD🙏 told✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "He✨ took✨ the✨ flesh✨ and✨ skin✨ outside✨ the✨ camp✨ and✨ burned🔥 them✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Next✨ he✨ slaughtered😭 the✨ burnt🔥 offering✨. Aaron's✨ sons🫶 brought✨ him✨ its✨ blood😭, and✨ he✨ splashed✨ it✨ around✨ the✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "They✨ handed✨ him✨ the✨ offering✨ in✨ pieces✨, head✨ included✨, and✨ he✨ burned🔥 them✨ on✨ the✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "He✨ washed✨ the✨ inner✨ organs✨ and✨ legs✨, then✨ burned🔥 them✨ on✨ the✨ altar🙏 with✨ the✨ burnt🔥 offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Now✨ came✨ the✨ people's✨ offering✨. He✨ slaughtered😭 their✨ sin-offering✨ goat✨ and✨ offered✨ it✨ for✨ sin😭 just✨ like✨ the✨ first✨ one✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "For✨ the✨ burnt🔥 offering✨, he✨ followed✨ the✨ appointed✨ steps✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "He✨ took✨ a✨ handful✨ of✨ the✨ grain✨ offering✨ and✨ burned🔥 it✨ on✨ the✨ altar🙏 alongside✨ the✨ regular✨ morning✨ burnt🔥 offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Then✨ he✨ slaughtered😭 the✨ people's✨ bull✨ and✨ ram✨ for✨ peace🕊️ offerings✨. His✨ sons🫶 brought✨ the✨ blood😭, and✨ he✨ splashed✨ it✨ all✨ around✨ the✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "They✨ brought✨ the✨ bull's✨ and✨ ram's✨ fat✨, including✨ the✨ ram's✨ fat✨ tail✨, the✨ fat✨ covering✨ the✨ inner✨ organs✨, the✨ kidneys✨, and✨ the✨ fatty✨ covering✨ over✨ the✨ liver✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "They✨ laid✨ the✨ fat✨ over✨ the✨ breasts✨; Aaron✨ burned🔥 the✨ fat✨ on✨ the✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Aaron✨ waved✨ the✨ breasts✨ and✨ right✨ shoulder✨ before✨ the✨ LORD🙏 as✨ a✨ wave✨ offering✨, just✨ as✨ Moses✨ commanded✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Aaron✨ raised✨ his✨ hand✨ toward✨ the✨ people✨ and✨ blessed🙏 them✨. Then✨ he✨ stepped✨ down✨ after✨ offering✨ the✨ sin😭, burnt🔥, and✨ peace🕊️ offerings✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Moses✨ and✨ Aaron✨ went✨ inside✨ the✨ meeting✨ tent✨. They✨ came✨ back✨ out✨ and✨ blessed🙏 the✨ people✨—and✨ the✨ LORD's🙏 glory✨ appeared✨ to✨ everyone💯.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Then✨ fire🔥 burst✨ out✨ from✨ before✨ the✨ LORD🙏. It✨ consumed✨ the✨ burnt🔥 offering✨ and✨ fat✨ on✨ the✨ altar🙏. Everyone💯 saw✨ it✨, shouted✨, and✨ fell✨ face✨ down✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

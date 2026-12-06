@@ -27,7 +27,7 @@
     "formalSourceRecall": 0.978
   },
   "threshold": 0,
-  "draftVerses": 2954,
+  "draftVerses": 2998,
   "formalLikeFlags": [
     {
       "book": "EXO",
@@ -973,6 +973,13 @@
       "verse": 12,
       "score": -0.1068,
       "draftSha256": "a4bd52295efe9dc663b523863651ac7a17608ede2e34528ccb108680a6e1ae5a"
+    },
+    {
+      "book": "LEV",
+      "chapter": 10,
+      "verse": 2,
+      "score": -0.1194,
+      "draftSha256": "e30b6cbc7582e7301510cdd5dca3e3dd42bbd0cee11954cc4d616345451b8383"
     }
   ],
   "note": "The separate AI Bible supplies style examples only. A positive score never approves original wording, meaning, or emoji choices."

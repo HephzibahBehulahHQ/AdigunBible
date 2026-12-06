@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 10,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "998552b32e2a678acc0f84a7750bfdb278854a1e12a23f3f725ac69a9499a1f2",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check unauthorized fire, deaths, divine speech, Aaron silence, relatives and burial, mourning restrictions, wine restriction, priestly portions, and Moses–Aaron exchange.",
+    "Leviticus 10:1 unauthorized fire, 10:6 head covering/mourning, 10:9 strong drink, and 10:17 bearing guilt require independent meaning review.",
+    "Check Pidgin idiom, fresh reverent Gen Z voice without trivializing deaths, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Nadab✨ and✨ Abihu✨, Aaron's✨ sons🫶, each✨ picked✨ up✨ a✨ fire🔥 pan✨. They✨ set✨ fire🔥 and✨ incense✨ inside✨ and✨ brought✨ before✨ the✨ LORD🙏 a✨ fire🔥 he✨ had✨ never✨ commanded✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Fire🔥 came✨ out✨ from✨ before✨ the✨ LORD🙏. It✨ consumed✨ both✨ men✨, and✨ they✨ died😭 there✨ in✨ his✨ presence✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Moses✨ told✨ Aaron✨, 'The✨ LORD🙏 said✨: Among✨ those✨ who✨ come✨ near✨ me✨, I✨ will✨ be✨ shown✨ holy🕊️; before✨ all✨ the✨ people✨, I✨ will✨ be✨ honored✨.' Aaron✨ kept✨ silent✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Moses✨ called✨ Mishael✨ and✨ Elzaphan✨, sons🫶 of✨ Uzziel✨, Aaron's✨ uncle✨. 'Come✨ carry✨ your✨ relatives✨ away✨ from✨ the✨ sanctuary✨ and✨ out✨ of✨ the✨ camp✨,' he✨ told✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "They✨ came✨ forward✨ and✨ carried✨ the✨ bodies✨ out✨, still✨ in✨ their✨ tunics✨, just✨ as✨ Moses✨ had✨ said✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Moses✨ told✨ Aaron✨ and✨ his✨ sons🫶 Eleazar✨ and✨ Ithamar✨, 'Do✨ not✨ uncover✨ your✨ heads✨ or✨ tear✨ your✨ clothes✨. Otherwise✨ you✨ may✨ die😭 and✨ wrath✨ may✨ fall✨ on✨ everyone💯. Let✨ all✨ Israel✨ mourn✨ the✨ fire🔥 the✨ LORD🙏 sent✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "'Do✨ not✨ leave✨ the✨ meeting✨ tent✨ entrance✨, or✨ you✨ may✨ die😭. The✨ LORD's🙏 anointing✨ oil✨ is✨ on✨ you✨.' They✨ obeyed✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Then✨ the✨ LORD🙏 spoke✨ directly✨ to✨ Aaron✨. He✨ said✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "'You✨ and✨ your✨ sons🫶 must✨ not✨ drink✨ wine✨ or✨ strong💯 drink✨ when✨ you✨ enter✨ the✨ meeting✨ tent✨, or✨ you✨ will✨ die😭. This✨ rule✨ stands✨ through✨ your✨ generations✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "'You✨ must✨ be✨ able✨ to✨ tell✨ holy🕊️ from✨ ordinary✨, and✨ unclean✨ from✨ clean✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "'Teach✨ Israel's✨ people✨ every💯 rule✨ the✨ LORD🙏 gave✨ them✨ through✨ Moses✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Moses✨ told✨ Aaron✨ and✨ his✨ surviving✨ sons🫶, Eleazar✨ and✨ Ithamar✨, 'Take✨ the✨ grain✨ offering✨ left✨ from✨ the✨ LORD's🙏 fire🔥 offerings✨. Eat✨ it✨ without✨ yeast✨ beside✨ the✨ altar🙏, for✨ it✨ is✨ most✨ holy🕊️.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "'Eat✨ it✨ in✨ the✨ holy🕊️ place✨. It✨ is✨ your✨ share✨ and✨ your✨ sons🫶' share✨ of✨ the✨ LORD's🙏 fire🔥 offerings✨. This✨ is✨ what✨ I✨ was✨ commanded✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "'But✨ you✨, your✨ sons🫶, and✨ your✨ daughters🫶 may✨ eat✨ the✨ waved✨ breast✨ and✨ contributed✨ shoulder✨ in✨ a✨ clean✨ place✨. Those✨ are✨ your✨ shares✨ from✨ Israel's✨ peace🕊️ offerings✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "'They✨ must✨ bring✨ the✨ contributed✨ shoulder✨ and✨ waved✨ breast✨ with✨ the✨ fat✨ offered✨ by✨ fire🔥, and✨ wave✨ them✨ before✨ the✨ LORD🙏. These✨ remain✨ your✨ and✨ your✨ sons🫶' shares✨, as✨ the✨ LORD🙏 commanded✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Moses✨ searched🌍 carefully✨ for✨ the✨ sin-offering✨ goat✨. He✨ found✨ it✨ had✨ been✨ burned🔥, and✨ anger✨ rose✨ in✨ him✨ toward✨ Aaron's✨ surviving✨ sons🫶, Eleazar✨ and✨ Ithamar✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "'Why✨ didn't✨ you✨ eat✨ the✨ sin😭 offering✨ in✨ the✨ holy🕊️ place✨?' he✨ asked✨. 'It✨ is✨ most✨ holy🕊️. God🙏 gave✨ it✨ to✨ you✨ to✨ bear✨ the✨ community's✨ guilt✨ and✨ make✨ atonement✨ for✨ them✨ before✨ the✨ LORD🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "'The✨ goat's✨ blood😭 never✨ went✨ inside✨ the✨ holy🕊️ place✨. You✨ were✨ supposed✨ to✨ eat✨ the✨ meat✨ there✨, as✨ I✨ told✨ you✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Aaron✨ answered✨ Moses✨, 'Today✨ they✨ offered✨ their✨ sin😭 offering✨ and✨ burnt🔥 offering✨ before✨ the✨ LORD🙏, and✨ this✨ has✨ happened✨ to✨ me✨. If✨ I✨ had✨ eaten✨ the✨ sin😭 offering✨ today✨, would✨ the✨ LORD🙏 have✨ accepted✨ it✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Moses✨ heard✨ Aaron✨ and✨ accepted✨ his✨ answer✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

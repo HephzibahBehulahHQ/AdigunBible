@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 9,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "2b7ed0d203d3eadec8f3a853dd8eefe32c9657b9ecd0e457a488ae3e9504b601",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check eighth-day timing, Aaron versus community animals, every offering sequence and organ/blood action, blessings, glory, fire, shout, and prostration.",
+    "Leviticus 9:7 atonement order and 9:19 fat tail from bull/ram require independent meaning review.",
+    "Check Pidgin idiom, fresh reverent Gen Z voice, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "For✨ di✨ eighth✨ day✨, Moses✨ call✨ Aaron✨, e✨ sons🫶, and✨ Israel✨ elders✨ come✨ together✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "E✨ tell✨ Aaron✨: Bring✨ young✨ calf✨ for✨ your✨ sin😭 offering✨ and✨ ram✨ for✨ burnt🔥 offering✨, both✨ without✨ defect✨, and✨ present✨ dem✨ before✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Tell✨ Israel✨ people✨ make✨ dem✨ bring✨ young✨ goat✨ for✨ sin😭 offering✨, plus✨ one-year-old✨ calf✨ and✨ lamb✨ without✨ defect✨ for✨ burnt🔥 offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Dem✨ go✨ bring✨ bull✨ and✨ ram✨ for✨ peace🕊️ offerings✨ before✨ di✨ LORD🙏, and✨ grain✨ offering✨ mixed✨ with✨ oil✨. Today✨ di✨ LORD🙏 go✨ appear✨ to✨ una✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Dem✨ carry✨ everything💯 wey✨ Moses✨ command✨ come✨ di✨ meeting✨ tent✨, and✨ di✨ whole💯 community✨ stand✨ before✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Moses✨ tell✨ dem✨: Do✨ wetin✨ di✨ LORD🙏 command✨, and✨ e✨ glory✨ go✨ appear✨ to✨ una✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "E✨ tell✨ Aaron✨: Go✨ di✨ altar🙏. Present✨ your✨ own✨ sin😭 offering✨ and✨ burnt🔥 offering✨, make✨ atonement✨ for✨ yourself✨ and✨ di✨ people✨. Den✨ present✨ di✨ people✨ offerings✨ and✨ make✨ atonement✨ for✨ dem✨, as✨ di✨ LORD🙏 command✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Aaron✨ go✨ di✨ altar🙏 and✨ slaughter😭 di✨ calf✨ wey✨ be✨ e✨ own✨ sin😭 offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Aaron✨ sons🫶 bring✨ am✨ di✨ blood😭. E✨ dip✨ e✨ finger✨ inside✨, rub✨ some✨ for✨ di✨ altar🙏 horns✨, and✨ pour✨ di✨ rest🕊️ for✨ di✨ altar🙏 base✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "But✨ e✨ burn🔥 di✨ sin-offering✨ fat✨, kidneys✨, and✨ fatty✨ covering✨ over✨ di✨ liver✨ for✨ di✨ altar🙏, as✨ di✨ LORD🙏 command✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "E✨ carry✨ di✨ meat✨ and✨ skin✨ outside✨ di✨ camp✨ and✨ burn🔥 dem✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "E✨ slaughter😭 di✨ burnt🔥 offering✨. Aaron✨ sons🫶 bring✨ am✨ di✨ blood😭, and✨ e✨ sprinkle✨ am✨ round✨ di✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Dem✨ hand✨ am✨ di✨ burnt🔥 offering✨ in✨ pieces✨ with✨ di✨ head✨, and✨ e✨ burn🔥 dem✨ for✨ di✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "E✨ wash✨ di✨ inner✨ parts✨ and✨ legs✨, then✨ burn🔥 dem✨ for✨ di✨ altar🙏 with✨ di✨ burnt🔥 offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "E✨ turn✨ to✨ di✨ people✨ offering✨, take✨ dia✨ sin-offering✨ goat✨, slaughter😭 am✨, and✨ offer✨ am✨ for✨ sin😭 like✨ di✨ first✨ one✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "E✨ bring✨ di✨ burnt🔥 offering✨ and✨ present✨ am✨ by✨ di✨ required✨ method✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "E✨ bring✨ di✨ grain✨ offering✨, take✨ one✨ handful✨, and✨ burn🔥 am✨ for✨ di✨ altar🙏 beside✨ di✨ regular✨ morning✨ burnt🔥 offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "E✨ slaughter😭 di✨ people✨ bull✨ and✨ ram✨ for✨ peace🕊️ offering✨. Aaron✨ sons🫶 bring✨ am✨ di✨ blood😭, and✨ e✨ sprinkle✨ am✨ round✨ di✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Dem✨ bring✨ di✨ bull✨ and✨ ram✨ fat✨, including✨ di✨ ram✨ fat✨ tail✨, fat✨ wey✨ cover✨ di✨ inner✨ parts✨, kidneys✨, and✨ fatty✨ covering✨ over✨ di✨ liver✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Dem✨ place✨ di✨ fat✨ for✨ top✨ di✨ breasts✨, then✨ Aaron✨ burn🔥 di✨ fat✨ for✨ di✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Aaron✨ wave✨ di✨ breasts✨ and✨ right✨ shoulder✨ before✨ di✨ LORD🙏 as✨ wave✨ offering✨, just✨ as✨ Moses✨ command✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Aaron✨ raise✨ e✨ hand✨ toward✨ di✨ people✨ and✨ bless🙏 dem✨. Den✨ e✨ come✨ down✨ after✨ di✨ sin😭, burnt🔥, and✨ peace🕊️ offerings✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Moses✨ and✨ Aaron✨ enter✨ di✨ meeting✨ tent✨, then✨ come✨ out✨ and✨ bless🙏 di✨ people✨. Di✨ LORD🙏 glory✨ appear✨ to✨ everybody💯.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Fire🔥 come✨ out✨ from✨ di✨ LORD🙏 presence✨ and✨ consume✨ di✨ burnt🔥 offering✨ and✨ fat✨ for✨ di✨ altar🙏. Di✨ people✨ see👀 am✨, shout✨ out✨, and✨ fall✨ with✨ dia✨ faces✨ to✨ di✨ ground🌍.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
