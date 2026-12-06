@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 45,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "639e4556df76417b6cdf31562f9ae282464e6776d8d832b033c8e77fc49f72f2",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify Joseph’s revelation and grief, his God-sent explanation without removing his brothers’ action, two famine years and five remaining, Goshen promise, Pharaoh’s wagons, exact silver/clothing/donkey gifts, Jacob’s shock and revived spirit, Gen Z voice, emoji context, and rendering.",
+    "Verse 8 “father to Pharaoh,” verse 24 warning not to quarrel, and verse 28 “it is enough” need source/original-language meaning review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Joseph✨ couldn't✨ hold✨ back✨ his✨ feelings✨ with✨ the✨ attendants✨ around✨ him✨. \"Everyone💯 out✨!\" he✨ cried✨. No✨ one✨ else✨ was✨ there✨ when✨ he✨ told✨ his✨ brothers🫶 who✨ he✨ was✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "His✨ sobs✨ carried✨ through✨ the✨ rooms✨. Even✨ the✨ Egyptians✨ and✨ Pharaoh's✨ household✨ heard✨ him✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "\"I'm✨ Joseph✨,\" he✨ told✨ his✨ brothers🫶. \"Is✨ my✨ father🫶 still✨ alive✨?\" They✨ were✨ too✨ stunned✨ to✨ answer✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "\"Please✨ come✨ closer✨,\" Joseph✨ said✨. They✨ did✨. \"I'm✨ your✨ brother🫶 Joseph✨, the✨ one✨ you✨ sold✨ into✨ Egypt✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "\"Don't✨ let✨ grief✨ or✨ anger✨ at✨ yourselves✨ consume✨ you✨ for✨ selling✨ me✨ here✨. God🙏 sent✨ me✨ ahead✨ of✨ you✨ to✨ save✨ lives✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "\"This✨ land🌍 has✨ endured✨ two✨ years✨ of✨ famine😭. Five✨ more✨ are✨ coming✨ without✨ planting✨ or✨ harvest✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "\"God🙏 sent✨ me✨ ahead✨ to✨ keep✨ your✨ family🫶 alive✨ on✨ earth🌍 and✨ rescue✨ you✨ through✨ a✨ great💯 deliverance✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "\"So✨ God🙏 sent✨ me✨ here✨, not✨ you✨. He✨ made✨ me✨ like✨ a✨ father🫶 to✨ Pharaoh✨, master✨ over✨ his✨ whole💯 household✨, and✨ ruler✨ across✨ Egypt✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "\"Hurry✨ back✨ to✨ our✨ father🫶. Tell✨ him✨, 'Your✨ son🫶 Joseph✨ says✨ God🙏 has✨ made✨ him✨ ruler✨ over✨ all✨ Egypt✨. Come✨ to✨ him✨ quickly✨. Don't✨ wait✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "\"'You'll✨ live✨ in✨ Goshen✨, close✨ to✨ me✨, with✨ your✨ children🫶, grandchildren✨, flocks✨, herds✨, and✨ everything💯 you✨ own✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "\"'I'll✨ provide✨ for✨ you✨ there✨. Five✨ years✨ of✨ famine😭 are✨ still✨ ahead✨; I✨ don't✨ want✨ you✨, your✨ household✨, or✨ your✨ possessions✨ reduced✨ to✨ poverty✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "\"You✨ and✨ Benjamin✨ can✨ see👀 it✨ yourselves✨: these✨ words✨ are✨ coming✨ from✨ my✨ own✨ mouth✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "\"Tell✨ our✨ father🫶 about✨ my✨ position✨ in✨ Egypt✨ and✨ everything💯 you've✨ seen👀. Hurry✨ and✨ bring✨ him✨ here✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Joseph✨ embraced✨ Benjamin✨ and✨ wept✨. Benjamin✨ held✨ him✨ and✨ wept✨ too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Joseph✨ kissed✨ all✨ his✨ brothers🫶 and✨ cried✨ over✨ them✨. Only✨ then✨ did✨ they✨ begin✨ talking✨ with✨ him✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "News✨ reached✨ Pharaoh's✨ household✨: Joseph's✨ brothers🫶 had✨ come✨. Pharaoh✨ and✨ his✨ servants✨ were✨ glad✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Pharaoh✨ told✨ Joseph✨, \"Tell✨ your✨ brothers🫶 to✨ load✨ their✨ animals✨ and✨ go✨ back✨ to✨ Canaan✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "\"Have✨ them✨ bring✨ their✨ father🫶 and✨ households✨ to✨ me✨. I'll✨ give✨ them✨ the✨ best✨ of✨ Egypt✨, and✨ they'll✨ enjoy✨ the✨ richness✨ of✨ the✨ land🌍.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "\"I✨ command✨ you✨: take✨ wagons✨ from✨ Egypt✨ for✨ your✨ children🫶 and✨ wives✨. Bring✨ your✨ father🫶 here✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "\"Don't✨ worry✨ about✨ your✨ belongings✨; the✨ best✨ of✨ Egypt✨ will✨ be✨ yours✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Israel's✨ sons🫶 did✨ as✨ Pharaoh✨ said✨. Joseph✨ gave✨ them✨ wagons✨ at✨ Pharaoh's✨ command✨ and✨ food✨ for✨ the✨ road✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "He✨ gave✨ each✨ brother🫶 new✨ sets✨ of✨ clothes✨. Benjamin✨ received✨ three✨ hundred✨ pieces✨ of✨ silver✨ and✨ five✨ sets✨ of✨ clothes✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "For✨ his✨ father🫶, Joseph✨ sent✨ ten✨ male✨ donkeys✨ loaded✨ with✨ Egypt's✨ finest✨ goods✨ and✨ ten✨ female✨ donkeys✨ loaded✨ with✨ grain✨, bread✨, and✨ food✨ for✨ the✨ journey✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "As✨ he✨ sent✨ his✨ brothers🫶 off✨, Joseph✨ told✨ them✨, \"Don't✨ quarrel✨ on✨ the✨ road✨.\" Then✨ they✨ left✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "They✨ traveled✨ out✨ of✨ Egypt✨ and✨ reached✨ their✨ father🫶 Jacob✨ in✨ Canaan✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "\"Joseph✨ is✨ still✨ alive✨!\" they✨ said✨. \"He✨ rules✨ all✨ Egypt✨.\" Jacob✨ nearly✨ collapsed✨ in✨ shock✨; he✨ couldn't✨ believe✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "They✨ repeated✨ everything💯 Joseph✨ had✨ told✨ them✨. When✨ Jacob✨ saw✨ the✨ wagons✨ Joseph✨ had✨ sent✨ to✨ carry✨ him✨, his✨ spirit🕊️ came✨ alive✨ again✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Israel✨ said✨, \"That's✨ enough✨ for✨ me✨: my✨ son🫶 Joseph✨ is✨ alive✨. I'll✨ go✨ see👀 him✨ before✨ I✨ die😭.\"",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
