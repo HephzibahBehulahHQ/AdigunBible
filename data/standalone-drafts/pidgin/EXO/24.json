@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 24,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "5721c7001764dfdf0fecc0c48a66263ae54a19326673589fb3e7871a6f1f27a8",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check every speaker boundary, Israel’s united response, all named elders, the covenant blood and its application, seeing God without harm, stone tablets, and the forty-day duration.",
+    "Review Exodus 24:10 sapphire description and 24:11 meal and divine vision against reliable source witnesses.",
+    "Check Pidgin idiom, original Gen Z voice without adding claims, emoji context, complete meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 tell✨ Moses✨, \"Come✨ climb✨ come✨ meet✨ me✨, you✨, Aaron✨, Nadab✨, Abihu✨, plus✨ seventy✨ of✨ Israel✨ elders✨. Worship🙏 me✨ from✨ far✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "\"Na✨ Moses✨ alone✨ go✨ come✨ near✨ the✨ LORD🙏. The✨ others✨ no✨ go✨ come✨ close✨, and✨ the✨ people✨ no✨ go✨ climb✨ follow✨ am✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Moses✨ come✨ tell✨ the✨ people✨ every💯 word✨ wey✨ the✨ LORD🙏 talk✨ and✨ all✨ the✨ judgments✨. Everybody💯 answer✨ with✨ one✨ voice✨, \"Everything💯 wey✨ the✨ LORD🙏 don✨ talk✨, we✨ go✨ do✨ am✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Moses✨ write✨ down✨ all✨ the✨ words✨ wey✨ the✨ LORD🙏 talk✨. As✨ morning✨ just✨ break✨, e✨ build✨ altar🙏 under✨ the✨ mountain🌍 and✨ plant✨ twelve✨ stone✨ pillars✨, one✨ for✨ each✨ of✨ Israel✨ twelve✨ tribes✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "E✨ send✨ young✨ men✨ from✨ Israel✨ make✨ dem✨ bring✨ burnt🔥 offerings✨ and✨ sacrifice✨ bulls✨ as✨ peace🕊️ offerings✨ give✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Moses✨ take✨ half✨ of✨ the✨ blood😭 put✨ am✨ for✨ bowls✨; e✨ sprinkle✨ the✨ remaining✨ half✨ for✨ the✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "E✨ carry✨ the✨ covenant🙏 book✨ read✨ am✨ aloud✨ for✨ everybody💯 to✨ hear✨. The✨ people✨ talk✨, \"Everything💯 wey✨ the✨ LORD🙏 don✨ talk✨, we✨ go✨ do✨ am✨ and✨ obey✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Moses✨ sprinkle✨ the✨ blood😭 on✨ the✨ people✨ and✨ talk✨, \"See👀 the✨ covenant🙏 blood😭 wey✨ the✨ LORD🙏 make✨ with✨ una✨ concerning✨ all✨ these✨ words✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "After✨ that✨ Moses✨, Aaron✨, Nadab✨, Abihu✨, and✨ seventy✨ Israel✨ elders✨ climb✨ go✨ up✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Dem✨ see👀 the✨ God🙏 of✨ Israel✨. Under✨ im✨ feet✨, the✨ ground🌍 shine✨ like✨ sapphire✨ stone✨ pavement✨, clear✨ like✨ the✨ sky🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "God🙏 no✨ lay✨ hand✨ on✨ Israel✨ leaders✨ to✨ harm✨ them✨. Dem✨ see👀 God🙏, and✨ dem✨ chop✨ and✨ drink✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "The✨ LORD🙏 tell✨ Moses✨, \"Come✨ meet✨ me✨ for✨ the✨ mountain🌍 and✨ stay✨ there✨. I✨ go✨ give✨ you✨ stone✨ tablets✨ with✨ the✨ law✨ and✨ commands✨ wey✨ I✨ myself✨ write✨, so✨ you✨ fit✨ teach✨ the✨ people✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Moses✨ stand✨ up✨ with✨ Joshua✨ wey✨ dey✨ help✨ am✨, and✨ Moses✨ climb✨ the✨ mountain🌍 of✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Moses✨ tell✨ the✨ elders✨, \"Wait✨ here✨ for✨ us✨ until✨ we✨ come✨ back✨. Aaron✨ and✨ Hur✨ dey✨ with✨ una✨; anybody✨ wey✨ get✨ matter✨ make✨ e✨ carry✨ am✨ go✨ meet✨ them✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Moses✨ climb✨ go✨ up✨ the✨ mountain🌍, and✨ cloud✨ cover✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "The✨ LORD🙏 glory✨ come✨ rest🕊️ for✨ Mount✨ Sinai✨. Cloud✨ cover✨ am✨ six✨ days✨; on✨ day✨ seven✨, the✨ LORD🙏 call✨ Moses✨ from✨ inside✨ the✨ cloud✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "To✨ the✨ people✨ of✨ Israel✨, the✨ LORD🙏 glory✨ on✨ top✨ the✨ mountain🌍 look👀 like✨ fire🔥 wey✨ dey✨ consume✨ everything💯.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Moses✨ enter✨ inside✨ the✨ cloud✨ and✨ climb✨ higher✨ up✨ the✨ mountain🌍. E✨ stay✨ there✨ forty✨ days✨ and✨ forty✨ nights✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
