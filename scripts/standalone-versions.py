@@ -161,6 +161,112 @@ def pidgin_genealogy_template(original):
     return emojify_draft('; '.join(f'{parent} na {child} papa' for parent, child in pairs) + '.')
 
 
+def genesis_five_age(phrase):
+    """Read the limited English number forms used in Genesis 5; reject surprises."""
+    units = {'a': 1, 'an': 1, 'one': 1, 'two': 2, 'three': 3, 'four': 4,
+             'five': 5, 'six': 6, 'seven': 7, 'eight': 8, 'nine': 9,
+             'ten': 10, 'eleven': 11, 'twelve': 12, 'thirteen': 13,
+             'fourteen': 14, 'fifteen': 15, 'sixteen': 16, 'seventeen': 17,
+             'eighteen': 18, 'nineteen': 19}
+    tens = {'twenty': 20, 'thirty': 30, 'forty': 40, 'fifty': 50,
+            'sixty': 60, 'seventy': 70, 'eighty': 80, 'ninety': 90}
+    words = [word for word in phrase.split() if word != 'and']
+    if not words:
+        return None
+    result = 0
+    if 'hundred' in words:
+        if words.index('hundred') != 1 or words[0] not in units or units[words[0]] > 9:
+            return None
+        result = 100 * units[words[0]]
+        words = words[2:]
+    if words and words[0] in tens:
+        result += tens[words.pop(0)]
+    if words and words[0] in units and words[0] not in ('a', 'an'):
+        result += units[words.pop(0)]
+    return result if not words and 0 < result < 1000 else None
+
+
+def pidgin_genesis_five_template(original):
+    """Draft only Genesis 5's exact repeated age/parentage sentence forms."""
+    name = r'[A-Z][a-z]+'
+    years = r'[a-z ]+'
+    born = re.fullmatch(
+        rf'And (?P<father>{name}) lived (?P<age>{years}) years,? and (?:he )?begat (?P<child>{name}|a son)[:.]',
+        original)
+    if born and (age := genesis_five_age(born['age'])) is not None:
+        ending = (f"e become {born['child']} papa" if born['child'] != 'a son'
+                  else 'e get one son')
+        return emojify_draft(f"{born['father']} live {age} years before {ending}.")
+    after = re.fullmatch(
+        rf'And (?P<father>{name}) lived after he begat (?P<child>{name}) (?P<age>{years}) years, and begat sons and daughters:',
+        original)
+    if not after:
+        after = re.fullmatch(
+            rf'And the days of (?P<father>{name}) after he had begotten (?P<child>{name}) were (?P<age>{years}) years: and he begat sons and daughters:',
+            original)
+    if after and (age := genesis_five_age(after['age'])) is not None:
+        return emojify_draft(f"After {after['father']} become {after['child']} papa, e still live {age} years and get sons and daughters.")
+    lifetime = re.fullmatch(
+        rf'And all the days (?:of (?P<father>{name})|that (?P<other>{name}) lived) were (?P<age>{years}) years:(?P<death> and he died\.)?',
+        original)
+    if lifetime and (age := genesis_five_age(lifetime['age'])) is not None:
+        father = lifetime['father'] or lifetime['other']
+        plain = (f'{father} live {age} years altogether, den e die.' if lifetime['death']
+                 else f'Na {age} years {father} live altogether.')
+        return emojify_draft(plain)
+    walked = re.fullmatch(
+        rf'And Enoch walked with God after he begat Methuselah (?P<age>{years}) years, and begat sons and daughters:',
+        original)
+    if walked and (age := genesis_five_age(walked['age'])) is not None:
+        return emojify_draft(f'After Enoch become Methuselah papa, e still walk with God for {age} years and get sons and daughters.')
+    noah = re.fullmatch(
+        rf'And Noah was (?P<age>{years}) years old: and Noah begat Shem, Ham, and Japheth\.',
+        original)
+    if noah and (age := genesis_five_age(noah['age'])) is not None:
+        return emojify_draft(f'Noah reach {age} years old; e become Shem, Ham, and Japheth papa.')
+    return None
+
+
+def genz_genesis_five_template(original):
+    """Keep Genesis 5's repeated genealogy facts intact in a modern draft."""
+    name = r'[A-Z][a-z]+'
+    years = r'[a-z ]+'
+    born = re.fullmatch(
+        rf'And (?P<father>{name}) lived (?P<age>{years}) years,? and (?:he )?begat (?P<child>{name}|a son)[:.]',
+        original)
+    if born and (age := genesis_five_age(born['age'])) is not None:
+        detail = (f"{born['child']} was born—his son" if born['child'] != 'a son'
+                  else 'he became the father of a son')
+        return emojify_draft(f"{born['father']} hit {age}, and {detail}.")
+    after = re.fullmatch(
+        rf'And (?P<father>{name}) lived after he begat (?P<child>{name}) (?P<age>{years}) years, and begat sons and daughters:',
+        original)
+    if not after:
+        after = re.fullmatch(
+            rf'And the days of (?P<father>{name}) after he had begotten (?P<child>{name}) were (?P<age>{years}) years: and he begat sons and daughters:',
+            original)
+    if after and (age := genesis_five_age(after['age'])) is not None:
+        return emojify_draft(f"After {after['child']} was born, {after['father']} kept living for {age} more years, with other sons and daughters joining the family.")
+    lifetime = re.fullmatch(
+        rf'And all the days (?:of (?P<father>{name})|that (?P<other>{name}) lived) were (?P<age>{years}) years:(?P<death> and he died\.)?',
+        original)
+    if lifetime and (age := genesis_five_age(lifetime['age'])) is not None:
+        father = lifetime['father'] or lifetime['other']
+        ending = ' Then he died.' if lifetime['death'] else ''
+        return emojify_draft(f"All told, {father}'s years added up to {age}.{ending}")
+    walked = re.fullmatch(
+        rf'And Enoch walked with God after he begat Methuselah (?P<age>{years}) years, and begat sons and daughters:',
+        original)
+    if walked and (age := genesis_five_age(walked['age'])) is not None:
+        return emojify_draft(f'After Methuselah was born, Enoch kept walking with God for {age} years; other sons and daughters were born too.')
+    noah = re.fullmatch(
+        rf'And Noah was (?P<age>{years}) years old: and Noah begat Shem, Ham, and Japheth\.',
+        original)
+    if noah and (age := genesis_five_age(noah['age'])) is not None:
+        return emojify_draft(f'Noah hit {age}; he became the father of Shem, Ham, and Japheth.')
+    return None
+
+
 def prompt_for(mode):
     common = ('Preserve every claim, negation, condition, name, speaker, command, promise, image, '
               'and verse boundary. Do not invent speech, events, or commentary. '
@@ -439,13 +545,19 @@ def main(argv=None):
                             if args.provider == 'local' and args.mode == 'pidgin' else None)
             genealogy_template = (pidgin_genealogy_template(originals[batch[0]])
                                   if args.provider == 'local' and args.mode == 'pidgin' else None)
-            template = day_template or genealogy_template
+            genesis_five_template = (
+                (pidgin_genesis_five_template if args.mode == 'pidgin'
+                 else genz_genesis_five_template)(originals[batch[0]])
+                if args.provider == 'local' and book == 'GEN' and chapter == 5 else None)
+            template = day_template or genealogy_template or genesis_five_template
             if args.provider == 'local':
                 number = batch[0]
                 model_input = mix_sources.get((book, chapter, number), originals[number])
                 if template:
                     cleaned = validate_rows([{'number': number, 'text': template}], batch, originals, args.mode)
-                    cleaned[0]['draftMethod'] = ('day-marker-template' if day_template else 'genealogy-template')
+                    cleaned[0]['draftMethod'] = ('day-marker-template' if day_template else
+                                                 'genealogy-template' if genealogy_template else
+                                                 'genesis-five-template')
                 else:
                     feedback = ''
                     for attempt in range(3):

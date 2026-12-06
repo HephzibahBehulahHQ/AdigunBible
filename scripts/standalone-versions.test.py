@@ -65,6 +65,58 @@ class StandaloneVersionTests(unittest.TestCase):
         self.assertIsNone(module['pidgin_genealogy_template'](
             'And unto Enoch was born Irad: and someone else begat Mehujael.'))
 
+    def test_genesis_five_templates_preserve_ages_and_death_claims(self):
+        source = module['load_source']()[('GEN', 5)]
+        template = module['pidgin_genesis_five_template']
+        covered = [number for number, original in source.items() if template(original)]
+        self.assertEqual(covered, [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17,
+                                   18, 19, 20, 21, 22, 23, 25, 26, 27, 28, 30, 31, 32])
+        for number in covered:
+            module['validate_rows']([{'number': number, 'text': template(source[number])}],
+                                    [number], source, 'pidgin')
+        def plain(text):
+            for emoji in module['PALETTE']:
+                text = text.replace(emoji, '')
+            return text
+        self.assertIn('105 years before e become Enos papa', plain(template(source[6])))
+        self.assertIn('840 years and get sons and daughters', plain(template(source[13])))
+        self.assertIn('895 years altogether, den e die', plain(template(source[17])))
+        self.assertNotIn('die', plain(template(source[23])))
+        self.assertIn('Na 365 years Enoch live', plain(template(source[23])))
+        self.assertIn('walk with God for 300 years', plain(template(source[22])))
+        self.assertIn('Shem, Ham, and Japheth papa', plain(template(source[32])))
+        self.assertIsNone(template('And Seth lived some years, and begat Enos:'))
+        self.assertIsNone(module['genesis_five_age']('a thousand'))
+
+    def test_genesis_five_templates_draft_without_model_requests(self):
+        full = module['load_source']()[('GEN', 5)]
+        source = {('GEN', 5): {number: full[number] for number in (6, 7, 8)}}
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / 'data/standalone-drafts/pidgin/GEN/5.json'
+            overrides = {'ROOT': Path(directory), 'load_source': lambda: source,
+                         'run_local': lambda *args: self.fail('model should not be called')}
+            with patch.dict(module['main'].__globals__, overrides):
+                with redirect_stdout(io.StringIO()):
+                    self.assertEqual(module['main']([
+                        '--mode', 'pidgin', '--book', 'GEN', '--chapter', '5',
+                        '--max-requests', '1']), 0)
+            document = json.loads(path.read_text(encoding='utf-8'))
+            self.assertEqual([row['number'] for row in document['verses']], [6, 7, 8])
+            self.assertEqual({row['draftMethod'] for row in document['verses']},
+                             {'genesis-five-template'})
+
+    def test_genz_genesis_five_templates_keep_named_children_and_deaths(self):
+        source = module['load_source']()[('GEN', 5)]
+        template = module['genz_genesis_five_template']
+        covered = [number for number, original in source.items() if template(original)]
+        self.assertEqual(len(covered), 27)
+        for number in covered:
+            module['validate_rows']([{'number': number, 'text': template(source[number])}],
+                                    [number], source, 'genz')
+        self.assertIn('Methuselah', template(source[22]))
+        self.assertIn('Shem', template(source[32]))
+        self.assertNotIn('died', template(source[23]))
+
     def test_invalid_pending_rows_are_repaired_only_when_requested(self):
         source = module['load_source']()[('GEN', 1)]
         rows = [{'number': 1, 'text': 'Na✨ God🙏 make✨ heaven🌍 and✨ earth🌍.'},
