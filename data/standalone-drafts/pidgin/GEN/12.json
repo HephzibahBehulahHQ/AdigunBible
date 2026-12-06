@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 12,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "76b53c563db63d7fc0a69a4332b56b826cb2ba019abf74b686e142e8d4b79d32",
+  "model": "naija-pidgin-4b",
+  "provider": "local",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-pending-review",
+  "verses": [
+    {
+      "number": 1,
+      "text": "Di✨ LORD🙏 don✨ tell✨ Abram✨, 'Leave✨ your✨ country✨, your✨ relatives✨, and✨ your✨ papa✨ house✨. Go✨ to✨ di✨ land🌍 wey✨ I✨ go✨ show✨ you✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 2,
+      "text": "I✨ go✨ make✨ one✨ great✨ nation✨ come✨ from✨ you✨. I✨ go✨ bless✨ you✨, make✨ your✨ name✨ great✨, and✨ you✨ go✨ become✨ blessing✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 3,
+      "text": "I✨ go✨ bless✨ anyone✨ wey✨ bless✨ you✨, curse✨ anyone✨ wey✨ curse✨ you✨. Through✨ you✨, all✨ families✨ for✨ earth🌍 go✨ receive✨ blessing✨.'",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 4,
+      "text": "Abram✨ obey✨ wetin✨ di✨ LORD🙏 talk✨, comot✨ from✨ Haran✨, and✨ Lot✨ follow✨ am✨. Abram✨ na✨ seventy-five✨ years✨ old✨ when✨ e✨ leave✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 5,
+      "text": "E✨ carry✨ Sarai✨, im✨ wife✨, Lot✨, im✨ brother✨ son✨, all✨ di✨ property✨ dem✨ gather✨, plus✨ di✨ people✨ dem✨ get✨ for✨ Haran✨. Dem✨ set✨ out✨ for✨ Canaan✨, and✨ dem✨ reach✨ Canaan✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 6,
+      "text": "Abram✨ waka✨ through✨ di✨ land🌍 reach✨ Sichem✨ and✨ di✨ plain✨ of✨ Moreh✨. Canaanite✨ people✨ still✨ dey✨ live✨ for✨ dat✨ land🌍 den✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 7,
+      "text": "Di✨ LORD🙏 show✨ himself✨ to✨ Abram✨, tell✨ am✨, 'Na✨ your✨ descendants✨ I✨ go✨ give✨ dis✨ land🌍.' Abram✨ build✨ altar✨ there✨ for✨ di✨ LORD🙏 wey✨ appear✨ to✨ am✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 8,
+      "text": "From✨ there✨, Abram✨ move✨ go✨ mountain✨ east✨ of✨ Bethel✨, pitch✨ im✨ tent✨ with✨ Bethel✨ for✨ west✨ and✨ Hai✨ for✨ east✨. E✨ build✨ altar✨ to✨ di✨ LORD🙏 there✨ and✨ call✨ upon✨ di✨ LORD🙏 name✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 9,
+      "text": "Abram✨ keep✨ dey✨ travel✨, dey✨ head✨ farther✨ south✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 10,
+      "text": "Famine✨ hit✨ di✨ land🌍 hard✨. Abram✨ go✨ down✨ to✨ Egypt✨ to✨ stay✨ small✨ because✨ hunger✨ for✨ di✨ land🌍 serious✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 11,
+      "text": "As✨ Abram✨ nearly✨ enter✨ Egypt✨, e✨ tell✨ im✨ wife✨ Sarai✨, 'See👀, I✨ know✨ say✨ you✨ fine✨ well-well✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 12,
+      "text": "When✨ Egyptians✨ see👀 you✨, dem✨ go✨ talk✨, “Na✨ im✨ wife✨.” Dem✨ go✨ kill✨ me✨ but✨ leave✨ you✨ alive✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 13,
+      "text": "Abeg✨ tell✨ dem✨ say✨ you✨ be✨ my✨ sister✨. Den✨ things✨ go✨ go✨ well✨ for✨ me✨ because✨ of✨ you✨, and✨ I✨ go✨ stay✨ alive✨.'",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 14,
+      "text": "When✨ Abram✨ enter✨ Egypt✨, Egyptians✨ see👀 Sarai✨ and✨ notice✨ say✨ she✨ fine✨ well-well✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 15,
+      "text": "Pharaoh✨ officials✨ see👀 her✨ too✨, praise✨ her✨ beauty✨ to✨ Pharaoh✨, and✨ dem✨ carry✨ her✨ go✨ Pharaoh✨ house✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 16,
+      "text": "Because✨ of✨ Sarai✨, Pharaoh✨ treat✨ Abram✨ well✨. Abram✨ come✨ get✨ sheep✨, oxen✨, male✨ donkeys✨, male✨ servants✨, female✨ servants✨, female✨ donkeys✨, and✨ camels✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 17,
+      "text": "But✨ di✨ LORD🙏 strike✨ Pharaoh✨ and✨ all✨ im✨ household✨ with✨ serious✨ plagues✨ because✨ Sarai✨ na✨ Abram✨ wife✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 18,
+      "text": "Pharaoh✨ call✨ Abram✨, ask✨ am✨, 'Wetin✨ be✨ dis✨ wey✨ you✨ do✨ to✨ me✨? Why✨ you✨ no✨ tell✨ me✨ say✨ she✨ na✨ your✨ wife✨?",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 19,
+      "text": "Why✨ you✨ talk✨ say✨, “She✨ na✨ my✨ sister✨,” so✨ I✨ for✨ fit✨ take✨ her✨ as✨ my✨ wife✨? See👀 your✨ wife✨ here✨. Take✨ her✨ and✨ go✨.'",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 20,
+      "text": "Pharaoh✨ order✨ im✨ men✨ about✨ Abram✨. Dem✨ send✨ Abram✨ away✨ with✨ im✨ wife✨ and✨ everything✨ wey✨ e✨ own✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    }
+  ],
+  "reviewIssues": [
+    "All 20 verses corrected against local source after model output invented an address to Abraham in verse 13, reversed who treated whom well in verse 16, and omitted livestock details. Independent meaning, idiom, emoji context, and rendering review remains pending."
+  ]
+}
