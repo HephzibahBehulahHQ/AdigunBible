@@ -14,10 +14,10 @@ export default {
     if (['GET','HEAD'].includes(request.method) && url.pathname === '/.well-known/hb-product.json') return env.ASSETS.fetch(request);
     if (['GET', 'HEAD'].includes(request.method)) {
       if (url.pathname === '/') {
-        return env.ASSETS.fetch(new Request(new URL('/studio-assets/', url), request));
+        return publicUIResponse(await env.ASSETS.fetch(new Request(new URL('/studio-assets/', url), request)));
       }
       if (['/studio-assets/studio.css', '/studio-assets/studio.js', '/studio-assets/reader-copilot.js'].includes(url.pathname)) {
-        return env.ASSETS.fetch(request);
+        return publicUIResponse(await env.ASSETS.fetch(request));
       }
     }
     if (request.method === 'GET') {
@@ -316,3 +316,5 @@ function landing(intent = 'register', message = '', status = 200, verify = false
 <style>${BRAND_CSS}body{margin:0;background:#111827;color:#f8fafc;font:1rem system-ui}main{max-width:35rem;margin:auto;padding:clamp(2rem,7vw,6rem) 1.25rem}h1{color:#f9d477;font-size:clamp(2.7rem,8vw,4.5rem);margin:0}p{line-height:1.65}form{display:grid;gap:.8rem;margin-top:2rem}input,button{font:inherit;padding:.7rem;border-radius:.4rem}button{background:#f9d477;color:#111827;border:0;cursor:pointer}label{display:grid;gap:.35rem}a{color:#f9d477}</style></head>
 <body>${BRAND_HEADER}<main><h1>AdigunBible</h1><p>Explore Scripture in an interactive, multilingual reader from HB Evangelist.</p><h2>${action}</h2><p>${instruction}</p>${message ? `<p role="status">${message}</p>` : ''}${form}${offerGuest ? '<form method="post" action="/try"><button>Try the reader for four minutes</button></form>' : ''}</main>${BRAND_FOOTER}</body></html>`, { status, headers });
 }
+
+function publicUIResponse(response){const headers=new Headers(response.headers);headers.set('Cache-Control','no-store');headers.set('Cloudflare-CDN-Cache-Control','no-store');return new Response(response.body,{status:response.status,statusText:response.statusText,headers});}
