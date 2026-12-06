@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 39,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "168691762f63ea542e589cb306044cbda5dc07041f0a9aeebe7eaea234ef0a2b",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify Joseph’s enslavement and Potiphar role, prosperity, household authority, refusal, repeated coercion, false accusation as the wife’s speech, imprisonment, and renewed favour, plus Gen Z voice, emoji context, and rendering. Treat sexual coercion and wrongful imprisonment with gravity.",
+    "Verse 1 Ishmaelites versus Genesis 37 Midianites, verse 6 food oversight, and verse 22 administrative responsibility need source/original-language meaning review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Joseph✨ was✨ taken✨ to✨ Egypt✨. Potiphar✨, an✨ Egyptian✨ officer✨ of✨ Pharaoh✨ and✨ captain✨ of✨ the✨ guard✨, bought✨ him✨ from✨ the✨ Ishmaelites✨ who✨ had✨ brought✨ him✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Even✨ inside✨ an✨ Egyptian✨ master's✨ house✨, Joseph✨ wasn't✨ alone✨: the✨ LORD🙏 stayed✨ with✨ him✨ and✨ made✨ his✨ work✨ thrive✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Potiphar✨ could✨ see👀 the✨ LORD🙏 was✨ with✨ Joseph✨, making✨ everything💯 he✨ handled✨ succeed✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Joseph✨ gained✨ Potiphar's✨ favor✨ and✨ served✨ him✨. Potiphar✨ put✨ him✨ over✨ the✨ household✨ and✨ entrusted✨ everything💯 he✨ owned✨ to✨ Joseph✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "From✨ that✨ moment✨, the✨ LORD🙏 blessed🙏 the✨ Egyptian's✨ household✨ because✨ of✨ Joseph✨. The✨ blessing🙏 reached✨ everything💯 in✨ his✨ house✨ and✨ fields🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Potiphar✨ left✨ all✨ his✨ property✨ in✨ Joseph's✨ hands✨. He✨ concerned✨ himself✨ only✨ with✨ the✨ food✨ he✨ ate✨. Joseph✨ was✨ strikingly✨ handsome✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "After✨ some✨ time✨, Potiphar's✨ wife🫶 looked👀 at✨ Joseph✨ with✨ desire✨ and✨ said✨, \"Sleep✨ with✨ me✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Joseph✨ refused✨. \"My✨ master✨ trusts✨ me✨ with✨ everything💯 in✨ this✨ house✨,\" he✨ told✨ her✨. \"He✨ doesn't✨ even✨ track✨ what✨ I've✨ been✨ given✨ to✨ manage✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "\"No✨ one✨ here✨ has✨ more✨ authority✨ than✨ I✨ do✨. He✨ has✨ kept✨ nothing✨ from✨ me✨ except✨ you✨, because✨ you're✨ his✨ wife🫶. How✨ could✨ I✨ do✨ this✨ great💯 wrong✨ and✨ sin😭 against✨ God🙏?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "She✨ kept✨ speaking✨ to✨ Joseph✨ day✨ after✨ day✨. He✨ wouldn't✨ agree✨ to✨ sleep✨ with✨ her✨ or✨ even✨ stay✨ with✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "One✨ day✨ Joseph✨ came✨ inside✨ to✨ do✨ his✨ work✨. None✨ of✨ the✨ other✨ men✨ of✨ the✨ household✨ were✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "She✨ grabbed✨ his✨ garment✨. \"Sleep✨ with✨ me✨!\" Joseph✨ left✨ the✨ garment✨ in✨ her✨ hand✨ and✨ ran✨ outside✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "She✨ looked👀 down✨: his✨ garment✨ was✨ still✨ in✨ her✨ hand✨, but✨ Joseph✨ had✨ escaped✨ outside✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "She✨ called✨ the✨ men✨ of✨ the✨ house✨. \"Look👀! My✨ husband🫶 brought✨ this✨ Hebrew✨ here✨ to✨ disgrace✨ us✨. He✨ came✨ to✨ sleep✨ with✨ me✨, and✨ I✨ screamed✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "\"When✨ he✨ heard✨ my✨ scream✨, he✨ left✨ his✨ garment✨ with✨ me✨ and✨ ran✨ outside✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "She✨ kept✨ the✨ garment✨ beside✨ her✨ until✨ Potiphar✨ came✨ home✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "She✨ told✨ him✨ the✨ same✨ story✨: \"The✨ Hebrew✨ servant✨ you✨ brought✨ here✨ came✨ to✨ disgrace✨ me✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "\"When✨ I✨ shouted✨, he✨ left✨ his✨ garment✨ with✨ me✨ and✨ ran✨ outside✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Potiphar✨ heard✨ his✨ wife's🫶 claim✨ about✨ Joseph✨. Anger✨ flared✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Potiphar✨ put✨ Joseph✨ in✨ the✨ prison✨ where✨ the✨ king's✨ prisoners✨ were✨ held✨. Joseph✨ remained✨ locked✨ up✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "But✨ the✨ LORD🙏 stayed✨ with✨ Joseph✨, showed✨ him✨ mercy✨, and✨ gave✨ him✨ favor✨ with✨ the✨ prison✨ keeper✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "The✨ keeper✨ placed✨ all✨ the✨ prisoners✨ under✨ Joseph's✨ care✨. Joseph✨ took✨ charge✨ of✨ what✨ happened✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "The✨ keeper✨ didn't✨ need✨ to✨ supervise✨ anything✨ Joseph✨ managed✨. The✨ LORD🙏 was✨ with✨ Joseph✨ and✨ made✨ his✨ work✨ succeed✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
