@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 21,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "065aaf586b0bff5ad35c4c94f87a9ee18d76a7955a956dfff44f6fced6646879",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify Isaac’s birth and age, Sarah’s speech, Hagar and her son’s distress and rescue, the two nations, Abimelech/Phichol treaty and seven lambs, Pidgin idiom, emoji context, and rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Di✨ LORD🙏 visit✨ Sarah✨ just✨ as✨ e✨ promise🙏, and✨ e✨ do✨ for✨ her✨ exactly✨ wetin✨ e✨ talk✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Sarah✨ get✨ belle✨ and✨ born🫶 son🫶 for✨ Abraham✨ when✨ Abraham✨ don✨ old✨, for✨ di✨ appointed✨ time✨ wey✨ God🙏 tell✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Abraham✨ name✨ di✨ son🫶 wey✨ Sarah✨ born🫶 Isaac✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "When✨ Isaac✨ reach✨ eight✨ days✨ old✨, Abraham✨ circumcise✨ am✨ as✨ God🙏 don✨ command✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Abraham✨ don✨ reach✨ one✨ hundred✨ years✨ when✨ Isaac✨ born🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Sarah✨ talk✨, 'God🙏 don✨ give✨ me✨ laughter✨. Anybody✨ wey✨ hear✨ dis✨ news✨ go✨ laugh✨ with✨ me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "She✨ add✨, 'Who✨ for✨ ever✨ tell✨ Abraham✨ say✨ Sarah✨ go✨ nurse✨ pikin🫶? Yet✨ I✨ don✨ born🫶 son🫶 for✨ am✨ when✨ e✨ don✨ old✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Isaac✨ grow✨ and✨ stop✨ to✨ suck✨ breast✨. Dat✨ same✨ day✨ Abraham✨ throw✨ big✨ feast✨ to✨ celebrate✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "But✨ Sarah✨ see👀 Hagar✨ di✨ Egyptian✨ son🫶, wey✨ Hagar✨ born🫶 for✨ Abraham✨, dey✨ mock✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "So✨ Sarah✨ tell✨ Abraham✨, 'Send✨ dis✨ enslaved✨ woman✨ and✨ her✨ son🫶 comot✨. Her✨ son🫶 no✨ go✨ share✨ inheritance✨ with✨ my✨ son🫶 Isaac✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Dis✨ matter✨ pain✨ Abraham✨ deep✨ because✨ di✨ boy✨ na✨ im✨ own✨ son🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "God🙏 tell✨ Abraham✨, 'No✨ let✨ di✨ boy✨ and✨ di✨ servant✨ woman✨ matter✨ break✨ your✨ heart❤️. Listen✨ to✨ wetin✨ Sarah✨ talk✨. Na✨ Isaac✨ line✨ I✨ go✨ count✨ as✨ your✨ promised🙏 descendants✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "I✨ go✨ also✨ make✨ nation✨ from✨ di✨ servant✨ woman✨ son🫶, because✨ e✨ too✨ be✨ your✨ son🫶.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Early✨ next✨ morning✨ Abraham✨ give✨ Hagar✨ bread✨ and✨ water🌍 skin✨, put✨ dem✨ on✨ her✨ shoulder✨, and✨ send✨ her✨ comot✨ with✨ di✨ boy✨. She✨ wander✨ for✨ Beersheba✨ wilderness✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "When✨ di✨ water🌍 finish✨, Hagar✨ lay✨ di✨ boy✨ under✨ one✨ shrub✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "She✨ go✨ sit✨ far✨ from✨ am✨, about✨ di✨ distance✨ arrow✨ fit✨ fly✨. 'I✨ no✨ fit✨ watch👀 my✨ child🫶 die😭,' she✨ talk✨. She✨ sit✨ there✨ and✨ cry😭 aloud✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "God🙏 hear✨ di✨ boy✨ voice✨. Angel✨ of✨ God🙏 call✨ Hagar✨ from✨ heaven🌍: 'Wetin✨ dey✨ worry✨ you✨, Hagar✨? No✨ fear😭. God🙏 don✨ hear✨ di✨ boy✨ voice✨ right✨ where✨ e✨ dey✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Stand✨ up✨, lift✨ di✨ boy✨ and✨ take✨ hold✨ of✨ am✨. I✨ go✨ make✨ am✨ great💯 nation✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "God🙏 open✨ Hagar✨ eyes👀, and✨ she✨ see👀 well✨ of✨ water🌍. She✨ fill✨ di✨ water🌍 skin✨ and✨ give✨ di✨ boy✨ drink✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "God🙏 dey✨ with✨ di✨ boy✨ as✨ e✨ grow✨. E✨ stay✨ for✨ wilderness✨ and✨ become✨ archer✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "E✨ live✨ for✨ Paran✨ wilderness✨, and✨ im✨ mama✨ find✨ wife🫶 for✨ am✨ from✨ Egypt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Around✨ dat✨ time✨ Abimelech✨ and✨ Phichol✨, commander✨ of✨ im✨ army✨, tell✨ Abraham✨, 'God🙏 dey✨ with✨ you✨ for✨ everything💯 wey✨ you✨ do✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "So✨ swear✨ to✨ me✨ here✨ by✨ God🙏 say✨ you✨ no✨ go✨ deceive✨ me✨, my✨ son🫶, or✨ my✨ grandson✨. Treat✨ me✨ and✨ dis✨ land🌍 where✨ you✨ dey✨ stay✨ with✨ di✨ same✨ kindness❤️ I✨ show✨ you✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Abraham✨ answer✨, 'I✨ swear✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "But✨ Abraham✨ confront✨ Abimelech✨ about✨ well✨ of✨ water🌍 wey✨ Abimelech✨ servants✨ take✨ by✨ force✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Abimelech✨ reply✨, 'I✨ no✨ know✨ who✨ do✨ am✨. You✨ never✨ tell✨ me✨, and✨ I✨ no✨ hear✨ anything✨ about✨ am✨ until✨ today✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Abraham✨ give✨ Abimelech✨ sheep✨ and✨ cattle✨, and✨ both✨ of✨ dem✨ make✨ covenant🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Den✨ Abraham✨ separate✨ seven✨ female✨ lambs✨ from✨ di✨ rest🕊️ of✨ im✨ flock✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Abimelech✨ ask✨ Abraham✨, 'Wetin✨ dese✨ seven✨ lambs✨ wey✨ you✨ set✨ aside✨ mean✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Abraham✨ answer✨, 'Take✨ dese✨ seven✨ lambs✨ from✨ my✨ hand✨ as✨ witness✨ say✨ na✨ me✨ dig✨ dis✨ well✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Both✨ of✨ dem✨ swear✨ oath✨ for✨ dat✨ place✨. Na✨ why✨ Abraham✨ call✨ am✨ Beersheba✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "After✨ dem✨ make✨ covenant🙏 for✨ Beersheba✨, Abimelech✨ and✨ Phichol✨, commander✨ of✨ im✨ army✨, go✨ back✨ to✨ Philistine✨ land🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "For✨ Beersheba✨ Abraham✨ plant✨ grove✨ of✨ trees✨ and✨ call✨ on✨ di✨ LORD🙏, God🙏 wey✨ live✨ forever💯.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Abraham✨ live✨ as✨ visitor✨ for✨ Philistine✨ land🌍 for✨ many✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
