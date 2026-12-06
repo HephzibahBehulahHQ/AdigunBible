@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "reviewStatus": "voice-triage-only",
+  "model": "paired-gloss-naive-bayes-v1",
+  "glossesSha256": "00f9859e19c42b86c29172dff4b4bf56e57502537183b1d24aa8f3941567dc58",
+  "trainingPairs": 6473,
+  "holdoutPairs": 1749,
+  "holdoutMetrics": {
+    "pidginRecall": 0.9726,
+    "englishRecall": 0.96
+  },
+  "threshold": 0,
+  "draftVerses": 106,
+  "englishLikeFlags": [
+    {
+      "book": "GEN",
+      "chapter": 1,
+      "verse": 14,
+      "score": -0.1454,
+      "draftSha256": "3c92fd5c1504a1d4835dcaceaa686d3bf535b612a5d6bf502d6a536ae01497bc"
+    },
+    {
+      "book": "GEN",
+      "chapter": 1,
+      "verse": 18,
+      "score": -0.4173,
+      "draftSha256": "0e95d41d5d4e563016658a06057e389bdfbdc4059ad198096615dc06de7f5bc5"
+    },
+    {
+      "book": "GEN",
+      "chapter": 1,
+      "verse": 24,
+      "score": -0.6285,
+      "draftSha256": "7912a4ca3f3df13dcb70c9153a3a37c3ce2b374aaa1965390309a0994669968f"
+    },
+    {
+      "book": "GEN",
+      "chapter": 2,
+      "verse": 1,
+      "score": -0.5401,
+      "draftSha256": "d1f5fb3fd49bf5182b7cd7b449542eb94c96c1ea87ca514b8b747c4a40dd1c51"
+    },
+    {
+      "book": "GEN",
+      "chapter": 2,
+      "verse": 5,
+      "score": -0.5553,
+      "draftSha256": "44073d45bd10c8b9f6071595574b3406ebbcd70e845997deb3e49b621728f1cd"
+    },
+    {
+      "book": "GEN",
+      "chapter": 2,
+      "verse": 9,
+      "score": -0.4521,
+      "draftSha256": "a510fa1578bf986b28383aa10fb20d7755f0f67e74939780f1e1330ee7fb4e5e"
+    },
+    {
+      "book": "GEN",
+      "chapter": 2,
+      "verse": 17,
+      "score": -0.0195,
+      "draftSha256": "b4e083cb00a9e8c9b4469825c9cc7161483594953bb7b65aecac724133a67aa9"
+    },
+    {
+      "book": "GEN",
+      "chapter": 2,
+      "verse": 19,
+      "score": -0.633,
+      "draftSha256": "1cbd2d43219348042208f12a63a796c8351fe0a716e3b6c28480dbdd3269e462"
+    },
+    {
+      "book": "GEN",
+      "chapter": 2,
+      "verse": 21,
+      "score": -0.1419,
+      "draftSha256": "75e79417bcaf51fce54b19e1ad00045557d93c8feb156c9b30f376eb7aca1fc8"
+    },
+    {
+      "book": "GEN",
+      "chapter": 2,
+      "verse": 22,
+      "score": -0.5675,
+      "draftSha256": "8802faed7bf63cab055fde4eb10d2698891bf330aa1aeaac2856aa837a7e29aa"
+    },
+    {
+      "book": "GEN",
+      "chapter": 2,
+      "verse": 24,
+      "score": -0.302,
+      "draftSha256": "77e7baaeff622049a410057572f68ab6290566190ea39bc71b740922fbe86c05"
+    },
+    {
+      "book": "GEN",
+      "chapter": 3,
+      "verse": 14,
+      "score": -0.1366,
+      "draftSha256": "bc078b4a9dd9d3a8a3978d97532ecbdaa1e832ddbc02d19a04222cd2fe2762e8"
+    },
+    {
+      "book": "GEN",
+      "chapter": 3,
+      "verse": 18,
+      "score": -1.1412,
+      "draftSha256": "e8ffb262c3c81d1e67dd1160098912846cfaca4dbc4dda5aed73a0a349df93fe"
+    },
+    {
+      "book": "GEN",
+      "chapter": 3,
+      "verse": 20,
+      "score": -0.7086,
+      "draftSha256": "c4e4f31d60c6613057d8fc92fb33871ea2ca2a12870d82b1d71c303681d9ee76"
+    },
+    {
+      "book": "GEN",
+      "chapter": 3,
+      "verse": 23,
+      "score": -0.2098,
+      "draftSha256": "7e50544f1ced4d5f8c2357a2774d68825efccd05af31f811cb1b0725c0a5c941"
+    },
+    {
+      "book": "GEN",
+      "chapter": 4,
+      "verse": 3,
+      "score": -1.6139,
+      "draftSha256": "7a58d04cbb52c8eed6cd91e1081d0b572caac7f8d7120f09b7ab34be9018cbaf"
+    },
+    {
+      "book": "GEN",
+      "chapter": 4,
+      "verse": 4,
+      "score": -0.5613,
+      "draftSha256": "5014694caa3e9bf725352ed850a5ea2f6b8613a69ca4b7af79fbb5ddb114c4ef"
+    },
+    {
+      "book": "GEN",
+      "chapter": 4,
+      "verse": 5,
+      "score": -0.1789,
+      "draftSha256": "e6ef488c4d05cb5a0ee5b26b8869ae72a304721a0a51ed737c1f5a86bd3d403b"
+    },
+    {
+      "book": "GEN",
+      "chapter": 4,
+      "verse": 15,
+      "score": -0.3225,
+      "draftSha256": "9bf7cdcb97621c4707387dfb27f6b2b097680e9090e577a4587c42780855e313"
+    },
+    {
+      "book": "GEN",
+      "chapter": 4,
+      "verse": 16,
+      "score": -0.1228,
+      "draftSha256": "9696d2e445a7755b3ff9b2b7493610554f7ab2db2c7c239e03a513da5953f6b7"
+    },
+    {
+      "book": "GEN",
+      "chapter": 4,
+      "verse": 19,
+      "score": -0.0842,
+      "draftSha256": "53b6326eb33756bf75be6e33bbfb8da5e512f152a7ad5189dc004308834d1806"
+    },
+    {
+      "book": "GEN",
+      "chapter": 4,
+      "verse": 22,
+      "score": -0.1477,
+      "draftSha256": "8a5f090e9ae4dbeacac85d3ab5841e606a33ebb7be2f10c625527f99a8e29587"
+    },
+    {
+      "book": "GEN",
+      "chapter": 4,
+      "verse": 23,
+      "score": -0.8021,
+      "draftSha256": "64e37446d61149fc9445e7a7aed4dba3d9717b93660fabe8573700f432cabbd5"
+    },
+    {
+      "book": "GEN",
+      "chapter": 4,
+      "verse": 26,
+      "score": -0.6546,
+      "draftSha256": "f50c508b138ccf3705b160cb9720b461253f27a09c4aaa253676384d9b7535ce"
+    }
+  ],
+  "note": "Flags prioritize human voice review; a positive score never approves a verse."
+}
