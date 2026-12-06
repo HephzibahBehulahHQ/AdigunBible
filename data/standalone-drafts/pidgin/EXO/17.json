@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 17,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "e3aa169d6402b7f1898ecbb689e7ae65b236b6e0f28be0bbfc81b694ebe54414",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify travel route, rock at Horeb, Massah/Meribah names, Joshua’s battle, Moses’s raised hand and Aaron/Hur support, and divine Amalek judgment.",
+    "Exodus 17:16 has difficult Hebrew wording and the Jehovahnissi name needs an accurate gloss; review before approval.",
+    "Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "All✨ Israel✨ people✨ leave✨ the✨ wilderness✨ of✨ Sin😭, travel✨ from✨ place✨ to✨ place✨ as✨ the✨ LORD🙏 command✨, and✨ camp✨ for✨ Rephidim✨. But✨ no✨ water🌍 dey✨ for✨ them✨ to✨ drink✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "The✨ people✨ quarrel✨ with✨ Moses✨: 'Give✨ us✨ water🌍 make✨ we✨ drink✨!' Moses✨ answer✨: 'Why✨ una✨ dey✨ fight😭 me✨? Why✨ una✨ dey✨ test✨ the✨ LORD🙏?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Thirst✨ hold✨ the✨ people✨ for✨ that✨ place✨. Them✨ complain✨ to✨ Moses✨: 'Why✨ you✨ carry✨ us✨ from✨ Egypt✨ come✨ here✨? You✨ wan✨ kill😭 us✨, our✨ children🫶, and✨ our✨ animals✨ with✨ thirst✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Moses✨ cry😭 to✨ the✨ LORD🙏: 'Wetin✨ I✨ go✨ do✨ with✨ these✨ people✨? Them✨ almost✨ ready✨ to✨ stone✨ me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "The✨ LORD🙏 tell✨ Moses✨: 'Go✨ ahead✨ of✨ the✨ people✨ with✨ some✨ Israel✨ elders✨. Carry✨ the✨ staff✨ wey✨ you✨ use✨ strike✨ the✨ river🌍 and✨ go✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "'I✨ go✨ stand✨ before✨ you✨ on✨ the✨ rock✨ for✨ Horeb✨. Strike✨ that✨ rock✨; water🌍 go✨ come✨ out✨ for✨ the✨ people✨ to✨ drink✨.' Moses✨ do✨ am✨ while✨ Israel✨ elders✨ dey✨ watch👀.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Moses✨ name✨ the✨ place✨ Massah✨ and✨ Meribah✨ because✨ Israel✨ people✨ quarrel✨ and✨ test✨ the✨ LORD🙏, asking✨: 'The✨ LORD🙏 dey✨ with✨ us✨, abi✨ e✨ no✨ dey✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Then✨ Amalek✨ people✨ come✨ fight😭 Israel✨ for✨ Rephidim✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Moses✨ tell✨ Joshua✨: 'Choose✨ men✨ for✨ us✨, go✨ fight😭 Amalek✨. Tomorrow✨ I✨ go✨ stand✨ on✨ hilltop✨ with✨ God🙏 staff✨ for✨ my✨ hand✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Joshua✨ do✨ wetin✨ Moses✨ say✨ and✨ fight😭 Amalek✨. Moses✨, Aaron✨, and✨ Hur✨ climb✨ the✨ hill✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Whenever✨ Moses✨ hold✨ im✨ hand✨ up✨, Israel✨ dey✨ win✨. When✨ im✨ hand✨ drop✨, Amalek✨ dey✨ win✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Moses✨ hands✨ tire✨ and✨ heavy✨. Them✨ put✨ stone✨ under✨ am✨ make✨ e✨ sit✨; Aaron✨ and✨ Hur✨ hold✨ up✨ im✨ hands✨, one✨ for✨ each✨ side✨, till✨ sunset🔥.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Joshua✨ and✨ im✨ men✨ defeat✨ Amalek✨ and✨ im✨ people✨ with✨ sword✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "The✨ LORD🙏 tell✨ Moses✨: 'Write✨ this✨ inside✨ book✨ so✨ e✨ no✨ go✨ be✨ forgotten✨, and✨ read✨ am✨ for✨ Joshua✨ hearing✨: I✨ go✨ wipe✨ the✨ memory✨ of✨ Amalek✨ from✨ under✨ heaven🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Moses✨ build✨ altar🙏 and✨ name✨ am✨ Jehovahnissi✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "E✨ say✨: 'The✨ LORD🙏 don✨ swear✨; the✨ LORD🙏 go✨ fight😭 Amalek✨ from✨ one✨ generation✨ to✨ another✨.'",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
