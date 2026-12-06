@@ -44,6 +44,9 @@ class StandaloneVersionTests(unittest.TestCase):
         pidgin_in_genz = [{'number': 1, 'text': 'Na✨ so✨ God🙏 make✨ earth🌍.'}]
         with self.assertRaisesRegex(ValueError, 'Pidgin wording'):
             module['validate_rows'](pidgin_in_genz, [1], original, 'genz')
+        broken_json = [{'number': 1, 'text': module['emojify_draft']('Na God make sky Nah}, {')}]
+        with self.assertRaisesRegex(ValueError, 'JSON fragment'):
+            module['validate_rows'](broken_json, [1], original, 'pidgin')
 
     def test_repetitive_model_output_is_rejected(self):
         original = {14: 'I shall be a fugitive and a vagabond in the earth.'}
@@ -156,6 +159,30 @@ class StandaloneVersionTests(unittest.TestCase):
             self.assertEqual([row['number'] for row in document['verses']], [6, 7, 8])
             self.assertEqual({row['draftMethod'] for row in document['verses']},
                              {'genesis-five-template'})
+
+    def test_genesis_eleven_templates_precede_local_batches(self):
+        full = module['load_source']()[('GEN', 11)]
+        source = {('GEN', 11): {number: full[number] for number in range(11, 15)}}
+        self.assertEqual(module['genesis_five_age']('five and thirty'), 35)
+        for mode in ('pidgin', 'genz'):
+            template = module['pidgin_genesis_five_template' if mode == 'pidgin'
+                              else 'genz_genesis_five_template']
+            self.assertEqual([number for number, original in full.items() if template(original)],
+                             list(range(11, 26)))
+            with tempfile.TemporaryDirectory() as directory:
+                path = Path(directory) / f'data/standalone-drafts/{mode}/GEN/11.json'
+                overrides = {'ROOT': Path(directory), 'load_source': lambda: source,
+                             'run_local': lambda *args: self.fail('model should not be called'),
+                             'run_local_batch': lambda *args: self.fail('batch model should not be called')}
+                with patch.dict(module['main'].__globals__, overrides):
+                    with redirect_stdout(io.StringIO()):
+                        self.assertEqual(module['main']([
+                            '--mode', mode, '--book', 'GEN', '--chapter', '11',
+                            '--chunk-size', '4', '--max-requests', '1']), 0)
+                document = json.loads(path.read_text(encoding='utf-8'))
+                self.assertEqual([row['number'] for row in document['verses']], [11, 12, 13, 14])
+                self.assertEqual({row['draftMethod'] for row in document['verses']},
+                                 {'genesis-eleven-template'})
 
     def test_genz_genesis_five_templates_keep_named_children_and_deaths(self):
         source = module['load_source']()[('GEN', 5)]

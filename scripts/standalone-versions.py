@@ -162,7 +162,7 @@ def pidgin_genealogy_template(original):
 
 
 def genesis_five_age(phrase):
-    """Read the limited English number forms used in Genesis 5; reject surprises."""
+    """Read the limited English number forms used in Genesis 5 and 11."""
     units = {'a': 1, 'an': 1, 'one': 1, 'two': 2, 'three': 3, 'four': 4,
              'five': 5, 'six': 6, 'seven': 7, 'eight': 8, 'nine': 9,
              'ten': 10, 'eleven': 11, 'twelve': 12, 'thirteen': 13,
@@ -173,6 +173,9 @@ def genesis_five_age(phrase):
     words = [word for word in phrase.split() if word != 'and']
     if not words:
         return None
+    if (len(words) == 2 and words[0] in units and 0 < units[words[0]] < 10
+            and words[1] in tens):
+        return units[words[0]] + tens[words[1]]
     result = 0
     if 'hundred' in words:
         if words.index('hundred') != 1 or words[0] not in units or units[words[0]] > 9:
@@ -187,7 +190,7 @@ def genesis_five_age(phrase):
 
 
 def pidgin_genesis_five_template(original):
-    """Draft only Genesis 5's exact repeated age/parentage sentence forms."""
+    """Draft exact repeated Genesis 5 and 11 age/parentage sentence forms."""
     name = r'[A-Z][a-z]+'
     years = r'[a-z ]+'
     born = re.fullmatch(
@@ -198,7 +201,7 @@ def pidgin_genesis_five_template(original):
                   else 'e get one son')
         return emojify_draft(f"{born['father']} live {age} years before {ending}.")
     after = re.fullmatch(
-        rf'And (?P<father>{name}) lived after he begat (?P<child>{name}) (?P<age>{years}) years, and begat sons and daughters:',
+        rf'And (?P<father>{name}) lived after he begat (?P<child>{name}) (?P<age>{years}) years, and begat sons and daughters[:.]',
         original)
     if not after:
         after = re.fullmatch(
@@ -228,7 +231,7 @@ def pidgin_genesis_five_template(original):
 
 
 def genz_genesis_five_template(original):
-    """Keep Genesis 5's repeated genealogy facts intact in a modern draft."""
+    """Keep Genesis 5 and 11 repeated genealogy facts in a modern draft."""
     name = r'[A-Z][a-z]+'
     years = r'[a-z ]+'
     born = re.fullmatch(
@@ -239,7 +242,7 @@ def genz_genesis_five_template(original):
                   else 'he became the father of a son')
         return emojify_draft(f"{born['father']} hit {age}, and {detail}.")
     after = re.fullmatch(
-        rf'And (?P<father>{name}) lived after he begat (?P<child>{name}) (?P<age>{years}) years, and begat sons and daughters:',
+        rf'And (?P<father>{name}) lived after he begat (?P<child>{name}) (?P<age>{years}) years, and begat sons and daughters[:.]',
         original)
     if not after:
         after = re.fullmatch(
@@ -295,6 +298,8 @@ def validate_rows(rows, wanted, originals, mode):
         if not isinstance(text, str) or not text.strip() or len(text) > 4000:
             raise ValueError(f'Empty or oversized generated verse {number}')
         text = text.strip()
+        if '{' in text or '}' in text:
+            raise ValueError(f'JSON fragment in generated verse {number}')
         plain = text
         for emoji in PALETTE:
             plain = plain.replace(emoji, '')
@@ -570,6 +575,35 @@ def main(argv=None):
         completed = [row['number'] for row in existing]
         missing = [number for number in sorted(originals) if number not in completed and
                    (not args.continue_on_error or args.retry_failed or str(number) not in failed)]
+        if args.provider == 'local':
+            templated = []
+            for number in missing:
+                original = originals[number]
+                day = pidgin_day_marker(original) if args.mode == 'pidgin' else None
+                genealogy = pidgin_genealogy_template(original) if args.mode == 'pidgin' else None
+                genesis = ((pidgin_genesis_five_template if args.mode == 'pidgin'
+                            else genz_genesis_five_template)(original)
+                           if book == 'GEN' and chapter in (5, 11) else None)
+                template = day or genealogy or genesis
+                if template:
+                    row = validate_rows([{'number': number, 'text': template}],
+                                        [number], originals, args.mode)[0]
+                    row['draftMethod'] = ('day-marker-template' if day else
+                                          'genealogy-template' if genealogy else
+                                          'genesis-five-template' if chapter == 5 else
+                                          'genesis-eleven-template')
+                    document['verses'].append(row)
+                    failed.pop(str(number), None)
+                    templated.append(number)
+            if templated:
+                document['verses'].sort(key=lambda row: row['number'])
+                if failed:
+                    document['failedVerses'] = failed
+                else:
+                    document.pop('failedVerses', None)
+                save_draft(path, document)
+                templated_set = set(templated)
+                missing = [number for number in missing if number not in templated_set]
         for offset in range(0, len(missing), args.chunk_size):
             batch = missing[offset:offset + args.chunk_size]
             payload = [{'number': number, 'text': originals[number]} for number in batch]
@@ -632,7 +666,7 @@ def main(argv=None):
             genesis_five_template = (
                 (pidgin_genesis_five_template if args.mode == 'pidgin'
                  else genz_genesis_five_template)(originals[batch[0]])
-                if args.provider == 'local' and book == 'GEN' and chapter == 5 else None)
+                if args.provider == 'local' and book == 'GEN' and chapter in (5, 11) else None)
             template = day_template or genealogy_template or genesis_five_template
             if args.provider == 'local':
                 number = batch[0]

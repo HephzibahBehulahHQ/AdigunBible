@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 11,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "cdea2f1ad8fb9c602dc2e81c074debf8650a621b953ee8fe7a593389c3859a18",
+  "model": "naija-pidgin-4b",
+  "provider": "local",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-pending-review",
+  "verses": [
+    {
+      "number": 1,
+      "text": "For✨ whole✨ earth🌍, everybody✨ dey✨ speak✨ just✨ one✨ language✨, same✨ words✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 2,
+      "text": "As✨ dem✨ travel✨ from✨ east✨, dem✨ find✨ flat✨ land🌍 for✨ Shinar✨, and✨ dem✨ settle✨ there✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 3,
+      "text": "Dem✨ tell✨ each✨ other✨, 'Come✨, make✨ we✨ mould✨ bricks✨ and✨ burn✨ dem✨ well✨.' Dem✨ use✨ bricks✨ instead✨ of✨ stone✨, and✨ black✨ tar✨ instead✨ of✨ mortar✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 4,
+      "text": "Dem✨ talk✨ again✨, 'Come✨, make✨ we✨ build✨ city✨ and✨ tower✨ wey✨ top✨ go✨ reach✨ heaven🌍. Make✨ we✨ make✨ name✨ for✨ ourselves✨, so✨ we✨ no✨ go✨ scatter✨ all✨ over✨ earth🌍.'",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 5,
+      "text": "Di✨ LORD🙏 come✨ down✨ to✨ look👀 di✨ city✨ and✨ tower✨ wey✨ human✨ beings✨ don✨ build✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 6,
+      "text": "Di✨ LORD🙏 talk✨, 'See👀, dem✨ be✨ one✨ people✨ and✨ speak✨ one✨ language✨. Dis✨ na✨ just✨ wetin✨ dem✨ start🔥; now✨ anything✨ wey✨ dem✨ plan✨, dem✨ go✨ fit✨ do✨ am✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 7,
+      "text": "Come✨, make✨ we✨ go✨ down✨ and✨ mix✨ up✨ their✨ language✨ there✨, so✨ dem✨ no✨ go✨ understand✨ each✨ other✨ speech✨.'",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 8,
+      "text": "So✨ di✨ LORD🙏 scatter✨ dem✨ from✨ dat✨ place✨ all✨ over✨ earth🌍, and✨ dem✨ stop✨ building✨ di✨ city✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 9,
+      "text": "Na✨ why✨ dem✨ call✨ di✨ place✨ Babel✨: na✨ there✨ di✨ LORD🙏 mix✨ up✨ everybody✨ language✨, den✨ scatter✨ dem✨ from✨ there✨ across✨ whole✨ earth🌍.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 10,
+      "text": "Na✨ dis✨ be✨ Shem✨ family❤️ line✨: two✨ years✨ after✨ flood✨, Shem✨ don✨ reach✨ one✨ hundred✨ years✨ when✨ e✨ become✨ Arphaxad✨ papa✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 11,
+      "text": "After✨ Shem✨ become✨ Arphaxad✨ papa✨, e✨ still✨ live✨ 500✨ years✨ and✨ get✨ sons✨ and✨ daughters✨.",
+      "draftMethod": "genesis-eleven-template"
+    },
+    {
+      "number": 12,
+      "text": "Arphaxad✨ live✨ 35✨ years✨ before✨ e✨ become✨ Salah✨ papa✨.",
+      "draftMethod": "genesis-eleven-template"
+    },
+    {
+      "number": 13,
+      "text": "After✨ Arphaxad✨ become✨ Salah✨ papa✨, e✨ still✨ live✨ 403✨ years✨ and✨ get✨ sons✨ and✨ daughters✨.",
+      "draftMethod": "genesis-eleven-template"
+    },
+    {
+      "number": 14,
+      "text": "Salah✨ live✨ 30✨ years✨ before✨ e✨ become✨ Eber✨ papa✨.",
+      "draftMethod": "genesis-eleven-template"
+    },
+    {
+      "number": 15,
+      "text": "After✨ Salah✨ become✨ Eber✨ papa✨, e✨ still✨ live✨ 403✨ years✨ and✨ get✨ sons✨ and✨ daughters✨.",
+      "draftMethod": "genesis-eleven-template"
+    },
+    {
+      "number": 16,
+      "text": "Eber✨ live✨ 34✨ years✨ before✨ e✨ become✨ Peleg✨ papa✨.",
+      "draftMethod": "genesis-eleven-template"
+    },
+    {
+      "number": 17,
+      "text": "After✨ Eber✨ become✨ Peleg✨ papa✨, e✨ still✨ live✨ 430✨ years✨ and✨ get✨ sons✨ and✨ daughters✨.",
+      "draftMethod": "genesis-eleven-template"
+    },
+    {
+      "number": 18,
+      "text": "Peleg✨ live✨ 30✨ years✨ before✨ e✨ become✨ Reu✨ papa✨.",
+      "draftMethod": "genesis-eleven-template"
+    },
+    {
+      "number": 19,
+      "text": "After✨ Peleg✨ become✨ Reu✨ papa✨, e✨ still✨ live✨ 209✨ years✨ and✨ get✨ sons✨ and✨ daughters✨.",
+      "draftMethod": "genesis-eleven-template"
+    },
+    {
+      "number": 20,
+      "text": "Reu✨ live✨ 32✨ years✨ before✨ e✨ become✨ Serug✨ papa✨.",
+      "draftMethod": "genesis-eleven-template"
+    },
+    {
+      "number": 21,
+      "text": "After✨ Reu✨ become✨ Serug✨ papa✨, e✨ still✨ live✨ 207✨ years✨ and✨ get✨ sons✨ and✨ daughters✨.",
+      "draftMethod": "genesis-eleven-template"
+    },
+    {
+      "number": 22,
+      "text": "Serug✨ live✨ 30✨ years✨ before✨ e✨ become✨ Nahor✨ papa✨.",
+      "draftMethod": "genesis-eleven-template"
+    },
+    {
+      "number": 23,
+      "text": "After✨ Serug✨ become✨ Nahor✨ papa✨, e✨ still✨ live✨ 200✨ years✨ and✨ get✨ sons✨ and✨ daughters✨.",
+      "draftMethod": "genesis-eleven-template"
+    },
+    {
+      "number": 24,
+      "text": "Nahor✨ live✨ 29✨ years✨ before✨ e✨ become✨ Terah✨ papa✨.",
+      "draftMethod": "genesis-eleven-template"
+    },
+    {
+      "number": 25,
+      "text": "After✨ Nahor✨ become✨ Terah✨ papa✨, e✨ still✨ live✨ 119✨ years✨ and✨ get✨ sons✨ and✨ daughters✨.",
+      "draftMethod": "genesis-eleven-template"
+    },
+    {
+      "number": 26,
+      "text": "Terah✨ reach✨ seventy✨ years✨, den✨ e✨ become✨ papa✨ of✨ Abram✨, Nahor✨, and✨ Haran✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 27,
+      "text": "Na✨ dis✨ be✨ Terah✨ family❤️ line✨: e✨ na✨ Abram✨, Nahor✨, and✨ Haran✨ papa✨; Haran✨ come✨ be✨ Lot✨ papa✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 28,
+      "text": "Haran✨ die😭 while✨ im✨ papa✨ Terah✨ still✨ dey✨ alive✨, for✨ im✨ own✨ birthplace✨, Ur✨ of✨ di✨ Chaldees✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 29,
+      "text": "Abram✨ and✨ Nahor✨ marry✨ wives✨. Abram✨ wife✨ na✨ Sarai✨; Nahor✨ wife✨ na✨ Milcah✨, Haran✨ daughter✨. Haran✨ na✨ papa✨ of✨ Milcah✨ and✨ Iscah✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 30,
+      "text": "But✨ Sarai✨ no✨ fit✨ get✨ pikin✨. She✨ no✨ get✨ any✨ child✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 31,
+      "text": "Terah✨ carry✨ im✨ son✨ Abram✨, im✨ grandson✨ Lot✨, Haran✨ son✨, and✨ Sarai✨, im✨ daughter-in-law✨ wey✨ be✨ Abram✨ wife✨. Dem✨ comot✨ from✨ Ur✨ of✨ di✨ Chaldees✨ to✨ go✨ Canaan✨, but✨ dem✨ reach✨ Haran✨ and✨ settle✨ there✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    },
+    {
+      "number": 32,
+      "text": "All✨ Terah✨ years✨ reach✨ two✨ hundred✨ and✨ five✨; e✨ die😭 for✨ Haran✨.",
+      "draftMethod": "editorial-correction-after-batch"
+    }
+  ],
+  "reviewIssues": [
+    "Genesis 11 narrative rows corrected against local source after copied wording and a broken JSON fragment. Genesis 11:11–25 use exact genealogy templates. Independent meaning, idiom, emoji context, and rendering review remains pending."
+  ]
+}
