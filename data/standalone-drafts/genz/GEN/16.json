@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 16,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "085409b55ebf7af7fa3307fcc65783df7d01a6dbc3d65ede58e38726178a4cbc",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently check Sarai and Hagar agency, treatment, dialogue, the angel’s commands and promises, names, geography, meaning, voice, emoji context, and rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Sarai✨, Abram's✨ wife🫶, still✨ had✨ no✨ child🫶. In✨ her✨ household✨ was✨ an✨ Egyptian✨ servant✨ named✨ Hagar✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Sarai✨ told✨ Abram✨, 'The✨ LORD🙏 has✨ kept✨ me✨ from✨ having✨ children🫶. Please✨ go✨ to✨ my✨ servant✨; maybe✨ I✨ can✨ have✨ a✨ child🫶 through✨ her✨.' Abram✨ listened✨ to✨ Sarai✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "So✨ after✨ Abram✨ had✨ lived✨ in✨ Canaan✨ for✨ ten✨ years✨, Sarai✨ gave✨ her✨ Egyptian✨ servant✨ Hagar✨ to✨ her✨ husband🫶 Abram✨ as✨ his✨ wife🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Abram✨ slept✨ with✨ Hagar✨, and✨ she✨ became✨ pregnant✨. Once✨ Hagar✨ knew✨ it✨, she✨ began✨ looking👀 down✨ on✨ Sarai✨, her✨ mistress✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Sarai✨ confronted✨ Abram✨: 'You✨ are✨ responsible✨ for✨ this✨ hurt✨. I✨ gave✨ you✨ my✨ servant✨, but✨ now✨ that✨ she✨ is✨ pregnant✨, she✨ looks👀 down✨ on✨ me✨. Let✨ the✨ LORD🙏 judge✨ between✨ us✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Abram✨ replied✨, 'Your✨ servant✨ is✨ under✨ your✨ authority✨; do✨ what✨ you✨ think✨ is✨ right✨.' Sarai✨ treated✨ Hagar✨ harshly✨, and✨ Hagar✨ fled✨ from✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "The✨ angel✨ of✨ the✨ LORD🙏 found✨ Hagar✨ beside✨ a✨ spring✨ in✨ the✨ wilderness✨, along✨ the✨ road✨ to✨ Shur✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "He✨ asked✨, 'Hagar✨, Sarai's✨ servant✨, where✨ have✨ you✨ come✨ from✨? Where✨ are✨ you✨ going✨?' She✨ answered✨, 'I'm✨ running✨ away✨ from✨ my✨ mistress✨ Sarai✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "The✨ angel✨ of✨ the✨ LORD🙏 told✨ her✨, 'Go✨ back✨ to✨ your✨ mistress✨ and✨ submit✨ to✨ her✨ authority✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Then✨ the✨ angel✨ told✨ her✨, 'I✨ will✨ make✨ your✨ descendants✨ so✨ many✨ that✨ nobody✨ will✨ be✨ able✨ to✨ count✨ them✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "The✨ angel✨ said✨, 'You✨ are✨ pregnant✨ and✨ will✨ have✨ a✨ son🫶. Call✨ him✨ Ishmael✨, because✨ the✨ LORD🙏 has✨ heard✨ your✨ suffering✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "'He✨ will✨ be✨ a✨ wild✨ man✨. His✨ hand✨ will✨ be✨ against✨ everyone💯, and✨ everyone's💯 hand✨ against✨ him✨; he✨ will✨ live✨ among✨ all✨ his✨ brothers🫶.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Hagar✨ called✨ the✨ LORD🙏 who✨ spoke✨ to✨ her✨ 'God🙏 who✨ sees👀 me✨.' She✨ wondered✨, 'Have✨ I✨ really✨ seen👀 the✨ One✨ who✨ sees👀 me✨, right✨ here✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "That✨ is✨ why✨ the✨ well✨ was✨ named✨ Beerlahairoi✨. It✨ lies✨ between✨ Kadesh✨ and✨ Bered✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Hagar✨ gave✨ birth🫶 to✨ Abram's✨ son🫶, and✨ Abram✨ named✨ the✨ boy✨ Ishmael✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Abram✨ was✨ eighty-six✨ years✨ old✨ when✨ Hagar✨ gave✨ birth🫶 to✨ Ishmael✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
