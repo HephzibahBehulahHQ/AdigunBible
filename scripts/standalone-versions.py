@@ -36,6 +36,15 @@ CANONICAL_BOOKS = (
 CANONICAL_INDEX = {book: index for index, book in enumerate(CANONICAL_BOOKS)}
 PALETTE = ('❤️', '🙏', '✨', '🔥', '🫶', '🌍', '😭', '👀', '💯', '🕊️')
 WORD = re.compile(r"[^\W_]+(?:['’\-][^\W_]+)*", re.UNICODE)
+ARCHAIC_SOURCE_SYNTAX = re.compile(
+    r'\b(?:thou|thee|thine|shalt|hath|doth|thereof|wherewith|foursquare)\b|\bround about\b',
+    re.IGNORECASE,
+)
+PIDGIN_SOURCE_SYNTAX = re.compile(
+    r'^And you go\b|\bgo you\b|'
+    r'\b(?:length|breadth|height|horns|top|sides|corners|crown) of am\b',
+    re.IGNORECASE,
+)
 LINE = re.compile(r'^(.+?) (\d+):(\d+) --> (.+)$')
 ENTRY = re.compile(r'^bible/(.+)/Chapter (\d+)\.txt$')
 DAY_MARKER = re.compile(r'^And the evening and the morning were the (first|second|third|fourth|fifth|sixth) day\.$')
@@ -322,6 +331,8 @@ def validate_rows(rows, wanted, originals, mode):
         plain = text
         for emoji in PALETTE:
             plain = plain.replace(emoji, '')
+        if ARCHAIC_SOURCE_SYNTAX.search(plain) or (mode == 'pidgin' and PIDGIN_SOURCE_SYNTAX.search(plain)):
+            raise ValueError(f'Source-like syntax in generated verse {number}')
         if plain.casefold() == originals[number].casefold():
             raise ValueError(f'Source text copied at verse {number}')
         if SequenceMatcher(None, plain.casefold(), originals[number].casefold()).ratio() >= 0.88:

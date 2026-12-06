@@ -54,6 +54,22 @@ class StandaloneVersionTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Repetitive output loop'):
             module['validate_rows'](loop, [14], original, 'pidgin')
 
+    def test_local_pidgin_trial_rejects_source_like_syntax(self):
+        original = {1: 'Build an incense altar from acacia wood.'}
+        source_like = (
+            'And you go make altar to burn incense on.',
+            'One cubit go be the length of am.',
+            'Cover the top of am round about.',
+            'Two golden rings go you make to am.',
+            'Thou shalt build am.',
+        )
+        for draft in source_like:
+            with self.subTest(draft=draft), self.assertRaisesRegex(ValueError, 'Source-like syntax'):
+                module['validate_rows']([{'number': 1, 'text': module['emojify_draft'](draft)}],
+                                        [1], original, 'pidgin')
+        natural = [{'number': 1, 'text': module['emojify_draft']('Make dem use acacia wood build altar for incense.')}]
+        self.assertEqual(module['validate_rows'](natural, [1], original, 'pidgin'), natural)
+
     def test_provisional_emojis_follow_core_scripture_context(self):
         text = module['emojify_draft']('The LORD blessed the family; flood water rose, and fear spread.')
         self.assertIn('LORD🙏 blessed🙏', text)
