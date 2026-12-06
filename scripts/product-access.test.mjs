@@ -35,6 +35,7 @@ test('signed-out visitors can open product forms but cannot access any reader fi
   assert.match(await (await request('/register')).text(), /value="register">Create account/);
   assert.match(await (await request('/sign-in')).text(), /value="login">Sign in/);
   assert.equal((await request('/reader/')).headers.get('Location'), '/');
+  assert.equal((await request('/studio')).headers.get('Location'), '/register');
   assert.equal((await request(chapter)).status, 401);
   for (const path of protectedReaderAssets) assert.equal((await request(path)).status, 401);
   assert.equal((await request(chapter, { method: 'HEAD' })).status, 401);
@@ -120,6 +121,7 @@ test('a verified shared identity must enter an emailed code to activate, then si
     const sessionCookie = signedIn.headers.getSetCookie().find(value => value.startsWith('__Host-adigunbible-password-session='));
     assert.match(sessionCookie, /; Path=\/; Max-Age=3600; Secure; HttpOnly; SameSite=Lax$/);
     const signedInRequest = {headers: {Cookie: sessionCookie.split(';')[0]}};
+    assert.equal((await request('/studio',signedInRequest)).headers.get('Location'),'/reader/#studio');
     for (const path of ['/reader/', chapter, ...protectedReaderAssets]) {
       const response = await request(path, signedInRequest);
       assert.equal(response.status, 200);
@@ -168,6 +170,7 @@ test('a guest can read through 3:59 and cannot restart the trial at 4:00', async
     assert.equal(trial.headers.get('Location'), '/reader/');
     const cookie = trial.headers.get('Set-Cookie').split(';')[0];
     const headers = { Cookie: cookie };
+    assert.equal((await request('/studio',{headers})).headers.get('Location'),'/reader/#studio');
     mock.timers.setTime(startTime + 239999);
     assert.equal((await request(chapter, { headers })).status, 200);
     for (const path of protectedReaderAssets) assert.equal((await request(path, { headers })).status, 200);
@@ -180,10 +183,22 @@ test('a guest can read through 3:59 and cannot restart the trial at 4:00', async
     const restart = await post('/try', {}, cookie);
     assert.equal(restart.headers.get('Location'), '/register');
     assert.equal(restart.headers.get('Set-Cookie'), null);
+    assert.equal((await request('/studio',{headers})).headers.get('Location'),'/register');
     const landing = await (await request('/register', { headers })).text();
     assert.match(landing, /four-minute trial ended/);
     assert.doesNotMatch(landing, /action="\/try"/);
   } finally {
     mock.timers.reset();
   }
+});
+
+
+test('workspace packaging preserves original reader markup and substitutes only the owned shell', async () => {
+  const {renderReaderWorkspace}=await import('./reader-workspace.mjs');
+  const original='<html><head><title>Reader</title></head><body><main id="reader">Original passage wording stays unchanged.</main></body></html>';
+  const built=await renderReaderWorkspace(original);
+  assert.ok(built.includes('<main id="reader">Original passage wording stays unchanged.</main>'));
+  assert.match(built,/id="hb-reader-workspace"/);
+  assert.doesNotMatch(built,/__HB_HEADER_JSON__|__HB_FOOTER_JSON__/);
+  for(const name of ['Elektroniker','Trading','AI','Evangelist','Politics'])assert.ok(built.includes('products?brand='+name));
 });
