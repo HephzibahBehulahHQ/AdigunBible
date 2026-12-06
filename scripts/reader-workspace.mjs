@@ -1,0 +1,3 @@
+import {readFile} from 'node:fs/promises';
+import {BRAND_HEADER,BRAND_FOOTER,BRAND_CSS} from '../ui/product-shell.mjs';
+export async function renderReaderWorkspace(html){const css=await readFile(new URL('../reader-workspace.css',import.meta.url),'utf8');const raw=await readFile(new URL('../reader-workspace.js',import.meta.url),'utf8');const js=raw.replace('__HB_HEADER_JSON__',JSON.stringify(BRAND_HEADER)).replace('__HB_FOOTER_JSON__',JSON.stringify(BRAND_FOOTER));return html.replace('</head>','<style id="hb-reader-workspace">'+BRAND_CSS+css+'</style></head>').replace('</body>','<script>'+js+'</script></body>');}

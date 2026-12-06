@@ -10,18 +10,15 @@
 <script src="/studio-assets/reader-copilot.js" defer></script>
 </head>
 <body>
+  <!-- HB_HEADER -->
   <div id="overview">
-    <header class="shell nav">
-      <a class="brand" href="/" aria-label="AdigunBible Studio home"><span class="mark" aria-hidden="true">✧</span> AdigunBible <span>Studio</span></a>
-      <nav aria-label="Main"><a class="nav-guide" href="#guide">How it works</a><a class="pill" href="#studio">Studio <span aria-hidden="true">→</span></a></nav>
-    </header>
     <main>
       <section class="shell hero">
         <div class="intro">
           <p class="eyebrow"><span class="signal"></span> INTERACTIVE SCRIPTURE</p>
           <h1>Scripture.<br><em>In a new light.</em></h1>
           <p class="lead">Explore AdigunBible on a living canvas. Follow the language switches, uncover the meaning behind a word, and find your own pace.</p>
-          <div class="actions"><a class="primary" href="#studio">Launch Studio →</a><a href="#guide">See how it works ↓</a></div>
+          <div class="actions"><a class="primary" href="/studio">Open reading Studio →</a><a href="#studio">Explore the verse canvas →</a></div>
         </div>
         <div class="preview glass">
           <header><span><i class="signal"></i> LIVE SCRIPTURE PREVIEW</span><span id="preview-count"></span></header>
@@ -40,16 +37,17 @@
         </div>
       </section>
     </main>
-    <footer class="shell site-footer"><span>AdigunBible Studio</span><div><a href="/sign-in">Sign in</a><a href="/register">Create account or try the reader →</a></div></footer>
+    <section class="shell reader-launch"><h2>Your words. Your reading space.</h2><p>Open the 66-book reader, choose a book and chapter, explore named source editions, search a passage and keep your saved verses. Edition names and chapter review labels remain visible. The existing sign-in or four-minute trial controls access to the full reader.</p><div class="actions"><a class="primary" href="/studio">Open reading Studio →</a><a href="/sign-in">Sign in</a></div></section>
   </div>
   <main id="studio" aria-label="Scripture Studio" hidden>
     <canvas id="studio-canvas" aria-hidden="true"></canvas>
-    <header class="studio-top"><a class="pill glass" id="back" href="/">← Back to Overview</a><a class="pill glass" href="/register">Full reader →</a></header>
+    <header class="studio-top"><a class="pill glass" id="back" href="/">← Back to Overview</a><a class="pill glass" href="/studio">Full reading Studio →</a></header>
     <section class="studio-verse" aria-label="Scripture sample"><p class="reference" id="studio-ref"></p><p class="verse" id="studio-text"></p><p class="gloss" id="studio-gloss" aria-live="polite"></p></section>
     <aside class="hud glass" aria-label="Studio controls">
       <div class="passage"><button id="previous" type="button" aria-label="Previous verse">←</button><label for="passage" class="sr-only">Sample verse</label><select id="passage"></select><button id="next" type="button" aria-label="Next verse">→</button></div>
       <div class="settings"><label>Preset <select id="preset"><option value="orbit">Orbit</option><option value="focus">Focus</option><option value="constellation">Constellation</option></select></label><label>Motion <input id="speed" type="range" min="0" max="2" step="0.1" value="1"></label><button id="motion" type="button" aria-pressed="false">Pause motion</button></div>
     </aside>
   </main>
+  <!-- HB_FOOTER -->
 </body>
 </html>
