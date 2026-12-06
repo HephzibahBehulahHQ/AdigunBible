@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 41,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "415a5b7d3ad950fb73f092b414c4783e58a0946c7d334eed1bb732b4d91b9f40",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify both seven-cow and seven-grain dreams and repeated report, seven plenty/famine years, one-fifth collection, Joseph’s authority and age 30, Asenath and sons, grain storage/sales, Gen Z voice, emoji context, and rendering.",
+    "Verse 16 answer of peace, verse 43 cry before chariot, and verses 51–52 Manasseh/Ephraim explanations need original-language/source meaning review.",
+    "Gen Z voice triage flags verse 16; keep Joseph’s reply reverent and review the Hebrew answer-of-peace meaning."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Two✨ full✨ years✨ passed✨. Then✨ Pharaoh✨ dreamed✨ he✨ was✨ standing✨ beside✨ the✨ river🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Seven✨ beautiful✨, well-fed✨ cows✨ came✨ up✨ from✨ the✨ water🌍 and✨ grazed✨ in✨ a✨ meadow✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Seven✨ more✨ cows✨ followed✨ from✨ the✨ river🌍, thin✨ and✨ ugly✨. They✨ stood✨ beside✨ the✨ healthy✨ ones✨ on✨ the✨ bank✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "The✨ thin✨, ugly✨ cows✨ swallowed✨ the✨ seven✨ fat✨, beautiful✨ cows✨. Pharaoh✨ woke✨ up✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "He✨ fell✨ asleep✨ again✨ and✨ dreamed✨ a✨ second✨ time✨: seven✨ full✨, healthy✨ heads✨ of✨ grain✨ grew✨ from✨ one✨ stalk✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Then✨ seven✨ thin✨ heads✨, dried✨ by✨ the✨ east✨ wind✨, sprang✨ up✨ after✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "The✨ seven✨ thin✨ heads✨ swallowed✨ the✨ seven✨ full✨ ones✨. Pharaoh✨ woke✨ up✨ and✨ realized✨ it✨ had✨ been✨ a✨ dream✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "By✨ morning✨ Pharaoh✨ couldn't✨ shake✨ the✨ dreams✨. He✨ summoned✨ Egypt's✨ magicians✨ and✨ wise✨ men✨ and✨ told✨ them✨ what✨ he'd✨ seen👀, but✨ none✨ could✨ explain✨ it✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "The✨ chief✨ cupbearer✨ spoke✨ up✨: \"Today✨ I✨ remember✨ my✨ mistake✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "\"You✨ were✨ angry✨ with✨ your✨ servants✨ and✨ locked✨ both✨ me✨ and✨ the✨ chief✨ baker✨ in✨ the✨ prison✨ inside✨ the✨ captain✨ of✨ the✨ guard's✨ house✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "\"One✨ night✨ we✨ both✨ dreamed✨. Each✨ of✨ us✨ had✨ a✨ dream✨ with✨ its✨ own✨ meaning✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "\"A✨ young✨ Hebrew✨ man✨ was✨ there✨ with✨ us✨, a✨ servant✨ of✨ the✨ captain✨ of✨ the✨ guard✨. We✨ told✨ him✨ our✨ dreams✨, and✨ he✨ explained✨ each✨ one✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "\"It✨ happened✨ exactly✨ as✨ he✨ said✨: I✨ got✨ my✨ position✨ back✨, and✨ the✨ baker✨ was✨ hanged✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Pharaoh✨ sent✨ for✨ Joseph✨. They✨ hurried✨ him✨ out✨ of✨ the✨ dungeon✨. Joseph✨ shaved✨, changed✨ his✨ clothes✨, and✨ stood✨ before✨ Pharaoh✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Pharaoh✨ said✨, \"I've✨ had✨ a✨ dream✨ no✨ one✨ can✨ explain✨. I've✨ heard✨ you✨ can✨ hear✨ a✨ dream✨ and✨ tell✨ what✨ it✨ means✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Joseph✨ answered✨, \"This✨ is✨ not✨ my✨ power💯. God🙏 will✨ give✨ Pharaoh✨ an✨ answer✨ for✨ his✨ well-being✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Pharaoh✨ began✨: \"In✨ my✨ dream✨, I✨ was✨ standing✨ on✨ the✨ riverbank🌍.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "\"Seven✨ beautiful✨, well-fed✨ cows✨ came✨ up✨ from✨ the✨ river🌍 and✨ grazed✨ in✨ a✨ meadow✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "\"Seven✨ others✨ followed✨, so✨ thin✨ and✨ ugly✨ I✨ had✨ never✨ seen👀 anything✨ like✨ them✨ in✨ Egypt✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "\"Those✨ thin✨, ugly✨ cows✨ swallowed✨ the✨ first✨ seven✨ fat✨ cows✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "\"Yet✨ afterward✨ they✨ looked👀 as✨ bad✨ as✨ ever✨. You✨ couldn't✨ tell✨ they'd✨ eaten✨ at✨ all✨. Then✨ I✨ woke✨ up✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "\"I✨ also✨ saw✨ seven✨ full✨, healthy✨ heads✨ of✨ grain✨ grow✨ from✨ one✨ stalk✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "\"After✨ them✨ came✨ seven✨ thin✨, dried✨ heads✨, scorched✨ by✨ the✨ east✨ wind✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "\"The✨ thin✨ heads✨ swallowed✨ the✨ seven✨ good✨ ones✨. I✨ told✨ the✨ magicians✨, but✨ none✨ could✨ explain✨ it✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Joseph✨ told✨ Pharaoh✨, \"Your✨ dreams✨ share✨ one✨ message✨. God🙏 is✨ showing✨ you✨ what✨ he✨ is✨ about✨ to✨ do✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "\"The✨ seven✨ good✨ cows✨ are✨ seven✨ years✨, and✨ the✨ seven✨ good✨ heads✨ of✨ grain✨ are✨ those✨ same✨ seven✨ years✨. The✨ message✨ is✨ one✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "\"The✨ seven✨ thin✨, ugly✨ cows✨ are✨ seven✨ more✨ years✨. The✨ seven✨ empty✨ heads✨ of✨ grain✨ scorched✨ by✨ the✨ east✨ wind✨ are✨ seven✨ years✨ of✨ famine😭.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "\"As✨ I✨ said✨, God🙏 has✨ shown✨ Pharaoh✨ what✨ he✨ is✨ about✨ to✨ do✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "\"Seven✨ years✨ of✨ great💯 plenty💯 are✨ coming✨ across✨ all✨ Egypt✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "\"Then✨ seven✨ years✨ of✨ famine😭 will✨ follow✨. The✨ plenty💯 will✨ be✨ forgotten✨, and✨ famine😭 will✨ consume✨ the✨ land🌍.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "\"People✨ won't✨ remember✨ the✨ abundance✨ once✨ that✨ severe✨ famine😭 arrives✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "\"Pharaoh✨ saw✨ the✨ message✨ twice✨ because✨ God🙏 has✨ settled✨ this✨, and✨ he✨ will✨ bring✨ it✨ about✨ soon✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "\"So✨ Pharaoh✨ should✨ choose✨ a✨ wise✨, discerning✨ man✨ and✨ put✨ him✨ over✨ Egypt✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "\"Appoint✨ officers✨ across✨ the✨ land🌍. During✨ the✨ seven✨ abundant💯 years✨, collect✨ one✨ fifth✨ of✨ Egypt's✨ produce✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "\"Have✨ them✨ gather✨ the✨ food✨ from✨ the✨ good✨ years✨ ahead✨, store✨ the✨ grain✨ under✨ Pharaoh's✨ authority✨, and✨ keep✨ supplies✨ in✨ the✨ cities✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "\"That✨ food✨ will✨ carry✨ the✨ land🌍 through✨ the✨ seven✨ years✨ of✨ famine😭, so✨ Egypt✨ won't✨ be✨ destroyed😭 by✨ hunger✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "Pharaoh✨ and✨ all✨ his✨ servants✨ approved✨ Joseph's✨ plan✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "Pharaoh✨ asked✨ them✨, \"Can✨ we✨ find✨ another✨ man✨ like✨ this✨, one✨ who✨ has✨ God's🙏 Spirit🕊️ in✨ him✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 39,
+      "text": "He✨ told✨ Joseph✨, \"Since✨ God🙏 has✨ shown✨ you✨ all✨ this✨, no✨ one✨ is✨ as✨ wise✨ and✨ discerning✨ as✨ you✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 40,
+      "text": "\"You'll✨ manage✨ my✨ house✨, and✨ all✨ my✨ people✨ will✨ follow✨ your✨ direction✨. Only✨ the✨ throne✨ will✨ put✨ me✨ above✨ you✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 41,
+      "text": "Pharaoh✨ added✨, \"Look👀: I've✨ placed✨ you✨ over✨ all✨ Egypt✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 42,
+      "text": "He✨ took✨ his✨ signet✨ ring✨ off✨ and✨ put✨ it✨ on✨ Joseph's✨ hand✨, dressed✨ him✨ in✨ fine✨ linen✨, and✨ hung✨ a✨ gold✨ chain✨ around✨ his✨ neck✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 43,
+      "text": "He✨ put✨ Joseph✨ in✨ his✨ second✨ chariot✨. People✨ cried✨ out✨ before✨ him✨, \"Bow✨ down✨!\" Pharaoh✨ had✨ made✨ him✨ ruler✨ over✨ all✨ Egypt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 44,
+      "text": "Pharaoh✨ said✨, \"I✨ am✨ Pharaoh✨. Across✨ all✨ Egypt✨, no✨ one✨ may✨ lift✨ a✨ hand✨ or✨ foot✨ without✨ your✨ approval✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 45,
+      "text": "Pharaoh✨ gave✨ Joseph✨ the✨ name✨ Zaphnathpaaneah✨ and✨ gave✨ him✨ Asenath✨ as✨ his✨ wife🫶. She✨ was✨ the✨ daughter🫶 of✨ Potipherah✨, priest🙏 of✨ On✨. Joseph✨ traveled✨ across✨ Egypt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 46,
+      "text": "Joseph✨ was✨ thirty✨ when✨ he✨ stood✨ before✨ Pharaoh✨, Egypt's✨ king✨. He✨ left✨ Pharaoh's✨ presence✨ and✨ traveled✨ throughout✨ the✨ land🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 47,
+      "text": "For✨ seven✨ years✨ the✨ land🌍 produced✨ food✨ in✨ staggering✨ amounts✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 48,
+      "text": "Joseph✨ gathered✨ food✨ through✨ all✨ seven✨ years✨ and✨ stored✨ it✨ in✨ the✨ cities✨. Each✨ city🌍 held✨ the✨ produce✨ from✨ its✨ surrounding✨ fields🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 49,
+      "text": "Joseph✨ piled✨ up✨ grain✨ like✨ sand✨ by✨ the✨ sea🌍. There✨ was✨ so✨ much✨ that✨ he✨ stopped✨ counting✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 50,
+      "text": "Before✨ famine😭 hit✨, Asenath✨ gave✨ Joseph✨ two✨ sons🫶. She✨ was✨ Potipherah's✨ daughter🫶, and✨ Potipherah✨ was✨ priest🙏 of✨ On✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 51,
+      "text": "Joseph✨ named✨ his✨ firstborn✨ Manasseh✨. \"God🙏 has✨ made✨ me✨ forget✨ all✨ my✨ hardship✨ and✨ my✨ father's🫶 house✨,\" he✨ said✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 52,
+      "text": "He✨ named✨ the✨ second✨ Ephraim✨. \"God🙏 has✨ made✨ me✨ fruitful✨ in✨ the✨ land🌍 where✨ I✨ suffered✨,\" he✨ said✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 53,
+      "text": "The✨ seven✨ years✨ of✨ plenty💯 in✨ Egypt✨ came✨ to✨ an✨ end✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 54,
+      "text": "Then✨ the✨ seven✨ famine😭 years✨ began✨, just✨ as✨ Joseph✨ had✨ said✨. Famine😭 spread✨ through✨ every💯 land🌍, but✨ Egypt✨ still✨ had✨ food✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 55,
+      "text": "When✨ hunger✨ gripped✨ all✨ Egypt✨, the✨ people✨ cried✨ to✨ Pharaoh✨ for✨ food✨. He✨ told✨ them✨, \"Go✨ to✨ Joseph✨. Do✨ what✨ he✨ tells✨ you✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 56,
+      "text": "The✨ famine😭 covered✨ the✨ land🌍. Joseph✨ opened✨ the✨ storehouses✨ and✨ sold✨ grain✨ to✨ the✨ Egyptians✨ as✨ hunger✨ worsened✨ in✨ Egypt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 57,
+      "text": "People✨ from✨ every💯 country🌍 came✨ to✨ Joseph✨ in✨ Egypt✨ to✨ buy✨ grain✨, because✨ famine😭 was✨ severe✨ everywhere💯.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
