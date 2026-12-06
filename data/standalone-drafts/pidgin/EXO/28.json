@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 28,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "e228a93c463549891e3b83be8c488907188e4dadd94eb83a5cb4c0c12743be03",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Verify all five named priests, six garment types, 12 birth-order and tribal names, gem lists, ring and cord placement, Urim and Thummim, priestly sound, gold plate inscription, and consecration and undergarment commands.",
+    "Exodus 28:17–20 gemstone identities, 28:26–28 ring placement, 28:30 judgment wording, and 28:38 bearing guilt of holy gifts require original-language review.",
+    "Check Pidgin idiom, original Gen Z voice without adding claims, emoji context, complete meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Bring✨ your✨ brother🫶 Aaron✨ and✨ im✨ sons🫶 out✨ from✨ Israel✨ people✨ make✨ dem✨ serve✨ me✨ as✨ priests🙏: Aaron✨, with✨ Nadab✨, Abihu✨, Eleazar✨, and✨ Ithamar✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Make✨ holy🕊️ clothes✨ for✨ your✨ brother🫶 Aaron✨, clothes✨ wey✨ carry✨ honour✨ and✨ beauty✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Talk✨ to✨ all✨ the✨ skilled✨ workers✨ wey✨ I✨ don✨ give✨ wisdom✨. Make✨ dem✨ sew✨ Aaron✨ holy🕊️ clothes✨ to✨ set✨ am✨ apart✨, so✨ e✨ fit✨ serve✨ me✨ as✨ priest🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Na✨ these✨ clothes✨ dem✨ go✨ make✨: breastpiece✨, ephod✨, robe✨, embroidered✨ tunic✨, turban✨, and✨ sash✨. Make✨ holy🕊️ clothes✨ for✨ Aaron✨ and✨ im✨ sons🫶 so✨ dem✨ fit✨ serve✨ me✨ as✨ priests🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Make✨ dem✨ use✨ gold✨, blue✨, purple✨, and✨ red✨ thread✨, plus✨ fine✨ linen✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Skilled✨ workers✨ go✨ weave✨ the✨ ephod✨ from✨ gold✨ thread✨, blue✨, purple✨, and✨ red✨ thread✨, plus✨ fine✨ twisted✨ linen✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Give✨ the✨ ephod✨ two✨ shoulder✨ pieces✨; make✨ dem✨ join✨ to✨ its✨ two✨ edges✨ so✨ e✨ become✨ one✨ piece✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Make✨ the✨ woven✨ waistband✨ wey✨ dey✨ on✨ the✨ ephod✨ match✨ am✨ exactly✨: same✨ work✨, same✨ gold✨ and✨ blue✨, purple✨, red✨ thread✨, plus✨ fine✨ twisted✨ linen✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Carry✨ two✨ onyx✨ stones✨; make✨ dem✨ carve✨ Israel✨ children🫶 names✨ for✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Put✨ six✨ names✨ for✨ one✨ stone✨ and✨ the✨ other✨ six✨ for✨ second✨ stone✨, following✨ the✨ order✨ wey✨ dem✨ born🫶 them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Make✨ stone✨ carver✨ wey✨ sabi✨ work✨ engrave✨ both✨ stones✨ with✨ those✨ names✨ like✨ seal🌍 marks✨; set✨ the✨ stones✨ for✨ gold✨ frames✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Make✨ dem✨ fix✨ the✨ two✨ stones✨ for✨ the✨ ephod✨ shoulders✨ as✨ memorial✨ for✨ Israel✨ children🫶. Aaron✨ go✨ carry✨ their✨ names✨ for✨ im✨ two✨ shoulders✨ before✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Make✨ dem✨ shape✨ gold✨ settings✨ for✨ the✨ stones✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Make✨ dem✨ twist✨ two✨ chains✨ from✨ pure✨ gold✨; fasten✨ their✨ ends✨ to✨ the✨ gold✨ settings✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Make✨ the✨ breastpiece✨ wey✨ go✨ carry✨ judgment✨ with✨ same✨ skilled✨ work✨ like✨ the✨ ephod✨: gold✨ thread✨, blue✨, purple✨, red✨ thread✨, and✨ fine✨ twisted✨ linen✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Fold✨ am✨ double✨ into✨ square✨; e✨ go✨ measure✨ one✨ span✨ long✨ and✨ one✨ span✨ wide✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Set✨ four✨ rows✨ of✨ jewels✨ for✨ inside✨ am✨. First✨ row✨ go✨ get✨ sardius✨, topaz✨, and✨ carbuncle✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Second✨ row✨ go✨ get✨ emerald✨, sapphire✨, and✨ diamond✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Third✨ row✨ go✨ get✨ ligure✨, agate✨, and✨ amethyst✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Fourth✨ row✨ go✨ get✨ beryl✨, onyx✨, and✨ jasper✨; set✨ every💯 stone✨ for✨ gold✨ frame✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Each✨ of✨ the✨ twelve✨ stones✨ go✨ carry✨ one✨ Israel✨ child🫶 name✨. Make✨ dem✨ engrave✨ each✨ one✨ like✨ seal🌍 mark✨, one✨ for✨ each✨ of✨ the✨ twelve✨ tribes✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "For✨ the✨ breastpiece✨ ends✨, make✨ dem✨ twist✨ chains✨ from✨ pure✨ gold✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Make✨ dem✨ put✨ two✨ gold✨ rings✨ for✨ the✨ breastpiece✨, one✨ for✨ each✨ top✨ corner✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Pass✨ the✨ two✨ twisted✨ gold✨ chains✨ through✨ those✨ rings✨ wey✨ dey✨ for✨ the✨ breastpiece✨ ends✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Make✨ dem✨ fasten✨ the✨ chains✨ other✨ ends✨ to✨ the✨ two✨ gold✨ settings✨ wey✨ dey✨ for✨ front✨ of✨ the✨ ephod✨ shoulder✨ pieces✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Make✨ dem✨ fix✨ two✨ more✨ gold✨ rings✨ for✨ the✨ breastpiece✨ two✨ bottom✨ corners✨, for✨ the✨ inner✨ edge✨ wey✨ face✨ the✨ ephod✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Make✨ dem✨ put✨ another✨ two✨ gold✨ rings✨ for✨ front✨ of✨ the✨ ephod✨ shoulder✨ pieces✨ below✨, near✨ where✨ dem✨ join✨ above✨ the✨ woven✨ waistband✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Use✨ blue✨ cord✨ tie✨ the✨ breastpiece✨ rings✨ to✨ the✨ ephod✨ rings✨, so✨ e✨ go✨ stay✨ above✨ the✨ waistband✨ and✨ no✨ come✨ loose✨ from✨ the✨ ephod✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Whenever✨ Aaron✨ enter✨ the✨ Holy🕊️ Place✨, e✨ go✨ carry✨ Israel✨ children🫶 names✨ for✨ that✨ judgment✨ breastpiece✨ over✨ im✨ heart❤️, as✨ a✨ lasting✨ memorial✨ before✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Put✨ the✨ Urim✨ and✨ Thummim✨ inside✨ the✨ judgment✨ breastpiece✨. Whenever✨ Aaron✨ come✨ before✨ the✨ LORD🙏, dem✨ go✨ dey✨ over✨ im✨ heart❤️; e✨ go✨ carry✨ Israel✨ judgment✨ over✨ im✨ heart❤️ before✨ the✨ LORD🙏 always✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Make✨ the✨ ephod✨ robe✨ from✨ blue✨ cloth✨, all✨ of✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Make✨ opening✨ for✨ the✨ head✨ at✨ its✨ centre✨. Weave✨ strong💯 edging✨ round✨ that✨ opening✨, like✨ armour✨ neckline✨, so✨ the✨ robe✨ no✨ go✨ tear✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "For✨ the✨ robe✨ bottom✨ hem✨, make✨ dem✨ weave✨ pomegranates✨ from✨ blue✨, purple✨, and✨ red✨ thread✨, with✨ gold✨ bells✨ between✨ them✨ all✨ around✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "All✨ round✨ the✨ robe✨ hem✨, set✨ one✨ gold✨ bell✨, then✨ one✨ pomegranate✨, then✨ repeat✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "Aaron✨ go✨ wear✨ am✨ when✨ e✨ serve✨. When✨ e✨ enter✨ and✨ leave✨ the✨ Holy🕊️ Place✨ before✨ the✨ LORD🙏, the✨ bells✨ must✨ sound✨, so✨ e✨ no✨ die😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "Make✨ dem✨ take✨ pure✨ gold✨ shape✨ one✨ plate✨; engrave✨ am✨ like✨ seal🌍 with✨ these✨ words✨: HOLY🕊️ TO✨ THE✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "Tie✨ that✨ plate✨ with✨ blue✨ cord✨ for✨ front✨ of✨ the✨ turban✨, so✨ e✨ go✨ rest🕊️ for✨ Aaron✨ forehead✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "E✨ must✨ stay✨ for✨ Aaron✨ forehead✨, so✨ e✨ go✨ bear✨ the✨ guilt✨ tied✨ to✨ Israel✨ holy🕊️ gifts✨ wey✨ dem✨ dedicate✨. Keep✨ am✨ there✨ always✨, so✨ the✨ LORD🙏 go✨ accept✨ those✨ gifts✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 39,
+      "text": "Embroider✨ tunic✨ from✨ fine✨ linen✨, make✨ linen✨ turban✨, and✨ make✨ sash✨ with✨ needlework✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 40,
+      "text": "Make✨ tunics✨, sashes✨, and✨ head✨ coverings✨ for✨ Aaron✨ sons🫶 too✨, clothes✨ wey✨ show✨ honour✨ and✨ beauty✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 41,
+      "text": "Dress✨ your✨ brother🫶 Aaron✨ and✨ im✨ sons🫶 with✨ those✨ clothes✨. Make✨ dem✨ anoint✨ them✨, set✨ them✨ apart✨, and✨ make✨ them✨ holy🕊️, so✨ dem✨ fit✨ serve✨ me✨ as✨ priests🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 42,
+      "text": "Make✨ linen✨ underclothes✨ wey✨ go✨ cover✨ their✨ naked✨ body✨, from✨ waist✨ reach✨ thighs✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 43,
+      "text": "Aaron✨ and✨ im✨ sons🫶 must✨ wear✨ them✨ when✨ dem✨ enter✨ the✨ meeting✨ tent✨ or✨ approach✨ the✨ altar🙏 to✨ serve✨ for✨ the✨ Holy🕊️ Place✨, so✨ dem✨ no✨ go✨ carry✨ guilt✨ and✨ die😭. This✨ rule✨ go✨ stand✨ forever💯 for✨ Aaron✨ and✨ im✨ descendants✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
