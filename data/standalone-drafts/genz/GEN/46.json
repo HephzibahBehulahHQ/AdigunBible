@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 46,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "2595749f3ed170a14bde695f089ee12914911b7e6b013292adcb374b9e053db5",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify every family name, mother, household count (33, 16, 14, 7, 66, 70), migration order, God’s promise, reunion, Joseph’s instructions for Goshen, Gen Z voice, emoji context, and rendering.",
+    "Verse 4 bring Jacob up again and Joseph closing his eyes, verse 15 inclusion of Dinah/33 count, verse 26 66 versus verse 27 70, and verse 34 Egyptian aversion to shepherds need original-language/source meaning review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Israel✨ packed✨ up✨ everything💯 he✨ owned✨ and✨ reached✨ Beersheba✨. There✨ he✨ offered✨ sacrifices✨ to✨ the✨ God🙏 of✨ his✨ father🫶 Isaac✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "In✨ a✨ night✨ vision✨ God🙏 called✨, \"Jacob✨! Jacob✨!\" He✨ answered✨, \"I'm✨ here✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "God🙏 said✨, \"I✨ am✨ God🙏, your✨ father's🫶 God🙏. Don't✨ fear😭 going✨ down✨ to✨ Egypt✨. There✨ I✨ will✨ make✨ you✨ a✨ great💯 nation✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "\"I✨ will✨ go✨ with✨ you✨ to✨ Egypt✨, and✨ I✨ will✨ surely💯 bring✨ you✨ up✨ again✨. Joseph✨ will✨ put✨ his✨ hand✨ on✨ your✨ eyes👀.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Jacob✨ left✨ Beersheba✨. His✨ sons🫶 carried✨ him✨, their✨ wives✨, and✨ their✨ little✨ children🫶 in✨ the✨ wagons✨ Pharaoh✨ had✨ sent✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "They✨ brought✨ the✨ livestock🌍 and✨ property✨ they✨ had✨ acquired✨ in✨ Canaan✨. Jacob✨ and✨ his✨ descendants✨ entered✨ Egypt✨ together✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "His✨ sons🫶, grandsons✨, daughters🫶, granddaughters✨, and✨ all✨ his✨ family🫶 line✨ went✨ with✨ him✨ into✨ Egypt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Here✨ are✨ the✨ names✨ of✨ Israel's✨ children🫶 who✨ came✨ to✨ Egypt✨ with✨ Jacob✨. Reuben✨ was✨ his✨ firstborn✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Reuben's✨ sons🫶 were✨ Hanoch✨, Phallu✨, Hezron✨, and✨ Carmi✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Simeon's✨ sons🫶 were✨ Jemuel✨, Jamin✨, Ohad✨, Jachin✨, Zohar✨, and✨ Shaul✨. Shaul's✨ mother🫶 was✨ a✨ Canaanite✨ woman✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Levi's✨ line✨ had✨ three✨ sons🫶: Gershon✨, Kohath✨, and✨ Merari✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Judah's✨ sons🫶 were✨ Er✨, Onan✨, Shelah✨, Pharez✨, and✨ Zarah✨. Er✨ and✨ Onan✨ had✨ died😭 in✨ Canaan✨. Pharez's✨ sons🫶 were✨ Hezron✨ and✨ Hamul✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Issachar's✨ sons🫶 were✨ Tola✨, Phuvah✨, Job✨, and✨ Shimron✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Zebulun's✨ sons🫶 were✨ Sered✨, Elon✨, and✨ Jahleel✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Leah✨ had✨ borne✨ these✨ sons🫶 to✨ Jacob✨ in✨ Padanaram✨, along✨ with✨ their✨ daughter🫶 Dinah✨. That✨ family🫶 group✨ numbered✨ thirty-three✨ sons🫶 and✨ daughters🫶 in✨ all✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Gad's✨ sons🫶 were✨ Ziphion✨, Haggi✨, Shuni✨, Ezbon✨, Eri✨, Arodi✨, and✨ Areli✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Asher's✨ sons🫶 were✨ Jimnah✨, Ishuah✨, Isui✨, and✨ Beriah✨, along✨ with✨ their✨ sister🫶 Serah✨. Beriah's✨ sons🫶 were✨ Heber✨ and✨ Malchiel✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "These✨ were✨ Zilpah's✨ descendants✨. Laban✨ had✨ given✨ her✨ to✨ his✨ daughter🫶 Leah✨, and✨ Zilpah✨ bore✨ them✨ to✨ Jacob✨. That✨ group✨ numbered✨ sixteen✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Rachel✨, Jacob's✨ wife🫶, had✨ Joseph✨ and✨ Benjamin✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "While✨ Joseph✨ lived✨ in✨ Egypt✨, Asenath✨ had✨ his✨ sons🫶 Manasseh✨ and✨ Ephraim✨. Asenath✨ was✨ Potipherah's✨ daughter🫶; her✨ father🫶 was✨ priest🙏 of✨ On✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Benjamin's✨ sons🫶 were✨ Belah✨, Becher✨, Ashbel✨, Gera✨, Naaman✨, Ehi✨, Rosh✨, Muppim✨, Huppim✨, and✨ Ard✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Rachel's✨ family🫶 line✨ through✨ Jacob✨ numbered✨ fourteen✨ people✨ in✨ all✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Dan's✨ son🫶 was✨ Hushim✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Naphtali's✨ sons🫶 were✨ Jahzeel✨, Guni✨, Jezer✨, and✨ Shillem✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "These✨ were✨ Bilhah's✨ descendants✨. Laban✨ had✨ given✨ her✨ to✨ his✨ daughter🫶 Rachel✨, and✨ Bilhah✨ bore✨ them✨ to✨ Jacob✨. That✨ group✨ numbered✨ seven✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Count✨ only✨ Jacob's✨ own✨ descendants✨ who✨ went✨ with✨ him✨ to✨ Egypt✨, leaving✨ out✨ his✨ sons🫶' wives✨: sixty-six✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Joseph✨ had✨ two✨ sons🫶 born🫶 in✨ Egypt✨. Count✨ Jacob's✨ whole💯 household✨ that✨ came✨ into✨ Egypt✨: seventy✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Jacob✨ sent✨ Judah✨ ahead✨ to✨ Joseph✨ for✨ directions✨ to✨ Goshen✨. Then✨ they✨ reached✨ the✨ land🌍 of✨ Goshen✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Joseph✨ prepared✨ his✨ chariot✨ and✨ went✨ to✨ Goshen✨ to✨ meet✨ his✨ father🫶 Israel✨. He✨ embraced✨ him✨ and✨ cried✨ on✨ his✨ neck✨ for✨ a✨ long✨ time✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Israel✨ told✨ Joseph✨, \"Now✨ I✨ can✨ die😭, because✨ I've✨ seen👀 your✨ face✨ and✨ know✨ you're✨ still✨ alive✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Joseph✨ told✨ his✨ brothers🫶 and✨ his✨ father's🫶 household✨, \"I'll✨ tell✨ Pharaoh✨ that✨ my✨ brothers🫶 and✨ my✨ father's🫶 family🫶 have✨ come✨ to✨ me✨ from✨ Canaan✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "\"I'll✨ tell✨ him✨ you're✨ shepherds✨, that✨ caring✨ for✨ livestock🌍 has✨ always✨ been✨ your✨ work✨, and✨ that✨ you've✨ brought✨ your✨ flocks✨, herds✨, and✨ everything💯 you✨ own✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "\"When✨ Pharaoh✨ calls✨ you✨ and✨ asks✨ what✨ work✨ you✨ do✨,\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "\"tell✨ him✨, 'Your✨ servants✨ have✨ cared✨ for✨ livestock🌍 since✨ we✨ were✨ young✨, just✨ as✨ our✨ fathers🫶 did✨.' Then✨ you✨ can✨ settle✨ in✨ Goshen✨, because✨ Egyptians✨ regard✨ every💯 shepherd✨ as✨ an✨ abomination✨.\"",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
