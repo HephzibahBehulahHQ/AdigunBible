@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 27,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "ea4877c116499770664493b49d8d55c883bbb28efc55dbe4bd7a9be504765082",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify identity deception, food/wine, both blessings, Esau’s grief and threat, Rebekah’s commands and Hittite complaint, voice, emoji context, and rendering.",
+    "Verse 39 dwelling/fatness/dew is interpretively difficult; check original language before approval."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Isaac✨ don✨ old✨, and✨ im✨ eyes👀 no✨ dey✨ see👀 well✨ again✨. E✨ call✨ Esau✨, im✨ elder✨ son🫶: 'My✨ son🫶.' Esau✨ answer✨, 'I✨ dey✨ here✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Isaac✨ tell✨ am✨, 'I✨ don✨ old✨ now✨, and✨ I✨ no✨ know✨ which✨ day✨ I✨ go✨ die😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Carry✨ your✨ quiver✨ and✨ bow✨ go✨ field🌍, hunt✨ animal✨ for✨ me✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Cook✨ di✨ kind✨ tasty✨ meat✨ wey✨ I✨ love❤️ and✨ bring✨ am✨. After✨ I✨ eat✨, I✨ wan✨ bless🙏 you✨ before✨ I✨ die😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Rebekah✨ hear✨ Isaac✨ dey✨ talk✨ to✨ Esau✨. Esau✨ go✨ field🌍 hunt✨ di✨ animal✨ wey✨ im✨ papa🫶 want✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Rebekah✨ tell✨ Jacob✨, 'I✨ hear✨ your✨ papa🫶 tell✨ your✨ brother🫶 Esau✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Bring✨ me✨ hunted✨ meat✨ and✨ cook✨ tasty✨ food✨. I✨ go✨ eat✨ and✨ bless🙏 you✨ before✨ di✨ LORD🙏 before✨ I✨ die😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Now✨ listen✨ well✨, my✨ son🫶. Do✨ exactly✨ wetin✨ I✨ tell✨ you✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Go✨ di✨ flock✨ bring✨ me✨ two✨ good✨ young✨ goats✨. I✨ go✨ cook✨ dem✨ di✨ way✨ your✨ papa🫶 like✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Den✨ carry✨ di✨ food✨ go✨ meet✨ am✨. E✨ go✨ eat✨ and✨ bless🙏 you✨ before✨ e✨ die😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Jacob✨ answer✨ Rebekah✨, 'Esau✨ my✨ brother🫶 get✨ hair✨ all✨ over✨ im✨ body✨, but✨ my✨ skin✨ smooth✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "If✨ papa🫶 touch✨ me✨, e✨ go✨ know✨ say✨ I✨ dey✨ deceive✨ am✨. I✨ go✨ collect✨ curse😭 instead✨ of✨ blessing🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Im✨ mama✨ answer✨, 'Make✨ di✨ curse😭 fall✨ on✨ me✨, my✨ son🫶. Just✨ do✨ wetin✨ I✨ talk✨ and✨ bring✨ di✨ goats✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Jacob✨ bring✨ di✨ goats✨, and✨ Rebekah✨ cook✨ di✨ meal✨ wey✨ Isaac✨ love❤️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "She✨ take✨ Esau✨ best✨ clothes✨ wey✨ dey✨ for✨ her✨ house✨ and✨ dress✨ Jacob✨, her✨ younger✨ son🫶, with✨ dem✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "She✨ cover✨ Jacob✨ hands✨ and✨ smooth✨ neck✨ with✨ di✨ young✨ goats✨ skins✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Den✨ she✨ put✨ di✨ food✨ and✨ bread✨ wey✨ she✨ prepare✨ for✨ Jacob✨ hands✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Jacob✨ go✨ meet✨ Isaac✨: 'Papa🫶?' Isaac✨ answer✨, 'I✨ dey✨ here✨. Which✨ of✨ my✨ sons🫶 be✨ you✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Jacob✨ lie✨: 'Na✨ me✨ be✨ Esau✨, your✨ firstborn✨. I✨ do✨ wetin✨ you✨ ask✨. Sit✨ up✨ chop✨ dis✨ hunted✨ meat✨ so✨ you✨ fit✨ bless🙏 me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Isaac✨ ask✨, 'How✨ you✨ find✨ am✨ so✨ quick✨, my✨ son🫶?' Jacob✨ answer✨, 'Di✨ LORD🙏 your✨ God🙏 bring✨ am✨ come✨ meet✨ me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Isaac✨ say✨, 'Come✨ near✨, my✨ son🫶. Make✨ I✨ touch✨ you✨ see👀 whether✨ you✨ truly✨ be✨ Esau✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Jacob✨ come✨ near✨. Isaac✨ touch✨ am✨ and✨ say✨, 'Di✨ voice✨ sound✨ like✨ Jacob✨ own✨, but✨ di✨ hands✨ feel✨ like✨ Esau✨ own✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Isaac✨ no✨ recognize✨ am✨ because✨ Jacob✨ hands✨ feel✨ hairy✨ like✨ Esau✨ hands✨. So✨ Isaac✨ bless🙏 am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Isaac✨ ask✨ again✨, 'You✨ truly✨ be✨ my✨ son🫶 Esau✨?' Jacob✨ answer✨, 'Na✨ me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Isaac✨ say✨, 'Bring✨ di✨ hunted✨ meat✨ make✨ I✨ eat✨, den✨ I✨ go✨ bless🙏 you✨.' Jacob✨ serve✨ am✨; Isaac✨ eat✨. Jacob✨ bring✨ wine✨ too✨, and✨ Isaac✨ drink✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Den✨ Isaac✨ tell✨ am✨, 'Come✨ near✨ kiss✨ me✨, my✨ son🫶.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Jacob✨ kiss✨ am✨. Isaac✨ smell✨ Esau✨ clothes✨ and✨ bless🙏 am✨: 'See👀, my✨ son🫶 smell✨ like✨ field🌍 wey✨ di✨ LORD🙏 don✨ bless🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Make✨ God🙏 give✨ you✨ dew✨ from✨ heaven🌍, rich✨ soil✨, and✨ plenty💯 grain✨ and✨ wine✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Make✨ peoples✨ serve✨ you✨ and✨ nations✨ bow✨ before✨ you✨. Rule✨ your✨ brothers🫶; make✨ your✨ mama✨ sons🫶 bow✨ before✨ you✨. Anyone✨ wey✨ curse😭 you✨, make✨ curse😭 catch✨ am✨; anyone✨ wey✨ bless🙏 you✨, make✨ blessing🙏 follow✨ am✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Isaac✨ just✨ finish✨ to✨ bless🙏 Jacob✨, and✨ Jacob✨ just✨ step✨ away✨, when✨ Esau✨ come✨ back✨ from✨ im✨ hunt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Esau✨ cook✨ tasty✨ food✨ bring✨ am✨ to✨ Isaac✨: 'Papa🫶, sit✨ up✨ eat✨ di✨ hunted✨ meat✨ wey✨ I✨ bring✨, den✨ bless🙏 me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Isaac✨ ask✨, 'Who✨ be✨ you✨?' Esau✨ answer✨, 'Your✨ son🫶, your✨ firstborn✨ Esau✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "Isaac✨ shake✨ with✨ fear😭. 'Den✨ who✨ bring✨ me✨ hunted✨ meat✨? I✨ eat✨ am✨ before✨ you✨ come✨ and✨ bless🙏 am✨. Yes✨, e✨ go✨ remain✨ blessed🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Esau✨ hear✨ dis✨ and✨ cry😭 bitter✨ cry😭: 'Bless🙏 me✨ too✨, Papa🫶! Abeg✨ bless🙏 me✨ too✨!'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "Isaac✨ say✨, 'Your✨ brother🫶 use✨ deceit✨ take✨ your✨ blessing🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "Esau✨ talk✨, 'No✨ wonder✨ dem✨ name✨ am✨ Jacob✨. E✨ don✨ push✨ me✨ aside✨ two✨ times✨: first✨ e✨ take✨ my✨ birthright✨, now✨ e✨ take✨ my✨ blessing🙏. You✨ no✨ get✨ any✨ blessing🙏 left✨ for✨ me✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "Isaac✨ answer✨, 'I✨ make✨ am✨ your✨ ruler✨ and✨ give✨ im✨ brothers🫶 to✨ am✨ as✨ servants✨. I✨ promise🙏 am✨ grain✨ and✨ wine✨. Wetin✨ I✨ still✨ fit✨ do✨ for✨ you✨, my✨ son🫶?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "Esau✨ cry😭, 'Papa🫶, you✨ get✨ only✨ one✨ blessing🙏? Abeg✨ bless🙏 me✨ too✨.' Den✨ e✨ weep😭 loud✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 39,
+      "text": "Isaac✨ answer✨, 'Your✨ home✨ go✨ get✨ rich✨ earth🌍 and✨ dew✨ from✨ heaven🌍 above✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 40,
+      "text": "You✨ go✨ live✨ by✨ your✨ sword✨ and✨ serve✨ your✨ brother🫶. But✨ when✨ you✨ gain✨ power💯, you✨ go✨ break✨ im✨ yoke✨ comot✨ from✨ your✨ neck✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 41,
+      "text": "Esau✨ hate✨ Jacob✨ because✨ Isaac✨ bless🙏 am✨. E✨ think✨, 'Papa🫶 go✨ die😭 soon✨, and✨ after✨ we✨ mourn✨ am✨ I✨ go✨ kill😭 Jacob✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 42,
+      "text": "Rebekah✨ hear✨ wetin✨ her✨ elder✨ son🫶 don✨ talk✨. She✨ call✨ Jacob✨, her✨ younger✨ son🫶: 'Your✨ brother🫶 Esau✨ dey✨ comfort✨ himself✨ with✨ plan✨ to✨ kill😭 you✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 43,
+      "text": "Listen✨ to✨ me✨, my✨ son🫶. Stand✨ up✨ run✨ go✨ meet✨ my✨ brother🫶 Laban✨ for✨ Haran✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 44,
+      "text": "Stay✨ with✨ am✨ few✨ days✨, until✨ Esau✨ anger✨ cool✨ down✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 45,
+      "text": "When✨ e✨ no✨ vex✨ again✨ and✨ e✨ forget✨ wetin✨ you✨ do✨ am✨, I✨ go✨ send✨ for✨ you✨. Why✨ I✨ go✨ lose✨ both✨ my✨ sons🫶 for✨ one✨ day✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 46,
+      "text": "Den✨ Rebekah✨ tell✨ Isaac✨, 'Dese✨ Hittite✨ women✨ don✨ make✨ life✨ tire✨ me✨. If✨ Jacob✨ marry✨ one✨ of✨ di✨ Hittite✨ women✨ from✨ dis✨ land🌍, wetin✨ life✨ go✨ mean✨ for✨ me✨ again✨?'",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

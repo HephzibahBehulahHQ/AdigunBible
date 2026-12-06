@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 27,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "ea4877c116499770664493b49d8d55c883bbb28efc55dbe4bd7a9be504765082",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify identity deception, food/wine, both blessings, Esau’s grief and threat, Rebekah’s commands and Hittite complaint, voice, emoji context, and rendering.",
+    "Verse 39 dwelling/fatness/dew is interpretively difficult; check original language before approval."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Isaac✨ had✨ grown✨ old✨ and✨ could✨ barely✨ see👀. He✨ called✨ Esau✨, his✨ older✨ son🫶: 'My✨ son🫶.' Esau✨ answered✨, 'Here✨ I✨ am✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Isaac✨ said✨, 'I✨ am✨ old✨ now✨. I✨ do✨ not✨ know✨ when✨ I✨ will✨ die😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Take✨ your✨ quiver✨ and✨ bow✨, go✨ out✨ into✨ the✨ field🌍, and✨ hunt✨ some✨ game✨ for✨ me✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Cook✨ the✨ kind✨ of✨ meal✨ I✨ love❤️ and✨ bring✨ it✨ to✨ me✨. After✨ I✨ eat✨, I✨ want✨ to✨ bless🙏 you✨ before✨ I✨ die😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Rebekah✨ heard✨ Isaac✨ speaking✨ to✨ Esau✨. Esau✨ went✨ out✨ to✨ hunt✨ the✨ game✨ his✨ father🫶 wanted✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Rebekah✨ told✨ Jacob✨, 'I✨ heard✨ your✨ father🫶 tell✨ your✨ brother🫶 Esau✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Bring✨ me✨ hunted✨ meat✨ and✨ cook✨ me✨ a✨ good✨ meal✨. I✨ will✨ eat✨ and✨ bless🙏 you✨ before✨ the✨ LORD🙏 before✨ I✨ die😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Now✨ listen✨ to✨ me✨, my✨ son🫶. Do✨ exactly✨ what✨ I✨ tell✨ you✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Go✨ to✨ the✨ flock✨ and✨ bring✨ me✨ two✨ good✨ young✨ goats✨. I✨ will✨ cook✨ them✨ the✨ way✨ your✨ father🫶 likes✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Then✨ take✨ the✨ meal✨ to✨ him✨. He✨ will✨ eat✨ and✨ bless🙏 you✨ before✨ his✨ death😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Jacob✨ answered✨ Rebekah✨, 'Esau✨ is✨ covered✨ with✨ hair✨, but✨ my✨ skin✨ is✨ smooth✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "What✨ if✨ Father🫶 touches✨ me✨? He✨ will✨ know✨ I✨ am✨ tricking✨ him✨. Then✨ I✨ will✨ get✨ a✨ curse😭 instead✨ of✨ a✨ blessing🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "His✨ mother🫶 answered✨, 'Let✨ the✨ curse😭 fall✨ on✨ me✨, my✨ son🫶. Just✨ do✨ what✨ I✨ say✨ and✨ bring✨ the✨ goats✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Jacob✨ brought✨ the✨ goats✨, and✨ Rebekah✨ cooked✨ the✨ meal✨ Isaac✨ loved❤️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "She✨ took✨ Esau's✨ finest✨ clothes✨ from✨ her✨ house✨ and✨ dressed✨ Jacob✨, her✨ younger✨ son🫶, in✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "She✨ covered✨ Jacob's✨ hands✨ and✨ his✨ smooth✨ neck✨ with✨ the✨ skins✨ of✨ the✨ young✨ goats✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Then✨ she✨ put✨ the✨ meal✨ and✨ the✨ bread✨ she✨ had✨ prepared✨ into✨ Jacob's✨ hands✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Jacob✨ came✨ to✨ Isaac✨: 'Father🫶?' Isaac✨ answered✨, 'Here✨ I✨ am✨. Which✨ son🫶 are✨ you✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Jacob✨ lied✨: 'I✨ am✨ Esau✨, your✨ firstborn✨. I✨ did✨ what✨ you✨ asked✨. Sit✨ up✨ and✨ eat✨ this✨ game✨ so✨ you✨ can✨ bless🙏 me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Isaac✨ asked✨, 'How✨ did✨ you✨ find✨ it✨ so✨ quickly✨, my✨ son🫶?' Jacob✨ answered✨, 'The✨ LORD🙏 your✨ God🙏 brought✨ it✨ right✨ to✨ me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Isaac✨ said✨, 'Come✨ close✨, my✨ son🫶. Let✨ me✨ feel✨ you✨ and✨ see👀 whether✨ you✨ really✨ are✨ Esau✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Jacob✨ stepped✨ closer✨. Isaac✨ felt✨ him✨ and✨ said✨, 'That✨ voice✨ sounds✨ like✨ Jacob✨, but✨ those✨ hands✨ feel✨ like✨ Esau's✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Isaac✨ could✨ not✨ tell✨ who✨ he✨ was✨ because✨ Jacob's✨ hands✨ felt✨ as✨ hairy✨ as✨ Esau's✨. So✨ Isaac✨ blessed🙏 him✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Isaac✨ asked✨ again✨, 'Are✨ you✨ really✨ my✨ son🫶 Esau✨?' Jacob✨ said✨, 'I✨ am✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Isaac✨ said✨, 'Bring✨ me✨ the✨ game✨ to✨ eat✨, and✨ then✨ I✨ will✨ bless🙏 you✨.' Jacob✨ served✨ it✨, and✨ Isaac✨ ate✨. Jacob✨ also✨ brought✨ wine✨, and✨ Isaac✨ drank✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Then✨ Isaac✨ told✨ him✨, 'Come✨ close✨ and✨ kiss✨ me✨, my✨ son🫶.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Jacob✨ kissed✨ him✨. Isaac✨ smelled✨ Esau's✨ clothes✨ and✨ blessed🙏 him✨: 'See👀, my✨ son🫶 smells✨ like✨ a✨ field🌍 the✨ LORD🙏 has✨ blessed🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "May✨ God🙏 give✨ you✨ heaven's🌍 dew✨, rich✨ soil✨, and✨ plenty💯 of✨ grain✨ and✨ wine✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "May✨ peoples✨ serve✨ you✨ and✨ nations✨ bow✨ to✨ you✨. Rule✨ over✨ your✨ brothers🫶; may✨ your✨ mother's🫶 sons🫶 bow✨ before✨ you✨. Whoever✨ curses😭 you✨ be✨ cursed😭, and✨ whoever✨ blesses🙏 you✨ be✨ blessed🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Isaac✨ had✨ barely✨ finished✨ blessing🙏 Jacob✨, and✨ Jacob✨ had✨ barely✨ left✨, when✨ Esau✨ came✨ back✨ from✨ the✨ hunt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Esau✨ cooked✨ a✨ good✨ meal✨ and✨ brought✨ it✨ to✨ Isaac✨: 'Father🫶, sit✨ up✨ and✨ eat✨ the✨ game✨ I✨ brought✨, then✨ bless🙏 me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Isaac✨ asked✨, 'Who✨ are✨ you✨?' Esau✨ answered✨, 'Your✨ son🫶, your✨ firstborn✨ Esau✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "Isaac✨ shook✨ badly✨. 'Then✨ who✨ brought✨ me✨ game✨? I✨ ate✨ it✨ before✨ you✨ came✨ and✨ blessed🙏 him✨. Yes✨, he✨ will✨ remain✨ blessed🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Esau✨ heard✨ that✨ and✨ let✨ out✨ a✨ bitter✨ cry😭. 'Bless🙏 me✨ too✨, Father🫶! Please✨, bless🙏 me✨ too✨!'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "Isaac✨ said✨, 'Your✨ brother🫶 came✨ by✨ deception✨ and✨ took✨ your✨ blessing🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "Esau✨ said✨, 'No✨ wonder✨ his✨ name✨ is✨ Jacob✨. He✨ has✨ pushed✨ me✨ aside✨ twice✨: first✨ he✨ took✨ my✨ birthright✨, and✨ now✨ my✨ blessing🙏. Do✨ you✨ have✨ no✨ blessing🙏 left✨ for✨ me✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "Isaac✨ answered✨, 'I✨ made✨ him✨ your✨ ruler✨ and✨ gave✨ him✨ his✨ brothers🫶 as✨ servants✨. I✨ promised🙏 him✨ grain✨ and✨ wine✨. What✨ can✨ I✨ still✨ do✨ for✨ you✨, my✨ son🫶?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "Esau✨ cried✨, 'Father🫶, do✨ you✨ have✨ only✨ one✨ blessing🙏? Please✨ bless🙏 me✨ too✨.' Then✨ he✨ broke✨ down✨ and✨ wept✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 39,
+      "text": "Isaac✨ answered✨ him✨, 'Your✨ home✨ will✨ have✨ the✨ richness✨ of✨ the✨ earth🌍 and✨ dew✨ from✨ heaven🌍 above✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 40,
+      "text": "You✨ will✨ live✨ by✨ your✨ sword✨ and✨ serve✨ your✨ brother🫶. But✨ when✨ you✨ gain✨ the✨ upper✨ hand✨, you✨ will✨ break✨ his✨ yoke✨ off✨ your✨ neck✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 41,
+      "text": "Esau✨ hated✨ Jacob✨ because✨ Isaac✨ had✨ blessed🙏 him✨. He✨ thought✨, 'Father🫶 will✨ die😭 soon✨, and✨ after✨ we✨ mourn✨ him✨, I✨ will✨ kill😭 Jacob✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 42,
+      "text": "Rebekah✨ heard✨ what✨ her✨ older✨ son🫶 had✨ said✨. She✨ called✨ her✨ younger✨ son🫶 Jacob✨: 'Your✨ brother🫶 Esau✨ is✨ comforting✨ himself✨ with✨ a✨ plan✨ to✨ kill😭 you✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 43,
+      "text": "Listen✨ to✨ me✨, my✨ son🫶. Get✨ up✨ and✨ flee✨ to✨ my✨ brother🫶 Laban✨ in✨ Haran✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 44,
+      "text": "Stay✨ with✨ him✨ for✨ a✨ few✨ days✨, until✨ Esau's✨ fury✨ fades✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 45,
+      "text": "When✨ he✨ is✨ no✨ longer✨ angry✨ and✨ forgets✨ what✨ you✨ did✨, I✨ will✨ send✨ for✨ you✨. Why✨ should✨ I✨ lose✨ both✨ my✨ sons🫶 in✨ one✨ day✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 46,
+      "text": "Then✨ Rebekah✨ told✨ Isaac✨, 'The✨ women✨ of✨ Heth✨ have✨ made✨ my✨ life✨ miserable✨. If✨ Jacob✨ marries✨ one✨ of✨ these✨ Hittite✨ women✨ from✨ this✨ land🌍, what✨ is✨ left✨ for✨ me✨ to✨ live✨ for✨?'",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
