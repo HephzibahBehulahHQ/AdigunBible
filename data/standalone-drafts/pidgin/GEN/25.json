@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 25,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "86090390360ec9839d4560d08dc9b67a90a1299de882aef89d0a650efc8745c0",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify every family name, Abraham/Ishmael/Isaac ages, burial, twelve princes, territory, the twins’ prophecy and birth, birthright exchange, voice, emoji context, and rendering.",
+    "Verse 27 plain/quiet characterization and verse 18 Ishmael family territory require meaning review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Abraham✨ marry✨ another✨ wife🫶. Her✨ name✨ na✨ Keturah✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "She✨ born🫶 Zimran✨, Jokshan✨, Medan✨, Midian✨, Ishbak✨, and✨ Shuah✨ for✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Jokshan✨ become✨ papa🫶 of✨ Sheba✨ and✨ Dedan✨. Dedan✨ sons🫶 na✨ Asshurim✨, Letushim✨, and✨ Leummim✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Midian✨ sons🫶 na✨ Ephah✨, Epher✨, Hanoch✨, Abidah✨, and✨ Eldaah✨. All✨ dese✨ people✨ come✨ from✨ Keturah✨ family🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Abraham✨ give✨ Isaac✨ everything💯 wey✨ e✨ own✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "While✨ Abraham✨ still✨ dey✨ alive✨, e✨ give✨ gifts✨ to✨ di✨ sons🫶 of✨ im✨ concubines✨. Den✨ e✨ send✨ dem✨ go✨ east✨, away✨ from✨ Isaac✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Abraham✨ live✨ reach✨ one✨ hundred✨ and✨ seventy-five✨ years✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "E✨ die😭 for✨ good✨ old✨ age✨, with✨ plenty💯 years✨ behind✨ am✨, and✨ join✨ im✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Im✨ sons🫶 Isaac✨ and✨ Ishmael✨ bury✨ am✨ for✨ Machpelah✨ cave✨, inside✨ Ephron✨ field🌍 near✨ Mamre✨. Ephron✨ na✨ Zohar✨ di✨ Hittite✨ son🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Abraham✨ don✨ buy✨ dat✨ field🌍 from✨ di✨ people✨ of✨ Heth✨. Dem✨ bury✨ am✨ there✨ beside✨ Sarah✨ im✨ wife🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "After✨ Abraham✨ die😭, God🙏 bless🙏 Isaac✨. Isaac✨ live✨ near✨ Lahairoi✨ well✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Dis✨ na✨ Ishmael✨ family🫶 line✨: Abraham✨ son🫶 wey✨ Hagar✨ di✨ Egyptian✨, Sarah✨ servant✨, born🫶 for✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Ishmael✨ sons🫶 by✨ birth🫶 order✨ na✨ Nebajoth✨ first✨, den✨ Kedar✨, Adbeel✨, and✨ Mibsam✨;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "after✨ dem✨ na✨ Mishma✨, Dumah✨, and✨ Massa✨;",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Di✨ last✨ five✨ names✨ for✨ di✨ list✨ na✨ Hadar✨, Tema✨, Jetur✨, Naphish✨, and✨ Kedemah✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Na✨ dese✨ names✨ belong✨ to✨ Ishmael✨ twelve✨ sons🫶. Each✨ one✨ become✨ prince✨ for✨ im✨ people✨, and✨ their✨ towns✨ and✨ strongholds💯 bear✨ their✨ names✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Ishmael✨ live✨ reach✨ one✨ hundred✨ and✨ thirty-seven✨ years✨. Den✨ e✨ die😭 and✨ join✨ im✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Im✨ descendants✨ live✨ from✨ Havilah✨ reach✨ Shur✨, near✨ Egypt✨ as✨ you✨ dey✨ go✨ toward✨ Assyria✨. Ishmael✨ die😭 among✨ im✨ brothers🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Now✨ na✨ Isaac✨ family🫶 line✨, Abraham✨ son🫶. Abraham✨ na✨ Isaac✨ papa🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Isaac✨ don✨ reach✨ forty✨ years✨ when✨ e✨ marry✨ Rebekah✨. She✨ be✨ Bethuel✨ di✨ Syrian✨ daughter🫶 from✨ Padanaram✨ and✨ Laban✨ di✨ Syrian✨ sister🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Rebekah✨ no✨ fit✨ get✨ pikin🫶, so✨ Isaac✨ beg✨ di✨ LORD🙏 for✨ her✨. Di✨ LORD🙏 answer✨ am✨, and✨ she✨ get✨ belle✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Di✨ children🫶 dey✨ struggle✨ inside✨ her✨. Rebekah✨ ask✨, 'Why✨ dis✨ thing✨ dey✨ happen✨ to✨ me✨?' Den✨ she✨ go✨ ask✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Di✨ LORD🙏 tell✨ her✨, 'Two✨ nations✨ dey✨ inside✨ your✨ womb✨. Two✨ peoples✨ go✨ come✨ from✨ you✨ and✨ separate✨. One✨ go✨ stronger💯 than✨ di✨ other✨, and✨ di✨ older✨ go✨ serve✨ di✨ younger✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "When✨ time✨ reach✨ for✨ her✨ to✨ born🫶, she✨ carry✨ twins✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Di✨ first✨ boy✨ come✨ out✨ red✨, with✨ hair✨ cover✨ im✨ body✨ like✨ cloth✨. Dem✨ name✨ am✨ Esau✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Im✨ brother🫶 come✨ out✨ next✨, hold✨ Esau✨ heel✨. Dem✨ name✨ am✨ Jacob✨. Isaac✨ don✨ reach✨ sixty✨ years✨ when✨ Rebekah✨ born🫶 dem✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Di✨ boys✨ grow✨. Esau✨ become✨ skilled✨ hunter✨ wey✨ dey✨ live✨ for✨ field🌍; Jacob✨ na✨ quiet✨ man✨ wey✨ dey✨ stay✨ for✨ tents✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Isaac✨ love❤️ Esau✨ because✨ e✨ enjoy✨ di✨ meat✨ wey✨ Esau✨ hunt✨. Rebekah✨ love❤️ Jacob✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "One✨ day✨ Jacob✨ dey✨ cook✨ stew✨ when✨ Esau✨ return✨ from✨ field🌍, weak✨ and✨ tired✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Esau✨ beg✨ Jacob✨, 'Give✨ me✨ some✨ of✨ dat✨ red✨ stew✨ make✨ I✨ eat✨; I✨ don✨ tire✨.' Na✨ why✨ dem✨ call✨ am✨ Edom✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Jacob✨ answer✨, 'Sell✨ me✨ your✨ birthright✨ today✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Esau✨ talk✨, 'I✨ dey✨ about✨ to✨ die😭. Wetin✨ birthright✨ go✨ do✨ for✨ me✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "Jacob✨ say✨, 'Swear✨ am✨ to✨ me✨ today✨.' Esau✨ swear✨ and✨ sell✨ im✨ birthright✨ to✨ Jacob✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Jacob✨ give✨ Esau✨ bread✨ and✨ lentil✨ stew✨. Esau✨ eat✨, drink✨, stand✨ up✨, waka✨ comot✨. Na✨ so✨ e✨ treat✨ im✨ birthright✨ as✨ nothing✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
