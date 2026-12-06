@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 27,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "1a0c11d0c8c058322206db6ba194f91806376e12a300283aae8f0093120c7243",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Verify altar dimensions, horns, bronze vessels, grate/ledge position, courtyard side measurements and furnishings, lamp oil, and Aaron’s family tending the lamp against reliable source witnesses.",
+    "Exodus 27:5 altar ledge/grate location, 27:10 pillar bands, 27:18 courtyard height, and 27:20 oil preparation need original-language and architectural review.",
+    "Check Pidgin idiom, original Gen Z voice without adding claims, emoji context, complete meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Make✨ dem✨ build✨ altar🙏 from✨ acacia✨ wood✨, five✨ cubits✨ long✨ and✨ five✨ cubits✨ wide✨, like✨ square✨. E✨ go✨ stand✨ three✨ cubits✨ high✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Make✨ dem✨ shape✨ one✨ horn✨ for✨ each✨ of✨ the✨ four✨ corners✨, joined✨ with✨ altar🙏 as✨ one✨ piece✨; after✨ that✨, cover✨ am✨ with✨ bronze✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Make✨ ash✨ pans✨, shovels✨, bowls✨, meat✨ forks✨, and✨ firepans🔥 for✨ am✨. Every💯 altar🙏 tool✨ must✨ be✨ bronze✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Make✨ dem✨ weave✨ bronze✨ grating✨ for✨ the✨ altar🙏 and✨ fix✨ four✨ bronze✨ rings✨ for✨ its✨ four✨ corners✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Make✨ dem✨ put✨ that✨ grating✨ under✨ the✨ ledge✨ around✨ the✨ altar🙏, so✨ e✨ go✨ reach✨ halfway✨ up✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "For✨ altar🙏 carrying✨ poles✨, make✨ dem✨ cut✨ acacia✨ wood✨ and✨ cover✨ the✨ poles✨ with✨ bronze✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Pass✨ the✨ poles✨ through✨ the✨ rings✨, one✨ pole✨ for✨ each✨ side✨, so✨ dem✨ fit✨ carry✨ the✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Make✨ the✨ altar🙏 hollow✨, with✨ planks✨. Build✨ am✨ just✨ like✨ the✨ plan✨ wey✨ I✨ show✨ you✨ on✨ the✨ mountain🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Make✨ courtyard✨ for✨ the✨ tabernacle✨. For✨ its✨ south✨ side✨, hang✨ fine✨ twisted✨ linen✨ curtains✨ wey✨ go✨ run✨ one✨ hundred✨ cubits✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "For✨ that✨ side✨, na✨ twenty✨ pillars✨ with✨ twenty✨ bronze✨ bases✨ go✨ stand✨. Make✨ their✨ hooks✨ and✨ bands✨ from✨ silver✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Do✨ north✨ side✨ same✨ way✨: curtains✨ go✨ stretch✨ one✨ hundred✨ cubits✨, twenty✨ pillars✨ go✨ stand✨ with✨ twenty✨ bronze✨ bases✨; use✨ silver✨ hooks✨ and✨ bands✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "For✨ west✨ end✨, make✨ dem✨ hang✨ curtains✨ wey✨ stretch✨ fifty✨ cubits✨ across✨; ten✨ pillars✨ and✨ ten✨ bases✨ go✨ hold✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "The✨ courtyard✨ east✨ end✨ sef✨ go✨ be✨ fifty✨ cubits✨ across✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "For✨ one✨ side✨ of✨ the✨ entrance✨, make✨ curtains✨ wey✨ be✨ fifteen✨ cubits✨, with✨ three✨ pillars✨ and✨ three✨ bases✨ to✨ hold✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Other✨ side✨ go✨ get✨ same✨: fifteen✨ cubits✨ of✨ curtains✨, three✨ pillars✨, and✨ three✨ bases✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "At✨ courtyard✨ entrance✨, hang✨ one✨ embroidered✨ curtain✨ twenty✨ cubits✨ wide✨. Sew✨ am✨ with✨ blue✨, purple✨, and✨ red✨ thread✨ plus✨ fine✨ twisted✨ linen✨. Four✨ pillars✨ and✨ four✨ bases✨ go✨ hold✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "For✨ every💯 pillar✨ wey✨ stand✨ round✨ the✨ courtyard✨, make✨ silver✨ bands✨ and✨ hooks✨; use✨ bronze✨ bases✨ to✨ hold✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Courtyard✨ go✨ stretch✨ one✨ hundred✨ cubits✨ long✨, fifty✨ across✨ all✨ round✨, five✨ cubits✨ high✨. Curtains✨ na✨ fine✨ twisted✨ linen✨, bases✨ na✨ bronze✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Every💯 tool✨ wey✨ dem✨ use✨ for✨ the✨ tabernacle✨, plus✨ every💯 tent✨ peg✨ for✨ am✨ and✨ for✨ the✨ courtyard✨, must✨ be✨ bronze✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Tell✨ Israel✨ people✨ make✨ dem✨ bring✨ you✨ pure✨ olive✨ oil✨ pressed✨ for✨ the✨ light🔥, so✨ the✨ lamp✨ go✨ keep✨ burning🔥.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "For✨ the✨ meeting✨ tent✨, outside✨ the✨ veil✨ wey✨ stand✨ before✨ the✨ testimony✨, Aaron✨ and✨ im✨ sons🫶 go✨ tend✨ the✨ lamp✨ before✨ the✨ LORD🙏 from✨ evening✨ reach✨ morning✨. Israel✨ must✨ keep✨ this✨ rule✨ for✨ all✨ generations✨ to✨ come✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
