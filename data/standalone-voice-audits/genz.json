@@ -27,7 +27,7 @@
     "formalSourceRecall": 0.978
   },
   "threshold": 0,
-  "draftVerses": 361,
+  "draftVerses": 382,
   "formalLikeFlags": [
     {
       "book": "GEN",
@@ -56,6 +56,20 @@
       "verse": 10,
       "score": -0.0123,
       "draftSha256": "de36c570b106d91c4132baa6ab15932ccd5404816b288ceab6fbc842c6e3ca4d"
+    },
+    {
+      "book": "GEN",
+      "chapter": 15,
+      "verse": 6,
+      "score": -0.1159,
+      "draftSha256": "8f8905592ce4c906ff13a245a62934576920dd27bdfe1e0573c27c435e024727"
+    },
+    {
+      "book": "GEN",
+      "chapter": 15,
+      "verse": 21,
+      "score": -0.1061,
+      "draftSha256": "0457d8ec87e1fd1c78d51efd81c9a9755b2acce4bc547e724cdae2bce1169fd3"
     },
     {
       "book": "GEN",
