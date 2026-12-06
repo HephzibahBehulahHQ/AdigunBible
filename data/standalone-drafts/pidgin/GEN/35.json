@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 35,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "b1449b1ffe4bd1de7c3207c6bd84182d5c2a40858527f6683ba3b47a70ccf722",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify command to leave for Bethel, removal and burial of gods/earrings, Deborah’s death, Israel naming and covenant, Rachel’s death and burial, Reuben/Bilhah, all twelve sons, Isaac’s age and burial, Pidgin idiom, emoji context, and rendering.",
+    "Verse 8 Allonbachuth location/name, verse 18 Benoni/Benjamin meanings, and verse 26 Padanaram birth-location summary need source/original-language review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "God🙏 tell✨ Jacob✨, \"Get✨ up✨, go✨ Bethel✨ and✨ live✨ there✨. Build✨ altar🙏 for✨ di✨ God🙏 wey✨ appear✨ to✨ you✨ when✨ you✨ run✨ from✨ your✨ brother🫶 Esau✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Jacob✨ tell✨ everybody💯 for✨ him✨ house✨ and✨ all✨ wey✨ dey✨ with✨ am✨, \"Remove✨ di✨ foreign✨ gods🙏 among✨ una✨. Clean✨ una✨ selves✨ and✨ change✨ una✨ clothes✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "\"Make✨ we✨ get✨ up✨ go✨ Bethel✨. I✨ go✨ build✨ altar🙏 there✨ for✨ di✨ God🙏 wey✨ answer✨ me✨ when✨ trouble😭 catch✨ me✨ and✨ stay✨ with✨ me✨ for✨ my✨ journey✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Dem✨ hand✨ Jacob✨ all✨ dia✨ foreign✨ gods🙏 and✨ di✨ earrings✨ wey✨ dem✨ dey✨ wear✨. E✨ hide✨ everything💯 under✨ di✨ oak✨ tree✨ near✨ Shechem✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "As✨ dem✨ travel✨, God🙏 put✨ fear😭 for✨ di✨ nearby✨ cities✨. Nobody✨ pursue✨ Jacob✨ sons🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Jacob✨ and✨ all✨ him✨ people✨ reach✨ Luz✨ for✨ Canaan✨, di✨ place✨ dem✨ dey✨ call✨ Bethel✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "E✨ build✨ altar🙏 there✨ and✨ name✨ di✨ place✨ Elbethel✨, because✨ God🙏 appear✨ to✨ am✨ there✨ when✨ e✨ run✨ from✨ him✨ brother🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Deborah✨, Rebekah✨ nurse✨, die😭. Dem✨ bury✨ her✨ under✨ an✨ oak✨ below✨ Bethel✨ and✨ name✨ di✨ tree✨ Allonbachuth✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "After✨ Jacob✨ return✨ from✨ Padanaram✨, God🙏 appear✨ to✨ am✨ again✨ and✨ bless🙏 am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "God🙏 tell✨ am✨, \"Your✨ name✨ na✨ Jacob✨, but✨ people✨ no✨ go✨ call✨ you✨ Jacob✨ again✨. Your✨ name✨ go✨ be✨ Israel✨.\" God🙏 name✨ am✨ Israel✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "God🙏 tell✨ am✨, \"I✨ be✨ God🙏 Almighty✨. Bear✨ pikin🫶 and✨ multiply✨. A✨ nation✨ and✨ many✨ nations✨ go✨ come✨ from✨ you✨; kings✨ go✨ come✨ from✨ your✨ descendants✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "\"Di✨ land🌍 wey✨ I✨ give✨ Abraham✨ and✨ Isaac✨, I✨ go✨ give✨ you✨ and✨ your✨ descendants✨ after✨ you✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Then✨ God🙏 rise✨ away✨ from✨ Jacob✨ for✨ di✨ place✨ where✨ E✨ talk✨ with✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Jacob✨ stand✨ stone✨ pillar✨ for✨ di✨ place✨ where✨ God🙏 talk✨ with✨ am✨. E✨ pour✨ drink✨ offering✨ and✨ oil✨ on✨ top✨ di✨ pillar✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Jacob✨ name✨ di✨ place✨ where✨ God🙏 talk✨ with✨ am✨ Bethel✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Dem✨ leave✨ Bethel✨. When✨ dem✨ still✨ dey✨ some✨ distance✨ from✨ Ephrath✨, Rachel✨ labour✨ start🔥, and✨ di✨ delivery✨ hard✨ well✨ well✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "As✨ she✨ dey✨ struggle✨ to✨ give✨ birth🫶, di✨ midwife✨ tell✨ her✨, \"No✨ fear😭. You✨ go✨ get✨ dis✨ son🫶 too✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "As✨ Rachel✨ dey✨ die😭, she✨ name✨ di✨ boy✨ Benoni✨. But✨ him✨ papa🫶 Jacob✨ call✨ am✨ Benjamin✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Rachel✨ die😭, and✨ dem✨ bury✨ her✨ for✨ di✨ road✨ to✨ Ephrath✨, wey✨ be✨ Bethlehem✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Jacob✨ set✨ stone✨ pillar✨ on✨ her✨ grave✨. Na✨ Rachel✨ grave✨ pillar✨ people✨ still✨ know✨ to✨ dis✨ day✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Israel✨ continue✨ him✨ journey✨ and✨ pitch✨ him✨ tent✨ beyond✨ di✨ tower✨ of✨ Edar✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "While✨ Israel✨ live✨ for✨ dat✨ land🌍, Reuben✨ sleep✨ with✨ Bilhah✨, him✨ papa🫶 concubine✨. Israel✨ hear✨ wetin✨ happen✨. Jacob✨ get✨ twelve✨ sons🫶:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Leah✨ sons🫶 na✨ Reuben✨, Jacob✨ firstborn✨, then✨ Simeon✨, Levi✨, Judah✨, Issachar✨, and✨ Zebulun✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Rachel✨ sons🫶 na✨ Joseph✨ and✨ Benjamin✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Bilhah✨, Rachel✨ maid✨, born🫶 Dan✨ and✨ Naphtali✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Zilpah✨, Leah✨ maid✨, born🫶 Gad✨ and✨ Asher✨. Na✨ dese✨ be✨ Jacob✨ sons🫶 wey✨ dem✨ born🫶 for✨ am✨ for✨ Padanaram✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Jacob✨ reach✨ him✨ papa🫶 Isaac✨ for✨ Mamre✨ near✨ di✨ city🌍 of✨ Arba✨, wey✨ be✨ Hebron✨. Abraham✨ and✨ Isaac✨ don✨ live✨ there✨ as✨ strangers✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Isaac✨ own✨ years✨ reach✨ one✨ hundred✨ and✨ eighty✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Isaac✨ die😭 as✨ very✨ old✨ man✨ after✨ long✨ life✨, and✨ e✨ join✨ him✨ ancestors✨. Him✨ two✨ sons🫶 Esau✨ and✨ Jacob✨ bury✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

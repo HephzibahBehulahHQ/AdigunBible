@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 35,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "b1449b1ffe4bd1de7c3207c6bd84182d5c2a40858527f6683ba3b47a70ccf722",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify command to leave for Bethel, removal and burial of gods/earrings, Deborah’s death, Israel naming and covenant, Rachel’s death and burial, Reuben/Bilhah, all twelve sons, Isaac’s age and burial, Gen Z voice, emoji context, and rendering.",
+    "Verse 8 Allonbachuth location/name, verse 18 Benoni/Benjamin meanings, and verse 26 Padanaram birth-location summary need source/original-language review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "God🙏 told✨ Jacob✨, \"Get✨ up✨, go✨ to✨ Bethel✨, and✨ live✨ there✨. Build✨ an✨ altar🙏 to✨ the✨ God🙏 who✨ appeared✨ to✨ you✨ when✨ you✨ fled✨ from✨ your✨ brother🫶 Esau✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Jacob✨ told✨ everyone💯 in✨ his✨ household✨, \"Get✨ rid✨ of✨ the✨ foreign✨ gods🙏 among✨ you✨. Purify✨ yourselves✨ and✨ change✨ your✨ clothes✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "\"Let's✨ get✨ up✨ and✨ go✨ to✨ Bethel✨. I'll✨ build✨ an✨ altar🙏 there✨ to✨ the✨ God🙏 who✨ answered✨ me✨ when✨ I✨ was✨ in✨ trouble😭 and✨ stayed✨ with✨ me✨ wherever✨ I✨ went✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "They✨ handed✨ Jacob✨ all✨ their✨ foreign✨ gods🙏 and✨ the✨ earrings✨ they✨ were✨ wearing✨. He✨ buried✨ them✨ under✨ the✨ oak✨ near✨ Shechem✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "As✨ they✨ traveled✨, God🙏 struck✨ the✨ surrounding✨ cities✨ with✨ fear😭. No✨ one✨ chased✨ Jacob's✨ sons🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Jacob✨ and✨ everyone💯 with✨ him✨ reached✨ Luz✨ in✨ Canaan✨, the✨ place✨ called✨ Bethel✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "He✨ built✨ an✨ altar🙏 there✨ and✨ named✨ the✨ place✨ Elbethel✨, because✨ God🙏 had✨ appeared✨ to✨ him✨ there✨ when✨ he✨ fled✨ from✨ his✨ brother🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Deborah✨, Rebekah's✨ nurse✨, died😭. They✨ buried✨ her✨ under✨ an✨ oak✨ below✨ Bethel✨ and✨ named✨ the✨ tree✨ Allonbachuth✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "When✨ Jacob✨ had✨ returned✨ from✨ Padanaram✨, God🙏 appeared✨ to✨ him✨ again✨ and✨ blessed🙏 him✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "God🙏 told✨ him✨, \"Your✨ name✨ is✨ Jacob✨, but✨ you✨ will✨ no✨ longer✨ be✨ called✨ Jacob✨. Your✨ name✨ will✨ be✨ Israel✨.\" And✨ God🙏 named✨ him✨ Israel✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "God🙏 said✨, \"I✨ am✨ God🙏 Almighty✨. Have✨ children🫶 and✨ multiply✨. A✨ nation✨, even✨ a✨ group✨ of✨ nations✨, will✨ come✨ from✨ you✨, and✨ kings✨ will✨ come✨ from✨ your✨ descendants✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "\"I✨ will✨ give✨ you✨ the✨ land🌍 I✨ gave✨ Abraham✨ and✨ Isaac✨. I✨ will✨ give✨ that✨ land🌍 to✨ your✨ descendants✨ after✨ you✨ too✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Then✨ God🙏 went✨ up✨ from✨ Jacob✨ at✨ the✨ place✨ where✨ they✨ had✨ spoken✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Jacob✨ raised✨ a✨ stone✨ pillar✨ at✨ the✨ place✨ where✨ God🙏 had✨ spoken✨ to✨ him✨. He✨ poured✨ a✨ drink✨ offering✨ and✨ oil✨ over✨ it✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Jacob✨ named✨ the✨ place✨ where✨ God🙏 had✨ spoken✨ to✨ him✨ Bethel✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "They✨ left✨ Bethel✨. While✨ they✨ were✨ still✨ some✨ distance✨ from✨ Ephrath✨, Rachel✨ went✨ into✨ labor✨, and✨ it✨ was✨ terribly✨ hard✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "During✨ the✨ difficult✨ birth🫶, the✨ midwife✨ told✨ her✨, \"Don't✨ be✨ afraid✨. You✨ will✨ have✨ this✨ son🫶 too✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "As✨ Rachel✨ was✨ dying✨, she✨ named✨ the✨ boy✨ Benoni✨. His✨ father🫶 Jacob✨ named✨ him✨ Benjamin✨ instead✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Rachel✨ died😭 and✨ was✨ buried✨ on✨ the✨ road✨ to✨ Ephrath✨, also✨ called✨ Bethlehem✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Jacob✨ set✨ a✨ stone✨ pillar✨ on✨ her✨ grave✨. That✨ pillar✨ marks✨ Rachel's✨ grave✨ to✨ this✨ day✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Israel✨ kept✨ traveling✨ and✨ pitched✨ his✨ tent✨ beyond✨ the✨ tower✨ of✨ Edar✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "While✨ Israel✨ lived✨ there✨, Reuben✨ slept✨ with✨ Bilhah✨, his✨ father's🫶 concubine✨. Israel✨ heard✨ about✨ it✨. Jacob✨ had✨ twelve✨ sons🫶:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Leah's✨ sons🫶 were✨ Reuben✨, Jacob's✨ firstborn✨, then✨ Simeon✨, Levi✨, Judah✨, Issachar✨, and✨ Zebulun✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Rachel's✨ sons🫶 were✨ Joseph✨ and✨ Benjamin✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Bilhah✨, Rachel's✨ servant✨, had✨ Dan✨ and✨ Naphtali✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Zilpah✨, Leah's✨ servant✨, had✨ Gad✨ and✨ Asher✨. These✨ were✨ Jacob's✨ sons🫶 born🫶 to✨ him✨ in✨ Padanaram✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Jacob✨ reached✨ his✨ father🫶 Isaac✨ at✨ Mamre✨, near✨ the✨ city🌍 of✨ Arba✨, also✨ called✨ Hebron✨. Abraham✨ and✨ Isaac✨ had✨ lived✨ there✨ as✨ outsiders✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Isaac✨ lived✨ one✨ hundred✨ and✨ eighty✨ years✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Isaac✨ died😭 after✨ a✨ long✨ life✨, old✨ and✨ full✨ of✨ days✨, and✨ joined✨ his✨ ancestors✨. His✨ sons🫶 Esau✨ and✨ Jacob✨ buried✨ him✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
