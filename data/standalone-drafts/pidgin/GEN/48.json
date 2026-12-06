@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 48,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "1007ce91a4d89b15780d5fef0abba524dbd54a1ee965a46aa24c99a6dcedd917",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify Joseph’s sons’ adoption, inheritance rule, Rachel’s burial, dim eyesight, intentional hand placement, Joseph’s objection, younger-son priority, blessing wording, Pidgin idiom, emoji context, and rendering.",
+    "Verse 16 Angel/redeemer wording, verse 20 blessing formula, and verse 22 extra portion and sword/bow claim need original-language/source meaning review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "After✨ dis✨, somebody✨ tell✨ Joseph✨ say✨ him✨ papa🫶 dey✨ sick✨. Joseph✨ carry✨ him✨ two✨ sons🫶, Manasseh✨ and✨ Ephraim✨, go✨ see👀 am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Somebody✨ tell✨ Jacob✨, \"Your✨ son🫶 Joseph✨ dey✨ come✨.\" Israel✨ gather✨ him✨ strength✨ and✨ sit✨ up✨ for✨ bed✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Jacob✨ tell✨ Joseph✨, \"God🙏 Almighty✨ appear✨ to✨ me✨ for✨ Luz✨, for✨ Canaan✨, and✨ bless🙏 me✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "\"E✨ tell✨ me✨, 'I✨ go✨ make✨ you✨ fruitful✨, increase✨ your✨ descendants✨, make✨ plenty💯 peoples✨ come✨ from✨ you✨, and✨ give✨ dis✨ land🌍 to✨ your✨ descendants✨ forever💯.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "\"Now✨ Ephraim✨ and✨ Manasseh✨, di✨ two✨ sons🫶 wey✨ you✨ born🫶 for✨ Egypt✨ before✨ I✨ reach✨ here✨, go✨ count✨ as✨ my✨ own✨ sons🫶, just✨ like✨ Reuben✨ and✨ Simeon✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "\"Any✨ other✨ pikin🫶 wey✨ you✨ get✨ after✨ dem✨ go✨ be✨ your✨ own✨. For✨ inheritance✨, dem✨ go✨ carry✨ dia✨ brothers🫶 names✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "\"When✨ I✨ return✨ from✨ Padan✨, Rachel✨ die😭 beside✨ me✨ for✨ Canaan✨, on✨ di✨ road✨ not✨ far✨ from✨ Ephrath✨. I✨ bury✨ her✨ there✨ by✨ di✨ road✨ to✨ Ephrath✨, wey✨ be✨ Bethlehem✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Israel✨ see👀 Joseph✨ sons🫶 and✨ ask✨, \"Who✨ be✨ dese✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Joseph✨ answer✨, \"Na✨ di✨ sons🫶 God🙏 give✨ me✨ for✨ Egypt✨.\" Israel✨ say✨, \"Abeg✨ bring✨ dem✨ close✨ make✨ I✨ bless🙏 dem✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Israel✨ eyes👀 don✨ dim✨ from✨ age✨; e✨ no✨ fit✨ see👀 well✨. Joseph✨ bring✨ di✨ boys✨ close✨, and✨ Israel✨ kiss✨ and✨ embrace✨ dem✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Israel✨ tell✨ Joseph✨, \"I✨ no✨ expect✨ to✨ see👀 your✨ face✨ again✨. Now✨ God🙏 don✨ even✨ show✨ me✨ your✨ pikin🫶 dem✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Joseph✨ bring✨ di✨ boys✨ away✨ from✨ Israel✨ knees✨, den✨ bow✨ with✨ him✨ face✨ reach✨ ground🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Joseph✨ hold✨ Ephraim✨ for✨ him✨ right✨ side✨, toward✨ Israel✨ left✨ hand✨, and✨ Manasseh✨ for✨ him✨ left✨ side✨, toward✨ Israel✨ right✨ hand✨. E✨ bring✨ dem✨ close✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "But✨ Israel✨ deliberately✨ stretch✨ him✨ right✨ hand✨ put✨ am✨ on✨ younger✨ Ephraim✨ head✨, and✨ him✨ left✨ hand✨ on✨ Manasseh✨ head✨, even✨ though✨ Manasseh✨ na✨ firstborn✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "As✨ e✨ bless🙏 Joseph✨, e✨ say✨, \"God🙏 wey✨ my✨ fathers🫶 Abraham✨ and✨ Isaac✨ follow✨, God🙏 wey✨ don✨ care✨ for✨ me✨ all✨ my✨ life✨ till✨ today✨,\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "\"di✨ Angel✨ wey✨ rescue✨ me✨ from✨ every💯 evil😭, bless🙏 dese✨ boys✨. Make✨ dem✨ carry✨ my✨ name✨ and✨ di✨ names✨ of✨ Abraham✨ and✨ Isaac✨. Make✨ dia✨ descendants✨ multiply✨ across✨ di✨ earth🌍.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Joseph✨ no✨ like✨ say✨ him✨ papa🫶 right✨ hand✨ dey✨ on✨ Ephraim✨ head✨. E✨ hold✨ di✨ hand✨ to✨ move✨ am✨ over✨ Manasseh✨ head✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "E✨ tell✨ him✨ papa🫶, \"No✨, Papa🫶. Manasseh✨ na✨ firstborn✨. Put✨ your✨ right✨ hand✨ on✨ him✨ head✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "But✨ Israel✨ no✨ gree✨. \"My✨ son🫶, I✨ sabi✨, I✨ sabi✨. Manasseh✨ too✨ go✨ become✨ great💯 people✨. But✨ di✨ younger✨ brother🫶 go✨ pass✨ am✨, and✨ him✨ descendants✨ go✨ turn✨ many✨ nations✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Dat✨ day✨ e✨ bless🙏 dem✨: \"When✨ Israel✨ people✨ bless🙏 others✨, dem✨ go✨ say✨, 'Make✨ God🙏 make✨ you✨ like✨ Ephraim✨ and✨ Manasseh✨.'\" Na✨ so✨ e✨ put✨ Ephraim✨ before✨ Manasseh✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Israel✨ tell✨ Joseph✨, \"I✨ dey✨ about✨ to✨ die😭. But✨ God🙏 go✨ dey✨ with✨ una✨ and✨ bring✨ una✨ back✨ to✨ di✨ land🌍 of✨ una✨ fathers🫶.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "\"I✨ give✨ you✨ one✨ extra✨ portion✨ pass✨ your✨ brothers🫶, wetin✨ I✨ take✨ from✨ di✨ Amorite✨ with✨ my✨ sword✨ and✨ bow✨.\"",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
