@@ -83,9 +83,9 @@ def load_source(base_path=ROOT / 'data/base/adigunbible_mix.json', zip_path=ROOT
     return {key: source[key] for key in expected}
 
 
-def load_mix_sources(base_path=ROOT / 'data/base/adigunbible_mix.json',
+def load_mix_sources(mode='genz', base_path=ROOT / 'data/base/adigunbible_mix.json',
                      gloss_path=ROOT / 'data/base/adigunbible_glosses.json'):
-    """Use owned mixed wording only where every contextual gloss resolves."""
+    """Keep owned Pidgin switches for Pidgin drafts; resolve other languages."""
     replace = runpy.run_path(str(ROOT / 'scripts/derive-genz-from-mix.py'))['replace_glosses']
     base = json.loads(base_path.read_text(encoding='utf-8'))
     glosses = json.loads(gloss_path.read_text(encoding='utf-8'))
@@ -94,7 +94,9 @@ def load_mix_sources(base_path=ROOT / 'data/base/adigunbible_mix.json',
         key = f"{row['bookCode']}:{row['chapter']}:{row['verse']}"
         if key not in glosses:
             continue
-        text, unresolved = replace(row['versions']['mix'], glosses[key])
+        replacements = [entry for entry in glosses[key]
+                        if mode != 'pidgin' or entry[2] != 'pcm']
+        text, unresolved = replace(row['versions']['mix'], replacements)
         if not unresolved and not re.search(r'[\u0590-\u05ff\u0600-\u06ff]', text):
             sources[(row['bookCode'], row['chapter'], row['verse'])] = text
     return sources
@@ -370,7 +372,7 @@ def main(argv=None):
                                len(args.revision_hint) > 300):
         parser.error('--revision-hint requires exactly one revised verse and at most 300 characters')
     source = load_source()
-    mix_sources = load_mix_sources() if args.prefer_mix_source else {}
+    mix_sources = load_mix_sources(args.mode) if args.prefer_mix_source else {}
     model = args.model or (MODEL if args.provider == 'cloudflare' else LOCAL_MODELS[args.mode])
     book_filter = args.book.upper() if args.book else None
     targets = select_targets(source, book_filter, args.chapter)

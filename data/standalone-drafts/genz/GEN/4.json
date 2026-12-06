@@ -10,15 +10,16 @@
   "reviewStatus": "pending",
   "emojiMethod": "automatic-pending-review",
   "reviewIssues": [
-    "Verse 1 uses a flippant euphemism for Adam and Eve; restore the scene's emotional weight.",
-    "Verse 3 retains formal source syntax rather than full original Gen Z voice.",
-    "Verse 8 trivializes Abel's murder and changes the field to the wild.",
-    "Verse 14 distorts Cain's banishment and fear of death with game and system metaphors. These sampled issues are not exhaustive."
+    "Verses 1, 3, 8, and 14 now use the owned mixed-text candidate after the AI draft weakened meaning or emotional weight; independently review each replacement.",
+    "Verse 3 and other sampled lines still need a stronger original Gen Z voice without adding Scripture claims.",
+    "Check the entire chapter for source meaning, speaker intent, emotional weight, and contextual emojis; sampled issues are not exhaustive."
   ],
   "verses": [
     {
       "number": 1,
-      "text": "Adam✨ got✨ down✨ with✨ Eve✨ his✨ wife✨, and✨ she✨ got✨ pregnant✨, had✨ Cain✨, and✨ said✨, \"I✨ got✨ a✨ man✨ from✨ God🙏.\""
+      "text": "Adam✨ slept✨ with✨ his✨ wife✨ Eve✨. Then✨ she✨ got✨ pregnant✨ and✨ had✨ Cain✨. She✨ said✨, “With✨ help✨ from✨ the✨ LORD🙏, I’ve✨ brought✨ a✨ boy✨, a✨ child✨, into✨ the✨ world✨.”",
+      "draftMethod": "owned-mix-gloss-candidate",
+      "sourceMixSha256": "8fad0f14d5c9204c30a9850c469a21c3154c0d55fcfc8f5b0918007a321092b0"
     },
     {
       "number": 2,
@@ -26,7 +27,9 @@
     },
     {
       "number": 3,
-      "text": "And✨ in✨ the✨ time✨, it✨ happened✨, that✨ Cain✨ brought✨ from✨ the✨ fruit✨ of✨ the✨ ground✨ an✨ offering✨ to✨ the✨ LORD🙏."
+      "text": "After✨ some✨ time✨, Cain✨ brought✨ some✨ produce✨ from✨ the✨ ground✨ as✨ an✨ offering✨ to✨ the✨ LORD🙏.",
+      "draftMethod": "owned-mix-gloss-candidate",
+      "sourceMixSha256": "8fad0f14d5c9204c30a9850c469a21c3154c0d55fcfc8f5b0918007a321092b0"
     },
     {
       "number": 4,
@@ -46,7 +49,9 @@
     },
     {
       "number": 8,
-      "text": "Cain✨ chatted✨ up✨ Abel✨ his✨ bro✨, then✨ boom✨—out✨ in✨ the✨ wild✨, Cain✨ went✨ off✨ on✨ Abel✨ his✨ bro✨, and✨ popped✨ him✨."
+      "text": "Cain✨ spoke✨ with✨ his✨ brother✨ Abel✨. When✨ they✨ were✨ out✨ in✨ the✨ field✨, Cain✨ turned✨ on✨ his✨ brother✨ and✨ killed✨ him✨.",
+      "draftMethod": "owned-mix-gloss-candidate",
+      "sourceMixSha256": "8fad0f14d5c9204c30a9850c469a21c3154c0d55fcfc8f5b0918007a321092b0"
     },
     {
       "number": 9,
@@ -70,7 +75,9 @@
     },
     {
       "number": 14,
-      "text": "Yo✨, you✨ just✨ kicked✨ me✨ outta✨ the✨ game✨ today✨, outta✨ your✨ sight✨, and✨ I’m✨ gonna✨ be✨ a✨ ghost✨ in✨ the✨ system✨, moving✨ from✨ place✨ to✨ place✨, and✨ if✨ anyone✨ catches✨ me✨, they’re✨ gonna✨ end✨ my✨ vibe✨ for✨ good✨."
+      "text": "Look✨, today✨ You’re✨ driving✨ me✨ off✨ the✨ land✨ and✨ out✨ of✨ Your✨ presence✨. I’ll✨ be✨ running✨, a✨ wanderer✨ on✨ earth✨. Whoever✨ finds✨ me✨ will✨ kill✨ me✨.”",
+      "draftMethod": "owned-mix-gloss-candidate",
+      "sourceMixSha256": "8fad0f14d5c9204c30a9850c469a21c3154c0d55fcfc8f5b0918007a321092b0"
     },
     {
       "number": 15,

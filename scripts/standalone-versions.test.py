@@ -150,7 +150,7 @@ class StandaloneVersionTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / 'data/standalone-drafts/pidgin/GEN/1.json'
             overrides = {'ROOT': Path(directory), 'load_source': lambda: source,
-                         'load_mix_sources': lambda: {('GEN', 1, 1): 'God made the sky at the start.'},
+                         'load_mix_sources': lambda _mode: {('GEN', 1, 1): 'God made the sky at the start.'},
                          'run_local': fake_local}
             argv = ['--mode', 'pidgin', '--book', 'GEN', '--chapter', '1',
                     '--continue-on-error', '--max-requests', '5']
@@ -179,6 +179,9 @@ class StandaloneVersionTests(unittest.TestCase):
         self.assertGreater(len(sources), 5000)
         self.assertIn('father of Irad', sources[('GEN', 4, 18)])
         self.assertIn('Enosh', sources[('GEN', 4, 26)])
+        pidgin_sources = module['load_mix_sources']('pidgin')
+        self.assertIn('Cain dey work', pidgin_sources[('GEN', 4, 2)])
+        self.assertIn('Cain worked', sources[('GEN', 4, 2)])
         copied = {'number': 18, 'text': module['emojify_draft'](sources[('GEN', 4, 18)])}
         with self.assertRaisesRegex(ValueError, 'Input wording too closely copied'):
             module['reject_copied_mix'](copied, sources[('GEN', 4, 18)])
