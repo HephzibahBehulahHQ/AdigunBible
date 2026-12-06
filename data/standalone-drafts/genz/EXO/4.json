@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 4,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "b3b144a1599eff188c96b1130bb60329efd6dfd32aafb1f310c5294cf1f9b2e2",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify the three signs, Moses’s speech concern, God’s answer and anger, Aaron’s role, the hardening and firstborn threats, and the final signs and worship.",
+    "Exodus 4:24–26 has difficult ambiguous pronouns and circumcision language. The drafts preserve that ambiguity; require close original-language and source comparison before approval.",
+    "Keep divine speech authoritative. Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Moses✨ answered✨: 'But✨ what✨ if✨ they✨ don't✨ believe✨ me✨ or✨ listen✨? They'll✨ say✨, The✨ LORD🙏 never✨ appeared✨ to✨ you✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "The✨ LORD🙏 asked✨ him✨: 'What✨ are✨ you✨ holding✨?' 'A✨ staff✨,' Moses✨ said✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "'Throw✨ it✨ down✨,' God🙏 said✨. Moses✨ did✨, and✨ the✨ staff✨ turned✨ into✨ a✨ snake✨. Moses✨ ran✨ away✨ from✨ it✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "The✨ LORD🙏 told✨ Moses✨: 'Reach✨ out✨ and✨ grab✨ its✨ tail✨.' Moses✨ caught✨ it✨ by✨ the✨ tail✨, and✨ it✨ became✨ a✨ staff✨ in✨ his✨ hand✨ again✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "'Do✨ this✨ so✨ they✨ will✨ believe✨ that✨ the✨ LORD🙏, their✨ fathers🫶' God🙏, the✨ God🙏 of✨ Abraham✨, Isaac✨, and✨ Jacob✨, really✨ did✨ appear✨ to✨ you✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "The✨ LORD🙏 added✨: 'Put✨ your✨ hand✨ inside✨ your✨ robe✨ against✨ your✨ chest✨.' Moses✨ did✨. When✨ he✨ pulled✨ it✨ out✨, a✨ skin✨ disease✨ had✨ made✨ it✨ white✨ as✨ snow✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "'Put✨ your✨ hand✨ back✨,' God🙏 said✨. Moses✨ did✨, and✨ when✨ he✨ pulled✨ it✨ out✨ again✨, its✨ skin✨ looked👀 like✨ the✨ rest🕊️ of✨ his✨ body✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "'If✨ they✨ refuse✨ to✨ trust✨ you✨ or✨ take✨ the✨ first✨ sign✨ seriously✨, the✨ second✨ sign✨ will✨ speak✨ to✨ them✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "'If✨ they✨ still✨ reject✨ both✨ signs✨ and✨ refuse✨ to✨ listen✨, take✨ river🌍 water🌍 and✨ pour✨ it✨ on✨ dry✨ ground🌍. That✨ water🌍 will✨ turn✨ to✨ blood😭 there✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Moses✨ told✨ the✨ LORD🙏: 'Lord🙏, speaking✨ well✨ has✨ never✨ come✨ easily✨ to✨ me✨, before✨ you✨ spoke✨ to✨ me✨ or✨ since✨. My✨ words✨ come✨ slowly✨, and✨ so✨ does✨ my✨ tongue✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "The✨ LORD🙏 answered✨: 'Who✨ made✨ the✨ human✨ mouth✨? Who✨ makes✨ a✨ person✨ unable✨ to✨ speak✨ or✨ hear✨, able✨ to✨ see👀 or✨ blind✨? Isn't✨ it✨ I✨, the✨ LORD🙏?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "'Now✨ go✨. I✨ will✨ guide✨ your✨ mouth✨ and✨ teach✨ you✨ what✨ to✨ say✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "But✨ Moses✨ pleaded✨: 'Lord🙏, please✨ send✨ someone✨ else✨, whoever✨ you✨ choose✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "The✨ LORD🙏 became✨ angry✨ with✨ Moses✨. 'What✨ about✨ your✨ brother🫶 Aaron✨ the✨ Levite✨?' he✨ said✨. 'He✨ speaks✨ well✨. He✨ is✨ already✨ on✨ his✨ way✨ to✨ meet✨ you✨, and✨ seeing👀 you✨ will✨ make✨ him✨ glad✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "'Speak✨ to✨ Aaron✨ and✨ give✨ him✨ the✨ words✨. I✨ will✨ guide✨ both✨ your✨ mouths✨ and✨ teach✨ you✨ what✨ to✨ do✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "'Aaron✨ will✨ speak✨ to✨ the✨ people✨ for✨ you✨. He✨ will✨ be✨ your✨ mouth✨, and✨ you✨ will✨ stand✨ to✨ him✨ in✨ God's🙏 place✨ for✨ the✨ message✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "'Keep✨ this✨ staff✨ in✨ your✨ hand✨. You✨ will✨ use✨ it✨ to✨ do✨ the✨ signs✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Moses✨ went✨ back✨ to✨ his✨ father-in-law🫶 Jethro✨. 'Please✨ let✨ me✨ return✨ to✨ my✨ people✨ in✨ Egypt✨ and✨ see👀 whether✨ they✨ are✨ still✨ alive✨.' Jethro✨ answered✨: 'Go✨ in✨ peace🕊️.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "While✨ Moses✨ was✨ in✨ Midian✨, the✨ LORD🙏 told✨ him✨: 'Go✨ back✨ to✨ Egypt✨. Everyone💯 who✨ was✨ trying✨ to✨ kill😭 you✨ has✨ died😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Moses✨ put✨ his✨ wife🫶 and✨ sons🫶 on✨ a✨ donkey✨ and✨ headed✨ back✨ to✨ Egypt✨, carrying✨ God's🙏 staff✨ in✨ his✨ hand✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "The✨ LORD🙏 told✨ Moses✨: 'When✨ you✨ return✨ to✨ Egypt✨, do✨ every💯 wonder✨ I✨ have✨ put✨ in✨ your✨ power💯 before✨ Pharaoh✨. But✨ I✨ will✨ harden✨ his✨ heart❤️, and✨ he✨ will✨ refuse✨ to✨ let✨ the✨ people✨ go✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "'Tell✨ Pharaoh✨: The✨ LORD🙏 says✨, Israel✨ is✨ my✨ son🫶, my✨ firstborn✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "'I✨ am✨ telling✨ you✨: Let✨ my✨ son🫶 go✨ so✨ he✨ can✨ serve✨ me✨. If✨ you✨ refuse✨, I✨ will✨ kill😭 your✨ son🫶, your✨ firstborn✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "During✨ the✨ journey✨, at✨ a✨ place✨ to✨ stay✨ for✨ the✨ night✨, the✨ LORD🙏 met✨ him✨ and✨ sought✨ to✨ kill😭 him✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Zipporah✨ took✨ a✨ sharp✨ stone✨, circumcised✨ her✨ son🫶, threw✨ the✨ foreskin✨ at✨ his✨ feet✨, and✨ said✨: 'You✨ are✨ a✨ husband🫶 of✨ blood😭 to✨ me✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Then✨ he✨ let✨ him✨ go✨. She✨ called✨ him✨ a✨ husband🫶 of✨ blood😭 because✨ of✨ the✨ circumcision✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "The✨ LORD🙏 told✨ Aaron✨: 'Go✨ out✨ into✨ the✨ wilderness✨ and✨ meet✨ Moses✨.' Aaron✨ met✨ him✨ at✨ God's🙏 mountain🌍 and✨ kissed✨ him✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Moses✨ told✨ Aaron✨ everything💯 the✨ LORD🙏 had✨ sent✨ him✨ to✨ say✨ and✨ every💯 sign✨ he✨ had✨ commanded✨ him✨ to✨ do✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Moses✨ and✨ Aaron✨ brought✨ all✨ the✨ elders✨ of✨ Israel's✨ children🫶 together✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Aaron✨ repeated✨ every💯 word✨ the✨ LORD🙏 had✨ spoken✨ to✨ Moses✨ and✨ did✨ the✨ signs✨ right✨ in✨ front✨ of✨ the✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "The✨ people✨ believed✨. When✨ they✨ heard✨ that✨ the✨ LORD🙏 had✨ come✨ to✨ Israel's✨ children🫶 and✨ seen👀 their✨ suffering✨, they✨ bowed✨ their✨ heads✨ and✨ worshipped🙏.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
