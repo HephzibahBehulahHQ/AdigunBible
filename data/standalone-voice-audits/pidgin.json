@@ -10,7 +10,7 @@
     "englishRecall": 0.96
   },
   "threshold": 0,
-  "draftVerses": 1686,
+  "draftVerses": 1711,
   "englishLikeFlags": [
     {
       "book": "EXO",
@@ -214,6 +214,48 @@
       "verse": 28,
       "score": -0.2182,
       "draftSha256": "bfe563215886a2617cd30192fc1e8bea3fc306ecf8e5db4f93e2c59dc08d8419"
+    },
+    {
+      "book": "EXO",
+      "chapter": 7,
+      "verse": 5,
+      "score": -0.1182,
+      "draftSha256": "54a46c67088c308ada1c4a77f7051660c7acefd98c2e4de1b1194a45efe6b62f"
+    },
+    {
+      "book": "EXO",
+      "chapter": 7,
+      "verse": 6,
+      "score": -0.6614,
+      "draftSha256": "a5cd4860a0105a387a0847a54fc32a4b61664063d76230fd98a8ee1b738ffaff"
+    },
+    {
+      "book": "EXO",
+      "chapter": 7,
+      "verse": 7,
+      "score": -0.1134,
+      "draftSha256": "e8f8aa3ce83a6e01b50f34bd2d01e0bef8714a763397abc3df8e166319f5f133"
+    },
+    {
+      "book": "EXO",
+      "chapter": 7,
+      "verse": 8,
+      "score": -0.7858,
+      "draftSha256": "6ab32267c0761978c27ac538ef3fcd2d6655a93dd3a8d02aed57d974b31a0dd1"
+    },
+    {
+      "book": "EXO",
+      "chapter": 7,
+      "verse": 20,
+      "score": -0.0928,
+      "draftSha256": "9b1ed3f7ee911316a2e317da23d1c6e081ffab5a9a10b7c5478e127dadacbafc"
+    },
+    {
+      "book": "EXO",
+      "chapter": 7,
+      "verse": 25,
+      "score": -0.4291,
+      "draftSha256": "48672cf1da4a5e0a48c59b33754b3fa7b018f03a07d9afbccf0e81ebcf3871e9"
     },
     {
       "book": "GEN",
