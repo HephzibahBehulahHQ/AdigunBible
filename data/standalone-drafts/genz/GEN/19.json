@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 19,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "2d0cb1303db21a1e5930d43551597f50d07385e6dfe9c3432e6cd21259e9cfa1",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify the threatened assault, Lot’s offer, rescue, destruction, wife’s death, daughters’ actions and family lines; preserve gravity, speaker and meaning; review voice, emojis, and rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Two✨ angels✨ arrived✨ in✨ Sodom✨ at✨ evening✨. Lot✨ was✨ sitting✨ at✨ the✨ city🌍 gate✨; when✨ he✨ saw✨ them✨, he✨ stood✨, went✨ to✨ meet✨ them✨, and✨ bowed✨ with✨ his✨ face✨ to✨ the✨ ground🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Lot✨ said✨, 'My✨ lords🙏, please✨ come✨ to✨ your✨ servant's✨ house✨. Stay✨ tonight✨, wash✨ your✨ feet✨, then✨ get✨ up✨ early✨ and✨ go✨ on✨ your✨ way✨.' They✨ answered✨, 'No✨, we✨ will✨ spend✨ the✨ night✨ in✨ the✨ street✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Lot✨ kept✨ urging✨ them✨ until✨ they✨ came✨ into✨ his✨ house✨. He✨ prepared✨ a✨ meal✨, baked✨ bread✨ without✨ yeast✨, and✨ they✨ ate✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Before✨ they✨ went✨ to✨ sleep✨, Sodom's✨ men✨ surrounded✨ Lot's✨ house✨. Young✨ and✨ old✨ came✨ from✨ every💯 part✨ of✨ the✨ city🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "They✨ shouted✨ to✨ Lot✨, 'Where✨ are✨ the✨ men✨ who✨ came✨ to✨ you✨ tonight✨? Bring✨ them✨ out✨ so✨ we✨ can✨ force✨ ourselves✨ on✨ them✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Lot✨ stepped✨ outside✨ to✨ face✨ them✨ and✨ shut✨ the✨ door✨ behind✨ him✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "He✨ pleaded✨, 'Please✨, my✨ brothers🫶, do✨ not✨ do✨ this✨ wicked😭 thing✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "'I✨ have✨ two✨ daughters🫶 who✨ have✨ never✨ been✨ with✨ a✨ man✨. I✨ will✨ bring✨ them✨ out✨; do✨ what✨ you✨ want✨ with✨ them✨. But✨ leave✨ these✨ men✨ alone✨: they✨ came✨ under✨ the✨ protection✨ of✨ my✨ roof✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "The✨ crowd✨ snapped✨, 'Get✨ out✨ of✨ our✨ way✨! This✨ outsider✨ came✨ to✨ live✨ here✨, and✨ now✨ he✨ acts✨ like✨ our✨ judge✨. We✨ will✨ do✨ worse✨ to✨ you✨ than✨ to✨ them✨.' They✨ pressed✨ hard✨ against✨ Lot✨ and✨ moved✨ to✨ break✨ down✨ the✨ door✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "But✨ the✨ two✨ visitors✨ reached✨ out✨, pulled✨ Lot✨ back✨ into✨ the✨ house✨, and✨ shut✨ the✨ door✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "They✨ struck✨ everyone💯 at✨ the✨ door✨, young✨ and✨ old✨, with✨ blindness✨. The✨ crowd✨ wore✨ itself✨ out✨ trying✨ to✨ find✨ the✨ entrance✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "The✨ visitors✨ asked✨ Lot✨, 'Do✨ you✨ have✨ anyone✨ else✨ here✨: sons-in-law✨, sons🫶, daughters🫶, or✨ anyone✨ who✨ belongs✨ to✨ you✨ in✨ this✨ city🌍? Bring✨ them✨ out✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "We✨ are✨ going✨ to✨ destroy😭 this✨ place✨. The✨ outcry✨ against✨ its✨ people✨ has✨ grown✨ great💯 before✨ the✨ LORD🙏, and✨ he✨ sent✨ us✨ to✨ destroy😭 it✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Lot✨ went✨ to✨ his✨ sons-in-law✨, who✨ had✨ married✨ his✨ daughters🫶: 'Get✨ up✨ and✨ leave✨ this✨ place✨. The✨ LORD🙏 is✨ about✨ to✨ destroy😭 the✨ city🌍.' But✨ they✨ thought✨ he✨ was✨ joking✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "At✨ dawn✨ the✨ angels✨ urged✨ Lot✨, 'Get✨ up✨. Take✨ your✨ wife🫶 and✨ the✨ two✨ daughters🫶 here✨ with✨ you✨, or✨ you✨ will✨ be✨ swept✨ away✨ when✨ the✨ city🌍 is✨ punished✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Lot✨ hesitated✨. In✨ mercy✨, the✨ LORD🙏 had✨ the✨ men✨ take✨ his✨ hand✨, his✨ wife's🫶 hand✨, and✨ both✨ daughters🫶' hands✨. They✨ brought✨ the✨ family🫶 outside✨ the✨ city🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Once✨ they✨ were✨ out✨, one✨ of✨ them✨ said✨, 'Run✨ for✨ your✨ life✨. Do✨ not✨ look👀 back✨ or✨ stop✨ anywhere✨ on✨ the✨ plain🌍. Escape✨ to✨ the✨ mountains🌍 or✨ you✨ will✨ be✨ swept✨ away✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Lot✨ answered✨ them✨, 'Please✨, my✨ Lord🙏, do✨ not✨ make✨ me✨ do✨ that✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "You✨ have✨ shown✨ me✨ great💯 mercy✨ and✨ saved✨ my✨ life✨. But✨ I✨ cannot✨ reach✨ the✨ mountains🌍; disaster✨ may✨ catch✨ me✨, and✨ I✨ will✨ die😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Look👀, there✨ is✨ a✨ small✨ town✨ close✨ enough✨ to✨ reach✨. Please✨ let✨ me✨ escape✨ there✨. It✨ is✨ only✨ a✨ little✨ place✨, and✨ I✨ will✨ survive✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "He✨ replied✨, 'I✨ will✨ grant✨ this✨ request✨ too✨. I✨ will✨ not✨ destroy😭 the✨ town✨ you✨ named✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Hurry✨ there✨. I✨ cannot✨ act✨ until✨ you✨ arrive✨.' That✨ is✨ why✨ the✨ town✨ was✨ called✨ Zoar✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "The✨ sun🔥 had✨ risen✨ by✨ the✨ time✨ Lot✨ entered✨ Zoar✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Then✨ the✨ LORD🙏 sent✨ burning🔥 sulfur✨ and✨ fire🔥 down✨ from✨ heaven🌍 upon✨ Sodom✨ and✨ Gomorrah✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "He✨ overturned✨ the✨ cities✨ and✨ the✨ whole💯 plain🌍, destroying😭 the✨ people✨ who✨ lived✨ there✨ and✨ everything💯 growing✨ from✨ the✨ ground🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Behind✨ Lot✨, his✨ wife🫶 glanced👀 back✨, and✨ she✨ became✨ a✨ pillar✨ of✨ salt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Early✨ the✨ next✨ morning✨, Abraham✨ returned✨ to✨ the✨ place✨ where✨ he✨ had✨ stood✨ before✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "He✨ looked👀 toward✨ Sodom✨, Gomorrah✨, and✨ the✨ whole💯 plain🌍. Smoke✨ rose✨ from✨ the✨ land🌍 like✨ smoke✨ from✨ a✨ furnace✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "When✨ God🙏 destroyed😭 the✨ cities✨ of✨ the✨ plain🌍, he✨ remembered✨ Abraham✨. He✨ brought✨ Lot✨ out✨ of✨ the✨ destruction✨ of✨ the✨ cities✨ where✨ Lot✨ had✨ lived✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Lot✨ left✨ Zoar✨ for✨ the✨ mountains🌍 with✨ his✨ two✨ daughters🫶. Afraid✨ to✨ stay✨ in✨ Zoar✨, he✨ settled✨ with✨ them✨ in✨ a✨ cave✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "The✨ older✨ daughter🫶 told✨ the✨ younger✨, 'Our✨ father🫶 is✨ old✨, and✨ there✨ is✨ no✨ man✨ on✨ earth🌍 to✨ come✨ to✨ us✨ as✨ people✨ normally✨ do✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Let✨ us✨ give✨ our✨ father🫶 wine✨ and✨ sleep✨ with✨ him✨ so✨ our✨ father's🫶 family🫶 line✨ can✨ continue✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "That✨ night✨ they✨ made✨ their✨ father🫶 drink✨ wine✨. The✨ older✨ daughter🫶 lay✨ with✨ him✨, and✨ he✨ did✨ not✨ know✨ when✨ she✨ lay✨ down✨ or✨ got✨ up✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "The✨ next✨ day✨ the✨ older✨ daughter🫶 told✨ the✨ younger✨, 'Last✨ night✨ I✨ slept✨ with✨ our✨ father🫶. Tonight✨ let✨ us✨ give✨ him✨ wine✨ again✨; then✨ you✨ go✨ in✨ and✨ lie✨ with✨ him✨ so✨ we✨ can✨ continue✨ our✨ father's🫶 line✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "They✨ gave✨ their✨ father🫶 wine✨ again✨ that✨ night✨. The✨ younger✨ daughter🫶 lay✨ with✨ him✨, and✨ he✨ did✨ not✨ know✨ when✨ she✨ lay✨ down✨ or✨ got✨ up✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "Both✨ daughters🫶 became✨ pregnant✨ by✨ their✨ father🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "The✨ older✨ daughter🫶 gave✨ birth🫶 to✨ a✨ son🫶 named✨ Moab✨. He✨ became✨ the✨ ancestor✨ of✨ the✨ Moabites✨, who✨ remain✨ to✨ this✨ day✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "The✨ younger✨ daughter🫶 also✨ had✨ a✨ son🫶. She✨ named✨ him✨ Benammi✨, and✨ he✨ became✨ the✨ ancestor✨ of✨ the✨ Ammonites✨, who✨ remain✨ to✨ this✨ day✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
