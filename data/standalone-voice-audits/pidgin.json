@@ -10,7 +10,7 @@
     "englishRecall": 0.96
   },
   "threshold": 0,
-  "draftVerses": 1474,
+  "draftVerses": 1533,
   "englishLikeFlags": [
     {
       "book": "GEN",
@@ -74,6 +74,13 @@
       "verse": 26,
       "score": -0.6546,
       "draftSha256": "d3ba30903942cc1261e316209337532779c30c73152caea54daadbfb0d4a2650"
+    },
+    {
+      "book": "GEN",
+      "chapter": 49,
+      "verse": 29,
+      "score": -0.1661,
+      "draftSha256": "80d53d53b08547d1a5abf9d66f41a14194c89c00d0267e5c9ac446f10e0607b4"
     }
   ],
   "note": "Flags prioritize human voice review; a positive score never approves a verse."
