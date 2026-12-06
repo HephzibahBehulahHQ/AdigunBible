@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 12,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "5f8d19046a1dd768481e2c68682fe781e7508fefbd751b4a36708c246df41038",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check seven/thirty-three versus fourteen/sixty-six day periods, eighth-day circumcision, holy/sanctuary restrictions, and both offering tiers.",
+    "Leviticus 12:2 and 12:5 monthly-bleeding comparison, and 12:6–8 sin-offering/atonement language, need sensitive independent meaning review without treating childbirth as moral wrongdoing.",
+    "Check Pidgin idiom, fresh reverent Gen Z voice, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Di✨ LORD🙏 speak✨ to✨ Moses✨, say✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Tell✨ Israel✨ people✨: If✨ woman✨ born🫶 boy✨, she✨ go✨ be✨ ritually✨ unclean✨ for✨ seven✨ days✨, just✨ like✨ during✨ her✨ monthly✨ bleeding✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "For✨ di✨ eighth✨ day✨, dem✨ must✨ circumcise✨ di✨ boy✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "After✨ dat✨, she✨ go✨ spend✨ another✨ thirty-three✨ days✨ for✨ purification✨ from✨ di✨ bleeding✨. She✨ no✨ go✨ touch✨ holy🕊️ thing✨ or✨ enter✨ di✨ sanctuary✨ until✨ her✨ purification✨ days✨ finish✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "But✨ if✨ na✨ girl✨ she✨ born🫶, she✨ go✨ be✨ ritually✨ unclean✨ for✨ two✨ weeks✨ like✨ during✨ monthly✨ bleeding✨, then✨ spend✨ another✨ sixty-six✨ days✨ for✨ purification✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "When✨ her✨ purification✨ days✨ finish✨, whether✨ na✨ boy✨ or✨ girl✨, she✨ go✨ bring✨ one-year-old✨ lamb✨ for✨ burnt🔥 offering✨ and✨ young✨ pigeon✨ or✨ turtledove✨ for✨ sin😭 offering✨ to✨ di✨ priest🙏 for✨ di✨ meeting✨ tent✨ entrance✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Di✨ priest🙏 go✨ present✨ di✨ offerings✨ before✨ di✨ LORD🙏 and✨ make✨ atonement✨ for✨ her✨; then✨ she✨ go✨ be✨ clean✨ from✨ di✨ bleeding✨. Dis✨ na✨ di✨ rule✨ after✨ person✨ born🫶 boy✨ or✨ girl✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "If✨ she✨ no✨ fit✨ afford✨ lamb✨, she✨ go✨ bring✨ two✨ turtledoves✨ or✨ two✨ young✨ pigeons✨: one✨ for✨ burnt🔥 offering✨, di✨ oda✨ for✨ sin😭 offering✨. Di✨ priest🙏 go✨ make✨ atonement✨ for✨ her✨, and✨ she✨ go✨ be✨ clean✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
