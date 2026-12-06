@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 1,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "c63849c6a41cd5820b0306c04b92fa24659035310bc37e7708b6dad8ca446042",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check offering agency and acceptance/atonement in 1:3–4, anatomical wording, and each sequence against reliable sources.",
+    "Leviticus 1:15–17 bird head, blood, crop, feathers, and splitting require independent meaning review.",
+    "Check natural Pidgin idiom, fresh reverent Gen Z voice, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 called✨ Moses✨ and✨ spoke✨ to✨ him✨ from✨ the✨ meeting✨ tent✨. Here's✨ what✨ he✨ said✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Tell✨ Israel's✨ people✨: when✨ any✨ of✨ you✨ brings✨ an✨ offering✨ to✨ the✨ LORD🙏, bring✨ it✨ from✨ the✨ cattle✨ herd✨ or✨ the✨ sheep✨ and✨ goat✨ flock✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "For✨ a✨ burnt🔥 offering✨ from✨ the✨ herd✨, choose✨ a✨ male✨ with✨ no✨ defect✨. Bring✨ it✨ by✨ your✨ own✨ choice✨ to✨ the✨ meeting✨ tent✨ entrance✨ before✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Place✨ your✨ hand✨ on✨ the✨ offering's✨ head✨. It✨ will✨ be✨ accepted✨ on✨ your✨ behalf✨ to✨ make✨ atonement✨ for✨ you✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Slaughter😭 the✨ bull✨ before✨ the✨ LORD🙏. Aaron's✨ sons🫶, the✨ priests🙏, will✨ bring✨ its✨ blood😭 and✨ splash✨ it✨ around✨ the✨ altar🙏 at✨ the✨ meeting✨ tent✨ entrance✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Skin✨ it✨. Then✨ cut✨ the✨ burnt🔥 offering✨ into✨ pieces✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Aaron✨ the✨ priest's🙏 sons🫶 will✨ get✨ a✨ fire🔥 going✨ on✨ the✨ altar🙏 and✨ lay✨ the✨ wood✨ in✨ order✨ over✨ it✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Then✨ those✨ priests🙏 will✨ set✨ the✨ pieces✨, head✨, and✨ fat✨ in✨ order✨ on✨ the✨ wood✨ burning🔥 over✨ the✨ altar🙏 fire🔥.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Wash✨ the✨ inner✨ parts✨ and✨ legs✨ in✨ water🌍. The✨ priest🙏 will✨ burn🔥 it✨ all✨ on✨ the✨ altar🙏: a✨ burnt🔥 offering✨ by✨ fire🔥, a✨ pleasing✨ aroma✨ to✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "If✨ the✨ burnt🔥 offering✨ comes✨ from✨ the✨ flock✨, whether✨ sheep✨ or✨ goats✨, choose✨ a✨ male✨ without✨ defect✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Slaughter😭 it✨ on✨ the✨ altar's🙏 north✨ side✨ before✨ the✨ LORD🙏. Aaron's✨ sons🫶, the✨ priests🙏, will✨ splash✨ its✨ blood😭 all✨ around✨ the✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Cut✨ it✨ into✨ pieces✨, head✨ and✨ fat✨ included✨. The✨ priest🙏 will✨ lay✨ them✨ in✨ order✨ on✨ the✨ wood✨ burning🔥 over✨ the✨ altar🙏 fire🔥.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Wash✨ the✨ inner✨ parts✨ and✨ legs✨ in✨ water🌍. The✨ priest🙏 will✨ bring✨ every💯 piece✨ and✨ burn🔥 it✨ on✨ the✨ altar🙏: a✨ burnt🔥 offering✨ by✨ fire🔥, a✨ pleasing✨ aroma✨ to✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "If✨ your✨ burnt🔥 offering✨ to✨ the✨ LORD🙏 is✨ a✨ bird✨, bring✨ a✨ turtledove✨ or✨ a✨ young✨ pigeon✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "The✨ priest🙏 will✨ bring✨ the✨ bird✨ to✨ the✨ altar🙏, twist✨ off✨ its✨ head✨ and✨ burn🔥 it✨ there✨. Its✨ blood😭 will✨ be✨ drained✨ against✨ the✨ altar's🙏 side✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "He✨ will✨ remove✨ the✨ bird's✨ crop✨ with✨ its✨ feathers✨ and✨ throw✨ it✨ east✨ of✨ the✨ altar🙏, beside✨ the✨ ash✨ place✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "He✨ will✨ split✨ it✨ open✨ by✨ the✨ wings✨, keeping✨ it✨ in✨ one✨ piece✨. Then✨ he'll✨ burn🔥 it✨ on✨ the✨ wood✨ over✨ the✨ altar🙏 fire🔥: a✨ burnt🔥 offering✨ by✨ fire🔥, a✨ pleasing✨ aroma✨ to✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

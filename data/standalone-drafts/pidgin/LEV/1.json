@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 1,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "c63849c6a41cd5820b0306c04b92fa24659035310bc37e7708b6dad8ca446042",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check offering agency and acceptance/atonement in 1:3–4, anatomical wording, and each sequence against reliable sources.",
+    "Leviticus 1:15–17 bird head, blood, crop, feathers, and splitting require independent meaning review.",
+    "Check natural Pidgin idiom, fresh reverent Gen Z voice, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Di✨ LORD🙏 call✨ Moses✨ from✨ inside✨ di✨ meeting✨ tent✨, come✨ tell✨ am✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Tell✨ Israel✨ people✨ say✨: If✨ anybody✨ wan✨ bring✨ offering✨ come✨ meet✨ di✨ LORD🙏, make✨ e✨ choose✨ animal✨ from✨ cattle✨ herd✨ or✨ from✨ sheep✨ and✨ goat✨ flock✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "If✨ na✨ burnt🔥 offering✨ from✨ di✨ cattle✨ herd✨, make✨ e✨ bring✨ male✨ wey✨ no✨ get✨ defect✨. E✨ go✨ present✨ am✨ by✨ e✨ own✨ choice✨ for✨ di✨ meeting✨ tent✨ entrance✨ before✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Make✨ e✨ lay✨ e✨ hand✨ for✨ di✨ burnt🔥 offering✨ head✨; di✨ LORD🙏 go✨ accept✨ am✨ for✨ am✨, to✨ make✨ atonement✨ for✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Make✨ e✨ slaughter😭 di✨ bull✨ before✨ di✨ LORD🙏. Aaron✨ sons🫶 wey✨ be✨ priests🙏 go✨ carry✨ di✨ blood😭, sprinkle✨ am✨ round✨ di✨ altar🙏 for✨ di✨ meeting✨ tent✨ entrance✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Make✨ e✨ peel✨ di✨ burnt🔥 offering✨ skin✨ and✨ cut✨ di✨ body✨ into✨ pieces✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Aaron✨ di✨ priest🙏 sons🫶 go✨ light🔥 fire🔥 for✨ di✨ altar🙏 and✨ arrange✨ wood✨ for✨ top✨ di✨ fire🔥.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Den✨ Aaron✨ sons🫶 wey✨ be✨ priests🙏 go✨ arrange✨ di✨ pieces✨, head✨, and✨ fat✨ for✨ di✨ wood✨ wey✨ dey✨ burn🔥 for✨ di✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Make✨ e✨ wash✨ di✨ inner✨ parts✨ and✨ legs✨ with✨ water🌍. Di✨ priest🙏 go✨ burn🔥 everything💯 for✨ di✨ altar🙏 as✨ burnt🔥 offering✨ by✨ fire🔥, one✨ pleasing✨ aroma✨ to✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "If✨ e✨ burnt🔥 offering✨ na✨ from✨ di✨ flock✨, sheep✨ or✨ goat✨, make✨ e✨ bring✨ male✨ wey✨ no✨ get✨ defect✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Make✨ e✨ slaughter😭 am✨ for✨ di✨ altar🙏 north✨ side✨ before✨ di✨ LORD🙏. Aaron✨ sons🫶 wey✨ be✨ priests🙏 go✨ sprinkle✨ e✨ blood😭 round✨ di✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Make✨ e✨ cut✨ am✨ into✨ pieces✨ with✨ di✨ head✨ and✨ fat✨; di✨ priest🙏 go✨ arrange✨ dem✨ for✨ di✨ wood✨ wey✨ dey✨ burn🔥 for✨ di✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Make✨ e✨ wash✨ di✨ inner✨ parts✨ and✨ legs✨ with✨ water🌍. Di✨ priest🙏 go✨ carry✨ everything💯 come✨ burn🔥 am✨ for✨ di✨ altar🙏: burnt🔥 offering✨ by✨ fire🔥, one✨ pleasing✨ aroma✨ to✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "If✨ e✨ wan✨ bring✨ bird✨ as✨ burnt🔥 offering✨ to✨ di✨ LORD🙏, make✨ e✨ choose✨ turtledove✨ or✨ young✨ pigeon✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Di✨ priest🙏 go✨ carry✨ di✨ bird✨ go✨ altar🙏, twist✨ off✨ e✨ head✨ and✨ burn🔥 am✨ there✨; e✨ go✨ drain✨ di✨ blood😭 for✨ di✨ altar🙏 side✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "E✨ go✨ pull✨ out✨ di✨ bird✨ crop✨ with✨ e✨ feathers✨ and✨ throw✨ am✨ for✨ di✨ altar🙏 east✨ side✨, close✨ to✨ di✨ ash✨ place✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "E✨ go✨ split✨ di✨ bird✨ open✨ by✨ e✨ wings✨ but✨ no✨ tear✨ am✨ into✨ two✨ pieces✨. Di✨ priest🙏 go✨ burn🔥 am✨ for✨ di✨ altar🙏 wood✨ on✨ di✨ fire🔥: burnt🔥 offering✨ by✨ fire🔥, one✨ pleasing✨ aroma✨ to✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

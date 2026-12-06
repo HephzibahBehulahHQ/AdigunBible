@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 3,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "de1fc83ac87d7973978a2f2f716a7fedb3768cac49fd03fd0ce518309071d3bc",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check peace-offering animals, hand placement, blood handling, named fat/organs, tail removal, and ban on eating fat or blood.",
+    "Leviticus 3:9 whole rump/fat-tail identity and 3:11,16 food-of-offering idiom need independent meaning review.",
+    "Check natural Pidgin idiom, fresh reverent Gen Z voice, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "For✨ a✨ peace🕊️ offering✨ from✨ the✨ herd✨, bring✨ a✨ male✨ or✨ female✨ animal✨, but✨ it✨ must✨ have✨ no✨ defect✨ before✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Place✨ your✨ hand✨ on✨ its✨ head✨ and✨ slaughter😭 it✨ at✨ the✨ meeting✨ tent✨ entrance✨. Aaron's✨ sons🫶, the✨ priests🙏, will✨ splash✨ its✨ blood😭 around✨ the✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "From✨ that✨ peace🕊️ offering✨, present✨ this✨ part✨ to✨ the✨ LORD🙏 by✨ fire🔥: the✨ fat✨ covering✨ the✨ inner✨ organs✨ and✨ all✨ the✨ fat✨ on✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Take✨ out✨ both✨ kidneys✨ with✨ their✨ fat✨ near✨ the✨ loins✨, and✨ the✨ fatty✨ covering✨ over✨ the✨ liver✨ along✨ with✨ the✨ kidneys✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Aaron's✨ sons🫶 will✨ burn🔥 it✨ on✨ the✨ altar🙏 above✨ the✨ burnt🔥 offering✨ resting🕊️ on✨ the✨ wood✨ and✨ fire🔥: a✨ fire🔥 offering✨, a✨ pleasing✨ aroma✨ to✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "If✨ your✨ peace🕊️ offering✨ to✨ the✨ LORD🙏 comes✨ from✨ the✨ flock✨, male✨ or✨ female✨ is✨ allowed✨. It✨ must✨ have✨ no✨ defect✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Bringing✨ a✨ lamb✨? Present✨ it✨ before✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Place✨ your✨ hand✨ on✨ its✨ head✨ and✨ slaughter😭 it✨ before✨ the✨ meeting✨ tent✨. Aaron's✨ sons🫶 will✨ splash✨ its✨ blood😭 all✨ around✨ the✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "From✨ this✨ peace🕊️ offering✨, give✨ the✨ LORD🙏 a✨ fire🔥 offering✨: the✨ whole💯 fat✨ tail✨ cut✨ close✨ to✨ the✨ backbone✨, plus✨ the✨ fat✨ covering✨ the✨ inner✨ organs✨ and✨ all✨ the✨ fat✨ on✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Take✨ out✨ both✨ kidneys✨ with✨ their✨ fat✨ near✨ the✨ loins✨, and✨ the✨ fatty✨ covering✨ over✨ the✨ liver✨ along✨ with✨ the✨ kidneys✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "The✨ priest🙏 burns🔥 it✨ on✨ the✨ altar🙏. This✨ is✨ the✨ food✨ of✨ the✨ fire🔥 offering✨ to✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Bringing✨ a✨ goat✨ instead✨? Present✨ it✨ before✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Place✨ your✨ hand✨ on✨ its✨ head✨, slaughter😭 it✨ before✨ the✨ meeting✨ tent✨, and✨ Aaron's✨ sons🫶 will✨ splash✨ its✨ blood😭 all✨ around✨ the✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "From✨ the✨ goat✨, bring✨ the✨ LORD🙏 a✨ fire🔥 offering✨: the✨ fat✨ covering✨ the✨ inner✨ organs✨ and✨ all✨ the✨ fat✨ on✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Take✨ out✨ both✨ kidneys✨ with✨ their✨ fat✨ near✨ the✨ loins✨, and✨ the✨ fatty✨ covering✨ over✨ the✨ liver✨ with✨ the✨ kidneys✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "The✨ priest🙏 burns🔥 them✨ on✨ the✨ altar🙏 as✨ food✨ of✨ a✨ fire🔥 offering✨, a✨ pleasing✨ aroma✨. All✨ the✨ fat✨ belongs✨ to✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "This✨ rule✨ lasts✨ through✨ every💯 generation✨, wherever✨ you✨ live✨: do✨ not✨ eat✨ fat✨ or✨ blood😭.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

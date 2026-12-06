@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 2,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "5f431c9ba2a1e1c7112a90340bd04d6b4dcb906082fc6879c9ffb15edaa1fe30",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check flour/oil/frankincense quantities, priestly share, leaven and honey prohibition, salt of covenant, and firstfruits treatment.",
+    "Leviticus 2:14 green ears and beaten full ears require independent source meaning review.",
+    "Check natural Pidgin idiom, fresh reverent Gen Z voice, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "If✨ anyone✨ brings✨ a✨ grain✨ offering✨ to✨ the✨ LORD🙏, start🔥 with✨ fine✨ flour✨. Pour✨ oil✨ over✨ it✨ and✨ add✨ frankincense✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Bring✨ it✨ to✨ Aaron's✨ sons🫶, the✨ priests🙏. One✨ priest🙏 takes✨ a✨ handful✨ of✨ flour✨ and✨ oil✨ plus✨ all✨ the✨ frankincense✨, then✨ burns🔥 that✨ reminder✨ portion✨ on✨ the✨ altar🙏: an✨ offering✨ by✨ fire🔥, a✨ pleasing✨ aroma✨ to✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "What✨ stays✨ behind✨ belongs✨ to✨ Aaron✨ and✨ his✨ sons🫶. Of✨ the✨ LORD's🙏 offerings✨ by✨ fire🔥, this✨ portion✨ is✨ most✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "For✨ an✨ oven-baked✨ grain✨ offering✨, bring✨ fine-flour✨ cakes✨ with✨ oil✨ and✨ no✨ yeast✨, or✨ thin✨ unleavened✨ wafers✨ brushed✨ with✨ oil✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "For✨ a✨ pan-baked✨ offering✨, use✨ fine✨ flour✨ mixed✨ with✨ oil✨, without✨ yeast✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Break✨ it✨ into✨ pieces✨ and✨ pour✨ oil✨ over✨ it✨. That✨ is✨ a✨ grain✨ offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "If✨ the✨ grain✨ offering✨ comes✨ from✨ a✨ frying✨ pan✨, make✨ it✨ from✨ fine✨ flour✨ and✨ oil✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Bring✨ any✨ of✨ these✨ grain✨ offerings✨ to✨ the✨ LORD🙏. Once✨ it✨ reaches✨ the✨ priest🙏, he✨ takes✨ it✨ to✨ the✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "The✨ priest🙏 burns🔥 its✨ reminder✨ portion✨ on✨ the✨ altar🙏: an✨ offering✨ by✨ fire🔥, a✨ pleasing✨ aroma✨ to✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "The✨ rest🕊️ belongs✨ to✨ Aaron✨ and✨ his✨ sons🫶. Among✨ the✨ LORD's🙏 offerings✨ by✨ fire🔥, it✨ is✨ most✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Do✨ not✨ put✨ yeast✨ in✨ any✨ grain✨ offering✨ you✨ bring✨ to✨ the✨ LORD🙏. No✨ yeast✨ or✨ honey✨ may✨ burn🔥 in✨ a✨ fire🔥 offering✨ to✨ him✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "You✨ may✨ bring✨ firstfruits✨ to✨ the✨ LORD🙏 as✨ an✨ offering✨, but✨ they✨ must✨ not✨ be✨ burned🔥 on✨ the✨ altar🙏 for✨ a✨ pleasing✨ aroma✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Season🌍 every💯 grain✨ offering✨ with✨ salt✨. Never✨ leave✨ out✨ the✨ salt✨ of✨ your✨ covenant🙏 with✨ God🙏; every💯 offering✨ must✨ come✨ with✨ salt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "If✨ your✨ grain✨ offering✨ is✨ from✨ the✨ first✨ harvest✨, bring✨ young✨ grain✨ heads✨ roasted✨ in✨ fire🔥, with✨ grain✨ crushed✨ from✨ full✨ ears✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Pour✨ oil✨ over✨ it✨ and✨ lay✨ frankincense✨ on✨ top✨. That✨ makes✨ it✨ a✨ grain✨ offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "The✨ priest🙏 burns🔥 a✨ reminder✨ portion✨: some✨ crushed✨ grain✨, some✨ oil✨, and✨ all✨ the✨ frankincense✨. This✨ is✨ a✨ fire🔥 offering✨ to✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
