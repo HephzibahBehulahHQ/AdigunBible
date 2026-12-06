@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 37,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "51421a1f116f1b9b567073b9fe8a11c466fb6913daf096f0c4f1d4bbc94cc41c",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "The Qwen3-14B pilot changed verse 1 meaning and made verse 2 reporting ambiguous. Both pilot rows were replaced; independently verify the full Joseph narrative, dreams, family roles, Reuben’s rescue intent, Midianite/Ishmaelite transaction, twenty silver pieces, grief, and Potiphar role, as well as idiom, emoji context, and rendering.",
+    "Verse 3 coat of many colours/long robe, verse 28 traders and sale agents, and verse 35 grave/Sheol need source/original-language review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Jacob✨ settle✨ for✨ Canaan✨, di✨ land🌍 where✨ him✨ papa🫶 don✨ live✨ as✨ stranger✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Dis✨ na✨ Jacob✨ family🫶 story✨. Joseph✨ be✨ seventeen✨ years✨ old✨, dey✨ help✨ him✨ brothers🫶 tend✨ di✨ flock✨. E✨ dey✨ with✨ di✨ sons🫶 of✨ Bilhah✨ and✨ Zilpah✨, him✨ papa🫶 wives✨, and✨ e✨ carry✨ report✨ about✨ dia✨ bad✨ conduct✨ go✨ tell✨ him✨ papa🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Israel✨ love❤️ Joseph✨ pass✨ all✨ him✨ other✨ pikin🫶 dem✨, because✨ Joseph✨ na✨ son🫶 wey✨ e✨ get✨ for✨ old✨ age✨. E✨ make✨ special✨ coat✨ of✨ many✨ colours✨ for✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "When✨ him✨ brothers🫶 see👀 say✨ dia✨ papa🫶 love❤️ Joseph✨ pass✨ dem✨ all✨, hatred✨ enter✨ dia✨ heart❤️. Dem✨ no✨ fit✨ talk✨ to✨ am✨ with✨ peace🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Joseph✨ dream✨ one✨ dream✨ and✨ tell✨ him✨ brothers🫶. Dat✨ make✨ dem✨ hate✨ am✨ more✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "E✨ tell✨ dem✨, \"Abeg✨ listen✨ to✨ di✨ dream✨ wey✨ I✨ dream✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "\"We✨ dey✨ tie✨ bundles✨ of✨ grain✨ for✨ field🌍. My✨ own✨ bundle✨ stand✨ upright✨, while✨ una✨ own✨ bundles✨ gather✨ around✨ am✨ and✨ bow✨ to✨ am✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Him✨ brothers🫶 ask✨, \"You✨ mean✨ say✨ you✨ go✨ rule✨ us✨? You✨ go✨ command✨ us✨?\" Him✨ dream✨ and✨ words✨ make✨ dem✨ hate✨ am✨ even✨ more✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Joseph✨ dream✨ another✨ dream✨ and✨ tell✨ him✨ brothers🫶: \"See👀, I✨ dream✨ again✨. Di✨ sun🔥, moon✨, and✨ eleven✨ stars🔥 bow✨ to✨ me✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "E✨ tell✨ him✨ papa🫶 and✨ brothers🫶 too✨. Him✨ papa🫶 rebuke✨ am✨: \"Wetin✨ be✨ dis✨ dream✨? You✨ mean✨ say✨ me✨, your✨ mama✨, and✨ your✨ brothers🫶 go✨ bow✨ to✨ you✨ reach✨ ground🌍?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Him✨ brothers🫶 envy✨ am✨, but✨ him✨ papa🫶 keep✨ di✨ matter✨ for✨ mind✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Him✨ brothers🫶 go✨ Shechem✨ to✨ tend✨ dia✨ papa🫶 flock✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Israel✨ tell✨ Joseph✨, \"Your✨ brothers🫶 dey✨ tend✨ di✨ flock✨ for✨ Shechem✨, abi✨? Come✨, I✨ go✨ send✨ you✨ to✨ dem✨.\" Joseph✨ answer✨, \"I✨ dey✨ here✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Israel✨ tell✨ am✨, \"Go✨ check✨ if✨ your✨ brothers🫶 and✨ di✨ flock✨ dey✨ well✨, den✨ bring✨ me✨ news✨.\" E✨ send✨ Joseph✨ from✨ Hebron✨ valley✨; Joseph✨ reach✨ Shechem✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "One✨ man✨ see👀 Joseph✨ dey✨ wander✨ for✨ field🌍 and✨ ask✨ am✨, \"Wetin✨ you✨ dey✨ find✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Joseph✨ answer✨, \"I✨ dey✨ find✨ my✨ brothers🫶. Abeg✨ tell✨ me✨ where✨ dem✨ dey✨ tend✨ dia✨ flock✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Di✨ man✨ say✨, \"Dem✨ don✨ leave✨ here✨. I✨ hear✨ dem✨ say✨ dem✨ dey✨ go✨ Dothan✨.\" Joseph✨ follow✨ dem✨ and✨ find✨ dem✨ for✨ Dothan✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "As✨ dem✨ see👀 Joseph✨ from✨ far✨, before✨ e✨ reach✨ dem✨, dem✨ plan✨ to✨ kill😭 am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Dem✨ tell✨ each✨ other✨, \"See👀, di✨ dreamer✨ dey✨ come✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "\"Make✨ we✨ kill😭 am✨, throw✨ am✨ inside✨ pit✨, den✨ say✨ wild✨ animal✨ chop✨ am✨. We✨ go✨ see👀 wetin✨ happen✨ to✨ him✨ dreams✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Reuben✨ hear✨ di✨ plan✨ and✨ rescue✨ Joseph✨ from✨ dia✨ hands✨. E✨ tell✨ dem✨, \"Make✨ we✨ no✨ kill😭 am✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "E✨ add✨, \"No✨ spill✨ him✨ blood😭. Throw✨ am✨ inside✨ dis✨ pit✨ for✨ wilderness✨, but✨ no✨ lay✨ hand✨ on✨ am✨.\" Reuben✨ plan✨ to✨ later✨ pull✨ Joseph✨ out✨ and✨ take✨ am✨ back✨ to✨ dia✨ papa🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "When✨ Joseph✨ reach✨ him✨ brothers🫶, dem✨ pull✨ di✨ special✨ many-colour✨ coat✨ comot✨ from✨ him✨ body✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Dem✨ grab✨ am✨ and✨ throw✨ am✨ inside✨ one✨ pit✨. Di✨ pit✨ empty✨; no✨ water🌍 dey✨ inside✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "As✨ dem✨ sit✨ down✨ dey✨ eat✨, dem✨ see👀 Ishmaelite✨ traders✨ dey✨ come✨ from✨ Gilead✨. Dia✨ camels✨ carry✨ spices✨, balm✨, and✨ myrrh✨, and✨ dem✨ dey✨ head✨ to✨ Egypt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Judah✨ ask✨ him✨ brothers🫶, \"Wetin✨ we✨ gain✨ if✨ we✨ kill😭 our✨ brother🫶 and✨ hide✨ him✨ blood😭?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "\"Make✨ we✨ sell✨ am✨ to✨ di✨ Ishmaelites✨ instead✨. Make✨ we✨ no✨ harm✨ am✨ with✨ our✨ own✨ hand✨; e✨ be✨ our✨ own✨ brother🫶, our✨ own✨ flesh✨.\" Him✨ brothers🫶 agree✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Midianite✨ merchants✨ pass✨. Dem✨ pull✨ Joseph✨ from✨ di✨ pit✨ and✨ sell✨ am✨ to✨ di✨ Ishmaelites✨ for✨ twenty✨ pieces✨ of✨ silver✨. Di✨ traders✨ carry✨ Joseph✨ go✨ Egypt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "When✨ Reuben✨ return✨ to✨ di✨ pit✨ and✨ no✨ see👀 Joseph✨, e✨ tear✨ him✨ clothes✨ in✨ grief✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "E✨ go✨ back✨ to✨ him✨ brothers🫶: \"Di✨ boy✨ no✨ dey✨ there✨! Where✨ I✨ go✨ turn✨ now✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Dem✨ take✨ Joseph✨ coat✨, kill😭 one✨ young✨ goat✨, and✨ dip✨ di✨ coat✨ inside✨ di✨ blood😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Dem✨ send✨ di✨ many-colour✨ coat✨ to✨ dia✨ papa🫶 and✨ say✨, \"We✨ find✨ dis✨. Check✨ if✨ na✨ your✨ son🫶 coat✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "Jacob✨ recognise✨ am✨: \"Na✨ my✨ son🫶 coat✨. Wild✨ animal✨ don✨ devour✨ am✨. Joseph✨ don✨ surely💯 tear✨ into✨ pieces✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Jacob✨ tear✨ him✨ clothes✨, tie✨ sackcloth✨ for✨ waist✨, and✨ mourn✨ Joseph✨ for✨ many✨ days✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "All✨ him✨ sons🫶 and✨ daughters🫶 try✨ comfort✨ am✨, but✨ e✨ refuse✨. E✨ say✨, \"I✨ go✨ mourn✨ my✨ son🫶 until✨ I✨ join✨ am✨ for✨ grave✨.\" Na✨ so✨ him✨ papa🫶 weep😭 for✨ Joseph✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "For✨ Egypt✨, di✨ Midianites✨ sell✨ Joseph✨ to✨ Potiphar✨, one✨ of✨ Pharaoh✨ officers✨ and✨ captain✨ of✨ di✨ guard✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
