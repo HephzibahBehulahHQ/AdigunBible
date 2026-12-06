@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 43,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "42f2226bbc3d843f937251102395813b95dc5d2970211835607eb67cfb578a44",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify Judah’s pledge, Jacob’s list of gifts and double money, Simeon’s return, the steward’s speech, Joseph’s recognition and tears, Egyptian meal separation, exact birth-order seating, Benjamin’s fivefold serving, Pidgin idiom, emoji context, and rendering.",
+    "Verse 16 “slay and make ready” refers to preparing an animal for the meal; verse 32 Egyptian table taboo and verse 34 merry drinking need contextual meaning review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Famine😭 for✨ Canaan✨ grow✨ worse✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "When✨ Jacob✨ family🫶 finish✨ di✨ grain✨ wey✨ dem✨ bring✨ from✨ Egypt✨, Jacob✨ tell✨ him✨ sons🫶, \"Go✨ back✨ buy✨ small✨ food✨ for✨ us✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Judah✨ answer✨, \"Dat✨ man✨ warn✨ us✨ strongly💯: 'Una✨ no✨ go✨ see👀 my✨ face✨ unless✨ una✨ brother🫶 dey✨ with✨ una✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "\"If✨ you✨ send✨ Benjamin✨ with✨ us✨, we✨ go✨ Egypt✨ buy✨ food✨ for✨ you✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "\"If✨ you✨ no✨ send✨ am✨, we✨ no✨ go✨. Di✨ man✨ say✨ we✨ no✨ fit✨ see👀 am✨ unless✨ our✨ brother🫶 follow✨ us✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Israel✨ ask✨, \"Why✨ una✨ put✨ me✨ for✨ dis✨ trouble😭 by✨ telling✨ di✨ man✨ say✨ una✨ get✨ another✨ brother🫶?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Dem✨ answer✨, \"Di✨ man✨ ask✨ plenty💯 questions✨ about✨ our✨ family🫶: 'Una✨ papa🫶 still✨ dey✨ alive✨? Una✨ get✨ another✨ brother🫶?' We✨ answer✨ only✨ wetin✨ e✨ ask✨. How✨ we✨ for✨ know✨ say✨ e✨ go✨ demand✨ our✨ brother🫶?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Judah✨ tell✨ him✨ papa🫶 Israel✨, \"Send✨ di✨ boy✨ with✨ me✨. Make✨ we✨ go✨ so✨ we✨, you✨, and✨ our✨ pikin🫶 dem✨ fit✨ live✨ and✨ no✨ die😭.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "\"I✨ go✨ stand✨ surety💯 for✨ am✨. Hold✨ me✨ responsible✨. If✨ I✨ no✨ bring✨ am✨ back✨ and✨ put✨ am✨ before✨ you✨, blame✨ me✨ forever💯.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "\"If✨ we✨ no✨ delay✨, by✨ now✨ we✨ for✨ don✨ return✨ from✨ di✨ second✨ journey✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Israel✨ tell✨ dem✨, \"If✨ na✨ so✨ e✨ must✨ be✨, pack✨ some✨ of✨ di✨ best✨ things✨ our✨ land🌍 get✨ as✨ gift✨ for✨ di✨ man✨: small✨ balm✨, honey✨, spices✨, myrrh✨, nuts✨, and✨ almonds✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "\"Carry✨ twice✨ di✨ money✨. Also✨ return✨ di✨ money✨ wey✨ una✨ find✨ for✨ di✨ sacks✨ mouth✨; maybe✨ na✨ mistake✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "\"Take✨ una✨ brother🫶 too✨. Get✨ up✨ and✨ go✨ back✨ to✨ di✨ man✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "\"Make✨ God🙏 Almighty✨ give✨ una✨ mercy✨ before✨ am✨, so✨ e✨ go✨ release✨ una✨ other✨ brother🫶 and✨ Benjamin✨. If✨ I✨ lose✨ my✨ pikin🫶 dem✨, I✨ lose✨ dem✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Di✨ brothers🫶 carry✨ di✨ gift✨, twice✨ di✨ money✨, and✨ Benjamin✨. Dem✨ go✨ Egypt✨ and✨ stand✨ before✨ Joseph✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Joseph✨ see👀 Benjamin✨ with✨ dem✨. E✨ tell✨ him✨ house✨ steward✨, \"Bring✨ dese✨ men✨ to✨ my✨ house✨. Prepare✨ an✨ animal✨ and✨ di✨ meal✨; dem✨ go✨ eat✨ with✨ me✨ at✨ noon✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Di✨ steward✨ do✨ just✨ as✨ Joseph✨ order✨ and✨ bring✨ dem✨ inside✨ Joseph✨ house✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Fear😭 grip✨ di✨ brothers🫶 as✨ dem✨ enter✨. Dem✨ think✨, \"Na✨ di✨ money✨ wey✨ dem✨ return✨ to✨ our✨ sacks✨ last✨ time✨ cause✨ dis✨. Maybe✨ e✨ wan✨ accuse✨ us✨, attack😭 us✨, take✨ us✨ and✨ our✨ donkeys✨ as✨ slaves✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "For✨ di✨ doorway✨, dem✨ approach✨ Joseph✨ steward✨ and✨ explain✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "\"Sir✨, di✨ first✨ time✨ we✨ come✨ here✨, na✨ to✨ buy✨ food✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "\"At✨ di✨ resting🕊️ place✨ we✨ open✨ our✨ sacks✨ and✨ find✨ each✨ man✨ full✨ payment✨ at✨ di✨ top✨. We✨ don✨ bring✨ all✨ dat✨ money✨ back✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "\"We✨ bring✨ more✨ money✨ to✨ buy✨ food✨ too✨. We✨ no✨ know✨ who✨ put✨ di✨ first✨ money✨ for✨ our✨ sacks✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Di✨ steward✨ say✨, \"Peace🕊️ to✨ una✨; no✨ fear😭. Una✨ God🙏, di✨ God🙏 of✨ una✨ papa🫶, put✨ treasure✨ for✨ una✨ sacks✨. I✨ receive✨ di✨ money✨ una✨ paid✨.\" Den✨ e✨ bring✨ Simeon✨ out✨ to✨ meet✨ dem✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "E✨ bring✨ di✨ men✨ inside✨ Joseph✨ house✨, give✨ dem✨ water🌍 to✨ wash✨ dia✨ feet✨, and✨ feed✨ dia✨ donkeys✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Dem✨ arrange✨ di✨ gift✨ for✨ Joseph✨ arrival✨ at✨ noon✨, because✨ dem✨ hear✨ say✨ dem✨ go✨ eat✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "When✨ Joseph✨ come✨ home✨, dem✨ hand✨ am✨ di✨ gift✨ inside✨ di✨ house✨ and✨ bow✨ to✨ di✨ ground🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Joseph✨ ask✨ how✨ dem✨ dey✨. \"Una✨ papa🫶, di✨ old✨ man✨ wey✨ una✨ tell✨ me✨ about✨, e✨ dey✨ well✨? E✨ still✨ dey✨ alive✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Dem✨ answer✨, \"Your✨ servant✨ our✨ papa🫶 dey✨ well✨ and✨ still✨ dey✨ alive✨.\" Dem✨ bow✨ dia✨ heads✨ low✨ again✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Joseph✨ look👀 up✨ and✨ see👀 Benjamin✨, him✨ brother🫶 from✨ di✨ same✨ mama✨. E✨ ask✨, \"Na✨ dis✨ una✨ youngest✨ brother🫶 wey✨ una✨ tell✨ me✨ about✨?\" E✨ tell✨ Benjamin✨, \"Make✨ God🙏 show✨ you✨ favour✨, my✨ son🫶.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Emotion✨ for✨ Benjamin✨ overwhelm✨ Joseph✨. E✨ hurry✨ go✨ find✨ private✨ place✨ to✨ cry😭, enter✨ him✨ room✨, and✨ weep😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "E✨ wash✨ him✨ face✨, come✨ out✨, control✨ himself✨, and✨ say✨, \"Bring✨ di✨ food✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Dem✨ serve✨ Joseph✨ alone✨, di✨ brothers🫶 for✨ another✨ place✨, and✨ di✨ Egyptians✨ with✨ am✨ separately✨. Egyptians✨ no✨ dey✨ share✨ meal✨ with✨ Hebrews✨; to✨ dem✨ e✨ be✨ abomination✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "Dem✨ seat🌍 di✨ brothers🫶 before✨ Joseph✨ from✨ oldest✨ to✨ youngest✨. Dem✨ look👀 at✨ each✨ other✨ in✨ shock✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Joseph✨ send✨ portions✨ from✨ him✨ own✨ table✨. Benjamin✨ portion✨ big✨ pass✨ each✨ other✨ brother🫶 own✨ by✨ five✨ times✨. Dem✨ drink✨ and✨ enjoy✨ di✨ meal✨ with✨ Joseph✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

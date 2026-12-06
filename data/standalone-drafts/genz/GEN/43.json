@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 43,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "42f2226bbc3d843f937251102395813b95dc5d2970211835607eb67cfb578a44",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify Judah’s pledge, Jacob’s list of gifts and double money, Simeon’s return, the steward’s speech, Joseph’s recognition and tears, Egyptian meal separation, exact birth-order seating, Benjamin’s fivefold serving, Gen Z voice, emoji context, and rendering.",
+    "Verse 16 “slay and make ready” refers to preparing an animal for the meal; verse 32 Egyptian table taboo and verse 34 merry drinking need contextual meaning review."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ famine😭 in✨ Canaan✨ kept✨ getting✨ worse✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "When✨ Jacob's✨ family🫶 used✨ up✨ the✨ grain✨ they'd✨ brought✨ from✨ Egypt✨, he✨ told✨ his✨ sons🫶, \"Go✨ back✨ and✨ buy✨ us✨ a✨ little✨ more✨ food✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Judah✨ answered✨, \"That✨ man✨ warned✨ us✨ firmly✨: 'You✨ won't✨ see👀 me✨ unless✨ your✨ brother🫶 is✨ with✨ you✨.'\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "\"If✨ you✨ send✨ Benjamin✨ with✨ us✨, we'll✨ go✨ buy✨ food✨ for✨ you✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "\"If✨ you✨ won't✨ send✨ him✨, we✨ can't✨ go✨. The✨ man✨ said✨ we✨ won't✨ see👀 him✨ without✨ our✨ brother🫶.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Israel✨ asked✨, \"Why✨ did✨ you✨ put✨ me✨ through✨ this✨ by✨ telling✨ him✨ you✨ had✨ another✨ brother🫶?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "They✨ answered✨, \"He✨ asked✨ us✨ all✨ about✨ our✨ family🫶: 'Is✨ your✨ father🫶 alive✨? Do✨ you✨ have✨ another✨ brother🫶?' We✨ answered✨ his✨ questions✨. How✨ could✨ we✨ know✨ he'd✨ demand✨ to✨ see👀 our✨ brother🫶?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Judah✨ told✨ his✨ father🫶 Israel✨, \"Send✨ the✨ boy✨ with✨ me✨. We'll✨ get✨ moving✨ so✨ you✨, we✨, and✨ our✨ children🫶 can✨ live✨ instead✨ of✨ dying✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "\"I✨ guarantee✨ his✨ safety✨. Hold✨ me✨ responsible✨. If✨ I✨ don't✨ bring✨ him✨ back✨ and✨ put✨ him✨ before✨ you✨, let✨ the✨ blame✨ stay✨ on✨ me✨ forever💯.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "\"If✨ we✨ hadn't✨ delayed✨, we'd✨ already✨ be✨ back✨ from✨ a✨ second✨ trip✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Israel✨ said✨, \"If✨ it✨ has✨ to✨ be✨ this✨ way✨, pack✨ the✨ best✨ our✨ land🌍 has✨ as✨ a✨ gift✨ for✨ the✨ man✨: a✨ little✨ balm✨, honey✨, spices✨, myrrh✨, nuts✨, and✨ almonds✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "\"Take✨ twice✨ the✨ money✨. Return✨ what✨ you✨ found✨ at✨ the✨ top✨ of✨ your✨ sacks✨ too✨; perhaps✨ it✨ was✨ an✨ oversight✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "\"Take✨ your✨ brother🫶, get✨ up✨, and✨ go✨ back✨ to✨ the✨ man✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "\"May✨ God🙏 Almighty✨ give✨ you✨ mercy✨ before✨ him✨, so✨ he'll✨ release✨ your✨ other✨ brother🫶 and✨ Benjamin✨. If✨ I✨ lose✨ my✨ children🫶, I✨ lose✨ them✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "The✨ brothers🫶 took✨ the✨ gift✨, double✨ the✨ money✨, and✨ Benjamin✨. They✨ went✨ to✨ Egypt✨ and✨ stood✨ before✨ Joseph✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Joseph✨ saw✨ Benjamin✨ among✨ them✨ and✨ told✨ his✨ house✨ steward✨, \"Bring✨ these✨ men✨ to✨ my✨ house✨. Prepare✨ an✨ animal✨ and✨ a✨ meal✨; they'll✨ eat✨ with✨ me✨ at✨ noon✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "The✨ steward✨ did✨ as✨ Joseph✨ said✨ and✨ brought✨ the✨ brothers🫶 into✨ his✨ house✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Fear😭 gripped✨ them✨ as✨ they✨ entered✨. \"It's✨ because✨ of✨ the✨ money✨ that✨ turned✨ up✨ in✨ our✨ sacks✨ last✨ time✨,\" they✨ thought✨. \"Maybe✨ he'll✨ accuse✨ and✨ overpower✨ us✨, then✨ take✨ us✨ and✨ our✨ donkeys✨ as✨ slaves✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "At✨ the✨ doorway✨, they✨ approached✨ Joseph's✨ steward✨ to✨ explain✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "\"Sir✨, when✨ we✨ first✨ came✨ here✨, it✨ was✨ to✨ buy✨ food✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "\"At✨ the✨ stopping✨ place✨, we✨ opened✨ our✨ sacks✨ and✨ found✨ each✨ man's✨ full✨ payment✨ at✨ the✨ top✨. We've✨ brought✨ all✨ of✨ it✨ back✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "\"We✨ brought✨ more✨ money✨ to✨ buy✨ food✨ too✨. We✨ have✨ no✨ idea✨ who✨ put✨ the✨ first✨ payment✨ in✨ our✨ sacks✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "The✨ steward✨ said✨, \"Peace🕊️ to✨ you✨. Don't✨ be✨ afraid✨. Your✨ God🙏, your✨ father's🫶 God🙏, gave✨ you✨ treasure✨ in✨ your✨ sacks✨. I✨ received✨ your✨ payment✨.\" Then✨ he✨ brought✨ Simeon✨ out✨ to✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "He✨ took✨ them✨ inside✨ Joseph's✨ house✨, gave✨ them✨ water🌍 to✨ wash✨ their✨ feet✨, and✨ fed✨ their✨ donkeys✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "They✨ arranged✨ their✨ gift✨ for✨ Joseph's✨ arrival✨ at✨ noon✨, because✨ they'd✨ heard✨ they✨ would✨ eat✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "When✨ Joseph✨ came✨ home✨, they✨ brought✨ him✨ the✨ gift✨ and✨ bowed✨ to✨ the✨ ground🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Joseph✨ asked✨ how✨ they✨ were✨. \"Is✨ your✨ father🫶 well✨, the✨ older✨ man✨ you✨ told✨ me✨ about✨? Is✨ he✨ still✨ alive✨?\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "\"Your✨ servant✨ our✨ father🫶 is✨ well✨ and✨ alive✨,\" they✨ answered✨, bowing✨ low✨ again✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Joseph✨ looked👀 up✨ and✨ saw✨ Benjamin✨, his✨ brother🫶 from✨ the✨ same✨ mother🫶. \"Is✨ this✨ the✨ youngest✨ brother🫶 you✨ told✨ me✨ about✨?\" he✨ asked✨. To✨ Benjamin✨ he✨ said✨, \"May✨ God🙏 be✨ gracious✨ to✨ you✨, my✨ son🫶.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Emotion✨ for✨ his✨ brother🫶 overwhelmed✨ Joseph✨. He✨ hurried✨ into✨ a✨ private✨ room✨ and✨ wept✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "He✨ washed✨ his✨ face✨, came✨ out✨, held✨ himself✨ together✨, and✨ said✨, \"Serve✨ the✨ food✨.\"",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "They✨ served✨ Joseph✨ separately✨, the✨ brothers🫶 separately✨, and✨ the✨ Egyptians✨ with✨ Joseph✨ separately✨. Egyptians✨ regarded✨ eating✨ with✨ Hebrews✨ as✨ an✨ abomination✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "The✨ brothers🫶 were✨ seated🌍 before✨ Joseph✨ from✨ oldest✨ to✨ youngest✨. They✨ stared🔥 at✨ one✨ another✨ in✨ disbelief✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Joseph✨ sent✨ servings✨ from✨ his✨ own✨ table✨. Benjamin's✨ serving✨ was✨ five✨ times✨ the✨ size✨ of✨ any✨ other✨ brother's🫶. They✨ drank✨ and✨ enjoyed✨ the✨ meal✨ with✨ Joseph✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
