@@ -285,6 +285,27 @@ class StandaloneVersionTests(unittest.TestCase):
             self.assertEqual(counts['pidgin']['verses'], len(source))
             self.assertEqual(base[('GEN', 1)][1]['versions']['pidgin'], 'Draft✨ 1💯.')
 
+    def test_owner_provisional_import_keeps_pending_status_distinct(self):
+        source = module['load_source']()[('GEN', 1)]
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            path = root / 'pidgin/GEN/1.json'
+            path.parent.mkdir(parents=True)
+            document = {'book': 'GEN', 'chapter': 1, 'mode': 'pidgin',
+                        'sourceSha256': module['source_hash'](source),
+                        'reviewStatus': 'pending', 'reviewIssues': ['Meaning review pending'],
+                        'verses': [{'number': number, 'text': f'Draft✨ {number}💯.'}
+                                   for number in sorted(source)]}
+            path.write_text(json.dumps(document), encoding='utf-8')
+            base = {('GEN', 1): {number: {'versions': {'pidgin': None}} for number in source}}
+            provisional = {'pidgin': {'chapters': 0, 'verses': 0},
+                           'genz': {'chapters': 0, 'verses': 0}}
+            counts = merger['import_reviewed_standalone'](base, root, True, provisional)
+            self.assertEqual(counts['pidgin']['verses'], 0)
+            self.assertEqual(provisional['pidgin']['verses'], len(source))
+            self.assertEqual(base[('GEN', 1)][1]['versions']['pidgin'], 'Draft✨ 1💯.')
+            self.assertEqual(json.loads(path.read_text(encoding='utf-8'))['reviewStatus'], 'pending')
+
     def test_batch_continues_after_rejection_and_can_retry_it(self):
         originals = {1: 'In the beginning God created heaven.',
                      2: 'Cain tilled the earth near the mountain.',

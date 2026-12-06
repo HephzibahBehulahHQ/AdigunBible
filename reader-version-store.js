@@ -17,8 +17,8 @@
   ]);
   const choices = Object.freeze([
     ['ai', 'Adigun Edition · Gen Z (AI Bible)'],
-    ['en', 'AdigunBible Gen Z pilot'],
-    ['pcm', 'Nigerian Pidgin'],
+    ['en', 'AdigunBible Gen Z · provisional'],
+    ['pcm', 'Nigerian Pidgin · provisional'],
     ['yo', 'Yoruba'],
     ['de', 'German · Luther 1912'],
     ['he', 'Hebrew'],

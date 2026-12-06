@@ -26,7 +26,9 @@ test('all books ship as independent version files, with exact corpus coverage', 
   const report = JSON.parse(await readFile('data/version-coverage.json', 'utf8'));
   assert.equal(rows.length, 31102);
   assert.equal(report.base_chapters, 1189);
-  assert.deepEqual(report.coverage, { mix: 31102, yoruba: 30514, german: 31102, hebrew: 28014, pidgin: 0, genz: 0 });
+  assert.deepEqual(report.coverage, { mix: 31102, yoruba: 30514, german: 31102, hebrew: 28014, pidgin: 3282, genz: 3282 });
+  assert.deepEqual(report.provisional_standalone.pidgin, { chapters: 108, verses: 3282 });
+  assert.deepEqual(report.provisional_standalone.genz, { chapters: 108, verses: 3282 });
   assert.equal(report.mismatched_chapters.yoruba.length, 16);
   assert.equal(report.mismatched_chapters.hebrew.length, 140);
 });
@@ -47,6 +49,22 @@ test('one shared selector loads Genesis, Psalms, and John and safely falls back'
   assert.equal(store.render('JHN', 5, 1, 'mix', ['de', 'yo']), null);
   assert.equal(store.availableCount('GEN', 1, 31, 'de'), 31);
   assert.equal(store.availableCount('GEN', 1, 31, 'yo'), 31);
+});
+
+test('provisional original modes load by book and retain the mixed fallback', async () => {
+  for (const book of ['GEN', 'EXO', 'LEV', 'NUM']) await store.loadBook(book);
+  for (const [book, chapter, count] of [['GEN', 1, 31], ['EXO', 40, 38], ['LEV', 18, 30]]) {
+    assert.equal(store.availableCount(book, chapter, count, 'pcm'), count);
+    assert.equal(store.availableCount(book, chapter, count, 'en'), count);
+    const verse = store.getVerse(book, chapter, 1, 'mixed fallback');
+    assert.ok(verse.versions.pidgin);
+    assert.ok(verse.versions.genz);
+    assert.notEqual(verse.versions.pidgin, verse.versions.genz);
+    assert.ok(store.render(book, chapter, 1, 'mixed fallback', ['pcm', 'en']));
+  }
+  const missing = store.getVerse('NUM', 1, 1, 'mixed fallback');
+  assert.equal(store.select(missing, 'pidgin'), 'mixed fallback');
+  assert.equal(store.select(missing, 'genz'), 'mixed fallback');
 });
 
 test('the AI Bible Gen Z edition is distinct and aligns by verse numbers', async () => {

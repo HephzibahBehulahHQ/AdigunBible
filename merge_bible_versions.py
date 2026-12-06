@@ -48,8 +48,8 @@ def read_vpl(path):
     return verses
 
 
-def import_reviewed_standalone(base_chapters, draft_root):
-    """Import only whole chapters with recorded editorial approval."""
+def import_reviewed_standalone(base_chapters, draft_root, include_pending=False, provisional_counts=None):
+    """Import approved chapters, or complete pending chapters for an owner-directed provisional release."""
     if not draft_root.exists():
         return {'pidgin': {'chapters': 0, 'verses': 0},
                 'genz': {'chapters': 0, 'verses': 0}}
@@ -65,15 +65,18 @@ def import_reviewed_standalone(base_chapters, draft_root):
                 raise ValueError(f'Wrong draft path or reference: {path}')
             if key not in base_chapters or document.get('mode') != mode:
                 raise ValueError(f'Unknown or wrong-mode draft: {path}')
-            if document.get('reviewStatus') != 'approved':
+            status = document.get('reviewStatus')
+            provisional = status == 'pending' and include_pending
+            if status != 'approved' and not provisional:
                 continue
-            if document.get('reviewIssues'):
-                raise ValueError(f'Unresolved editorial review issues: {path}')
-            if not document.get('reviewedBy') or not document.get('reviewedAt'):
-                raise ValueError(f'Missing reviewer identity/date: {path}')
-            checks = document.get('reviewChecks', {})
-            if any(checks.get(name) is not True for name in REVIEW_CHECKS):
-                raise ValueError(f'Missing editorial review check: {path}')
+            if not provisional:
+                if document.get('reviewIssues'):
+                    raise ValueError(f'Unresolved editorial review issues: {path}')
+                if not document.get('reviewedBy') or not document.get('reviewedAt'):
+                    raise ValueError(f'Missing reviewer identity/date: {path}')
+                checks = document.get('reviewChecks', {})
+                if any(checks.get(name) is not True for name in REVIEW_CHECKS):
+                    raise ValueError(f'Missing editorial review check: {path}')
             source = originals[key]
             if set(base_chapters[key]) != set(source):
                 raise ValueError(f'Incomplete reader chapter: {path}')
@@ -81,10 +84,13 @@ def import_reviewed_standalone(base_chapters, draft_root):
                 raise ValueError(f'Stale source hash: {path}')
             numbers = sorted(base_chapters[key])
             rows = helpers['validate_rows'](document.get('verses'), numbers, source, mode)
+            if provisional and document.get('failedVerses'):
+                raise ValueError(f'Incomplete provisional chapter: {path}')
             for row in rows:
                 base_chapters[key][row['number']]['versions'][mode] = row['text']
-            counts[mode]['chapters'] += 1
-            counts[mode]['verses'] += len(rows)
+            destination = provisional_counts[mode] if provisional and provisional_counts is not None else counts[mode]
+            destination['chapters'] += 1
+            destination['verses'] += len(rows)
     return counts
 
 
@@ -97,6 +103,8 @@ def main():
     parser.add_argument('--hebrew-nt', type=Path, default=ROOT / 'data/raw/hebsg_vpl.zip')
     parser.add_argument('--output', type=Path, default=ROOT / 'data/adigunbible_master.json')
     parser.add_argument('--standalone-drafts', type=Path, default=ROOT / 'data/standalone-drafts')
+    parser.add_argument('--include-pending', action='store_true',
+                        help='Owner-directed provisional release of complete pending standalone chapters')
     args = parser.parse_args()
     rows = json.loads(args.base.read_text(encoding='utf-8'))
     base_chapters = defaultdict(dict)
@@ -144,7 +152,10 @@ def main():
                                                          for book, chapter in extras]}
         report['mismatched_chapters'][version] = mismatches
 
-    report['reviewed_standalone'] = import_reviewed_standalone(base_chapters, args.standalone_drafts)
+    provisional = {mode: {'chapters': 0, 'verses': 0} for mode in ('pidgin', 'genz')}
+    report['reviewed_standalone'] = import_reviewed_standalone(
+        base_chapters, args.standalone_drafts, args.include_pending, provisional)
+    report['provisional_standalone'] = provisional
 
     report['coverage'] = dict(Counter({version: sum(bool(row['versions'][version]) for row in rows)
                                        for version in VERSIONS}))

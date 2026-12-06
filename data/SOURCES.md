@@ -21,7 +21,7 @@ The exporter also writes `data/base/adigunbible_glosses.json` from the reader's 
 
 `scripts/check-genz-voice.py` uses the repository's separately named Adigun-AiBible edition as a style comparison against the local formal Scripture source. Its held-out books and reports contain scores and hashes only; no wording from that separate edition is copied into original AdigunBible Gen Z drafts. Style scores are review warnings, never editorial approval or evidence of faithful meaning.
 
-No complete Nigerian Pidgin or standalone Gen Z corpus is included. Their schema fields are `null`, so the reader uses the mixed verse fallback. Do not copy a source solely because a repository's *software* license is open; Scripture-text rights must be verified separately.
+No complete Nigerian Pidgin or standalone Gen Z corpus is included. Owner-directed provisional drafts cover Genesis 1–50, Exodus 1–40, and Leviticus 1–18 (3,282 verses per mode); all other schema fields remain `null`, so the reader uses the mixed verse fallback. The provisional texts retain pending editorial review and are not an approved complete edition. Do not copy a source solely because a repository's *software* license is open; Scripture-text rights must be verified separately.
 
 ## Local draft models
 
