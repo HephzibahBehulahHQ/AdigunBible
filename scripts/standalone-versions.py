@@ -267,13 +267,15 @@ def genz_genesis_five_template(original):
     return None
 
 
-def prompt_for(mode):
+def prompt_for(mode, automatic_emojis=False):
+    emoji_instruction = ('Return plain verse text; the caller adds provisional emojis for editorial review.'
+                         if automatic_emojis else
+                         'Pair every word with one fitting emoji from ❤️ 🙏 ✨ 🔥 🫶 🌍 😭 👀 💯 🕊️.')
     common = ('Preserve every claim, negation, condition, name, speaker, command, promise, image, '
               'and verse boundary. Do not invent speech, events, or commentary. '
               'Use the provided source verses for meaning only; do not copy any existing Pidgin Bible '
               'or another Gen Z Bible edition. Return JSON: {"verses":[{"number":1,"text":"..."}]}. '
-              'Keep exactly the input verse numbers and order. Pair every word with one fitting emoji '
-              'from ❤️ 🙏 ✨ 🔥 🫶 🌍 😭 👀 💯 🕊️.')
+              'Keep exactly the input verse numbers and order. ' + emoji_instruction)
     if mode == 'pidgin':
         return ('Write fresh, idiomatic Nigerian Pidgin English Scripture for a standalone reading view. '
                 'Use natural Pidgin grammar and vocabulary throughout each whole verse, not English '
@@ -435,6 +437,31 @@ def run_local(url, model, mode, number, original, feedback='', previous='', foll
     return {'number': number, 'text': emojify_draft(output)}
 
 
+def run_local_batch(url, model, mode, verses):
+    parsed = urllib.parse.urlparse(url)
+    if parsed.scheme != 'http' or parsed.hostname not in ('127.0.0.1', 'localhost'):
+        raise ValueError('Local model URL must use loopback HTTP')
+    body = json.dumps({
+        'model': model,
+        'messages': [
+            {'role': 'system', 'content': prompt_for(mode, automatic_emojis=True)},
+            {'role': 'user', 'content': json.dumps(verses, ensure_ascii=False)},
+        ],
+        'max_tokens': 3600,
+        'temperature': 0.2,
+        'response_format': {'type': 'json_object'},
+        'chat_template_kwargs': {'enable_thinking': False},
+    }).encode('utf-8')
+    request = urllib.request.Request(url, data=body, headers={'Content-Type': 'application/json'})
+    with urllib.request.urlopen(request, timeout=360) as response:
+        payload = json.load(response)
+    rows = parse_model_output(payload['choices'][0]['message']['content'])
+    if not isinstance(rows, list) or any(not isinstance(row, dict) or
+                                         not isinstance(row.get('text'), str) for row in rows):
+        raise ValueError('Local model returned malformed batch verses')
+    return [{'number': row.get('number'), 'text': emojify_draft(row['text'])} for row in rows]
+
+
 def save_draft(path, document):
     path.parent.mkdir(parents=True, exist_ok=True)
     pending = path.with_suffix('.json.tmp')
@@ -468,8 +495,6 @@ def main(argv=None):
         args.chunk_size = 1 if args.provider == 'local' else 6
     if args.max_requests < 1 or not 1 <= args.chunk_size <= 8:
         parser.error('max-requests must be positive and chunk-size must be 1..8')
-    if args.provider == 'local' and args.chunk_size != 1:
-        parser.error('local drafting requires one verse per request')
     if args.provider != 'local' and args.continue_on_error:
         parser.error('--continue-on-error requires the local provider')
     if args.retry_failed and not args.continue_on_error:
@@ -548,6 +573,58 @@ def main(argv=None):
         for offset in range(0, len(missing), args.chunk_size):
             batch = missing[offset:offset + args.chunk_size]
             payload = [{'number': number, 'text': originals[number]} for number in batch]
+            if args.provider == 'local' and len(batch) > 1:
+                if requests >= args.max_requests:
+                    print(json.dumps({'requests_used': requests, 'next': f'{book} {chapter}:{batch[0]}',
+                                      'status': 'request cap reached'}))
+                    return 0
+                model_payload = [{'number': number,
+                                  'text': mix_sources.get((book, chapter, number), originals[number])}
+                                 for number in batch]
+                try:
+                    requests += 1
+                    generated = run_local_batch(args.local_url, model, args.mode, model_payload)
+                    if [row.get('number') for row in generated] != batch:
+                        raise ValueError('Model changed the verse numbers or order')
+                except (ValueError, KeyError) as error:
+                    if not args.continue_on_error:
+                        raise ValueError(f'Local batch failed {book} {chapter}:{batch[0]}–{batch[-1]}: {error}') from error
+                    for number in batch:
+                        failed[str(number)] = str(error)
+                    document['failedVerses'] = failed
+                    save_draft(path, document)
+                    print(json.dumps({'book': book, 'chapter': chapter, 'verses': batch,
+                                      'status': 'rejected batch', 'reason': str(error)}))
+                    continue
+                cleaned, rejected_batch = [], {}
+                for row in generated:
+                    number = row['number']
+                    try:
+                        candidate = validate_rows([row], [number], originals, args.mode)[0]
+                        model_input = mix_sources.get((book, chapter, number))
+                        if model_input is not None:
+                            reject_copied_mix(candidate, model_input)
+                            candidate['draftInput'] = 'reader-mix-glossed'
+                            candidate['draftInputSha256'] = hashlib.sha256(model_input.encode('utf-8')).hexdigest()
+                        candidate['draftMethod'] = 'local-batch-pending-review'
+                        cleaned.append(candidate)
+                        failed.pop(str(number), None)
+                    except ValueError as error:
+                        if not args.continue_on_error:
+                            raise ValueError(f'Local batch failed {book} {chapter}:{number}: {error}') from error
+                        failed[str(number)] = str(error)
+                        rejected_batch[number] = str(error)
+                if failed:
+                    document['failedVerses'] = failed
+                else:
+                    document.pop('failedVerses', None)
+                document['verses'].extend(cleaned)
+                document['verses'].sort(key=lambda row: row['number'])
+                save_draft(path, document)
+                if rejected_batch:
+                    print(json.dumps({'book': book, 'chapter': chapter,
+                                      'status': 'rejected batch rows', 'verses': rejected_batch}))
+                continue
             day_template = (pidgin_day_marker(originals[batch[0]])
                             if args.provider == 'local' and args.mode == 'pidgin' else None)
             genealogy_template = (pidgin_genealogy_template(originals[batch[0]])

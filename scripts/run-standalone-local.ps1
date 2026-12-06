@@ -3,6 +3,7 @@ param(
     [ValidatePattern('^[A-Za-z0-9]{3}$')][string]$Book,
     [int]$Chapter,
     [ValidateRange(1, 100000)][int]$MaxRequests = 1,
+    [ValidateRange(1, 8)][int]$ChunkSize = 1,
     [switch]$RepairInvalid,
     [switch]$ContinueOnError,
     [switch]$RetryFailed,
@@ -73,7 +74,8 @@ try {
         if ($Verses) { $generatorArgs += @('--verses', $Verses) }
     } else {
         $generatorArgs = @('scripts/standalone-versions.py', '--provider', 'local', '--mode', $Mode,
-                           '--max-requests', [string]$MaxRequests, '--model', $ModelName)
+                           '--max-requests', [string]$MaxRequests, '--chunk-size', [string]$ChunkSize,
+                           '--model', $ModelName)
         if ($Book) { $generatorArgs += @('--book', $Book.ToUpperInvariant()) }
         if ($Chapter -gt 0) { $generatorArgs += @('--chapter', [string]$Chapter) }
         if ($RepairInvalid) { $generatorArgs += '--repair-invalid' }

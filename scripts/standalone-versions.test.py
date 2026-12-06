@@ -51,6 +51,52 @@ class StandaloneVersionTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Repetitive output loop'):
             module['validate_rows'](loop, [14], original, 'pidgin')
 
+    def test_local_batch_drafts_multiple_verses_without_approval(self):
+        originals = {1: 'God made the sky.', 2: 'Noah entered the ark.'}
+        source = {('GEN', 1): originals}
+        calls = []
+
+        def fake_batch(_url, _model, _mode, verses):
+            calls.append([row['number'] for row in verses])
+            return [{'number': 1, 'text': module['emojify_draft']('Na God make sky.')},
+                    {'number': 2, 'text': module['emojify_draft']('Noah don carry body enter ark.')}]
+
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / 'data/standalone-drafts/pidgin/GEN/1.json'
+            overrides = {'ROOT': Path(directory), 'load_source': lambda: source,
+                         'load_mix_sources': lambda _mode: {}, 'run_local_batch': fake_batch}
+            with patch.dict(module['main'].__globals__, overrides):
+                with redirect_stdout(io.StringIO()):
+                    self.assertEqual(module['main'](['--mode', 'pidgin', '--book', 'GEN', '--chapter', '1',
+                                                     '--chunk-size', '2', '--max-requests', '1']), 0)
+            document = json.loads(path.read_text(encoding='utf-8'))
+            self.assertEqual(calls, [[1, 2]])
+            self.assertEqual([row['number'] for row in document['verses']], [1, 2])
+            self.assertEqual(document['reviewStatus'], 'pending')
+            self.assertTrue(all(row['draftMethod'] == 'local-batch-pending-review'
+                                for row in document['verses']))
+
+    def test_local_batch_keeps_valid_rows_when_one_is_rejected(self):
+        originals = {1: 'God made the sky.', 2: 'Noah entered the ark.'}
+        source = {('GEN', 1): originals}
+
+        def fake_batch(_url, _model, _mode, _verses):
+            return [{'number': 1, 'text': module['emojify_draft'](originals[1])},
+                    {'number': 2, 'text': module['emojify_draft']('Noah don carry body enter ark.')}]
+
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / 'data/standalone-drafts/pidgin/GEN/1.json'
+            overrides = {'ROOT': Path(directory), 'load_source': lambda: source,
+                         'load_mix_sources': lambda _mode: {}, 'run_local_batch': fake_batch}
+            with patch.dict(module['main'].__globals__, overrides):
+                with redirect_stdout(io.StringIO()):
+                    self.assertEqual(module['main'](['--mode', 'pidgin', '--book', 'GEN', '--chapter', '1',
+                                                     '--chunk-size', '2', '--continue-on-error',
+                                                     '--max-requests', '1']), 0)
+            document = json.loads(path.read_text(encoding='utf-8'))
+            self.assertEqual([row['number'] for row in document['verses']], [2])
+            self.assertIn('Source text copied', document['failedVerses']['1'])
+
     def test_repeated_day_marker_keeps_morning_and_day_number(self):
         source = module['load_source']()[('GEN', 1)]
         text = module['pidgin_day_marker'](source[13])
