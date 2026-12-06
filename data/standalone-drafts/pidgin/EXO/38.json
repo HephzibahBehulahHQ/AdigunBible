@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 38,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "85c8b33e50ae9c892b152c6c60177cada573ca04d63425c112e25b361ded7241",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check every courtyard size, pillar/base count, donated weight, census total, metal, and use of materials against reliable sources.",
+    "Exodus 38:4 grate height, 38:8 women and mirrors, 38:17 pillar bands/tops, 38:21 counting role, 38:26 census phrasing, and 38:28 silver allocation require independent meaning review.",
+    "Check Pidgin idiom, fresh Gen Z voice without added claims, emoji context, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "E✨ build✨ di✨ altar🙏 for✨ burnt🔥 offering✨ with✨ acacia✨ wood✨. E✨ long✨ five✨ cubits✨, wide✨ five✨ cubits✨, square✨ for✨ base✨, and✨ high✨ three✨ cubits✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "E✨ shape✨ horns✨ for✨ all✨ four✨ corners✨, join✨ dem✨ to✨ di✨ altar🙏 as✨ one✨, come✨ cover✨ di✨ whole💯 thing✨ with✨ bronze✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "E✨ make✨ every💯 altar🙏 tool✨ with✨ bronze✨: pots✨, shovels✨, bowls✨, meat✨ forks✨, and✨ fire🔥 pans✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "E✨ make✨ bronze✨ mesh✨ grate✨ for✨ di✨ altar🙏, set✨ am✨ under✨ di✨ rim✨, halfway✨ down✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "E✨ cast✨ four✨ rings✨ for✨ di✨ four✨ ends✨ of✨ di✨ bronze✨ grate✨, so✨ di✨ carrying✨ poles✨ fit✨ pass✨ through✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "E✨ make✨ di✨ carrying✨ poles✨ with✨ acacia✨ wood✨ and✨ cover✨ dem✨ with✨ bronze✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "E✨ pass✨ di✨ poles✨ through✨ di✨ rings✨ for✨ di✨ altar🙏 sides✨, so✨ dem✨ fit✨ carry✨ am✨; e✨ make✨ di✨ altar🙏 hollow✨ with✨ wooden✨ boards✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "E✨ make✨ bronze✨ basin✨ and✨ bronze✨ stand✨ from✨ mirrors✨ wey✨ women✨ wey✨ serve✨ for✨ di✨ meeting✨ tent✨ entrance✨ bring✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "E✨ build✨ di✨ courtyard✨. For✨ di✨ south✨ side✨, e✨ hang✨ fine✨ twisted-linen✨ curtains✨ wey✨ long✨ one✨ hundred✨ cubits✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Dat✨ south✨ side✨ get✨ twenty✨ pillars✨ and✨ twenty✨ bronze✨ bases✨; di✨ pillar✨ hooks✨ and✨ connecting✨ bands✨ na✨ silver✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "For✨ di✨ north✨ side✨, di✨ curtains✨ long✨ one✨ hundred✨ cubits✨ too✨, with✨ twenty✨ pillars✨ and✨ twenty✨ bronze✨ bases✨; di✨ hooks✨ and✨ bands✨ na✨ silver✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "For✨ di✨ west✨ side✨, di✨ curtains✨ long✨ fifty✨ cubits✨, with✨ ten✨ pillars✨ and✨ ten✨ bases✨; di✨ hooks✨ and✨ bands✨ na✨ silver✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "For✨ di✨ east✨ side✨, di✨ courtyard✨ stretch✨ fifty✨ cubits✨ across✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "For✨ one✨ side✨ of✨ di✨ gate✨, di✨ curtain✨ long✨ fifteen✨ cubits✨, with✨ three✨ pillars✨ and✨ three✨ bases✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "For✨ di✨ oda✨ side✨ of✨ di✨ courtyard✨ gate✨, di✨ curtain✨ long✨ fifteen✨ cubits✨ too✨, with✨ three✨ pillars✨ and✨ three✨ bases✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Every💯 curtain✨ wey✨ ring✨ di✨ courtyard✨ na✨ fine✨ twisted✨ linen✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Di✨ pillar✨ bases✨ na✨ bronze✨; di✨ hooks✨ and✨ bands✨ na✨ silver✨. E✨ cover✨ dia✨ tops✨ with✨ silver✨, and✨ silver✨ bands✨ join✨ all✨ di✨ courtyard✨ pillars✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Di✨ courtyard✨ gate✨ curtain✨ get✨ blue✨, purple✨, and✨ scarlet✨ embroidery✨ on✨ fine✨ twisted✨ linen✨. E✨ long✨ twenty✨ cubits✨, high✨ five✨ cubits✨, same✨ height✨ as✨ di✨ courtyard✨ curtains✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Di✨ gate✨ get✨ four✨ pillars✨ and✨ four✨ bronze✨ bases✨. Dia✨ hooks✨ na✨ silver✨; e✨ cover✨ dia✨ tops✨ and✨ bands✨ with✨ silver✨ too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Every💯 tent✨ peg✨ for✨ di✨ tabernacle✨ and✨ for✨ di✨ courtyard✨ all✨ round✨ na✨ bronze✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Dis✨ na✨ di✨ record✨ of✨ di✨ tabernacle✨ of✨ testimony✨ materials✨, counted✨ as✨ Moses✨ command✨. Ithamar✨, Aaron✨ di✨ priest🙏 pikin🫶, supervise✨ di✨ Levites✨ wey✨ do✨ di✨ counting✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Bezaleel✨, Uri✨ pikin🫶, Hur✨ grandpikin✨, from✨ Judah✨ tribe✨, do✨ everything💯 wey✨ di✨ LORD🙏 command✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Aholiab✨ join✨ am✨: Ahisamach✨ pikin🫶 from✨ Dan✨ tribe✨, skilled✨ for✨ carving✨, fine✨ work✨, and✨ embroidery✨ with✨ blue✨, purple✨, scarlet✨, and✨ fine✨ linen✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "All✨ di✨ donated✨ gold✨ wey✨ dem✨ use✨ for✨ di✨ holy-place🕊️ work✨ total✨ twenty-nine✨ talents✨ and✨ seven✨ hundred✨ thirty✨ shekels✨, by✨ di✨ sanctuary✨ shekel✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Di✨ silver✨ from✨ di✨ counted✨ congregation✨ total✨ one✨ hundred✨ talents✨ and✨ one✨ thousand✨ seven✨ hundred✨ seventy-five✨ shekels✨, by✨ di✨ sanctuary✨ shekel✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Each✨ person✨ pay✨ one✨ bekah✨, half✨ a✨ sanctuary✨ shekel✨. Dem✨ count✨ everybody💯 from✨ twenty✨ years✨ up✨: six✨ hundred✨ three✨ thousand✨ five✨ hundred✨ fifty✨ men✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Dem✨ use✨ di✨ one✨ hundred✨ silver✨ talents✨ cast✨ one✨ hundred✨ bases✨ for✨ di✨ sanctuary✨ and✨ curtain✨: one✨ talent✨ for✨ each✨ base✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "From✨ di✨ one✨ thousand✨ seven✨ hundred✨ seventy-five✨ shekels✨, e✨ make✨ pillar✨ hooks✨, cover✨ dia✨ tops✨, and✨ fit✨ dia✨ bands✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Di✨ bronze✨ wey✨ people✨ donate✨ total✨ seventy✨ talents✨ and✨ two✨ thousand✨ four✨ hundred✨ shekels✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "With✨ dat✨ bronze✨, e✨ make✨ bases✨ for✨ di✨ meeting✨ tent✨ entrance✨, di✨ bronze✨ altar🙏, e✨ bronze✨ grate✨, and✨ every💯 altar🙏 tool✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "E✨ still✨ make✨ bases✨ for✨ di✨ courtyard✨ all✨ round✨ and✨ for✨ di✨ courtyard✨ gate✨, plus✨ every💯 tent✨ peg✨ for✨ di✨ tabernacle✨ and✨ courtyard✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
