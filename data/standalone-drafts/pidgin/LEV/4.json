@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 4,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "3435efbbd3d5744d404dfa1337b435645d368db58efa23e673c0acd6c713f53f",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check priest, whole congregation, ruler, and ordinary-person cases separately, including the correct animal, blood placement, fat disposal, and forgiveness claims.",
+    "Leviticus 4:3 priest bringing guilt on people, 4:11–12 whole-bull disposal, and 4:31 aroma require independent meaning review.",
+    "Check Pidgin idiom, fresh reverent Gen Z voice, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Di✨ LORD🙏 speak✨ to✨ Moses✨, say✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Tell✨ Israel✨ people✨: If✨ person✨ do✨ something✨ wey✨ di✨ LORD🙏 command✨ say✨ make✨ nobody✨ do✨, even✨ if✨ e✨ no✨ know✨, na✨ sin😭 be✨ dat✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "If✨ na✨ di✨ anointed✨ priest🙏 sin😭 and✨ bring✨ guilt✨ for✨ di✨ people✨, make✨ e✨ bring✨ young✨ bull✨ wey✨ no✨ get✨ defect✨ to✨ di✨ LORD🙏 as✨ sin😭 offering✨ for✨ e✨ own✨ sin😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "E✨ go✨ bring✨ di✨ bull✨ to✨ di✨ meeting✨ tent✨ entrance✨ before✨ di✨ LORD🙏, put✨ e✨ hand✨ for✨ di✨ bull✨ head✨, and✨ slaughter😭 am✨ there✨ before✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Di✨ anointed✨ priest🙏 go✨ take✨ some✨ blood😭 from✨ di✨ bull✨ and✨ carry✨ am✨ enter✨ di✨ meeting✨ tent✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Di✨ priest🙏 go✨ dip✨ e✨ finger✨ inside✨ di✨ blood😭 and✨ sprinkle✨ am✨ seven✨ times✨ before✨ di✨ LORD🙏, for✨ front✨ of✨ di✨ sanctuary✨ curtain✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "E✨ go✨ rub✨ some✨ blood😭 for✨ di✨ horns✨ of✨ di✨ fragrant-incense✨ altar🙏 before✨ di✨ LORD🙏 inside✨ di✨ meeting✨ tent✨. E✨ go✨ pour✨ di✨ rest🕊️ of✨ di✨ bull✨ blood😭 for✨ di✨ base✨ of✨ di✨ burnt-offering🔥 altar🙏 by✨ di✨ tent✨ entrance✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "E✨ go✨ remove✨ all✨ di✨ sin-offering✨ bull✨ fat✨: di✨ fat✨ wey✨ cover✨ di✨ inner✨ parts✨ and✨ all✨ di✨ fat✨ wey✨ dey✨ for✨ dem✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "E✨ go✨ remove✨ di✨ two✨ kidneys✨ with✨ dia✨ fat✨ near✨ di✨ loins✨, plus✨ di✨ fatty✨ covering✨ over✨ di✨ liver✨ together✨ with✨ di✨ kidneys✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Na✨ same✨ parts✨ dem✨ remove✨ from✨ peace-offering🕊️ bull✨; di✨ priest🙏 go✨ burn🔥 dem✨ for✨ di✨ burnt-offering🔥 altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "But✨ di✨ bull✨ skin✨, all✨ e✨ flesh✨, head✨, legs✨, inner✨ parts✨, and✨ dung✨ remain✨ with✨ di✨ body✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "E✨ go✨ carry✨ di✨ whole💯 bull✨ outside✨ di✨ camp✨ to✨ clean✨ place✨ wey✨ dem✨ dey✨ pour✨ ashes✨ and✨ burn🔥 am✨ there✨ on✨ wood✨ fire🔥.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "If✨ all✨ Israel✨ community✨ sin😭 without✨ knowing✨, and✨ nobody✨ for✨ di✨ assembly✨ notice👀 say✨ dem✨ break✨ one✨ of✨ di✨ LORD🙏 commands✨, dem✨ still✨ get✨ guilt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "When✨ di✨ community✨ come✨ know✨ di✨ sin😭, dem✨ go✨ bring✨ young✨ bull✨ for✨ sin😭 offering✨ before✨ di✨ meeting✨ tent✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Di✨ community✨ elders✨ go✨ put✨ dia✨ hands✨ for✨ di✨ bull✨ head✨ before✨ di✨ LORD🙏, then✨ dem✨ go✨ slaughter😭 di✨ bull✨ there✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Di✨ anointed✨ priest🙏 go✨ carry✨ some✨ of✨ di✨ bull✨ blood😭 enter✨ di✨ meeting✨ tent✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "E✨ go✨ dip✨ e✨ finger✨ for✨ di✨ blood😭 and✨ sprinkle✨ am✨ seven✨ times✨ before✨ di✨ LORD🙏, for✨ front✨ of✨ di✨ curtain✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "E✨ go✨ rub✨ some✨ blood😭 for✨ di✨ horns✨ of✨ di✨ altar🙏 before✨ di✨ LORD🙏 inside✨ di✨ meeting✨ tent✨, then✨ pour✨ di✨ rest🕊️ for✨ di✨ base✨ of✨ di✨ burnt-offering🔥 altar🙏 by✨ di✨ tent✨ entrance✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "E✨ go✨ remove✨ all✨ di✨ bull✨ fat✨ and✨ burn🔥 am✨ for✨ di✨ altar🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "E✨ go✨ handle✨ dis✨ bull✨ like✨ di✨ first✨ sin-offering✨ bull✨. Di✨ priest🙏 go✨ make✨ atonement✨ for✨ di✨ people✨, and✨ dem✨ go✨ receive✨ forgiveness✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "E✨ go✨ carry✨ di✨ bull✨ outside✨ di✨ camp✨ and✨ burn🔥 am✨ like✨ di✨ first✨ one✨. Dis✨ na✨ sin😭 offering✨ for✨ di✨ community✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "If✨ ruler✨ break✨ any✨ command✨ of✨ di✨ LORD🙏 e✨ God🙏 without✨ knowing✨, do✨ wetin✨ dem✨ forbid✨, e✨ still✨ get✨ guilt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "When✨ e✨ come✨ know✨ di✨ sin😭, make✨ e✨ bring✨ young✨ male✨ goat✨ wey✨ no✨ get✨ defect✨ as✨ e✨ offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "E✨ go✨ put✨ e✨ hand✨ for✨ di✨ goat✨ head✨ and✨ slaughter😭 am✨ where✨ dem✨ dey✨ slaughter😭 burnt🔥 offerings✨ before✨ di✨ LORD🙏; na✨ sin😭 offering✨ be✨ dis✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Di✨ priest🙏 go✨ use✨ e✨ finger✨ rub✨ some✨ sin-offering✨ blood😭 for✨ di✨ horns✨ of✨ di✨ burnt-offering🔥 altar🙏, then✨ pour✨ di✨ rest🕊️ for✨ di✨ altar🙏 base✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "E✨ go✨ burn🔥 all✨ di✨ fat✨ for✨ di✨ altar🙏 like✨ peace-offering🕊️ fat✨. Di✨ priest🙏 go✨ make✨ atonement✨ for✨ di✨ ruler✨ sin😭, and✨ e✨ go✨ receive✨ forgiveness✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "If✨ ordinary✨ person✨ do✨ wetin✨ di✨ LORD🙏 forbid✨ without✨ knowing✨, e✨ still✨ get✨ guilt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "When✨ e✨ come✨ know✨ e✨ sin😭, make✨ e✨ bring✨ young✨ female✨ goat✨ wey✨ no✨ get✨ defect✨ for✨ dat✨ sin😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "E✨ go✨ put✨ e✨ hand✨ for✨ di✨ sin-offering✨ head✨ and✨ slaughter😭 am✨ for✨ di✨ burnt-offering🔥 place✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Di✨ priest🙏 go✨ use✨ e✨ finger✨ rub✨ some✨ blood😭 for✨ di✨ burnt-offering🔥 altar🙏 horns✨, then✨ pour✨ all✨ di✨ rest🕊️ for✨ di✨ altar🙏 base✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "E✨ go✨ remove✨ all✨ di✨ fat✨ like✨ for✨ peace🕊️ offering✨. Di✨ priest🙏 go✨ burn🔥 am✨ for✨ di✨ altar🙏 as✨ pleasing✨ aroma✨ to✨ di✨ LORD🙏, make✨ atonement✨ for✨ di✨ person✨, and✨ e✨ go✨ receive✨ forgiveness✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "If✨ e✨ choose✨ lamb✨ for✨ sin😭 offering✨ instead✨, make✨ e✨ bring✨ female✨ lamb✨ wey✨ no✨ get✨ defect✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "E✨ go✨ put✨ e✨ hand✨ for✨ di✨ lamb✨ head✨ and✨ slaughter😭 am✨ as✨ sin😭 offering✨ where✨ dem✨ dey✨ slaughter😭 burnt🔥 offerings✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Di✨ priest🙏 go✨ use✨ e✨ finger✨ rub✨ some✨ blood😭 for✨ di✨ burnt-offering🔥 altar🙏 horns✨, then✨ pour✨ all✨ di✨ rest🕊️ for✨ di✨ altar🙏 base✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "E✨ go✨ remove✨ all✨ di✨ fat✨ like✨ dem✨ dey✨ do✨ for✨ peace-offering🕊️ lamb✨. Di✨ priest🙏 go✨ burn🔥 am✨ for✨ di✨ altar🙏 with✨ di✨ LORD🙏 fire🔥 offerings✨, make✨ atonement✨ for✨ e✨ sin😭, and✨ e✨ go✨ receive✨ forgiveness✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 5,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "282a55f8bad24435e60a1770afb8d34a88894dd95958c2321dd206d6cc7f6d84",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check witness duty, three impurity/oath cases, confession, affordability ladder, and all atonement/forgiveness claims.",
+    "Leviticus 5:1 public oath/call for witnesses, 5:4 rash oath, 5:8 bird neck/head, and 5:15–18 valuation and restitution need independent meaning review.",
+    "Check Pidgin idiom, fresh reverent Gen Z voice, every emoji choice, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "If✨ someone✨ hears✨ a✨ public✨ call✨ for✨ witnesses✨ and✨ has✨ seen👀 or✨ knows✨ what✨ happened✨ but✨ stays✨ silent✨, that✨ silence✨ leaves✨ them✨ guilty✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "If✨ someone✨ touches✨ an✨ unclean✨ thing✨, like✨ the✨ carcass✨ of✨ an✨ unclean✨ wild✨ animal✨, livestock🌍 animal✨, or✨ crawling✨ creature✨, even✨ without✨ noticing✨, they✨ become✨ unclean✨ and✨ guilty✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "If✨ they✨ touch✨ a✨ person's✨ uncleanness✨, whatever✨ kind✨ makes✨ someone✨ unclean✨, and✨ do✨ not✨ realize✨ it✨, then✨ discover✨ it✨, they✨ are✨ guilty✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "If✨ someone✨ blurts✨ out✨ an✨ oath✨ to✨ do✨ good✨ or✨ bad✨ and✨ does✨ not✨ grasp✨ what✨ they✨ swore✨, then✨ comes✨ to✨ know✨ it✨, they✨ are✨ guilty✨ of✨ that✨ oath✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "When✨ any✨ of✨ these✨ leaves✨ them✨ guilty✨, they✨ have✨ to✨ name✨ the✨ sin😭 and✨ confess✨ it✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "They✨ bring✨ the✨ LORD🙏 a✨ female✨ lamb✨ or✨ young✨ goat✨ from✨ the✨ flock✨ as✨ a✨ sin😭 offering✨. The✨ priest🙏 makes✨ atonement✨ for✨ their✨ sin😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "If✨ they✨ cannot✨ afford✨ a✨ lamb✨, they✨ bring✨ the✨ LORD🙏 two✨ turtledoves✨ or✨ two✨ young✨ pigeons✨ for✨ their✨ guilt✨: one✨ sin😭 offering✨, one✨ burnt🔥 offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "They✨ bring✨ the✨ birds✨ to✨ the✨ priest🙏. He✨ offers✨ the✨ sin-offering✨ bird✨ first✨, twisting✨ its✨ neck✨ but✨ not✨ separating✨ the✨ head✨ completely✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "He✨ splashes✨ some✨ sin-offering✨ blood😭 against✨ the✨ altar's🙏 side✨ and✨ drains✨ the✨ rest🕊️ at✨ its✨ base✨. This✨ is✨ the✨ sin😭 offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "He✨ offers✨ the✨ second✨ bird✨ as✨ a✨ burnt🔥 offering✨ by✨ its✨ appointed✨ method✨. The✨ priest🙏 makes✨ atonement✨ for✨ the✨ sin😭, and✨ they✨ are✨ forgiven✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "If✨ they✨ cannot✨ afford✨ two✨ birds✨, they✨ bring✨ one-tenth✨ of✨ an✨ ephah✨ of✨ fine✨ flour✨ as✨ a✨ sin😭 offering✨. No✨ oil✨, no✨ frankincense✨: this✨ is✨ a✨ sin😭 offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "They✨ bring✨ the✨ flour✨ to✨ the✨ priest🙏. He✨ takes✨ a✨ handful✨ as✨ the✨ reminder✨ portion✨ and✨ burns🔥 it✨ on✨ the✨ altar🙏 among✨ the✨ LORD's🙏 fire🔥 offerings✨. This✨ is✨ a✨ sin😭 offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "The✨ priest🙏 makes✨ atonement✨ for✨ the✨ sin😭 in✨ any✨ of✨ these✨ cases✨, and✨ the✨ person✨ is✨ forgiven✨. The✨ rest🕊️ of✨ the✨ flour✨ belongs✨ to✨ the✨ priest🙏, as✨ with✨ a✨ grain✨ offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "The✨ LORD🙏 spoke✨ to✨ Moses✨ again✨. He✨ said✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "If✨ someone✨ misuses✨ the✨ LORD's🙏 holy🕊️ things✨ without✨ realizing✨ it✨, they✨ bring✨ him✨ a✨ ram✨ from✨ the✨ flock✨, one✨ without✨ defect✨, as✨ a✨ guilt✨ offering✨. Its✨ value✨ is✨ set✨ in✨ silver✨ shekels✨ by✨ the✨ sanctuary✨ standard✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "They✨ repay✨ the✨ harm✨ done✨ to✨ the✨ holy🕊️ thing✨, add✨ one-fifth✨ more✨, and✨ give✨ it✨ to✨ the✨ priest🙏. With✨ the✨ guilt-offering✨ ram✨, the✨ priest🙏 makes✨ atonement✨ and✨ the✨ person✨ is✨ forgiven✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "If✨ someone✨ does✨ what✨ the✨ LORD's🙏 commands✨ forbid✨, even✨ without✨ knowing✨ it✨, they✨ still✨ carry✨ guilt✨ and✨ its✨ responsibility✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "They✨ bring✨ the✨ priest🙏 a✨ ram✨ without✨ defect✨ from✨ the✨ flock✨, at✨ the✨ set✨ value✨, as✨ a✨ guilt✨ offering✨. The✨ priest🙏 makes✨ atonement✨ for✨ that✨ unwitting✨ wrong✨, and✨ the✨ person✨ is✨ forgiven✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "This✨ is✨ a✨ guilt✨ offering✨. The✨ person✨ really✨ has✨ wronged✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
