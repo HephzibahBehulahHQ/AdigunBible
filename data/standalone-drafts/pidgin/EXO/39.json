@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 39,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "2555f84aefeaaa4e1bd307190b45b6ae42218b9b89c7d9d3be4436f34f37e02e",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check priestly garment construction, each color and material, the four gemstone rows, twelve tribe names, and attachment placement against reliable sources.",
+    "Exodus 39:1 service clothes, 39:10-13 gemstone identifications, 39:23 neck opening, and 39:34 outer-hide identity require independent meaning review.",
+    "Check Pidgin idiom, fresh Gen Z voice without added claims, emoji context, and actual reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Dem✨ use✨ blue✨, purple✨, and✨ scarlet✨ thread✨ make✨ clothes✨ for✨ holy-place🕊️ service✨ and✨ Aaron✨ holy🕊️ garments✨, just✨ as✨ di✨ LORD🙏 command✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "E✨ make✨ di✨ ephod✨ with✨ gold✨, blue✨, purple✨, scarlet✨, and✨ fine✨ twisted✨ linen✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Dem✨ hammer✨ gold✨ into✨ thin✨ sheets✨, cut✨ am✨ into✨ threads✨, and✨ weave✨ am✨ with✨ blue✨, purple✨, scarlet✨, and✨ fine✨ linen✨; na✨ skilled✨ work✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Dem✨ make✨ shoulder✨ pieces✨ for✨ di✨ ephod✨ and✨ join✨ dem✨ for✨ both✨ edges✨, so✨ di✨ whole💯 thing✨ hold✨ together✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Di✨ woven✨ waistband✨ wey✨ dey✨ on✨ di✨ ephod✨ match✨ am✨: gold✨, blue✨, purple✨, scarlet✨, and✨ fine✨ twisted✨ linen✨, as✨ di✨ LORD🙏 command✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Dem✨ set✨ onyx✨ stones✨ inside✨ gold✨ settings✨, engrave✨ each✨ one✨ like✨ seal🌍 with✨ Israel✨ children🫶 names✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "E✨ fix✨ di✨ stones✨ for✨ di✨ ephod✨ shoulders✨ as✨ reminder✨ of✨ Israel✨ children🫶, just✨ as✨ di✨ LORD🙏 command✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "E✨ make✨ di✨ breastpiece✨ with✨ skilled✨ work✨ like✨ di✨ ephod✨, with✨ gold✨, blue✨, purple✨, scarlet✨, and✨ fine✨ twisted✨ linen✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Dem✨ fold✨ di✨ breastpiece✨ double✨ into✨ square✨ shape✨; e✨ long✨ one✨ span✨ and✨ wide✨ one✨ span✨ after✨ dem✨ fold✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Dem✨ set✨ four✨ rows✨ of✨ stones✨ inside✨ am✨. First✨ row✨ get✨ sardius✨, topaz✨, and✨ carbuncle✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Second✨ row✨ get✨ emerald✨, sapphire✨, and✨ diamond✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Third✨ row✨ get✨ ligure✨, agate✨, and✨ amethyst✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Fourth✨ row✨ get✨ beryl✨, onyx✨, and✨ jasper✨; gold✨ settings✨ hold✨ di✨ stones✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Di✨ twelve✨ stones✨ match✨ di✨ twelve✨ names✨ of✨ Israel✨ children🫶, one✨ engraved✨ name✨ for✨ each✨ tribe✨ like✨ seal🌍 mark✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Dem✨ make✨ twisted✨ pure-gold✨ chains✨ for✨ di✨ ends✨ of✨ di✨ breastpiece✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Dem✨ make✨ two✨ gold✨ settings✨ and✨ two✨ gold✨ rings✨, come✨ fix✨ di✨ rings✨ to✨ both✨ ends✨ of✨ di✨ breastpiece✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Dem✨ pass✨ di✨ two✨ twisted✨ gold✨ chains✨ through✨ di✨ two✨ rings✨ at✨ di✨ breastpiece✨ ends✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Dem✨ fasten✨ di✨ oda✨ ends✨ of✨ di✨ two✨ chains✨ to✨ di✨ gold✨ settings✨ for✨ di✨ front✨ of✨ di✨ ephod✨ shoulder✨ pieces✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Dem✨ make✨ two✨ more✨ gold✨ rings✨ and✨ put✨ dem✨ for✨ di✨ breastpiece✨ inner✨ edge✨, di✨ side✨ wey✨ face✨ di✨ ephod✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Dem✨ set✨ another✨ two✨ gold✨ rings✨ on✨ di✨ ephod✨ front✨, low✨ down✨ near✨ e✨ joining✨ place✨, just✨ above✨ di✨ woven✨ waistband✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Dem✨ tie✨ di✨ breastpiece✨ rings✨ to✨ di✨ ephod✨ rings✨ with✨ blue✨ cord✨, so✨ e✨ stay✨ above✨ di✨ waistband✨ and✨ no✨ shift✨ from✨ di✨ ephod✨, as✨ di✨ LORD🙏 command✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "E✨ weave✨ di✨ robe✨ wey✨ go✨ with✨ di✨ ephod✨, all✨ blue✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Di✨ robe✨ get✨ neck✨ opening✨ for✨ middle✨ like✨ armor✨ shirt✨, with✨ strong💯 band✨ round✨ di✨ opening✨ so✨ e✨ no✨ tear✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Dem✨ sew✨ pomegranate✨ shapes✨ with✨ blue✨, purple✨, scarlet✨, and✨ twisted✨ linen✨ round✨ di✨ robe✨ hem✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Dem✨ make✨ pure-gold✨ bells✨ and✨ put✨ dem✨ between✨ di✨ pomegranates✨ round✨ di✨ robe✨ hem✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "One✨ bell✨, one✨ pomegranate✨, one✨ bell✨, one✨ pomegranate✨, all✨ round✨ di✨ hem✨ for✨ priest🙏 service✨, as✨ di✨ LORD🙏 command✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Dem✨ weave✨ fine-linen✨ tunics✨ for✨ Aaron✨ and✨ e✨ sons🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Dem✨ make✨ fine-linen✨ turban✨, fine-linen✨ caps✨, and✨ underwear✨ from✨ fine✨ twisted✨ linen✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Dem✨ embroider✨ di✨ sash✨ with✨ fine✨ twisted✨ linen✨, blue✨, purple✨, and✨ scarlet✨, as✨ di✨ LORD🙏 command✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Dem✨ make✨ pure-gold✨ plate✨ for✨ di✨ holy🕊️ crown✨ and✨ engrave✨ am✨ like✨ seal🌍: HOLINESS✨ TO✨ THE✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Dem✨ tie✨ blue✨ cord✨ to✨ di✨ plate✨ to✨ fasten✨ am✨ high✨ on✨ di✨ turban✨, as✨ di✨ LORD🙏 command✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Na✨ so✨ dem✨ finish✨ all✨ di✨ work✨ for✨ di✨ meeting✨ tent✨ tabernacle✨. Israel✨ people✨ do✨ everything💯 wey✨ di✨ LORD🙏 command✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "Dem✨ carry✨ di✨ tabernacle✨ come✨ meet✨ Moses✨: di✨ tent✨ and✨ every💯 part✨, clasps✨, frames✨, crossbars✨, pillars✨, and✨ bases✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Dem✨ bring✨ di✨ red-dyed✨ ram-skin✨ cover✨, di✨ outer✨ skin✨ cover✨, and✨ di✨ curtain✨ wey✨ divide✨ di✨ space✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "Dem✨ bring✨ di✨ ark🌍 of✨ di✨ testimony✨, e✨ carrying✨ poles✨, and✨ di✨ mercy✨ seat🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "Dem✨ bring✨ di✨ table✨, all✨ e✨ tools✨, and✨ di✨ bread✨ wey✨ dem✨ set✨ before✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "Dem✨ bring✨ di✨ pure-gold✨ lampstand✨, e✨ arranged✨ lamps✨, all✨ e✨ tools✨, and✨ di✨ oil✨ for✨ di✨ light🔥.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 38,
+      "text": "Dem✨ bring✨ di✨ gold✨ altar🙏, anointing✨ oil✨, sweet✨ incense✨, and✨ di✨ curtain✨ for✨ di✨ tabernacle✨ entrance✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 39,
+      "text": "Dem✨ bring✨ di✨ bronze✨ altar🙏, e✨ bronze✨ grate✨, poles✨ and✨ tools✨, plus✨ di✨ bronze✨ basin✨ and✨ e✨ stand✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 40,
+      "text": "Dem✨ bring✨ di✨ courtyard✨ curtains✨, pillars✨, bases✨, gate✨ curtain✨, ropes✨, pegs✨, and✨ every💯 tool✨ for✨ meeting-tent✨ service✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 41,
+      "text": "Dem✨ bring✨ di✨ holy-place🕊️ service✨ clothes✨, Aaron✨ di✨ priest🙏 holy🕊️ garments✨, and✨ e✨ sons🫶 garments✨ for✨ dia✨ priest🙏 work✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 42,
+      "text": "Israel✨ people✨ make✨ every💯 part✨ exactly✨ as✨ di✨ LORD🙏 command✨ Moses✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 43,
+      "text": "Moses✨ inspect✨ all✨ di✨ work✨. Dem✨ do✨ am✨ just✨ as✨ di✨ LORD🙏 command✨, so✨ Moses✨ bless🙏 dem✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
