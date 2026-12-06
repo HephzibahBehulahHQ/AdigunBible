@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 22,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "5774822abc73492fb3a52c153538fc2ad47914eff0b6cc58be25d952925be823",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify theft multiples, day/night bloodguilt, caretaker and borrower liability, hired-property clause, bride-price law, capital penalties, outsider/widow/orphan protections, loan and cloak rules, and firstborn offerings.",
+    "Exodus 22:15 hire clause, 22:18 witch/sorceress, and 22:28 gods/judges/God wording need original-language/source-witness review before approval.",
+    "Keep divine legal speech authoritative. Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "'If✨ someone✨ steals✨ an✨ ox✨ or✨ sheep✨ and✨ kills😭 or✨ sells✨ it✨, he✨ must✨ repay✨ five✨ oxen✨ for✨ one✨ ox✨ or✨ four✨ sheep✨ for✨ one✨ sheep✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "'If✨ a✨ thief✨ breaks✨ in✨ at✨ night✨ and✨ someone✨ strikes✨ him✨ dead✨, the✨ defender✨ bears✨ no✨ bloodguilt😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "'But✨ if✨ the✨ sun🔥 is✨ up✨ when✨ he✨ is✨ struck✨, there✨ is✨ bloodguilt😭. The✨ thief✨ must✨ repay✨ everything💯; if✨ he✨ owns✨ nothing✨, he✨ is✨ sold✨ to✨ repay✨ the✨ theft✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "'If✨ the✨ stolen✨ ox✨, donkey✨, or✨ sheep✨ is✨ found✨ alive✨ in✨ the✨ thief's✨ hands✨, he✨ must✨ pay✨ back✨ two✨ for✨ one✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "'If✨ someone✨ lets✨ his✨ animals✨ graze✨ another✨ person's✨ field🌍 or✨ vineyard✨, he✨ must✨ repay✨ with✨ the✨ best✨ from✨ his✨ own✨ field🌍 or✨ vineyard✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "'If✨ someone✨ starts🔥 a✨ fire🔥 that✨ spreads✨ through✨ thorns✨ and✨ burns🔥 grain✨ stacks✨, standing✨ crops✨, or✨ a✨ field🌍, that✨ person✨ must✨ repay✨ the✨ loss✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "'If✨ a✨ man✨ keeps✨ his✨ neighbour's✨ money✨ or✨ goods✨ and✨ a✨ thief✨ takes✨ them✨ from✨ his✨ house✨, the✨ thief✨ must✨ repay✨ double✨ if✨ caught✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "'If✨ the✨ thief✨ is✨ not✨ found✨, bring✨ the✨ householder✨ before✨ the✨ judges✨ to✨ decide✨ whether✨ he✨ took✨ his✨ neighbour's✨ property✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "'For✨ a✨ dispute✨ about✨ an✨ ox✨, donkey✨, sheep✨, clothing✨, or✨ any✨ lost✨ thing✨ claimed✨ by✨ two✨ people✨, both✨ must✨ face✨ the✨ judges✨. Whoever✨ they✨ find✨ guilty✨ must✨ pay✨ double✨ to✨ the✨ other✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "'If✨ someone✨ leaves✨ a✨ donkey✨, ox✨, sheep✨, or✨ another✨ animal✨ with✨ a✨ neighbour✨ for✨ care✨, and✨ it✨ dies😭, is✨ injured✨, or✨ disappears✨ with✨ no✨ witness✨,'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "'the✨ caretaker✨ must✨ swear✨ before✨ the✨ LORD🙏 that✨ he✨ did✨ not✨ take✨ it✨. The✨ owner✨ must✨ accept✨ that✨ oath✨, and✨ the✨ caretaker✨ pays✨ nothing✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "'But✨ if✨ a✨ thief✨ steals✨ the✨ animal✨ from✨ the✨ caretaker✨, he✨ must✨ repay✨ its✨ owner✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "'If✨ a✨ wild✨ beast✨ tears✨ it✨ apart✨, the✨ caretaker✨ must✨ bring✨ the✨ remains✨ as✨ proof✨. He✨ does✨ not✨ pay✨ for✨ what✨ the✨ beast✨ tore✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "'If✨ someone✨ borrows✨ a✨ neighbour's✨ animal✨ or✨ other✨ property✨ and✨ it✨ is✨ injured✨ or✨ dies😭 while✨ the✨ owner✨ is✨ absent✨, the✨ borrower✨ must✨ repay✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "'If✨ the✨ owner✨ is✨ there✨, the✨ borrower✨ does✨ not✨ repay✨. If✨ it✨ was✨ rented✨, its✨ hire✨ fee✨ covers✨ the✨ loss✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "'If✨ a✨ man✨ persuades✨ an✨ unbetrothed✨ virgin✨ to✨ sleep✨ with✨ him✨, he✨ must✨ pay✨ the✨ bride-price✨ and✨ marry✨ her✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "'If✨ her✨ father🫶 refuses✨ to✨ give✨ her✨ to✨ him✨, the✨ man✨ must✨ still✨ pay✨ money✨ equal✨ to✨ a✨ virgin's✨ bride-price✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "'Do✨ not✨ allow✨ a✨ sorceress✨ to✨ live✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "'Anyone✨ who✨ has✨ sexual✨ relations✨ with✨ an✨ animal✨ must✨ be✨ put✨ to✨ death😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "'Anyone✨ who✨ sacrifices✨ to✨ any✨ god🙏 other✨ than✨ the✨ LORD🙏 must✨ be✨ destroyed😭.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "'Do✨ not✨ harass✨ or✨ oppress✨ a✨ foreigner✨ living✨ among✨ you✨. You✨ yourselves✨ lived✨ as✨ strangers✨ in✨ Egypt✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "'Do✨ not✨ hurt✨ a✨ widow✨ or✨ a✨ child🫶 without✨ a✨ father🫶.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "'If✨ you✨ hurt✨ them✨ and✨ they✨ cry😭 out✨ to✨ me✨, I✨ will✨ hear✨ them✨ without✨ fail✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "'My✨ anger✨ will✨ blaze✨, and✨ I✨ will✨ kill😭 you✨ with✨ the✨ sword✨. Your✨ wives✨ will✨ be✨ widows✨, and✨ your✨ children🫶 will✨ lose✨ their✨ fathers🫶.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "'If✨ you✨ lend✨ money✨ to✨ a✨ poor✨ person✨ among✨ my✨ people✨, do✨ not✨ act✨ like✨ a✨ lender✨ who✨ exploits✨ him✨. Charge✨ no✨ interest✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "'If✨ you✨ take✨ your✨ neighbour's✨ cloak✨ as✨ security✨ for✨ a✨ debt✨, return✨ it✨ before✨ sunset🔥.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "'That✨ cloak✨ is✨ his✨ only✨ covering✨ against✨ the✨ cold✨. What✨ will✨ he✨ sleep✨ in✨? When✨ he✨ cries✨ to✨ me✨, I✨ will✨ hear✨, because✨ I✨ am✨ gracious✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "'Do✨ not✨ insult✨ the✨ gods🙏 or✨ curse😭 a✨ leader✨ of✨ your✨ people✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "'Do✨ not✨ delay✨ bringing✨ the✨ first✨ of✨ your✨ harvest✨ and✨ drink✨ offerings✨. Give✨ me✨ your✨ firstborn✨ sons🫶.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "'Do✨ the✨ same✨ with✨ your✨ oxen✨ and✨ sheep✨. Let✨ each✨ firstborn✨ stay✨ with✨ its✨ mother🫶 seven✨ days✨; give✨ it✨ to✨ me✨ on✨ day✨ eight✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "'Be✨ holy🕊️ people✨ for✨ me✨. Do✨ not✨ eat✨ meat✨ torn✨ from✨ an✨ animal✨ by✨ wild✨ beasts✨ in✨ the✨ field🌍; throw✨ it✨ to✨ the✨ dogs✨.'",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
