@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 3,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "ba93d7997efd29733ab6a3114b5932fab28fbbe95564e418d66a003e8924e770",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify the angel/LORD/God referents, the divine name and Exodus 3:14–15 wording, Jethro versus Reuel, all six named peoples, the sign, the three-day request, the king’s refusal and mighty-hand syntax, and the silver/gold request.",
+    "Keep divine speech authoritative. Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Moses✨ dey✨ care✨ for✨ the✨ sheep✨ and✨ goats✨ of✨ im✨ father-in-law🫶 Jethro✨, the✨ priest🙏 for✨ Midian✨. E✨ lead✨ them✨ cross✨ the✨ far✨ side✨ of✨ the✨ wilderness✨ till✨ e✨ reach✨ Horeb✨, the✨ mountain🌍 of✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "There✨ the✨ angel✨ of✨ the✨ LORD🙏 appear✨ to✨ am✨ inside✨ flame🔥 wey✨ dey✨ burn🔥 from✨ bush✨. Moses✨ look👀 well✨: fire🔥 dey✨ there✨, but✨ the✨ bush✨ no✨ burn🔥 finish✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Moses✨ talk✨ to✨ himself✨: 'Make✨ I✨ turn✨ go✨ see👀 this✨ strange✨ sight👀. Why✨ this✨ bush✨ dey✨ burn🔥 but✨ no✨ turn✨ to✨ ash✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "When✨ the✨ LORD🙏 see👀 say✨ Moses✨ turn✨ to✨ look👀, God🙏 call✨ from✨ inside✨ the✨ bush✨: 'Moses✨! Moses✨!' Moses✨ answer✨: 'I✨ dey✨ here✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "God🙏 tell✨ am✨: 'No✨ come✨ near✨. Remove✨ your✨ sandals✨ from✨ your✨ feet✨, because✨ the✨ ground🌍 wey✨ you✨ stand✨ on✨ na✨ holy🕊️ ground🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "E✨ continue✨: 'I✨ be✨ the✨ God🙏 of✨ your✨ father🫶, the✨ God🙏 of✨ Abraham✨, Isaac✨, and✨ Jacob✨.' Moses✨ cover✨ im✨ face✨ because✨ fear😭 catch✨ am✨ to✨ look👀 at✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "The✨ LORD🙏 talk✨: 'I✨ don✨ see👀 how✨ my✨ people✨ dey✨ suffer✨ for✨ Egypt✨. I✨ hear✨ them✨ cry😭 because✨ of✨ the✨ people✨ wey✨ force✨ them✨ work✨; I✨ know✨ their✨ pain✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "'I✨ don✨ come✨ down✨ to✨ free✨ them✨ from✨ Egypt✨ hand✨ and✨ bring✨ them✨ into✨ wide✨, good✨ land🌍 wey✨ milk✨ and✨ honey✨ plenty💯: the✨ land🌍 of✨ Canaanites✨, Hittites✨, Amorites✨, Perizzites✨, Hivites✨, and✨ Jebusites✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "'Now✨ Israel✨ children🫶 cry😭 don✨ reach✨ me✨, and✨ I✨ don✨ see👀 the✨ way✨ Egypt✨ people✨ dey✨ press✨ them✨ down✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "'So✨ come✨. I✨ dey✨ send✨ you✨ to✨ Pharaoh✨ to✨ bring✨ my✨ people✨, Israel✨ children🫶, out✨ of✨ Egypt✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Moses✨ ask✨ God🙏: 'Who✨ I✨ be✨ to✨ face✨ Pharaoh✨ and✨ carry✨ Israel✨ children🫶 out✨ of✨ Egypt✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "God🙏 answer✨: 'I✨ go✨ surely💯 dey✨ with✨ you✨. Na✨ this✨ go✨ show✨ say✨ na✨ I✨ send✨ you✨: after✨ you✨ bring✨ the✨ people✨ out✨ of✨ Egypt✨, all✨ of✨ una✨ go✨ worship🙏 God🙏 for✨ this✨ mountain🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Moses✨ ask✨ God🙏: 'If✨ I✨ go✨ tell✨ Israel✨ children🫶 say✨ the✨ God🙏 of✨ their✨ fathers🫶 send✨ me✨, and✨ them✨ ask✨ me✨ im✨ name✨, wetin✨ I✨ go✨ tell✨ them✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "God🙏 tell✨ Moses✨: 'I✨ AM✨ THAT✨ I✨ AM✨.' Then✨ e✨ say✨: 'Tell✨ Israel✨ children🫶 say✨, I✨ AM✨ send✨ me✨ to✨ una✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "God🙏 still✨ tell✨ Moses✨: 'Tell✨ Israel✨ children🫶: The✨ LORD🙏, the✨ God🙏 of✨ una✨ fathers🫶, the✨ God🙏 of✨ Abraham✨, Isaac✨, and✨ Jacob✨, send✨ me✨ to✨ una✨. Na✨ my✨ name✨ forever💯; every💯 generation✨ go✨ remember✨ me✨ by✨ am✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "'Go✨ gather✨ Israel✨ elders✨. Tell✨ them✨: The✨ LORD🙏, the✨ God🙏 of✨ una✨ fathers🫶 Abraham✨, Isaac✨, and✨ Jacob✨, appear✨ to✨ me✨. E✨ say✨, I✨ don✨ come✨ see👀 una✨ and✨ the✨ way✨ them✨ dey✨ treat✨ una✨ for✨ Egypt✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "'I✨ promise🙏 say✨ I✨ go✨ lift✨ una✨ out✨ of✨ Egypt✨ suffering✨ and✨ carry✨ una✨ to✨ the✨ land🌍 of✨ Canaanites✨, Hittites✨, Amorites✨, Perizzites✨, Hivites✨, and✨ Jebusites✨, where✨ milk✨ and✨ honey✨ plenty💯.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "'The✨ elders✨ go✨ listen✨ to✨ you✨. You✨ and✨ them✨ go✨ meet✨ Egypt✨ king✨ and✨ tell✨ am✨: The✨ LORD🙏, God🙏 of✨ Hebrews✨, don✨ meet✨ us✨. Abeg✨ let✨ us✨ travel✨ three✨ days✨ into✨ the✨ wilderness✨ to✨ offer✨ sacrifice✨ to✨ the✨ LORD🙏 our✨ God🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "'But✨ I✨ know✨ Egypt✨ king✨ no✨ go✨ allow✨ una✨ go✨, except✨ mighty💯 power💯 compel✨ am✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "'So✨ I✨ go✨ stretch✨ my✨ hand✨, strike✨ Egypt✨ with✨ all✨ the✨ wonders✨ I✨ go✨ do✨ among✨ them✨. After✨ that✨, e✨ go✨ let✨ una✨ go✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "'I✨ go✨ make✨ Egypt✨ people✨ favour✨ my✨ people✨. When✨ una✨ leave✨, una✨ no✨ go✨ comot✨ empty-handed✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "'Each✨ woman✨ go✨ ask✨ her✨ neighbour✨, even✨ the✨ woman✨ wey✨ lodge✨ for✨ her✨ house✨, for✨ silver✨, gold✨, and✨ clothes✨. Put✨ these✨ things✨ on✨ una✨ sons🫶 and✨ daughters🫶; na✨ so✨ una✨ go✨ carry✨ Egypt✨ wealth✨ out✨.'",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

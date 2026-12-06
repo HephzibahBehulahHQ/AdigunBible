@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "book": "EXO",
+  "chapter": 3,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "ba93d7997efd29733ab6a3114b5932fab28fbbe95564e418d66a003e8924e770",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify the angel/LORD/God referents, the divine name and Exodus 3:14–15 wording, Jethro versus Reuel, all six named peoples, the sign, the three-day request, the king’s refusal and mighty-hand syntax, and the silver/gold request.",
+    "Keep divine speech authoritative. Review natural voice, word emoji context, speaker boundaries, full-source meaning, and reader rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Moses✨ was✨ caring✨ for✨ the✨ flock✨ of✨ Jethro✨, his✨ father-in-law🫶 and✨ Midian's✨ priest🙏. He✨ led✨ the✨ animals✨ past✨ the✨ far✨ side✨ of✨ the✨ wilderness✨ and✨ reached✨ Horeb✨, God's🙏 mountain🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "There✨ the✨ angel✨ of✨ the✨ LORD🙏 appeared✨ to✨ him✨ in✨ flames🔥 rising✨ from✨ a✨ bush✨. Moses✨ stared🔥: the✨ bush✨ was✨ on✨ fire🔥, but✨ it✨ was✨ not✨ burning🔥 up✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Moses✨ said✨: 'I✨ have✨ to✨ get✨ closer✨ and✨ see👀 this✨. How✨ is✨ that✨ bush✨ burning🔥 without✨ being✨ consumed✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "The✨ LORD🙏 saw✨ Moses✨ turn✨ toward✨ it✨. From✨ inside✨ the✨ bush✨ God🙏 called✨: 'Moses✨! Moses✨!' He✨ answered✨: 'I✨ am✨ here✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "God🙏 said✨: 'Stay✨ back✨. Take✨ the✨ sandals✨ off✨ your✨ feet✨. The✨ ground🌍 beneath✨ you✨ is✨ holy🕊️.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Then✨ he✨ said✨: 'I✨ am✨ the✨ God🙏 of✨ your✨ father🫶, the✨ God🙏 of✨ Abraham✨, Isaac✨, and✨ Jacob✨.' Moses✨ covered✨ his✨ face✨, afraid✨ to✨ look👀 at✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "The✨ LORD🙏 said✨: 'I✨ have✨ seen👀 exactly✨ how✨ my✨ people✨ suffer✨ in✨ Egypt✨. Their✨ cries✨ under✨ their✨ work✨ bosses✨ have✨ reached✨ me✨; I✨ know✨ their✨ pain✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "'I✨ have✨ come✨ down✨ to✨ pull✨ them✨ free✨ from✨ Egypt's✨ grip✨ and✨ bring✨ them✨ into✨ a✨ good✨, wide✨ land🌍 where✨ milk✨ and✨ honey✨ flow✨: the✨ land🌍 of✨ the✨ Canaanites✨, Hittites✨, Amorites✨, Perizzites✨, Hivites✨, and✨ Jebusites✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "'Israel's✨ cries✨ have✨ reached✨ me✨, and✨ I✨ have✨ seen👀 how✨ the✨ Egyptians✨ keep✨ pressing✨ them✨ down✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "'Come✨, then✨. I✨ am✨ sending✨ you✨ to✨ Pharaoh✨ to✨ lead✨ my✨ people✨, Israel's✨ children🫶, out✨ of✨ Egypt✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Moses✨ asked✨ God🙏: 'Who✨ am✨ I✨ to✨ stand✨ before✨ Pharaoh✨ and✨ bring✨ Israel's✨ children🫶 out✨ of✨ Egypt✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "God🙏 answered✨: 'I✨ will✨ be✨ with✨ you✨, without✨ fail✨. Here✨ is✨ the✨ sign✨ that✨ I✨ sent✨ you✨: once✨ you✨ have✨ led✨ the✨ people✨ out✨ of✨ Egypt✨, you✨ will✨ worship🙏 God🙏 on✨ this✨ mountain🌍.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Moses✨ asked✨ God🙏: 'Suppose✨ I✨ tell✨ Israel's✨ children🫶 that✨ their✨ fathers🫶' God🙏 sent✨ me✨. If✨ they✨ ask✨ for✨ his✨ name✨, what✨ answer✨ do✨ I✨ give✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "God🙏 told✨ Moses✨: 'I✨ AM✨ THAT✨ I✨ AM✨.' Then✨ he✨ said✨: 'Tell✨ Israel's✨ children🫶: I✨ AM✨ sent✨ me✨ to✨ you✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "God🙏 went✨ on✨: 'Tell✨ Israel's✨ children🫶: The✨ LORD🙏, your✨ fathers🫶' God🙏, the✨ God🙏 of✨ Abraham✨, Isaac✨, and✨ Jacob✨, sent✨ me✨ to✨ you✨. This✨ is✨ my✨ name✨ forever💯; every💯 generation✨ is✨ to✨ remember✨ me✨ by✨ it✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "'Gather✨ Israel's✨ elders✨ and✨ tell✨ them✨: The✨ LORD🙏, the✨ God🙏 of✨ your✨ fathers🫶 Abraham✨, Isaac✨, and✨ Jacob✨, appeared✨ to✨ me✨. He✨ said✨, I✨ have✨ come✨ to✨ you✨ and✨ seen👀 what✨ has✨ been✨ done✨ to✨ you✨ in✨ Egypt✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "'I✨ have✨ promised🙏 to✨ bring✨ you✨ up✨ out✨ of✨ Egypt's✨ suffering✨ into✨ the✨ land🌍 of✨ the✨ Canaanites✨, Hittites✨, Amorites✨, Perizzites✨, Hivites✨, and✨ Jebusites✨, a✨ land🌍 flowing✨ with✨ milk✨ and✨ honey✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "'The✨ elders✨ will✨ listen✨. Then✨ you✨ and✨ they✨ will✨ go✨ to✨ Egypt's✨ king✨ and✨ say✨: The✨ LORD🙏, the✨ Hebrews✨' God🙏, has✨ met✨ with✨ us✨. Please✨ let✨ us✨ travel✨ three✨ days✨ into✨ the✨ wilderness✨ to✨ offer✨ sacrifice✨ to✨ the✨ LORD🙏 our✨ God🙏.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "'But✨ I✨ know✨ Egypt's✨ king✨ will✨ not✨ let✨ you✨ go✨ unless✨ a✨ mighty💯 hand✨ compels✨ him✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "'So✨ I✨ will✨ reach✨ out✨ my✨ hand✨ and✨ strike✨ Egypt✨ with✨ every💯 wonder✨ I✨ will✨ do✨ there✨. After✨ that✨, he✨ will✨ let✨ you✨ go✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "'I✨ will✨ make✨ the✨ Egyptians✨ look👀 favourably✨ on✨ this✨ people✨. When✨ you✨ leave✨, your✨ hands✨ will✨ not✨ be✨ empty✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "'Each✨ woman✨ should✨ ask✨ her✨ neighbour✨, and✨ the✨ woman✨ staying✨ in✨ her✨ house✨, for✨ silver✨, gold✨, and✨ clothes✨. Put✨ these✨ on✨ your✨ sons🫶 and✨ daughters🫶. You✨ will✨ carry✨ away✨ Egypt's✨ wealth✨.'",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

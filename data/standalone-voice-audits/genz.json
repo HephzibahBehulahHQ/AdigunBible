@@ -27,7 +27,7 @@
     "formalSourceRecall": 0.978
   },
   "threshold": 0,
-  "draftVerses": 1580,
+  "draftVerses": 1602,
   "formalLikeFlags": [
     {
       "book": "EXO",
@@ -63,6 +63,13 @@
       "verse": 22,
       "score": -0.352,
       "draftSha256": "d1e842dcae6e2a9fe12757fabfee6b037621eb8cc9b8104e860d21f026099926"
+    },
+    {
+      "book": "EXO",
+      "chapter": 3,
+      "verse": 3,
+      "score": -0.026,
+      "draftSha256": "12d8f85d80bcd1dd65756490b0a7a939ec3aa6c81752d289c2173a47a94b9ce4"
     },
     {
       "book": "GEN",
