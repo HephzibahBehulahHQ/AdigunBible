@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 18,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "599c190afd3b30235efdf457eb435a1ba6057d6e8f2bf8a0c87f3f5a4abe0998",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify speakers, hospitality actions, Sarah’s private reaction, promised son, Sodom outcry, justice dialogue and decreasing counts, voice, emoji context, and rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 appeared✨ to✨ Abraham✨ on✨ the✨ plains🌍 of✨ Mamre✨ while✨ he✨ sat✨ at✨ his✨ tent✨ entrance✨ in✨ the✨ heat🔥 of✨ the✨ day✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Abraham✨ looked👀 up✨: three✨ men✨ were✨ standing✨ nearby✨. He✨ ran✨ from✨ the✨ tent✨ to✨ meet✨ them✨ and✨ bowed✨ low✨ to✨ the✨ ground🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "He✨ said✨, 'My✨ Lord🙏, if✨ I✨ have✨ found✨ favor✨ with✨ you✨, please✨ do✨ not✨ pass✨ your✨ servant✨ by✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Let✨ us✨ bring✨ a✨ little✨ water🌍. Wash✨ your✨ feet✨ and✨ rest🕊️ under✨ this✨ tree✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "I✨ will✨ get✨ you✨ some✨ bread✨ so✨ you✨ can✨ regain✨ your✨ strength✨ before✨ you✨ move✨ on✨. You✨ have✨ come✨ to✨ your✨ servant's✨ place✨.' They✨ answered✨, 'Do✨ as✨ you✨ have✨ said✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Abraham✨ hurried✨ into✨ the✨ tent✨ to✨ Sarah✨: 'Quick✨, knead✨ three✨ measures✨ of✨ fine✨ flour✨ and✨ make✨ cakes✨ on✨ the✨ hearth❤️.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Then✨ he✨ ran✨ to✨ the✨ herd✨, picked✨ a✨ tender✨, good✨ calf✨, and✨ handed✨ it✨ to✨ a✨ young✨ man✨, who✨ prepared✨ it✨ fast✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Abraham✨ set✨ the✨ cooked✨ calf✨ before✨ them✨ with✨ butter✨ and✨ milk✨. They✨ ate✨ under✨ the✨ tree✨ while✨ he✨ stood✨ nearby✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "The✨ visitors✨ asked✨, 'Where✨ is✨ Sarah✨, your✨ wife🫶?' Abraham✨ answered✨, 'In✨ the✨ tent✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "One✨ of✨ them✨ said✨, 'I✨ will✨ return✨ at✨ the✨ appointed✨ time✨, and✨ Sarah✨ your✨ wife🫶 will✨ have✨ a✨ son🫶.' Sarah✨ was✨ listening✨ at✨ the✨ tent✨ door✨ behind✨ him✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Abraham✨ and✨ Sarah✨ were✨ both✨ far✨ along✨ in✨ years✨. Sarah's✨ childbearing🫶 years✨ had✨ ended✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Sarah✨ laughed✨ to✨ herself✨. 'After✨ I✨ have✨ grown✨ old✨, can✨ I✨ really✨ have✨ this✨ joy✨? And✨ my✨ husband🫶 is✨ old✨ too✨,' she✨ thought✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "The✨ LORD🙏 asked✨ Abraham✨, 'Why✨ did✨ Sarah✨ laugh✨ and✨ wonder✨ whether✨ she✨ can✨ really✨ have✨ a✨ child🫶 at✨ her✨ age✨?",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Is✨ anything✨ too✨ hard✨ for✨ the✨ LORD🙏? At✨ the✨ appointed✨ time✨ I✨ will✨ return✨, and✨ Sarah✨ will✨ have✨ a✨ son🫶.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Sarah✨ denied✨ it✨: 'I✨ did✨ not✨ laugh✨.' She✨ was✨ afraid✨. But✨ he✨ answered✨, 'Yes✨, you✨ did✨ laugh✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "The✨ men✨ got✨ up✨ and✨ looked👀 toward✨ Sodom✨. Abraham✨ walked✨ with✨ them✨ to✨ send✨ them✨ on✨ their✨ way✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Then✨ the✨ LORD🙏 said✨, 'Should✨ I✨ hide✨ from✨ Abraham✨ what✨ I✨ am✨ about✨ to✨ do✨?",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "He✨ will✨ surely💯 become✨ a✨ great💯 and✨ powerful💯 nation✨, and✨ every💯 nation✨ on✨ earth🌍 will✨ be✨ blessed🙏 through✨ him✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "I✨ know✨ Abraham✨. He✨ will✨ direct✨ his✨ children🫶 and✨ household✨ after✨ him✨ to✨ follow✨ the✨ LORD's🙏 way✨, doing✨ what✨ is✨ just✨ and✨ right✨. Then✨ the✨ LORD🙏 will✨ bring✨ about✨ what✨ he✨ promised🙏 Abraham✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "The✨ LORD🙏 said✨, 'The✨ outcry✨ against✨ Sodom✨ and✨ Gomorrah✨ is✨ loud✨, and✨ their✨ sin😭 is✨ terribly✨ grave✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "I✨ will✨ go✨ down✨ and✨ see👀 whether✨ they✨ have✨ done✨ everything💯 the✨ outcry✨ says✨. If✨ they✨ have✨ not✨, I✨ will✨ know✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "The✨ men✨ turned✨ toward✨ Sodom✨ and✨ went✨ on✨, but✨ Abraham✨ stayed✨ standing✨ before✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Abraham✨ stepped✨ closer✨. 'Will✨ you✨ destroy😭 the✨ righteous✨ along✨ with✨ the✨ wicked😭?' he✨ asked✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "'What✨ if✨ there✨ are✨ fifty✨ righteous✨ people✨ in✨ that✨ city🌍? Will✨ you✨ still✨ destroy😭 it✨ instead✨ of✨ sparing✨ the✨ whole💯 place✨ for✨ their✨ sake✨?",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Please✨ do✨ not✨ treat✨ the✨ righteous✨ as✨ though✨ they✨ were✨ wicked😭 or✨ kill😭 them✨ together✨. Would✨ the✨ Judge✨ of✨ all✨ the✨ earth🌍 fail✨ to✨ do✨ what✨ is✨ right✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "The✨ LORD🙏 replied✨, 'If✨ I✨ find✨ fifty✨ righteous✨ people✨ in✨ Sodom✨, I✨ will✨ spare✨ the✨ whole💯 place✨ for✨ their✨ sake✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Abraham✨ answered✨, 'I✨ have✨ dared✨ to✨ speak✨ to✨ the✨ Lord🙏, though✨ I✨ am✨ only✨ dust✨ and✨ ashes✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "What✨ if✨ five✨ are✨ missing✨ from✨ the✨ fifty✨? Would✨ you✨ destroy😭 the✨ whole💯 city🌍 over✨ five✨?' The✨ LORD🙏 said✨, 'If✨ I✨ find✨ forty-five✨, I✨ will✨ not✨ destroy😭 it✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Abraham✨ asked✨ again✨, 'What✨ if✨ forty✨ are✨ found✨ there✨?' God🙏 answered✨, 'For✨ the✨ sake✨ of✨ forty✨, I✨ will✨ not✨ do✨ it✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Then✨ Abraham✨ said✨, 'Please✨ do✨ not✨ be✨ angry✨ if✨ I✨ speak✨ again✨. What✨ if✨ thirty✨ are✨ found✨ there✨?' The✨ LORD🙏 replied✨, 'I✨ will✨ not✨ do✨ it✨ if✨ I✨ find✨ thirty✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Abraham✨ continued✨, 'I✨ have✨ taken✨ it✨ on✨ myself✨ to✨ speak✨ to✨ the✨ Lord🙏. What✨ if✨ twenty✨ are✨ found✨ there✨?' God🙏 answered✨, 'For✨ the✨ sake✨ of✨ twenty✨, I✨ will✨ not✨ destroy😭 it✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "He✨ said✨, 'Please✨ do✨ not✨ be✨ angry✨. Let✨ me✨ ask✨ just✨ once✨ more✨: what✨ if✨ ten✨ are✨ found✨ there✨?' The✨ LORD🙏 answered✨, 'For✨ the✨ sake✨ of✨ ten✨, I✨ will✨ not✨ destroy😭 it✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "When✨ the✨ LORD🙏 finished✨ speaking✨ with✨ Abraham✨, he✨ left✨. Abraham✨ went✨ back✨ to✨ his✨ place✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

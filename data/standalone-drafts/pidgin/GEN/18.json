@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 18,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "599c190afd3b30235efdf457eb435a1ba6057d6e8f2bf8a0c87f3f5a4abe0998",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Independently verify speakers, hospitality actions, Sarah’s private reaction, promised son, Sodom outcry, justice dialogue and decreasing counts, Pidgin idiom, emoji context, and rendering."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Di✨ LORD🙏 appear✨ to✨ Abraham✨ for✨ Mamre✨ plain🌍 as✨ e✨ sit✨ for✨ im✨ tent✨ entrance✨ during✨ di✨ hot✨ time✨ of✨ di✨ day✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Abraham✨ look👀 up✨ see👀 three✨ men✨ stand✨ near✨ am✨. E✨ run✨ from✨ di✨ tent✨ go✨ meet✨ dem✨ and✨ bow✨ down✨ reach✨ ground🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "E✨ tell✨ dem✨, 'My✨ Lord🙏, if✨ you✨ favor✨ me✨, abeg✨ no✨ pass✨ your✨ servant✨ house✨ by✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Make✨ we✨ bring✨ small✨ water🌍 so✨ una✨ fit✨ wash✨ una✨ feet✨ and✨ rest🕊️ under✨ dis✨ tree✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "I✨ go✨ bring✨ bread✨ make✨ una✨ regain✨ strength✨ before✨ una✨ continue✨ road✨. Na✨ why✨ una✨ come✨ meet✨ your✨ servant✨.' Dem✨ answer✨, 'Do✨ am✨ as✨ you✨ talk✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Abraham✨ rush✨ enter✨ tent✨ tell✨ Sarah✨, 'Quick✨, knead✨ three✨ measures✨ of✨ fine✨ flour✨ and✨ bake✨ cakes✨ for✨ hearth❤️.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Den✨ Abraham✨ run✨ go✨ im✨ herd✨, choose✨ one✨ tender✨, good✨ calf✨ and✨ hand✨ am✨ to✨ young✨ man✨; di✨ man✨ prepare✨ am✨ sharp-sharp✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Abraham✨ serve✨ dem✨ di✨ cooked✨ calf✨ with✨ butter✨ and✨ milk✨. Dem✨ eat✨ under✨ di✨ tree✨ while✨ e✨ stand✨ beside✨ dem✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Di✨ visitors✨ ask✨, 'Where✨ Sarah✨ your✨ wife🫶 dey✨?' Abraham✨ answer✨, 'She✨ dey✨ inside✨ di✨ tent✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "One✨ of✨ dem✨ talk✨, 'I✨ go✨ surely💯 return✨ for✨ di✨ appointed✨ time✨, and✨ Sarah✨ your✨ wife🫶 go✨ get✨ son🫶.' Sarah✨ dey✨ listen✨ behind✨ am✨ for✨ di✨ tent✨ entrance✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Abraham✨ and✨ Sarah✨ don✨ old✨ well-well✨. Sarah✨ childbearing🫶 years✨ don✨ pass✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Sarah✨ laugh✨ inside✨ herself✨ and✨ think✨, 'Now✨ wey✨ I✨ don✨ old✨, I✨ fit✨ still✨ enjoy✨ dis✨ kind✨ joy✨? My✨ husband🫶 don✨ old✨ too✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Di✨ LORD🙏 ask✨ Abraham✨, 'Why✨ Sarah✨ laugh✨ and✨ wonder✨ whether✨ she✨ fit✨ truly✨ get✨ pikin🫶 now✨ wey✨ she✨ don✨ old✨?",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Anything✨ too✨ hard✨ for✨ di✨ LORD🙏? For✨ di✨ appointed✨ time✨, I✨ go✨ return✨, and✨ Sarah✨ go✨ get✨ son🫶.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Sarah✨ fear😭, so✨ she✨ deny✨ am✨: 'I✨ no✨ laugh✨.' But✨ e✨ answer✨, 'Yes✨, you✨ laugh✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Di✨ men✨ stand✨ up✨ look👀 toward✨ Sodom✨. Abraham✨ follow✨ dem✨ small✨ way✨ to✨ send✨ dem✨ off✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Den✨ di✨ LORD🙏 talk✨, 'I✨ go✨ hide✨ from✨ Abraham✨ wetin✨ I✨ dey✨ about✨ to✨ do✨?",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Abraham✨ go✨ surely💯 become✨ great💯, strong💯 nation✨, and✨ every💯 nation✨ for✨ earth🌍 go✨ receive✨ blessing🙏 through✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "I✨ know✨ am✨, and✨ e✨ go✨ teach✨ im✨ children🫶 and✨ everybody💯 for✨ im✨ house✨ to✨ follow✨ di✨ LORD🙏 way✨, do✨ justice✨ and✨ wetin✨ right✨. Den✨ di✨ LORD🙏 go✨ fulfill✨ wetin✨ e✨ promise🙏 Abraham✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Di✨ LORD🙏 talk✨, 'Di✨ cry😭 against✨ Sodom✨ and✨ Gomorrah✨ loud✨ well-well✨, and✨ their✨ sin😭 serious✨ beyond✨ measure✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "I✨ go✨ go✨ down✨ check✨ whether✨ dem✨ truly✨ do✨ all✨ wetin✨ dat✨ cry😭 talk✨. If✨ no✨ be✨ so✨, I✨ go✨ know✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Di✨ men✨ turn✨ begin✨ waka✨ go✨ Sodom✨, but✨ Abraham✨ still✨ stand✨ before✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Abraham✨ move✨ closer✨ ask✨, 'You✨ go✨ destroy😭 di✨ righteous✨ people✨ together✨ with✨ di✨ wicked😭 ones✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "'If✨ fifty✨ righteous✨ people✨ dey✨ for✨ dat✨ city🌍, you✨ still✨ go✨ destroy😭 am✨ instead✨ of✨ spare✨ di✨ whole💯 place✨ because✨ of✨ dem✨?",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Abeg✨ no✨ kill😭 righteous✨ people✨ together✨ with✨ wicked😭 ones✨ or✨ treat✨ dem✨ di✨ same✨. Di✨ Judge✨ of✨ all✨ di✨ earth🌍 go✨ surely💯 do✨ wetin✨ right✨, abi✨?'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Di✨ LORD🙏 answer✨, 'If✨ I✨ see👀 fifty✨ righteous✨ people✨ for✨ Sodom✨, I✨ go✨ spare✨ di✨ whole💯 place✨ because✨ of✨ dem✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Abraham✨ answer✨, 'I✨ dare✨ speak✨ to✨ di✨ Lord🙏, though✨ I✨ be✨ only✨ dust✨ and✨ ashes✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "What✨ if✨ five✨ people✨ miss✨ from✨ di✨ fifty✨? You✨ go✨ destroy😭 di✨ whole💯 city🌍 because✨ of✨ five✨?' Di✨ LORD🙏 answer✨, 'If✨ I✨ see👀 forty-five✨, I✨ no✨ go✨ destroy😭 am✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Abraham✨ ask✨ again✨, 'What✨ if✨ forty✨ dey✨ there✨?' God🙏 answer✨, 'Because✨ of✨ forty✨, I✨ no✨ go✨ do✨ am✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Abraham✨ say✨, 'Abeg✨ make✨ di✨ Lord🙏 no✨ vex✨ as✨ I✨ talk✨ again✨. What✨ if✨ thirty✨ dey✨ there✨?' Di✨ LORD🙏 answer✨, 'If✨ I✨ see👀 thirty✨, I✨ no✨ go✨ do✨ am✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Abraham✨ continue✨, 'I✨ don✨ take✨ courage✨ talk✨ to✨ di✨ Lord🙏. What✨ if✨ twenty✨ dey✨ there✨?' God🙏 answer✨, 'Because✨ of✨ twenty✨, I✨ no✨ go✨ destroy😭 am✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "E✨ say✨, 'Abeg✨ make✨ di✨ Lord🙏 no✨ vex✨. Na✨ one✨ last✨ question✨: what✨ if✨ ten✨ dey✨ there✨?' Di✨ LORD🙏 answer✨, 'Because✨ of✨ ten✨, I✨ no✨ go✨ destroy😭 am✨.'",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "When✨ di✨ LORD🙏 finish✨ im✨ talk✨ with✨ Abraham✨, e✨ leave✨. Abraham✨ return✨ go✨ im✨ own✨ place✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
