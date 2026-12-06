@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "book": "GEN",
+  "chapter": 10,
+  "mode": "genz",
+  "source": "local bible.zip plus owned AdigunBible mix candidate",
+  "sourceSha256": "63ee8e52f1cc789c77845a40cca1f95d38be07727965fbdf02ef8232ed18da78",
+  "model": "editorial-from-owned-mix",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-pending-review",
+  "reviewIssues": [
+    "Original Gen Z wording drafted against the local Scripture source and owned mixed-text candidate. Every name, relationship, place, and implied continuity needs independent review, plus voice, emoji context, and rendering.",
+    "Genesis 10:21 elder-brother referent differs among reliable translations; confirm the Hebrew relationship before editorial approval."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Here✨ comes✨ the✨ family❤️ tree✨ after✨ the✨ flood✨: Noah's✨ sons✨ Shem✨, Ham✨, and✨ Japheth✨ all✨ became✨ fathers✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 2,
+      "text": "Japheth's✨ branch✨ begins✨ with✨ seven✨ sons✨: Gomer✨, Magog✨, Madai✨, Javan✨, Tubal✨, Meshech✨, and✨ Tiras✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 3,
+      "text": "Next✨ branch✨: Gomer✨ fathered✨ Ashkenaz✨, Riphath✨, and✨ Togarmah✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 4,
+      "text": "Javan's✨ line✨ brought✨ Elishah✨, Tarshish✨, Kittim✨, and✨ Dodanim✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 5,
+      "text": "These✨ families✨ spread✨ into✨ island✨ and✨ coastal✨ lands🌍, each✨ with✨ its✨ own✨ language✨, family❤️ line✨, and✨ nation✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 6,
+      "text": "Ham's✨ branch✨ brought✨ Cush✨, Mizraim✨, Phut✨, and✨ Canaan✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 7,
+      "text": "Cush's✨ sons✨: Seba✨, Havilah✨, Sabtah✨, Raamah✨, and✨ Sabtechah✨. Raamah's✨ sons✨ were✨ Sheba✨ and✨ Dedan✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 8,
+      "text": "Cush✨ became✨ Nimrod's✨ father✨. Nimrod✨ grew✨ into✨ a✨ powerful✨ man✨ across✨ the✨ earth🌍.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 9,
+      "text": "Nimrod✨ hunted✨ with✨ serious✨ skill✨ before✨ the✨ LORD🙏. His✨ name✨ became✨ a✨ saying✨: 'Like✨ Nimrod✨, the✨ mighty✨ hunter✨ before✨ the✨ LORD🙏.'",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 10,
+      "text": "His✨ kingdom✨ first✨ took✨ shape✨ in✨ Babel✨, Erech✨, Accad✨, and✨ Calneh✨, all✨ in✨ Shinar✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 11,
+      "text": "From✨ that✨ land🌍, Asshur✨ set✨ out✨ and✨ built✨ Nineveh✨, the✨ city✨ of✨ Rehoboth✨, and✨ Calah✨,",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 12,
+      "text": "Resen✨ joined✨ the✨ list✨ too✨, the✨ great✨ city✨ sitting✨ between✨ Nineveh✨ and✨ Calah✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 13,
+      "text": "Mizraim's✨ family❤️ line✨ kept✨ growing✨: the✨ Ludim✨, Anamim✨, Lehabim✨, and✨ Naphtuhim✨,",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 14,
+      "text": "then✨ came✨ the✨ Pathrusim✨, Casluhim✨, whose✨ line✨ led✨ to✨ the✨ Philistines✨, and✨ Caphtorim✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 15,
+      "text": "Canaan's✨ firstborn✨ was✨ Sidon✨. Heth✨ came✨ after✨ him✨,",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 16,
+      "text": "followed✨ by✨ the✨ Jebusites✨, Amorites✨, and✨ Girgashites✨,",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 17,
+      "text": "then✨ the✨ Hivites✨, Arkites✨, and✨ Sinites✨,",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 18,
+      "text": "and✨ the✨ Arvadites✨, Zemarites✨, and✨ Hamathites✨. Afterward✨, the✨ Canaanite✨ families✨ spread✨ far✨ and✨ wide✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 19,
+      "text": "Their✨ border✨ ran✨ from✨ Sidon✨ toward✨ Gerar✨ and✨ Gaza✨, then✨ across✨ Sodom✨, Gomorrah✨, Admah✨, Zeboim✨, and✨ on✨ to✨ Lasha✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 20,
+      "text": "That✨ was✨ Ham's✨ family❤️ line✨, sorted✨ by✨ clans✨, languages✨, lands🌍, and✨ nations✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 21,
+      "text": "Shem's✨ family❤️ kept✨ growing✨ too✨. Every✨ child✨ in✨ Eber's✨ line✨ traces✨ back✨ to✨ him✨; Japheth✨ was✨ his✨ older✨ brother✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 22,
+      "text": "In✨ Shem's✨ family❤️ line✨ came✨ Elam✨, Asshur✨, Arphaxad✨, Lud✨, and✨ Aram✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 23,
+      "text": "Aram's✨ branch✨ brought✨ Uz✨, Hul✨, Gether✨, and✨ Mash✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 24,
+      "text": "Arphaxad✨ fathered✨ Salah✨; Salah✨ fathered✨ Eber✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 25,
+      "text": "Eber✨ had✨ two✨ sons✨. One✨ was✨ Peleg✨, named✨ for✨ the✨ time✨ when✨ the✨ earth🌍 was✨ divided✨. His✨ brother✨ was✨ Joktan✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 26,
+      "text": "Joktan's✨ sons✨ start🔥 with✨ Almodad✨, Sheleph✨, Hazarmaveth✨, and✨ Jerah✨,",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 27,
+      "text": "Joktan's✨ roll✨ call✨ keeps✨ going✨: Hadoram✨, Uzal✨, and✨ Diklah✨,",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 28,
+      "text": "next✨ in✨ that✨ same✨ family❤️: Obal✨, Abimael✨, and✨ Sheba✨,",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 29,
+      "text": "and✨ the✨ list✨ closes✨ with✨ Ophir✨, Havilah✨, and✨ Jobab✨. Every✨ one✨ was✨ Joktan's✨ son✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 30,
+      "text": "Their✨ home✨ territory✨ ran✨ from✨ Mesha✨ toward✨ Sephar✨, in✨ the✨ eastern✨ hill✨ country✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 31,
+      "text": "That✨ was✨ Shem's✨ line✨, grouped✨ by✨ family❤️, language✨, land🌍, and✨ nation✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    },
+    {
+      "number": 32,
+      "text": "That✨ is✨ how✨ Noah's✨ sons✨' families✨ and✨ nations✨ spread✨ out✨. After✨ the✨ flood✨, the✨ nations✨ of✨ the✨ earth🌍 came✨ from✨ them✨.",
+      "draftMethod": "editorial-from-source-and-owned-mix"
+    }
+  ]
+}
