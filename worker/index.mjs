@@ -22,8 +22,11 @@ export default {
     }
     if (request.method === 'GET') {
       if (url.pathname === '/studio' || url.pathname === '/studio/') {
-        const allowed=await hasSession(request,env)||(await guestExpiry(request,env) ?? 0)>Date.now();
-        return redirect(allowed?'/reader/#studio':'/register');
+        if(await hasSession(request,env))return redirect('/reader/#studio');
+        const previous=await guestExpiry(request,env);
+        if(previous!==null)return redirect(previous>Date.now()?'/reader/#studio':'/register');
+        if(!env.BIBLE_SESSION_SECRET)return landing('register','Guest access is temporarily unavailable.',503);
+        return guestStudioEntry();
       }
       if (url.pathname === '/register') {
         if (await hasSession(request, env)) return redirect('/reader/');
@@ -318,3 +321,8 @@ function landing(intent = 'register', message = '', status = 200, verify = false
 }
 
 function publicUIResponse(response){const headers=new Headers(response.headers);headers.set('Cache-Control','no-store');headers.set('Cloudflare-CDN-Cache-Control','no-store');return new Response(response.body,{status:response.status,statusText:response.statusText,headers});}
+
+function guestStudioEntry(){
+ const body='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Open AdigunBible Studio</title><style>'+BRAND_CSS+'body{margin:0;min-height:100dvh;display:grid;grid-template-rows:auto 1fr auto;background:#0b1420;color:#eef7fa;font:16px/1.6 system-ui}main{align-self:center;justify-self:center;max-width:38rem;padding:24px}button{padding:12px 18px;font:inherit;border:1px solid #35d4e5;border-radius:8px;background:#102234;color:#eef7fa}</style></head><body>'+BRAND_HEADER+'<main><h1>Opening your reading Studio</h1><p>Your four-minute guest session begins when the Studio opens. Sign in or create an account to continue afterwards.</p><form id="studio-entry" method="post" action="/try"><button type="submit">Open reading Studio</button></form></main>'+BRAND_FOOTER+'<script>document.getElementById("studio-entry").requestSubmit();</script></body></html>';
+ return new Response(body,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store','Cloudflare-CDN-Cache-Control':'no-store'}});
+}
