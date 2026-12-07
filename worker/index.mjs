@@ -7,6 +7,8 @@ const challengeSeconds = 600;
 const guestCookie = '__Host-adigunbible-trial';
 const guestDurationMs = 240000;
 const guestCookieAge = 60 * 60 * 24 * 365;
+// Reviewed first-party recordings only; no source files or private reader data.
+const publicStudyFilms=new Set(["/studio-assets/media/adigunbible-study-landscape-3d6ec7d344ea.mp4","/studio-assets/media/adigunbible-study-landscape-3d6ec7d344ea.jpg","/studio-assets/media/adigunbible-study-landscape-3d6ec7d344ea.en.vtt","/studio-assets/media/adigunbible-study-portrait-a03323853cd8.mp4","/studio-assets/media/adigunbible-study-portrait-a03323853cd8.jpg","/studio-assets/media/adigunbible-study-portrait-a03323853cd8.en.vtt"]);
 
 export default {
   async fetch(request, env) {
@@ -16,6 +18,7 @@ export default {
       if (url.pathname === '/') {
         return publicUIResponse(await env.ASSETS.fetch(new Request(new URL('/studio-assets/', url), request)));
       }
+      if(publicStudyFilms.has(url.pathname))return env.ASSETS.fetch(request);
       if (['/studio-assets/studio.css', '/studio-assets/studio.js', '/studio-assets/reader-copilot.js'].includes(url.pathname)) {
         return publicUIResponse(await env.ASSETS.fetch(request));
       }

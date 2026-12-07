@@ -218,3 +218,14 @@ test('studio GET and prefetch never mint a lease; only the existing same-origin 
  }
  assert.equal((await request('/try',{method:'POST',headers:{Origin:'https://other.invalid'}})).status,403);
 });
+
+test('only the six reviewed public film assets are available outside the reader session',async()=>{
+ const {readdir}=await import('node:fs/promises');const files=await readdir(new URL('../studio/media/',import.meta.url));assert.equal(files.length,6);
+ for(const file of files){const path='/studio-assets/media/'+file;assert.equal((await request(path)).status,200);assert.equal(await(await request(path)).text(),path);}
+ assert.equal((await request('/studio-assets/media/unreviewed.pdf')).status,404);assert.equal((await request('/reader/reader-copilot.js')).status,401);
+});
+
+
+test('public artifact contains exactly the six reviewed public media files',async()=>{
+ const {readdir}=await import('node:fs/promises');const files=await readdir(new URL('../dist-worker/studio-assets/media/',import.meta.url));assert.equal(files.length,6);assert.ok(files.every(file=>/\.(?:mp4|jpg|vtt)$/.test(file)));const {createHash}=await import('node:crypto');for(const file of files){const original=await readFile(new URL('../studio/media/'+file,import.meta.url));const packaged=await readFile(new URL('../dist-worker/studio-assets/media/'+file,import.meta.url));assert.equal(createHash('sha256').update(packaged).digest('hex'),createHash('sha256').update(original).digest('hex'));}
+});
