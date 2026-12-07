@@ -95,6 +95,7 @@ function route() {
     studioVerse(previewIndex);
   }
   if (open && presets.includes(selection)) preset.value = selection;
+  if(open)document.querySelectorAll('.bible-films video').forEach(video=>video.pause());
   overview.hidden = open;
   studio.hidden = !open;
   document.body.classList.toggle('studio-open', open);
