@@ -35,7 +35,7 @@ test('signed-out visitors can open product forms but cannot access any reader fi
   assert.match(await (await request('/register')).text(), /value="register">Create account/);
   assert.match(await (await request('/sign-in')).text(), /value="login">Sign in/);
   assert.equal((await request('/reader/')).headers.get('Location'), '/');
-  assert.equal((await request('/studio')).headers.get('Location'), '/register');
+  const entry=await request('/studio');assert.equal(entry.status,200);assert.equal(entry.headers.get('Set-Cookie'),null);assert.match(await entry.text(),/id="studio-entry" method="post" action="\/try"/);
   assert.equal((await request(chapter)).status, 401);
   for (const path of protectedReaderAssets) assert.equal((await request(path)).status, 401);
   assert.equal((await request(chapter, { method: 'HEAD' })).status, 401);
@@ -210,4 +210,11 @@ test('public landing and UI assets cannot reuse a stale release from browser or 
   assert.equal(response.headers.get('Cache-Control'),'no-store');
   assert.equal(response.headers.get('Cloudflare-CDN-Cache-Control'),'no-store');
  }
+});
+
+test('studio GET and prefetch never mint a lease; only the existing same-origin POST can start it',async()=>{
+ for(const headers of [{},{Purpose:'prefetch'},{'Sec-Purpose':'prefetch'}]){
+  const response=await request('/studio',{headers});assert.equal(response.status,200);assert.equal(response.headers.get('Set-Cookie'),null);assert.equal(response.headers.get('Cache-Control'),'no-store');
+ }
+ assert.equal((await request('/try',{method:'POST',headers:{Origin:'https://other.invalid'}})).status,403);
 });
