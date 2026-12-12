@@ -204,7 +204,7 @@ test('workspace packaging preserves original reader markup and substitutes only 
 });
 
 test('public landing and UI assets cannot reuse a stale release from browser or CDN cache',async()=>{
- for(const path of ['/','/studio-assets/studio.css','/studio-assets/studio.js','/studio-assets/reader-copilot.js']){
+ for(const path of ['/','/studio-assets/studio.css','/studio-assets/studio.js','/studio-assets/reader-copilot.js','/studio-assets/product-controls.js','/studio-assets/product-controls.css']){
   const response=await request(path);
   assert.equal(response.status,200);
   assert.equal(response.headers.get('Cache-Control'),'no-store');

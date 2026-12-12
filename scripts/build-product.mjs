@@ -1,4 +1,4 @@
-import {BRAND_HEADER,BRAND_FOOTER,BRAND_CSS} from '../ui/product-shell.mjs';
+import {BRAND_HEADER,BRAND_FOOTER,BRAND_CSS,BRAND_CONTROL_HEAD} from '../ui/product-shell.mjs';
 import {renderReaderWorkspace} from './reader-workspace.mjs';
 import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 
@@ -12,7 +12,7 @@ await cp(new URL('studio/', repository), new URL('studio-assets/', output), { re
 await cp(new URL('reader-copilot.js', repository), new URL('studio-assets/reader-copilot.js', output));
 await cp(new URL('reader-copilot.js', repository), new URL('reader/reader-copilot.js', output));
 const landing=await readFile(new URL('studio/index.html',repository),'utf8');
-await writeFile(new URL('studio-assets/index.html',output),landing.replace('<!-- HB_HEADER -->',BRAND_HEADER).replace('<!-- HB_FOOTER -->',BRAND_FOOTER).replace('</head>','<style>'+BRAND_CSS+'</style></head>'));
+await writeFile(new URL('studio-assets/index.html',output),landing.replace('<!-- HB_HEADER -->',BRAND_HEADER).replace('<!-- HB_FOOTER -->',BRAND_FOOTER).replace('</head>',BRAND_CONTROL_HEAD+'<style>'+BRAND_CSS+'</style></head>'));
 const reader = await renderReaderWorkspace(await readFile(new URL('index.html', repository), 'utf8'));
 const signOut = '<form method="post" action="/sign-out" style="padding:1rem"><button type="submit">Sign out of AdigunBible</button></form>';
 await writeFile(new URL('reader/index.html', output), reader.replace('<body>', '<body>' + signOut));

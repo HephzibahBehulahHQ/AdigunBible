@@ -1,4 +1,4 @@
-import {BRAND_HEADER,BRAND_FOOTER,BRAND_CSS} from '../ui/product-shell.mjs';
+import {BRAND_HEADER,BRAND_FOOTER,BRAND_CSS,BRAND_CONTROL_HEAD} from '../ui/product-shell.mjs';
 const cookieName = '__Host-adigunbible-password-session';
 const encoder = new TextEncoder();
 const sessionSeconds = 3600;
@@ -19,7 +19,7 @@ export default {
         return publicUIResponse(await env.ASSETS.fetch(new Request(new URL('/studio-assets/', url), request)));
       }
       if(publicStudyFilms.has(url.pathname))return env.ASSETS.fetch(request);
-      if (['/studio-assets/studio.css', '/studio-assets/studio.js', '/studio-assets/reader-copilot.js'].includes(url.pathname)) {
+      if (['/studio-assets/studio.css', '/studio-assets/studio.js', '/studio-assets/reader-copilot.js', '/studio-assets/product-controls.js', '/studio-assets/product-controls.css'].includes(url.pathname)) {
         return publicUIResponse(await env.ASSETS.fetch(request));
       }
     }
@@ -319,13 +319,13 @@ function landing(intent = 'register', message = '', status = 200, verify = false
     : `<form method="post" action="/session"><label>Email<input type="email" name="email" required autocomplete="email" maxlength="254"></label><label>AdigunBible password<input type="password" name="password" minlength="12" maxlength="256" autocomplete="${registration ? 'new-password' : 'current-password'}" required></label><button name="intent" value="${intent}">${action}</button></form><p>${help}</p>`;
   const instruction = verify ? 'Enter the one-time code from your email.' : registration ? 'Choose a separate password for AdigunBible. We’ll email you a code to activate your account.' : 'Enter your AdigunBible password. We’ll then email you a fresh sign-in code.';
   return new Response(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AdigunBible</title>
-<style>${BRAND_CSS}body{margin:0;background:#111827;color:#f8fafc;font:1rem system-ui}main{max-width:35rem;margin:auto;padding:clamp(2rem,7vw,6rem) 1.25rem}h1{color:#f9d477;font-size:clamp(2.7rem,8vw,4.5rem);margin:0}p{line-height:1.65}form{display:grid;gap:.8rem;margin-top:2rem}input,button{font:inherit;padding:.7rem;border-radius:.4rem}button{background:#f9d477;color:#111827;border:0;cursor:pointer}label{display:grid;gap:.35rem}a{color:#f9d477}</style></head>
+${BRAND_CONTROL_HEAD}<style>${BRAND_CSS}body{margin:0;background:#111827;color:#f8fafc;font:1rem system-ui}main{max-width:35rem;margin:auto;padding:clamp(2rem,7vw,6rem) 1.25rem}h1{color:#f9d477;font-size:clamp(2.7rem,8vw,4.5rem);margin:0}p{line-height:1.65}form{display:grid;gap:.8rem;margin-top:2rem}input,button{font:inherit;padding:.7rem;border-radius:.4rem}button{background:#f9d477;color:#111827;border:0;cursor:pointer}label{display:grid;gap:.35rem}a{color:#f9d477}</style></head>
 <body>${BRAND_HEADER}<main><h1>AdigunBible</h1><p>Explore Scripture in an interactive, multilingual reader from HB Evangelist.</p><h2>${action}</h2><p>${instruction}</p>${message ? `<p role="status">${message}</p>` : ''}${form}${offerGuest ? '<form method="post" action="/try"><button>Try the reader for four minutes</button></form>' : ''}</main>${BRAND_FOOTER}</body></html>`, { status, headers });
 }
 
 function publicUIResponse(response){const headers=new Headers(response.headers);headers.set('Cache-Control','no-store');headers.set('Cloudflare-CDN-Cache-Control','no-store');return new Response(response.body,{status:response.status,statusText:response.statusText,headers});}
 
 function guestStudioEntry(){
- const body='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Open AdigunBible Studio</title><style>'+BRAND_CSS+'body{margin:0;min-height:100dvh;display:grid;grid-template-rows:auto 1fr auto;background:#0b1420;color:#eef7fa;font:16px/1.6 system-ui}main{align-self:center;justify-self:center;max-width:38rem;padding:24px}button{padding:12px 18px;font:inherit;border:1px solid #35d4e5;border-radius:8px;background:#102234;color:#eef7fa}</style></head><body>'+BRAND_HEADER+'<main><h1>Opening your reading Studio</h1><p>Your four-minute guest session begins when the Studio opens. Sign in or create an account to continue afterwards.</p><form id="studio-entry" method="post" action="/try"><button type="submit">Open reading Studio</button></form></main>'+BRAND_FOOTER+'<script>document.getElementById("studio-entry").requestSubmit();</script></body></html>';
+ const body='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Open AdigunBible Studio</title>'+BRAND_CONTROL_HEAD+'<style>'+BRAND_CSS+'body{margin:0;min-height:100dvh;display:grid;grid-template-rows:auto 1fr auto;background:#0b1420;color:#eef7fa;font:16px/1.6 system-ui}main{align-self:center;justify-self:center;max-width:38rem;padding:24px}button{padding:12px 18px;font:inherit;border:1px solid #35d4e5;border-radius:8px;background:#102234;color:#eef7fa}</style></head><body>'+BRAND_HEADER+'<main><h1>Opening your reading Studio</h1><p>Your four-minute guest session begins when the Studio opens. Sign in or create an account to continue afterwards.</p><form id="studio-entry" method="post" action="/try"><button type="submit">Open reading Studio</button></form></main>'+BRAND_FOOTER+'<script>document.getElementById("studio-entry").requestSubmit();</script></body></html>';
  return new Response(body,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store','Cloudflare-CDN-Cache-Control':'no-store'}});
 }
