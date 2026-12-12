@@ -4,3 +4,8 @@ html[data-hb-theme=light] body{background:#f2f2ed;color:#17202a}html[data-hb-the
 @media(max-height:500px){.hb-view-panel{max-height:28dvh}.hb-shell-header{padding-block:4px}.hb-view-settings summary{min-height:24px;padding:3px 7px}}
 html[data-hb-theme=light] .sidecard,html[data-hb-theme=light] .reader-card,html[data-hb-theme=light] .reader-head,html[data-hb-theme=light] .toolbar,html[data-hb-theme=light] .reader-nav,html[data-hb-theme=light] .reader-nav button,html[data-hb-theme=light] .toolbtn,html[data-hb-theme=light] .chbtn,html[data-hb-theme=light] .toplinks a,html[data-hb-theme=light] .search,html[data-hb-theme=light] .search input,html[data-hb-theme=light] .hb-reader-tool-panel button{background:#fff;color:#17202a}html[data-hb-theme=light] .verse:hover{background:#e9ece5}html[data-hb-theme=light] .chbtn.active{background:#476500;color:#fff}
 html[data-hb-theme=light] body>main>h1{color:#815100}
+
+.hb-canvas-search{display:flex;align-items:end;gap:6px;flex-wrap:wrap;margin:0}.hb-canvas-search input{font:12px system-ui;max-width:180px;min-height:32px;padding:7px;border:1px solid #43556d;border-radius:6px;background:#17283b;color:#edf5fa}.hb-canvas-search output{font-size:11px}body:not(.studio-open) .hb-canvas-search{display:none}html[data-hb-theme=light] .hb-canvas-search input{background:#fff;color:#17202a}
+html[data-hb-theme=light] #studio-canvas,html[data-hb-theme=light] #preview-canvas{filter:brightness(.55) saturate(1.3)}
+/* Keep every brand's real hit area beside HB when native tools wrap. */
+.hb-shell-header>.hb-shell-brands{flex:1 0 auto;min-width:max-content}.hb-reader-studio .hb-reader-tools{color:inherit}
