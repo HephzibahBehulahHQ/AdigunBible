@@ -13,3 +13,5 @@ html[data-hb-theme=light] #studio-canvas,html[data-hb-theme=light] #preview-canv
 .hb-reader-studio .hb-reader-tools{order:3}.hb-reader-studio .hb-view-settings{order:4;flex-basis:auto}.hb-reader-studio .hb-view-settings[open]{flex-basis:100%}.hb-reader-studio .hb-reader-guest{order:5}
 @media(max-width:850px){.hb-reader-studio .language-toggle{min-height:36px;width:auto;padding:6px 10px}.hb-reader-studio .language-toggle span{display:inline;font-size:16px;margin-right:5px}.hb-reader-studio .language-rail{align-items:flex-start;gap:6px}.hb-reader-studio .hb-view-settings{margin-left:auto}}
 @media(max-height:500px){.hb-reader-studio .reader-head{padding:9px 14px}.hb-reader-studio .chaptertitle h2{font-size:24px}.hb-reader-studio .toolbar{padding:6px;gap:4px}}
+/* The owned footer already reserves its row; reclaim the legacy footer spacer. */
+.hb-reader-studio #hb-reader-surface main.layout{padding:0}
