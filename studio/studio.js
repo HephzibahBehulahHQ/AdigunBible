@@ -214,3 +214,10 @@ setInterval(() => {
 }, 8500);
 route();
 requestAnimationFrame(frame);
+
+// Separate reference and media views keep the reading overview within the viewport.
+for (const tab of document.querySelectorAll('[data-view]')) tab.addEventListener('click', () => {
+  for (const film of document.querySelectorAll('.bible-films video')) film.pause();
+  for (const button of document.querySelectorAll('[data-view]')) button.setAttribute('aria-pressed', String(button === tab));
+  for (const panel of document.querySelectorAll('[data-panel]')) panel.hidden = panel.dataset.panel !== tab.dataset.view;
+});

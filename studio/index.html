@@ -12,12 +12,13 @@
 <body>
   <!-- HB_HEADER -->
   <div id="overview">
-    <main>
-      <section class="shell hero">
+    <nav class="overview-tabs" aria-label="Explore AdigunBible"><button type="button" data-view="reading" aria-pressed="true">Read & explore</button><button type="button" data-view="guide" aria-pressed="false">Canvas guide</button><button type="button" data-view="films" aria-pressed="false">Study films</button></nav>
+    <main class="overview-main">
+      <section class="shell hero overview-view" data-panel="reading">
         <div class="intro">
           <p class="eyebrow"><span class="signal"></span> INTERACTIVE SCRIPTURE</p>
-          <h1>Scripture.<br><em>In a new light.</em></h1>
-          <p class="lead">Explore AdigunBible on a living canvas. Follow the language switches, uncover the meaning behind a word, and find your own pace.</p>
+          <h1>Scripture.<br> <em>In a new light.</em></h1>
+          <p class="lead">Explore word meanings in three canvas samples. Read 66 books, compare named editions and save verses in the full Studio. Sign in or use the existing four-minute trial.</p>
           <div class="actions"><a class="primary" href="/studio">Open reading Studio →</a><a href="#studio">Explore the verse canvas →</a></div>
         </div>
         <div class="preview glass">
@@ -27,7 +28,7 @@
           <footer><button id="preview-toggle" type="button" aria-pressed="false">Pause preview</button><button id="preview-next" type="button">Next verse →</button></footer>
         </div>
       </section>
-      <section class="shell guide" id="guide">
+      <section class="shell guide overview-view" data-panel="guide" hidden id="guide">
         <p class="eyebrow">THE STUDIO TOOLKIT</p>
         <h2>Make the canvas yours.</h2>
         <div class="cards">
@@ -36,9 +37,8 @@
           <article class="glass"><span class="icon" aria-hidden="true">⌗</span><h3>Change the atmosphere</h3><p>Use the floating controls to switch presets, tune particle motion, or pause it entirely. The verse stays in place while you experiment.</p><a href="#studio/constellation">Open Constellation →</a></article>
         </div>
       </section>
+    <section class="shell bible-films overview-view" data-panel="films" hidden aria-labelledby="bible-films-title"><p class="eyebrow">A MOMENT IN THE STUDIO</p><h2 id="bible-films-title">Find a passage. Keep a verse.</h2><div class="film-grid"><article class="glass"><h3>Ask. Find. Save.</h3><p>Ask Adigun BOT to open Exodus 2, then keep a verse in your Saved view.</p><video controls playsinline preload="none" poster="/studio-assets/media/adigunbible-study-landscape-3d6ec7d344ea.jpg" aria-label="Landscape Bible study workflow"><source src="/studio-assets/media/adigunbible-study-landscape-3d6ec7d344ea.mp4" type="video/mp4"><track kind="captions" src="/studio-assets/media/adigunbible-study-landscape-3d6ec7d344ea.en.vtt" srclang="en" label="English"></video><a href="/studio-assets/media/adigunbible-study-landscape-3d6ec7d344ea.mp4" download="AdigunBible-landscape.mp4">Download landscape ↓</a></article><article class="glass"><h3>Your reading space, in your hand.</h3><p>Choose John 3, adjust the text size and return to a verse you saved.</p><video controls playsinline preload="none" poster="/studio-assets/media/adigunbible-study-portrait-a03323853cd8.jpg" aria-label="Portrait Bible study workflow"><source src="/studio-assets/media/adigunbible-study-portrait-a03323853cd8.mp4" type="video/mp4"><track kind="captions" src="/studio-assets/media/adigunbible-study-portrait-a03323853cd8.en.vtt" srclang="en" label="English"></video><a href="/studio-assets/media/adigunbible-study-portrait-a03323853cd8.mp4" download="AdigunBible-portrait.mp4">Download portrait ↓</a></article></div></section>
     </main>
-    <section class="shell bible-films" aria-labelledby="bible-films-title"><p class="eyebrow">A MOMENT IN THE STUDIO</p><h2 id="bible-films-title">Find a passage. Keep a verse.</h2><div class="film-grid"><article class="glass"><h3>Ask. Find. Save.</h3><p>Ask Adigun BOT to open Exodus 2, then keep a verse in your Saved view.</p><video controls playsinline preload="none" poster="/studio-assets/media/adigunbible-study-landscape-3d6ec7d344ea.jpg" aria-label="Landscape Bible study workflow"><source src="/studio-assets/media/adigunbible-study-landscape-3d6ec7d344ea.mp4" type="video/mp4"><track kind="captions" src="/studio-assets/media/adigunbible-study-landscape-3d6ec7d344ea.en.vtt" srclang="en" label="English"></video><a href="/studio-assets/media/adigunbible-study-landscape-3d6ec7d344ea.mp4" download="AdigunBible-landscape.mp4">Download landscape ↓</a></article><article class="glass"><h3>Your reading space, in your hand.</h3><p>Choose John 3, adjust the text size and return to a verse you saved.</p><video controls playsinline preload="none" poster="/studio-assets/media/adigunbible-study-portrait-a03323853cd8.jpg" aria-label="Portrait Bible study workflow"><source src="/studio-assets/media/adigunbible-study-portrait-a03323853cd8.mp4" type="video/mp4"><track kind="captions" src="/studio-assets/media/adigunbible-study-portrait-a03323853cd8.en.vtt" srclang="en" label="English"></video><a href="/studio-assets/media/adigunbible-study-portrait-a03323853cd8.mp4" download="AdigunBible-portrait.mp4">Download portrait ↓</a></article></div></section>
-    <section class="shell reader-launch"><h2>Your words. Your reading space.</h2><p>Open the 66-book reader, choose a book and chapter, explore named source editions, search a passage and keep your saved verses. Edition names and chapter review labels remain visible. The existing sign-in or four-minute trial controls access to the full reader.</p><div class="actions"><a class="primary" href="/studio">Open reading Studio →</a><a href="/sign-in">Sign in</a></div></section>
   </div>
   <main id="studio" aria-label="Scripture Studio" hidden>
     <canvas id="studio-canvas" aria-hidden="true"></canvas>
