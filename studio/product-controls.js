@@ -12,5 +12,5 @@ const search=document.getElementById('search');if(search){const button=document.
 const native=document.getElementById('theme');if(native)native.addEventListener('click',()=>{theme=document.body.dataset.theme==='light'?'light':'dark';view.value=theme;document.documentElement.dataset.hbTheme=theme;applyTheme();persist()});
 // Canonical verse language stays independent of interface language.
 for(const el of document.querySelectorAll('#verse-list,#preview-text,#preview-gloss,#studio-text,#studio-gloss'))if(!el.hasAttribute('lang'))el.setAttribute('lang','en');
-applyTheme();translate();new MutationObserver(translate).observe(document.body,{childList:true,subtree:true,characterData:true});document.addEventListener('keydown',e=>{if(e.key==='Escape')details.open=false});
+applyTheme();translate();document.addEventListener('click',()=>setTimeout(translate,0));document.addEventListener('keydown',e=>{if(e.key==='Escape')details.open=false});
 }if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();})();
