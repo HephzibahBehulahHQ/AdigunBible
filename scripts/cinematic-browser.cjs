@@ -101,10 +101,10 @@ const assert=require('node:assert/strict'),fs=require('node:fs');
   await page.locator('#back').click();await page.locator('.cinema-enter').click();
   await page.getByRole('heading',{name:'Open the existing reading Studio'}).waitFor();
   assert.equal(await page.locator('a').first().getAttribute('href'),'https://adigunbible.hephzibahbehulah.com/studio');
-  assert.equal((await context.request.get(new URL('/reader/versions/GEN.json',base).href,{headers:privateConfig?.token?{'OAI-Sites-Authorization':'Bearer '+privateConfig.token}:{},maxRedirects:0})).status(),404);
+  const missingURL=new URL('/reader/versions/GEN.json',base);const missingStatus=privateConfig?(await fetch(missingURL,{redirect:'manual',signal:AbortSignal.timeout(60000),headers:privateConfig.token?{'OAI-Sites-Authorization':'Bearer '+privateConfig.token}:{}})).status:(await context.request.get(missingURL.href)).status();assert.equal(missingStatus,404);
   report.checks.push('Preview-only entry honestly links SAMEproduct canonical protectedStudio; no copied protected corpus or simulated login/trial. Production original relative/studio remains unchanged.');
   assert.deepEqual(report.errors,[]);report.passed=true;
- }catch(error){report.failure=error.message;await page.screenshot({path:'evidence/bible-failure.png'}).catch(()=>{});throw error;}
+ }catch(error){const message=privateConfig?.token?error.message.split(privateConfig.token).join('[redacted]'):error.message;report.failure=message;await page.screenshot({path:'evidence/bible-failure.png'}).catch(()=>{});throw new Error(message);}
  finally{await browser.close();fs.writeFileSync('evidence/bible-cinematic-report.json',JSON.stringify(report,null,2)+'\n');}
  console.log(JSON.stringify(report));
 })().catch(e=>{console.error(e);process.exitCode=1});

@@ -2,7 +2,7 @@
   "product": "AdigunBible",
   "authorization": "root-owner-delegated-bible-native-study-cinema-20261218-v1",
   "fingerprintFormat": "git-blob-inventory-sha256-v1",
-  "sourceSHA256": "c286246be28ce25ee977cc6804e7803b90ccf9560d05186cc4f5a8b13bfe7c15",
+  "sourceSHA256": "776d5044ab7620f20965cd54e14244f8a73cc4ee7451a029e44a0a34acd45f1d",
   "files": [
     ".github/workflows/draft-standalone-versions.yml",
     ".github/workflows/notify-public-product.yml",
