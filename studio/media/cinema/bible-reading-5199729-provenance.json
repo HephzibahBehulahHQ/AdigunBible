@@ -1,0 +1,55 @@
+{
+  "source": {
+    "id": 5199729,
+    "source": "https://www.pexels.com/video/close-up-view-of-a-person-reading-a-bible-5199729/",
+    "title": "Close-Up View of a Person Reading a Bible",
+    "description": "An individual reads a Bible by a window, reflecting spirituality and peace.",
+    "creator": {
+      "name": "Tima Miroshnichenko",
+      "id": 3088726,
+      "profile": "https://www.pexels.com/@tima-miroshnichenko/"
+    },
+    "license": "Pexels",
+    "licenseURL": "https://www.pexels.com/license/",
+    "duration": 11,
+    "fps": 25,
+    "file": {
+      "file_type": "video/mp4",
+      "quality": "hd",
+      "width": 1920,
+      "height": 1080,
+      "fps": 25,
+      "link": "https://videos.pexels.com/video-files/5199729/5199729-hd_1920_1080_25fps.mp4",
+      "download_link": "https://www.pexels.com/download/video/5199729/?fps=25.0&h=1080&w=1920"
+    }
+  },
+  "sourceOriginalSHA256": "3462cae9a85ac3b11afa62d0cbd80907ad463bb97707b275fd30f99f98199869",
+  "trim": {
+    "startSeconds": 0.8,
+    "endSeconds": 8.8,
+    "nativeFPS": 25,
+    "output": "1920x1080",
+    "audio": "removed; silent"
+  },
+  "scope": "Real Bible reading atmosphere; not an AdigunBible edition text/recording or editorial certification. Original native-study films are retained separately.",
+  "files": {
+    "Rajdhani-SemiBold.ttf": "94bbd25a18ca665999feb05a537de9fd2b860dcfb78bbe9ca00270825bf235da",
+    "native-portrait.webm": "68ee684be7bdc2879ddbb1f1257fc8fe49ada65b1b80e07e954c086791d85284",
+    "native-recordings-provenance.json": "0939cb9cec8fc53fb27fe0b482207e364ae63ae95bf31c183e5324ce82469add",
+    "bible-reading-5199729.mp4": "7a7abed8fe464413f1767b6c3b1afd9cc9b01256814d25bb10f2086a915918d6",
+    "bible-reading-5199729.webm": "b4d045d76b7cbd4c166e0077e4316ea2bc60fa4d857fcea20033bb35d9c7f3b3",
+    "Pexels-license.txt": "ccdac1acf62324f87dcfeae5856a0c8961ba7215d8b0c01834b63e8e20776123",
+    "hb.jpg": "409c401be5189b80593797cbaf00a3a42a91ab8c0645e3648ff91205b47d4c95",
+    "native-landscape.webm": "c8a7296cdbd66696ca8c9ec3e5ce0779e9e7653153aa2d9472c0d05bdbd47675",
+    "Rajdhani-OFL.txt": "f62ef357d3a1c3d27edd35a6e1ba350e8a8d13499797964eeadefbf0b3b15d1f",
+    "bible-reading-5199729.jpg": "21b41a4d525cbbb0ca1248959feb7d7e9cd9091644512883a0f88718258f9dd3"
+  },
+  "identity": {
+    "source": "Owner-provided Hephzibah Behulah official corporate identity",
+    "reference": "https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ-Brand-Rules",
+    "path": "hb-design-system/assets/corporate/hephzibah-behulah-official.jpg",
+    "gitBlob": "f7b0e4a650d861fb9d52ed91ea894edec030e03b",
+    "runtimeCrossRepositoryDependency": false
+  },
+  "font": "Rajdhani SemiBold; SIL OFL1.1, local licence included"
+}

@@ -1,3 +1,4 @@
+import {publicCinemaAssets} from '../ui/cinematic-assets.mjs';
 import {BRAND_HEADER,BRAND_FOOTER,BRAND_CSS,BRAND_CONTROL_HEAD} from '../ui/product-shell.mjs';
 const cookieName = '__Host-adigunbible-password-session';
 const encoder = new TextEncoder();
@@ -19,6 +20,7 @@ export default {
         return publicUIResponse(await env.ASSETS.fetch(new Request(new URL('/studio-assets/', url), request)));
       }
       if(publicStudyFilms.has(url.pathname))return env.ASSETS.fetch(request);
+      if(publicCinemaAssets.has(url.pathname))return publicUIResponse(await env.ASSETS.fetch(request));
       if (['/studio-assets/studio.css', '/studio-assets/studio.js', '/studio-assets/reader-copilot.js', '/studio-assets/product-controls.js', '/studio-assets/product-controls.css'].includes(url.pathname)) {
         return publicUIResponse(await env.ASSETS.fetch(request));
       }
