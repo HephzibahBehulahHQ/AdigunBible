@@ -1,0 +1,41 @@
+{
+  "scope": "Existing owner-authored product workflow recordings, not new camera footage. Original MP4/poster/captions are unchanged. WebM transcodes retain source framing/timing/FPS without interpolation. No smooth live-engine/hardware certification is inferred.",
+  "recordings": {
+    "adigunbible-study-landscape-3d6ec7d344ea.mp4": {
+      "sourceSHA256": "3d6ec7d344eadb7e77dd6dbfc8e006e041dfd1ecb4b0f97e8eb7d5ee63baa7f1",
+      "sourceMetadata": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "25/1",
+            "duration": "23.920000"
+          }
+        ]
+      },
+      "fallback": "native-landscape.webm",
+      "fallbackSHA256": "c8a7296cdbd66696ca8c9ec3e5ce0779e9e7653153aa2d9472c0d05bdbd47675"
+    },
+    "adigunbible-study-portrait-a03323853cd8.mp4": {
+      "sourceSHA256": "a03323853cd842d5dcb123fb66e39318ee8e139efb390e3ed756542737722245",
+      "sourceMetadata": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 720,
+            "height": 1280,
+            "avg_frame_rate": "25/1",
+            "duration": "24.800000"
+          }
+        ]
+      },
+      "fallback": "native-portrait.webm",
+      "fallbackSHA256": "68ee684be7bdc2879ddbb1f1257fc8fe49ada65b1b80e07e954c086791d85284"
+    }
+  }
+}

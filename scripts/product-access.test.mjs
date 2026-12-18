@@ -220,12 +220,24 @@ test('studio GET and prefetch never mint a lease; only the existing same-origin 
 });
 
 test('only the six reviewed public film assets are available outside the reader session',async()=>{
- const {readdir}=await import('node:fs/promises');const files=await readdir(new URL('../studio/media/',import.meta.url));assert.equal(files.length,6);
+ const {readdir}=await import('node:fs/promises');const entries=await readdir(new URL('../studio/media/',import.meta.url),{withFileTypes:true});assert.deepEqual(entries.filter(x=>x.isDirectory()).map(x=>x.name),['cinema']);const files=entries.filter(x=>x.isFile()).map(x=>x.name);assert.equal(files.length,6);
  for(const file of files){const path='/studio-assets/media/'+file;assert.equal((await request(path)).status,200);assert.equal(await(await request(path)).text(),path);}
  assert.equal((await request('/studio-assets/media/unreviewed.pdf')).status,404);assert.equal((await request('/reader/reader-copilot.js')).status,401);
 });
 
 
 test('public artifact contains exactly the six reviewed public media files',async()=>{
- const {readdir}=await import('node:fs/promises');const files=await readdir(new URL('../dist-worker/studio-assets/media/',import.meta.url));assert.equal(files.length,6);assert.ok(files.every(file=>/\.(?:mp4|jpg|vtt)$/.test(file)));const {createHash}=await import('node:crypto');for(const file of files){const original=await readFile(new URL('../studio/media/'+file,import.meta.url));const packaged=await readFile(new URL('../dist-worker/studio-assets/media/'+file,import.meta.url));assert.equal(createHash('sha256').update(packaged).digest('hex'),createHash('sha256').update(original).digest('hex'));}
+ const {readdir}=await import('node:fs/promises');const entries=await readdir(new URL('../dist-worker/studio-assets/media/',import.meta.url),{withFileTypes:true});assert.deepEqual(entries.filter(x=>x.isDirectory()).map(x=>x.name),['cinema']);const files=entries.filter(x=>x.isFile()).map(x=>x.name);assert.equal(files.length,6);assert.ok(files.every(file=>/\.(?:mp4|jpg|vtt)$/.test(file)));const {createHash}=await import('node:crypto');for(const file of files){const original=await readFile(new URL('../studio/media/'+file,import.meta.url));const packaged=await readFile(new URL('../dist-worker/studio-assets/media/'+file,import.meta.url));assert.equal(createHash('sha256').update(packaged).digest('hex'),createHash('sha256').update(original).digest('hex'));}
+});
+
+test('only exact new cinematic assets are public; reader and arbitrary paths remain guarded',async()=>{
+ const {publicCinemaAssets}=await import('../ui/cinematic-assets.mjs');
+ assert.equal(publicCinemaAssets.size,13);
+ for(const path of publicCinemaAssets){assert.ok(path.startsWith('/studio-assets/'));const response=await request(path);assert.equal(response.status,200,path);assert.equal(await response.text(),path);}
+ for(const path of ['/studio-assets/media/cinema/unreviewed.mp4','/studio-assets/media/cinema/reader.json','/studio-assets/cinematic-private.js','/studio-assets/reader-workspace.js'])assert.equal((await request(path)).status,404,path);
+ for(const path of ['/reader/versions/GEN.json','/reader/reader-copilot.js','/reader/source-rights.html'])assert.equal((await request(path)).status,401,path);
+});
+test('all exact cinema assets package byte-identically without exposing editorial sources',async()=>{
+ const {publicCinemaAssets}=await import('../ui/cinematic-assets.mjs');const {createHash}=await import('node:crypto');
+ for(const path of publicCinemaAssets){const relative=path.replace('/studio-assets/','');const source=await readFile(new URL('../studio/'+relative,import.meta.url));const artifact=await readFile(new URL('../dist-worker/studio-assets/'+relative,import.meta.url));assert.equal(createHash('sha256').update(artifact).digest('hex'),createHash('sha256').update(source).digest('hex'),path);}
 });
