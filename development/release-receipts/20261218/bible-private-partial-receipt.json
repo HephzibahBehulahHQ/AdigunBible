@@ -1,0 +1,31 @@
+{
+  "site": "appgprj_6b24a29f34a481919fe6c2eab2a1540b",
+  "url": "https://adigunbible-native-study-20261218.balancedgnat256.chatgpt.site",
+  "source": "08055e22bfd214413f587513a9de155e1381eca1",
+  "version": "appgprj_6b24a29f34a481919fe6c2eab2a1540b~appgver_66865c58e654819198a6469864fc0322",
+  "deployment": "appgdep_6b24a69f2adc8191a86ea3daacfc8951",
+  "audience": "custom owner-only;1owner,0groups/external",
+  "verifiedGroupedUI": [
+    "Real25fps film decode/play/pause, reduced motion, settled keyboard skip advancement and7dock/5brand/9footer hit geometry including320phone/667shortlandscape, no overflow.",
+    "Newreading+bothoriginalstudy scenes actually decode; original videos/controls/downloads/captions retained, unmodified MP4s with local WebM fallback.",
+    "Four distinct native-task guides and original persistent EN/DE/YO/PCM/common-theme controls; Scripture wording/glosses stay separate and unchanged.",
+    "Cold/delayed-original-preference-script regression: original renderer initializes while native preferences are held; no partial cinema/error, then exactlyone cinema after actual native nodes appear. Cold reload succeeds.",
+    "Original real sample search selectsDeut6:7; original phrase interaction produces contextual gloss; actual preset/range/paused pixel stability and resumed rendered-pixel change prove native renderer control."
+  ],
+  "allPrivateChecksCompleted": false,
+  "notCompleted": [
+    {
+      "check": "private absent-resource HTTP check",
+      "status": "not_completed",
+      "reason": "QA proxy path failed; subsequent credential incident paused private access."
+    },
+    {
+      "check": "private runtime byte receipt",
+      "status": "not_completed",
+      "reason": "Stopped before using the exposed credential."
+    }
+  ],
+  "credentialHandling": "Use stopped; own ignored diagnostic scrubbed; no source/archive/Git credential. No rotation/refresh/expiry claim. Rotation requires explicit user request and remains separate from production auth.",
+  "privateScope": "Original public three-sample canvas only. No protected corpus/account/trial simulation. Preview notices link to same product canonical gated routes; production relative/studio unchanged.",
+  "approval": "Root source-specific frontend release approval for f4ffa4e001dfc9bba6c04da1e1d883aab58ae5d0 accepts reviewed appearance/native public-sample UI and readiness regression; unfinished private checks remain unfinished and canonical13 gates remain pending."
+}

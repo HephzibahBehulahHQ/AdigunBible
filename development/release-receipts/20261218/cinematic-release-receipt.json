@@ -1,0 +1,279 @@
+{
+  "product": "AdigunBible",
+  "completedAt": "2026-12-18T03:33:54.368353+00:00",
+  "publicURL": "https://adigunbible.hephzibahbehulah.com/",
+  "pullRequest": "https://github.com/HephzibahBehulahHQ/AdigunBible/pull/263",
+  "approvedSource": "f4ffa4e001dfc9bba6c04da1e1d883aab58ae5d0",
+  "mergeCommit": "595b96614cfd000af35e1c45577dbd6088d6ae9e",
+  "requiredCI": 50216901017,
+  "requiredCodeQL": 50216895473,
+  "normalWorkerPublisher": 50217542963,
+  "providerVersion": "1f5229fe-a892-4f5f-ad1d-43bdda93ed2f",
+  "publicRuntimeBytes": {
+    "url": "https://adigunbible.hephzibahbehulah.com",
+    "mergedSource": "595b96614cfd000af35e1c45577dbd6088d6ae9e",
+    "files": [
+      {
+        "path": "/studio-assets/cinematic.css",
+        "bytes": 7713,
+        "sha256": "22975118e466c3f25a554bdb4f459c31b63532cc44082e440f8fd7431a8a7ba0"
+      },
+      {
+        "path": "/studio-assets/cinematic.js",
+        "bytes": 14313,
+        "sha256": "a4754e55988646fed2cef722964236f6ebe2b89753d130d066e09d4b18e8b55d"
+      },
+      {
+        "path": "/studio-assets/media/cinema/bible-reading-5199729.mp4",
+        "bytes": 2863043,
+        "sha256": "7a7abed8fe464413f1767b6c3b1afd9cc9b01256814d25bb10f2086a915918d6"
+      },
+      {
+        "path": "/studio-assets/media/cinema/bible-reading-5199729.webm",
+        "bytes": 2097836,
+        "sha256": "b4d045d76b7cbd4c166e0077e4316ea2bc60fa4d857fcea20033bb35d9c7f3b3"
+      },
+      {
+        "path": "/studio-assets/media/cinema/bible-reading-5199729.jpg",
+        "bytes": 191687,
+        "sha256": "21b41a4d525cbbb0ca1248959feb7d7e9cd9091644512883a0f88718258f9dd3"
+      },
+      {
+        "path": "/studio-assets/media/cinema/bible-reading-5199729-provenance.json",
+        "bytes": 2711,
+        "sha256": "9d5d115f81a4d6b5da0880eac2912cceae6784ce6ff9657237e4a6577219f509"
+      },
+      {
+        "path": "/studio-assets/media/cinema/Pexels-license.txt",
+        "bytes": 344,
+        "sha256": "ccdac1acf62324f87dcfeae5856a0c8961ba7215d8b0c01834b63e8e20776123"
+      },
+      {
+        "path": "/studio-assets/media/cinema/Rajdhani-SemiBold.ttf",
+        "bytes": 390340,
+        "sha256": "94bbd25a18ca665999feb05a537de9fd2b860dcfb78bbe9ca00270825bf235da"
+      },
+      {
+        "path": "/studio-assets/media/cinema/Rajdhani-OFL.txt",
+        "bytes": 4373,
+        "sha256": "f62ef357d3a1c3d27edd35a6e1ba350e8a8d13499797964eeadefbf0b3b15d1f"
+      },
+      {
+        "path": "/studio-assets/media/cinema/hb.jpg",
+        "bytes": 54461,
+        "sha256": "409c401be5189b80593797cbaf00a3a42a91ab8c0645e3648ff91205b47d4c95"
+      },
+      {
+        "path": "/studio-assets/media/cinema/native-landscape.webm",
+        "bytes": 934663,
+        "sha256": "c8a7296cdbd66696ca8c9ec3e5ce0779e9e7653153aa2d9472c0d05bdbd47675"
+      },
+      {
+        "path": "/studio-assets/media/cinema/native-portrait.webm",
+        "bytes": 826336,
+        "sha256": "68ee684be7bdc2879ddbb1f1257fc8fe49ada65b1b80e07e954c086791d85284"
+      },
+      {
+        "path": "/studio-assets/media/cinema/native-recordings-provenance.json",
+        "bytes": 1468,
+        "sha256": "0939cb9cec8fc53fb27fe0b482207e364ae63ae95bf31c183e5324ce82469add"
+      },
+      {
+        "path": "/studio-assets/media/adigunbible-study-landscape-3d6ec7d344ea.en.vtt",
+        "bytes": 259,
+        "sha256": "cee43e1d5cd46051810af201cf3555df33aed087f93f1e723eaee015a25cc941"
+      },
+      {
+        "path": "/studio-assets/media/adigunbible-study-landscape-3d6ec7d344ea.jpg",
+        "bytes": 109754,
+        "sha256": "f419c859827302d6ab667696ae56f3a6e8ea750462fe4ba91b04891b8a4f01e6"
+      },
+      {
+        "path": "/studio-assets/media/adigunbible-study-landscape-3d6ec7d344ea.mp4",
+        "bytes": 627155,
+        "sha256": "3d6ec7d344eadb7e77dd6dbfc8e006e041dfd1ecb4b0f97e8eb7d5ee63baa7f1"
+      },
+      {
+        "path": "/studio-assets/media/adigunbible-study-portrait-a03323853cd8.en.vtt",
+        "bytes": 334,
+        "sha256": "b614012e57106050efe4d2a532be5cf1e669f8d5d22591e856d12ae04d3f9108"
+      },
+      {
+        "path": "/studio-assets/media/adigunbible-study-portrait-a03323853cd8.jpg",
+        "bytes": 51240,
+        "sha256": "a05c446cb6acc30ef5e39a688ed39ac8e392b3a31b7fe8676035339b217d3943"
+      },
+      {
+        "path": "/studio-assets/media/adigunbible-study-portrait-a03323853cd8.mp4",
+        "bytes": 665979,
+        "sha256": "a03323853cd842d5dcb123fb66e39318ee8e139efb390e3ed756542737722245"
+      },
+      {
+        "path": "/studio-assets/studio.js",
+        "bytes": 9503,
+        "sha256": "61dea2d7fe890fe57f8cfbda4f552d387541d9098b6d8a35da2c913ed8899c9f"
+      },
+      {
+        "path": "/studio-assets/studio.css",
+        "bytes": 10117,
+        "sha256": "1b5b2c5ba6326cf1a97441aea19aab6a2862197e4fc334f9e721eb151e8f025f"
+      },
+      {
+        "path": "/studio-assets/product-controls.js",
+        "bytes": 15340,
+        "sha256": "1c3e92413b7f67a5f483ed1562ad070be46e5299096b7403c67f203f320025f1"
+      },
+      {
+        "path": "/studio-assets/product-controls.css",
+        "bytes": 7509,
+        "sha256": "3f2b95b2f08702d36d6dd5f5f4435da7c9f2235b03c33cf2e0c6d76388602f23"
+      },
+      {
+        "path": "/studio-assets/reader-copilot.js",
+        "bytes": 6344,
+        "sha256": "c9a38bb2f8aa8e4e0078b95312dd1d0333e583151a8e2ff9543bcfc993b78617"
+      },
+      {
+        "path": "/",
+        "bytes": 12848,
+        "sha256": "57b47ab02e0607666cc3ec3fbb92c5cde2ad888c68f7ee36ed3220850e998092"
+      },
+      {
+        "path": "/.well-known/hb-product.json",
+        "bytes": 383,
+        "sha256": "f7624955ab4d4ed139282be4d6abd6b30b54bedfe3f65127ccdabf4afc5a6cc0"
+      }
+    ],
+    "normalCA": true,
+    "allOwnedRuntimeAssetsMatch": true
+  },
+  "publicNativeAndCanonicalAccess": {
+    "scope": "Actual canonical public cinema and original three-sample renderer plus read-only access guards. No full-reader/account/editorial/live-expiry certification.",
+    "checks": [
+      "Real25fps film decode/play/pause, reduced motion, settled keyboard skip advancement and7dock/5brand/9footer hit geometry including320phone/667shortlandscape, no overflow.",
+      "Newreading+bothoriginalstudy scenes actually decode; original videos/controls/downloads/captions retained, unmodified MP4s with local WebM fallback.",
+      "Four distinct native-task guides and original persistent EN/DE/YO/PCM/common-theme controls; Scripture wording/glosses stay separate and unchanged.",
+      "Cold/delayed-original-preference-script regression: original renderer initializes while native preferences are held; no partial cinema/error, then exactlyone cinema after actual native nodes appear. Cold reload succeeds.",
+      "Original real sample search selectsDeut6:7; original phrase interaction produces contextual gloss; actual preset/range/paused pixel stability and resumed rendered-pixel change prove native renderer control.",
+      "Actual canonical relative/studio entry returns original same-origin POST/try form without minting a GET lease; register/sign-in forms200, protected reader assets401 and unknown/source assets404. No account or trial created/certified."
+    ],
+    "errors": [],
+    "canonicalAccess": {
+      "/studio": 200,
+      "/register": 200,
+      "/sign-in": 200,
+      "/reader/versions/GEN.json": 401,
+      "/reader/reader-copilot.js": 401,
+      "/reader/source-rights.html": 401,
+      "/studio-assets/media/cinema/unreviewed.mp4": 404,
+      "/studio-assets/not-public.js": 404,
+      "/data/adigunbible_master.json": 404
+    },
+    "passed": true
+  },
+  "privatePreview": {
+    "site": "appgprj_6b24a29f34a481919fe6c2eab2a1540b",
+    "url": "https://adigunbible-native-study-20261218.balancedgnat256.chatgpt.site",
+    "source": "08055e22bfd214413f587513a9de155e1381eca1",
+    "version": "appgprj_6b24a29f34a481919fe6c2eab2a1540b~appgver_66865c58e654819198a6469864fc0322",
+    "deployment": "appgdep_6b24a69f2adc8191a86ea3daacfc8951",
+    "audience": "custom owner-only;1owner,0groups/external",
+    "verifiedGroupedUI": [
+      "Real25fps film decode/play/pause, reduced motion, settled keyboard skip advancement and7dock/5brand/9footer hit geometry including320phone/667shortlandscape, no overflow.",
+      "Newreading+bothoriginalstudy scenes actually decode; original videos/controls/downloads/captions retained, unmodified MP4s with local WebM fallback.",
+      "Four distinct native-task guides and original persistent EN/DE/YO/PCM/common-theme controls; Scripture wording/glosses stay separate and unchanged.",
+      "Cold/delayed-original-preference-script regression: original renderer initializes while native preferences are held; no partial cinema/error, then exactlyone cinema after actual native nodes appear. Cold reload succeeds.",
+      "Original real sample search selectsDeut6:7; original phrase interaction produces contextual gloss; actual preset/range/paused pixel stability and resumed rendered-pixel change prove native renderer control."
+    ],
+    "allPrivateChecksCompleted": false,
+    "notCompleted": [
+      {
+        "check": "private absent-resource HTTP check",
+        "status": "not_completed",
+        "reason": "QA proxy path failed; subsequent credential incident paused private access."
+      },
+      {
+        "check": "private runtime byte receipt",
+        "status": "not_completed",
+        "reason": "Stopped before using the exposed credential."
+      }
+    ],
+    "credentialHandling": "Use stopped; own ignored diagnostic scrubbed; no source/archive/Git credential. No rotation/refresh/expiry claim. Rotation requires explicit user request and remains separate from production auth.",
+    "privateScope": "Original public three-sample canvas only. No protected corpus/account/trial simulation. Preview notices link to same product canonical gated routes; production relative/studio unchanged.",
+    "approval": "Root source-specific frontend release approval for f4ffa4e001dfc9bba6c04da1e1d883aab58ae5d0 accepts reviewed appearance/native public-sample UI and readiness regression; unfinished private checks remain unfinished and canonical13 gates remain pending."
+  },
+  "preservation": {
+    "originalPublicSampleRendererGitBlob": "418184f45fb47926c680dfe8796d6555b8ee2164",
+    "originalProtectedReaderGitBlob": "43aae0d912f81b79e913793e14d32a7cec2d0be4",
+    "originalVersionStoreGitBlob": "c60de75276172ce3a2d241e71a6e05a135e2c009",
+    "workerOriginalAuthTrialReaderGitBlobAfterRemovingOnlyExactNewStaticAssetImportAndHandler": "0f37604b2a173de2641e0c773ee075cdc815fa67",
+    "ScriptureAndEditorialEdits": false,
+    "originalNativeStudyFilmsRetained": 2,
+    "protectedCorpusCopiedIntoPrivatePreview": false,
+    "realAccountOrTrialCreatedByPublicProof": false
+  },
+  "media": {
+    "source": {
+      "id": 5199729,
+      "source": "https://www.pexels.com/video/close-up-view-of-a-person-reading-a-bible-5199729/",
+      "title": "Close-Up View of a Person Reading a Bible",
+      "description": "An individual reads a Bible by a window, reflecting spirituality and peace.",
+      "creator": {
+        "name": "Tima Miroshnichenko",
+        "id": 3088726,
+        "profile": "https://www.pexels.com/@tima-miroshnichenko/"
+      },
+      "license": "Pexels",
+      "licenseURL": "https://www.pexels.com/license/",
+      "duration": 11,
+      "fps": 25,
+      "file": {
+        "file_type": "video/mp4",
+        "quality": "hd",
+        "width": 1920,
+        "height": 1080,
+        "fps": 25,
+        "link": "https://videos.pexels.com/video-files/5199729/5199729-hd_1920_1080_25fps.mp4",
+        "download_link": "https://www.pexels.com/download/video/5199729/?fps=25.0&h=1080&w=1920"
+      }
+    },
+    "sourceOriginalSHA256": "3462cae9a85ac3b11afa62d0cbd80907ad463bb97707b275fd30f99f98199869",
+    "trim": {
+      "startSeconds": 0.8,
+      "endSeconds": 8.8,
+      "nativeFPS": 25,
+      "output": "1920x1080",
+      "audio": "removed; silent"
+    },
+    "scope": "Real Bible reading atmosphere; not an AdigunBible edition text/recording or editorial certification. Original native-study films are retained separately.",
+    "files": {
+      "Rajdhani-SemiBold.ttf": "94bbd25a18ca665999feb05a537de9fd2b860dcfb78bbe9ca00270825bf235da",
+      "native-portrait.webm": "68ee684be7bdc2879ddbb1f1257fc8fe49ada65b1b80e07e954c086791d85284",
+      "native-recordings-provenance.json": "0939cb9cec8fc53fb27fe0b482207e364ae63ae95bf31c183e5324ce82469add",
+      "bible-reading-5199729.mp4": "7a7abed8fe464413f1767b6c3b1afd9cc9b01256814d25bb10f2086a915918d6",
+      "bible-reading-5199729.webm": "b4d045d76b7cbd4c166e0077e4316ea2bc60fa4d857fcea20033bb35d9c7f3b3",
+      "Pexels-license.txt": "ccdac1acf62324f87dcfeae5856a0c8961ba7215d8b0c01834b63e8e20776123",
+      "hb.jpg": "409c401be5189b80593797cbaf00a3a42a91ab8c0645e3648ff91205b47d4c95",
+      "native-landscape.webm": "c8a7296cdbd66696ca8c9ec3e5ce0779e9e7653153aa2d9472c0d05bdbd47675",
+      "Rajdhani-OFL.txt": "f62ef357d3a1c3d27edd35a6e1ba350e8a8d13499797964eeadefbf0b3b15d1f",
+      "bible-reading-5199729.jpg": "21b41a4d525cbbb0ca1248959feb7d7e9cd9091644512883a0f88718258f9dd3"
+    },
+    "identity": {
+      "source": "Owner-provided Hephzibah Behulah official corporate identity",
+      "reference": "https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ-Brand-Rules",
+      "path": "hb-design-system/assets/corporate/hephzibah-behulah-official.jpg",
+      "gitBlob": "f7b0e4a650d861fb9d52ed91ea894edec030e03b",
+      "runtimeCrossRepositoryDependency": false
+    },
+    "font": "Rajdhani SemiBold; SIL OFL1.1, local licence included"
+  },
+  "limits": "All13canonical acceptance gates remain pending. Source-specific owner-delegated frontend release covers approved cinema and original bounded public-sample study, not full-reader/account/cross-user privacy/backend/editorial/native-speaker certification. Source retains66books/1,189canonical chapter coverage and original named/provisional edition status; coverage is not final editorial approval. Private absent-resource and byte checks are NOT completed. Private preview credential use stopped after diagnostic exposure and report scrub; no rotation/refresh/expiry claim. Rotation remains a separate explicit-user-request requirement; production authentication was not changed.",
+  "evidence": [
+    "evidence/bible-public-byte-verification.json",
+    "evidence/bible-public-native-verification.json",
+    "evidence/bible-private-partial-receipt.json",
+    "evidence/bible-publisher-summary.json",
+    "evidence/bible-worker-deployment.json",
+    "evidence/bible-final-ci-summary.json"
+  ]
+}

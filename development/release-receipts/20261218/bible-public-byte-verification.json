@@ -1,0 +1,138 @@
+{
+  "url": "https://adigunbible.hephzibahbehulah.com",
+  "mergedSource": "595b96614cfd000af35e1c45577dbd6088d6ae9e",
+  "files": [
+    {
+      "path": "/studio-assets/cinematic.css",
+      "bytes": 7713,
+      "sha256": "22975118e466c3f25a554bdb4f459c31b63532cc44082e440f8fd7431a8a7ba0"
+    },
+    {
+      "path": "/studio-assets/cinematic.js",
+      "bytes": 14313,
+      "sha256": "a4754e55988646fed2cef722964236f6ebe2b89753d130d066e09d4b18e8b55d"
+    },
+    {
+      "path": "/studio-assets/media/cinema/bible-reading-5199729.mp4",
+      "bytes": 2863043,
+      "sha256": "7a7abed8fe464413f1767b6c3b1afd9cc9b01256814d25bb10f2086a915918d6"
+    },
+    {
+      "path": "/studio-assets/media/cinema/bible-reading-5199729.webm",
+      "bytes": 2097836,
+      "sha256": "b4d045d76b7cbd4c166e0077e4316ea2bc60fa4d857fcea20033bb35d9c7f3b3"
+    },
+    {
+      "path": "/studio-assets/media/cinema/bible-reading-5199729.jpg",
+      "bytes": 191687,
+      "sha256": "21b41a4d525cbbb0ca1248959feb7d7e9cd9091644512883a0f88718258f9dd3"
+    },
+    {
+      "path": "/studio-assets/media/cinema/bible-reading-5199729-provenance.json",
+      "bytes": 2711,
+      "sha256": "9d5d115f81a4d6b5da0880eac2912cceae6784ce6ff9657237e4a6577219f509"
+    },
+    {
+      "path": "/studio-assets/media/cinema/Pexels-license.txt",
+      "bytes": 344,
+      "sha256": "ccdac1acf62324f87dcfeae5856a0c8961ba7215d8b0c01834b63e8e20776123"
+    },
+    {
+      "path": "/studio-assets/media/cinema/Rajdhani-SemiBold.ttf",
+      "bytes": 390340,
+      "sha256": "94bbd25a18ca665999feb05a537de9fd2b860dcfb78bbe9ca00270825bf235da"
+    },
+    {
+      "path": "/studio-assets/media/cinema/Rajdhani-OFL.txt",
+      "bytes": 4373,
+      "sha256": "f62ef357d3a1c3d27edd35a6e1ba350e8a8d13499797964eeadefbf0b3b15d1f"
+    },
+    {
+      "path": "/studio-assets/media/cinema/hb.jpg",
+      "bytes": 54461,
+      "sha256": "409c401be5189b80593797cbaf00a3a42a91ab8c0645e3648ff91205b47d4c95"
+    },
+    {
+      "path": "/studio-assets/media/cinema/native-landscape.webm",
+      "bytes": 934663,
+      "sha256": "c8a7296cdbd66696ca8c9ec3e5ce0779e9e7653153aa2d9472c0d05bdbd47675"
+    },
+    {
+      "path": "/studio-assets/media/cinema/native-portrait.webm",
+      "bytes": 826336,
+      "sha256": "68ee684be7bdc2879ddbb1f1257fc8fe49ada65b1b80e07e954c086791d85284"
+    },
+    {
+      "path": "/studio-assets/media/cinema/native-recordings-provenance.json",
+      "bytes": 1468,
+      "sha256": "0939cb9cec8fc53fb27fe0b482207e364ae63ae95bf31c183e5324ce82469add"
+    },
+    {
+      "path": "/studio-assets/media/adigunbible-study-landscape-3d6ec7d344ea.en.vtt",
+      "bytes": 259,
+      "sha256": "cee43e1d5cd46051810af201cf3555df33aed087f93f1e723eaee015a25cc941"
+    },
+    {
+      "path": "/studio-assets/media/adigunbible-study-landscape-3d6ec7d344ea.jpg",
+      "bytes": 109754,
+      "sha256": "f419c859827302d6ab667696ae56f3a6e8ea750462fe4ba91b04891b8a4f01e6"
+    },
+    {
+      "path": "/studio-assets/media/adigunbible-study-landscape-3d6ec7d344ea.mp4",
+      "bytes": 627155,
+      "sha256": "3d6ec7d344eadb7e77dd6dbfc8e006e041dfd1ecb4b0f97e8eb7d5ee63baa7f1"
+    },
+    {
+      "path": "/studio-assets/media/adigunbible-study-portrait-a03323853cd8.en.vtt",
+      "bytes": 334,
+      "sha256": "b614012e57106050efe4d2a532be5cf1e669f8d5d22591e856d12ae04d3f9108"
+    },
+    {
+      "path": "/studio-assets/media/adigunbible-study-portrait-a03323853cd8.jpg",
+      "bytes": 51240,
+      "sha256": "a05c446cb6acc30ef5e39a688ed39ac8e392b3a31b7fe8676035339b217d3943"
+    },
+    {
+      "path": "/studio-assets/media/adigunbible-study-portrait-a03323853cd8.mp4",
+      "bytes": 665979,
+      "sha256": "a03323853cd842d5dcb123fb66e39318ee8e139efb390e3ed756542737722245"
+    },
+    {
+      "path": "/studio-assets/studio.js",
+      "bytes": 9503,
+      "sha256": "61dea2d7fe890fe57f8cfbda4f552d387541d9098b6d8a35da2c913ed8899c9f"
+    },
+    {
+      "path": "/studio-assets/studio.css",
+      "bytes": 10117,
+      "sha256": "1b5b2c5ba6326cf1a97441aea19aab6a2862197e4fc334f9e721eb151e8f025f"
+    },
+    {
+      "path": "/studio-assets/product-controls.js",
+      "bytes": 15340,
+      "sha256": "1c3e92413b7f67a5f483ed1562ad070be46e5299096b7403c67f203f320025f1"
+    },
+    {
+      "path": "/studio-assets/product-controls.css",
+      "bytes": 7509,
+      "sha256": "3f2b95b2f08702d36d6dd5f5f4435da7c9f2235b03c33cf2e0c6d76388602f23"
+    },
+    {
+      "path": "/studio-assets/reader-copilot.js",
+      "bytes": 6344,
+      "sha256": "c9a38bb2f8aa8e4e0078b95312dd1d0333e583151a8e2ff9543bcfc993b78617"
+    },
+    {
+      "path": "/",
+      "bytes": 12848,
+      "sha256": "57b47ab02e0607666cc3ec3fbb92c5cde2ad888c68f7ee36ed3220850e998092"
+    },
+    {
+      "path": "/.well-known/hb-product.json",
+      "bytes": 383,
+      "sha256": "f7624955ab4d4ed139282be4d6abd6b30b54bedfe3f65127ccdabf4afc5a6cc0"
+    }
+  ],
+  "normalCA": true,
+  "allOwnedRuntimeAssetsMatch": true
+}

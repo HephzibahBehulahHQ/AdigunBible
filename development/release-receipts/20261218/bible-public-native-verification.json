@@ -1,0 +1,24 @@
+{
+  "scope": "Actual canonical public cinema and original three-sample renderer plus read-only access guards. No full-reader/account/editorial/live-expiry certification.",
+  "checks": [
+    "Real25fps film decode/play/pause, reduced motion, settled keyboard skip advancement and7dock/5brand/9footer hit geometry including320phone/667shortlandscape, no overflow.",
+    "Newreading+bothoriginalstudy scenes actually decode; original videos/controls/downloads/captions retained, unmodified MP4s with local WebM fallback.",
+    "Four distinct native-task guides and original persistent EN/DE/YO/PCM/common-theme controls; Scripture wording/glosses stay separate and unchanged.",
+    "Cold/delayed-original-preference-script regression: original renderer initializes while native preferences are held; no partial cinema/error, then exactlyone cinema after actual native nodes appear. Cold reload succeeds.",
+    "Original real sample search selectsDeut6:7; original phrase interaction produces contextual gloss; actual preset/range/paused pixel stability and resumed rendered-pixel change prove native renderer control.",
+    "Actual canonical relative/studio entry returns original same-origin POST/try form without minting a GET lease; register/sign-in forms200, protected reader assets401 and unknown/source assets404. No account or trial created/certified."
+  ],
+  "errors": [],
+  "canonicalAccess": {
+    "/studio": 200,
+    "/register": 200,
+    "/sign-in": 200,
+    "/reader/versions/GEN.json": 401,
+    "/reader/reader-copilot.js": 401,
+    "/reader/source-rights.html": 401,
+    "/studio-assets/media/cinema/unreviewed.mp4": 404,
+    "/studio-assets/not-public.js": 404,
+    "/data/adigunbible_master.json": 404
+  },
+  "passed": true
+}

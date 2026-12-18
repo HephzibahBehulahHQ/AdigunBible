@@ -1,0 +1,10 @@
+{
+  "scope": "Read-only existing canonical routes before release; no guest lease/account created. Not final-release proof.",
+  "statuses": {
+    "/studio": 200,
+    "/reader/versions/GEN.json": 401,
+    "/reader/reader-copilot.js": 401,
+    "/register": 200,
+    "/sign-in": 200
+  }
+}
