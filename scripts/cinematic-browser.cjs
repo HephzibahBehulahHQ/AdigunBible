@@ -10,11 +10,10 @@ const assert=require('node:assert/strict'),fs=require('node:fs');
  await context.route('**/*',async route=>{
   const url=new URL(route.request().url());if(url.origin!==new URL(base).origin)return route.abort();
   if(!privateConfig)return route.continue();
-  const response=await fetch(url,{redirect:'manual',signal:AbortSignal.timeout(60000),headers:privateConfig.token?{'OAI-Sites-Authorization':'Bearer '+privateConfig.token}:{}});
-  const location=response.headers.get('location');if(location&&new URL(location,url).origin!==new URL(base).origin)throw Error('Foreign private redirect rejected');
-  await route.fulfill({status:response.status,headers:{'content-type':response.headers.get('content-type')||'application/octet-stream',...(location?{location}:{})},body:Buffer.from(await response.arrayBuffer())});
+  let target=url,response;for(let hop=0;hop<6;hop++){response=await fetch(target,{redirect:'manual',signal:AbortSignal.timeout(60000),headers:privateConfig.token?{'OAI-Sites-Authorization':'Bearer '+privateConfig.token}:{}});const location=response.headers.get('location');if(!location||![301,302,303,307,308].includes(response.status))break;const next=new URL(location,target);if(next.origin!==new URL(base).origin)throw Error('Foreign private redirect rejected');(report.privateRedirects||=[]).push({from:target.pathname,to:next.pathname,status:response.status});target=next;if(hop===5)throw Error('Private redirect loop');}
+  await route.fulfill({status:response.status,headers:{'content-type':response.headers.get('content-type')||'application/octet-stream'},body:Buffer.from(await response.arrayBuffer())});
  });
- const page=await context.newPage();page.on('pageerror',e=>report.errors.push(e.message));
+ const page=await context.newPage();page.on('pageerror',e=>report.errors.push(e.stack||e.message));
  try{
   await page.goto(base);await page.locator('#cinema-stage').waitFor();
   const movie=page.locator('#cinema-background');assert(await movie.evaluate(v=>v.paused));
@@ -68,6 +67,22 @@ const assert=require('node:assert/strict'),fs=require('node:fs');
   assert.equal(new Set(tasks).size,4);await page.reload();await page.locator('#cinema-stage').waitFor();
   await page.locator('[data-cinema-action=settings]').click();assert.equal(await page.locator('#hb-interface-language').inputValue(),'pcm');assert.equal(await page.locator('#hb-interface-theme').inputValue(),'light');await close();
   report.checks.push('Four distinct native-task guides and original persistent EN/DE/YO/PCM/common-theme controls; Scripture wording/glosses stay separate and unchanged.');
+  let releaseNative;const nativeGate=new Promise(resolve=>releaseNative=resolve);
+  const delayedNative=async route=>{await nativeGate;await route.fallback();};
+  await context.route('**/studio-assets/product-controls.js',delayedNative);
+  try{
+   const cinemaResponse=page.waitForResponse(r=>new URL(r.url()).pathname==='/studio-assets/cinematic.js');
+   await page.goto(base,{waitUntil:'commit'});await cinemaResponse;
+   await page.waitForFunction(()=>document.querySelectorAll('#passage option').length===3);
+   await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
+   assert.equal(await page.locator('#hb-interface-language').count(),0);
+   assert.equal(await page.locator('#cinema-stage').count(),0);
+   assert.deepEqual(report.errors,[]);
+   releaseNative();await page.locator('#cinema-stage').waitFor();assert.equal(await page.locator('#cinema-stage').count(),1);assert.equal(await page.locator('#hb-interface-language').count(),1);
+  }finally{releaseNative();await context.unroute('**/studio-assets/product-controls.js',delayedNative);}
+  await page.reload();await page.locator('#cinema-stage').waitFor();assert.equal(await page.locator('#cinema-stage').count(),1);
+  report.checks.push('Cold/delayed-original-preference-script regression: original renderer initializes while native preferences are held; no partial cinema/error, then exactlyone cinema after actual native nodes appear. Cold reload succeeds.');
+
   await page.locator('[data-cinema-action=search]').click();await page.locator('.hb-canvas-search input').fill('6:7');await page.locator('.hb-canvas-search button').click();
   await page.locator('#cinema-dialog').waitFor({state:'hidden'});
   assert.equal(await page.locator('#studio-ref').textContent(),'Deuteronomy 6:7');

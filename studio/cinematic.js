@@ -9,6 +9,11 @@ const copy={
 function init(){
  if(!document.getElementById('overview'))return;
  const body=document.body,header=document.querySelector('.hb-shell-header'),prefs=document.querySelector('.hb-view-settings'),lang=document.getElementById('hb-interface-language');
+ if(!header||!prefs||!lang){
+  const waiting=new MutationObserver(()=>{if(document.querySelector('.hb-shell-header')&&document.querySelector('.hb-view-settings')&&document.getElementById('hb-interface-language')){waiting.disconnect();init();}});
+  waiting.observe(document.documentElement,{childList:true,subtree:true});return;
+ }
+ if(body.classList.contains('cinema-enabled'))return;
  const media='/studio-assets/media/',cinema=media+'cinema/',t=()=>copy[lang.value]||copy.en;
  body.classList.add('cinema-enabled');
  const video=document.createElement('video');video.id='cinema-background';video.muted=true;video.loop=true;video.playsInline=true;video.preload='metadata';video.setAttribute('aria-label','Silent real Bible-reading footage');
