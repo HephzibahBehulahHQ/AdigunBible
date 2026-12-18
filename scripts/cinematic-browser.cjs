@@ -11,7 +11,8 @@ const assert=require('node:assert/strict'),fs=require('node:fs');
   const url=new URL(route.request().url());if(url.origin!==new URL(base).origin)return route.abort();
   if(!privateConfig)return route.continue();
   const response=await fetch(url,{redirect:'manual',signal:AbortSignal.timeout(60000),headers:privateConfig.token?{'OAI-Sites-Authorization':'Bearer '+privateConfig.token}:{}});
-  await route.fulfill({status:response.status,headers:{'content-type':response.headers.get('content-type')||'application/octet-stream'},body:Buffer.from(await response.arrayBuffer())});
+  const location=response.headers.get('location');if(location&&new URL(location,url).origin!==new URL(base).origin)throw Error('Foreign private redirect rejected');
+  await route.fulfill({status:response.status,headers:{'content-type':response.headers.get('content-type')||'application/octet-stream',...(location?{location}:{})},body:Buffer.from(await response.arrayBuffer())});
  });
  const page=await context.newPage();page.on('pageerror',e=>report.errors.push(e.message));
  try{
