@@ -88,8 +88,9 @@ test('a verified shared identity must enter an emailed code to activate, then si
   try {
     const start = async intent => {
       const response = await post('/session', {intent, email, password});
-      assert.equal(response.status, 200);
-      assert.match(await response.text(), /name="code".*autocomplete="one-time-code"/);
+      assert.equal(response.status, 303);
+      const page=await request(response.headers.get('Location'),{headers:{Cookie:response.headers.get('Set-Cookie').split(';')[0]}});
+      assert.match(await page.text(), /name="code".*autocomplete="one-time-code"/);
       return response.headers.get('Set-Cookie').split(';')[0];
     };
     const verify = (intent, cookie, code = '123456') => post('/verify-email', {intent, code}, cookie);
