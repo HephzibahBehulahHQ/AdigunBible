@@ -9,13 +9,13 @@ export const authorization='root-bounded-bible-account-rollout-20261220';
 export const instruction='owner-24-product-account-rollout-bounded-progress-cloud-off';
 export const allowedPaths=Object.freeze([
  '.github/workflows/pages.yml','development/account-rollout.md',accountRecord,
- 'evidence/account-rollout/compact-mobile.png','scripts/account-browser.cjs',
+ 'evidence/account-rollout/compact-mobile.png','scripts/account-browser.cjs','scripts/reader-isolation-browser.cjs','evidence/account-rollout/verified-owner-isolation.png',
  'scripts/account-reviewed-release.mjs','scripts/account-reviewed-release.test.mjs',
  'scripts/bible-reviewed-release.test.mjs','scripts/cinematic-native.test.mjs',
  'scripts/private-scope.test.mjs','scripts/private-workspace.test.mjs','scripts/product-access.test.mjs',
  'scripts/reader-workspace.mjs','scripts/test-private-workspace-sql.py','studio/product-controls.js',
  'supabase/migrations/20261220093000_adigunbible_private_workspace.sql','tests/private-workspace-isolation.sql',
- 'ui/private-scope.mjs','worker/account-page.mjs','worker/index.mjs','worker/private-workspace.mjs','wrangler.toml'
+ 'ui/private-scope.mjs','ui/verified-owner-guard.mjs','scripts/verified-owner-guard.test.mjs','worker/account-page.mjs','worker/index.mjs','worker/private-workspace.mjs','wrangler.toml'
 ].sort());
 export function inventory(root=process.cwd()){
  // Bind all tracked files, including the earlier review record, except this record itself.

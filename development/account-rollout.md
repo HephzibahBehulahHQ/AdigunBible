@@ -8,7 +8,7 @@ Owner requested the cross-product account/login/private-saving specification sto
 - Login can seal the verified stable provider userID/access token in a scoped HttpOnly cookie. Compact encoding is capped below 3,800 bytes; oversized/missing identity data does not mint a private workspace identity. Reader legacy sessions remain separately scoped, rather than inheriting guest work.
 - Private account/project/profile API revalidates the provider identity, enforces same-origin mutations, constrains stable owner/product fields and uses product-specific RLS tables. Profile images have bounded allowed data-image formats. No provider token is returned to the browser or written to local storage.
 - Requests are streamed with a hard byte limit and cancellation. Native study payloads require `adigunbible-study-v1` and saved verse references. Updates require expected revision; conflicting saves do not silently overwrite.
-- Native saved verses are namespaced by user (or guest/legacy session). Existing unassigned `adigun-saved` data is retained, not automatically adopted. An explicit import action describes source and destination. Downloads are actual JSON study files. Account changes invalidate previous-reader UI.
+- Native saved verses are namespaced by user (or guest/legacy session). Existing unassigned `adigun-saved` data is retained in quarantine; no app preview/import/export is offered without verified ownership. Downloads are actual JSON study files. Account changes invalidate previous-reader UI.
 - Profile/cloud controls are unavailable until configured. They do not report browser saving as cloud saving. Cloud/profile APIs and interface exist, but the migration and enablement are not applied by this batch.
 
 ## Database/configuration review needed
@@ -34,3 +34,31 @@ The original 18 December frontend-only authority is retained unchanged and canno
 Cache audit: no service worker registration or CacheStorage use is present in the owned studio/UI/reader/build/Worker sources. Unknown service-worker routes are not served. Private API and authenticated HTML explicitly return browser and Cloudflare CDN no-store directives. Native device bookmarks remain scoped by stable owner and never become cloud merely because a user signs in.
 
 BFCache/foreground defence: pageshow, focus and visibility events revalidate the active-owner marker, in addition to cross-tab storage events. Stale bookmark key access fails closed before writes; old reader requests are stopped and its surface invalidated. Existing owner drafts remain stored. A blocked storage channel shows a truthful unavailable state without deleting data or looping reloads. This is a UI/session boundary defence, not a promise of zero-frame OS/BFCache paint confidentiality.
+
+## Mandatory owner privacy tightening: quarantine
+
+Unknown legacy `adigun-saved` and old generic guest drafts are retained but no longer previewed, imported or exported by the app. A confirmation alone does not establish ownership. While server-backed provenance recovery is unfinished, each new guest page receives its own empty ephemeral page namespace; it cannot reopen an earlier guest page or the old shared guest bucket. The existing signed four-minute lease is unchanged and is not reset by page namespaces. Guest work can be downloaded from its creating page; retained earlier drafts await verified recovery. Different guest pages share only a non-private guest account-state marker, avoiding reload ping-pong while keeping draft keys separate. Verified users retain their own stable-user namespace; B cannot use an import button to read A. This is a conservative temporary limitation, not a claim that verified guest-draft recovery is already implemented.
+
+## Canonical standard adoption · 20 December 2026 v1
+
+Development reference: [HB account, saving and shared-computer isolation standard](https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ-Brand-Rules/blob/main/global-accounts-and-trials/account-and-saving-standard.md), Brand Rules main `41f8dcc`, version 1. This is a repository note only; no runtime/build fetch or dependency is introduced.
+
+| Requirement | Current checked scope / remaining work |
+|---|---|
+| Compact account, challenge resume, separate registration/sign-in | Deployed bounded source, fixture/provider and live fetched-byte rendering checks. Real provider end-to-end account/recovery acceptance remains pending. |
+| Named project Save, Rename, separate copy and explicit destinations | Larger source-only followup under development; not claimed implemented by this quarantine patch. Individual verse bookmarks do not trigger project naming. |
+| Stable-owner device scope, stale-state invalidation, BFCache/foreground checks | Implemented and unit-tested; complete same-browser A→B→A hosted acceptance still pending. |
+| Unknown legacy/shared-guest recovery | This patch removes app import/preview/export paths and retains the original bytes. New guest pages never load an old generic/previous-page bucket. Verified provenance recovery is not available yet. |
+| Server ownership and private cloud/profile | Namespaced implementation and isolated PostgreSQL tests exist; new storage remains disabled and migration/real two-account hosted verification remain pending. |
+| Four locales, themes and accessible popup | Local and verified-HTTPS-fetched live-byte rendering checked; full translations, recovery and all save-modal acceptance remain pending. |
+| Trial and publication | Existing signed 240,000 ms lease unchanged; no reset from page namespaces. Normal serial/stale-main publisher and exact source review remain mandatory. |
+
+No production privacy completion is inferred from this partial adoption record. Downloaded files are not browser device storage; explicit OS-selected files are outside app automatic-recovery ownership. Saved unknown data is not deleted to satisfy tests.
+
+## Fresh authority and account epoch
+
+The loaded reader now conceals its private surface and withholds private storage keys until a fresh same-origin account response confirms the expected stable user, server-validated signed-session nonce and unexpired identity deadline. Account endpoints return only this non-secret epoch/expiry metadata, never provider tokens. Page hide cancels/fences pending verification; page show, focus and visibility resume revalidate. Expiry conceals private work, while network failure stays fail-closed without deleting drafts. A separate local epoch records transitions, so missed B events cannot make an old A response valid after A→B→A. Cross-tab records invalidate only; they never grant authority. Guest pages remain separate under one unchanged signed guest lease, not a new trial. Actual provider/hosted session revocation and two-account acceptance remain pending; this does not assert instantaneous provider-wide revocation detection.
+
+### Native reader browser isolation proof (20 December)
+
+The actual built reader and Worker passed 13 same-browser checks against a synthetic provider: verified A saves, signs out, B cannot see A or quarantined legacy drafts, B saves, then verified A restores only its own saved verses. Three OTP requests reached the synthetic provider only. The fixture decodes URL-encoded asset paths and exercises actual signed cookies and fresh identity epochs. This is integration evidence, not hosted two-account privacy certification. New cloud remains OFF and the migration is unapplied.

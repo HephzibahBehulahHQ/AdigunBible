@@ -32,19 +32,19 @@ async function provider(env,id,path,options={}){
  const headers={apikey:env.SUPABASE_PUBLISHABLE_KEY,Authorization:'Bearer '+id.accessToken,...options.headers};
  return fetch(new URL(path,env.SUPABASE_URL),{...options,headers,signal:AbortSignal.timeout(10000)});
 }
-export async function privateWorkspace(request,env){
+export async function privateWorkspace(request,env,{identityEpoch}={}){
  const url=new URL(request.url),path=url.pathname;
  if(!['GET','POST','PATCH','DELETE'].includes(request.method))return json({error:'method_not_allowed'},405);
  if(request.method!=='GET'&&request.headers.get('Origin')!==url.origin)return json({error:'origin_not_allowed'},403);
  if(!env.BIBLE_SESSION_SECRET||!env.SUPABASE_URL||!env.SUPABASE_PUBLISHABLE_KEY)return json({error:'account_unavailable'},503);
- const id=await identity(request,env);if(!id)return json({error:'sign_in_required'},401);
+ const id=await identity(request,env);if(!id||!identityEpoch)return json({error:'sign_in_required'},401);
  try{
   // Re-check the provider identity, not a client owner field or an email address.
   const checked=await provider(env,id,'/auth/v1/user');
   if(checked.status===401||checked.status===403)return json({error:'sign_in_required'},401);
   if(!checked.ok)return json({error:'account_unavailable'},503);
   const user=await checked.json();if(user.id!==id.userID||!user.email_confirmed_at||user.is_anonymous)return json({error:'sign_in_required'},401);
-  if(path==='/api/account'&&request.method==='GET')return json({product:namespace,userID:id.userID,email:user.email,cloudAvailable:env.PRIVATE_PROJECTS_ENABLED==='true'&&env.PRODUCT_ACCOUNT_PREFIX==='adigunbible'});
+  if(path==='/api/account'&&request.method==='GET')return json({product:namespace,userID:id.userID,identityEpoch,expiresAt:id.expires,email:user.email,cloudAvailable:env.PRIVATE_PROJECTS_ENABLED==='true'&&env.PRODUCT_ACCOUNT_PREFIX==='adigunbible'});
   if(env.PRIVATE_PROJECTS_ENABLED!=='true'||env.PRODUCT_ACCOUNT_PREFIX!=='adigunbible')return json({error:'private_workspace_not_configured'},503);
   const profile=path==='/api/account/profile';
   const projectMatch=path.match(/^\/api\/projects(?:\/([a-f0-9-]{36}))?$/i);

@@ -17,7 +17,7 @@ const publicStudyFilms=new Set(["/studio-assets/media/adigunbible-study-landscap
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    if(url.pathname==='/api/account'||url.pathname==='/api/account/profile'||url.pathname==='/api/projects'||url.pathname.startsWith('/api/projects/'))return privateWorkspace(request,env);
+    if(url.pathname==='/api/account'||url.pathname==='/api/account/profile'||url.pathname==='/api/projects'||url.pathname.startsWith('/api/projects/')){const identityEpoch=await hasSession(request,env)?readCookie(request,cookieName).split('.')[1]:null;return privateWorkspace(request,env,{identityEpoch});}
     if (['GET','HEAD'].includes(request.method) && url.pathname === '/.well-known/hb-product.json') return env.ASSETS.fetch(request);
     if (['GET', 'HEAD'].includes(request.method)) {
       if (url.pathname === '/') {
@@ -90,9 +90,9 @@ export default {
       }
       const reader = new Response(response.body, { status: response.status, headers });
       if (!signedIn && request.method === 'GET' && url.pathname === '/reader/' && reader.ok) {
-        return guestReader(reader, expires - Date.now());
+        return guestReader(reader, expires - Date.now(),readCookie(request,guestCookie).split('.')[1]);
       }
-      if(request.method==='GET'&&url.pathname==='/reader/'&&reader.ok){const owner=await workspaceOwner(request,env)||'legacy-'+readCookie(request,cookieName).split('.')[1];return new HTMLRewriter().on('head',{element(head){head.prepend(readerScopeScript(owner),{html:true})}}).transform(reader);}
+      if(request.method==='GET'&&url.pathname==='/reader/'&&reader.ok){const owner=await workspaceOwner(request,env)||'legacy-'+readCookie(request,cookieName).split('.')[1];return new HTMLRewriter().on('head',{element(head){head.prepend(readerScopeScript(owner,readCookie(request,cookieName).split('.')[1]),{html:true})}}).transform(reader);}
       return reader;
     }
 
@@ -109,7 +109,7 @@ async function guestExpiry(request, env) {
   return valid ? Number(expires) : null;
 }
 
-function guestReader(response, milliseconds) {
+function guestReader(response, milliseconds, guestEpoch) {
   const script = `<script>(() => {
     const duration = ${Math.max(0, milliseconds)};
     const wallDeadline = Date.now() + duration;
@@ -133,7 +133,7 @@ function guestReader(response, milliseconds) {
     window.addEventListener('focus', checkTrial);
   })()</script>`;
   return new HTMLRewriter()
-    .on('head', { element(head) { head.prepend(readerScopeScript(null)+script, { html: true }); } })
+    .on('head', { element(head) { head.prepend(readerScopeScript(null,guestEpoch)+script, { html: true }); } })
     .on('body', { element(body) {
       body.prepend('<aside aria-label="Guest access" style="padding:0.65rem 1rem;background:#1f2937;color:#fff;font:1rem system-ui">Guest access · <span id="adigunbible-trial-clock">4:00</span> remaining · <a style="color:#f9d477" href="/register">Create account</a> · <a style="color:#f9d477" href="/sign-in">Sign in</a></aside>', { html: true });
     } })
