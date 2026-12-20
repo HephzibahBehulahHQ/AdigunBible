@@ -6,9 +6,19 @@
       "pcm"
     ],
     [
+      "je chanterai tes bontés",
+      "I will sing your mercies",
+      "fr"
+    ],
+    [
       "sọ ìṣòtítọ́ rẹ fún gbogbo ìran",
       "tell your faithfulness to every generation",
       "yo"
+    ],
+    [
+      "aga m agwa ọgbọ niile",
+      "I will tell every generation",
+      "ig"
     ],
     [
       "meinen Mund öffne ich",
@@ -19,16 +29,6 @@
       "chasdei Adonai olam ashirah ledor vador odia emunatekha",
       "I will sing the LORD’s mercies forever and announce your faithfulness to all generations",
       "he"
-    ],
-    [
-      "je chanterai tes bontés",
-      "I will sing your mercies",
-      "fr"
-    ],
-    [
-      "aga m agwa ọgbọ niile",
-      "I will tell every generation",
-      "ig"
     ]
   ],
   "2": [
@@ -36,6 +36,11 @@
       "go stand strong forever",
       "will stand firm forever",
       "pcm"
+    ],
+    [
+      "ebere gị ga-adị ebighị ebi",
+      "your mercy will last forever",
+      "ig"
     ],
     [
       "fi ìṣòtítọ́ rẹ múlẹ̀ ní ọ̀run",
@@ -48,19 +53,14 @@
       "de"
     ],
     [
-      "olam chesed yibaneh shamayim takhin emunatekha",
-      "mercy is built forever; you establish faithfulness in the heavens",
-      "he"
-    ],
-    [
       "ta fidélité dans les cieux",
       "your faithfulness in the heavens",
       "fr"
     ],
     [
-      "ebere gị ga-adị ebighị ebi",
-      "your mercy will last forever",
-      "ig"
+      "olam chesed yibaneh shamayim takhin emunatekha",
+      "mercy is built forever; you establish faithfulness in the heavens",
+      "he"
     ]
   ],
   "3": [
@@ -134,19 +134,9 @@
       "pcm"
     ],
     [
-      "ìṣòtítọ́ rẹ láàárín àwọn mímọ́",
-      "your faithfulness among the holy ones",
-      "yo"
-    ],
-    [
       "der Himmel preist deine Wunder",
       "heaven praises your wonders",
       "de"
-    ],
-    [
-      "veyodu shamayim pilakha Adonai af emunatekha bikhal kedoshim",
-      "the heavens praise your wonders LORD and your faithfulness in the holy assembly",
-      "he"
     ],
     [
       "sammai suna yabon mu’ujizanka",
@@ -154,9 +144,19 @@
       "ha"
     ],
     [
+      "ìṣòtítọ́ rẹ láàárín àwọn mímọ́",
+      "your faithfulness among the holy ones",
+      "yo"
+    ],
+    [
       "Holy people praise yuh truth",
       "holy people praise your faithfulness",
       "jam"
+    ],
+    [
+      "veyodu shamayim pilakha Adonai af emunatekha bikhal kedoshim",
+      "the heavens praise your wonders LORD and your faithfulness in the holy assembly",
+      "he"
     ]
   ],
   "6": [
@@ -166,19 +166,9 @@
       "pcm"
     ],
     [
-      "dà bí Olúwa láàárín alágbára",
-      "is like the LORD among the mighty",
-      "yo"
-    ],
-    [
       "niemand gleicht dem HERRN",
       "no one equals the LORD",
       "de"
-    ],
-    [
-      "ki mi vashachak yaarokh laAdonai yidmeh laAdonai bivnei elim",
-      "who in the heavens compares to the LORD, who among the mighty resembles him",
-      "he"
     ],
     [
       "babu mai kama da Ubangiji",
@@ -186,9 +176,19 @@
       "ha"
     ],
     [
+      "dà bí Olúwa láàárín alágbára",
+      "is like the LORD among the mighty",
+      "yo"
+    ],
+    [
       "Nobody match di Lord",
       "no one matches the Lord",
       "jam"
+    ],
+    [
+      "ki mi vashachak yaarokh laAdonai yidmeh laAdonai bivnei elim",
+      "who in the heavens compares to the LORD, who among the mighty resembles him",
+      "he"
     ]
   ],
   "7": [
@@ -196,6 +196,11 @@
       "dey worthy of deep fear",
       "is worthy of deep reverence",
       "pcm"
+    ],
+    [
+      "El naaratz besod kedoshim rabbah venora al kol sevivaiv",
+      "God is greatly feared in the holy assembly and revered by those around him",
+      "he"
     ],
     [
       "ń bọ̀wọ̀ fún un gidigidi",
@@ -206,11 +211,6 @@
       "alle um ihn ehren ihn",
       "all around him honor him",
       "de"
-    ],
-    [
-      "El naaratz besod kedoshim rabbah venora al kol sevivaiv",
-      "God is greatly feared in the holy assembly and revered by those around him",
-      "he"
     ],
     [
       "a girmama shi sosai",
@@ -230,19 +230,19 @@
       "pcm"
     ],
     [
-      "ìṣòtítọ́ rẹ yí ọ ká",
-      "your faithfulness surrounds you",
-      "yo"
-    ],
-    [
       "wer ist stark wie du",
       "who is strong like you",
       "de"
     ],
     [
-      "Adonai Elohei tzevaot mi khamokha chasin Yah veemunatekha sevivotekha",
-      "LORD God of hosts, who is mighty like you, with faithfulness around you",
-      "he"
+      "Nobody strong like yuh",
+      "no one is strong like you",
+      "jam"
+    ],
+    [
+      "ìṣòtítọ́ rẹ yí ọ ká",
+      "your faithfulness surrounds you",
+      "yo"
     ],
     [
       "amincinka yana kewaye da kai",
@@ -250,9 +250,9 @@
       "ha"
     ],
     [
-      "Nobody strong like yuh",
-      "no one is strong like you",
-      "jam"
+      "Adonai Elohei tzevaot mi khamokha chasin Yah veemunatekha sevivotekha",
+      "LORD God of hosts, who is mighty like you, with faithfulness around you",
+      "he"
     ]
   ],
   "9": [
@@ -272,14 +272,14 @@
       "de"
     ],
     [
-      "atah moshel begeut hayam besoa galav atah teshabchem",
-      "you rule the raging sea and still its rising waves",
-      "he"
-    ],
-    [
       "calmas las olas del mar",
       "you calm the sea’s waves",
       "es"
+    ],
+    [
+      "atah moshel begeut hayam besoa galav atah teshabchem",
+      "you rule the raging sea and still its rising waves",
+      "he"
     ]
   ],
   "10": [
@@ -299,14 +299,14 @@
       "de"
     ],
     [
-      "atah dikkita chechalal Rahav bizroa uzzekha pizarta oyvekha",
-      "you crushed Rahab like a slain one and scattered enemies with your strong arm",
-      "he"
-    ],
-    [
       "umewatawanya maadui wako",
       "you scattered your enemies",
       "sw"
+    ],
+    [
+      "atah dikkita chechalal Rahav bizroa uzzekha pizarta oyvekha",
+      "you crushed Rahab like a slain one and scattered enemies with your strong arm",
+      "he"
     ]
   ],
   "11": [
@@ -382,14 +382,14 @@
       "pcm"
     ],
     [
-      "ń lọ níwájú rẹ",
-      "go before you",
-      "yo"
-    ],
-    [
       "Recht trägt deinen Thron",
       "justice supports your throne",
       "de"
+    ],
+    [
+      "ń lọ níwájú rẹ",
+      "go before you",
+      "yo"
     ],
     [
       "tzedek umishpat mekhon kiseakha chesed veemet yekadmu faneikha",

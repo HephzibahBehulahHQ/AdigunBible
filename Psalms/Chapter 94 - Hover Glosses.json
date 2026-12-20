@@ -6,6 +6,11 @@
       "yo"
     ],
     [
+      "El neqamot Adonai El neqamot hofia",
+      "God of vengeance, LORD, God of vengeance, shine forth",
+      "he"
+    ],
+    [
       "show your face now",
       "show yourself now",
       "pcm"
@@ -34,11 +39,6 @@
       "God fi justice show yuhself",
       "God of justice, show yourself",
       "jam"
-    ],
-    [
-      "El neqamot Adonai El neqamot hofia",
-      "God of vengeance, LORD, God of vengeance, shine forth",
-      "he"
     ]
   ],
   "2": [
@@ -46,11 +46,6 @@
       "rise up and act",
       "rise up and act",
       "pcm"
-    ],
-    [
-      "san ẹ̀san àwọn agbéraga",
-      "repay the proud",
-      "yo"
     ],
     [
       "Richter der Erde erhebe dich",
@@ -61,6 +56,11 @@
       "Juge de la terre lève toi",
       "Judge of earth, rise",
       "fr"
+    ],
+    [
+      "san ẹ̀san àwọn agbéraga",
+      "repay the proud",
+      "yo"
     ],
     [
       "nye ndị nganga ụgwọ ha",
@@ -132,11 +132,6 @@
       "yo"
     ],
     [
-      "dem mouth dey boast",
-      "they keep boasting",
-      "pcm"
-    ],
-    [
       "sie reden frech und prahlen",
       "they speak insolently and boast",
       "de"
@@ -145,6 +140,11 @@
       "ils profèrent des paroles dures",
       "they utter harsh words",
       "fr"
+    ],
+    [
+      "dem mouth dey boast",
+      "they keep boasting",
+      "pcm"
     ],
     [
       "ha na-anya isi n’ihe ọjọọ",
@@ -174,11 +174,6 @@
       "pcm"
     ],
     [
-      "wọ́n ń pọ́n ogún rẹ lójú",
-      "they oppress your inheritance",
-      "yo"
-    ],
-    [
       "sie zermalmen dein Volk",
       "they crush your people",
       "de"
@@ -187,6 +182,11 @@
       "ils écrasent ton peuple",
       "they crush your people",
       "fr"
+    ],
+    [
+      "wọ́n ń pọ́n ogún rẹ lójú",
+      "they oppress your inheritance",
+      "yo"
     ],
     [
       "ha na-emegbu ihe nketa gị",
@@ -263,14 +263,19 @@
       "yo"
     ],
     [
-      "Jakobs Gott merkt nichts",
-      "Jacob’s God notices nothing",
-      "de"
-    ],
-    [
       "le Dieu de Jacob ne voit pas",
       "Jacob’s God does not see",
       "fr"
+    ],
+    [
+      "Dem say God nah see",
+      "they say God does not see",
+      "jam"
+    ],
+    [
+      "Jakobs Gott merkt nichts",
+      "Jacob’s God notices nothing",
+      "de"
     ],
     [
       "Chineke Jekọb agaghị ahụ ya",
@@ -281,11 +286,6 @@
       "Allah na Yakubu ba zai lura ba",
       "Jacob’s God will not notice",
       "ha"
-    ],
-    [
-      "Dem say God nah see",
-      "they say God does not see",
-      "jam"
     ],
     [
       "lo yireh Yah velo yavin Elohei Yaaqov",
@@ -344,14 +344,14 @@
       "pcm"
     ],
     [
-      "ẹni tó ń kọ́ ènìyàn",
-      "the one who teaches humanity",
-      "yo"
-    ],
-    [
       "sollte er nichts wissen",
       "would he know nothing",
       "de"
+    ],
+    [
+      "ẹni tó ń kọ́ ènìyàn",
+      "the one who teaches humanity",
+      "yo"
     ],
     [
       "hayoser goyim halo yokhiach hamelamed adam daat",
@@ -361,6 +361,11 @@
   ],
   "11": [
     [
+      "he sabi our thoughts well",
+      "he knows our thoughts well",
+      "pcm"
+    ],
+    [
       "èrò inú gbogbo ènìyàn",
       "the thoughts of all people",
       "yo"
@@ -369,11 +374,6 @@
       "sie sind nur ein Hauch",
       "they are only a breath",
       "de"
-    ],
-    [
-      "he sabi our thoughts well",
-      "he knows our thoughts well",
-      "pcm"
     ],
     [
       "Adonai yodea machshevot adam ki hemah havel",
@@ -410,14 +410,14 @@
       "pcm"
     ],
     [
-      "a gbẹ́ kòtò fún ẹni búburú",
-      "a pit is dug for the wicked",
-      "yo"
-    ],
-    [
       "Ruhe an Tagen des Unheils",
       "rest in days of trouble",
       "de"
+    ],
+    [
+      "a gbẹ́ kòtò fún ẹni búburú",
+      "a pit is dug for the wicked",
+      "yo"
     ],
     [
       "lehashqit lo mimei ra ad yikkareh larasha shachat",
@@ -432,14 +432,14 @@
       "pcm"
     ],
     [
-      "kì yóò kọ ogún rẹ̀ sílẹ̀",
-      "will not abandon his inheritance",
-      "yo"
-    ],
-    [
       "er verlässt sein Volk nicht",
       "he does not forsake his people",
       "de"
+    ],
+    [
+      "kì yóò kọ ogún rẹ̀ sílẹ̀",
+      "will not abandon his inheritance",
+      "yo"
     ],
     [
       "ki lo yittosh Adonai ammo venakhalato lo yaazov",
@@ -454,14 +454,14 @@
       "pcm"
     ],
     [
-      "gbogbo àwọn olóòótọ́ ọkàn",
-      "all the upright in heart",
-      "yo"
-    ],
-    [
       "das Recht kehrt zur Gerechtigkeit",
       "justice returns to righteousness",
       "de"
+    ],
+    [
+      "gbogbo àwọn olóòótọ́ ọkàn",
+      "all the upright in heart",
+      "yo"
     ],
     [
       "ki ad tsedeq yashuv mishpat veacharav kol yishrei lev",
@@ -608,14 +608,14 @@
       "pcm"
     ],
     [
-      "Ọlọ́run mi ni àpáta ibi ìsádi mi",
-      "my God is my rock of refuge",
-      "yo"
-    ],
-    [
       "mein Gott ist mein Zufluchtsfelsen",
       "my God is my refuge rock",
       "de"
+    ],
+    [
+      "Ọlọ́run mi ni àpáta ibi ìsádi mi",
+      "my God is my rock of refuge",
+      "yo"
     ],
     [
       "vayehi Adonai li lemisgav velohei letsur machsi",
@@ -630,14 +630,14 @@
       "pcm"
     ],
     [
-      "yóò pa wọ́n run nínú ìwà búburú wọn",
-      "will destroy them in their own wickedness",
-      "yo"
-    ],
-    [
       "er bringt ihre Schuld zurück",
       "he brings back their guilt",
       "de"
+    ],
+    [
+      "yóò pa wọ́n run nínú ìwà búburú wọn",
+      "will destroy them in their own wickedness",
+      "yo"
     ],
     [
       "su maldad vuelve sobre ellos",

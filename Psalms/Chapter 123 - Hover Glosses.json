@@ -11,16 +11,6 @@
       "he"
     ],
     [
-      "ìwọ tí ń gbé ní ọ̀run",
-      "you who dwell in heaven",
-      "yo"
-    ],
-    [
-      "hoch im Himmel wohnst",
-      "dwell high in heaven",
-      "de"
-    ],
-    [
       "vers toi je lève les yeux",
       "toward you I lift my eyes",
       "fr"
@@ -41,6 +31,16 @@
       "jam"
     ],
     [
+      "ìwọ tí ń gbé ní ọ̀run",
+      "you who dwell in heaven",
+      "yo"
+    ],
+    [
+      "hoch im Himmel wohnst",
+      "dwell high in heaven",
+      "de"
+    ],
+    [
       "habitas en los cielos",
       "you dwell in the heavens",
       "es"
@@ -48,8 +48,8 @@
   ],
   "2": [
     [
-      "servants watch master hand",
-      "servants watch the master’s hand",
+      "servants dey watch their master hand",
+      "servants watch their master’s hand",
       "pcm"
     ],
     [
@@ -95,19 +95,9 @@
   ],
   "3": [
     [
-      "show us mercy Lord",
-      "show us mercy, LORD",
+      "LORD abeg show us mercy",
+      "LORD, please show us mercy",
       "pcm"
-    ],
-    [
-      "chanenu Adonai chanenu ki rav savanu vuz",
-      "have mercy on us, LORD, for we have had more than enough contempt",
-      "he"
-    ],
-    [
-      "ẹ̀gàn ti kún inú wa",
-      "contempt has filled us",
-      "yo"
     ],
     [
       "erbarme dich über uns",
@@ -133,12 +123,22 @@
       "Lord show wi mercy",
       "LORD, show us mercy",
       "jam"
+    ],
+    [
+      "chanenu Adonai chanenu ki rav savanu vuz",
+      "have mercy on us, LORD, for we have had more than enough contempt",
+      "he"
+    ],
+    [
+      "ẹ̀gàn ti kún inú wa",
+      "contempt has filled us",
+      "yo"
     ]
   ],
   "4": [
     [
-      "our soul tired of mockery",
-      "our soul is tired of mockery",
+      "our soul don tire from their mockery",
+      "our soul is worn out by their mockery",
       "pcm"
     ],
     [

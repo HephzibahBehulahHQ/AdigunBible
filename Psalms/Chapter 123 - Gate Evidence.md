@@ -1,5 +1,7 @@
 # Psalm 123 — local draft evidence
 
+Verse-by-verse voice pass (2026-12-05): Compared all four saved source verses to the emoji-stripped draft, then recast each English frame as a sustained upward plea: the lifted eyes, servant/maid comparison, repeated mercy cry, and scorn from the comfortable and proud retain their claims and emotional weight. Revised Pidgin in verses 2–4 and matching glosses. No external language source was used; native fluency is unverified. Regeneration, compile, reader verifier, and strict structural audit pass: 4 ordered verses, 34 matched hover glosses, zero hard flags and three fixed-cue advisories. Independent full spoken voice, native-language, theological and rendered hover/navigation checks remain pending.
+
 Status: **provisional source-reviewed draft; full voice, native-language, and rendering gates pending; not complete or release ready**.
 
 Source: saved local `Chapter 123.txt`, 4 ordered verses. The draft retains eyes lifted to the God in heaven; the servant, master, maid, and mistress comparisons; waiting for the LORD's mercy; and the community's weariness under mockery and proud contempt. The social comparison in verse 2 and the scorn in verse 4 need independent contextual review.

@@ -22,15 +22,15 @@ const rows = [
 ];
 
 const voice = [
-  `The Lord reigns—{{pcm}}; he sits among the cherubim, {{yo}}, and the earth shakes, {{de}}. {{fr}}; {{es}}. {{he}}.`,
-  `The Lord is great in Zion, {{pcm}}, raised high above every people, {{yo}}. {{de}}; {{ig}}; {{ha}}. {{he}}.`,
-  `Let them praise your great, awe-inspiring name, {{pcm}}; your name is holy, {{yo}}. {{de}}; {{jam}}; {{fr}}. {{he}}.`,
-  `Mighty King, you love justice—{{pcm}}. You establish fairness and do what is right in Jacob, {{yo}}; {{de}}; {{ig}}; {{ha}}. {{he}}.`,
-  `Lift up the Lord our God and bow at his footstool, {{pcm}}; he is holy, {{yo}}. {{de}}; {{jam}}; {{fr}}. {{he}}.`,
-  `Moses and Aaron stood among his priests, {{yo}}; Samuel was among those who called his name. They called, and the Lord answered, {{pcm}}; {{de}}; {{ig}}; {{ha}}. {{he}}.`,
-  `He spoke to them from the cloud pillar—{{pcm}}—and they kept his testimonies and the decree he gave, {{yo}}. {{de}}; {{jam}}; {{fr}}. {{he}}.`,
-  `Lord our God, you answered them and forgave them, {{pcm}}; still, you judged what they did wrong, {{yo}}. {{de}}; {{ig}}; {{ha}}. {{he}}.`,
-  `Lift up the Lord our God and worship at his holy hill—{{pcm}}; he is holy, {{yo}}. {{de}}; {{jam}}; {{fr}}; {{sw}}. {{he}}.`,
+  `The LORD reigns from among the cherubim, {{pcm}}, {{yo}}, {{fr}}, {{es}}. Let the peoples tremble and the earth shake, {{de}}; {{he}}.`,
+  `Zion knows how great the LORD is, {{pcm}}, {{de}}, {{ig}}. He stands higher than every people, {{yo}}, {{ha}}; {{he}}.`,
+  `Let everyone praise that great, awe-inspiring name, {{pcm}}, {{de}}, {{jam}}. His name is holy, {{yo}}, {{fr}}; {{he}}.`,
+  `Strong King, your power loves what is right, {{pcm}}, {{de}}. You set fairness in place and carry out justice in Jacob, {{yo}}, {{ig}}, {{ha}}; {{he}}.`,
+  `Lift up the LORD our God, {{pcm}}, {{de}}, {{fr}}. Bow down before his footstool, {{yo}}, {{jam}}—he is holy, {{he}}.`,
+  `Moses and Aaron were among his priests, {{yo}}, {{de}}, {{ig}}; Samuel called on his name too. They called, and the LORD answered them, {{pcm}}, {{ha}}; {{he}}.`,
+  `From the pillar of cloud he spoke to them, {{pcm}}, {{de}}, {{jam}}. They kept the testimony and decree he gave, {{yo}}, {{fr}}; {{he}}.`,
+  `LORD our God, you answered them and forgave them, {{pcm}}, {{de}}, {{ig}}. Yet their wrong actions still met your judgment, {{yo}}, {{ha}}; {{he}}.`,
+  `Lift up the LORD our God, {{pcm}}, {{de}}, {{fr}}. Worship at his holy hill, {{yo}}, {{jam}}, {{sw}}—our God is holy, {{he}}.`,
 ];
 for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
 writePsalmsDraft(99, rows, 'saved bible.zip Psalm 99 (9 verses)');

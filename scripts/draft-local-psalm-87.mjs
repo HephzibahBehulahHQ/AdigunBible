@@ -19,13 +19,13 @@ const rows = [
 ];
 
 const voice = [
-  `God's foundation is right there on the holy hills—{{pcm}}, {{yo}}, {{de}}. Look at those mountains: {{fr}}, {{ig}}, {{ha}}; {{he}} gives them their name.`,
+  `God's foundation is right there on the holy hills—{{pcm}}, {{yo}}, {{de}}. Look at those mountains: {{fr}}, {{ig}}, {{ha}}; {{he}}—the foundation stands on holy ground.`,
   `The LORD's love lands on Zion's gates, {{pcm}}. Even all Jacob's homes cannot match that place in his heart: {{yo}}, {{de}}, {{fr}}, {{ig}}, {{jam}}; {{he}}.`,
-  `City of God, your reputation is glowing: {{pcm}}, {{yo}}. People keep saying {{de}}, {{fr}}, {{ha}}, {{jam}}, {{es}}; {{he}}. Selah.`,
+  `City of God, your reputation is glowing: {{pcm}}, {{yo}}. The praise keeps travelling, {{de}}, {{fr}}, {{ha}}, {{jam}}, {{es}}; {{he}}. Selah.`,
   `God says, “{{pcm}} to those who know me.” Then comes the roll call: {{de}}. Rahab, Babylon, Philistia, Tyre, Cush—and for each, “{{yo}},” {{fr}}, {{ig}}, {{ha}}, {{jam}}. {{he}}.`,
   `Zion hears it too: “This one and that one were born in her,” {{pcm}}, {{de}}. The Most High himself makes her stand, {{yo}}, {{ig}}, {{ha}}; {{he}}.`,
-  `The LORD writes the peoples into his register, {{de}}, and {{pcm}}. Beside this person's name: “{{yo}},” {{ha}}, {{jam}}. {{he}}. Selah.`,
-  `The singers and the players all show up, {{pcm}}, {{de}}. Their song to Zion says, “Every spring of life I have is in you,” {{yo}}, {{ig}}, {{jam}}, {{sw}}; {{he}}.`,
+  `The LORD writes the peoples into his register, {{de}}; {{pcm}}. Beside this person's name: “{{yo}},” {{ha}}, {{jam}}. {{he}}. Selah.`,
+  `The singers and the players all show up, {{pcm}}, {{de}}. The words ringing there are, “All my springs are in you,” {{yo}}, {{ig}}, {{jam}}, {{sw}}; {{he}}.`,
 ];
 for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
 

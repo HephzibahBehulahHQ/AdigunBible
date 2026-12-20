@@ -21,3 +21,9 @@ Status: **draft; do not mark editorially complete**. Independent voice, language
 - Regenerated with the corrected shared Psalm emoji mapper, then compiled: 8/8 source-ordered verses; 50/50 hover gloss entries matched by the local reader-candidate verifier. Core Pidgin, Yoruba, German, and Hebrew switches meet the automated per-verse minimum; chapter language mix and strict structural audit passed with zero hard failures.
 - No new source-wording correction was recorded in this pass; prior local editorial notes remain applicable.
 - Full original spoken-voice, theological meaning, native-language accuracy, actual reader hover/navigation, and visual rendering still need independent review. This remains a provisional local draft, not final release approval.
+
+## Verse-by-verse editorial revision — 5 December 2026
+
+- Compared all eight saved source verses with the emoji-stripped draft in order. Rewrote each main verse frame while retaining the cry and prayer (1), far-earth distress and higher rock (2), past shelter and tower (3), the singer’s intent to remain in God’s tent and trust beneath his wings (4), heard vows and given inheritance (5), prayer for the king’s life through generations (6), the king abiding before God under mercy and truth (7), and ongoing name-praise with daily vow-keeping (8). Kept the king distinct from the singer.
+- Corrected the Hebrew of verse 5 to include the granted inheritance and verse 7 to include the appointing of mercy and truth; checked against [Psalm 61 Hebrew text/transliteration](https://biblehub.com/wlct/psalms/61.htm). Regenerated 8/8 ordered verses; compiled and matched 50/50 contextual hover glosses. Strict audit: zero hard flags, eight main-prose cue advisories.
+- Independent theological and native-language review, actual reader hover/navigation, and visual rendering remain pending; this is a provisional local draft.

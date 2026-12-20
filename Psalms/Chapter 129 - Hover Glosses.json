@@ -1,6 +1,21 @@
 {
   "1": [
     [
+      "Israel soll es sagen",
+      "let Israel say it",
+      "de"
+    ],
+    [
+      "Israel lo diga ahora",
+      "let Israel say it now",
+      "es"
+    ],
+    [
+      "rabat tzeraruni mineurai yomar na Yisrael",
+      "often they afflicted me from youth; let Israel say",
+      "he"
+    ],
+    [
       "dem afflict me plenty times",
       "they afflicted me many times",
       "pcm"
@@ -11,16 +26,6 @@
       "yo"
     ],
     [
-      "Israel soll es sagen",
-      "let Israel say it",
-      "de"
-    ],
-    [
-      "rabat tzeraruni mineurai yomar na Yisrael",
-      "often they afflicted me from youth; let Israel say",
-      "he"
-    ],
-    [
       "ils m ont souvent opprimé",
       "they often oppressed me",
       "fr"
@@ -29,11 +34,6 @@
       "ha kpagburu m site na nwata",
       "they afflicted me from youth",
       "ig"
-    ],
-    [
-      "Israel lo diga ahora",
-      "let Israel say it now",
-      "es"
     ]
   ],
   "2": [
@@ -48,14 +48,14 @@
       "yo"
     ],
     [
-      "sie überwältigten mich nicht",
-      "they did not overcome me",
-      "de"
-    ],
-    [
       "rabat tzeraruni mineurai gam lo yachlu li",
       "often they afflicted me from youth, yet could not prevail",
       "he"
+    ],
+    [
+      "sie überwältigten mich nicht",
+      "they did not overcome me",
+      "de"
     ],
     [
       "ils ne m ont pas vaincu",
@@ -85,11 +85,6 @@
       "yo"
     ],
     [
-      "lange Furchen zogen sie",
-      "they drew long furrows",
-      "de"
-    ],
-    [
       "al gabi charshu chorshim heerichu lemaanitam",
       "plowers plowed my back and lengthened their furrows",
       "he"
@@ -98,6 +93,11 @@
       "ils ont labouré mon dos",
       "they plowed my back",
       "fr"
+    ],
+    [
+      "lange Furchen zogen sie",
+      "they drew long furrows",
+      "de"
     ],
     [
       "ha kọrọ ogologo ahịrị n azụ",
@@ -122,8 +122,8 @@
       "he"
     ],
     [
-      "Fesseln der Bösen zerschneiden",
-      "cut the wicked people’s bonds",
+      "er zerschnitt die Fesseln der Bösen",
+      "he cut through the wicked people’s bonds",
       "de"
     ],
     [
@@ -144,19 +144,19 @@
       "yo"
     ],
     [
-      "Zion haters turn back",
-      "Zion’s haters turn back",
+      "yevshu veyisogu achor kol sonei Tziyon",
+      "let all hating Zion be shamed and turned back",
+      "he"
+    ],
+    [
+      "make shame catch dem as dem turn back",
+      "let them turn back in shame",
       "pcm"
     ],
     [
       "beschämt kehren sie zurück",
       "they return ashamed",
       "de"
-    ],
-    [
-      "yevshu veyisogu achor kol sonei Tziyon",
-      "let all hating Zion be shamed and turned back",
-      "he"
     ],
     [
       "masu ƙin Sihiyona su koma baya",
@@ -176,19 +176,19 @@
       "yo"
     ],
     [
-      "dem like roof grass",
-      "they are like roof grass",
+      "make dem be like grass for roof",
+      "let them be like grass on a roof",
       "pcm"
-    ],
-    [
-      "verdorrt bevor es wächst",
-      "withers before it grows",
-      "de"
     ],
     [
       "yihyu kachatzir gagot shekadmat shalaf yavesh",
       "let them be like roof grass that withers before growing",
       "he"
+    ],
+    [
+      "verdorrt bevor es wächst",
+      "withers before it grows",
+      "de"
     ],
     [
       "ciyawar rufi tana bushewa",
@@ -203,19 +203,14 @@
   ],
   "7": [
     [
-      "mower hand no fill",
-      "the mower’s hand does not fill",
+      "di grass no fit fill di cutter hand",
+      "the grass cannot fill the mower’s hand",
       "pcm"
     ],
     [
       "ọwọ́ olùkórè tó ṣófo",
       "the empty harvester’s hand",
       "yo"
-    ],
-    [
-      "kein Bündel füllt seinen Arm",
-      "no sheaf fills his arm",
-      "de"
     ],
     [
       "shelo mile chafo kotzer vechitzno meammer",
@@ -228,6 +223,11 @@
       "ha"
     ],
     [
+      "kein Bündel füllt seinen Arm",
+      "no sheaf fills his arm",
+      "de"
+    ],
+    [
       "no sheaf fill dem arms",
       "no sheaf fills their arms",
       "jam"
@@ -235,24 +235,14 @@
   ],
   "8": [
     [
-      "passers no bless dem",
-      "passersby do not bless them",
+      "people wey pass no bless dem",
+      "people passing do not bless them",
       "pcm"
-    ],
-    [
-      "ìbùkún Olúwa lórí yín",
-      "the LORD’s blessing upon you",
-      "yo"
     ],
     [
       "velo amru haovrim birkat Adonai aleikhem",
       "passersby do not say the LORD’s blessing is upon you",
       "he"
-    ],
-    [
-      "wir segnen euch nicht",
-      "we do not bless you",
-      "de"
     ],
     [
       "masu wucewa ba su sa albarka",
@@ -263,6 +253,16 @@
       "nobody pass by bless dem",
       "nobody passing blesses them",
       "jam"
+    ],
+    [
+      "ìbùkún Olúwa lórí yín",
+      "the LORD’s blessing upon you",
+      "yo"
+    ],
+    [
+      "wir segnen euch im Namen des HERRN",
+      "we bless you in the LORD’s name",
+      "de"
     ]
   ]
 }

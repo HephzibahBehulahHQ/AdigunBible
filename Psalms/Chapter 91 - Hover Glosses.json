@@ -6,24 +6,24 @@
       "pcm"
     ],
     [
-      "yóò sinmi lábẹ́ òjìji rẹ̀",
-      "will rest beneath his shadow",
-      "yo"
-    ],
-    [
       "wohnt beim Höchsten verborgen",
       "dwells hidden with the Most High",
       "de"
     ],
     [
-      "yoshev beseter Elyon betzel Shaddai yitlonan",
-      "the one dwelling in the Most High’s secret place rests in Almighty’s shadow",
-      "he"
+      "yóò sinmi lábẹ́ òjìji rẹ̀",
+      "will rest beneath his shadow",
+      "yo"
     ],
     [
       "à l’ombre du Tout-Puissant",
       "in the Almighty’s shadow",
       "fr"
+    ],
+    [
+      "yoshev beseter Elyon betzel Shaddai yitlonan",
+      "the one dwelling in the Most High’s secret place rests in Almighty’s shadow",
+      "he"
     ]
   ],
   "2": [
@@ -33,24 +33,24 @@
       "pcm"
     ],
     [
-      "èmi yóò gbẹ́kẹ̀ lé e",
-      "I will trust in him",
-      "yo"
-    ],
-    [
       "meine Burg und Zuflucht",
       "my fortress and refuge",
       "de"
     ],
     [
-      "omar laAdonai machsi umtzudati Elohai evtach bo",
-      "I say of the LORD my refuge and fortress, my God in whom I trust",
-      "he"
-    ],
-    [
       "mon refuge et ma forteresse",
       "my refuge and fortress",
       "fr"
+    ],
+    [
+      "èmi yóò gbẹ́kẹ̀ lé e",
+      "I will trust in him",
+      "yo"
+    ],
+    [
+      "omar laAdonai machsi umtzudati Elohai evtach bo",
+      "I say of the LORD my refuge and fortress, my God in whom I trust",
+      "he"
     ]
   ],
   "3": [
@@ -60,24 +60,24 @@
       "pcm"
     ],
     [
-      "gbà ọ lọ́wọ́ àjàkálẹ̀ àrùn",
-      "save you from the pestilence",
-      "yo"
-    ],
-    [
       "aus der Vogelfalle retten",
       "rescue from the fowler’s snare",
       "de"
     ],
     [
-      "ki hu yatzilekha mipach yakush middever havvot",
-      "for he delivers you from the fowler’s snare and deadly pestilence",
-      "he"
+      "gbà ọ lọ́wọ́ àjàkálẹ̀ àrùn",
+      "save you from the pestilence",
+      "yo"
     ],
     [
       "de la peste destructrice",
       "from destructive pestilence",
       "fr"
+    ],
+    [
+      "ki hu yatzilekha mipach yakush middever havvot",
+      "for he delivers you from the fowler’s snare and deadly pestilence",
+      "he"
     ]
   ],
   "4": [
@@ -92,24 +92,24 @@
       "yo"
     ],
     [
-      "seine Treue ist dein Schild",
-      "his faithfulness is your shield",
-      "de"
-    ],
-    [
-      "be-evrato yasech lakh vetachat kenafav techseh tzinnah vesochera amitto",
-      "with his feathers he covers you; under his wings take refuge; his truth is shield",
-      "he"
-    ],
-    [
       "sous ses ailes tu te réfugies",
       "under his wings you find refuge",
       "fr"
     ],
     [
+      "seine Treue ist dein Schild",
+      "his faithfulness is your shield",
+      "de"
+    ],
+    [
       "su verdad es escudo",
       "his truth is a shield",
       "es"
+    ],
+    [
+      "be-evrato yasech lakh vetachat kenafav techseh tzinnah vesochera amitto",
+      "with his feathers he covers you; under his wings take refuge; his truth is shield",
+      "he"
     ]
   ],
   "5": [
@@ -117,6 +117,11 @@
       "no go fear am",
       "will not fear it",
       "pcm"
+    ],
+    [
+      "atụla egwu n’abalị",
+      "do not fear at night",
+      "ig"
     ],
     [
       "kì yóò dẹ́rù bà ọ",
@@ -132,11 +137,6 @@
       "lo tira mipachad lailah mechetz yauf yomam",
       "you will not fear night terror or an arrow flying by day",
       "he"
-    ],
-    [
-      "atụla egwu n’abalị",
-      "do not fear at night",
-      "ig"
     ]
   ],
   "6": [
@@ -146,24 +146,24 @@
       "pcm"
     ],
     [
-      "ń pa ní ọ̀sán gangan",
-      "destroys at high noon",
-      "yo"
-    ],
-    [
       "Seuche schleicht durch Dunkelheit",
       "pestilence stalks through darkness",
       "de"
     ],
     [
-      "middever baofel yahalokh miketev yashud tzohorayim",
-      "pestilence walks in darkness and destruction wastes at noon",
-      "he"
-    ],
-    [
       "ọrịa na-eje n’ọchịchịrị",
       "pestilence walks in darkness",
       "ig"
+    ],
+    [
+      "ń pa ní ọ̀sán gangan",
+      "destroys at high noon",
+      "yo"
+    ],
+    [
+      "middever baofel yahalokh miketev yashud tzohorayim",
+      "pestilence walks in darkness and destruction wastes at noon",
+      "he"
     ]
   ],
   "7": [
@@ -183,14 +183,14 @@
       "de"
     ],
     [
-      "yipol mitziddekha elef urevavah mimeenekha eleikha lo yigash",
-      "a thousand fall beside you and ten thousand at your right, yet it will not approach you",
-      "he"
-    ],
-    [
       "ọ gaghị abịaru gị nso",
       "it will not come near you",
       "ig"
+    ],
+    [
+      "yipol mitziddekha elef urevavah mimeenekha eleikha lo yigash",
+      "a thousand fall beside you and ten thousand at your right, yet it will not approach you",
+      "he"
     ]
   ],
   "8": [
@@ -210,14 +210,14 @@
       "de"
     ],
     [
-      "rak beeinekha tabbit veshillumat reshaim tireh",
-      "only with your eyes you behold and see the wicked’s reward",
-      "he"
-    ],
-    [
       "anya gị ga-ahụ ụgwọ ndị ajọ",
       "your eyes will see the wicked’s recompense",
       "ig"
+    ],
+    [
+      "rak beeinekha tabbit veshillumat reshaim tireh",
+      "only with your eyes you behold and see the wicked’s reward",
+      "he"
     ]
   ],
   "9": [
@@ -227,24 +227,24 @@
       "pcm"
     ],
     [
-      "gbé inú Olúwa gẹ́gẹ́ bí ààbò",
-      "dwell in the LORD as refuge",
-      "yo"
-    ],
-    [
       "den Höchsten zur Wohnung gemacht",
       "made the Most High your dwelling",
       "de"
     ],
     [
-      "ki atah Adonai machsi Elyon samta meonekha",
-      "because you made the LORD my refuge, the Most High your habitation",
-      "he"
-    ],
-    [
       "ka mai da Ubangiji mafaka",
       "you made the LORD your refuge",
       "ha"
+    ],
+    [
+      "gbé inú Olúwa gẹ́gẹ́ bí ààbò",
+      "dwell in the LORD as refuge",
+      "yo"
+    ],
+    [
+      "ki atah Adonai machsi Elyon samta meonekha",
+      "because you made the LORD my refuge, the Most High your habitation",
+      "he"
     ]
   ],
   "10": [
@@ -254,36 +254,31 @@
       "pcm"
     ],
     [
-      "yóò sún mọ́ ilé rẹ",
-      "will approach your home",
-      "yo"
-    ],
-    [
       "kein Unheil trifft dich",
       "no evil befalls you",
       "de"
     ],
     [
-      "lo teuneh eleikha raah venega lo yikrav beaholekha",
-      "no evil befalls you and no plague approaches your dwelling",
-      "he"
+      "yóò sún mọ́ ilé rẹ",
+      "will approach your home",
+      "yo"
     ],
     [
       "masifa ba za ta kusanto ba",
       "no plague will come near",
       "ha"
+    ],
+    [
+      "lo teuneh eleikha raah venega lo yikrav beaholekha",
+      "no evil befalls you and no plague approaches your dwelling",
+      "he"
     ]
   ],
   "11": [
     [
-      "He go command him angels",
+      "He go command im angels",
       "he will command his angels",
       "pcm"
-    ],
-    [
-      "ṣọ́ ọ ní gbogbo ọ̀nà",
-      "guard you in all ways",
-      "yo"
     ],
     [
       "seine Engel behüten dich",
@@ -291,26 +286,26 @@
       "de"
     ],
     [
-      "ki malakhav yetzaveh lakh lishmorkha bechol derakhekha",
-      "for he commands his angels concerning you to guard all your ways",
-      "he"
-    ],
-    [
       "mala’iku za su kiyaye ka",
       "angels will protect you",
       "ha"
+    ],
+    [
+      "ṣọ́ ọ ní gbogbo ọ̀nà",
+      "guard you in all ways",
+      "yo"
+    ],
+    [
+      "ki malakhav yetzaveh lakh lishmorkha bechol derakhekha",
+      "for he commands his angels concerning you to guard all your ways",
+      "he"
     ]
   ],
   "12": [
     [
-      "Dem go carry you for hand",
+      "Dem go carry you for dem hand",
       "they will carry you in their hands",
       "pcm"
-    ],
-    [
-      "ẹsẹ̀ rẹ kì yóò lu òkúta",
-      "your foot will not strike a stone",
-      "yo"
     ],
     [
       "tragen dich auf Händen",
@@ -318,14 +313,19 @@
       "de"
     ],
     [
-      "al kapayim yissaunekha pen tiggof baeven raglekha",
-      "on their hands they lift you so your foot does not strike a stone",
-      "he"
-    ],
-    [
       "za su ɗauke ka da hannuwa",
       "they will carry you in their hands",
       "ha"
+    ],
+    [
+      "ẹsẹ̀ rẹ kì yóò lu òkúta",
+      "your foot will not strike a stone",
+      "yo"
+    ],
+    [
+      "al kapayim yissaunekha pen tiggof baeven raglekha",
+      "on their hands they lift you so your foot does not strike a stone",
+      "he"
     ]
   ],
   "13": [
@@ -335,19 +335,9 @@
       "pcm"
     ],
     [
-      "tẹ̀ wọ́n mọ́lẹ̀ ní ẹsẹ̀",
-      "trample them beneath your feet",
-      "yo"
-    ],
-    [
       "Löwen und Schlangen zertreten",
       "trample lions and serpents",
       "de"
-    ],
-    [
-      "al shachal vafeten tidrokh tirmos kefir vetannin",
-      "you tread on lion and adder and trample young lion and dragon",
-      "he"
     ],
     [
       "Yuh step pon lion",
@@ -358,11 +348,21 @@
       "utawakanyaga simba na nyoka",
       "you trample the lion and snake",
       "sw"
+    ],
+    [
+      "tẹ̀ wọ́n mọ́lẹ̀ ní ẹsẹ̀",
+      "trample them beneath your feet",
+      "yo"
+    ],
+    [
+      "al shachal vafeten tidrokh tirmos kefir vetannin",
+      "you tread on lion and adder and trample young lion and dragon",
+      "he"
     ]
   ],
   "14": [
     [
-      "he don set him love on me",
+      "he don set im love on me",
       "he has set his love on me",
       "pcm"
     ],
@@ -377,14 +377,14 @@
       "de"
     ],
     [
-      "ki vi chashak vaafaltehu asagvehu ki yada shemi",
-      "because he loves me I deliver and exalt him, for he knows my name",
-      "he"
-    ],
-    [
       "Mi wi lift him high",
       "I will lift him high",
       "jam"
+    ],
+    [
+      "ki vi chashak vaafaltehu asagvehu ki yada shemi",
+      "because he loves me I deliver and exalt him, for he knows my name",
+      "he"
     ]
   ],
   "15": [
@@ -392,6 +392,11 @@
       "He go call out to me",
       "he will call out to me",
       "pcm"
+    ],
+    [
+      "Mi answer when him call",
+      "I answer when he calls",
+      "jam"
     ],
     [
       "èmi yóò wà pẹ̀lú rẹ̀ ní ìpọ́njú",
@@ -407,11 +412,6 @@
       "yikraeni ve-eenehu imo anochi vetzarah achaltzehu vaachabdehu",
       "he calls on me and I answer; I am with him in trouble, deliver and honor him",
       "he"
-    ],
-    [
-      "Mi answer when him call",
-      "I answer when he calls",
-      "jam"
     ]
   ],
   "16": [
@@ -421,24 +421,24 @@
       "pcm"
     ],
     [
-      "èmi yóò fi ìgbàlà mi hàn án",
-      "I will show him my salvation",
-      "yo"
-    ],
-    [
       "langes Leben schenke ich",
       "I grant long life",
       "de"
     ],
     [
-      "orekh yamim asbiehu vearehu bishuati",
-      "with long life I satisfy him and show him my salvation",
-      "he"
+      "èmi yóò fi ìgbàlà mi hàn án",
+      "I will show him my salvation",
+      "yo"
     ],
     [
       "Mi show him salvation",
       "I show him salvation",
       "jam"
+    ],
+    [
+      "orekh yamim asbiehu vearehu bishuati",
+      "with long life I satisfy him and show him my salvation",
+      "he"
     ]
   ]
 }

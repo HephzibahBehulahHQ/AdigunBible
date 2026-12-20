@@ -15,7 +15,7 @@ const rows = [
   row(`As they cross Baca's valley, they {{pcm}}; {{yo}}. {{de}}—{{he}}. Rain fills the pools, {{ig}}; {{ha}}.`,
     ['dem turn am to water well','they make it a water well'], ['òjò ń kún àwọn adágún','rain fills the pools'], ['das Tal wird zur Quelle','the valley becomes a spring'], ['ovrei beemek habakha mayan yeshituhu gam berakhot yaateh moreh','passing through Baca valley they make it a spring; rain covers it with pools'], [['ig','mmiri ozuzo juru ọdọ mmiri','rain fills the pools'], ['ha','ruwan sama ya cika tafkunan','rain filled the pools']]),
   row(`They {{pcm}}—{{yo}} before God. {{de}}; {{he}}. The journey doesn't end short of Zion, {{ha}}.`,
-    ['their strength dey build as dem waka','their strength grows as they travel'], ['gbogbo wọn farahàn ní Síónì','all of them appear in Zion'], ['erscheinen vor Gott in Zion','appear before God in Zion'], ['yelchu mechayil el chayil yeraeh el Elohim beTziyon','they go from strength to strength; each appears before God in Zion'], [['ha','suna bayyana gaban Allah','they appear before God']]),
+    ['dem strength dey build as dem waka','their strength grows as they travel'], ['gbogbo wọn farahàn ní Síónì','all of them appear in Zion'], ['erscheinen vor Gott in Zion','appear before God in Zion'], ['yelchu mechayil el chayil yeraeh el Elohim beTziyon','they go from strength to strength; each appears before God in Zion'], [['ha','suna bayyana gaban Allah','they appear before God']]),
   row(`Lord God of hosts, {{pcm}}; {{yo}}. {{de}}—{{he}}. Selah. {{ha}}.`,
     ['abeg hear my prayer','please hear my prayer'], ['fetí sí mi Ọlọ́run Jakọbu','listen to me, God of Jacob'], ['höre mein Gebet jetzt','hear my prayer now'], ['Adonai Elohim tzevaot shimah tefilati haazina Elohei Yaakov','LORD God of hosts, hear my prayer; give ear, God of Jacob'], [['ha','ka ji addu’ata','hear my prayer']]),
   row(`God our shield, {{pcm}}; {{yo}}. {{de}}—{{he}}. Keep your eyes on your anointed, {{jam}}; {{sw}}.`,
@@ -29,18 +29,18 @@ const rows = [
 ];
 
 const voice = [
-  `LORD of hosts, your dwelling places? Absolutely beautiful, for real—{{pcm}}! {{yo}}, {{de}}; {{he}}, {{fr}}.`,
-  `I want your courts so badly my soul almost gives out—{{pcm}}, {{he}}. My heart and body cry for the living God: {{yo}}, {{de}}, {{fr}}.`,
-  `See that sparrow? It found a place to stay—{{pcm}}. The swallow has a nest for her young right by your altars, my King and my God: {{yo}}, {{de}}, {{he}}. {{fr}}; {{ig}}.`,
-  `People who get to stay in your house? Blessed, big time—{{pcm}}. Their praise keeps coming: {{yo}}, {{de}}, {{he}}. Selah. {{fr}}; {{ig}}; {{es}}.`,
-  `Blessed is the person who finds strength in you—{{pcm}}. The roads are already in their heart: {{yo}}, {{de}}, {{he}}. {{ig}}; {{ha}}.`,
-  `As they cross Baca's valley, they turn it into a place of water—{{pcm}}. Rain fills the pools too: {{yo}}, {{de}}, {{he}}. {{ig}}; {{ha}}.`,
-  `Their strength keeps building as they go—{{pcm}}. Every one reaches Zion and appears before God: {{yo}}, {{de}}, {{he}}. {{ha}}.`,
-  `LORD God of hosts, I need you to hear this prayer—{{pcm}}. God of Jacob, give me your ear: {{yo}}, {{de}}, {{he}}. Selah. {{ha}}.`,
-  `God, our shield, look here—{{pcm}}. Set your eyes on the face of your anointed: {{yo}}, {{de}}, {{he}}. {{jam}}; {{sw}}.`,
-  `One day in your courts beats a thousand, highkey—{{pcm}}. I'd rather serve at the doorway of my God's house than live in wicked tents: {{yo}}, {{de}}, {{he}}, {{jam}}.`,
-  `The LORD God is sun and shield—{{pcm}}. He gives grace and glory, no holding back: {{yo}}, {{de}}. Upright walkers won't miss out on any good thing from him: {{he}}, {{jam}}.`,
-  `LORD of hosts, the person who puts their trust in you is blessed, for real—{{pcm}}, {{yo}}, {{de}}, {{he}}, {{jam}}.`,
+  `LORD of hosts, your place has me stopping in my tracks—{{pcm}}. So lovely: {{yo}}, {{de}}. Even {{fr}} barely says how dear your dwelling is; {{he}}.`,
+  `My whole soul aches for your courts, LORD, {{pcm}}, {{he}}. I feel it down to my skin; heart and body both call for the living God, {{yo}}, {{de}}, {{fr}}.`,
+  `A little sparrow found a home there, {{pcm}}. A swallow can even settle her young beside your altars, {{yo}}, {{ig}}. LORD of hosts, you're my King and my God; {{de}}, {{fr}}, {{he}}.`,
+  `Imagine getting to live in your house, LORD—{{pcm}}. Their praise never runs dry, {{yo}}, {{de}}, {{fr}}, {{ig}}, {{es}}. Blessed are they; {{he}}. Selah.`,
+  `Some people draw their strength straight from you, {{pcm}}, {{de}}, {{ig}}, {{ha}}. The road to your house is already mapped inside their hearts, {{yo}}; blessed are they, {{he}}.`,
+  `They walk through Baca's dry valley and make water appear there, {{pcm}}, {{de}}. Then rain fills its pools, {{yo}}, {{ig}}, {{ha}}; {{he}}—that journey turns toward life.`,
+  `Step after step, they grow stronger, {{pcm}}. No one gets left behind: every pilgrim reaches Zion and stands before God, {{yo}}, {{de}}, {{ha}}; {{he}}.`,
+  `LORD God of hosts, please hear me now, {{pcm}}, {{de}}, {{ha}}. God of Jacob, lean your ear toward this prayer, {{yo}}; {{he}}. Selah.`,
+  `God, our shield, look toward us, {{pcm}}. Please see the face of your anointed one, {{yo}}, {{de}}, {{jam}}, {{sw}}; {{he}}.`,
+  `Give me one day in your courts over a thousand anywhere else, {{pcm}}, {{jam}}. I'd choose the doorway of my God's house, {{yo}}, {{he}}, before a place to live among the wicked, {{de}}.`,
+  `The LORD God is my sun and my shield, {{pcm}}. Grace and glory come from him, {{yo}}, {{de}}; he won't hold back any good thing from people walking uprightly, {{jam}}, {{he}}.`,
+  `LORD of hosts, that person leaning their whole weight on you—{{pcm}}, {{yo}}, {{de}}, {{jam}}—is truly blessed; {{he}}.`,
 ];
 for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
 

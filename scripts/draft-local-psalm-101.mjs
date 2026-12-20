@@ -20,14 +20,14 @@ const rows = [
 ];
 
 const voice = [
-  `LORD, mercy and justice are going into my song—{{pcm}}. I'm singing straight to you, for real: {{yo}}, {{de}}, {{fr}}, {{ig}}, {{es}}. {{he}}.`,
-  `I'm locking in the wise, blameless way; God, when are you coming to me? Even behind my own door, I will walk with a whole heart—{{pcm}}, {{yo}}, {{de}}, {{ha}}, {{jam}}. {{he}}.`,
-  `Wickedness gets no space before my eyes—{{pcm}}, {{yo}}. The moves of those who turn away? I hate them, and they will not stick to me: {{de}}, {{fr}}, {{ig}}. {{he}}.`,
-  `A crooked heart has to go—{{pcm}}, {{yo}}. Wicked people get no place with me, no cap: {{de}}, {{ha}}, {{jam}}. {{he}}.`,
-  `Secretly trash your neighbour's name? I will cut that person off—{{pcm}}, {{yo}}. Haughty eyes and a heart puffed up with pride? I will not tolerate them: {{de}}, {{fr}}, {{ig}}. {{he}}.`,
-  `I keep my eyes on the faithful across the land—{{pcm}}, {{yo}}. They can live close to me; anyone walking the blameless path gets to serve me: {{de}}, {{ha}}, {{jam}}. {{he}}.`,
-  `Those who deal in deceit get no room under my roof—{{pcm}}. Liars cannot stay in my sight, {{yo}}, {{de}}, {{fr}}, {{ig}}. {{he}}.`,
-  `Morning by morning, I will wipe the wicked out of the land—{{pcm}}, {{yo}}. Evildoers get cut off from the LORD's city, for real: {{de}}, {{ha}}, {{jam}}, {{sw}}. {{he}}.`,
+  `LORD, mercy and justice belong in the same song, {{pcm}}, {{yo}}, {{de}}. I'm singing that song to you with my own mouth, {{fr}}, {{ig}}, {{es}}; {{he}}.`,
+  `I'm choosing the wise, blameless road, {{pcm}}, {{yo}}, {{de}}. God, when will you come to me? Even at home, away from public eyes, I will walk with a whole heart, {{ha}}, {{jam}}; {{he}}.`,
+  `I will not give evil a place before my eyes, {{pcm}}, {{yo}}. People who turn from what is right do work I hate; none of it will cling to me, {{de}}, {{fr}}, {{ig}}; {{he}}.`,
+  `A crooked heart has to leave my company, {{pcm}}, {{yo}}. I refuse to make wickedness familiar, {{de}}, {{ha}}, {{jam}}; {{he}}.`,
+  `If someone quietly destroys a neighbor's name, I will stop them, {{pcm}}, {{yo}}. Proud eyes and a swollen heart get no welcome from me, {{de}}, {{fr}}, {{ig}}; {{he}}.`,
+  `I'll watch for the faithful in the land, {{pcm}}, {{yo}}. They can live with me; the person walking the blameless road can serve me, {{de}}, {{ha}}, {{jam}}; {{he}}.`,
+  `Deceit gets no room in my house, {{pcm}}, {{de}}, {{fr}}. A liar cannot stay before my eyes, {{yo}}, {{ig}}; {{he}}.`,
+  `Morning by morning, I will remove the wicked from the land, {{pcm}}, {{yo}}. Evildoers will be cut off from the LORD's city, {{de}}, {{ha}}, {{jam}}, {{sw}}; {{he}}.`,
 ];
 for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
 writePsalmsDraft(101, rows, 'saved bible.zip Psalm 101 (8 verses)');

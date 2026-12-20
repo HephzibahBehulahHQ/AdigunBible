@@ -1,5 +1,7 @@
 # Psalm 119 — local draft evidence
 
+Verse-by-verse editorial follow-up (2026-12-05): Compared all 176 saved source verses with the emoji-stripped draft in order. Reworked six English frames where the source claim or spoken tone was weak (vv2, 4, 21, 98–99, 113), and revised 43 compressed Nigerian Pidgin switches for natural grammar and stronger verse meaning; reconciled nine affected contextual hover meanings. Verse 61 again retains the saved source's robbery claim. Regenerated and compiled 176 verses with 882 glosses; `verify-local-reader-candidate.mjs Psalms 119` and strict structural voice audit pass with zero hard flags. The fixed-cue heuristic flags 169 verses because it does not recognize most of the chapter's spoken phrasing; independent full voice, native-language, theological and rendered hover/navigation approval remain pending. This chapter is still provisional.
+
 Status: **provisional source-reviewed draft; full voice, native-language, and rendering gates pending; not release ready**.
 
 Source: the saved local `Chapter 119.txt`, 176 ordered verses in the 22 Hebrew-letter stanzas. The working draft covers each verse in source order and retains the recurring law, testimony, command, precept, affliction, rescue, and praise themes, including the final lost-sheep plea. Its long-form meaning and theological nuance still need independent verse-by-verse review.

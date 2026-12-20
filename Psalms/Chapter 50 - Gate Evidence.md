@@ -71,3 +71,17 @@ This evidence does not mark Psalm 50 editorially complete.
 - Recompiled the ordered verses and hover glosses; strict structural voice audit passed with advisory cue flags. Full editorial, native-language, theological, and visual hover/rendering approval remains pending. The chapter remains provisional.
 
 - Independent source/tone review corrected verse 3: God's fiery, storm-wrapped arrival now says he will not keep quiet; the device joke was removed. Regenerated 23 verses and 115 glosses, with compiler, strict structural audit, and reader matcher passing. Final voice and visual approval remain pending.
+
+## Solemn speech review, 5 December 2026
+
+- Re-read God's speech in verses 7–23 against the saved source. Verse 23 now states the promise of showing God's salvation in spoken language without an informal tag that diminished its gravity. The thanksgiving, ordered way, and salvation claims remain intact.
+- Regenerated 23 ordered verses and 115 glosses. Strict structural audit passed with 18 prose-cue advisories; reader token matching passed 115/115. Final native-language, theological, full voice and actual visual hover/rendering approval remains pending; still provisional.
+
+- German grammar spot check: Psalm 50:14 now places the recipient before the vows ("erfülle dem Höchsten deine Gelübde"), preserving the command to pay vows to the Most High. Regenerated 23 verses; 115/115 hover glosses matched. Broader native-language approval remains pending.
+
+- Source-order check: verse 4 now states that God calls heaven and earth as he prepares to judge his people; the earlier wording implied judgment had already happened. Regenerated 23 verses and matched 115 glosses. Final editorial and rendering approval remains pending.
+
+## Hausa vocative check, 5 December 2026
+
+- Compared the short Psalm 50:7 Hausa address with the [Hausa Psalm 50 reference](https://ebible.org/pdf/hausa/hausa_ntp.pdf#page=492). Added the vocative comma in `Ku ji, ya mutanena` (“hear, O my people”) so God's address is clear without changing its words. Regenerated 23 verses and matched all 115 glosses.
+- This targeted punctuation check does not establish full native-language fluency or close the visual review.

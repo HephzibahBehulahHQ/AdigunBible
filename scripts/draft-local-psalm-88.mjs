@@ -41,9 +41,9 @@ const rows = [
 ];
 
 const voice = [
-  `LORD, God who saves me, this cry has no off switch: {{pcm}}. Day and night I'm still before you, {{yo}}, {{de}}, {{fr}}; {{he}}.`,
+  `LORD, God who saves me, this cry keeps coming back day and night: {{pcm}}. Day and night I'm still before you, {{yo}}, {{de}}, {{fr}}; {{he}}.`,
   `Please let this prayer reach you, {{pcm}}. Turn your ear toward my cry, {{yo}}, {{de}}, {{fr}}; {{he}}—I'm asking you to hear.`,
-  `Trouble has filled my soul right up, {{pcm}}. My life is near the grave, {{yo}}, {{de}}, {{fr}}; {{he}} is how close it feels.`,
+  `Trouble has filled my soul right up, {{pcm}}. My life is near the grave, {{yo}}, {{de}}, {{fr}}; {{he}}—the grave feels close enough now.`,
   `They already count me with those heading into the pit, {{pcm}}. I have no strength left, {{yo}}, {{de}}, {{fr}}; {{he}}.`,
   `I feel cut loose among the dead, {{pcm}}, like bodies laid in graves. Out of your remembrance, {{yo}}; cut off from your hand, {{de}}, {{ig}}. {{he}}.`,
   `You have set me at the bottom of the pit, {{pcm}}, {{de}}. Darkness and deep water close over me, {{yo}}, {{ig}}; {{he}}.`,

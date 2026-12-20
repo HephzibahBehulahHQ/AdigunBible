@@ -51,3 +51,25 @@ Status: **provisional draft; editorial and visual gates pending**. Source: exist
 - Recompiled the ordered verses and hover glosses; strict structural voice audit passed with advisory cue flags. Full editorial, native-language, theological, and visual hover/rendering approval remains pending. The chapter remains provisional.
 
 - Independent source review corrected verse 8 Pidgin and hover meaning to ask for joy and gladness again after crushed bones, rather than a weak happy sound. Regenerated 19 verses and 94 glosses, with compiler, strict structural audit, and reader matcher passing. Final voice and visual approval remain pending.
+
+## Spoken-voice and meaning review, 5 December 2026
+
+- Compared all 19 saved source verses with the emoji-stripped draft. Recast verses 4, 7, and 11–19 into more spoken prayer without turning repentance into a joke. Removed the unsupported claim that the speaker could not force praise in verse 15; verse 14 now names guilt for bloodshed clearly. The joy, sacrifice, Zion, and Jerusalem claims remain in sequence.
+- Regenerated 19/19 verses and compiled 94 contextual glosses. Strict structural audit passed with 19 prose-cue advisories; reader token matching passed 94/94. Independent full voice, native-language, theological and visual hover/rendering approval remains pending; this is still provisional.
+
+## Hebrew clause spot check, 5 December 2026
+
+- Compared the chapter's Hebrew switch clauses with the [Westminster Leningrad Codex transliteration](https://biblehub.com/wlct/psalms/51.htm). Verse 19 now includes the repeated `az` (“then”) before the bulls rise on the altar; the contextual gloss names that sequence. Regenerated 19 verses and matched all 94 glosses.
+- This check covers the selected clauses, not independent full-chapter native fluency or final theological/visual approval.
+
+- Meaning check: verse 5's spoken frame now explicitly names the speaker's mother conceiving him in sin, alongside the Yoruba and Hebrew switches. Regenerated 19 ordered verses; 94/94 glosses match. Final editorial and rendering approval remains pending.
+
+## Igbo bloodguilt phrase check, 5 December 2026
+
+- Checked Psalm 51:14's Igbo `ikpe ọbara` against an [Igbo lexical entry](https://ozituma.com/word/igbo/ikpe-obara) and an [Igbo Psalm 51 reference](https://hallelujah.today/bible/igbo/psalms/51). It denotes bloodguilt in context; the short `zọpụta m` switch and hover gloss preserve the plea for deliverance.
+- This targeted lexical check does not establish full native-language fluency or close the visual/editorial gate.
+
+## Hausa hyssop term check, 5 December 2026
+
+- Checked the short Psalm 51:7 Hausa `hizzob` phrase against a [Hausa Psalm 51 reference](https://fathersheartbible.com/read/ha/psalms/51/), which uses the same plant term for the purification image. The contextual gloss remains “purify me with hyssop.”
+- This targeted term check does not establish full native-language fluency or close the final editorial/visual review.

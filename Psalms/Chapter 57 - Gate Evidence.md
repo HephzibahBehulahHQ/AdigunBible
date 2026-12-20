@@ -21,3 +21,9 @@ Status: **provisional local draft**; no reader or Git edits. Source: existing `P
 - Regenerated with the corrected shared Psalm emoji mapper, then compiled: 11/11 source-ordered verses; 77/77 hover gloss entries matched by the local reader-candidate verifier. Core Pidgin, Yoruba, German, and Hebrew switches meet the automated per-verse minimum; chapter language mix and strict structural audit passed with zero hard failures.
 - Pidgin prayer and public praise were reworded, with repeated English phrases removed from verses 2 and 9.
 - Full original spoken-voice, theological meaning, native-language accuracy, actual reader hover/navigation, and visual rendering still need independent review. This remains a provisional local draft, not final release approval.
+
+## Verse-by-verse editorial revision — 5 December 2026
+
+- Compared all 11 saved source verses with the emoji-stripped draft in order. Rewrote each main verse frame for the prayer’s movement from mercy and refuge under God’s wings (1), appeal to God Most High and rescue from reproach (2–3), lions and weaponlike speech (4), exaltation (5), the net and self-fallen pit (6), steady-hearted song and early waking with instruments (7–8), praise among peoples and nations (9), mercy and truth reaching sky and clouds (10), and the repeated exaltation refrain (11). The refrain stays a refrain; the opening prayer and danger retain their weight.
+- Removed duplicated prepositions and repeated claims in the prior 5–6 drafts. Regenerated 11/11 ordered verses; compiled and matched 77/77 contextual hover glosses. Strict audit: zero hard flags, 11 main-prose cue advisories.
+- Independent theological and native-language review, actual reader hover/navigation, and visual rendering remain pending; this is a provisional local draft.

@@ -16,11 +16,6 @@
       "de"
     ],
     [
-      "hariu lElohim kol haaretz",
-      "shout to God all the earth",
-      "he"
-    ],
-    [
       "tous les pays crient de joie",
       "all lands shout for joy",
       "fr"
@@ -29,6 +24,11 @@
       "ụwa niile tie mkpu ọṅụ",
       "all the earth shouts for joy",
       "ig"
+    ],
+    [
+      "hariu lElohim kol haaretz",
+      "shout to God all the earth",
+      "he"
     ]
   ],
   "2": [
@@ -36,6 +36,16 @@
       "sing im name with honour",
       "sing his name with honor",
       "pcm"
+    ],
+    [
+      "chantez la gloire de son nom",
+      "sing the glory of his name",
+      "fr"
+    ],
+    [
+      "bulie otuto aha ya elu",
+      "lift up praise for his name",
+      "ig"
     ],
     [
       "ògo orúkọ rẹ̀ ga",
@@ -51,16 +61,6 @@
       "simu khavod tehillato Elohim",
       "give glory to his praise God",
       "he"
-    ],
-    [
-      "chantez la gloire de son nom",
-      "sing the glory of his name",
-      "fr"
-    ],
-    [
-      "bulie otuto aha ya elu",
-      "lift up praise for his name",
-      "ig"
     ]
   ],
   "3": [
@@ -75,9 +75,9 @@
       "yo"
     ],
     [
-      "sich dir unterwerfen müssen",
-      "have to submit to you",
-      "de"
+      "ike gị dị egwu nke ukwuu",
+      "your power is very awesome",
+      "ig"
     ],
     [
       "mah nora maaseikha adonai",
@@ -85,14 +85,14 @@
       "he"
     ],
     [
+      "sich dir unterwerfen müssen",
+      "have to submit to you",
+      "de"
+    ],
+    [
       "tes ennemis se soumettent",
       "your enemies submit",
       "fr"
-    ],
-    [
-      "ike gị dị egwu nke ukwuu",
-      "your power is very awesome",
-      "ig"
     ]
   ],
   "4": [
@@ -107,14 +107,14 @@
       "yo"
     ],
     [
+      "ụwa niile na efe gị",
+      "the whole earth worships you",
+      "ig"
+    ],
+    [
       "sie singen deinem Namen",
       "they sing to your name",
       "de"
-    ],
-    [
-      "yezameru shimkha kol haaretz",
-      "all the earth sings your name",
-      "he"
     ],
     [
       "toute la terre te célèbre",
@@ -122,9 +122,9 @@
       "fr"
     ],
     [
-      "ụwa niile na efe gị",
-      "the whole earth worships you",
-      "ig"
+      "yezameru shimkha kol haaretz",
+      "all the earth sings your name",
+      "he"
     ]
   ],
   "5": [
@@ -132,6 +132,16 @@
       "come look wetin God do",
       "come see what God did",
       "pcm"
+    ],
+    [
+      "look pon wah God do",
+      "look at what God did",
+      "jam"
+    ],
+    [
+      "lekhu uru mifalot Elohim",
+      "come see the works of God",
+      "he"
     ],
     [
       "iṣẹ́ rẹ̀ jẹ́ ìyanu",
@@ -144,19 +154,9 @@
       "de"
     ],
     [
-      "lekhu uru mifalot Elohim",
-      "come see the works of God",
-      "he"
-    ],
-    [
       "ayyukansa suna da ban tsoro",
       "his works inspire awe",
       "ha"
-    ],
-    [
-      "look pon wah God do",
-      "look at what God did",
-      "jam"
     ]
   ],
   "6": [
@@ -176,11 +176,6 @@
       "de"
     ],
     [
-      "sham nismechah bo kulanu",
-      "there we all rejoiced in him",
-      "he"
-    ],
-    [
       "sun ratsa ruwa da ƙafa",
       "they crossed the water on foot",
       "ha"
@@ -189,6 +184,11 @@
       "wi rejoice inna him deh",
       "we rejoiced in him there",
       "jam"
+    ],
+    [
+      "sham nismechah bo kulanu",
+      "there we all rejoiced in him",
+      "he"
     ]
   ],
   "7": [
@@ -208,11 +208,6 @@
       "de"
     ],
     [
-      "al yarumu hasorerim selah",
-      "let not the rebellious exalt themselves Selah",
-      "he"
-    ],
-    [
       "mai tawaye kada su ɗaga kai",
       "rebels must not lift their heads",
       "ha"
@@ -221,6 +216,11 @@
       "rebel dem nuh fi big up demself",
       "rebels must not exalt themselves",
       "jam"
+    ],
+    [
+      "al yarumu hasorerim selah",
+      "let not the rebellious exalt themselves Selah",
+      "he"
     ]
   ],
   "8": [
@@ -228,6 +228,16 @@
       "bless our God loud loud",
       "bless our God loudly",
       "pcm"
+    ],
+    [
+      "ku sa yabonsa ya yi ƙarfi",
+      "make his praise loud",
+      "ha"
+    ],
+    [
+      "mek everybody hear him praise",
+      "make everybody hear his praise",
+      "jam"
     ],
     [
       "ohùn ìyìn rẹ̀ ga",
@@ -243,16 +253,6 @@
       "hashmiu kol tehillato baamim",
       "make the voice of his praise heard among peoples",
       "he"
-    ],
-    [
-      "ku sa yabonsa ya yi ƙarfi",
-      "make his praise loud",
-      "ha"
-    ],
-    [
-      "mek everybody hear him praise",
-      "make everybody hear his praise",
-      "jam"
     ]
   ],
   "9": [
@@ -272,14 +272,14 @@
       "de"
     ],
     [
-      "velo natan lamot raglenu",
-      "and he did not let our feet slip",
-      "he"
-    ],
-    [
       "nuestros pies siguen firmes",
       "our feet remain firm",
       "es"
+    ],
+    [
+      "velo natan lamot raglenu",
+      "and he did not let our feet slip",
+      "he"
     ]
   ],
   "10": [
@@ -287,6 +287,11 @@
       "test us well well",
       "tested us thoroughly",
       "pcm"
+    ],
+    [
+      "ulitujaribu kama fedha",
+      "you tested us like silver",
+      "sw"
     ],
     [
       "ìdánwò náà jin gan",
@@ -302,11 +307,6 @@
       "tseraftanu kitsrof kasef atah",
       "you refined us as silver is refined",
       "he"
-    ],
-    [
-      "ulitujaribu kama fedha",
-      "you tested us like silver",
-      "sw"
     ]
   ],
   "11": [
@@ -365,14 +365,14 @@
       "yo"
     ],
     [
-      "meine Gelübde werden erfüllt",
-      "my vows will be fulfilled",
-      "de"
-    ],
-    [
       "avo veiti bekorot lekha",
       "I will come to your house with burnt offerings",
       "he"
+    ],
+    [
+      "meine Gelübde werden erfüllt",
+      "my vows will be fulfilled",
+      "de"
     ]
   ],
   "14": [

@@ -20,3 +20,9 @@ Status: **draft; do not mark editorially complete**. Independent voice, language
 - Regenerated with the corrected shared Psalm emoji mapper, then compiled: 12/12 source-ordered verses; 66/66 hover gloss entries matched by the local reader-candidate verifier. Core Pidgin, Yoruba, German, and Hebrew switches meet the automated per-verse minimum; chapter language mix and strict structural audit passed with zero hard failures.
 - No new source-wording correction was recorded in this pass; prior local editorial notes remain applicable.
 - Full original spoken-voice, theological meaning, native-language accuracy, actual reader hover/navigation, and visual rendering still need independent review. This remains a provisional local draft, not final release approval.
+
+## Verse-by-verse editorial revision — 5 December 2026
+
+- Compared all 12 saved source verses with the emoji-stripped draft in order. Rewrote each main verse frame while keeping the deliberate shift between “not greatly moved” (2) and “not moved” (6), the threat against one person and tottering-wall image (3), outward blessing with inward cursing (4), the soul’s renewed command to wait (5), salvation, glory, rock and refuge (7), the people’s call to trust and pour out their hearts (8), low/high rank weighed as vanity (9), oppression, robbery and wealth warnings (10), once-spoken/twice-heard power (11), and mercy paired with repayment according to deeds (12).
+- Adjusted Pidgin in verses 10–12 so its hover meanings match the source instruction and claims. Regenerated 12/12 ordered verses; compiled and matched 66/66 contextual hover glosses. Strict audit: zero hard flags, 12 main-prose cue advisories.
+- Independent theological and native-language review, actual reader hover/navigation, and visual rendering remain pending; this is a provisional local draft.
