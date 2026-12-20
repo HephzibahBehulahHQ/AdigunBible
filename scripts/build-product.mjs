@@ -1,4 +1,5 @@
 import {BRAND_HEADER,BRAND_FOOTER,BRAND_CSS,BRAND_CONTROL_HEAD} from '../ui/product-shell.mjs';
+import {verifiedOwnerGuard} from '../ui/verified-owner-guard.mjs';
 import {renderReaderWorkspace} from './reader-workspace.mjs';
 import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 
@@ -9,6 +10,8 @@ await rm(output, { recursive: true, force: true });
 await mkdir(new URL('reader/', output), { recursive: true });
 await cp(new URL('.well-known/', repository), new URL('.well-known/', output), {recursive:true});
 await cp(new URL('studio/', repository), new URL('studio-assets/', output), { recursive: true });
+const controls=await readFile(new URL('studio/product-controls.js',repository),'utf8');
+await writeFile(new URL('studio-assets/product-controls.js',output),'window.HB_CREATE_OWNER_GUARD='+verifiedOwnerGuard.toString()+';\n'+controls);
 await cp(new URL('reader-copilot.js', repository), new URL('studio-assets/reader-copilot.js', output));
 await cp(new URL('reader-copilot.js', repository), new URL('reader/reader-copilot.js', output));
 const landing=await readFile(new URL('studio/index.html',repository),'utf8');
