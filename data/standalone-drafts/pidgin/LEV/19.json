@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 19,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "2e3a790188a003563257b0b308e635ba12b492f1a40e0a4697cff56ad8a7a71f",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Review divine speech, offering timing and penalties, gleaning, wages, impartiality, the blood and rebuke idioms in 16–17 and love of neighbour and foreigner.",
+    "Compare 19:20–22 against the local source for slavery, betrothal, punishment and atonement. Check fruit years, signs and times in 26, body markings, ephah and hin.",
+    "Independent voice, meaning, emoji context and reader rendering review pending."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Na✨ dis✨ message✨ di✨ LORD🙏 give✨ Moses✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Tell✨ all✨ di✨ people✨ of✨ Israel✨ wey✨ gather✨ say✨ make✨ dem✨ holy🕊️, because✨ me✨ wey✨ be✨ di✨ LORD🙏 una✨ God🙏, I✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Make✨ each✨ of✨ una✨ get✨ deep✨ respect✨ for✨ im✨ mama✨ and✨ im✨ papa🫶. Make✨ una✨ keep✨ my✨ Sabbath✨ days✨. Na✨ me✨ be✨ di✨ LORD🙏 una✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Make✨ una✨ no✨ turn✨ go✨ meet✨ idols✨. No✨ melt✨ metal✨ take✨ mould✨ gods🙏 for✨ unaself✨. Na✨ me✨ be✨ di✨ LORD🙏 una✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "If✨ una✨ wan✨ give✨ di✨ LORD🙏 peace🕊️ offering✨, make✨ una✨ give✨ am✨ from✨ una✨ mind✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Make✨ una✨ chop✨ am✨ di✨ day✨ wey✨ una✨ offer✨ am✨ and✨ di✨ next✨ day✨. Anything✨ wey✨ remain✨ reach✨ di✨ third✨ day✨, make✨ una✨ burn🔥 am✨ for✨ fire🔥.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "If✨ anybody✨ chop✨ even✨ small✨ out✨ of✨ am✨ for✨ di✨ third✨ day✨, na✨ abomination✨. Dem✨ no✨ go✨ accept✨ dat✨ offering✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Anybody✨ wey✨ chop✨ am✨ dat✨ time✨ go✨ carry✨ di✨ blame✨ for✨ im✨ sin😭. E✨ don✨ take✨ wetin✨ di✨ LORD🙏 make✨ holy🕊️ play✨. Make✨ dem✨ cut✨ dat✨ person✨ comot✨ from✨ among✨ im✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "When✨ una✨ dey✨ harvest✨ for✨ una✨ land🌍, no✨ clear✨ everything💯 reach✨ di✨ edge✨ of✨ your✨ farm✨. No✨ turn✨ back✨ go✨ pack✨ wetin✨ remain✨ after✨ you✨ harvest✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "No✨ go✨ round✨ your✨ grape✨ farm✨ second✨ time✨ to✨ pluck✨ wetin✨ remain✨. No✨ pick✨ di✨ grapes✨ wey✨ fall✨ for✨ ground🌍. Leave✨ dem✨ for✨ poor✨ people✨ and✨ strangers✨. Na✨ me✨ be✨ di✨ LORD🙏 una✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Make✨ una✨ no✨ thief✨, no✨ play✨ each✨ other✨ wayo✨ and✨ no✨ tell✨ each✨ other✨ lie✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "No✨ use✨ my✨ name✨ swear✨ for✨ lie✨. No✨ drag✨ di✨ name✨ of✨ your✨ God🙏 for✨ mud✨. Na✨ me✨ be✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "No✨ cheat✨ your✨ neighbour✨ or✨ rob✨ am✨. If✨ you✨ hire✨ person✨ work✨, no✨ hold✨ im✨ pay✨ overnight✨ till✨ morning✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "No✨ curse😭 person✨ wey✨ no✨ fit✨ hear✨. No✨ put✨ wetin✨ go✨ trip✨ blind✨ person✨ for✨ road✨. Make✨ you✨ fear😭 your✨ God🙏. Na✨ me✨ be✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "When✨ una✨ dey✨ judge✨ case✨, make✨ una✨ no✨ bend✨ justice✨. No✨ support✨ person✨ just✨ because✨ e✨ poor✨, and✨ no✨ favour✨ big✨ man✨ because✨ e✨ get✨ power💯. Judge✨ your✨ neighbour✨ case✨ with✨ clear✨ eye👀 and✨ do✨ wetin✨ right✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "No✨ waka✨ up✨ and✨ down✨ dey✨ carry✨ gossip✨ among✨ your✨ people✨. No✨ put✨ your✨ neighbour✨ life✨ for✨ danger✨. Na✨ me✨ be✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "No✨ carry✨ hatred✨ for✨ your✨ brother🫶 inside✨ your✨ heart❤️. If✨ your✨ neighbour✨ do✨ bad✨, face✨ am✨ tell✨ am✨ wetin✨ e✨ do✨. No✨ leave✨ am✨ with✨ dat✨ sin😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "No✨ pay✨ bad✨ with✨ bad✨. No✨ keep✨ anybody✨ among✨ your✨ people✨ for✨ mind✨. Make✨ you✨ love❤️ your✨ neighbour✨ as✨ you✨ love❤️ yourself✨. Na✨ me✨ be✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Make✨ una✨ follow✨ my✨ laws✨. No✨ let✨ your✨ animals✨ mate✨ with✨ another✨ kind✨ of✨ animal✨. No✨ mix✨ different✨ seeds👀 plant✨ for✨ one✨ farm✨. No✨ wear✨ cloth✨ wey✨ dem✨ use✨ linen✨ and✨ wool✨ join✨ weave✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "If✨ man✨ sleep✨ with✨ slave✨ woman✨ wey✨ dem✨ don✨ promise🙏 another✨ man✨ for✨ marriage✨, and✨ nobody✨ don✨ pay✨ to✨ free✨ di✨ woman✨ or✨ set✨ am✨ free✨, make✨ dem✨ flog✨ di✨ woman✨. Make✨ dem✨ no✨ kill😭 any✨ of✨ dem✨, because✨ di✨ woman✨ no✨ dey✨ free✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Make✨ di✨ man✨ bring✨ ram✨ come✨ meet✨ di✨ LORD🙏 for✨ di✨ entrance✨ of✨ di✨ tent✨ wey✨ di✨ people✨ dey✨ gather✨. Na✨ im✨ offering✨ for✨ di✨ wrong✨ wey✨ e✨ do✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "Make✨ di✨ priest🙏 use✨ dat✨ ram✨ take✨ make✨ atonement✨ before✨ di✨ LORD🙏 for✨ di✨ man✨ because✨ of✨ wetin✨ e✨ do✨. Di✨ man✨ go✨ get✨ forgiveness✨ for✨ dat✨ sin😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "When✨ una✨ enter✨ di✨ land🌍 and✨ plant✨ different✨ kinds✨ of✨ fruit✨ trees✨, make✨ una✨ count✨ di✨ fruit✨ like✨ wetin✨ dem✨ never✨ circumcise✨. For✨ three✨ years✨, make✨ una✨ see👀 am✨ like✨ dat✨. No✨ chop✨ any✨ of✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "For✨ di✨ fourth✨ year✨, all✨ di✨ fruit✨ go✨ dey✨ holy🕊️. Na✨ to✨ praise✨ di✨ LORD🙏 una✨ go✨ take✨ use✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "For✨ di✨ fifth✨ year✨, make✨ una✨ chop✨ di✨ fruit✨ so✨ di✨ trees✨ go✨ produce✨ more✨ fruit✨ for✨ una✨. Na✨ me✨ be✨ di✨ LORD🙏 una✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "No✨ chop✨ anything✨ wey✨ blood😭 still✨ dey✨ inside✨. No✨ cast✨ spell✨ or✨ use✨ signs✨ take✨ find✨ lucky✨ time✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Make✨ una✨ no✨ shave✨ di✨ edge✨ of✨ una✨ hair✨ make✨ e✨ round✨. No✨ spoil✨ di✨ edge✨ of✨ una✨ beard✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "No✨ cut✨ your✨ body✨ because✨ person✨ die😭. No✨ put✨ tattoo✨ mark✨ for✨ your✨ body✨. Na✨ me✨ be✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "No✨ put✨ your✨ daughter🫶 for✨ prostitution✨. If✨ not✨, prostitution✨ fit✨ spread✨ for✨ di✨ land🌍 and✨ wickedness😭 go✨ full✨ everywhere💯.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Make✨ una✨ keep✨ my✨ Sabbath✨ days✨ and✨ get✨ deep✨ respect✨ for✨ my✨ holy🕊️ place✨. Na✨ me✨ be✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "No✨ turn✨ go✨ meet✨ people✨ wey✨ dey✨ talk✨ to✨ spirits🕊️. No✨ go✨ find✨ people✨ wey✨ dey✨ do✨ sorcery✨. Dem✨ go✨ make✨ una✨ unclean✨. Na✨ me✨ be✨ di✨ LORD🙏 una✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "When✨ person✨ wey✨ get✨ grey✨ hair✨ come✨ your✨ front✨, stand✨ up✨. Respect✨ old✨ people✨ and✨ fear😭 your✨ God🙏. Na✨ me✨ be✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "If✨ stranger✨ come✨ stay✨ with✨ una✨ for✨ una✨ land🌍, make✨ una✨ no✨ maltreat✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Treat✨ di✨ stranger✨ wey✨ dey✨ stay✨ with✨ una✨ like✨ person✨ wey✨ dem✨ born🫶 among✨ una✨. Love❤️ am✨ as✨ you✨ love❤️ yourself✨. Una✨ sef✨ bin✨ be✨ strangers✨ for✨ Egypt✨. Na✨ me✨ be✨ di✨ LORD🙏 una✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "Make✨ una✨ no✨ do✨ wayo✨ when✨ una✨ dey✨ judge✨ case✨, check✨ how✨ long✨ something✨ be✨, weigh✨ am✨ or✨ measure✨ how✨ much✨ e✨ be✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "Make✨ una✨ scale✨ balance✨ well✨ and✨ make✨ una✨ weights✨ correct✨. Use✨ full✨ ephah✨ measure✨ dry✨ things✨ and✨ full✨ hin✨ measure✨ liquid✨. Na✨ me✨ be✨ di✨ LORD🙏 una✨ God🙏 wey✨ bring✨ una✨ comot✨ from✨ Egypt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "So✨ make✨ una✨ take✨ note✨ of✨ all✨ my✨ laws✨ and✨ all✨ my✨ judgments✨, and✨ do✨ everything💯 wey✨ I✨ tell✨ una✨. Na✨ me✨ be✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
