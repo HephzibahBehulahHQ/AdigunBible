@@ -38,3 +38,19 @@ BFCache/foreground defence: pageshow, focus and visibility events revalidate the
 ## Mandatory owner privacy tightening: quarantine
 
 Unknown legacy `adigun-saved` and old generic guest drafts are retained but no longer previewed, imported or exported by the app. A confirmation alone does not establish ownership. While server-backed provenance recovery is unfinished, each new guest page receives its own empty ephemeral page namespace; it cannot reopen an earlier guest page or the old shared guest bucket. The existing signed four-minute lease is unchanged and is not reset by page namespaces. Guest work can be downloaded from its creating page; retained earlier drafts await verified recovery. Different guest pages share only a non-private guest account-state marker, avoiding reload ping-pong while keeping draft keys separate. Verified users retain their own stable-user namespace; B cannot use an import button to read A. This is a conservative temporary limitation, not a claim that verified guest-draft recovery is already implemented.
+
+## Canonical standard adoption · 20 December 2026 v1
+
+Development reference: [HB account, saving and shared-computer isolation standard](https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ-Brand-Rules/blob/main/global-accounts-and-trials/account-and-saving-standard.md), Brand Rules main `41f8dcc`, version 1. This is a repository note only; no runtime/build fetch or dependency is introduced.
+
+| Requirement | Current checked scope / remaining work |
+|---|---|
+| Compact account, challenge resume, separate registration/sign-in | Deployed bounded source, fixture/provider and live fetched-byte rendering checks. Real provider end-to-end account/recovery acceptance remains pending. |
+| Named project Save, Rename, separate copy and explicit destinations | Larger source-only followup under development; not claimed implemented by this quarantine patch. Individual verse bookmarks do not trigger project naming. |
+| Stable-owner device scope, stale-state invalidation, BFCache/foreground checks | Implemented and unit-tested; complete same-browser A→B→A hosted acceptance still pending. |
+| Unknown legacy/shared-guest recovery | This patch removes app import/preview/export paths and retains the original bytes. New guest pages never load an old generic/previous-page bucket. Verified provenance recovery is not available yet. |
+| Server ownership and private cloud/profile | Namespaced implementation and isolated PostgreSQL tests exist; new storage remains disabled and migration/real two-account hosted verification remain pending. |
+| Four locales, themes and accessible popup | Local and verified-HTTPS-fetched live-byte rendering checked; full translations, recovery and all save-modal acceptance remain pending. |
+| Trial and publication | Existing signed 240,000 ms lease unchanged; no reset from page namespaces. Normal serial/stale-main publisher and exact source review remain mandatory. |
+
+No production privacy completion is inferred from this partial adoption record. Downloaded files are not browser device storage; explicit OS-selected files are outside app automatic-recovery ownership. Saved unknown data is not deleted to satisfy tests.
