@@ -44,8 +44,8 @@ export async function privateWorkspace(request,env){
   if(checked.status===401||checked.status===403)return json({error:'sign_in_required'},401);
   if(!checked.ok)return json({error:'account_unavailable'},503);
   const user=await checked.json();if(user.id!==id.userID||!user.email_confirmed_at||user.is_anonymous)return json({error:'sign_in_required'},401);
-  if(path==='/api/account'&&request.method==='GET')return json({product:namespace,userID:id.userID,email:user.email,cloudAvailable:env.PRIVATE_PROJECTS_ENABLED==='true'});
-  if(env.PRIVATE_PROJECTS_ENABLED!=='true')return json({error:'private_workspace_not_configured'},503);
+  if(path==='/api/account'&&request.method==='GET')return json({product:namespace,userID:id.userID,email:user.email,cloudAvailable:env.PRIVATE_PROJECTS_ENABLED==='true'&&env.PRODUCT_ACCOUNT_PREFIX==='adigunbible'});
+  if(env.PRIVATE_PROJECTS_ENABLED!=='true'||env.PRODUCT_ACCOUNT_PREFIX!=='adigunbible')return json({error:'private_workspace_not_configured'},503);
   const profile=path==='/api/account/profile';
   const projectMatch=path.match(/^\/api\/projects(?:\/([a-f0-9-]{36}))?$/i);
   if(!profile&&!projectMatch)return json({error:'not_found'},404);

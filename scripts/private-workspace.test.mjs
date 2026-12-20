@@ -4,7 +4,7 @@ import {makeIdentityCookie,privateWorkspace,clearIdentityCookie} from '../worker
 const origin='https://adigunbible.hephzibahbehulah.com';
 const A='11111111-1111-4111-8111-111111111111',B='22222222-2222-4222-8222-222222222222',project='33333333-3333-4333-8333-333333333333';
 const study={format:'adigunbible-study-v1',references:['GEN.1.1']};
-const env={BIBLE_SESSION_SECRET:'test-only-not-a-real-key',SUPABASE_URL:'https://example.supabase.co',SUPABASE_PUBLISHABLE_KEY:'test-key',PRIVATE_PROJECTS_ENABLED:'true'};
+const env={BIBLE_SESSION_SECRET:'test-only-not-a-real-key',SUPABASE_URL:'https://example.supabase.co',SUPABASE_PUBLISHABLE_KEY:'test-key',PRIVATE_PROJECTS_ENABLED:'true',PRODUCT_ACCOUNT_PREFIX:'adigunbible'};
 async function cookie(id=A){return(await makeIdentityCookie(env,{access_token:'token-'+id,user:{id}},3600)).split(';')[0]}
 async function req(path,method='GET',body,owner=A,override={}){return privateWorkspace(new Request(origin+path,{method,headers:{Cookie:await cookie(owner),Origin:origin,...(body?{'Content-Type':'application/json'}:{}),...override},...(body?{body:JSON.stringify(body)}:{})}),env)}
 function provider(rows=[],owner=A){return mock.method(globalThis,'fetch',async(u,o)=>{if(u.pathname==='/auth/v1/user')return Response.json({id:owner,email:'sample@example.test',email_confirmed_at:'2026-01-01'});assert.equal(o.headers.Authorization,'Bearer token-'+A);assert.equal(u.searchParams.get('owner_id'),'eq.'+A);assert.equal(u.searchParams.get('product_id'),'eq.adigunbible');return Response.json(rows)})}
