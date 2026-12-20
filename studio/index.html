@@ -8,20 +8,20 @@
   <link rel="stylesheet" href="/studio-assets/studio.css">
   <script src="/studio-assets/studio.js" defer></script>
 <script src="/studio-assets/reader-copilot.js" defer></script>
+  <link rel="stylesheet" href="/studio-assets/cinematic.css">
+  <script src="/studio-assets/cinematic.js" defer></script>
 </head>
 <body>
+  <!-- HB_HEADER -->
   <div id="overview">
-    <header class="shell nav">
-      <a class="brand" href="/" aria-label="AdigunBible Studio home"><span class="mark" aria-hidden="true">✧</span> AdigunBible <span>Studio</span></a>
-      <nav aria-label="Main"><a class="nav-guide" href="#guide">How it works</a><a class="pill" href="#studio">Studio <span aria-hidden="true">→</span></a></nav>
-    </header>
-    <main>
-      <section class="shell hero">
+    <nav class="overview-tabs" aria-label="Explore AdigunBible"><button type="button" data-view="reading" aria-pressed="true">Read & explore</button><button type="button" data-view="guide" aria-pressed="false">Canvas guide</button><button type="button" data-view="films" aria-pressed="false">Study films</button></nav>
+    <main class="overview-main">
+      <section class="shell hero overview-view" data-panel="reading">
         <div class="intro">
           <p class="eyebrow"><span class="signal"></span> INTERACTIVE SCRIPTURE</p>
-          <h1>Scripture.<br><em>In a new light.</em></h1>
-          <p class="lead">Explore AdigunBible on a living canvas. Follow the language switches, uncover the meaning behind a word, and find your own pace.</p>
-          <div class="actions"><a class="primary" href="#studio">Launch Studio →</a><a href="#guide">See how it works ↓</a></div>
+          <h1>Scripture.<br> <em>In a new light.</em></h1>
+          <p class="lead">Explore word meanings in three canvas samples. Read 66 books, compare named editions and save verses in the full Studio. Sign in or use the existing four-minute trial.</p>
+          <div class="actions"><a class="primary" href="/studio">Open reading Studio →</a><a href="#studio">Explore the verse canvas →</a></div>
         </div>
         <div class="preview glass">
           <header><span><i class="signal"></i> LIVE SCRIPTURE PREVIEW</span><span id="preview-count"></span></header>
@@ -30,7 +30,7 @@
           <footer><button id="preview-toggle" type="button" aria-pressed="false">Pause preview</button><button id="preview-next" type="button">Next verse →</button></footer>
         </div>
       </section>
-      <section class="shell guide" id="guide">
+      <section class="shell guide overview-view" data-panel="guide" hidden id="guide">
         <p class="eyebrow">THE STUDIO TOOLKIT</p>
         <h2>Make the canvas yours.</h2>
         <div class="cards">
@@ -39,17 +39,18 @@
           <article class="glass"><span class="icon" aria-hidden="true">⌗</span><h3>Change the atmosphere</h3><p>Use the floating controls to switch presets, tune particle motion, or pause it entirely. The verse stays in place while you experiment.</p><a href="#studio/constellation">Open Constellation →</a></article>
         </div>
       </section>
+    <section class="shell bible-films overview-view" data-panel="films" hidden aria-labelledby="bible-films-title"><p class="eyebrow">A MOMENT IN THE STUDIO</p><h2 id="bible-films-title">Find a passage. Keep a verse.</h2><div class="film-grid"><article class="glass"><h3>Ask. Find. Save.</h3><p>Ask Adigun BOT to open Exodus 2, then keep a verse in your Saved view.</p><video controls playsinline preload="none" poster="/studio-assets/media/adigunbible-study-landscape-3d6ec7d344ea.jpg" aria-label="Landscape Bible study workflow"><source src="/studio-assets/media/cinema/native-landscape.webm" type="video/webm"><source src="/studio-assets/media/adigunbible-study-landscape-3d6ec7d344ea.mp4" type="video/mp4"><track kind="captions" src="/studio-assets/media/adigunbible-study-landscape-3d6ec7d344ea.en.vtt" srclang="en" label="English"></video><a href="/studio-assets/media/adigunbible-study-landscape-3d6ec7d344ea.mp4" download="AdigunBible-landscape.mp4">Download landscape ↓</a></article><article class="glass"><h3>Your reading space, in your hand.</h3><p>Choose John 3, adjust the text size and return to a verse you saved.</p><video controls playsinline preload="none" poster="/studio-assets/media/adigunbible-study-portrait-a03323853cd8.jpg" aria-label="Portrait Bible study workflow"><source src="/studio-assets/media/cinema/native-portrait.webm" type="video/webm"><source src="/studio-assets/media/adigunbible-study-portrait-a03323853cd8.mp4" type="video/mp4"><track kind="captions" src="/studio-assets/media/adigunbible-study-portrait-a03323853cd8.en.vtt" srclang="en" label="English"></video><a href="/studio-assets/media/adigunbible-study-portrait-a03323853cd8.mp4" download="AdigunBible-portrait.mp4">Download portrait ↓</a></article></div></section>
     </main>
-    <footer class="shell site-footer"><span>AdigunBible Studio</span><div><a href="/sign-in">Sign in</a><a href="/register">Create account or try the reader →</a></div></footer>
   </div>
   <main id="studio" aria-label="Scripture Studio" hidden>
     <canvas id="studio-canvas" aria-hidden="true"></canvas>
-    <header class="studio-top"><a class="pill glass" id="back" href="/">← Back to Overview</a><a class="pill glass" href="/register">Full reader →</a></header>
+    <header class="studio-top"><a class="pill glass" id="back" href="/">← Back to Overview</a><a class="pill glass" href="/studio">Full reading Studio →</a></header>
     <section class="studio-verse" aria-label="Scripture sample"><p class="reference" id="studio-ref"></p><p class="verse" id="studio-text"></p><p class="gloss" id="studio-gloss" aria-live="polite"></p></section>
     <aside class="hud glass" aria-label="Studio controls">
       <div class="passage"><button id="previous" type="button" aria-label="Previous verse">←</button><label for="passage" class="sr-only">Sample verse</label><select id="passage"></select><button id="next" type="button" aria-label="Next verse">→</button></div>
       <div class="settings"><label>Preset <select id="preset"><option value="orbit">Orbit</option><option value="focus">Focus</option><option value="constellation">Constellation</option></select></label><label>Motion <input id="speed" type="range" min="0" max="2" step="0.1" value="1"></label><button id="motion" type="button" aria-pressed="false">Pause motion</button></div>
     </aside>
   </main>
+  <!-- HB_FOOTER -->
 </body>
 </html>

@@ -3,6 +3,10 @@ import { readFile } from 'node:fs/promises';
 import { test, mock } from 'node:test';
 import worker from '../worker/index.mjs';
 
+// Node does not provide the Workers streaming HTML transformer. Preserve response
+// bytes here; the product-scope tests separately inspect the injected bootstrap.
+if(!globalThis.HTMLRewriter)globalThis.HTMLRewriter=class{on(){return this}transform(response){return response}};
+
 const origin = 'https://adigunbible.hephzibahbehulah.com';
 const chapter = '/reader/Matthew/chapter-1.js';
 const protectedReaderAssets = ['/reader/reader-copilot.js', '/reader/Acts/chapter-8.js', '/reader/1%20Corinthians/chapter-1.js', '/reader/Revelation/chapter-22.js', '/reader/reader-language-views.js', '/reader/reader-language-genesis-1.js', '/reader/reader-version-store.js', '/reader/source-rights.html', '/reader/source-rights', '/reader/versions/GEN.json', '/reader/versions/JHN.json', '/reader/ai-edition/GEN.json', '/reader/ai-edition/JHN.json', '/reader/ai-edition/NOTICE.txt', '/reader/extra-editions/deu-elberfelder1905/GEN.json', '/reader/extra-editions/hausa2020/NOTICE.txt'];
@@ -35,6 +39,7 @@ test('signed-out visitors can open product forms but cannot access any reader fi
   assert.match(await (await request('/register')).text(), /value="register">Create account/);
   assert.match(await (await request('/sign-in')).text(), /value="login">Sign in/);
   assert.equal((await request('/reader/')).headers.get('Location'), '/');
+  const entry=await request('/studio');assert.equal(entry.status,200);assert.equal(entry.headers.get('Set-Cookie'),null);assert.match(await entry.text(),/id="studio-entry" method="post" action="\/try"/);
   assert.equal((await request(chapter)).status, 401);
   for (const path of protectedReaderAssets) assert.equal((await request(path)).status, 401);
   assert.equal((await request(chapter, { method: 'HEAD' })).status, 401);
@@ -83,8 +88,9 @@ test('a verified shared identity must enter an emailed code to activate, then si
   try {
     const start = async intent => {
       const response = await post('/session', {intent, email, password});
-      assert.equal(response.status, 200);
-      assert.match(await response.text(), /name="code".*autocomplete="one-time-code"/);
+      assert.equal(response.status, 303);
+      const page=await request(response.headers.get('Location'),{headers:{Cookie:response.headers.get('Set-Cookie').split(';')[0]}});
+      assert.match(await page.text(), /name="code".*autocomplete="one-time-code"/);
       return response.headers.get('Set-Cookie').split(';')[0];
     };
     const verify = (intent, cookie, code = '123456') => post('/verify-email', {intent, code}, cookie);
@@ -120,6 +126,7 @@ test('a verified shared identity must enter an emailed code to activate, then si
     const sessionCookie = signedIn.headers.getSetCookie().find(value => value.startsWith('__Host-adigunbible-password-session='));
     assert.match(sessionCookie, /; Path=\/; Max-Age=3600; Secure; HttpOnly; SameSite=Lax$/);
     const signedInRequest = {headers: {Cookie: sessionCookie.split(';')[0]}};
+    assert.equal((await request('/studio',signedInRequest)).headers.get('Location'),'/reader/#studio');
     for (const path of ['/reader/', chapter, ...protectedReaderAssets]) {
       const response = await request(path, signedInRequest);
       assert.equal(response.status, 200);
@@ -168,6 +175,7 @@ test('a guest can read through 3:59 and cannot restart the trial at 4:00', async
     assert.equal(trial.headers.get('Location'), '/reader/');
     const cookie = trial.headers.get('Set-Cookie').split(';')[0];
     const headers = { Cookie: cookie };
+    assert.equal((await request('/studio',{headers})).headers.get('Location'),'/reader/#studio');
     mock.timers.setTime(startTime + 239999);
     assert.equal((await request(chapter, { headers })).status, 200);
     for (const path of protectedReaderAssets) assert.equal((await request(path, { headers })).status, 200);
@@ -180,6 +188,7 @@ test('a guest can read through 3:59 and cannot restart the trial at 4:00', async
     const restart = await post('/try', {}, cookie);
     assert.equal(restart.headers.get('Location'), '/register');
     assert.equal(restart.headers.get('Set-Cookie'), null);
+    assert.equal((await request('/studio',{headers})).headers.get('Location'),'/register');
     const landing = await (await request('/register', { headers })).text();
     assert.match(landing, /four-minute trial ended/);
     assert.doesNotMatch(landing, /action="\/try"/);
@@ -187,3 +196,58 @@ test('a guest can read through 3:59 and cannot restart the trial at 4:00', async
     mock.timers.reset();
   }
 });
+
+
+test('workspace packaging preserves original reader markup and substitutes only the owned shell', async () => {
+  const {renderReaderWorkspace}=await import('./reader-workspace.mjs');
+  const original='<html><head><title>Reader</title></head><body><main id="reader">Original passage wording stays unchanged.</main></body></html>';
+  const built=await renderReaderWorkspace(original);
+  assert.ok(built.includes('<main id="reader">Original passage wording stays unchanged.</main>'));
+  assert.match(built,/id="hb-reader-workspace"/);
+  assert.doesNotMatch(built,/__HB_HEADER_JSON__|__HB_FOOTER_JSON__/);
+  for(const name of ['Elektroniker','Trading','AI','Evangelist','Politics'])assert.ok(built.includes('products?brand='+name));
+});
+
+test('public landing and UI assets cannot reuse a stale release from browser or CDN cache',async()=>{
+ for(const path of ['/','/studio-assets/studio.css','/studio-assets/studio.js','/studio-assets/reader-copilot.js','/studio-assets/product-controls.js','/studio-assets/product-controls.css']){
+  const response=await request(path);
+  assert.equal(response.status,200);
+  assert.equal(response.headers.get('Cache-Control'),'no-store');
+  assert.equal(response.headers.get('Cloudflare-CDN-Cache-Control'),'no-store');
+ }
+});
+
+test('studio GET and prefetch never mint a lease; only the existing same-origin POST can start it',async()=>{
+ for(const headers of [{},{Purpose:'prefetch'},{'Sec-Purpose':'prefetch'}]){
+  const response=await request('/studio',{headers});assert.equal(response.status,200);assert.equal(response.headers.get('Set-Cookie'),null);assert.equal(response.headers.get('Cache-Control'),'no-store');
+ }
+ assert.equal((await request('/try',{method:'POST',headers:{Origin:'https://other.invalid'}})).status,403);
+});
+
+test('only the six reviewed public film assets are available outside the reader session',async()=>{
+ const {readdir}=await import('node:fs/promises');const entries=await readdir(new URL('../studio/media/',import.meta.url),{withFileTypes:true});assert.deepEqual(entries.filter(x=>x.isDirectory()).map(x=>x.name),['cinema']);const files=entries.filter(x=>x.isFile()).map(x=>x.name);assert.equal(files.length,6);
+ for(const file of files){const path='/studio-assets/media/'+file;assert.equal((await request(path)).status,200);assert.equal(await(await request(path)).text(),path);}
+ assert.equal((await request('/studio-assets/media/unreviewed.pdf')).status,404);assert.equal((await request('/reader/reader-copilot.js')).status,401);
+});
+
+
+test('public artifact contains exactly the six reviewed public media files',async()=>{
+ const {readdir}=await import('node:fs/promises');const entries=await readdir(new URL('../dist-worker/studio-assets/media/',import.meta.url),{withFileTypes:true});assert.deepEqual(entries.filter(x=>x.isDirectory()).map(x=>x.name),['cinema']);const files=entries.filter(x=>x.isFile()).map(x=>x.name);assert.equal(files.length,6);assert.ok(files.every(file=>/\.(?:mp4|jpg|vtt)$/.test(file)));const {createHash}=await import('node:crypto');for(const file of files){const original=await readFile(new URL('../studio/media/'+file,import.meta.url));const packaged=await readFile(new URL('../dist-worker/studio-assets/media/'+file,import.meta.url));assert.equal(createHash('sha256').update(packaged).digest('hex'),createHash('sha256').update(original).digest('hex'));}
+});
+
+test('only exact new cinematic assets are public; reader and arbitrary paths remain guarded',async()=>{
+ const {publicCinemaAssets}=await import('../ui/cinematic-assets.mjs');
+ assert.equal(publicCinemaAssets.size,13);
+ for(const path of publicCinemaAssets){assert.ok(path.startsWith('/studio-assets/'));const response=await request(path);assert.equal(response.status,200,path);assert.equal(await response.text(),path);}
+ for(const path of ['/studio-assets/media/cinema/unreviewed.mp4','/studio-assets/media/cinema/reader.json','/studio-assets/cinematic-private.js','/studio-assets/reader-workspace.js'])assert.equal((await request(path)).status,404,path);
+ for(const path of ['/reader/versions/GEN.json','/reader/reader-copilot.js','/reader/source-rights.html'])assert.equal((await request(path)).status,401,path);
+});
+test('all exact cinema assets package byte-identically without exposing editorial sources',async()=>{
+ const {publicCinemaAssets}=await import('../ui/cinematic-assets.mjs');const {createHash}=await import('node:crypto');
+ for(const path of publicCinemaAssets){const relative=path.replace('/studio-assets/','');const source=await readFile(new URL('../studio/'+relative,import.meta.url));const artifact=await readFile(new URL('../dist-worker/studio-assets/'+relative,import.meta.url));assert.equal(createHash('sha256').update(artifact).digest('hex'),createHash('sha256').update(source).digest('hex'),path);}
+});
+
+test('closing and reopening an active challenge resumes verification without sending more mail',async()=>{let sent=0;const p=mock.method(globalThis,'fetch',async()=>{sent++;return Response.json({})});try{const start=await post('/session',{intent:'register',email,password});const cookie=start.headers.get('Set-Cookie').split(';')[0];const resume=await request('/register',{headers:{Cookie:cookie}});assert.match(await resume.text(),/verify-email/);assert.equal(sent,1);const fresh=await request('/register?fresh=1',{headers:{Cookie:cookie}});assert.match(await fresh.text(),/action="\/session"/);assert.equal(sent,1)}finally{p.mock.restore()}});
+test('provider Retry-After is retained without guessing an app cooldown',async()=>{const p=mock.method(globalThis,'fetch',async()=>Response.json({},{status:429,headers:{'Retry-After':'73'}}));try{const r=await post('/session',{intent:'register',email,password});assert.equal(r.status,429);assert.equal(r.headers.get('Retry-After'),'73')}finally{p.mock.restore()}});
+
+test('IP throttling still rejects before parsing credential bodies',async()=>{let parsed=false;const request=new Request(origin+'/session',{method:'POST',headers:{Origin:origin},body:'ignored'});request.formData=async()=>{parsed=true;throw Error('must not parse throttled body')};const response=await worker.fetch(request,{...env,AUTH_LIMITER:{limit:async()=>({success:false})}});assert.equal(response.status,429);assert.equal(parsed,false)});

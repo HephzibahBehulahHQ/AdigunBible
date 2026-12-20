@@ -1,3 +1,8 @@
+import {accountPage} from './account-page.mjs';
+import {readerScopeScript} from '../ui/private-scope.mjs';
+import {makeIdentityCookie,clearIdentityCookie,privateWorkspace,workspaceOwner} from './private-workspace.mjs';
+import {publicCinemaAssets} from '../ui/cinematic-assets.mjs';
+import {BRAND_HEADER,BRAND_FOOTER,BRAND_CSS,BRAND_CONTROL_HEAD} from '../ui/product-shell.mjs';
 const cookieName = '__Host-adigunbible-password-session';
 const encoder = new TextEncoder();
 const sessionSeconds = 3600;
@@ -6,27 +11,41 @@ const challengeSeconds = 600;
 const guestCookie = '__Host-adigunbible-trial';
 const guestDurationMs = 240000;
 const guestCookieAge = 60 * 60 * 24 * 365;
+// Reviewed first-party recordings only; no source files or private reader data.
+const publicStudyFilms=new Set(["/studio-assets/media/adigunbible-study-landscape-3d6ec7d344ea.mp4","/studio-assets/media/adigunbible-study-landscape-3d6ec7d344ea.jpg","/studio-assets/media/adigunbible-study-landscape-3d6ec7d344ea.en.vtt","/studio-assets/media/adigunbible-study-portrait-a03323853cd8.mp4","/studio-assets/media/adigunbible-study-portrait-a03323853cd8.jpg","/studio-assets/media/adigunbible-study-portrait-a03323853cd8.en.vtt"]);
 
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if(url.pathname==='/api/account'||url.pathname==='/api/account/profile'||url.pathname==='/api/projects'||url.pathname.startsWith('/api/projects/'))return privateWorkspace(request,env);
     if (['GET','HEAD'].includes(request.method) && url.pathname === '/.well-known/hb-product.json') return env.ASSETS.fetch(request);
     if (['GET', 'HEAD'].includes(request.method)) {
       if (url.pathname === '/') {
-        return env.ASSETS.fetch(new Request(new URL('/studio-assets/', url), request));
+        return publicUIResponse(await env.ASSETS.fetch(new Request(new URL('/studio-assets/', url), request)));
       }
-      if (['/studio-assets/studio.css', '/studio-assets/studio.js', '/studio-assets/reader-copilot.js'].includes(url.pathname)) {
-        return env.ASSETS.fetch(request);
+      if(publicStudyFilms.has(url.pathname))return env.ASSETS.fetch(request);
+      if(publicCinemaAssets.has(url.pathname))return publicUIResponse(await env.ASSETS.fetch(request));
+      if (['/studio-assets/studio.css', '/studio-assets/studio.js', '/studio-assets/reader-copilot.js', '/studio-assets/product-controls.js', '/studio-assets/product-controls.css'].includes(url.pathname)) {
+        return publicUIResponse(await env.ASSETS.fetch(request));
       }
     }
     if (request.method === 'GET') {
+      if (url.pathname === '/studio' || url.pathname === '/studio/') {
+        if(await hasSession(request,env))return redirect('/reader/#studio');
+        const previous=await guestExpiry(request,env);
+        if(previous!==null)return redirect(previous>Date.now()?'/reader/#studio':'/register');
+        if(!env.BIBLE_SESSION_SECRET)return landing('register','Guest access is temporarily unavailable.',503);
+        return guestStudioEntry();
+      }
       if (url.pathname === '/register') {
+        const pending=await readChallenge(request,env);if(pending?.intent==='register'&&!url.searchParams.has('fresh'))return landing('register','Your existing email-code step is still open.',200,true);
         if (await hasSession(request, env)) return redirect('/reader/');
         const expires = await guestExpiry(request, env);
         const expired = expires !== null && expires <= Date.now();
         return landing('register', expired ? 'Your four-minute trial ended. Create an account or sign in to continue.' : '', 200, false, undefined, !expired);
       }
-      if (url.pathname === '/sign-in') return landing('login');
+      if(url.pathname==='/account'){if(await hasSession(request,env)&&await workspaceOwner(request,env))return accountPage();const pending=await readChallenge(request,env);return landing(pending?.intent||'login',pending?'Your existing email-code step is still open.':'',200,Boolean(pending));}
+      if (url.pathname === '/sign-in') {const pending=await readChallenge(request,env);return landing('login',pending?.intent==='login'&&!url.searchParams.has('fresh')?'Your existing email-code step is still open.':'',200,pending?.intent==='login'&&!url.searchParams.has('fresh'));}
     }
 
     if (url.pathname === '/try' && request.method === 'POST') {
@@ -48,7 +67,7 @@ export default {
 
     if (url.pathname === '/sign-out' && request.method === 'POST') {
       if (request.headers.get('Origin') !== url.origin) return new Response(null, { status: 403 });
-      return redirect('/', [cookie('', 0), namedCookie(challengeName, '', 0)]);
+      return redirect('/#signed-out', [cookie('', 0), namedCookie(challengeName, '', 0), clearIdentityCookie()]);
     }
 
     if (
@@ -64,6 +83,7 @@ export default {
       const response = await env.ASSETS.fetch(request);
       const headers = new Headers(response.headers);
       headers.set('Cache-Control', 'private, no-store');
+      headers.set('Cloudflare-CDN-Cache-Control','no-store');
       headers.set('X-Content-Type-Options', 'nosniff');
       if (!signedIn && expires <= Date.now()) {
         return url.pathname === '/reader/' ? redirect('/') : new Response(null, { status: 401, headers });
@@ -72,6 +92,7 @@ export default {
       if (!signedIn && request.method === 'GET' && url.pathname === '/reader/' && reader.ok) {
         return guestReader(reader, expires - Date.now());
       }
+      if(request.method==='GET'&&url.pathname==='/reader/'&&reader.ok){const owner=await workspaceOwner(request,env)||'legacy-'+readCookie(request,cookieName).split('.')[1];return new HTMLRewriter().on('head',{element(head){head.prepend(readerScopeScript(owner),{html:true})}}).transform(reader);}
       return reader;
     }
 
@@ -112,7 +133,7 @@ function guestReader(response, milliseconds) {
     window.addEventListener('focus', checkTrial);
   })()</script>`;
   return new HTMLRewriter()
-    .on('head', { element(head) { head.prepend(script, { html: true }); } })
+    .on('head', { element(head) { head.prepend(readerScopeScript(null)+script, { html: true }); } })
     .on('body', { element(body) {
       body.prepend('<aside aria-label="Guest access" style="padding:0.65rem 1rem;background:#1f2937;color:#fff;font:1rem system-ui">Guest access · <span id="adigunbible-trial-clock">4:00</span> remaining · <a style="color:#f9d477" href="/register">Create account</a> · <a style="color:#f9d477" href="/sign-in">Sign in</a></aside>', { html: true });
     } })
@@ -125,9 +146,9 @@ async function authenticate(request, env, verify) {
       !env.BIBLE_ACTIVATION_SECRET || !env.AUTH_LIMITER) {
     return landing('register', 'Account service is temporarily unavailable.', 503);
   }
-  const rate = await env.AUTH_LIMITER.limit({ key: request.headers.get('CF-Connecting-IP') || 'unknown' });
-  if (!rate.success) return landing('register', 'Please wait before trying again.', 429);
 
+  const rate = await env.AUTH_LIMITER.limit({ key: request.headers.get('CF-Connecting-IP') || 'unknown' });
+  if (!rate.success) {const pending=await readChallenge(request,env);return landing(pending?.intent==='login'?'login':'register','Too many requests. The server has not supplied an exact retry time.',429,verify&&Boolean(pending));}
   let form;
   try {
     form = await request.formData();
@@ -156,10 +177,10 @@ async function authenticate(request, env, verify) {
         return landing('login', 'Check your AdigunBible email and password, or create an account first.', 401);
       }
       const response = await providerRequest(env, '/auth/v1/otp', { email, create_user: intent === 'register' });
-      if (response.status === 429) return landing(intent, 'Please wait before requesting another code.', 429);
+      if (response.status === 429) return providerRetry(landing(intent, 'The email service is temporarily limiting requests. Retry when eligible.', 429),response);
       if (!response.ok) return landing(intent, 'Could not send a code. Please try again.', 503);
       const challenge = await makeChallenge(env, email, passwordProof, intent);
-      return landing(intent, '', 200, true, namedCookie(challengeName, challenge, challengeSeconds));
+      return redirect(intent==='register'?'/register':'/sign-in',[namedCookie(challengeName, challenge, challengeSeconds)]);
     }
 
     const challenge = await readChallenge(request, env);
@@ -169,7 +190,7 @@ async function authenticate(request, env, verify) {
       return landing(intent, 'Enter the numeric code from your email.', 400, true);
     }
     const response = await providerRequest(env, '/auth/v1/verify', { email: challenge.email, token, type: 'email' });
-    if (response.status === 429) return landing(intent, 'Please wait before trying another code.', 429, true);
+    if (response.status === 429) return providerRetry(landing(intent, 'The email service is temporarily limiting verification. Keep this code step open.', 429, true),response);
     if (response.status >= 500) return landing(intent, 'Code verification is temporarily unavailable.', 503, true);
     if (!response.ok) return landing(intent, 'That code is incorrect or expired.', 401, true);
     const auth = await response.json();
@@ -191,7 +212,7 @@ async function authenticate(request, env, verify) {
     const ttl = Math.floor(Math.min(sessionSeconds, auth.expires_in));
     const payload = `${Math.floor(Date.now() / 1000) + ttl}.${crypto.randomUUID()}`;
     const signature = await crypto.subtle.sign('HMAC', await key(env), encoder.encode(payload));
-    return redirect('/reader/', [cookie(`${payload}.${hex(signature)}`, ttl), clearChallenge]);
+    return redirect('/reader/', [cookie(`${payload}.${hex(signature)}`, ttl), clearChallenge, await makeIdentityCookie(env,auth,ttl)]);
   } catch {
     return landing(intent, 'Account service is temporarily unavailable.', 503, verify);
   }
@@ -299,15 +320,25 @@ function landing(intent = 'register', message = '', status = 200, verify = false
   const headers = new Headers({
     'Content-Type': 'text/html; charset=utf-8',
     'Cache-Control': 'no-store',
-    'Content-Security-Policy': "default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'",
+    'Cloudflare-CDN-Cache-Control':'no-store',
+    'Content-Security-Policy': "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; form-action 'self'; base-uri 'none'; frame-ancestors 'self'",
     'X-Content-Type-Options': 'nosniff'
   });
   if (setCookie) headers.set('Set-Cookie', setCookie);
   const form = verify
-    ? `<form method="post" action="/verify-email"><label>Email code<input name="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6,10}" maxlength="10" required></label><button name="intent" value="${intent}">Verify code</button></form><p>Didn't get a code? <a href="${registration ? '/register' : '/sign-in'}">Request another</a></p>`
+    ? `<form method="post" action="/verify-email"><label>Email code<input name="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6,10}" maxlength="10" required></label><button name="intent" value="${intent}">Verify code</button></form><p>Didn't get a code? <a href="${registration ? '/register?fresh=1' : '/sign-in?fresh=1'}">Request another</a></p>`
     : `<form method="post" action="/session"><label>Email<input type="email" name="email" required autocomplete="email" maxlength="254"></label><label>AdigunBible password<input type="password" name="password" minlength="12" maxlength="256" autocomplete="${registration ? 'new-password' : 'current-password'}" required></label><button name="intent" value="${intent}">${action}</button></form><p>${help}</p>`;
   const instruction = verify ? 'Enter the one-time code from your email.' : registration ? 'Choose a separate password for AdigunBible. We’ll email you a code to activate your account.' : 'Enter your AdigunBible password. We’ll then email you a fresh sign-in code.';
   return new Response(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AdigunBible</title>
-<style>body{margin:0;background:#111827;color:#f8fafc;font:1rem system-ui}main{max-width:35rem;margin:auto;padding:clamp(2rem,7vw,6rem) 1.25rem}h1{color:#f9d477;font-size:clamp(2.7rem,8vw,4.5rem);margin:0}p{line-height:1.65}form{display:grid;gap:.8rem;margin-top:2rem}input,button{font:inherit;padding:.7rem;border-radius:.4rem}button{background:#f9d477;color:#111827;border:0;cursor:pointer}label{display:grid;gap:.35rem}a{color:#f9d477}</style></head>
-<body><main><h1>AdigunBible</h1><p>Explore Scripture in an interactive, multilingual reader from HB Evangelist.</p><h2>${action}</h2><p>${instruction}</p>${message ? `<p role="status">${message}</p>` : ''}${form}${offerGuest ? '<form method="post" action="/try"><button>Try the reader for four minutes</button></form>' : ''}</main></body></html>`, { status, headers });
+${BRAND_CONTROL_HEAD}<style>${BRAND_CSS}body{margin:0;background:#111827;color:#f8fafc;font:1rem system-ui}main{box-sizing:border-box;width:min(420px,calc(100% - 24px));margin:24px auto;padding:24px;border:1px solid #354354;border-radius:20px;background:#102034}h1{color:#f9d477;font-size:1.15rem;margin:0}body.hb-account-embedded>header,body.hb-account-embedded>footer,body.hb-account-embedded>.hb-interface-controls{display:none}body.hb-account-embedded .hb-account-close{display:none}body.hb-account-embedded main{width:100%;margin:0;border:0;border-radius:0}main>a.hb-account-close{display:block;text-align:right}html[data-hb-theme=light] main{background:#fff;color:#142033}html[data-hb-theme=light] main h1,html[data-hb-theme=light] main a{color:#775500}input{min-width:0;width:100%;box-sizing:border-box}p{line-height:1.65}form{display:grid;gap:.8rem;margin-top:2rem}input,button{font:inherit;padding:.7rem;border-radius:.4rem}button{background:#f9d477;color:#111827;border:0;cursor:pointer}label{display:grid;gap:.35rem}a{color:#f9d477}</style></head>
+<body>${BRAND_HEADER}<main><a class="hb-account-close" href="/">Close ×</a><h1>AdigunBible · Account</h1><h2>${action}</h2><p>${instruction}</p>${message ? `<p role="status">${message}</p>` : ''}${form}${offerGuest ? '<form method="post" action="/try"><button>Try the reader for four minutes</button></form>' : ''}</main>${BRAND_FOOTER}</body></html>`, { status, headers });
 }
+
+function publicUIResponse(response){const headers=new Headers(response.headers);headers.set('Cache-Control','no-store');headers.set('Cloudflare-CDN-Cache-Control','no-store');return new Response(response.body,{status:response.status,statusText:response.statusText,headers});}
+
+function guestStudioEntry(){
+ const body='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Open AdigunBible Studio</title>'+BRAND_CONTROL_HEAD+'<style>'+BRAND_CSS+'body{margin:0;min-height:100dvh;display:grid;grid-template-rows:auto 1fr auto;background:#0b1420;color:#eef7fa;font:16px/1.6 system-ui}main{align-self:center;justify-self:center;max-width:38rem;padding:24px}button{padding:12px 18px;font:inherit;border:1px solid #35d4e5;border-radius:8px;background:#102234;color:#eef7fa}</style></head><body>'+BRAND_HEADER+'<main><h1>Opening your reading Studio</h1><p>Your four-minute guest session begins when the Studio opens. Sign in or create an account to continue afterwards.</p><form id="studio-entry" method="post" action="/try"><button type="submit">Open reading Studio</button></form></main>'+BRAND_FOOTER+'<script>document.getElementById("studio-entry").requestSubmit();</script></body></html>';
+ return new Response(body,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store','Cloudflare-CDN-Cache-Control':'no-store'}});
+}
+
+function providerRetry(response,upstream){const value=upstream.headers.get('Retry-After');const headers=new Headers(response.headers);if(value&&(/^[0-9]{1,6}$/.test(value)||Number.isFinite(Date.parse(value))))headers.set('Retry-After',value);return new Response(response.body,{status:response.status,headers})}

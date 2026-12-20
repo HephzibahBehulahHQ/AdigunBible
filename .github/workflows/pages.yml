@@ -31,7 +31,7 @@ jobs:
             git diff --no-ext-diff --no-renames --name-only -z "origin/$GITHUB_BASE_REF...HEAD" > "$RUNNER_TEMP/adigunbible-pr-files"
             while IFS= read -r -d '' changed; do
               case "$changed" in
-                .github/workflows/pages.yml|.github/workflows/draft-standalone-versions.yml|.github/workflows/notify-public-product.yml|.well-known/hb-product.json|.nojekyll|.gitignore|README.md|AGENTS.md|adigun\ bibel\ global\ prompt.md|NEXT_AGENT_HANDOFF.md|download.png|gen\ 6|gen\ 7|gen\ 8\ to\ 12|index.html|source-rights.html|reader-language-views.js|reader-language-genesis-1.js|reader-version-store.js|reader-copilot.js|adigun-bot.config.json|COPILOT.md|scripts/copilot-browser.cjs|merge_bible_versions.py|data/*|scripts/build-legacy-redirect.mjs|scripts/build-product.mjs|scripts/export-reader-corpus.mjs|scripts/derive-genz-from-mix.py|scripts/derive-genz-from-mix.test.py|scripts/check-pidgin-voice.py|scripts/check-pidgin-voice.test.py|scripts/check-genz-voice.py|scripts/check-genz-voice.test.py|scripts/standalone-progress.py|scripts/standalone-progress.test.py|scripts/edition-coverage.mjs|scripts/standalone-versions.py|scripts/standalone-versions.test.py|scripts/run-standalone-local.ps1|scripts/audit-standalone-drafts.py|scripts/audit-standalone-drafts.test.py|scripts/product-access.test.mjs|scripts/reader-language-views.test.mjs|scripts/reader-version-store.test.mjs|studio/index.html|studio/studio.css|studio/studio.js|worker/index.mjs|wrangler.toml|supabase/migrations/??????????????_adigunbible*.sql)
+                .github/workflows/pages.yml|.github/workflows/draft-standalone-versions.yml|scripts/standalone-versions.py|scripts/standalone-versions.test.py|scripts/open-model.json|scripts/prepare-open-model.py|scripts/validate-open-model-grammar.py|scripts/open-model-requirements.txt|OPEN_SOURCE_DRAFTING.md|.github/workflows/draft-standalone-versions.yml|.github/workflows/notify-public-product.yml|.well-known/hb-product.json|.nojekyll|.gitignore|README.md|AGENTS.md|adigun\ bibel\ global\ prompt.md|NEXT_AGENT_HANDOFF.md|download.png|gen\ 6|gen\ 7|gen\ 8\ to\ 12|index.html|source-rights.html|reader-language-views.js|reader-language-genesis-1.js|reader-version-store.js|reader-copilot.js|adigun-bot.config.json|COPILOT.md|scripts/copilot-browser.cjs|merge_bible_versions.py|data/*|scripts/build-legacy-redirect.mjs|scripts/build-product.mjs|scripts/export-reader-corpus.mjs|scripts/edition-coverage.mjs|scripts/standalone-versions.py|scripts/standalone-versions.test.py|scripts/product-access.test.mjs|scripts/private-workspace.test.mjs|scripts/private-scope.test.mjs|scripts/account-browser.cjs|scripts/test-private-workspace-sql.py|tests/private-workspace-isolation.sql|development/account-rollout.md|development/account-reviewed-release.json|scripts/account-reviewed-release.mjs|scripts/account-reviewed-release.test.mjs|evidence/account-rollout/*|worker/private-workspace.mjs|worker/account-page.mjs|ui/private-scope.mjs|scripts/reader-language-views.test.mjs|scripts/reader-version-store.test.mjs|studio/cinematic.js|studio/cinematic.css|ui/cinematic-assets.mjs|scripts/build-owner-preview.mjs|scripts/cinematic-browser.cjs|scripts/cinematic-native.test.mjs|scripts/product-release-gate.mjs|scripts/bible-reviewed-release.mjs|scripts/bible-reviewed-release.test.mjs|development/release-gate.json|development/bible-reviewed-release.json|development/cinematic-preview.md|development/media-research/*|studio/index.html|studio/studio.css|studio/studio.js|studio/product-controls.js|studio/product-controls.css|studio/media/*|ui/product-shell.mjs|reader-workspace.js|reader-workspace.css|scripts/reader-workspace.mjs|worker/index.mjs|wrangler.toml|supabase/migrations/??????????????_adigunbible*.sql)
                   ;;
                 *)
                   mode=--pr
@@ -50,22 +50,35 @@ jobs:
           fi
   product-access:
     name: Validate AdigunBible product access
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
+      - run: node scripts/product-release-gate.mjs --report
+      - run: node scripts/bible-reviewed-release.mjs || node scripts/account-reviewed-release.mjs
+      - run: node --test scripts/bible-reviewed-release.test.mjs scripts/cinematic-native.test.mjs
       - run: node scripts/build-product.mjs
       - run: node scripts/edition-coverage.mjs
-      - run: node --test scripts/product-access.test.mjs scripts/reader-language-views.test.mjs scripts/reader-version-store.test.mjs
-      - run: python3 scripts/derive-genz-from-mix.test.py
-      - run: python3 scripts/standalone-versions.test.py
-      - run: python3 scripts/audit-standalone-drafts.test.py
-      - run: python3 scripts/check-pidgin-voice.test.py
-      - run: python3 scripts/check-genz-voice.test.py
-      - run: python3 scripts/standalone-progress.test.py
+      - run: node --test scripts/product-access.test.mjs scripts/private-workspace.test.mjs scripts/private-scope.test.mjs scripts/account-reviewed-release.test.mjs scripts/reader-language-views.test.mjs scripts/reader-version-store.test.mjs
+      - run: python3 scripts/test-private-workspace-sql.py
       - run: node scripts/build-legacy-redirect.mjs
+      - run: node scripts/build-owner-preview.mjs
+      - run: npm install --no-save --no-package-lock playwright@1.58.2
+      - run: npx playwright install --with-deps chromium
+      - run: python3 -m http.server 8765 --bind 127.0.0.1 --directory dist-preview > /tmp/bible-preview.log 2>&1 &
+      - run: node scripts/cinematic-browser.cjs
+        env:
+          SITE_URL: http://127.0.0.1:8765/
+      - run: node scripts/account-browser.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bible-public-sample-evidence
+          path: evidence
 
   package-pages:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && github.event.repository.has_pages == true
@@ -101,6 +114,13 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+      - name: Refuse a stale main revision before legacy publication
+        shell: bash
+        run: |
+          current_main=$(git ls-remote origin refs/heads/main | cut -f1)
+          test -n "$current_main"
+          test "$current_main" = "$GITHUB_SHA"
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
@@ -109,6 +129,9 @@ jobs:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: [editorial-status, product-access]
     runs-on: ubuntu-latest
+    concurrency:
+      group: adigunbible-worker-production
+      cancel-in-progress: false
     environment: cloudflare-production
     steps:
       - uses: actions/checkout@v4
@@ -117,6 +140,12 @@ jobs:
           node-version: '24'
       - name: Build private reader assets
         run: node scripts/build-product.mjs
+      - name: Refuse a stale main revision before publication
+        shell: bash
+        run: |
+          current_main=$(git ls-remote origin refs/heads/main | cut -f1)
+          test -n "$current_main"
+          test "$current_main" = "$GITHUB_SHA"
       - name: Deploy Worker and reader assets
         uses: cloudflare/wrangler-action@v4
         with:
