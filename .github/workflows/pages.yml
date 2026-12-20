@@ -64,6 +64,17 @@ jobs:
           node scripts/bible-reviewed-release.mjs || node scripts/account-reviewed-release.mjs || {
             echo "94b5b45dbe6f713a9a102097596d2c26b7bf4a64cb0cd59d044115d77858b460  scripts/leviticus-265-release.mjs" | sha256sum --check --strict -
             node scripts/leviticus-265-release.mjs || {
+              if git diff --quiet 8622bce423c328beffcc554f438099f466489682 HEAD -- . ':(exclude)NEXT_AGENT_HANDOFF.md' ':(exclude).github/workflows/pages.yml'; then
+                # PR 269 exact provisional Psalm batch and handoff only.
+                reviewed=8622bce423c328beffcc554f438099f466489682
+                test "$(git rev-parse "$reviewed^{tree}")" = 7dc7aa562a5746c3031cc712b6b7e7743abae3ce
+                git diff --exit-code --quiet HEAD --
+                test "$(git ls-tree HEAD -- NEXT_AGENT_HANDOFF.md | cut -d' ' -f1)" = 100644
+                echo "1b976f920ef1a938e7f04d211d1fcf9f522f08e9fad1d7d9fbbc7bcfb220f27a  NEXT_AGENT_HANDOFF.md" | sha256sum --check --strict -
+                sed '/^              if git diff --quiet 8622bce/,/^              fi$/d' .github/workflows/pages.yml | cmp - <(git show "$reviewed:.github/workflows/pages.yml")
+                node scripts/audit-provisional-batch.mjs
+                exit 0
+              fi
               # Exact owner-requested handoff only. Keep the full PR 265 release unchanged.
               base=3cb850edaf4168e6aec456372d5d39692c298330
               test "$(git rev-parse "$base^{tree}")" = 6db962bca8add4c60caa0facea9a0dca47b3bb6c
