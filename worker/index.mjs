@@ -1,6 +1,6 @@
 import {accountPage} from './account-page.mjs';
 import {readerScopeScript} from '../ui/private-scope.mjs';
-import {makeIdentityCookie,clearIdentityCookie,privateWorkspace,workspaceOwner} from './private-workspace.mjs';
+import {makeIdentityCookie,clearIdentityCookie,privateWorkspace,workspaceOwner,revokeWorkspaceSession} from './private-workspace.mjs';
 import {publicCinemaAssets} from '../ui/cinematic-assets.mjs';
 import {BRAND_HEADER,BRAND_FOOTER,BRAND_CSS,BRAND_CONTROL_HEAD} from '../ui/product-shell.mjs';
 const cookieName = '__Host-adigunbible-password-session';
@@ -45,7 +45,8 @@ export default {
         return landing('register', expired ? 'Your four-minute trial ended. Create an account or sign in to continue.' : '', 200, false, undefined, !expired);
       }
       if(url.pathname==='/account'){if(await hasSession(request,env)&&await workspaceOwner(request,env))return accountPage();const pending=await readChallenge(request,env);return landing(pending?.intent||'login',pending?'Your existing email-code step is still open.':'',200,Boolean(pending));}
-      if (url.pathname === '/sign-in') {const pending=await readChallenge(request,env);return landing('login',pending?.intent==='login'&&!url.searchParams.has('fresh')?'Your existing email-code step is still open.':'',200,pending?.intent==='login'&&!url.searchParams.has('fresh'));}
+      if(url.pathname==='/reset-password'){const pending=await readChallenge(request,env);return landing('reset',pending?.intent==='reset'&&!url.searchParams.has('fresh')?'Your existing email-code step is still open.':'',200,pending?.intent==='reset'&&!url.searchParams.has('fresh'));}
+      if (url.pathname === '/sign-in') {const pending=await readChallenge(request,env);return landing('login',pending?.intent==='login'&&!url.searchParams.has('fresh')?'Your existing email-code step is still open.':url.searchParams.get('recovered')==='1'?'Password reset. Sign in with your new product password and a fresh email code.':'',200,pending?.intent==='login'&&!url.searchParams.has('fresh'));}
     }
 
     if (url.pathname === '/try' && request.method === 'POST') {
@@ -67,7 +68,8 @@ export default {
 
     if (url.pathname === '/sign-out' && request.method === 'POST') {
       if (request.headers.get('Origin') !== url.origin) return new Response(null, { status: 403 });
-      return redirect('/#signed-out', [cookie('', 0), namedCookie(challengeName, '', 0), clearIdentityCookie()]);
+      const revoked=await revokeWorkspaceSession(request,env);
+      return redirect(revoked?'/#signed-out':'/?remote-signout=pending#signed-out', [cookie('', 0), namedCookie(challengeName, '', 0), clearIdentityCookie()]);
     }
 
     if (
@@ -156,7 +158,7 @@ async function authenticate(request, env, verify) {
     return landing('register', 'Invalid account form.', 400);
   }
   const intent = form.get('intent');
-  if (!['login', 'register'].includes(intent)) return landing('register', 'Invalid account form.', 400);
+  if (!['login', 'register','reset'].includes(intent)) return landing('register', 'Invalid account form.', 400);
 
   try {
     if (!verify) {
@@ -180,7 +182,7 @@ async function authenticate(request, env, verify) {
       if (response.status === 429) return providerRetry(landing(intent, 'The email service is temporarily limiting requests. Retry when eligible.', 429),response);
       if (!response.ok) return landing(intent, 'Could not send a code. Please try again.', 503);
       const challenge = await makeChallenge(env, email, passwordProof, intent);
-      return redirect(intent==='register'?'/register':'/sign-in',[namedCookie(challengeName, challenge, challengeSeconds)]);
+      return redirect(intent==='register'?'/register':intent==='reset'?'/reset-password':'/sign-in',[namedCookie(challengeName, challenge, challengeSeconds)]);
     }
 
     const challenge = await readChallenge(request, env);
@@ -206,9 +208,14 @@ async function authenticate(request, env, verify) {
       if (!account) return landing('login', 'This email could not be activated. If you already registered, sign in.', 409, false, clearChallenge);
       return landing('login', 'Your AdigunBible account is active. Sign in with your AdigunBible password.', 200, false, clearChallenge);
     }
+    if(intent==='reset'){
+      if(!await bibleAccount(env,'reset_password_account',credentials,auth.access_token))return landing('reset','Password could not be reset. Request a fresh recovery code.',409,false,clearChallenge);
+      return redirect('/sign-in?recovered=1#signed-out',[clearChallenge,cookie('',0),clearIdentityCookie()]);
+    }
     if (!await bibleAccount(env, 'password_sign_in', credentials)) {
       return landing('login', 'Check your AdigunBible email and password.', 401, false, clearChallenge);
     }
+    if(env.PRIVATE_PROJECTS_ENABLED==='true'&&env.PRODUCT_ACCOUNT_PREFIX==='adigunbible'&&!await bibleAccount(env,'create_workspace_session',credentials,auth.access_token))return landing('login','Verified product session could not be established. Request a fresh sign-in code.',503,false,clearChallenge);
     const ttl = Math.floor(Math.min(sessionSeconds, auth.expires_in));
     const payload = `${Math.floor(Date.now() / 1000) + ttl}.${crypto.randomUUID()}`;
     const signature = await crypto.subtle.sign('HMAC', await key(env), encoder.encode(payload));
@@ -312,11 +319,11 @@ function redirect(location, sessionCookies = []) {
 }
 
 function landing(intent = 'register', message = '', status = 200, verify = false, setCookie, offerGuest = false) {
-  const registration = intent === 'register';
-  const action = registration ? 'Create account' : 'Sign in';
+  const registration = intent === 'register',recovery=intent==='reset';
+  const action = registration ? 'Create account' : recovery?'Reset password':'Sign in';
   const help = registration
     ? 'Already have an account? <a href="/sign-in">Sign in</a>'
-    : 'New to AdigunBible? <a href="/register">Create account</a>';
+    : recovery?'Remembered your password? <a href="/sign-in">Sign in</a>':'New to AdigunBible? <a href="/register">Create account</a> · <a href="/reset-password">Reset password</a>';
   const headers = new Headers({
     'Content-Type': 'text/html; charset=utf-8',
     'Cache-Control': 'no-store',
@@ -326,9 +333,9 @@ function landing(intent = 'register', message = '', status = 200, verify = false
   });
   if (setCookie) headers.set('Set-Cookie', setCookie);
   const form = verify
-    ? `<form method="post" action="/verify-email"><label>Email code<input name="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6,10}" maxlength="10" required></label><button name="intent" value="${intent}">Verify code</button></form><p>Didn't get a code? <a href="${registration ? '/register?fresh=1' : '/sign-in?fresh=1'}">Request another</a></p>`
-    : `<form method="post" action="/session"><label>Email<input type="email" name="email" required autocomplete="email" maxlength="254"></label><label>AdigunBible password<input type="password" name="password" minlength="12" maxlength="256" autocomplete="${registration ? 'new-password' : 'current-password'}" required></label><button name="intent" value="${intent}">${action}</button></form><p>${help}</p>`;
-  const instruction = verify ? 'Enter the one-time code from your email.' : registration ? 'Choose a separate password for AdigunBible. We’ll email you a code to activate your account.' : 'Enter your AdigunBible password. We’ll then email you a fresh sign-in code.';
+    ? `<form method="post" action="/verify-email"><label>Email code<input name="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6,10}" maxlength="10" required></label><button name="intent" value="${intent}">Verify code</button></form><p>Didn't get a code? <a href="${registration ? '/register?fresh=1' : recovery?'/reset-password?fresh=1':'/sign-in?fresh=1'}">Request another</a></p>`
+    : `<form method="post" action="/session"><label>Email<input type="email" name="email" required autocomplete="email" maxlength="254"></label><label>AdigunBible password<input type="password" name="password" minlength="12" maxlength="256" autocomplete="${registration||recovery ? 'new-password' : 'current-password'}" required></label><button name="intent" value="${intent}">${action}</button></form><p>${help}</p>`;
+  const instruction = verify ? 'Enter the one-time code from your email.' : registration ? 'Choose a separate password for AdigunBible. We’ll email you a code to activate your account.' : recovery?'Choose a new AdigunBible password. Verify a fresh email code before it changes.':'Enter your AdigunBible password. We’ll then email you a fresh sign-in code.';
   return new Response(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AdigunBible</title>
 ${BRAND_CONTROL_HEAD}<style>${BRAND_CSS}body{margin:0;background:#111827;color:#f8fafc;font:1rem system-ui}main{box-sizing:border-box;width:min(420px,calc(100% - 24px));margin:24px auto;padding:24px;border:1px solid #354354;border-radius:20px;background:#102034}h1{color:#f9d477;font-size:1.15rem;margin:0}body.hb-account-embedded>header,body.hb-account-embedded>footer,body.hb-account-embedded>.hb-interface-controls{display:none}body.hb-account-embedded .hb-account-close{display:none}body.hb-account-embedded main{width:100%;margin:0;border:0;border-radius:0}main>a.hb-account-close{display:block;text-align:right}html[data-hb-theme=light] main{background:#fff;color:#142033}html[data-hb-theme=light] main h1,html[data-hb-theme=light] main a{color:#775500}input{min-width:0;width:100%;box-sizing:border-box}p{line-height:1.65}form{display:grid;gap:.8rem;margin-top:2rem}input,button{font:inherit;padding:.7rem;border-radius:.4rem}button{background:#f9d477;color:#111827;border:0;cursor:pointer}label{display:grid;gap:.35rem}a{color:#f9d477}</style></head>
 <body>${BRAND_HEADER}<main><a class="hb-account-close" href="/">Close ×</a><h1>AdigunBible · Account</h1><h2>${action}</h2><p>${instruction}</p>${message ? `<p role="status">${message}</p>` : ''}${form}${offerGuest ? '<form method="post" action="/try"><button>Try the reader for four minutes</button></form>' : ''}</main>${BRAND_FOOTER}</body></html>`, { status, headers });

@@ -11,9 +11,11 @@ try:
   if subprocess.run(base+['exec',name,'pg_isready','-U','postgres'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0:break
   time.sleep(0.5)
  else:raise RuntimeError('PostgreSQL readiness timeout')
- for folder in ['supabase/migrations','tests']:
+ for folder in ['supabase/migrations','supabase/deploy','tests']:
   run(['exec',name,'mkdir','-p','/work/'+folder])
- for p in ['supabase/migrations/20261122143812_adigunbible_accounts.sql','supabase/migrations/20261220093000_adigunbible_private_workspace.sql','tests/private-workspace-isolation.sql']:
+ for p in ['supabase/migrations/20261122143812_adigunbible_accounts.sql','supabase/migrations/20261220093000_adigunbible_private_workspace.sql','supabase/migrations/20261122144610_adigunbible_otp_activation.sql','supabase/migrations/20261122145211_adigunbible_password.sql','supabase/migrations/20261220103000_adigunbible_verified_workspace_sessions.sql','supabase/migrations/20261220104000_adigunbible_password_recovery.sql','supabase/deploy/adigunbible-private-workspace-atomic.sql','tests/private-workspace-atomic.sql','tests/private-workspace-isolation.sql']:
   run(['cp',str(root/p),name+':/work/'+p])
  run(['exec',name,'psql','-U','postgres','-v','ON_ERROR_STOP=1','-f','/work/tests/private-workspace-isolation.sql'])
+ run(['exec',name,'createdb','-U','postgres','bible_atomic'])
+ run(['exec',name,'psql','-U','postgres','-d','bible_atomic','-v','ON_ERROR_STOP=1','-f','/work/tests/private-workspace-atomic.sql'])
 finally:run(['stop',name],stdout=subprocess.DEVNULL)
