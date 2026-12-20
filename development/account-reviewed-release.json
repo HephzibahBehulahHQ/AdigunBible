@@ -8,7 +8,7 @@
   "reviewedAt": null,
   "baseCommit": "595b96614cfd000af35e1c45577dbd6088d6ae9e",
   "fingerprintFormat": "git-blob-inventory-sha256-v1",
-  "sourceSHA256": "4ab9db2ff3ecbc5a909a1878190249f535f9e4f0b42501df92e68e0a11537e31",
+  "sourceSHA256": "61b644b00ad5ead88396d89201d2c8cd295cf5d86edf523f43b70fabe292df47",
   "files": [
     ".github/workflows/draft-standalone-versions.yml",
     ".github/workflows/notify-public-product.yml",

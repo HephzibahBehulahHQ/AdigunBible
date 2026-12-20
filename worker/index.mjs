@@ -147,6 +147,8 @@ async function authenticate(request, env, verify) {
     return landing('register', 'Account service is temporarily unavailable.', 503);
   }
 
+  const rate = await env.AUTH_LIMITER.limit({ key: request.headers.get('CF-Connecting-IP') || 'unknown' });
+  if (!rate.success) {const pending=await readChallenge(request,env);return landing(pending?.intent==='login'?'login':'register','Too many requests. The server has not supplied an exact retry time.',429,verify&&Boolean(pending));}
   let form;
   try {
     form = await request.formData();
@@ -155,8 +157,6 @@ async function authenticate(request, env, verify) {
   }
   const intent = form.get('intent');
   if (!['login', 'register'].includes(intent)) return landing('register', 'Invalid account form.', 400);
-  const rate = await env.AUTH_LIMITER.limit({ key: request.headers.get('CF-Connecting-IP') || 'unknown' });
-  if (!rate.success) return landing(intent, 'Too many requests. The server has not supplied an exact retry time.', 429, verify&&Boolean(await readChallenge(request,env)));
 
   try {
     if (!verify) {
