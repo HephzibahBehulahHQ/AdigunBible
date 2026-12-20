@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 22,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "b63a29615dd7a384a5874be6c41d18138eab106ae1ebcc5326d2e71e74d260cb",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Check ritual status in 2–9, household eligibility, slavery and restitution in 10–16. Verify who is sanctified in 16.",
+    "Check vow and freewill distinctions, physical terms in 22–25 including the scope of injuries in 24, seven days with mother, and same-day rules in 28–30.",
+    "Independent meaning, native voice, emoji context and full visual review pending."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Na✨ dis✨ message✨ di✨ LORD🙏 give✨ Moses✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Tell✨ Aaron✨ and✨ im✨ sons🫶 say✨ make✨ dem✨ know✨ when✨ dem✨ go✨ stay✨ away✨ from✨ di✨ holy🕊️ gifts✨ wey✨ Israel✨ people✨ set✨ apart✨ for✨ me✨. Make✨ dem✨ no✨ use✨ di✨ way✨ dem✨ handle✨ those✨ gifts✨ take✨ disgrace✨ my✨ holy🕊️ name✨. Na✨ me✨ be✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Tell✨ dem✨ say✨, For✨ every💯 generation✨, if✨ any✨ of✨ una✨ descendants✨ still✨ dey✨ unclean✨ for✨ worship🙏 come✨ near✨ di✨ holy🕊️ gifts✨ wey✨ Israel✨ people✨ set✨ apart✨ for✨ di✨ LORD🙏, dem✨ go✨ cut✨ dat✨ person✨ comot✨ from✨ my✨ presence✨. Na✨ me✨ be✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "If✨ any✨ man✨ from✨ Aaron✨ family🫶 get✨ leprosy✨ or✨ discharge✨ wey✨ dey✨ flow✨ from✨ im✨ body✨, make✨ e✨ no✨ chop✨ di✨ holy🕊️ food✨ till✨ e✨ don✨ clean✨. E✨ get✨ person✨ wey✨ touch✨ wetin✨ don✨ become✨ unclean✨ because✨ e✨ touch✨ dead✨ body✨, or✨ wey✨ touch✨ man✨ wey✨ semen✨ don✨ come✨ out✨ from✨ im✨ body✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Na✨ so✨ e✨ still✨ be✨ for✨ anybody✨ wey✨ touch✨ crawling✨ animal✨ wey✨ fit✨ make✨ am✨ unclean✨, or✨ person✨ wey✨ fit✨ make✨ am✨ unclean✨ for✨ worship🙏, no✨ matter✨ di✨ kind✨ of✨ uncleanness✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Anybody✨ wey✨ touch✨ any✨ of✨ dem✨ go✨ dey✨ unclean✨ till✨ evening✨. E✨ must✨ use✨ water🌍 wash✨ im✨ body✨ before✨ e✨ fit✨ chop✨ di✨ holy🕊️ food✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Once✨ sun🔥 don✨ set✨, e✨ go✨ dey✨ clean✨. Then✨ e✨ fit✨ chop✨ di✨ holy🕊️ things✨, because✨ na✨ im✨ food✨ be✨ dat✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Make✨ e✨ no✨ use✨ animal✨ wey✨ die😭 by✨ imself✨ or✨ animal✨ wey✨ wild✨ animals✨ tear✨ to✨ pieces✨ take✨ make✨ imself✨ unclean✨ by✨ eating✨ am✨. Na✨ me✨ be✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Make✨ di✨ priests🙏 follow✨ wetin✨ I✨ command✨ dem✨. If✨ dem✨ take✨ wetin✨ holy🕊️ play✨, dem✨ go✨ carry✨ di✨ blame✨ for✨ dat✨ sin😭 and✨ die😭 because✨ of✨ am✨. Na✨ me✨ be✨ di✨ LORD🙏 wey✨ dey✨ make✨ dem✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Make✨ outsider✨ no✨ chop✨ di✨ holy🕊️ food✨. Even✨ person✨ wey✨ come✨ stay✨ with✨ di✨ priest🙏 or✨ person✨ wey✨ di✨ priest🙏 hire✨ to✨ work✨ for✨ am✨ no✨ fit✨ chop✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "But✨ person✨ wey✨ di✨ priest🙏 use✨ im✨ own✨ money✨ buy✨ fit✨ chop✨ am✨. Person✨ wey✨ dem✨ born🫶 for✨ di✨ priest🙏 house✨ fit✨ chop✨ am✨ too✨. Both✨ of✨ dem✨ fit✨ share✨ im✨ food✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "If✨ priest🙏 daughter🫶 marry✨ man✨ wey✨ no✨ be✨ priest🙏, she✨ no✨ fit✨ chop✨ from✨ di✨ holy🕊️ gifts✨ wey✨ di✨ people✨ bring✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "But✨ if✨ her✨ husband🫶 die😭 or✨ dem✨ divorce✨, she✨ no✨ get✨ pikin🫶 and✨ she✨ come✨ back✨ stay✨ for✨ her✨ papa🫶 house✨ like✨ when✨ she✨ young✨, she✨ fit✨ chop✨ her✨ papa🫶 food✨ again✨. Outsider✨ still✨ no✨ fit✨ chop✨ am✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "If✨ person✨ chop✨ di✨ holy🕊️ food✨ by✨ mistake✨, make✨ e✨ replace✨ wetin✨ e✨ chop✨, add✨ one✨ fifth✨ of✨ dat✨ amount✨ join✨ am✨ and✨ give✨ everything💯 to✨ di✨ priest🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Make✨ di✨ priests🙏 no✨ take✨ di✨ holy🕊️ gifts✨ wey✨ Israel✨ people✨ dey✨ offer✨ di✨ LORD🙏 play✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Make✨ dem✨ no✨ let✨ di✨ people✨ carry✨ guilt✨ because✨ dem✨ chop✨ holy🕊️ food✨ wey✨ dem✨ no✨ suppose✨ chop✨. Na✨ me✨ be✨ di✨ LORD🙏 wey✨ dey✨ make✨ dem✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Di✨ LORD🙏 come✨ tell✨ Moses✨ again✨ say✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Give✨ Aaron✨, im✨ sons🫶 and✨ all✨ Israel✨ people✨ dis✨ message✨. Whether✨ na✨ Israel✨ person✨ or✨ stranger✨ wey✨ dey✨ stay✨ for✨ Israel✨, anybody✨ wey✨ wan✨ bring✨ burnt🔥 offering✨ come✨ meet✨ di✨ LORD🙏 fit✨ do✨ am✨ to✨ fulfil✨ im✨ vow✨ or✨ because✨ e✨ wan✨ give✨ am✨ from✨ im✨ mind✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Make✨ una✨ give✨ am✨ from✨ una✨ mind✨. Choose✨ male✨ animal✨ wey✨ no✨ get✨ defect✨ from✨ una✨ cattle✨, sheep✨ or✨ goats✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "Make✨ una✨ no✨ offer✨ animal✨ wey✨ get✨ defect✨. Dem✨ no✨ go✨ accept✨ am✨ for✨ una✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "If✨ person✨ wan✨ use✨ cow✨ or✨ sheep✨ give✨ di✨ LORD🙏 peace🕊️ offering✨ to✨ fulfil✨ im✨ vow✨ or✨ because✨ e✨ wan✨ give✨ am✨ from✨ im✨ mind✨, di✨ animal✨ must✨ dey✨ sound✨ before✨ dem✨ go✨ accept✨ am✨. Make✨ e✨ no✨ get✨ any✨ defect✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "No✨ bring✨ animal✨ wey✨ blind✨, wey✨ bone✨ break✨, wey✨ get✨ injury✨, lump✨, scurvy✨ or✨ scabs✨ come✨ meet✨ di✨ LORD🙏. No✨ put✨ any✨ of✨ dem✨ for✨ altar🙏 as✨ offering✨ wey✨ una✨ dey✨ use✨ fire🔥 give✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "But✨ if✨ young✨ bull✨ or✨ lamb✨ get✨ extra✨ part✨ for✨ im✨ body✨ or✨ one✨ part✨ dey✨ miss✨, you✨ fit✨ give✨ am✨ as✨ offering✨ from✨ your✨ mind✨. Dem✨ no✨ go✨ accept✨ am✨ to✨ fulfil✨ vow✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "No✨ give✨ di✨ LORD🙏 animal✨ wey✨ get✨ bruise✨, wey✨ dem✨ crush✨, break✨ or✨ cut✨. No✨ make✨ dat✨ kind✨ offering✨ anywhere✨ for✨ una✨ land🌍.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Even✨ if✨ na✨ stranger✨ give✨ una✨ those✨ animals✨, no✨ offer✨ any✨ of✨ dem✨ as✨ food✨ for✨ una✨ God🙏. Their✨ body✨ don✨ damage✨ and✨ dem✨ get✨ defect✨. Dem✨ no✨ go✨ accept✨ dem✨ for✨ una✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Di✨ LORD🙏 give✨ Moses✨ another✨ message✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "When✨ cow✨, sheep✨ or✨ goat✨ born🫶, make✨ di✨ young✨ one✨ stay✨ with✨ im✨ mama✨ for✨ seven✨ days✨. From✨ di✨ eighth✨ day✨ go✨, dem✨ fit✨ accept✨ am✨ as✨ offering✨ wey✨ una✨ dey✨ use✨ fire🔥 give✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Make✨ una✨ no✨ kill😭 cow✨ and✨ im✨ calf✨ di✨ same✨ day✨. Na✨ so✨ e✨ still✨ be✨ for✨ female✨ sheep✨ and✨ im✨ lamb✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "When✨ una✨ wan✨ give✨ di✨ LORD🙏 thanksgiving✨ offering✨, make✨ una✨ give✨ am✨ from✨ una✨ mind✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Make✨ una✨ chop✨ everything💯 finish✨ dat✨ same✨ day✨. No✨ keep✨ any✨ part✨ reach✨ tomorrow✨. Na✨ me✨ be✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "So✨ make✨ una✨ hold✨ my✨ commands✨ well✨ and✨ do✨ wetin✨ I✨ tell✨ una✨. Na✨ me✨ be✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "Make✨ una✨ no✨ disgrace✨ my✨ holy🕊️ name✨. Make✨ Israel✨ people✨ honour✨ me✨ as✨ holy🕊️. Na✨ me✨ be✨ di✨ LORD🙏 wey✨ dey✨ make✨ una✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "Na✨ me✨ bring✨ una✨ comot✨ from✨ Egypt✨ make✨ I✨ be✨ una✨ God🙏. Na✨ me✨ be✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
