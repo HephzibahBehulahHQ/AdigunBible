@@ -26,7 +26,7 @@ test('all books ship as independent version files, with exact corpus coverage', 
   const report = JSON.parse(await readFile('data/version-coverage.json', 'utf8'));
   assert.equal(rows.length, 31102);
   assert.equal(report.base_chapters, 1189);
-  assert.deepEqual(report.coverage, { mix: 31102, yoruba: 30514, german: 31102, hebrew: 28014, pidgin: 3282, genz: 3282 });
+  assert.deepEqual(report.coverage, { mix: 31102, yoruba: 30514, german: 31102, hebrew: 28014, pidgin: 3403, genz: 3403 });
   assert.deepEqual(report.provisional_standalone.pidgin, { chapters: 108, verses: 3282 });
   assert.deepEqual(report.provisional_standalone.genz, { chapters: 108, verses: 3282 });
   assert.equal(report.mismatched_chapters.yoruba.length, 16);
@@ -65,6 +65,27 @@ test('provisional original modes load by book and retain the mixed fallback', as
   const missing = store.getVerse('NUM', 1, 1, 'mixed fallback');
   assert.equal(store.select(missing, 'pidgin'), 'mixed fallback');
   assert.equal(store.select(missing, 'genz'), 'mixed fallback');
+});
+
+test('owner-reviewed Leviticus 19–22 matches the standalone records in both views', async () => {
+  await store.loadBook('LEV');
+  const report = JSON.parse(await readFile('data/version-coverage.json', 'utf8'));
+  for (const [mode, code] of [['genz', 'en'], ['pidgin', 'pcm']]) {
+    assert.deepEqual(report.reviewed_standalone[mode], { chapters: 4, verses: 121 });
+    for (const [chapter, count] of [[19, 37], [20, 27], [21, 24], [22, 33]]) {
+      const draft = JSON.parse(await readFile(`data/standalone-drafts/${mode}/LEV/${chapter}.json`, 'utf8'));
+      assert.equal(draft.reviewStatus, 'approved');
+      assert.deepEqual(draft.reviewIssues, []);
+      assert.deepEqual(draft.reviewChecks, { meaning: true, voice: true, emoji: true, completeness: true, rendering: true });
+      assert.equal(draft.verses.length, count);
+      assert.equal(store.availableCount('LEV', chapter, count, code), count);
+      for (const [index, verse] of draft.verses.entries()) {
+        assert.equal(verse.number, index + 1);
+        assert.equal(store.render('LEV', chapter, verse.number, 'fallback', [code]).plain, verse.text);
+        assert.ok(store.render('LEV', chapter, verse.number, 'fallback', ['pcm', 'en']).plain.includes(verse.text));
+      }
+    }
+  }
 });
 
 test('the AI Bible Gen Z edition is distinct and aligns by verse numbers', async () => {

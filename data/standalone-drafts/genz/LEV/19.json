@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 19,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "2e3a790188a003563257b0b308e635ba12b492f1a40e0a4697cff56ad8a7a71f",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "approved",
+  "emojiMethod": "automatic-context-lexicon-owner-reviewed",
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 gave✨ Moses✨ this✨ message✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Tell✨ the✨ whole💯 community✨ of✨ Israel✨ this✨. Be✨ holy🕊️, because✨ I✨, the✨ LORD🙏 your✨ God🙏, am✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Every💯 one✨ of✨ you✨, show✨ deep✨ respect✨ for✨ your✨ mother🫶 and✨ your✨ father🫶. Keep✨ my✨ Sabbaths✨. I✨ am✨ the✨ LORD🙏 your✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "Don't✨ turn✨ to✨ idols✨. Don't✨ melt✨ down✨ metal✨ and✨ cast✨ gods🙏 for✨ yourselves✨. I✨ am✨ the✨ LORD🙏 your✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "When✨ you✨ bring✨ the✨ LORD🙏 a✨ peace🕊️ offering✨, make✨ sure💯 it's✨ your✨ own✨ free✨ choice✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Eat✨ it✨ the✨ day✨ you✨ offer✨ it✨ and✨ the✨ day✨ after✨. Anything✨ still✨ left✨ on✨ day✨ three✨ goes✨ straight✨ into✨ the✨ fire🔥.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Even✨ a✨ bite✨ on✨ day✨ three✨ makes✨ it✨ offensive✨. That✨ offering✨ won't✨ be✨ accepted✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Anyone✨ who✨ eats✨ it✨ then✨ carries✨ the✨ guilt✨. They've✨ treated✨ what✨ the✨ LORD🙏 made✨ holy🕊️ like✨ it✨ meant✨ nothing✨. That✨ person✨ must✨ be✨ cut✨ off✨ from✨ their✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "When✨ it's✨ harvest✨ time✨ on✨ your✨ land🌍, don't✨ strip✨ your✨ field🌍 right✨ up✨ to✨ the✨ edges✨. Don't✨ double✨ back✨ for✨ what✨ you✨ missed✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Same✨ goes✨ for✨ your✨ vineyard✨. Don't✨ go✨ back✨ over✨ the✨ vines✨ or✨ pick✨ up✨ the✨ grapes✨ that✨ fell✨. Leave✨ those✨ for✨ people✨ in✨ need✨ and✨ foreigners✨. I✨ am✨ the✨ LORD🙏 your✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Don't✨ steal✨. Don't✨ pull✨ a✨ scam✨. Don't✨ lie✨ to✨ each✨ other✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Don't✨ use✨ my✨ name✨ to✨ swear✨ something's✨ true✨ when✨ you✨ know✨ it's✨ a✨ lie✨. Don't✨ drag✨ your✨ God's🙏 name✨ through✨ the✨ mud✨. I✨ am✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Don't✨ cheat✨ your✨ neighbor✨ or✨ rob✨ them✨. If✨ you✨ hired✨ someone✨, don't✨ hang✨ on✨ to✨ their✨ pay✨ overnight✨ and✨ leave✨ them✨ waiting✨ till✨ morning✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Don't✨ curse😭 someone✨ who's✨ deaf✨ or✨ leave✨ something✨ in✨ a✨ blind✨ person's✨ path✨ to✨ trip✨ them✨ up✨. Fear😭 your✨ God🙏. I✨ am✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Keep✨ your✨ rulings✨ fair✨. Don't✨ take✨ someone's✨ side✨ because✨ they're✨ poor✨ or✨ give✨ someone✨ a✨ pass✨ because✨ they're✨ powerful💯. Give✨ your✨ neighbor✨ a✨ fair✨ hearing✨ and✨ a✨ just✨ decision✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Don't✨ go✨ spreading✨ gossip✨ through✨ your✨ community✨. Don't✨ put✨ your✨ neighbor's✨ life✨ on✨ the✨ line✨. I✨ am✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Don't✨ let✨ hatred✨ for✨ your✨ brother🫶 take✨ root✨ inside✨ you✨. When✨ your✨ neighbor✨ does✨ wrong✨, call✨ it✨ out✨ directly✨. Don't✨ just✨ let✨ that✨ sin😭 slide✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Don't✨ get✨ even✨ or✨ keep✨ a✨ grudge✨ going✨ against✨ anyone✨ among✨ your✨ people✨. Love❤️ your✨ neighbor✨ the✨ way✨ you✨ love❤️ yourself✨. I✨ am✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "Stick✨ to✨ my✨ rules✨. Don't✨ crossbreed✨ your✨ livestock🌍 with✨ a✨ different✨ kind✨. Don't✨ mix✨ different✨ seeds👀 in✨ one✨ field🌍. Don't✨ wear✨ fabric✨ that✨ blends✨ linen✨ and✨ wool✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "If✨ a✨ man✨ has✨ sex✨ with✨ an✨ enslaved✨ woman✨ pledged✨ to✨ marry✨ another✨ man✨ and✨ nobody✨ has✨ bought✨ her✨ freedom✨ or✨ set✨ her✨ free✨, she✨ must✨ be✨ whipped✨. Neither✨ of✨ them✨ is✨ to✨ be✨ put✨ to✨ death😭, because✨ she✨ wasn't✨ free✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "He✨ must✨ bring✨ the✨ LORD🙏 a✨ ram✨ as✨ his✨ guilt✨ offering✨, right✨ to✨ the✨ entrance✨ of✨ the✨ tent✨ of✨ meeting✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "There✨ before✨ the✨ LORD🙏, the✨ priest🙏 must✨ use✨ that✨ ram✨ to✨ make✨ atonement✨ for✨ what✨ the✨ man✨ did✨. That✨ sin😭 will✨ be✨ forgiven✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "Once✨ you✨ enter✨ the✨ land🌍 and✨ plant✨ all✨ kinds✨ of✨ fruit✨ trees✨, count✨ their✨ fruit✨ as✨ uncircumcised✨. For✨ the✨ first✨ three✨ years✨ it's✨ off✨ limits✨. Don't✨ eat✨ any✨ of✨ it✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Year✨ four✨ is✨ different✨. The✨ entire✨ crop✨ is✨ holy🕊️, set✨ aside✨ to✨ praise✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Starting🔥 in✨ year✨ five✨, you✨ can✨ eat✨ the✨ fruit✨ so✨ that✨ the✨ trees✨ will✨ give✨ you✨ an✨ even✨ bigger✨ harvest✨. I✨ am✨ the✨ LORD🙏 your✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Don't✨ eat✨ anything✨ with✨ the✨ blood😭 still✨ in✨ it✨. Don't✨ cast✨ spells✨ or✨ look👀 for✨ lucky✨ times✨ by✨ reading✨ signs✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Don't✨ shave✨ the✨ edges✨ of✨ your✨ hair✨ into✨ a✨ circle✨ or✨ ruin✨ the✨ edges✨ of✨ your✨ beard✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 28,
+      "text": "Don't✨ cut✨ your✨ skin✨ to✨ mourn✨ the✨ dead✨ or✨ put✨ tattoo✨ marks✨ on✨ your✨ body✨. I✨ am✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 29,
+      "text": "Don't✨ put✨ your✨ daughter🫶 into✨ prostitution✨. Otherwise✨ prostitution✨ could✨ spread✨ across✨ the✨ land🌍 and✨ evil😭 could✨ fill✨ it✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 30,
+      "text": "Keep✨ my✨ Sabbaths✨ and✨ treat✨ my✨ sanctuary✨ with✨ deep✨ respect✨. I✨ am✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 31,
+      "text": "Don't✨ turn✨ to✨ mediums✨ or✨ go✨ looking👀 for✨ people✨ who✨ practice✨ sorcery✨. They'll✨ make✨ you✨ unclean✨. I✨ am✨ the✨ LORD🙏 your✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 32,
+      "text": "When✨ someone✨ gray-haired✨ comes✨ your✨ way✨, get✨ up✨. Show✨ older✨ people✨ respect✨ and✨ fear😭 your✨ God🙏. I✨ am✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 33,
+      "text": "When✨ someone✨ from✨ another✨ country🌍 comes✨ to✨ stay✨ in✨ your✨ land🌍, don't✨ make✨ life✨ hard✨ for✨ them✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 34,
+      "text": "Treat✨ that✨ person✨ just✨ like✨ someone✨ born🫶 among✨ you✨. Love❤️ them✨ the✨ way✨ you✨ love❤️ yourself✨. Remember✨, you✨ were✨ foreigners✨ in✨ Egypt✨ too✨. I✨ am✨ the✨ LORD🙏 your✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 35,
+      "text": "No✨ cheating✨ when✨ you✨ make✨ a✨ ruling✨, check✨ a✨ length✨, weigh✨ something✨ or✨ measure✨ out✨ a✨ quantity✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 36,
+      "text": "Keep✨ your✨ scales✨ accurate✨ and✨ your✨ weights✨ honest✨. Use✨ a✨ full✨ ephah✨ for✨ dry✨ goods✨ and✨ a✨ full✨ hin✨ for✨ liquids✨. I✨ am✨ the✨ LORD🙏 your✨ God🙏, who✨ brought✨ you✨ out✨ of✨ Egypt✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 37,
+      "text": "So✨ pay✨ attention✨ to✨ every💯 one✨ of✨ my✨ rules✨ and✨ rulings✨, and✨ put✨ them✨ into✨ practice✨. I✨ am✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    }
+  ],
+  "reviewedTopics": [
+    "Review divine speech, offering timing and penalties, gleaning, wages, impartiality, the blood and rebuke idioms in 16–17 and love of neighbour and foreigner.",
+    "Compare 19:20–22 against the local source for slavery, betrothal, punishment and atonement. Check fruit years, signs and times in 26, body markings, ephah and hin."
+  ],
+  "reviewedBy": "Isaac Oluwole Adigun (owner confirmation)",
+  "reviewedAt": "2026-12-20",
+  "reviewBasis": "Owner confirmed all content reviewed and directed release of PR 265. This is owner attestation, not a separate third-party certification.",
+  "reviewedSource": "e1f3b3105a9cc0723ec985f9f1a65bef5d5dd890",
+  "reviewChecks": {
+    "meaning": true,
+    "voice": true,
+    "emoji": true,
+    "completeness": true,
+    "rendering": true
+  },
+  "reviewIssues": []
+}
