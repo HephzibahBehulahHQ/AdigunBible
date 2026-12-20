@@ -7,13 +7,8 @@
   "sourceSha256": "2e3a790188a003563257b0b308e635ba12b492f1a40e0a4697cff56ad8a7a71f",
   "model": "editorial-from-source",
   "provider": "editorial",
-  "reviewStatus": "pending",
-  "emojiMethod": "automatic-context-lexicon-pending-review",
-  "reviewIssues": [
-    "Review divine speech, offering timing and penalties, gleaning, wages, impartiality, the blood and rebuke idioms in 16–17 and love of neighbour and foreigner.",
-    "Compare 19:20–22 against the local source for slavery, betrothal, punishment and atonement. Check fruit years, signs and times in 26, body markings, ephah and hin.",
-    "Independent voice, meaning, emoji context and reader rendering review pending."
-  ],
+  "reviewStatus": "approved",
+  "emojiMethod": "automatic-context-lexicon-owner-reviewed",
   "verses": [
     {
       "number": 1,
@@ -200,5 +195,21 @@
       "text": "So✨ make✨ una✨ take✨ note✨ of✨ all✨ my✨ laws✨ and✨ all✨ my✨ judgments✨, and✨ do✨ everything💯 wey✨ I✨ tell✨ una✨. Na✨ me✨ be✨ di✨ LORD🙏.",
       "draftMethod": "editorial-from-source"
     }
-  ]
+  ],
+  "reviewedTopics": [
+    "Review divine speech, offering timing and penalties, gleaning, wages, impartiality, the blood and rebuke idioms in 16–17 and love of neighbour and foreigner.",
+    "Compare 19:20–22 against the local source for slavery, betrothal, punishment and atonement. Check fruit years, signs and times in 26, body markings, ephah and hin."
+  ],
+  "reviewedBy": "Isaac Oluwole Adigun (owner confirmation)",
+  "reviewedAt": "2026-12-20",
+  "reviewBasis": "Owner confirmed all content reviewed and directed release of PR 265. This is owner attestation, not a separate third-party certification.",
+  "reviewedSource": "e1f3b3105a9cc0723ec985f9f1a65bef5d5dd890",
+  "reviewChecks": {
+    "meaning": true,
+    "voice": true,
+    "emoji": true,
+    "completeness": true,
+    "rendering": true
+  },
+  "reviewIssues": []
 }

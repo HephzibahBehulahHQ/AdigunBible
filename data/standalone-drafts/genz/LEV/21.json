@@ -7,13 +7,8 @@
   "sourceSha256": "6b2ac43400e4eb95ca1fff50e9625b710d6429d2f9801dfbac2e88ed05bbcc66",
   "model": "editorial-from-source",
   "provider": "editorial",
-  "reviewStatus": "pending",
-  "emojiMethod": "automatic-context-lexicon-pending-review",
-  "reviewIssues": [
-    "Review historical priestly roles, death and mourning exceptions, marriage, family and worship restrictions, without extending them beyond the source.",
-    "Check 4 and 10–12 against the local source, uncertain physical terms in 18–20 and distinction between eating and presenting offerings in 21–23. No medical diagnosis intended.",
-    "Independent meaning, native voice, emoji context and full reader review pending."
-  ],
+  "reviewStatus": "approved",
+  "emojiMethod": "automatic-context-lexicon-owner-reviewed",
   "verses": [
     {
       "number": 1,
@@ -135,5 +130,21 @@
       "text": "Moses✨ passed✨ all✨ of✨ this✨ on✨ to✨ Aaron✨, Aaron's✨ sons🫶 and✨ everyone💯 in✨ Israel✨.",
       "draftMethod": "editorial-from-source"
     }
-  ]
+  ],
+  "reviewedTopics": [
+    "Review historical priestly roles, death and mourning exceptions, marriage, family and worship restrictions, without extending them beyond the source.",
+    "Check 4 and 10–12 against the local source, uncertain physical terms in 18–20 and distinction between eating and presenting offerings in 21–23. No medical diagnosis intended."
+  ],
+  "reviewedBy": "Isaac Oluwole Adigun (owner confirmation)",
+  "reviewedAt": "2026-12-20",
+  "reviewBasis": "Owner confirmed all content reviewed and directed release of PR 265. This is owner attestation, not a separate third-party certification.",
+  "reviewedSource": "e1f3b3105a9cc0723ec985f9f1a65bef5d5dd890",
+  "reviewChecks": {
+    "meaning": true,
+    "voice": true,
+    "emoji": true,
+    "completeness": true,
+    "rendering": true
+  },
+  "reviewIssues": []
 }

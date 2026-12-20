@@ -7,13 +7,8 @@
   "sourceSha256": "e8a6f2be67d168c913d90e4bb3c5acf5e4561a13e5aba7807ddf847bce4971ab",
   "model": "editorial-from-source",
   "provider": "editorial",
-  "reviewStatus": "pending",
-  "emojiMethod": "automatic-context-lexicon-pending-review",
-  "reviewIssues": [
-    "Review the historical legal setting and divine speaker throughout. Check the exact persons, acts and consequences separately. No present-day prescription or identity claim is intended.",
-    "Verify the unfaithfulness metaphor in 5–6, blood responsibility, family idioms in 11–21, cleanness distinctions in 25, and medium terminology in 27.",
-    "Independent meaning, tone, native idiom, emoji choice and full reader review pending."
-  ],
+  "reviewStatus": "approved",
+  "emojiMethod": "automatic-context-lexicon-owner-reviewed",
   "verses": [
     {
       "number": 1,
@@ -150,5 +145,21 @@
       "text": "Any✨ man✨ or✨ woman✨ who✨ acts✨ as✨ a✨ medium✨ or✨ practices✨ sorcery✨ must✨ be✨ put✨ to✨ death😭. The✨ people✨ must✨ stone✨ them✨. They're✨ responsible✨ for✨ their✨ own✨ deaths😭.",
       "draftMethod": "editorial-from-source"
     }
-  ]
+  ],
+  "reviewedTopics": [
+    "Review the historical legal setting and divine speaker throughout. Check the exact persons, acts and consequences separately. No present-day prescription or identity claim is intended.",
+    "Verify the unfaithfulness metaphor in 5–6, blood responsibility, family idioms in 11–21, cleanness distinctions in 25, and medium terminology in 27."
+  ],
+  "reviewedBy": "Isaac Oluwole Adigun (owner confirmation)",
+  "reviewedAt": "2026-12-20",
+  "reviewBasis": "Owner confirmed all content reviewed and directed release of PR 265. This is owner attestation, not a separate third-party certification.",
+  "reviewedSource": "e1f3b3105a9cc0723ec985f9f1a65bef5d5dd890",
+  "reviewChecks": {
+    "meaning": true,
+    "voice": true,
+    "emoji": true,
+    "completeness": true,
+    "rendering": true
+  },
+  "reviewIssues": []
 }
