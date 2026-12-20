@@ -11,6 +11,7 @@ export const allowedPaths=Object.freeze([
  '.github/workflows/pages.yml','development/account-rollout.md',accountRecord,
  'evidence/account-rollout/compact-mobile.png','scripts/account-browser.cjs',
  'scripts/account-reviewed-release.mjs','scripts/account-reviewed-release.test.mjs',
+ 'scripts/bible-reviewed-release.test.mjs','scripts/cinematic-native.test.mjs',
  'scripts/private-scope.test.mjs','scripts/private-workspace.test.mjs','scripts/product-access.test.mjs',
  'scripts/reader-workspace.mjs','scripts/test-private-workspace-sql.py','studio/product-controls.js',
  'supabase/migrations/20261220093000_adigunbible_private_workspace.sql','tests/private-workspace-isolation.sql',
