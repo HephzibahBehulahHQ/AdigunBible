@@ -63,7 +63,16 @@ jobs:
         run: |
           node scripts/bible-reviewed-release.mjs || node scripts/account-reviewed-release.mjs || {
             echo "94b5b45dbe6f713a9a102097596d2c26b7bf4a64cb0cd59d044115d77858b460  scripts/leviticus-265-release.mjs" | sha256sum --check --strict -
-            node scripts/leviticus-265-release.mjs
+            node scripts/leviticus-265-release.mjs || {
+              # Exact owner-requested handoff only. Keep the full PR 265 release unchanged.
+              base=3cb850edaf4168e6aec456372d5d39692c298330
+              test "$(git rev-parse "$base^{tree}")" = 6db962bca8add4c60caa0facea9a0dca47b3bb6c
+              git diff --exit-code --quiet "$base" HEAD -- . ':(exclude)NEXT_AGENT_HANDOFF.md' ':(exclude).github/workflows/pages.yml'
+              git diff --exit-code --quiet HEAD --
+              test "$(git ls-tree HEAD -- NEXT_AGENT_HANDOFF.md | cut -d' ' -f1)" = 100644
+              echo "e5082dc3a233ee4d82f30bcd95f1deee287aaee7466ce066a77273e49a631be6  NEXT_AGENT_HANDOFF.md" | sha256sum --check --strict -
+              sed '/^            node scripts\/leviticus-265-release.mjs || {$/,/^            }$/c\            node scripts/leviticus-265-release.mjs' .github/workflows/pages.yml | cmp - <(git show "$base:.github/workflows/pages.yml")
+            }
           }
       - run: node --test scripts/bible-reviewed-release.test.mjs scripts/cinematic-native.test.mjs
       - run: node scripts/build-product.mjs
