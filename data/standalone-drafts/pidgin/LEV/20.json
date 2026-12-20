@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 20,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "e8a6f2be67d168c913d90e4bb3c5acf5e4561a13e5aba7807ddf847bce4971ab",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Review the historical legal setting and divine speaker throughout. Check the exact persons, acts and consequences separately. No present-day prescription or identity claim is intended.",
+    "Verify the unfaithfulness metaphor in 5–6, blood responsibility, family idioms in 11–21, cleanness distinctions in 25, and medium terminology in 27.",
+    "Independent meaning, tone, native idiom, emoji choice and full reader review pending."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Na✨ dis✨ message✨ di✨ LORD🙏 give✨ Moses✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "Tell✨ Israel✨ again✨. Anybody✨ wey✨ give✨ even✨ one✨ of✨ im✨ pikin🫶 to✨ Molech✨ must✨ die😭. Whether✨ na✨ Israel✨ person✨ or✨ stranger✨ wey✨ dey✨ stay✨ for✨ Israel✨, na✨ di✨ people✨ for✨ di✨ land🌍 go✨ stone✨ am✨ till✨ e✨ die😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "I✨ go✨ turn✨ against✨ dat✨ person✨ and✨ cut✨ am✨ comot✨ from✨ among✨ im✨ people✨. As✨ e✨ give✨ im✨ pikin🫶 to✨ Molech✨, e✨ don✨ make✨ my✨ holy🕊️ place✨ unclean✨ and✨ bring✨ disgrace✨ come✨ my✨ holy🕊️ name✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "If✨ di✨ people✨ for✨ di✨ land🌍 see👀 as✨ somebody✨ give✨ im✨ pikin🫶 to✨ Molech✨ but✨ dem✨ pretend✨ say✨ dem✨ no✨ see👀 am✨ and✨ dem✨ no✨ kill😭 am✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "I✨ go✨ turn✨ against✨ dat✨ person✨ and✨ im✨ family🫶. I✨ go✨ cut✨ am✨ comot✨ from✨ among✨ im✨ people✨, together✨ with✨ everybody💯 wey✨ follow✨ am✨ go✨ betray✨ me✨ because✨ dem✨ dey✨ follow✨ Molech✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Anybody✨ wey✨ turn✨ go✨ meet✨ people✨ wey✨ dey✨ talk✨ to✨ spirits🕊️ and✨ people✨ wey✨ dey✨ do✨ sorcery✨, wey✨ betray✨ me✨ go✨ follow✨ dem✨, I✨ go✨ turn✨ against✨ dat✨ person✨ and✨ cut✨ am✨ comot✨ from✨ among✨ im✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "So✨ make✨ una✨ set✨ unaself✨ apart✨ and✨ make✨ una✨ holy🕊️, because✨ na✨ me✨ be✨ di✨ LORD🙏 una✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Hold✨ my✨ laws✨ well✨ and✨ do✨ wetin✨ dem✨ talk✨. Na✨ me✨ be✨ di✨ LORD🙏 wey✨ dey✨ make✨ una✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "Anybody✨ wey✨ curse😭 im✨ papa🫶 or✨ im✨ mama✨ must✨ die😭. Na✨ im✨ own✨ papa🫶 or✨ mama✨ e✨ curse😭. Na✨ im✨ go✨ answer✨ for✨ im✨ own✨ death😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "If✨ man✨ commit✨ adultery✨ with✨ another✨ man✨ wife🫶, wey✨ be✨ im✨ neighbour✨ wife🫶, make✨ dem✨ kill😭 both✨ di✨ man✨ and✨ di✨ woman✨ wey✨ commit✨ di✨ adultery✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "If✨ man✨ sleep✨ with✨ im✨ papa🫶 wife🫶, e✨ don✨ expose✨ im✨ papa🫶 nakedness✨. Make✨ dem✨ kill😭 both✨ of✨ dem✨. Na✨ dem✨ go✨ answer✨ for✨ their✨ own✨ death😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "If✨ man✨ sleep✨ with✨ im✨ son🫶 wife🫶, make✨ dem✨ kill😭 both✨ of✨ dem✨. Dem✨ don✨ scatter✨ di✨ order✨ wey✨ suppose✨ dey✨ for✨ family🫶. Na✨ dem✨ go✨ answer✨ for✨ their✨ own✨ death😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "If✨ man✨ sleep✨ with✨ another✨ man✨ di✨ way✨ e✨ dey✨ sleep✨ with✨ woman✨, wetin✨ both✨ of✨ dem✨ do✨ na✨ abomination✨. Make✨ dem✨ kill😭 both✨ of✨ dem✨. Na✨ dem✨ go✨ answer✨ for✨ their✨ own✨ death😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "If✨ man✨ marry✨ woman✨ come✨ still✨ marry✨ her✨ mama✨, na✨ wickedness😭. Make✨ dem✨ burn🔥 di✨ man✨ and✨ di✨ two✨ women✨ with✨ fire🔥 so✨ dis✨ kind✨ wickedness😭 no✨ go✨ dey✨ among✨ una✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "If✨ man✨ sleep✨ with✨ animal✨, make✨ dem✨ kill😭 am✨. Make✨ una✨ kill😭 di✨ animal✨ too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "If✨ woman✨ go✨ meet✨ animal✨ come✨ sleep✨ with✨ am✨, make✨ una✨ kill😭 di✨ woman✨ and✨ di✨ animal✨. Both✨ of✨ dem✨ must✨ die😭. Na✨ dem✨ go✨ answer✨ for✨ their✨ own✨ death😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "If✨ man✨ take✨ im✨ sister🫶, whether✨ na✨ di✨ same✨ papa🫶 or✨ di✨ same✨ mama✨ dem✨ get✨, and✨ both✨ of✨ dem✨ see👀 each✨ other✨ nakedness✨, na✨ shameful✨ thing✨. Make✨ dem✨ cut✨ both✨ of✨ dem✨ comot✨ for✨ front✨ of✨ their✨ people✨. Di✨ man✨ don✨ expose✨ im✨ sister🫶 nakedness✨. Na✨ im✨ go✨ carry✨ di✨ blame✨ for✨ im✨ sin😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "If✨ man✨ sleep✨ with✨ woman✨ wey✨ dey✨ see👀 her✨ monthly✨ flow✨ and✨ e✨ expose✨ her✨ nakedness✨, e✨ don✨ expose✨ where✨ di✨ flow✨ dey✨ come✨ from✨, and✨ di✨ woman✨ don✨ expose✨ where✨ her✨ blood😭 dey✨ come✨ from✨. Make✨ dem✨ cut✨ both✨ of✨ dem✨ comot✨ from✨ among✨ their✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "No✨ expose✨ di✨ nakedness✨ of✨ your✨ mama✨ sister🫶 or✨ your✨ papa🫶 sister🫶. Na✨ your✨ close✨ relation✨ you✨ dey✨ expose✨. Both✨ of✨ una✨ go✨ carry✨ di✨ blame✨ for✨ una✨ sin😭.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "If✨ man✨ sleep✨ with✨ im✨ uncle✨ wife🫶, e✨ don✨ expose✨ im✨ uncle✨ nakedness✨. Both✨ of✨ dem✨ go✨ carry✨ di✨ blame✨ for✨ their✨ sin😭. Dem✨ go✨ die😭 without✨ pikin🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "If✨ man✨ take✨ im✨ brother🫶 wife🫶, na✨ unclean✨ thing✨. E✨ don✨ expose✨ im✨ brother🫶 nakedness✨. Dem✨ no✨ go✨ get✨ pikin🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "So✨ make✨ una✨ hold✨ all✨ my✨ laws✨ and✨ judgments✨ well✨ and✨ do✨ wetin✨ dem✨ talk✨, so✨ di✨ land🌍 wey✨ I✨ dey✨ carry✨ una✨ go✨ stay✨ no✨ go✨ vomit✨ una✨ comot✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "No✨ copy✨ how✨ di✨ nation✨ wey✨ I✨ dey✨ drive✨ comot✨ from✨ una✨ front✨ dey✨ live✨. Dem✨ do✨ all✨ dis✨ things✨. Na✨ why✨ dem✨ disgust✨ me✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "But✨ I✨ don✨ tell✨ una✨ say✨ na✨ una✨ go✨ inherit✨ their✨ land🌍. I✨ go✨ give✨ una✨ di✨ land🌍 make✨ e✨ be✨ una✨ own✨, land🌍 wey✨ milk✨ and✨ honey✨ dey✨ flow✨ for✨. Na✨ me✨ be✨ di✨ LORD🙏 una✨ God🙏 wey✨ separate✨ una✨ from✨ other✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 25,
+      "text": "Make✨ una✨ sabi✨ di✨ difference✨ between✨ clean✨ and✨ unclean✨ animals✨. Make✨ una✨ sabi✨ di✨ difference✨ for✨ birds✨ too✨. No✨ use✨ animal✨, bird✨ or✨ anything✨ wey✨ dey✨ crawl✨ for✨ ground🌍 wey✨ I✨ don✨ set✨ apart✨ as✨ unclean✨ for✨ una✨ take✨ make✨ unaself✨ abomination✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 26,
+      "text": "Make✨ una✨ holy🕊️ for✨ me✨, because✨ me✨ wey✨ be✨ di✨ LORD🙏, I✨ holy🕊️. I✨ don✨ separate✨ una✨ from✨ other✨ people✨ so✨ una✨ go✨ be✨ my✨ own✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 27,
+      "text": "Any✨ man✨ or✨ woman✨ wey✨ dey✨ act✨ as✨ medium✨ for✨ spirits🕊️ or✨ dey✨ do✨ sorcery✨ must✨ die😭. Make✨ di✨ people✨ stone✨ am✨ till✨ e✨ die😭. Na✨ im✨ go✨ answer✨ for✨ im✨ own✨ death😭.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

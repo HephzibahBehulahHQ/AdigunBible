@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 21,
+  "mode": "pidgin",
+  "source": "local bible.zip",
+  "sourceSha256": "6b2ac43400e4eb95ca1fff50e9625b710d6429d2f9801dfbac2e88ed05bbcc66",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Review historical priestly roles, death and mourning exceptions, marriage, family and worship restrictions, without extending them beyond the source.",
+    "Check 4 and 10–12 against the local source, uncertain physical terms in 18–20 and distinction between eating and presenting offerings in 21–23. No medical diagnosis intended.",
+    "Independent meaning, native voice, emoji context and full reader review pending."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "Di✨ LORD🙏 tell✨ Moses✨ say✨, Give✨ Aaron✨ sons🫶 wey✨ be✨ priests🙏 dis✨ message✨. Make✨ no✨ priest🙏 make✨ imself✨ unclean✨ for✨ worship🙏 because✨ person✨ die😭 among✨ im✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "But✨ for✨ im✨ close✨ family🫶, e✨ fit✨ do✨ am✨. Na✨ im✨ mama✨, im✨ papa🫶, im✨ son🫶, im✨ daughter🫶 and✨ im✨ brother🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "Im✨ sister🫶 wey✨ close✨ to✨ am✨, wey✨ still✨ be✨ virgin✨ and✨ wey✨ never✨ get✨ husband🫶, follow✨ too✨. E✨ fit✨ make✨ imself✨ unclean✨ for✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "But✨ as✨ person✨ wey✨ be✨ leader✨ among✨ im✨ people✨, make✨ e✨ no✨ make✨ imself✨ unclean✨ come✨ bring✨ shame✨ to✨ im✨ holy🕊️ position✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "Make✨ di✨ priests🙏 no✨ shave✨ part✨ of✨ their✨ head✨ leave✨ am✨ bald✨. Make✨ dem✨ no✨ shave✨ di✨ edge✨ of✨ their✨ beard✨ comot✨ or✨ cut✨ their✨ body✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "Make✨ dem✨ holy🕊️ for✨ their✨ God🙏 and✨ make✨ dem✨ no✨ disgrace✨ im✨ name✨. Na✨ dem✨ dey✨ bring✨ di✨ offerings✨ wey✨ dem✨ dey✨ use✨ fire🔥 give✨ di✨ LORD🙏, di✨ food✨ of✨ their✨ God🙏. Na✨ why✨ dem✨ must✨ dey✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "Make✨ priest🙏 no✨ marry✨ woman✨ wey✨ dey✨ do✨ prostitution✨ or✨ woman✨ wey✨ dem✨ count✨ as✨ defiled✨. Make✨ e✨ no✨ marry✨ woman✨ wey✨ her✨ husband🫶 don✨ divorce✨. Na✨ person✨ wey✨ dey✨ holy🕊️ for✨ im✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Make✨ you✨ treat✨ am✨ as✨ holy🕊️ person✨ because✨ na✨ im✨ dey✨ offer✨ di✨ food✨ of✨ your✨ God🙏. Make✨ e✨ dey✨ holy🕊️ for✨ your✨ eye👀, because✨ me✨ wey✨ be✨ di✨ LORD🙏 wey✨ dey✨ make✨ una✨ holy🕊️, I✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "If✨ any✨ priest🙏 daughter🫶 use✨ prostitution✨ disgrace✨ herself✨, she✨ don✨ disgrace✨ her✨ papa🫶 too✨. Make✨ dem✨ burn🔥 her✨ with✨ fire🔥.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "For✨ di✨ high✨ priest🙏 among✨ im✨ brothers🫶, na✨ for✨ im✨ head✨ dem✨ pour✨ anointing✨ oil✨ and✨ na✨ im✨ dem✨ set✨ apart✨ to✨ wear✨ di✨ holy🕊️ clothes✨. Make✨ e✨ no✨ open✨ im✨ head✨ or✨ tear✨ im✨ clothes✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "Make✨ e✨ no✨ enter✨ where✨ dead✨ body✨ dey✨. Even✨ if✨ na✨ im✨ papa🫶 or✨ mama✨ die😭, make✨ e✨ no✨ make✨ imself✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "Make✨ e✨ no✨ leave✨ di✨ holy🕊️ place✨ or✨ bring✨ disgrace✨ to✨ di✨ holy🕊️ place✨ of✨ im✨ God🙏. Di✨ anointing✨ oil✨ of✨ im✨ God🙏 dey✨ im✨ head✨ like✨ crown✨. Na✨ me✨ be✨ di✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "Na✨ woman✨ wey✨ still✨ be✨ virgin✨ e✨ go✨ marry✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "Make✨ e✨ no✨ marry✨ widow✨, woman✨ wey✨ don✨ divorce✨, woman✨ wey✨ dem✨ count✨ as✨ defiled✨ or✨ woman✨ wey✨ dey✨ do✨ prostitution✨. Na✨ virgin✨ from✨ im✨ own✨ people✨ e✨ go✨ marry✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "Make✨ e✨ no✨ spoil✨ di✨ holy🕊️ position✨ of✨ im✨ children🫶 among✨ im✨ people✨. Na✨ me✨ be✨ di✨ LORD🙏 wey✨ dey✨ make✨ am✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Di✨ LORD🙏 give✨ Moses✨ another✨ message✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Tell✨ Aaron✨ say✨, For✨ every💯 generation✨, if✨ any✨ of✨ your✨ descendants✨ get✨ any✨ of✨ di✨ body✨ conditions✨ wey✨ I✨ wan✨ mention✨, make✨ e✨ no✨ come✨ forward✨ to✨ offer✨ di✨ food✨ of✨ im✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "Make✨ nobody✨ wey✨ get✨ any✨ of✨ dis✨ conditions✨ come✨ forward✨. E✨ include✨ man✨ wey✨ no✨ fit✨ see👀, man✨ wey✨ dey✨ limp✨, man✨ wey✨ im✨ nose✨ flat✨ or✨ man✨ wey✨ get✨ extra✨ part✨ for✨ im✨ body✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "man✨ wey✨ im✨ foot✨ or✨ im✨ hand✨ break✨,",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "man✨ wey✨ im✨ back✨ bend✨, man✨ wey✨ get✨ dwarfism✨, man✨ wey✨ get✨ problem✨ for✨ im✨ eye👀, scurvy✨, scabs✨ or✨ injury✨ for✨ im✨ testicles✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "Make✨ no✨ descendant✨ of✨ Aaron✨ di✨ priest🙏 wey✨ get✨ any✨ of✨ dis✨ conditions✨ come✨ near✨ to✨ present✨ di✨ offerings✨ wey✨ dem✨ dey✨ use✨ fire🔥 give✨ di✨ LORD🙏. Because✨ of✨ dat✨ condition✨, make✨ e✨ no✨ come✨ near✨ to✨ offer✨ di✨ food✨ of✨ im✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "E✨ fit✨ chop✨ di✨ food✨ of✨ im✨ God🙏, both✨ di✨ one✨ wey✨ holy🕊️ pass✨ and✨ di✨ one✨ wey✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "But✨ because✨ of✨ dat✨ condition✨, make✨ e✨ no✨ enter✨ reach✨ di✨ curtain✨ or✨ come✨ near✨ di✨ altar🙏, so✨ e✨ no✨ go✨ bring✨ disgrace✨ to✨ my✨ holy🕊️ places✨. Na✨ me✨ be✨ di✨ LORD🙏 wey✨ dey✨ make✨ dem✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Moses✨ tell✨ Aaron✨, im✨ sons🫶 and✨ all✨ di✨ people✨ of✨ Israel✨ everything💯 wey✨ di✨ LORD🙏 talk✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}

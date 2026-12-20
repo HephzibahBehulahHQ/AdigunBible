@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "book": "LEV",
+  "chapter": 21,
+  "mode": "genz",
+  "source": "local bible.zip",
+  "sourceSha256": "6b2ac43400e4eb95ca1fff50e9625b710d6429d2f9801dfbac2e88ed05bbcc66",
+  "model": "editorial-from-source",
+  "provider": "editorial",
+  "reviewStatus": "pending",
+  "emojiMethod": "automatic-context-lexicon-pending-review",
+  "reviewIssues": [
+    "Review historical priestly roles, death and mourning exceptions, marriage, family and worship restrictions, without extending them beyond the source.",
+    "Check 4 and 10–12 against the local source, uncertain physical terms in 18–20 and distinction between eating and presenting offerings in 21–23. No medical diagnosis intended.",
+    "Independent meaning, native voice, emoji context and full reader review pending."
+  ],
+  "verses": [
+    {
+      "number": 1,
+      "text": "The✨ LORD🙏 told✨ Moses✨, Give✨ Aaron's✨ sons🫶, the✨ priests🙏, this✨ message✨. No✨ priest🙏 is✨ to✨ make✨ himself✨ ritually✨ unclean✨ for✨ someone✨ who's✨ died😭 among✨ his✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 2,
+      "text": "There's✨ an✨ exception✨ for✨ his✨ closest✨ family🫶. That✨ includes✨ his✨ mother🫶, father🫶, son🫶, daughter🫶 and✨ brother🫶.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 3,
+      "text": "It✨ also✨ includes✨ his✨ sister🫶 who's✨ close✨ to✨ him✨, a✨ virgin✨ who's✨ never✨ had✨ a✨ husband🫶. He✨ may✨ become✨ unclean✨ for✨ her✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 4,
+      "text": "But✨ as✨ a✨ leader✨ among✨ his✨ people✨, he✨ mustn't✨ make✨ himself✨ unclean✨ in✨ a✨ way✨ that✨ dishonors✨ his✨ sacred🙏 role✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 5,
+      "text": "The✨ priests🙏 mustn't✨ shave✨ bald✨ patches✨ on✨ their✨ heads✨, shave✨ off✨ the✨ edges✨ of✨ their✨ beards✨ or✨ cut✨ their✨ skin✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 6,
+      "text": "They✨ must✨ stay✨ holy🕊️ for✨ their✨ God🙏 and✨ never✨ dishonor✨ his✨ name✨. They're✨ the✨ ones✨ who✨ bring✨ the✨ LORD🙏 offerings✨ by✨ fire🔥, the✨ food✨ of✨ their✨ God🙏. That's✨ why✨ they✨ must✨ be✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 7,
+      "text": "A✨ priest🙏 mustn't✨ marry✨ a✨ woman✨ involved✨ in✨ prostitution✨ or✨ one✨ considered✨ defiled✨. He✨ mustn't✨ marry✨ a✨ woman✨ her✨ husband🫶 has✨ divorced✨ either✨. That✨ priest🙏 is✨ set✨ apart✨ for✨ his✨ God🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 8,
+      "text": "Treat✨ him✨ as✨ holy🕊️. He's✨ the✨ one✨ who✨ offers✨ your✨ God's🙏 food✨. He✨ must✨ be✨ holy🕊️ to✨ you✨, because✨ I✨, the✨ LORD🙏 who✨ makes✨ you✨ holy🕊️, am✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 9,
+      "text": "If✨ a✨ priest's🙏 daughter🫶 dishonors✨ herself✨ through✨ prostitution✨, she✨ dishonors✨ her✨ father🫶 too✨. She✨ must✨ be✨ burned🔥 with✨ fire🔥.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 10,
+      "text": "Now✨ take✨ the✨ high✨ priest🙏, the✨ one✨ chosen✨ from✨ among✨ his✨ brothers🫶. Anointing✨ oil✨ was✨ poured✨ over✨ his✨ head✨ and✨ he✨ was✨ set✨ apart✨ to✨ wear✨ the✨ sacred🙏 clothes✨. He✨ mustn't✨ uncover✨ his✨ head✨ or✨ tear✨ his✨ clothes✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 11,
+      "text": "He✨ mustn't✨ go✨ in✨ where✨ there's✨ a✨ dead✨ body✨. Even✨ for✨ his✨ own✨ father🫶 or✨ mother🫶, he✨ mustn't✨ make✨ himself✨ unclean✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 12,
+      "text": "He✨ mustn't✨ leave✨ the✨ sanctuary✨ or✨ dishonor✨ his✨ God's🙏 sanctuary✨. The✨ anointing✨ oil✨ of✨ his✨ God🙏 rests🕊️ on✨ him✨ like✨ a✨ crown✨. I✨ am✨ the✨ LORD🙏.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 13,
+      "text": "The✨ woman✨ he✨ marries✨ must✨ be✨ a✨ virgin✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 14,
+      "text": "He✨ can't✨ marry✨ a✨ widow✨, a✨ divorced✨ woman✨, a✨ woman✨ considered✨ defiled✨ or✨ one✨ involved✨ in✨ prostitution✨. He✨ must✨ marry✨ a✨ virgin✨ from✨ his✨ own✨ people✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 15,
+      "text": "That✨ way✨ he✨ won't✨ compromise✨ the✨ sacred🙏 status✨ of✨ his✨ children🫶 among✨ his✨ people✨. I✨ am✨ the✨ LORD🙏 who✨ sets✨ him✨ apart✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 16,
+      "text": "Then✨ the✨ LORD🙏 gave✨ Moses✨ another✨ message✨:",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 17,
+      "text": "Tell✨ Aaron✨ this✨. In✨ every💯 generation✨, any✨ descendant✨ of✨ yours✨ with✨ a✨ physical✨ condition✨ listed✨ here✨ mustn't✨ come✨ forward✨ to✨ offer✨ his✨ God's🙏 food✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 18,
+      "text": "No✨ one✨ with✨ such✨ a✨ condition✨ may✨ come✨ forward✨. That✨ includes✨ a✨ man✨ who's✨ blind✨, one✨ who✨ walks✨ with✨ a✨ limp✨, one✨ with✨ a✨ flattened✨ nose✨ or✨ one✨ with✨ an✨ extra✨ body✨ part✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 19,
+      "text": "That✨ goes✨ for✨ a✨ man✨ who's✨ broken✨ his✨ foot✨ or✨ his✨ hand✨ too✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 20,
+      "text": "It✨ also✨ applies✨ to✨ a✨ man✨ with✨ a✨ curved✨ back✨, dwarfism✨, an✨ eye👀 condition✨, scurvy✨, scabs✨ or✨ injured✨ testicles✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 21,
+      "text": "No✨ descendant✨ of✨ Aaron✨ the✨ priest🙏 with✨ one✨ of✨ these✨ conditions✨ may✨ come✨ forward✨ to✨ present✨ the✨ LORD's🙏 offerings✨ by✨ fire🔥. Because✨ of✨ that✨ condition✨, he✨ mustn't✨ come✨ forward✨ to✨ offer✨ his✨ God's🙏 food✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 22,
+      "text": "He✨ does✨ get✨ to✨ eat✨ his✨ God's🙏 food✨, both✨ the✨ most✨ holy🕊️ portions✨ and✨ the✨ holy🕊️ ones✨.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 23,
+      "text": "But✨ because✨ of✨ that✨ condition✨, he✨ mustn't✨ go✨ in✨ to✨ the✨ curtain✨ or✨ come✨ near✨ the✨ altar🙏. That✨ way✨ he✨ won't✨ dishonor✨ my✨ holy🕊️ places✨. I✨ am✨ the✨ LORD🙏 who✨ makes✨ them✨ holy🕊️.",
+      "draftMethod": "editorial-from-source"
+    },
+    {
+      "number": 24,
+      "text": "Moses✨ passed✨ all✨ of✨ this✨ on✨ to✨ Aaron✨, Aaron's✨ sons🫶 and✨ everyone💯 in✨ Israel✨.",
+      "draftMethod": "editorial-from-source"
+    }
+  ]
+}
