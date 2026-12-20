@@ -27,7 +27,7 @@ async function limitedText(request,max=1100000){
  try{while(true){const {done,value}=await reader.read();if(done)break;total+=value.byteLength;if(total>max){await reader.cancel();return null}chunks.push(value)}const all=new Uint8Array(total);let at=0;for(const c of chunks){all.set(c,at);at+=c.length}return new TextDecoder().decode(all)}finally{reader.releaseLock()}
 }
 function nativeDocument(value){return value&&typeof value==='object'&&!Array.isArray(value)&&Object.keys(value).length===2&&value.format==='adigunbible-study-v1'&&Array.isArray(value.references)&&value.references.length<=10000&&value.references.every(x=>typeof x==='string'&&/^[^.]{1,60}\.\d{1,3}\.\d{1,3}$/.test(x))}
-const json=(body,status=200)=>Response.json(body,{status,headers:{'Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff'}});
+const json=(body,status=200)=>Response.json(body,{status,headers:{'Cache-Control':'private, no-store','Cloudflare-CDN-Cache-Control':'no-store','X-Content-Type-Options':'nosniff'}});
 async function provider(env,id,path,options={}){
  const headers={apikey:env.SUPABASE_PUBLISHABLE_KEY,Authorization:'Bearer '+id.accessToken,...options.headers};
  return fetch(new URL(path,env.SUPABASE_URL),{...options,headers,signal:AbortSignal.timeout(10000)});

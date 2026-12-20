@@ -83,6 +83,7 @@ export default {
       const response = await env.ASSETS.fetch(request);
       const headers = new Headers(response.headers);
       headers.set('Cache-Control', 'private, no-store');
+      headers.set('Cloudflare-CDN-Cache-Control','no-store');
       headers.set('X-Content-Type-Options', 'nosniff');
       if (!signedIn && expires <= Date.now()) {
         return url.pathname === '/reader/' ? redirect('/') : new Response(null, { status: 401, headers });
@@ -319,6 +320,7 @@ function landing(intent = 'register', message = '', status = 200, verify = false
   const headers = new Headers({
     'Content-Type': 'text/html; charset=utf-8',
     'Cache-Control': 'no-store',
+    'Cloudflare-CDN-Cache-Control':'no-store',
     'Content-Security-Policy': "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; form-action 'self'; base-uri 'none'; frame-ancestors 'self'",
     'X-Content-Type-Options': 'nosniff'
   });

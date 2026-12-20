@@ -7,6 +7,7 @@ routes = [{ pattern = "adigunbible.hephzibahbehulah.com", custom_domain = true }
 
 [vars]
 PRODUCT_ACCOUNT_PREFIX = "adigunbible"
+PRIVATE_PROJECTS_ENABLED = "false"
 
 [assets]
 directory = "./dist-worker"
@@ -27,6 +28,7 @@ routes = []
 
 [env.preview.vars]
 PRODUCT_ACCOUNT_PREFIX = "adigunbible_preview"
+PRIVATE_PROJECTS_ENABLED = "false"
 
 [env.preview.assets]
 directory = "./dist-worker"
