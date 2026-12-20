@@ -54,3 +54,7 @@ Development reference: [HB account, saving and shared-computer isolation standar
 | Trial and publication | Existing signed 240,000 ms lease unchanged; no reset from page namespaces. Normal serial/stale-main publisher and exact source review remain mandatory. |
 
 No production privacy completion is inferred from this partial adoption record. Downloaded files are not browser device storage; explicit OS-selected files are outside app automatic-recovery ownership. Saved unknown data is not deleted to satisfy tests.
+
+## Fresh authority and account epoch
+
+The loaded reader now conceals its private surface and withholds private storage keys until a fresh same-origin account response confirms the expected stable user, server-validated signed-session nonce and unexpired identity deadline. Account endpoints return only this non-secret epoch/expiry metadata, never provider tokens. Page hide cancels/fences pending verification; page show, focus and visibility resume revalidate. Expiry conceals private work, while network failure stays fail-closed without deleting drafts. A separate local epoch records transitions, so missed B events cannot make an old A response valid after A→B→A. Cross-tab records invalidate only; they never grant authority. Guest pages remain separate under one unchanged signed guest lease, not a new trial. Actual provider/hosted session revocation and two-account acceptance remain pending; this does not assert instantaneous provider-wide revocation detection.

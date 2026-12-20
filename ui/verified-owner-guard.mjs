@@ -1,0 +1,15 @@
+// Client state is only an invalidation fence. Fresh access comes from the server.
+export function verifiedOwnerGuard({owner,authority,storage,fetchIdentity,conceal,reveal,invalidate,randomID,now=()=>Date.now(),createController=()=>new AbortController(),setTimer=(fn,ms)=>setTimeout(fn,ms),clearTimer=id=>clearTimeout(id)}){
+ const guest=owner.startsWith('guest-page-'),markerOwner=guest?'guest':owner,marker='adigunbible:active-owner',epochKey='adigunbible:active-authority';
+ let invalid=false,verified=guest,ready=true,generation=0,controller=null,pending=null,expiryTimer=null,epoch;
+ try{let previous;try{previous=JSON.parse(storage.getItem(epochKey)||'null')}catch{}const same=previous?.owner===markerOwner&&previous?.authority===authority&&typeof previous.generation==='string'&&previous.generation.length>0&&storage.getItem(marker)===markerOwner;epoch=same?previous.generation:randomID();storage.setItem(epochKey,JSON.stringify({owner:markerOwner,authority,generation:epoch}));storage.setItem(marker,markerOwner)}catch{ready=false}
+ function identityMatches(){if(invalid||!ready)return false;try{const current=JSON.parse(storage.getItem(epochKey)||'null');return storage.getItem(marker)===markerOwner&&current?.owner===markerOwner&&current.authority===authority&&current.generation===epoch}catch{ready=false;return false}}
+ function cancel(){generation++;controller?.abort();controller=null;pending=null;if(expiryTimer!==null)clearTimer(expiryTimer);expiryTimer=null}
+ function fail(reason){if(invalid)return;invalid=true;verified=false;cancel();conceal();invalidate(reason)}
+ function suspend(){if(invalid)return;verified=false;cancel();conceal()}
+ function check(){if(invalid)return Promise.resolve(false);if(!identityMatches()){fail(ready?'identity-changed':'storage-unavailable');return Promise.resolve(false)}if(guest){verified=true;reveal();return Promise.resolve(true)}if(pending)return pending;verified=false;conceal();const ticket=++generation;controller=createController();
+  pending=(async()=>{try{const response=await fetchIdentity(controller.signal);if(invalid||ticket!==generation)return false;if(!identityMatches()){fail('identity-changed');return false}if(!response){fail('authority-lost');return false}if(response.userID!==owner||response.identityEpoch!==authority){fail('identity-changed');return false}if(!Number.isFinite(response.expiresAt)||response.expiresAt<=now()){fail('authority-lost');return false}verified=true;expiryTimer=setTimer(()=>fail('authority-lost'),Math.max(1,response.expiresAt-now()));reveal();return true}catch{if(!invalid&&ticket===generation)fail('authority-unavailable');return false}finally{if(ticket===generation)pending=null}})();return pending;
+ }
+ if(!guest)conceal();
+ return Object.freeze({isCurrent:()=>verified&&identityMatches(),identityMatches,check,suspend,invalidate:()=>fail('identity-changed'),key:name=>{if(!verified||!identityMatches())throw Error('Verified account authority is required.');return'adigunbible:'+owner+':'+name},owner});
+}

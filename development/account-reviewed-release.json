@@ -8,7 +8,7 @@
   "reviewedAt": null,
   "baseCommit": "2879bb411c0231b5cc1acd755182ced552ae9de3",
   "fingerprintFormat": "git-blob-inventory-sha256-v1",
-  "sourceSHA256": "6757589aa8b18006429307bf5208145d524e2e66b3de080c7d1dd87dde0feb89",
+  "sourceSHA256": "4d8f54c3c59ca777c9f3c4dc41e65f23a7093e99dce7222cfe967074b0175755",
   "files": [
     ".github/workflows/draft-standalone-versions.yml",
     ".github/workflows/notify-public-product.yml",
@@ -4205,6 +4205,7 @@
     "scripts/standalone-versions.py",
     "scripts/standalone-versions.test.py",
     "scripts/test-private-workspace-sql.py",
+    "scripts/verified-owner-guard.test.mjs",
     "scripts/verify-local-reader-candidate.mjs",
     "source-rights.html",
     "studio/cinematic.css",
@@ -4242,16 +4243,24 @@
     "ui/cinematic-assets.mjs",
     "ui/private-scope.mjs",
     "ui/product-shell.mjs",
+    "ui/verified-owner-guard.mjs",
     "worker/account-page.mjs",
     "worker/index.mjs",
     "worker/private-workspace.mjs",
     "wrangler.toml"
   ],
   "changedPaths": [
+    ".github/workflows/pages.yml",
     "development/account-reviewed-release.json",
     "development/account-rollout.md",
+    "scripts/account-reviewed-release.mjs",
     "scripts/private-scope.test.mjs",
-    "ui/private-scope.mjs"
+    "scripts/private-workspace.test.mjs",
+    "scripts/verified-owner-guard.test.mjs",
+    "ui/private-scope.mjs",
+    "ui/verified-owner-guard.mjs",
+    "worker/index.mjs",
+    "worker/private-workspace.mjs"
   ],
   "gateBlob": "5a6c54491632c811251940164fbf18a7a8e59dca",
   "allowedPending": [
