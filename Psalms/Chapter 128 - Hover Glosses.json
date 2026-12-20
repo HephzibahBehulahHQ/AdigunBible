@@ -1,8 +1,8 @@
 {
   "1": [
     [
-      "blessed person fear the Lord",
-      "blessed is one who reveres the LORD",
+      "person wey fear di LORD and walk im way dey blessed",
+      "one who reveres the LORD and walks his way is blessed",
       "pcm"
     ],
     [
@@ -38,8 +38,8 @@
   ],
   "2": [
     [
-      "eat food from your work",
-      "eat food from your work",
+      "you go eat wetin your own hands work for",
+      "you will eat what your own hands worked for",
       "pcm"
     ],
     [
@@ -51,11 +51,6 @@
       "yegia kapeikha ki tokhel ashrekha vetov lakh",
       "you eat the fruit of your hands’ work; happy and well are you",
       "he"
-    ],
-    [
-      "glücklich und wohlauf sein",
-      "be happy and well",
-      "de"
     ],
     [
       "manger le fruit du travail de tes mains",
@@ -71,12 +66,17 @@
       "utakula matunda ya kazi yako",
       "you will eat the fruit of your work",
       "sw"
+    ],
+    [
+      "glücklich und wohlauf sein",
+      "be happy and well",
+      "de"
     ]
   ],
   "3": [
     [
-      "your wife like fruitful vine",
-      "your wife like a fruitful vine",
+      "your wife dey like fruitful vine",
+      "your wife is like a fruitful vine",
       "pcm"
     ],
     [
@@ -85,14 +85,19 @@
       "yo"
     ],
     [
-      "Kinder wie junge Olivenbäume",
-      "children like young olive trees",
-      "de"
-    ],
-    [
       "eshtekha kegefen poriyah beyarketei veitekha",
       "your wife is like a fruitful vine by your house",
       "he"
+    ],
+    [
+      "matarka kamar itacen inabi",
+      "your wife like a vine",
+      "ha"
+    ],
+    [
+      "Kinder wie junge Olivenbäume",
+      "children like young olive trees",
+      "de"
     ],
     [
       "tes enfants comme jeunes oliviers",
@@ -105,11 +110,6 @@
       "ig"
     ],
     [
-      "matarka kamar itacen inabi",
-      "your wife like a vine",
-      "ha"
-    ],
-    [
       "pickney round di table",
       "children around the table",
       "jam"
@@ -117,8 +117,8 @@
   ],
   "4": [
     [
-      "God bless person like this",
-      "God blesses a person this way",
+      "God dey bless person wey fear am like dis",
+      "God blesses one who reveres him this way",
       "pcm"
     ],
     [
@@ -159,8 +159,8 @@
   ],
   "5": [
     [
-      "Lord bless you from Zion",
-      "the LORD blesses you from Zion",
+      "make di LORD bless you from Zion",
+      "may the LORD bless you from Zion",
       "pcm"
     ],
     [
@@ -174,14 +174,14 @@
       "he"
     ],
     [
-      "Jerusalems Wohlergehen täglich sehen",
-      "see Jerusalem’s welfare daily",
-      "de"
-    ],
-    [
       "Ubangiji ya albarkace ka daga Sihiyona",
       "the LORD bless you from Zion",
       "ha"
+    ],
+    [
+      "Jerusalems Wohlergehen täglich sehen",
+      "see Jerusalem’s welfare daily",
+      "de"
     ],
     [
       "see Jerusalem good all days",
@@ -191,8 +191,8 @@
   ],
   "6": [
     [
-      "you see your grandchildren",
-      "you see your grandchildren",
+      "make you see your children children",
+      "may you see your children’s children",
       "pcm"
     ],
     [
@@ -206,14 +206,14 @@
       "he"
     ],
     [
-      "Friede sei über Israel",
-      "peace be upon Israel",
-      "de"
-    ],
-    [
       "za ka ga jikokinka",
       "you will see your grandchildren",
       "ha"
+    ],
+    [
+      "Friede sei über Israel",
+      "peace be upon Israel",
+      "de"
     ],
     [
       "peace rest pon Israel",

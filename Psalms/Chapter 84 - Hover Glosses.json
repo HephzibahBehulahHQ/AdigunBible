@@ -16,14 +16,14 @@
       "de"
     ],
     [
-      "mah yedidot mishkenoteikha Adonai tzevaot",
-      "how lovely are your dwellings, LORD of hosts",
-      "he"
-    ],
-    [
       "tes demeures sont si belles",
       "your dwellings are so lovely",
       "fr"
+    ],
+    [
+      "mah yedidot mishkenoteikha Adonai tzevaot",
+      "how lovely are your dwellings, LORD of hosts",
+      "he"
     ]
   ],
   "2": [
@@ -65,14 +65,14 @@
       "yo"
     ],
     [
+      "akwụ nnụnụ maka ụmụ ya",
+      "a bird’s nest for her young",
+      "ig"
+    ],
+    [
       "bei deinen Altären wohnen",
       "dwell near your altars",
       "de"
-    ],
-    [
-      "gam tzippor matzeah vayit udror ken lah asher shatah efrocheha",
-      "even a bird finds a house and the swallow a nest for her young",
-      "he"
     ],
     [
       "près de tes autels",
@@ -80,9 +80,9 @@
       "fr"
     ],
     [
-      "akwụ nnụnụ maka ụmụ ya",
-      "a bird’s nest for her young",
-      "ig"
+      "gam tzippor matzeah vayit udror ken lah asher shatah efrocheha",
+      "even a bird finds a house and the swallow a nest for her young",
+      "he"
     ]
   ],
   "4": [
@@ -102,11 +102,6 @@
       "de"
     ],
     [
-      "ashrei yoshvei veitekha od yehalelukha selah",
-      "blessed are those dwelling in your house; they keep praising you",
-      "he"
-    ],
-    [
       "ils te louent sans cesse",
       "they praise you continually",
       "fr"
@@ -120,6 +115,11 @@
       "dichosos los que habitan allí",
       "blessed are those who dwell there",
       "es"
+    ],
+    [
+      "ashrei yoshvei veitekha od yehalelukha selah",
+      "blessed are those dwelling in your house; they keep praising you",
+      "he"
     ]
   ],
   "5": [
@@ -129,19 +129,9 @@
       "pcm"
     ],
     [
-      "ọ̀nà wà nínú ọkàn wọn",
-      "roads are in their hearts",
-      "yo"
-    ],
-    [
       "dessen Kraft in dir liegt",
       "whose strength lies in you",
       "de"
-    ],
-    [
-      "ashrei adam oz lo vakh mesillot bilvavam",
-      "blessed is the person whose strength is in you, whose heart holds the highways",
-      "he"
     ],
     [
       "ike ya dị n’ime gị",
@@ -152,6 +142,16 @@
       "ƙarfinsa yana cikinka",
       "his strength is in you",
       "ha"
+    ],
+    [
+      "ọ̀nà wà nínú ọkàn wọn",
+      "roads are in their hearts",
+      "yo"
+    ],
+    [
+      "ashrei adam oz lo vakh mesillot bilvavam",
+      "blessed is the person whose strength is in you, whose heart holds the highways",
+      "he"
     ]
   ],
   "6": [
@@ -161,19 +161,14 @@
       "pcm"
     ],
     [
-      "òjò ń kún àwọn adágún",
-      "rain fills the pools",
-      "yo"
-    ],
-    [
       "das Tal wird zur Quelle",
       "the valley becomes a spring",
       "de"
     ],
     [
-      "ovrei beemek habakha mayan yeshituhu gam berakhot yaateh moreh",
-      "passing through Baca valley they make it a spring; rain covers it with pools",
-      "he"
+      "òjò ń kún àwọn adágún",
+      "rain fills the pools",
+      "yo"
     ],
     [
       "mmiri ozuzo juru ọdọ mmiri",
@@ -184,11 +179,16 @@
       "ruwan sama ya cika tafkunan",
       "rain filled the pools",
       "ha"
+    ],
+    [
+      "ovrei beemek habakha mayan yeshituhu gam berakhot yaateh moreh",
+      "passing through Baca valley they make it a spring; rain covers it with pools",
+      "he"
     ]
   ],
   "7": [
     [
-      "their strength dey build as dem waka",
+      "dem strength dey build as dem waka",
       "their strength grows as they travel",
       "pcm"
     ],
@@ -203,14 +203,14 @@
       "de"
     ],
     [
-      "yelchu mechayil el chayil yeraeh el Elohim beTziyon",
-      "they go from strength to strength; each appears before God in Zion",
-      "he"
-    ],
-    [
       "suna bayyana gaban Allah",
       "they appear before God",
       "ha"
+    ],
+    [
+      "yelchu mechayil el chayil yeraeh el Elohim beTziyon",
+      "they go from strength to strength; each appears before God in Zion",
+      "he"
     ]
   ],
   "8": [
@@ -220,24 +220,24 @@
       "pcm"
     ],
     [
-      "fetí sí mi Ọlọ́run Jakọbu",
-      "listen to me, God of Jacob",
-      "yo"
-    ],
-    [
       "höre mein Gebet jetzt",
       "hear my prayer now",
       "de"
     ],
     [
-      "Adonai Elohim tzevaot shimah tefilati haazina Elohei Yaakov",
-      "LORD God of hosts, hear my prayer; give ear, God of Jacob",
-      "he"
-    ],
-    [
       "ka ji addu’ata",
       "hear my prayer",
       "ha"
+    ],
+    [
+      "fetí sí mi Ọlọ́run Jakọbu",
+      "listen to me, God of Jacob",
+      "yo"
+    ],
+    [
+      "Adonai Elohim tzevaot shimah tefilati haazina Elohei Yaakov",
+      "LORD God of hosts, hear my prayer; give ear, God of Jacob",
+      "he"
     ]
   ],
   "9": [
@@ -257,11 +257,6 @@
       "de"
     ],
     [
-      "magineinu reeh Elohim vehabet pnei meshichekha",
-      "behold our shield, God; look on the face of your anointed",
-      "he"
-    ],
-    [
       "Look pon yuh anointed one",
       "look upon your anointed one",
       "jam"
@@ -270,6 +265,11 @@
       "mtazame mtiwa mafuta wako",
       "look upon your anointed",
       "sw"
+    ],
+    [
+      "magineinu reeh Elohim vehabet pnei meshichekha",
+      "behold our shield, God; look on the face of your anointed",
+      "he"
     ]
   ],
   "10": [
@@ -279,14 +279,14 @@
       "pcm"
     ],
     [
+      "One day better dan thousand",
+      "one day is better than a thousand",
+      "jam"
+    ],
+    [
       "dúró ní ẹnu-ọ̀nà ilé Ọlọ́run",
       "stand at God’s house door",
       "yo"
-    ],
-    [
-      "in Zelten der Bosheit wohnen",
-      "dwell in tents of wickedness",
-      "de"
     ],
     [
       "ki tov yom bachatzereikha meelef bacharti histofef beveit Elohai",
@@ -294,9 +294,9 @@
       "he"
     ],
     [
-      "One day better dan thousand",
-      "one day is better than a thousand",
-      "jam"
+      "in Zelten der Bosheit wohnen",
+      "dwell in tents of wickedness",
+      "de"
     ]
   ],
   "11": [
@@ -316,14 +316,14 @@
       "de"
     ],
     [
-      "ki shemesh umagen Adonai Elohim chen vekhavod yiten lo yimna tov laholchim betamim",
-      "the LORD God is sun and shield; he gives grace and glory and withholds no good thing from upright walkers",
-      "he"
-    ],
-    [
       "God hold back no good",
       "God withholds no good thing",
       "jam"
+    ],
+    [
+      "ki shemesh umagen Adonai Elohim chen vekhavod yiten lo yimna tov laholchim betamim",
+      "the LORD God is sun and shield; he gives grace and glory and withholds no good thing from upright walkers",
+      "he"
     ]
   ],
   "12": [
@@ -343,14 +343,14 @@
       "de"
     ],
     [
-      "Adonai tzevaot ashrei adam boteach bakh",
-      "LORD of hosts, blessed is the person trusting in you",
-      "he"
-    ],
-    [
       "Blessed who trust yuh",
       "blessed is whoever trusts you",
       "jam"
+    ],
+    [
+      "Adonai tzevaot ashrei adam boteach bakh",
+      "LORD of hosts, blessed is the person trusting in you",
+      "he"
     ]
   ]
 }

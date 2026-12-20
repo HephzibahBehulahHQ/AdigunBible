@@ -11,24 +11,24 @@
       "yo"
     ],
     [
-      "das Gelübde wartet auf Erfüllung",
-      "the vow waits to be fulfilled",
-      "de"
-    ],
-    [
-      "lekha yeshalem neder beTziyon",
-      "to you a vow will be fulfilled in Zion",
-      "he"
-    ],
-    [
       "la louange attend à Sion",
       "praise waits in Zion",
       "fr"
     ],
     [
+      "das Gelübde wartet auf Erfüllung",
+      "the vow waits to be fulfilled",
+      "de"
+    ],
+    [
       "nkwa anyị ga emezu",
       "we will fulfill our vow",
       "ig"
+    ],
+    [
+      "lekha yeshalem neder beTziyon",
+      "to you a vow will be fulfilled in Zion",
+      "he"
     ]
   ],
   "2": [
@@ -36,6 +36,11 @@
       "dey hear prayer well",
       "hear prayer well",
       "pcm"
+    ],
+    [
+      "tu entends nos prières",
+      "you hear our prayers",
+      "fr"
     ],
     [
       "gbogbo ènìyàn ń bọ̀",
@@ -48,19 +53,14 @@
       "de"
     ],
     [
-      "elekha kol basar yavo",
-      "to you all flesh will come",
-      "he"
-    ],
-    [
-      "tu entends nos prières",
-      "you hear our prayers",
-      "fr"
-    ],
-    [
       "mmadụ niile na abịa",
       "all people are coming",
       "ig"
+    ],
+    [
+      "elekha kol basar yavo",
+      "to you all flesh will come",
+      "he"
     ]
   ],
   "3": [
@@ -80,11 +80,6 @@
       "de"
     ],
     [
-      "pesh a einu atah tekhaper",
-      "our transgressions you will atone for",
-      "he"
-    ],
-    [
       "tu effaces nos fautes",
       "you erase our faults",
       "fr"
@@ -93,6 +88,11 @@
       "ị na ehichapụ mmehie",
       "you are wiping away sins",
       "ig"
+    ],
+    [
+      "pesh a einu atah tekhaper",
+      "our transgressions you will atone for",
+      "he"
     ]
   ],
   "4": [
@@ -112,11 +112,6 @@
       "de"
     ],
     [
-      "nisbeah betuv beitekha adonai",
-      "we shall be satisfied with the goodness of your house Lord",
-      "he"
-    ],
-    [
       "ta maison nous comble",
       "your house satisfies us",
       "fr"
@@ -125,6 +120,11 @@
       "ụlọ nsọ gị juru anyị",
       "your holy house fills us",
       "ig"
+    ],
+    [
+      "nisbeah betuv beitekha adonai",
+      "we shall be satisfied with the goodness of your house Lord",
+      "he"
     ]
   ],
   "5": [
@@ -144,11 +144,6 @@
       "de"
     ],
     [
-      "mivtach kol katsvei aretz",
-      "confidence of all the ends of the earth",
-      "he"
-    ],
-    [
       "kai ne bege mai nisa",
       "you are the hope of those far away",
       "ha"
@@ -157,6 +152,11 @@
       "far sea people trust yuh",
       "people across the sea trust you",
       "jam"
+    ],
+    [
+      "mivtach kol katsvei aretz",
+      "confidence of all the ends of the earth",
+      "he"
     ]
   ],
   "6": [
@@ -171,16 +171,6 @@
       "yo"
     ],
     [
-      "du bist mit Macht umgürtet",
-      "you are girded with power",
-      "de"
-    ],
-    [
-      "mekhin harim bekocho hu",
-      "he establishes mountains by his strength",
-      "he"
-    ],
-    [
       "duwatsu sun tsaya daram",
       "the mountains stand firm",
       "ha"
@@ -189,6 +179,16 @@
       "yuh power set hills firm",
       "your power sets hills firm",
       "jam"
+    ],
+    [
+      "du bist mit Macht umgürtet",
+      "you are girded with power",
+      "de"
+    ],
+    [
+      "mekhin harim bekocho hu",
+      "he establishes mountains by his strength",
+      "he"
     ]
   ],
   "7": [
@@ -203,14 +203,14 @@
       "yo"
     ],
     [
+      "di big waves hush now",
+      "the big waves fall silent",
+      "jam"
+    ],
+    [
       "der Völkerlärm wird still",
       "the tumult of the peoples becomes still",
       "de"
-    ],
-    [
-      "mashbiach sheon yamim hu",
-      "he stills the roar of the seas",
-      "he"
     ],
     [
       "hayaniyar mutane ta lafa",
@@ -218,9 +218,9 @@
       "ha"
     ],
     [
-      "di big waves hush now",
-      "the big waves fall silent",
-      "jam"
+      "mashbiach sheon yamim hu",
+      "he stills the roar of the seas",
+      "he"
     ]
   ],
   "8": [
@@ -228,6 +228,16 @@
       "see sign and fear",
       "see the signs and fear",
       "pcm"
+    ],
+    [
+      "alamominka suna ba da tsoro",
+      "your signs inspire awe",
+      "ha"
+    ],
+    [
+      "yireu yoshvei ketsot meototekha",
+      "dwellers at the ends fear your signs",
+      "he"
     ],
     [
       "òwúrọ̀ ń yọ̀ sí ọ",
@@ -240,16 +250,6 @@
       "de"
     ],
     [
-      "yireu yoshvei ketsot meototekha",
-      "dwellers at the ends fear your signs",
-      "he"
-    ],
-    [
-      "alamominka suna ba da tsoro",
-      "your signs inspire awe",
-      "ha"
-    ],
-    [
       "sunrise an sunset sing joy",
       "sunrise and sunset sing with joy",
       "jam"
@@ -260,6 +260,11 @@
       "visit earth pour water",
       "visit the earth and pour water",
       "pcm"
+    ],
+    [
+      "la tierra recibe agua",
+      "the earth receives water",
+      "es"
     ],
     [
       "bùkún rẹ ń sọ ayé di ọlọ́rọ̀",
@@ -275,11 +280,6 @@
       "takhin deganam ki khen tekhineha",
       "you prepare their grain for thus you prepared it",
       "he"
-    ],
-    [
-      "la tierra recibe agua",
-      "the earth receives water",
-      "es"
     ]
   ],
   "10": [
@@ -299,14 +299,14 @@
       "de"
     ],
     [
-      "tsemachah tevarekh atah adonai",
-      "its growth you bless Lord",
-      "he"
-    ],
-    [
       "mvua inalainisha udongo",
       "rain softens the soil",
       "sw"
+    ],
+    [
+      "tsemachah tevarekh atah adonai",
+      "its growth you bless Lord",
+      "he"
     ]
   ],
   "11": [
@@ -321,14 +321,14 @@
       "yo"
     ],
     [
-      "deine Spuren tropfen von Fülle",
-      "your paths drip with abundance",
-      "de"
-    ],
-    [
       "ittarta shnat tovatekha adonai",
       "you crowned the year with your goodness Lord",
       "he"
+    ],
+    [
+      "deine Spuren tropfen von Fülle",
+      "your paths drip with abundance",
+      "de"
     ]
   ],
   "12": [
@@ -336,6 +336,11 @@
       "dey drip with plenty",
       "drip with plenty",
       "pcm"
+    ],
+    [
+      "noot midbar yirafu hu",
+      "the pastures of the wilderness drip",
+      "he"
     ],
     [
       "pápá aginjù ń yọ̀",
@@ -346,11 +351,6 @@
       "kleine Hügel jubeln ringsum",
       "little hills rejoice all around",
       "de"
-    ],
-    [
-      "noot midbar yirafu hu",
-      "the pastures of the wilderness drip",
-      "he"
     ]
   ],
   "13": [

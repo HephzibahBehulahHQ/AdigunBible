@@ -16,11 +16,6 @@
       "de"
     ],
     [
-      "Elohim shima rinati hakshiva tefillati",
-      "God, hear my cry; attend to my prayer",
-      "he"
-    ],
-    [
       "écoute ma prière Seigneur",
       "hear my prayer Lord",
       "fr"
@@ -29,6 +24,11 @@
       "nụrụ olu m Chineke",
       "hear my voice God",
       "ig"
+    ],
+    [
+      "Elohim shima rinati hakshiva tefillati",
+      "God, hear my cry; attend to my prayer",
+      "he"
     ]
   ],
   "2": [
@@ -43,19 +43,19 @@
       "yo"
     ],
     [
-      "den Felsen über mir",
-      "the rock above me",
-      "de"
-    ],
-    [
-      "tzur yarum mimeni nacheni",
-      "lead me to the rock higher than I",
-      "he"
-    ],
-    [
       "zuciyata ta cika da damuwa",
       "my heart is overwhelmed with distress",
       "ha"
+    ],
+    [
+      "desde el fin de la tierra",
+      "from the end of the earth",
+      "es"
+    ],
+    [
+      "den Felsen über mir",
+      "the rock above me",
+      "de"
     ],
     [
       "lead mi to higher rock",
@@ -63,16 +63,21 @@
       "jam"
     ],
     [
-      "desde el fin de la tierra",
-      "from the end of the earth",
-      "es"
+      "tzur yarum mimeni nacheni",
+      "lead me to the rock higher than I",
+      "he"
     ]
   ],
   "3": [
     [
-      "be my cover before",
-      "have been my shelter before",
+      "you don cover me before",
+      "you have sheltered me before",
       "pcm"
+    ],
+    [
+      "ebe mgbaba m n oge egwu",
+      "my refuge in a time of fear",
+      "ig"
     ],
     [
       "di ilé ìṣọ́ alágbára",
@@ -85,26 +90,26 @@
       "de"
     ],
     [
-      "Adonai machseh li hayita",
-      "LORD, you have been my refuge",
-      "he"
-    ],
-    [
       "une tour forte contre ennemis",
       "a strong tower against enemies",
       "fr"
     ],
     [
-      "ebe mgbaba m n oge egwu",
-      "my refuge in a time of fear",
-      "ig"
+      "Adonai machseh li hayita",
+      "LORD, you have been my refuge",
+      "he"
     ]
   ],
   "4": [
     [
-      "stay inside your tent forever",
-      "dwell in your tent forever",
+      "I go stay inside your tent forever",
+      "I will dwell in your tent forever",
       "pcm"
+    ],
+    [
+      "ina zauna cikin tantinka",
+      "I will dwell in your tent",
+      "ha"
     ],
     [
       "ní àbẹ́ ìyẹ́ apá rẹ",
@@ -117,16 +122,6 @@
       "de"
     ],
     [
-      "echeseh beseter kenafekha selah",
-      "I take refuge under your wings; pause",
-      "he"
-    ],
-    [
-      "ina zauna cikin tantinka",
-      "I will dwell in your tent",
-      "ha"
-    ],
-    [
       "a yuh wing mi trust",
       "under your wings I trust",
       "jam"
@@ -135,6 +130,11 @@
       "chini ya mabawa yako",
       "beneath your wings",
       "sw"
+    ],
+    [
+      "echeseh beseter kenafekha selah",
+      "I take refuge under your wings; pause",
+      "he"
     ]
   ],
   "5": [
@@ -147,11 +147,6 @@
       "o ti gbọ́ àwọn ìlérí mi",
       "you have heard my promises",
       "yo"
-    ],
-    [
-      "yirei shemekha Elohim tamid",
-      "those who always fear your name God",
-      "he"
     ],
     [
       "das Erbe dieser Ehrfürchtigen",
@@ -167,13 +162,23 @@
       "ihe nketa ndị na atụ egwu",
       "inheritance of those who fear",
       "ig"
+    ],
+    [
+      "natata yerushat yirei shemekha",
+      "you have given the inheritance of those who fear your name",
+      "he"
     ]
   ],
   "6": [
     [
-      "more days for king",
-      "more days for the king",
+      "add more days for di king",
+      "add more days for the king",
       "pcm"
+    ],
+    [
+      "ƙara wa sarki shekarunsa",
+      "add years to the king",
+      "ha"
     ],
     [
       "ọdún rẹ̀ gùn síwájú",
@@ -186,19 +191,14 @@
       "de"
     ],
     [
-      "yemei melech tosif dorim",
-      "add to the king’s days for generations",
-      "he"
-    ],
-    [
-      "ƙara wa sarki shekarunsa",
-      "add years to the king",
-      "ha"
-    ],
-    [
       "mek him years reach generations",
       "make his years reach generations",
       "jam"
+    ],
+    [
+      "yemei melech tosif dorim",
+      "add to the king’s days for generations",
+      "he"
     ]
   ],
   "7": [
@@ -218,11 +218,6 @@
       "de"
     ],
     [
-      "chesed veemet yintzeruhu tamid",
-      "may mercy and truth preserve him always",
-      "he"
-    ],
-    [
       "miséricorde et vérité le gardent",
       "may mercy and truth guard him",
       "fr"
@@ -231,13 +226,23 @@
       "ebere na eziokwu chebe ya",
       "may mercy and truth protect him",
       "ig"
+    ],
+    [
+      "chesed veemet man yintzeruhu",
+      "appoint mercy and truth to preserve him",
+      "he"
     ]
   ],
   "8": [
     [
-      "sing your praise forever",
-      "sing your praise forever",
+      "I go sing your name forever",
+      "I will sing your name forever",
       "pcm"
+    ],
+    [
+      "mi sing yuh name forever",
+      "I sing your name forever",
+      "jam"
     ],
     [
       "kọrin sí orúkọ rẹ",
@@ -250,19 +255,14 @@
       "de"
     ],
     [
-      "ashalmah nedarai yom yom",
-      "I will fulfill my vows day by day",
-      "he"
-    ],
-    [
       "zan cika alkawarina kullum",
       "I will fulfill my vow daily",
       "ha"
     ],
     [
-      "mi sing yuh name forever",
-      "I sing your name forever",
-      "jam"
+      "ashalmah nedarai yom yom",
+      "I will fulfill my vows day by day",
+      "he"
     ]
   ]
 }

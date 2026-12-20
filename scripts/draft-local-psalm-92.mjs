@@ -36,21 +36,21 @@ const rows = [
 
 // Read each line aloud without emojis: praise, warning, and rooted old age keep their own cadence.
 const voice = [
-  `Giving the Lord thanks just feels right—{{pcm}}. Sing to your name, Most High: {{yo}}; {{fr}}, {{de}}. {{he}}.`,
-  `Start the morning telling everyone about your steady love—{{pcm}}. At night, {{yo}}; {{fr}}, {{de}}. {{he}}.`,
-  `Bring the ten-string instrument—{{es}}—and {{pcm}}. Then {{yo}}; let the harp sound solemn, {{fr}}, {{de}}. {{he}}.`,
-  `Lord, your work {{pcm}}; what your hands made has me singing, {{yo}}. {{fr}}; {{de}}. {{he}}.`,
-  `Lord, your works {{pcm}}. Your thoughts run so deep—{{yo}}, {{ig}}, {{de}}. {{he}}.`,
-  `The senseless {{pcm}}; the fool {{yo}}. {{ig}}; {{de}}. {{he}}.`,
-  `The wicked shoot up like grass, {{pcm}}, and those doing wrong {{yo}}. Their growth is brief; their destruction lasts. {{ig}}; {{de}}. {{he}}.`,
-  `But you, Lord, {{pcm}}—{{yo}}. {{ig}}; {{de}}. {{he}}.`,
-  `Look, Lord—your enemies, yes, your enemies, {{pcm}}; all who work evil will {{yo}}. {{ha}}; {{de}}. {{he}}.`,
-  `You {{pcm}} like a wild ox's; then {{yo}}. {{ha}}; {{de}}. {{he}}.`,
-  `My eyes {{pcm}} on those who hunted me; my ears {{yo}} when the wicked rose against me. {{ha}}; {{de}}. {{he}}.`,
-  `The righteous {{pcm}} like a palm; they'll {{yo}} in the way Lebanon's cedars do. {{jam}}; {{ha}}; {{de}}. {{he}}.`,
-  `They're {{yo}}; in the courts of our God, they {{pcm}}. {{jam}}; {{de}}. {{he}}.`,
-  `Even when they're old, they {{pcm}} fruit. They're still fresh and strong: {{yo}}—{{jam}}. {{sw}}; {{de}}. {{he}}.`,
-  `Their lives keep saying it: the Lord {{pcm}}; {{yo}}, and there's no wrong in him. {{jam}}; {{de}}. {{he}}.`,
+  `What a good thing to thank the LORD, {{pcm}}! Most High, let your name hear us singing, {{yo}}, {{fr}}, {{de}}; {{he}}.`,
+  `At sunrise I want your steadfast love on my lips, {{pcm}}. After dark, I'm still telling of your faithfulness, {{yo}}, {{fr}}, {{de}}; {{he}}.`,
+  `Let ten strings join the praise, {{es}}, and bring the psaltery too, {{pcm}}. Hear the harp's full sound, {{yo}}, {{fr}}, {{de}}; {{he}}.`,
+  `LORD, seeing what your hands have done puts joy right in me, {{pcm}}, {{yo}}. I can't keep that triumph quiet, {{fr}}, {{de}}; {{he}}.`,
+  `Your works are huge, LORD, {{pcm}}, {{de}}. And your thoughts? They run deeper than I can see, {{yo}}, {{ig}}; {{he}}.`,
+  `A senseless person can look straight at this and still miss it, {{pcm}}, {{ig}}. A fool doesn't grasp what you are doing, {{yo}}, {{de}}; {{he}}.`,
+  `The wicked spring up fast like grass, {{pcm}}, and evildoers look as if they're thriving, {{yo}}, {{ig}}. But their end is lasting ruin, {{de}}; {{he}}.`,
+  `You are different, LORD: lifted high forever, {{pcm}}, {{yo}}, {{ig}}, {{de}}; {{he}}.`,
+  `Look again, LORD—your enemies will perish, {{pcm}}, {{ha}}. Every evildoer gets scattered, {{yo}}, {{de}}; {{he}}.`,
+  `You raise my horn like a wild ox's, {{pcm}}, {{ha}}. Fresh oil is poured over me, {{yo}}, {{de}}; {{he}}.`,
+  `My eyes will see the outcome for the enemies who watched me, {{pcm}}, {{ha}}. My ears will hear what happens to the wicked rising against me, {{yo}}, {{de}}; {{he}}.`,
+  `The righteous don't just survive; they flourish like a palm, {{pcm}}, {{jam}}. They grow tall like Lebanon's cedar, {{yo}}, {{ha}}, {{de}}; {{he}}.`,
+  `They have been planted in the LORD's house, {{yo}}. Right there in our God's courts, they keep flourishing, {{pcm}}, {{jam}}, {{de}}; {{he}}.`,
+  `Old age does not stop their fruit, {{pcm}}, {{sw}}. They're still full of life and green strength, {{yo}}, {{jam}}, {{de}}; {{he}}.`,
+  `Their lives announce who the LORD is: upright through and through, {{pcm}}, {{de}}. He is my rock, {{yo}}, {{jam}}; there is no injustice in him, {{he}}.`,
 ];
 for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
 

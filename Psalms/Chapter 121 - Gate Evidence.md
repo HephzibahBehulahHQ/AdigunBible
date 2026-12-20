@@ -1,5 +1,7 @@
 # Psalm 121 — local draft evidence
 
+Verse-by-verse voice pass (2026-12-05): Compared all eight saved source verses with the emoji-stripped draft, then rewrote each English frame so the hills/help question leads into the LORD as Maker, followed by his sleepless keeping, shade, day/night protection, life, and every departure/return. Revised five chapter-local Pidgin phrases and their contextual hover meanings. No external language source was used for this pass; native-language fluency remains unverified. Regeneration, compile, reader verifier, and strict structural audit pass: 8 ordered verses, 50 matched glosses, zero hard flags and eight fixed-cue advisories. Independent full spoken voice, native-language and meaning review and actual rendered hover/navigation remain pending.
+
 Status: **provisional source-reviewed draft; full voice, native-language, and rendering gates pending; not complete or release ready**.
 
 Source: saved local `Chapter 121.txt`, 8 ordered verses. The draft retains the psalmist's question toward the hills and answer that help comes from the LORD who made heaven and earth, followed by promises that the keeper of Israel does not sleep, guards the foot, shades the right hand, protects by day and night, and keeps life, going out and coming in. Verses 1, 6–8 need independent contextual review of the poetic promises.

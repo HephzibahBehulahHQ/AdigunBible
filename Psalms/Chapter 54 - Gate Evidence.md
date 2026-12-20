@@ -32,3 +32,9 @@ Status: **provisional local draft**; no reader or Git edits. Source: existing `P
 - Regenerated with the corrected shared Psalm emoji mapper, then compiled: 7/7 source-ordered verses; 49/49 hover gloss entries matched by the local reader-candidate verifier. Core Pidgin, Yoruba, German, and Hebrew switches meet the automated per-verse minimum; chapter language mix and strict structural audit passed with zero hard failures.
 - No new source-wording correction was recorded in this pass; prior local editorial notes remain applicable.
 - Full original spoken-voice, theological meaning, native-language accuracy, actual reader hover/navigation, and visual rendering still need independent review. This remains a provisional local draft, not final release approval.
+
+## Verse-by-verse editorial revision — 5 December 2026
+
+- Compared all seven saved source verses against the emoji-stripped draft in order. Rewrote each main sentence as a spoken prayer or report while preserving: rescue by God’s name and judgment by his strength (1); hearing the actual words of prayer (2); strangers, ruthless pursuers, and their disregard of God (3); God’s help among the singer’s supporters (4); repayment and the prayer for enemies to be cut off in truth (5); voluntary sacrifice and praise of the good name (6); prior deliverance and seeing the desired outcome against enemies (7). No invented speaker or changed event was introduced.
+- Regenerated and compiled 7/7 verses; the reader-candidate verifier matched 49/49 hover glosses. Strict audit: zero hard flags; seven main-prose cue advisories remain. The spoken rhythm has been revised without relying on cue words as a substitute for wording.
+- Independent theological and native-language review, actual reader hover/navigation, and visual rendering remain pending; this is a provisional local draft.

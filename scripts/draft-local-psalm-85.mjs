@@ -31,19 +31,19 @@ const rows = [
 ];
 
 const voice = [
-  `LORD, you showed your land real favor—{{pcm}}. Jacob's captives were brought back: {{yo}}, {{de}}, {{he}}, {{fr}}. For real, they came home.`,
-  `You forgave what your people did wrong—{{pcm}}—and covered every sin: {{yo}}, {{de}}, {{he}}. Selah. {{fr}}.`,
-  `Your wrath did not stay on them: {{pcm}}. You turned away even the fierce edge of your anger—{{yo}}, {{de}}, {{he}}, {{fr}}, {{es}}.`,
-  `God who saves us, bring us back to you—{{pcm}}, {{yo}}. Let your anger toward us come to an end, please: {{de}}, {{he}}, {{fr}}, {{ig}}.`,
-  `Wait—forever? Are you going to stay angry with us through every generation—{{pcm}}, {{yo}}, {{de}}, {{he}}, {{ig}}?`,
-  `Give us life again, God—{{pcm}}, {{yo}}. Then your people can celebrate you for real: {{de}}, {{he}}, {{ig}}.`,
-  `LORD, let us see your mercy right here—{{pcm}}, {{yo}}. And grant us your salvation: {{de}}, {{he}}, {{ig}}, {{ha}}.`,
-  `I'm listening now—{{pcm}}. What will the LORD say? Peace to his people and his faithful ones: {{yo}}, {{de}}, {{he}}. Fam, do not slide back into folly: {{ha}}.`,
-  `His saving help is right near those who fear him—{{pcm}}, {{yo}}. His glory gets to dwell in our land: {{de}}, {{he}}, {{ha}}.`,
-  `Mercy meets truth face to face—{{pcm}}, {{yo}}. Righteousness and peace? They kiss: {{de}}, {{he}}, {{ha}}, {{jam}}.`,
-  `Truth sprouts up out of the earth—{{pcm}}, {{yo}}. From heaven, righteousness looks down: {{de}}, {{he}}, {{jam}}, {{sw}}.`,
-  `The LORD will give what is good—{{pcm}}, {{yo}}. Then our land will answer with its harvest: {{de}}, {{he}}, {{jam}}.`,
-  `Righteousness goes ahead of him—{{pcm}}, {{yo}}. It lays out the road for his steps, and we follow: {{de}}, {{he}}, {{jam}}.`,
+  `LORD, you welcomed your land back into favor, {{pcm}}, {{fr}}. Jacob's people came home from captivity, {{yo}}, {{de}}; {{he}}—what a homecoming.`,
+  `You lifted the guilt off your people, {{pcm}}, {{de}}. Every sin they carried is covered, {{yo}}, {{fr}}; {{he}}. Selah.`,
+  `The heat of your wrath cooled, {{pcm}}, {{fr}}, {{es}}. You turned away even its fiercest edge, {{yo}}, {{de}}; {{he}}.`,
+  `God of our rescue, turn us toward you again, {{pcm}}, {{fr}}. Let this anger finally end, {{yo}}, {{de}}, {{ig}}; {{he}}.`,
+  `Are we going to live under your anger forever, {{pcm}}? Will it stretch from one generation into the next, {{yo}}, {{de}}, {{ig}}; {{he}}?`,
+  `Bring us back to life, God, {{pcm}}. Then joy can rise among your people again—joy in you, {{yo}}, {{de}}, {{ig}}; {{he}}.`,
+  `LORD, please let us see your mercy, {{pcm}}, {{de}}, {{ig}}. Grant us your saving help right here, {{yo}}, {{ha}}; {{he}}.`,
+  `I'm quiet now, listening for what God the LORD will say, {{pcm}}. He speaks peace over his people and faithful ones, {{yo}}; don't let them drift back into foolishness, {{de}}, {{ha}}. {{he}}.`,
+  `His rescue is close to the people who revere him, {{pcm}}, {{de}}. Then his glory can make a home in our land, {{yo}}, {{ha}}; {{he}}.`,
+  `Picture mercy and truth coming face to face, {{pcm}}, {{ha}}. Righteousness and peace lean in and kiss, {{yo}}, {{de}}, {{jam}}; {{he}}.`,
+  `Truth starts growing right out of the ground, {{pcm}}, {{de}}, {{jam}}. From heaven, righteousness bends down to see it, {{yo}}, {{sw}}; {{he}}.`,
+  `The LORD gives what is good, {{pcm}}. Our own land answers with a harvest, {{yo}}, {{de}}, {{jam}}; {{he}}.`,
+  `Righteousness walks just ahead of him, {{pcm}}, {{jam}}. His footsteps mark the road we are set on, {{yo}}, {{de}}; {{he}}.`,
 ];
 for (let index = 0; index < voice.length; index++) rows[index].text = voice[index];
 

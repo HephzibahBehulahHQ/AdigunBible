@@ -1,5 +1,7 @@
 # Psalm 126 — local draft evidence
 
+Verse-by-verse voice pass (2026-12-05): Compared all six saved source verses to the emoji-stripped draft, then recast the dreamlike return, laughter heard by nations, renewed restoration plea, and sowing/harvest reversal in a sustained spoken rhythm. Revised each Nigerian Pidgin switch and retained the source's captive return, Negev stream, precious seed, and sheaves details. No external language source was used; native fluency is unverified. Regeneration, compile, reader verifier, and strict structural audit pass: 6 ordered verses, 42 matched hover glosses, zero hard flags and six fixed-cue advisories. Independent full spoken voice, native-language, theological and rendered hover/navigation checks remain pending.
+
 Status: **provisional source-reviewed draft; full voice, native-language, and rendering gates pending; not complete or release ready**.
 
 Source: saved local `Chapter 126.txt`, 6 ordered verses. The draft retains Zion's restored captives feeling like dreamers, laughter and singing, the nations' testimony about the LORD's great deeds, the community's own joy, prayer for restoration like streams in the south, and the sowing-in-tears and returning-with-sheaves images. Verses 1–2 and 4–6 need independent contextual review of the restoration and harvest imagery.

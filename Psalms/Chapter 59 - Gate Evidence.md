@@ -22,3 +22,9 @@ Status: **provisional local draft**; no reader or Git edits. Source: existing `P
 - Regenerated with the corrected shared Psalm emoji mapper, then compiled: 17/17 source-ordered verses; 119/119 hover gloss entries matched by the local reader-candidate verifier. Core Pidgin, Yoruba, German, and Hebrew switches meet the automated per-verse minimum; chapter language mix and strict structural audit passed with zero hard failures.
 - Pidgin petitions, waiting, and evening return in verses 2, 9, and 14 were reworded without changing the saved source actions.
 - Full original spoken-voice, theological meaning, native-language accuracy, actual reader hover/navigation, and visual rendering still need independent review. This remains a provisional local draft, not final release approval.
+
+## Verse-by-verse editorial revision — 5 December 2026
+
+- Compared all 17 saved source verses with the emoji-stripped draft in order. Rewrote each main verse frame while preserving the rescue prayer, enemies lying in wait despite the singer's innocence (1–4), summons to the LORD God of hosts and the no-mercy petition for wicked transgressors (5), night-roaming dog image and swordlike speech (6–7), God’s derision and the singer’s watchful trust (8–10), the unusual “do not slay” request so the people remember, followed by scattering (11), the mouth/pride judgment and repeated consuming petition (12–13), the evening dog and hungry wandering refrains (14–15), and morning song about God’s strength, refuge, and mercy (16–17).
+- Kept the God-address, enemy quotation, and imprecations in their source roles. Regenerated 17/17 ordered verses; compiled and matched 119/119 contextual hover glosses. Strict audit: zero hard flags, 17 main-prose cue advisories.
+- Independent theological and native-language review, actual reader hover/navigation, and visual rendering remain pending; this is a provisional local draft.

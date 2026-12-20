@@ -16,11 +16,6 @@
       "he"
     ],
     [
-      "wenn der HERR die Stadt nicht bewacht",
-      "if the LORD does not guard the city",
-      "de"
-    ],
-    [
       "sans Dieu les bâtisseurs peinent",
       "without God builders toil",
       "fr"
@@ -31,6 +26,11 @@
       "ig"
     ],
     [
+      "wenn der HERR die Stadt nicht bewacht",
+      "if the LORD does not guard the city",
+      "de"
+    ],
+    [
       "el vigilante vela en vano",
       "the watcher watches in vain",
       "es"
@@ -38,14 +38,14 @@
   ],
   "2": [
     [
-      "wake early work late",
-      "wake early and work late",
-      "pcm"
-    ],
-    [
       "Brot voller Sorgen essen",
       "eat bread full of sorrows",
       "de"
+    ],
+    [
+      "wake early work late",
+      "wake early and work late",
+      "pcm"
     ],
     [
       "shav lakhem mashkimei kum meacharei shevet okhlei lechem haatzavim",
@@ -95,16 +95,6 @@
       "yo"
     ],
     [
-      "hineh nachalat Adonai banim sachar peri habaten",
-      "children are the LORD’s heritage; womb-fruit is his reward",
-      "he"
-    ],
-    [
-      "Frucht des Leibes als Lohn",
-      "fruit of the womb as reward",
-      "de"
-    ],
-    [
       "les enfants sont un héritage",
       "children are an inheritance",
       "fr"
@@ -123,12 +113,22 @@
       "pickney na gift from God",
       "children are a gift from God",
       "jam"
+    ],
+    [
+      "hineh nachalat Adonai banim sachar peri habaten",
+      "children are the LORD’s heritage; womb-fruit is his reward",
+      "he"
+    ],
+    [
+      "Frucht des Leibes als Lohn",
+      "fruit of the womb as reward",
+      "de"
     ]
   ],
   "4": [
     [
-      "young children like arrows",
-      "children of youth are like arrows",
+      "children wey you get for your youth na like arrows",
+      "children born in youth are like arrows",
       "pcm"
     ],
     [

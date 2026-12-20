@@ -26,3 +26,9 @@ Status: **draft; do not mark editorially complete**. Independent voice, meaning,
 - Regenerated with the corrected shared Psalm emoji mapper, then compiled: 13/13 source-ordered verses; 70/70 hover gloss entries matched by the local reader-candidate verifier. Core Pidgin, Yoruba, German, and Hebrew switches meet the automated per-verse minimum; chapter language mix and strict structural audit passed with zero hard failures.
 - No new source-wording correction was recorded in this pass; prior local editorial notes remain applicable.
 - Full original spoken-voice, theological meaning, native-language accuracy, actual reader hover/navigation, and visual rendering still need independent review. This remains a provisional local draft, not final release approval.
+
+## Verse-by-verse editorial revision — 5 December 2026
+
+- Compared all 13 saved source verses with the emoji-stripped draft in order. Rewrote each main verse frame while retaining Zion’s waiting praise and vows (1), the God who hears all flesh (2), the singer’s iniquities and God’s purging of communal transgressions (3), the chosen person approaching God and the people satisfied in his temple (4), righteous awe-filled answers and worldwide hope (5), firm mountains (6), stilled seas, waves and peoples (7), far-off awe and morning/evening joy (8), divine watering and grain (9), ridges, furrows, showers and new growth (10), crowned year and abundant path (11), rejoicing wilderness hills (12), and pasture flocks with grain-filled singing valleys (13).
+- Removed filler reactions that interrupted the praise or created claims not in the source. Regenerated 13/13 ordered verses; compiled and matched 70/70 contextual hover glosses. Strict audit: zero hard flags, 13 main-prose cue advisories.
+- Independent theological and native-language review, actual reader hover/navigation, and visual rendering remain pending; this is a provisional local draft.

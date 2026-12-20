@@ -11,16 +11,6 @@
       "yo"
     ],
     [
-      "esa einai el heharim meayin yavo ezri",
-      "I lift my eyes to the hills; where will my help come from",
-      "he"
-    ],
-    [
-      "woher kommt meine Hilfe",
-      "where does my help come from",
-      "de"
-    ],
-    [
       "les montagnes",
       "the hills",
       "fr"
@@ -31,6 +21,16 @@
       "ig"
     ],
     [
+      "esa einai el heharim meayin yavo ezri",
+      "I lift my eyes to the hills; where will my help come from",
+      "he"
+    ],
+    [
+      "woher kommt meine Hilfe",
+      "where does my help come from",
+      "de"
+    ],
+    [
       "ayuda",
       "help",
       "es"
@@ -38,8 +38,8 @@
   ],
   "2": [
     [
-      "my help come from God",
-      "my help comes from God",
+      "my help dey come from di LORD",
+      "my help comes from the LORD",
       "pcm"
     ],
     [
@@ -80,6 +80,11 @@
       "pcm"
     ],
     [
+      "ton pied",
+      "your foot",
+      "fr"
+    ],
+    [
       "al yiten lamot raglekha al yanum shomrekha",
       "he will not let your foot slip; your keeper will not slumber",
       "he"
@@ -95,11 +100,6 @@
       "de"
     ],
     [
-      "ton pied",
-      "your foot",
-      "fr"
-    ],
-    [
       "onye nche gị",
       "your keeper",
       "ig"
@@ -112,8 +112,8 @@
       "he"
     ],
     [
-      "God guard all Israel",
-      "God guards all Israel",
+      "God dey guard Israel",
+      "God guards Israel",
       "pcm"
     ],
     [
@@ -171,14 +171,19 @@
   ],
   "6": [
     [
-      "sun no hurt by day",
-      "the sun will not harm by day",
+      "sun no go strike you for day",
+      "the sun will not strike you by day",
       "pcm"
     ],
     [
       "ní ọ̀sán tí ó mọ́",
       "in the bright daytime",
       "yo"
+    ],
+    [
+      "rana ba za ta buge ka ba",
+      "the sun will not strike you",
+      "ha"
     ],
     [
       "yomam hashemesh lo yakekah veyareach balaylah",
@@ -191,11 +196,6 @@
       "de"
     ],
     [
-      "rana ba za ta buge ka ba",
-      "the sun will not strike you",
-      "ha"
-    ],
-    [
       "moon cyaan harm yuh night",
       "the moon cannot harm you at night",
       "jam"
@@ -203,19 +203,19 @@
   ],
   "7": [
     [
-      "God guard you from evil",
-      "God guards you from evil",
+      "God dey guard you from all evil",
+      "God guards you from all evil",
       "pcm"
-    ],
-    [
-      "Adonai yishmorkha mikol ra yishmor et nafshekha",
-      "the LORD guards you from all evil and keeps your soul",
-      "he"
     ],
     [
       "ibi gbogbo tó ń bọ̀",
       "every evil that comes",
       "yo"
+    ],
+    [
+      "Adonai yishmorkha mikol ra yishmor et nafshekha",
+      "the LORD guards you from all evil and keeps your soul",
+      "he"
     ],
     [
       "er bewahrt deine Seele",
@@ -235,8 +235,8 @@
   ],
   "8": [
     [
-      "God guard your going out",
-      "God guards your going out",
+      "God dey guard you as you go out",
+      "God guards you as you go out",
       "pcm"
     ],
     [
@@ -250,11 +250,6 @@
       "he"
     ],
     [
-      "von jetzt an für immer",
-      "from now on forever",
-      "de"
-    ],
-    [
       "fitarka da shigarka har abada",
       "your going out and coming in forever",
       "ha"
@@ -263,6 +258,11 @@
       "God keep yuh coming in",
       "God keeps your coming in",
       "jam"
+    ],
+    [
+      "von jetzt an für immer",
+      "from now on forever",
+      "de"
     ]
   ]
 }

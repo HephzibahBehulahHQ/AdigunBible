@@ -39,3 +39,15 @@ Reverse Yoruba possessive audit (2026-11-29): verse 7 addresses a man in the thi
 
 - Regenerated this chapter with the corrected word-aware emoji mapper. Previously, substring matches treated unrelated words such as “sing,” “toward,” “away,” and “taking” as sin, war, way, or king. The corrected palette mapping keeps the verse text and hover meanings intact.
 - Recompiled the ordered verses and hover glosses; strict structural voice audit passed with advisory cue flags. Full editorial, native-language, theological, and visual hover/rendering approval remains pending. The chapter remains provisional.
+
+## Spoken-voice and sequence review, 5 December 2026
+
+- Re-read all nine saved source verses against the emoji-stripped draft. Verse 4 now frames the love of destructive speech directly, without an extra claim about accidental slips. Verse 6 explicitly keeps the righteous seeing, fearing, and then laughing in source order.
+- Regenerated 9/9 verses and compiled 54 glosses. Strict structural audit passed with eight prose-cue advisories; reader token matching passed 54/54. Independent full voice, native-language, theological and visual hover/rendering approval remains pending; still provisional.
+
+## Hebrew phrase check, 5 December 2026
+
+- Compared the short Hebrew switches with the [Westminster Leningrad Codex transliteration](https://biblehub.com/wlct/psalms/52.htm). Corrected verse 4's deceitful-tongue ending to mirmah and verse 5's destroy/pluck sequence to include yachtkha veyisachakha; the contextual gloss remains faithful.
+- Regenerated 9/9 verses and 54 glosses; compilation, strict structural audit, and reader token matching passed. This is phrase-level checking only; independent full native-language and visual review remains pending.
+
+- German grammar spot check: Psalm 52:9 now states that God's name is good among his faithful people in a natural clause; its hover gloss was aligned. Regenerated 9 verses and matched 54/54 glosses. Broader native-language approval remains pending.

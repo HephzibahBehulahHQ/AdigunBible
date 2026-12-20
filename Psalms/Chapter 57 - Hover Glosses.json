@@ -16,11 +16,6 @@
       "de"
     ],
     [
-      "choneni Elohim choneni ki vekha chasayah nafshi",
-      "be merciful to me God, for my soul takes refuge in you",
-      "he"
-    ],
-    [
       "à l’ombre de tes ailes",
       "in the shadow of your wings",
       "fr"
@@ -34,11 +29,16 @@
       "a inuwar fikafikanka nake buya",
       "under the shadow of your wings I hide",
       "ha"
+    ],
+    [
+      "choneni Elohim choneni ki vekha chasayah nafshi",
+      "be merciful to me God, for my soul takes refuge in you",
+      "he"
     ]
   ],
   "2": [
     [
-      "go cry call God Most High",
+      "I go cry call God Most High",
       "I will cry out to God Most High",
       "pcm"
     ],
@@ -51,11 +51,6 @@
       "Gott vollendet alles für mich",
       "God accomplishes everything for me",
       "de"
-    ],
-    [
-      "ekra le-Elohim elyon la-El gomer alai",
-      "I cry to God Most High, to God who fulfills all for me",
-      "he"
     ],
     [
       "Dieu agit pour moi",
@@ -71,6 +66,11 @@
       "God finish what concern mi",
       "God accomplishes what concerns me",
       "jam"
+    ],
+    [
+      "ekra le-Elohim elyon la-El gomer alai",
+      "I cry to God Most High, to God who fulfills all for me",
+      "he"
     ]
   ],
   "3": [
@@ -85,19 +85,14 @@
       "yo"
     ],
     [
-      "sendet Gnade und Wahrheit",
-      "sends mercy and truth",
-      "de"
-    ],
-    [
-      "yishlach mishamayim veyoshi-eni yishlach Elohim chasdo va-amito",
-      "he sends from heaven and saves me; God sends mercy and truth",
-      "he"
-    ],
-    [
       "il me sauvera",
       "he will save me",
       "fr"
+    ],
+    [
+      "sendet Gnade und Wahrheit",
+      "sends mercy and truth",
+      "de"
     ],
     [
       "zai aiko rahamarsa",
@@ -108,6 +103,11 @@
       "su misericordia y verdad",
       "his mercy and truth",
       "es"
+    ],
+    [
+      "yishlach mishamayim veyoshi-eni yishlach Elohim chasdo va-amito",
+      "he sends from heaven and saves me; God sends mercy and truth",
+      "he"
     ]
   ],
   "4": [
@@ -122,14 +122,14 @@
       "yo"
     ],
     [
+      "haƙoransu kamar mashi da kibau",
+      "their teeth are like spears and arrows",
+      "ha"
+    ],
+    [
       "ist ein scharfes Schwert",
       "is a sharp sword",
       "de"
-    ],
-    [
-      "nafshi betokh levaim shinneihem chanit vechitzim",
-      "my soul is among lions; their teeth are spears and arrows",
-      "he"
     ],
     [
       "ire ha dị ka mma agha",
@@ -137,14 +137,14 @@
       "ig"
     ],
     [
-      "haƙoransu kamar mashi da kibau",
-      "their teeth are like spears and arrows",
-      "ha"
-    ],
-    [
       "Dem tongue sharp like sword",
       "their tongue is sharp like a sword",
       "jam"
+    ],
+    [
+      "nafshi betokh levaim shinneihem chanit vechitzim",
+      "my soul is among lions; their teeth are spears and arrows",
+      "he"
     ]
   ],
   "5": [
@@ -164,11 +164,6 @@
       "de"
     ],
     [
-      "rumah al hashamayim Elohim al kol haaretz kevodekha",
-      "be exalted over the heavens God; your glory over all the earth",
-      "he"
-    ],
-    [
       "ta gloire sur toute la terre",
       "your glory over all the earth",
       "fr"
@@ -182,6 +177,11 @@
       "utukufu wako juu ya dunia",
       "your glory above the earth",
       "sw"
+    ],
+    [
+      "rumah al hashamayim Elohim al kol haaretz kevodekha",
+      "be exalted over the heavens God; your glory over all the earth",
+      "he"
     ]
   ],
   "6": [
@@ -201,11 +201,6 @@
       "de"
     ],
     [
-      "reshet hekhinu lifamai karu lefanai shichah",
-      "they prepared a net for my steps and dug a pit before me",
-      "he"
-    ],
-    [
       "ha dabara n’olulu ha gwuru",
       "they fell into the pit they dug",
       "ig"
@@ -219,6 +214,11 @@
       "Dem fall inna dem own pit",
       "they fell into their own pit",
       "jam"
+    ],
+    [
+      "reshet hekhinu lifamai karu lefanai shichah",
+      "they prepared a net for my steps and dug a pit before me",
+      "he"
     ]
   ],
   "7": [
@@ -238,11 +238,6 @@
       "de"
     ],
     [
-      "nakhon libi Elohim nakhon libi ashirah",
-      "my heart is firm God, my heart is firm; I will sing",
-      "he"
-    ],
-    [
       "mon cœur est ferme",
       "my heart is firm",
       "fr"
@@ -256,6 +251,11 @@
       "cantaré y alabaré",
       "I will sing and praise",
       "es"
+    ],
+    [
+      "nakhon libi Elohim nakhon libi ashirah",
+      "my heart is firm God, my heart is firm; I will sing",
+      "he"
     ]
   ],
   "8": [
@@ -265,19 +265,14 @@
       "pcm"
     ],
     [
-      "èmi yóò jí ní kùtùkùtù",
-      "I will wake early",
-      "yo"
-    ],
-    [
       "wacht auf Harfe und Psalter",
       "wake up, harp and psaltery",
       "de"
     ],
     [
-      "urah khevodi urah hanevel vekhinor",
-      "awake my glory, awake psaltery and harp",
-      "he"
+      "èmi yóò jí ní kùtùkùtù",
+      "I will wake early",
+      "yo"
     ],
     [
       "m ga-eteta n’isi ụtụtụ",
@@ -293,11 +288,16 @@
       "Mi wake up early early",
       "I wake up very early",
       "jam"
+    ],
+    [
+      "urah khevodi urah hanevel vekhinor",
+      "awake my glory, awake psaltery and harp",
+      "he"
     ]
   ],
   "9": [
     [
-      "go praise you for everybody ear",
+      "I go praise you for everybody ear",
       "I will praise you for all peoples to hear",
       "pcm"
     ],
@@ -310,11 +310,6 @@
       "unter den Völkern singen",
       "sing among the nations",
       "de"
-    ],
-    [
-      "odekha va-amim Adonai azamerkha bal-umim",
-      "I will praise you among peoples Lord and sing among nations",
-      "he"
     ],
     [
       "je chanterai parmi les nations",
@@ -330,6 +325,11 @@
       "nitaimba kati ya mataifa",
       "I will sing among nations",
       "sw"
+    ],
+    [
+      "odekha va-amim Adonai azamerkha bal-umim",
+      "I will praise you among peoples Lord and sing among nations",
+      "he"
     ]
   ],
   "10": [
@@ -337,6 +337,11 @@
       "Your mercy reach sky high",
       "your mercy reaches the heavens",
       "pcm"
+    ],
+    [
+      "Yuh mercy reach di heavens",
+      "your mercy reaches the heavens",
+      "jam"
     ],
     [
       "òtítọ́ rẹ dé àwọn àwọsánmà",
@@ -349,11 +354,6 @@
       "de"
     ],
     [
-      "ki gadol ad shamayim chasdekha ve-ad shechakim amitekha",
-      "for your mercy is great to the heavens and your truth reaches the clouds",
-      "he"
-    ],
-    [
       "eziokwu gị ruru n’igwe ojii",
       "your truth reaches the clouds",
       "ig"
@@ -364,9 +364,9 @@
       "ha"
     ],
     [
-      "Yuh mercy reach di heavens",
-      "your mercy reaches the heavens",
-      "jam"
+      "ki gadol ad shamayim chasdekha ve-ad shechakim amitekha",
+      "for your mercy is great to the heavens and your truth reaches the clouds",
+      "he"
     ]
   ],
   "11": [
@@ -386,11 +386,6 @@
       "de"
     ],
     [
-      "rumah al hashamayim Elohim al kol haaretz kevodekha",
-      "be exalted over the heavens God; your glory over all the earth",
-      "he"
-    ],
-    [
       "ta gloire sur toute la terre",
       "your glory over all the earth",
       "fr"
@@ -404,6 +399,11 @@
       "tu gloria sobre la tierra",
       "your glory over the earth",
       "es"
+    ],
+    [
+      "rumah al hashamayim Elohim al kol haaretz kevodekha",
+      "be exalted over the heavens God; your glory over all the earth",
+      "he"
     ]
   ]
 }

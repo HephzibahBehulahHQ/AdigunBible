@@ -1,5 +1,7 @@
 # Psalm 128 — local draft evidence
 
+Verse-by-verse voice pass (2026-12-05): Compared all six saved source verses with the emoji-stripped draft, then reworked each spoken frame around reverence, the fruit of one's labor, wife/vine and children/olive imagery, blessing from Zion, Jerusalem's good, descendants, and peace for Israel. Revised Pidgin in every verse with matching contextual meanings. No external language source was used; native fluency is unverified. Regeneration, compile, reader verifier, and strict structural audit pass: 6 ordered verses, 42 matched glosses, zero hard flags and six fixed-cue advisories. Independent full spoken voice, native-language, theological and rendered hover/navigation checks remain pending.
+
 Status: **provisional source-reviewed draft; full voice, native-language, and rendering gates pending; not complete or release ready**.
 
 Source: saved local `Chapter 128.txt`, 6 ordered verses. The draft keeps blessing for those fearing the LORD and walking his ways, eating from their labor, the fruitful vine and olive plant family images, blessing from Zion, seeing Jerusalem's good, grandchildren, and peace upon Israel. Verses 2–6 require independent pastoral and contextual review of the household blessing and its poetic promises.

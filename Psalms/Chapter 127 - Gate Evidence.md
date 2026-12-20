@@ -1,5 +1,7 @@
 # Psalm 127 — local draft evidence
 
+Verse-by-verse voice pass (2026-12-05): Compared all five saved source verses with the emoji-stripped draft; rebuilt the English frames around vain building/watch, anxious early/late toil and beloved sleep, children as inheritance and arrows, and the full quiver at the gate. The source's “they” at the gate remains unexpanded rather than assigning new speakers. Reworked the Pidgin image in verse 4 and its hover meaning. No external language source was used; native fluency is unverified. Regeneration, compile, reader verifier, and strict structural audit pass: 5 ordered verses, 38 matched glosses, zero hard flags and five fixed-cue advisories. Independent full spoken voice, native-language, theological and rendered hover/navigation checks remain pending.
+
 Status: **provisional source-reviewed draft; full voice, native-language, and rendering gates pending; not complete or release ready**.
 
 Source: saved local `Chapter 127.txt`, 5 ordered verses. The draft keeps the LORD as necessary builder of the house and keeper of the city, vain anxious labor beside the sleep he gives his beloved, children as his heritage and reward, arrows in a mighty hand as the image for children of youth, and the full quiver facing enemies at the gate. Verses 2–5 require independent contextual and pastoral review of work, rest, family, and conflict imagery.
