@@ -3,6 +3,10 @@ import { readFile } from 'node:fs/promises';
 import { test, mock } from 'node:test';
 import worker from '../worker/index.mjs';
 
+// Node does not provide the Workers streaming HTML transformer. Preserve response
+// bytes here; the product-scope tests separately inspect the injected bootstrap.
+if(!globalThis.HTMLRewriter)globalThis.HTMLRewriter=class{on(){return this}transform(response){return response}};
+
 const origin = 'https://adigunbible.hephzibahbehulah.com';
 const chapter = '/reader/Matthew/chapter-1.js';
 const protectedReaderAssets = ['/reader/reader-copilot.js', '/reader/Acts/chapter-8.js', '/reader/1%20Corinthians/chapter-1.js', '/reader/Revelation/chapter-22.js', '/reader/reader-language-views.js', '/reader/reader-language-genesis-1.js', '/reader/reader-version-store.js', '/reader/source-rights.html', '/reader/source-rights', '/reader/versions/GEN.json', '/reader/versions/JHN.json', '/reader/ai-edition/GEN.json', '/reader/ai-edition/JHN.json', '/reader/ai-edition/NOTICE.txt', '/reader/extra-editions/deu-elberfelder1905/GEN.json', '/reader/extra-editions/hausa2020/NOTICE.txt'];
@@ -241,3 +245,6 @@ test('all exact cinema assets package byte-identically without exposing editoria
  const {publicCinemaAssets}=await import('../ui/cinematic-assets.mjs');const {createHash}=await import('node:crypto');
  for(const path of publicCinemaAssets){const relative=path.replace('/studio-assets/','');const source=await readFile(new URL('../studio/'+relative,import.meta.url));const artifact=await readFile(new URL('../dist-worker/studio-assets/'+relative,import.meta.url));assert.equal(createHash('sha256').update(artifact).digest('hex'),createHash('sha256').update(source).digest('hex'),path);}
 });
+
+test('closing and reopening an active challenge resumes verification without sending more mail',async()=>{let sent=0;const p=mock.method(globalThis,'fetch',async()=>{sent++;return Response.json({})});try{const start=await post('/session',{intent:'register',email,password});const cookie=start.headers.get('Set-Cookie').split(';')[0];const resume=await request('/register',{headers:{Cookie:cookie}});assert.match(await resume.text(),/verify-email/);assert.equal(sent,1);const fresh=await request('/register?fresh=1',{headers:{Cookie:cookie}});assert.match(await fresh.text(),/action="\/session"/);assert.equal(sent,1)}finally{p.mock.restore()}});
+test('provider Retry-After is retained without guessing an app cooldown',async()=>{const p=mock.method(globalThis,'fetch',async()=>Response.json({},{status:429,headers:{'Retry-After':'73'}}));try{const r=await post('/session',{intent:'register',email,password});assert.equal(r.status,429);assert.equal(r.headers.get('Retry-After'),'73')}finally{p.mock.restore()}});
