@@ -2,7 +2,7 @@
   "product": "AdigunBible",
   "authorization": "root-owner-delegated-google-index-pwa-security-20261230-v1",
   "fingerprintFormat": "git-blob-inventory-sha256-v1",
-  "sourceSHA256": "1954c072019cb26b365bf0429fe70026f08e3062252f4561c18bf101bfe3d2bf",
+  "sourceSHA256": "c139a00720375f64cfcf2dc2ecca011c45c4c8ecd63adb604b2d7b42f351b9e1",
   "files": [
     ".github/workflows/draft-standalone-versions.yml",
     ".github/workflows/notify-public-product.yml",
@@ -4290,6 +4290,11 @@
   "sitemapReview": {
     "reviewer": "Root integration owner",
     "reviewedSource": "5a8283918fe6339b8a5dc1ff967ada9da3d8e9be",
-    "scope": "Public homepage sitemap and robots directive, plus static build copying and Worker routing for those two files only. Prior scope and all broader pending gates remain unchanged."
+    "scope": "Public homepage sitemap and robots directive, plus static build copying and Worker routing for those two files only. Prior scope and all broader pending gates remain unchanged.",
+    "workflowReview": {
+      "reviewer": "Root integration owner",
+      "reviewedSource": "61aa3fcc9dacd48f20b0fe3a12068963d7f8a6b2",
+      "scope": "Classify only robots.txt and sitemap.xml with existing public metadata. Chapter checks and the exact-source gate remain unchanged."
+    }
   }
 }
