@@ -10,15 +10,16 @@ export function sourceInventory(root=process.cwd()){return [...index(root).keys(
 export function gitBlob(bytes){return createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex');}
 export function exactSource(files,root=process.cwd()){
  if(execFileSync('git',['rev-parse','--show-object-format'],{cwd:root,encoding:'utf8'}).trim()!=='sha1')throw Error('Unexpected repository object format');
- const entries=index(root),sparse=new Set(execFileSync('git',['ls-files','-v','-z'],{cwd:root,encoding:'utf8'}).split('\0').filter(x=>x.startsWith('S ')).map(x=>x.slice(2))),hash=createHash('sha256'),base=realpathSync(root);
+ const entries=index(root),sparse=new Set(execFileSync('git',['ls-files','-v','-z'],{cwd:root,encoding:'utf8'}).split('\0').filter(x=>x.startsWith('S ')).map(x=>x.slice(2))),hash=createHash('sha256'),base=realpathSync(root),materialized=[];
  for(const path of files){
   if(typeof path!=='string'||isAbsolute(path)||path.split(/[\\/]/).includes('..'))throw Error('Nonlocal source path');
   const entry=entries.get(path);if(!entry||!['100644','100755'].includes(entry.mode))throw Error('Untracked/nonregular source');
-  const full=resolve(base,path);let oid;
-  if(existsSync(full)){const target=realpathSync(full),rel=relative(base,target);if(isAbsolute(rel)||rel.startsWith('..')||!statSync(target).isFile())throw Error('Escaping source');oid=gitBlob(readFileSync(target));}
-  else{if(!sparse.has(path))throw Error('Missing materialized source');oid=entry.oid;}
-  hash.update(path+'\0'+entry.mode+'\0'+oid+'\0');
+  const full=resolve(base,path);
+  if(existsSync(full)){const target=realpathSync(full),rel=relative(base,target);if(isAbsolute(rel)||rel.startsWith('..')||!statSync(target).isFile())throw Error('Escaping source');materialized.push(path);}
+  else if(!sparse.has(path))throw Error('Missing materialized source');
  }
+ for(let offset=0;offset<materialized.length;){const batch=[];let size=0;while(offset<materialized.length&&size+materialized[offset].length<12000){const path=materialized[offset++];batch.push(':(literal)'+path);size+=path.length+16;}try{execFileSync('git',['diff','--quiet','--',...batch],{cwd:root});}catch(error){if(error.status===1)throw Error('Source differs from indexed blob');throw error;}}
+ for(const path of files){const entry=entries.get(path);hash.update(path+'\0'+entry.mode+'\0'+entry.oid+'\0');}
  return hash.digest('hex');
 }
 export function inspectReviewedBibleRelease(record,gate,root=process.cwd()){

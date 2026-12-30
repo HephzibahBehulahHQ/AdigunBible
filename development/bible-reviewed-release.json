@@ -2,7 +2,7 @@
   "product": "AdigunBible",
   "authorization": "root-owner-delegated-google-index-pwa-security-20261230-v1",
   "fingerprintFormat": "git-blob-inventory-sha256-v1",
-  "sourceSHA256": "71c0fbcd157a85b18e70c80e61982f8ae59cbc62aa468e8e833ddd6da50f781e",
+  "sourceSHA256": "deaac438e5e65286b3fb86c1d8e28fd0dfc159479afd4d6324ca30313dbfda2e",
   "files": [
     ".github/workflows/draft-standalone-versions.yml",
     ".github/workflows/notify-public-product.yml",
