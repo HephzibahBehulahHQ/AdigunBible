@@ -9,6 +9,7 @@ const repository = new URL('../', import.meta.url);
 await rm(output, { recursive: true, force: true });
 await mkdir(new URL('reader/', output), { recursive: true });
 await cp(new URL('.well-known/', repository), new URL('.well-known/', output), {recursive:true});
+for (const file of ['manifest.webmanifest','app-icon-192.png','app-icon-512.png','_headers']) await cp(new URL(file,repository),new URL(file,output));
 await cp(new URL('studio/', repository), new URL('studio-assets/', output), { recursive: true });
 const controls=await readFile(new URL('studio/product-controls.js',repository),'utf8');
 await writeFile(new URL('studio-assets/product-controls.js',output),'window.HB_CREATE_OWNER_GUARD='+verifiedOwnerGuard.toString()+';\n'+controls);
