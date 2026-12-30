@@ -2,7 +2,7 @@
   "product": "AdigunBible",
   "authorization": "root-owner-delegated-google-index-pwa-security-20261230-v1",
   "fingerprintFormat": "git-blob-inventory-sha256-v1",
-  "sourceSHA256": "deaac438e5e65286b3fb86c1d8e28fd0dfc159479afd4d6324ca30313dbfda2e",
+  "sourceSHA256": "c139a00720375f64cfcf2dc2ecca011c45c4c8ecd63adb604b2d7b42f351b9e1",
   "files": [
     ".github/workflows/draft-standalone-versions.yml",
     ".github/workflows/notify-public-product.yml",
@@ -4088,6 +4088,7 @@
     "release-evidence/NUM-9.json",
     "release-evidence/migrated-chapters.json",
     "release-evidence/owner-provisional-batch.json",
+    "robots.txt",
     "scripts/account-browser.cjs",
     "scripts/account-reviewed-release.mjs",
     "scripts/account-reviewed-release.test.mjs",
@@ -4221,6 +4222,7 @@
     "scripts/test-private-workspace-sql.py",
     "scripts/verified-owner-guard.test.mjs",
     "scripts/verify-local-reader-candidate.mjs",
+    "sitemap.xml",
     "source-rights.html",
     "studio/cinematic.css",
     "studio/cinematic.js",
@@ -4284,5 +4286,15 @@
     "free-services",
     "interactive-owner-review"
   ],
-  "review": "Owner-authorized public-site SEO/PWA metadata and safe response headers only. Scripture, editions, private reader, accounts, trials and backend data remain untouched; all broader editorial, privacy and learning acceptance gates remain pending."
+  "review": "Owner-authorized public-site SEO/PWA metadata and safe response headers only. Scripture, editions, private reader, accounts, trials and backend data remain untouched; all broader editorial, privacy and learning acceptance gates remain pending.",
+  "sitemapReview": {
+    "reviewer": "Root integration owner",
+    "reviewedSource": "5a8283918fe6339b8a5dc1ff967ada9da3d8e9be",
+    "scope": "Public homepage sitemap and robots directive, plus static build copying and Worker routing for those two files only. Prior scope and all broader pending gates remain unchanged.",
+    "workflowReview": {
+      "reviewer": "Root integration owner",
+      "reviewedSource": "61aa3fcc9dacd48f20b0fe3a12068963d7f8a6b2",
+      "scope": "Classify only robots.txt and sitemap.xml with existing public metadata. Chapter checks and the exact-source gate remain unchanged."
+    }
+  }
 }

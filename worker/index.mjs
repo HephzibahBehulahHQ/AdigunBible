@@ -19,7 +19,7 @@ export default {
     const url = new URL(request.url);
     if(url.pathname==='/api/account'||url.pathname==='/api/account/profile'||url.pathname==='/api/projects'||url.pathname.startsWith('/api/projects/')){const identityEpoch=await hasSession(request,env)?readCookie(request,cookieName).split('.')[1]:null;return privateWorkspace(request,env,{identityEpoch});}
     if (['GET','HEAD'].includes(request.method) && url.pathname === '/.well-known/hb-product.json') return env.ASSETS.fetch(request);
-    if (['GET','HEAD'].includes(request.method) && ['/manifest.webmanifest','/app-icon-192.png','/app-icon-512.png'].includes(url.pathname)) return publicUIResponse(await env.ASSETS.fetch(request));
+    if (['GET','HEAD'].includes(request.method) && ['/manifest.webmanifest','/app-icon-192.png','/app-icon-512.png','/robots.txt','/sitemap.xml'].includes(url.pathname)) return publicUIResponse(await env.ASSETS.fetch(request));
     if (['GET', 'HEAD'].includes(request.method)) {
       if (url.pathname === '/') {
         return publicUIResponse(await env.ASSETS.fetch(new Request(new URL('/studio-assets/', url), request)));
